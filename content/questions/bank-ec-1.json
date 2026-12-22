@@ -1187,7 +1187,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Rewritten item solved blind with the same answer; sources and all rationales checked."
+    }
   },
   {
     "id": "EC-2119",

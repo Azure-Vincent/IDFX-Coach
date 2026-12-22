@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "SC-2301",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-263",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The trustee who is blind will have a separate, guided preview. The designer can prepare one thing for the other eight to use at the preview afternoon. Which would BEST answer their main question about the ramp?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A tabletop model of the dome and the ramp, with the lobby roof lifted off",
+        "rationale": "The trustees would look down on a small object. That explains the shape of the ramp but not how close the dome feels beside a person."
+      },
+      {
+        "id": "b",
+        "text": "An unrolled elevation of the ramp wall, marked with the slope and the heights",
+        "rationale": "It gives exact facts about one wall. Someone would still have to imagine the curve, the dome and the climb."
+      },
+      {
+        "id": "c",
+        "text": "A headset walk up the ramp, through a plain version of the lobby model",
+        "rationale": "A person moves up the ramp at full size with the dome on one side and the wall on the other, which is the experience the trustees asked about."
+      },
+      {
+        "id": "d",
+        "text": "A cutaway axonometric of the lobby, with the path of the ramp shown in color",
+        "rationale": "It shows how the ramp wraps the dome, but from a point in the air where no visitor will ever be."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Match the medium to the question. The trustees want to know what the climb is like for a person between two walls, which is a matter of moving through the space at full size. Virtual reality puts the viewer inside the model. A plain version is enough, because finishes have not been chosen and are not the question.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "25"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2302",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "hot_spot",
+    "vignetteId": "VG-263",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The section combines the engineers' models of the space above the gallery ceiling. Solid shapes are modeled parts. Dashed outlines are spaces that must stay clear. A computer check that looks ONLY for solid parts overlapping other solid parts has been run. Which marker shows a conflict that this check would miss?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-3-ceiling-section.svg",
+      "alt": "Section through the space between a ramp slab above and a gallery ceiling below. Marker 1 points to a duct and the steel beam beside it: the end of the duct is drawn over the lower part of the beam. Marker 2 points to a round pipe with a dashed ring around it, and nothing enters the ring. Marker 3 points to a cable tray beside a fan unit. The tray touches no solid part, and its left end lies inside the dashed box drawn below the fan unit. Marker 4 points to a light set in the gallery ceiling, with a dashed box around and above it that holds nothing else.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Marker 1, duct and beam",
+          "shape": {
+            "x": 50,
+            "y": 206,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The duct and the beam are both solid parts and they share the same space. This is a hard clash, which the check would report."
+        },
+        {
+          "id": "2",
+          "label": "Marker 2, pipe",
+          "shape": {
+            "x": 327,
+            "y": 212,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The space for insulation is empty and the pipe touches nothing. There is no conflict here."
+        },
+        {
+          "id": "3",
+          "label": "Marker 3, cable tray and fan unit",
+          "shape": {
+            "x": 572,
+            "y": 232,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The tray touches nothing solid, so the check stays silent. It still blocks part of the space kept clear below the fan unit."
+        },
+        {
+          "id": "4",
+          "label": "Marker 4, light in the gallery ceiling",
+          "shape": {
+            "x": 36,
+            "y": 246,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The clear space around the light is empty. The light sits in the ceiling as planned, so there is no conflict."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "A hard clash is two solid parts in the same place. A soft clash is a part that enters space needed for upkeep, insulation or access, even though nothing touches. A useful check looks for both, so the clear spaces must be modeled or listed as rules. Otherwise the report misses problems that appear when someone tries to service the unit.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "NASA Building Information Modeling Scope of Services and Requirements for Architects and Engineers (2017; canceled)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-22",
+        "page": "2.2.2.1 (pages 4 to 5)"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "27"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2303",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-263",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The designer is planning how to show the ramp at the vote itself. Which plan would BEST let all nine trustees take part?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Say aloud what each view shows, and send a raised-line plan and the images ahead",
+        "rationale": "Speech and touch carry the design to the trustee who is blind, and the two on video have their own copies to study."
+      },
+      {
+        "id": "b",
+        "text": "Show large images with strong contrast, and share the same screen with the video link",
+        "rationale": "Strong contrast helps many people with low vision, but it gives nothing to a trustee who cannot see the images."
+      },
+      {
+        "id": "c",
+        "text": "Brief the trustee who is blind after the meeting, and send the recording to the others",
+        "rationale": "The vote will be over by then. Three trustees would lose the chance to question the design before deciding."
+      },
+      {
+        "id": "d",
+        "text": "Keep the talk short, and ask the trustees in the room to explain the images as needed",
+        "rationale": "It makes three trustees depend on secondhand accounts, and the designer cannot be sure that the key facts are passed on."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Give the key information in more than one form and in time for it to be used. Speech and touch reach a person who cannot see the drawings. Files sent ahead let remote trustees look closely at what the room is seeing. All nine can then ask questions before the vote.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22",
+        "page": "Principle 4"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Presentation Techniques",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2304",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-263",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The designer will draw one perspective to test the volunteers' worry about the ticket desk. Where should the viewpoint be?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the main entry, at a standing visitor's eye level, facing the desk",
+        "rationale": "This shows how visitors find the desk. It does not show what the volunteers see."
+      },
+      {
+        "id": "b",
+        "text": "High in the lobby, looking down on the desk and the ramp together",
+        "rationale": "From above, both places are in view whatever stands between them, so the drawing could hide the problem."
+      },
+      {
+        "id": "c",
+        "text": "Behind the desk, at a standing adult's eye level, facing the ramp",
+        "rationale": "The volunteers will be seated. A standing eye could look over a counter or screen that blocks a seated person."
+      },
+      {
+        "id": "d",
+        "text": "Behind the desk, at a seated adult's eye level, facing the ramp",
+        "rationale": "It puts the viewer in a volunteer's chair and shows whether the foot of the ramp can be seen from there."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A perspective shows what can be seen from one point, so the point must belong to the person whose view is in question. The volunteers doubt what they will see from their chairs. Placing the eye there, at seated height, shows whether the counter or anything else hides the foot of the ramp.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.10"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2305",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "On a bicycle repair co-op, the designer moved a partition on the floor plan. The ceiling plan, two elevations and the door schedule still showed the old position, because each is drawn in a separate file. The layout will change several more times. Which way of working would BEST prevent this kind of mismatch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep separate files, and add a checklist of the sheets to review before each issue",
+        "rationale": "A checklist can catch errors, but every change would still be drawn four or five times by hand."
+      },
+      {
+        "id": "b",
+        "text": "Build one information model, and take the plans, elevations and schedule from it",
+        "rationale": "The partition is moved once, and each view taken from the model shows the new position."
+      },
+      {
+        "id": "c",
+        "text": "Make a 3D model for the client's images, and keep the drawings in their own files",
+        "rationale": "This adds one more file to update and leaves the drawings as separate as before."
+      },
+      {
+        "id": "d",
+        "text": "Stop changing the floor plan, and list later moves of the partitions in the notes",
+        "rationale": "The layout is still being worked out. Notes that disagree with the drawings would make the mismatch worse."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "In a building information model, the plans, elevations and schedules are views of the same digital building. When the partition moves in the model, the views taken from it move too. Separate files depend on someone remembering every place a change must be made.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2306",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The team designing a puppet theater has five questions to settle, listed on the board. Place each drawing beside the question it answers BEST. Use each drawing once.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-3-question-board.svg",
+      "alt": "A board with five numbered questions, each with an empty box beside it. 1: Can a guest in a wheelchair get from the lobby doors to each row of seats? 2: How do the pit, the raised stage and the lighting bridge line up one above another? 3: How high are the poster cases and ticket window set on the lobby's east wall? 4: How do the five layers of the folding set slot together, and in what order? 5: What will a child in the front row see when the curtain opens?",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, beside the question about the route to the seats",
+          "shape": {
+            "x": 470,
+            "y": 76,
+            "w": 190,
+            "h": 40
+          },
+          "rationale": "Floor plan. It shows the whole route from the doors to the rows, with widths and turns."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, beside the question about the pit, stage and bridge",
+          "shape": {
+            "x": 470,
+            "y": 148,
+            "w": 190,
+            "h": 40
+          },
+          "rationale": "Section. A vertical cut shows the pit, stage and bridge stacked at their true heights."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, beside the question about the lobby's east wall",
+          "shape": {
+            "x": 470,
+            "y": 220,
+            "w": 190,
+            "h": 40
+          },
+          "rationale": "Interior elevation. It shows one wall straight on, so heights can be read from it."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, beside the question about the folding set",
+          "shape": {
+            "x": 470,
+            "y": 292,
+            "w": 190,
+            "h": 40
+          },
+          "rationale": "Exploded axonometric. The layers are drawn apart but in line, which shows their order and fit."
+        },
+        {
+          "id": "5",
+          "label": "Box 5, beside the question about the child's view",
+          "shape": {
+            "x": 470,
+            "y": 364,
+            "w": 190,
+            "h": 40
+          },
+          "rationale": "Eye-level perspective. It shows the stage as seen from one seat, at the child's eye height."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "perspective",
+          "label": "Eye-level perspective"
+        },
+        {
+          "id": "elevation",
+          "label": "Interior elevation"
+        },
+        {
+          "id": "plan",
+          "label": "Floor plan"
+        },
+        {
+          "id": "exploded",
+          "label": "Exploded axonometric"
+        },
+        {
+          "id": "section",
+          "label": "Section"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "plan": "1",
+        "section": "2",
+        "elevation": "3",
+        "exploded": "4",
+        "perspective": "5"
+      }
+    },
+    "explanation": "Start from the question. Routes and layouts are read in plan. A section shows how spaces line up vertically. An interior elevation gives heights on one wall. An exploded axonometric pulls the parts of an object away from each other so that their order is clear. A perspective shows what one person sees from one place.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Perspective Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Drawing Guidelines (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.8"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2307",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The latest computer check of an indoor skating center reports no clashes. The combined file holds the architect's, structural engineer's, interior designer's and ductwork models. The sprinkler pipes exist only as a marked-up paper plan. The designer wants to set the height of a low lobby ceiling today. What should the designer conclude from the report?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The height can be set, since ducts take up far more depth than sprinkler pipes",
+        "rationale": "Small pipes can still cross under a duct or a beam. Their size does not show where they will run."
+      },
+      {
+        "id": "b",
+        "text": "The modeled parts fit together, but the pipes still need to be placed and checked",
+        "rationale": "The check could not compare parts that were never in the file, and the pipes share the space above this ceiling."
+      },
+      {
+        "id": "c",
+        "text": "The height can be set, with a note that the contractor must fit the pipes above it",
+        "rationale": "The note does not create room for the pipes. It moves an open design question to a stage where it costs more."
+      },
+      {
+        "id": "d",
+        "text": "The report has no value yet, and checks should wait until every part is modeled",
+        "rationale": "The result is useful for the four models in the file. Waiting would leave conflicts between them undetected."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A clash check compares only what is in the combined file. A clean report means that the modeled parts do not conflict. It says nothing about work that has not been modeled. Before relying on it, ask which trades are included, then add the missing work or reserve space for it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "NASA Building Information Modeling Scope of Services and Requirements for Architects and Engineers (2017; canceled)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-22",
+        "page": "2.2.2.1 (pages 4 to 5)"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "521 to 522",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2308",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "For the schematic model of a tea importer's showroom, a designer uses downloaded files of real makers' doors and lights because they look good. The client has chosen none of them. A week later the estimator prices those exact products from the schedules in the model. How should the designer set up the next schematic model to prevent this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use generic elements of about the right size, and mark the products as undecided",
+        "rationale": "The model still shows position, size and count, and anyone who reads its data can see that no product has been chosen."
+      },
+      {
+        "id": "b",
+        "text": "Use the makers' files, and leave the schedules out of the drawings until later",
+        "rationale": "The product data is still in the model. An estimator can make a schedule from it at any time."
+      },
+      {
+        "id": "c",
+        "text": "Leave doors and lights out of the model until the client has chosen the products",
+        "rationale": "This removes parts that the layout and an early estimate need, such as the number of doors and where they are."
+      },
+      {
+        "id": "d",
+        "text": "Use the makers' files, and replace each one when the client chooses a product",
+        "rationale": "Until each one is replaced, the model still presents an unapproved product as if it were chosen."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Elements in an information model carry data that others will use, so the data must be as settled as the design. Early in a project, generic elements with the right size and position are enough for layout and rough counts. Mark the product as undecided, and add detail as choices are made.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "NASA Building Information Modeling Scope of Services and Requirements for Architects and Engineers (2017; canceled)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-22",
+        "page": "5.7.1"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2309",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A client reviews a rendering of a watch repair shop and says, \"The benches look nice and bright, so the lighting must be fine for close work.\" The designer adjusted the brightness of the image by eye to make it attractive. What would BEST answer whether there will be enough light on the benches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A second rendering of the benches, set at night with the same image settings",
+        "rationale": "It removes daylight from the picture, but the brightness of the image is still a choice made by eye."
+      },
+      {
+        "id": "b",
+        "text": "A ceiling plan that lists the number, type and wattage of the light fixtures",
+        "rationale": "It gives part of the input. Power and count alone do not tell how much light reaches the bench."
+      },
+      {
+        "id": "c",
+        "text": "A photograph of another repair shop that uses the same type of light fixtures",
+        "rationale": "That room may have other heights, spacing and finishes, and a photograph is also exposed to look good."
+      },
+      {
+        "id": "d",
+        "text": "A calculation of the light level at bench height from the fixtures in the plan",
+        "rationale": "It gives a number for the light on the work surface, which can be compared with what close work needs."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A rendering shows how a design may look, and its brightness can be changed like that of a photograph. Whether a task has enough light is a question of quantity. It is answered with a calculation, done by hand or with lighting software, that uses the actual fixtures, room and bench height.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Lighting Calculations",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2310",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A farm co-op is turning a barn into a shared kitchen and hall on three half levels. About 40 members, most of whom do not read drawings, will gather for one two-hour evening. They want to discuss together how the levels stack and connect. What should the designer bring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One headset with a tour of the barn, tried by each member in turn",
+        "rationale": "With 40 people in two hours, each gets a few minutes alone, and the others cannot see what that person is describing."
+      },
+      {
+        "id": "b",
+        "text": "A set of plans and long sections, printed at a large size for each table",
+        "rationale": "The sections hold the right information, but most of these members do not read drawings."
+      },
+      {
+        "id": "c",
+        "text": "A simple physical model that comes apart level by level on a central table",
+        "rationale": "Everyone can see how the levels stack and connect, take them apart, and discuss them together."
+      },
+      {
+        "id": "d",
+        "text": "A color rendering of the finished hall, shown on a large screen all evening",
+        "rationale": "It shows the mood of one room from one point and leaves the link between the three levels unexplained."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A physical model shows three-dimensional relationships to people who are not used to drawings, and a group can gather around it. Members can point to a level, follow the stairs with a finger and talk about the same thing at the same time. A rough study model is enough at this stage.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2311",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A choir's rehearsal chapel is long, narrow and symmetrical. Matching stalls line both side walls, and the organ is centered on the end wall. The designer wants one image that shows a member what they will see on entering at the center of the opposite end, with both rows of stalls given equal weight. Which view should the designer draw?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A one-point perspective from the center line, looking straight at the end wall",
+        "rationale": "The two rows of stalls mirror each other and lead to the organ, as they will for someone at the entrance."
+      },
+      {
+        "id": "b",
+        "text": "A two-point perspective from beside the entrance, looking toward a far corner",
+        "rationale": "The turned view stretches one row of stalls and squeezes the other, which hides the symmetry."
+      },
+      {
+        "id": "c",
+        "text": "An elevation of the end wall, with the organ and the ends of the stalls in detail",
+        "rationale": "It shows the organ accurately but flattens the length of the room and both rows of stalls."
+      },
+      {
+        "id": "d",
+        "text": "An isometric of the chapel from above, with the roof and the two near walls removed",
+        "rationale": "It explains the layout from outside the room. No member will see the chapel this way on entering."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "In a one-point perspective the viewer looks straight at one wall. That wall keeps its true shape, and the lines that run away from the viewer meet at one vanishing point. With the viewpoint on the center line, both sides recede equally, which suits a symmetrical room. An angled two-point view gives one side more weight.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.10"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2312",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The sketch is a one-point perspective of a market hall, drawn from the eye level of an adult standing on the same flat floor. All four figures are meant to be standing adults of about that person's height. Which figure is drawn at the wrong size?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-3-market-view.svg",
+      "alt": "One-point perspective of a long hall with windows in both side walls and a door in the back wall. The floor and wall lines meet at a vanishing point 200 units below the top of the picture. Four people stand on the floor. Figure 1, nearest, at left: feet at 394 units from the top, top of head at 180. Figure 2, at right: feet at 331, top of head at 191. Figure 3, right of center and farther back: feet at 287, top of head at 155. Figure 4, farthest, left of center: feet at 260, top of head at 195.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Figure 1, nearest, at left",
+          "shape": {
+            "x": 148,
+            "y": 396,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "This figure is tall on the page because it is close. Its eyes are near the level of the vanishing point, which is right."
+        },
+        {
+          "id": "2",
+          "label": "Figure 2, at right",
+          "shape": {
+            "x": 513,
+            "y": 334,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The eyes fall at about the level of the vanishing point, so the size fits this distance."
+        },
+        {
+          "id": "3",
+          "label": "Figure 3, right of center",
+          "shape": {
+            "x": 406,
+            "y": 290,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The head rises well above the level of the vanishing point, which falls at the chest. On this floor the person would be a giant."
+        },
+        {
+          "id": "4",
+          "label": "Figure 4, farthest, left of center",
+          "shape": {
+            "x": 280,
+            "y": 263,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "It looks tiny beside the others, but its eyes are at about the level of the vanishing point. It is simply far away."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "The horizon line is at the viewer's eye level, and the vanishing point sits on it. When everyone stands on the same level floor, the eyes of all adults of similar height fall near that line, near or far. Only their feet move up the page with distance. Find the vanishing point first, then check where each head falls. Comparing figures only with each other can mislead.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2313",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is planning a physical model of an old grain store that will become a climbing center. The building is 92 ft long and 58 ft wide, not counting a 14 ft deep porch across one of its short ends. The model will include the porch. Its scale is 1/4 inch = 1 foot. The base must extend 3 inches past the model on every side. How long must the longer side of the base be?",
+    "answer": {
+      "value": 32.5,
+      "unit": "inches",
+      "rounding": "Enter the length in inches to one decimal place.",
+      "tolerance": 0
+    },
+    "explanation": "Add up the real length to be shown, convert it with the scale, and only then add the margin. The margin is a size on the table, so it is not scaled. Checking the base early shows whether the model fits the table and the car, while the scale can still be changed.",
+    "steps": [
+      "Length to show: 92 ft + 14 ft porch = 106 ft",
+      "Length of the model: 106 x 1/4 in = 26.5 in",
+      "Margin at both ends: 3 in + 3 in = 6 in",
+      "Length of the base: 26.5 in + 6 in = 32.5 in"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Models",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2314",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A town band will compare three schematic options for its rehearsal hall in one 90-minute meeting. The designer sets aside 12 minutes to review the goals and 15 minutes at the end for the decision. The rest is split equally among the options. For each option, the discussion lasts half as long as the designer's presentation of it. How many minutes should the designer take to present each option?",
+    "answer": {
+      "value": 14,
+      "unit": "minutes",
+      "rounding": "Enter a whole number of minutes.",
+      "tolerance": 0
+    },
+    "explanation": "Set aside the time for the goals and the decision first, because those parts are easily squeezed out. Then divide what remains equally, so that no option gains from extra time. Each option's share holds both the talk and the discussion, so the talk is two thirds of it.",
+    "steps": [
+      "Time for the options: 90 - 12 - 15 = 63 minutes",
+      "Share for each option: 63 / 3 = 21 minutes",
+      "Presentation + half as much discussion = 1.5 x presentation",
+      "Presentation: 21 / 1.5 = 14 minutes, with 7 minutes of discussion"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Presentation Techniques",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008; archived)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-45"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2315",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer has a scaled floor plan of a carousel pavilion: a round room with curved ticket counters and circular benches. By this afternoon the designer needs a hand-drawn view that shows the heights of the counters and benches, starts from the existing plan without redrawing it, and keeps every circle on the floor a true circle. Which view fits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An isometric with the two floor directions set at equal angles",
+        "rationale": "The floor plan has to be redrawn to these angles, and each circle on it becomes an ellipse."
+      },
+      {
+        "id": "b",
+        "text": "An elevation oblique drawn from the front face of the counters",
+        "rationale": "It keeps the front face true and slants the floor away from it, so the circles are distorted."
+      },
+      {
+        "id": "c",
+        "text": "A plan oblique with vertical lines drawn up from the turned plan",
+        "rationale": "The plan is used as it is, its circles stay true, and heights are added by drawing straight up."
+      },
+      {
+        "id": "d",
+        "text": "A two-point perspective set up from the plan at eye level",
+        "rationale": "It uses the plan to set out the view, but the floor shapes shrink with distance and the circles look like ellipses."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A plan oblique uses the scaled plan as it is, turned to a convenient angle, and raises vertical lines from it. Shapes on the floor keep their true form. In an isometric the floor becomes a slanted shape, so the plan must be redrawn and circles turn into ellipses. Heights are often shortened in an oblique so that things do not look too tall.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Axonometric Drawings; Oblique Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2316",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A rendering of a 7 ft by 9 ft voice-over booth makes it look roomy. The software camera stands outside the booth, with the near wall hidden, and uses a very wide angle. The client says, \"It's bigger than I expected.\" Which new view would give the client the truest sense of the booth's size?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The same camera, with a chair and a microphone added to show scale",
+        "rationale": "The objects help a little, but the image is still distorted by the very wide angle and seen from where no one can stand."
+      },
+      {
+        "id": "b",
+        "text": "A camera at a seated person's eye inside, with a natural angle of view",
+        "rationale": "It shows how close the walls are to someone who is using the booth, from a place where that person can be."
+      },
+      {
+        "id": "c",
+        "text": "The same camera, with the length and width written below the image",
+        "rationale": "The numbers are correct, but the picture beside them still tells the client that the booth is roomy."
+      },
+      {
+        "id": "d",
+        "text": "A camera near the ceiling in one corner, with the angle wide enough for all the walls",
+        "rationale": "No one will see the booth from there, and an angle that wide distorts the room again."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The place of the viewer and the width of the view change how a room looks. The wider the angle, the more the picture is distorted, and a camera behind a hidden wall shows a view that no one will have. Put the viewpoint where a person can really be, use an angle close to normal sight, and say so if a wall has been removed to make an image possible.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "National Register Bulletin 23: How to Improve the Quality of Photographs for National Register Nominations (National Park Service, revised 1998)",
+        "url": "https://www.nps.gov/subjects/nationalregister/upload/NRB23-Complete.pdf",
+        "openedOn": "2026-12-22",
+        "page": "5 and 13"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.10"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2317",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "An owner will turn a 1920s bank hall into a flower market. The owner loves the hall and asks, \"What will actually look different?\" The designer has good photographs of the hall, but no model of it, and the meeting is tomorrow morning. What would BEST answer the question in the time available?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Photographs of flower markets that have opened in other old buildings",
+        "rationale": "They show a mood that the owner may like, but not what will change in this hall."
+      },
+      {
+        "id": "b",
+        "text": "A detailed computer model of the hall, rendered with the new counters",
+        "rationale": "It could answer the question well later on. It cannot be built and rendered by tomorrow morning."
+      },
+      {
+        "id": "c",
+        "text": "A new floor plan, with the added counters and lights marked in red",
+        "rationale": "It lists what is added, but the owner must imagine how the hall will look."
+      },
+      {
+        "id": "d",
+        "text": "Sketches of the new counters drawn over photographs of the hall",
+        "rationale": "The owner sees the same view with and without the design, and the work can be done tonight."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "To show change in an existing room, keep the room recognizable and add only what is new. Sketching on an overlay above a photograph does this quickly, because the photograph already supplies the perspective, the scale and the detail. Beside the untouched photograph, the change is easy to see.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Northern Pass Project, Exhibit 13: Visual Simulations and Methodology Description (US Department of Energy, 2013)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/08/f2/Exhibit%2013%20-%20Visual%20Simulations%20and%20%20Methodology%20Description.pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF pages 2 to 5"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.2.5"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2318",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A cider house wants one large color image of its future tasting hall for a fundraising event. The client has not yet seen any view of the hall. An outside illustrator is ready to start and charges extra for each change made after the coloring begins. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Send the illustrator samples of all the finishes, so that the colors are right the first time",
+        "rationale": "The samples will be needed, but color is not the first question. The client may still reject the viewpoint or the scene."
+      },
+      {
+        "id": "b",
+        "text": "Get the client's agreement to a line sketch of the view before any color is added",
+        "rationale": "The viewpoint and contents are settled while a change costs little, so the coloring is done once."
+      },
+      {
+        "id": "c",
+        "text": "Order colored views from two different angles, and let the client pick the better one",
+        "rationale": "It doubles the most costly part of the work, and the client may want changes to both views."
+      },
+      {
+        "id": "d",
+        "text": "Ask for a quick colored draft, and collect the client's changes when it is finished",
+        "rationale": "Any change to the draft is a change after coloring has begun, which is what costs extra."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Settle the cheap decisions before paying for the costly ones. A line sketch fixes the viewpoint, the furniture and the people in the scene and can be redrawn in minutes. Once the client agrees to it, the time spent on color, light and material goes into an image that will be used.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "Table B4-1 (pages 39 to 40)"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2319",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A coffee roaster plans a ring-shaped bar where three baristas will stand inside and pass drinks to each other and to guests. The team wants to test how far people must reach and turn, and expects to change the shape several times in one day. The empty shop is available. What should the designer set up?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A detailed scale model of the bar, with small figures and equipment",
+        "rationale": "It shows proportion and layout, but no one can reach across it to feel the distance."
+      },
+      {
+        "id": "b",
+        "text": "A finished section of the bar in oak, built by the millwork shop",
+        "rationale": "It is full size, but it is slow and costly to change, and the test does not need real wood."
+      },
+      {
+        "id": "c",
+        "text": "A rough full-size bar made of cardboard and tape on the shop floor",
+        "rationale": "The baristas can use their own bodies to test it, and the shape can be cut and taped again within minutes."
+      },
+      {
+        "id": "d",
+        "text": "A set of rendered views from the place where each barista will stand",
+        "rationale": "The views show what each person sees. They cannot show whether an arm reaches or two people collide."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A mockup is a full-size version of part of a design. Its level of finish should match the test. For reach, clearance and overall size, cardboard is enough, and it can be cut and moved while people try it. A finished mockup makes sense later, when the shape is settled and the look or the construction is in question.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Innovations for VA Facilities, Final Draft (Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-22",
+        "page": "29"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2320",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A river ship operator will fit out 140 identical cabins, one lounge and one reception area. There is money for a single full-size mockup with real finishes, built early enough for its lessons to change the design. The operator's greatest fear is having to correct the same mistake many times. What should be mocked up?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One complete cabin, with its bed, storage, lighting and bathroom door",
+        "rationale": "Each fault found here is corrected once in the design and avoided in all 140 cabins."
+      },
+      {
+        "id": "b",
+        "text": "The reception desk, with the wall, sign and lighting behind it",
+        "rationale": "It shapes the first impression, but there is only one, so any fault would be corrected once."
+      },
+      {
+        "id": "c",
+        "text": "The lounge's custom light fixture, the most costly single item on the ship",
+        "rationale": "Its price makes it worth checking, but a sample or a test in the workshop can do that. It is not repeated."
+      },
+      {
+        "id": "d",
+        "text": "A length of cabin corridor, with three doors, carpet and room numbers",
+        "rationale": "The corridor repeats, but the beds, storage and lighting are inside the cabins, where most repeated faults could occur."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A finished mockup is worth most where a fault would be repeated. One complete cabin lets the operator, crew and test guests find problems with fit, use and construction while only one has been built. Unique areas can be studied with drawings, samples and simpler models, because each would be corrected only once.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Samples and Mockups",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2321",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A couple is choosing finishes for the kitchen, bath, study and bedroom of a farmhouse. The designer showed all the tiles, then all the fabrics, then all the paints. The couple liked each piece but said, \"We can't tell what any room will be like.\" How should the designer arrange the samples for the next meeting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By material again, with a larger sample of each tile, fabric and paint",
+        "rationale": "Larger samples show color and texture better, but the pieces of one room are still apart."
+      },
+      {
+        "id": "b",
+        "text": "By supplier, with the product name, price and delivery time on each",
+        "rationale": "This helps with ordering. It does not show how the finishes in a room work together."
+      },
+      {
+        "id": "c",
+        "text": "By the couple's preference, with their favorite pieces placed at the top",
+        "rationale": "It records what they like one by one, which is what they have already done."
+      },
+      {
+        "id": "d",
+        "text": "By room, with one board for each and the samples keyed to a small plan",
+        "rationale": "Each board puts one room's tile, fabric and paint side by side, and the plan shows where they go."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "People judge a finish by what is next to it. A separate board for each room shows its materials together, as they will be seen, and lets the clients judge the room as a whole. Keying the samples to a small plan shows where each one goes.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Communicating Recommendations for Materials and Furnishings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2322",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Five ferry terminal managers work rotating shifts in four time zones and have no free hour in common this week. Each must review the same three schematic options within the week, and all of them need to read and answer each other's comments before a decision. How should the designer present the options?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A live video meeting, held at the hour that suits the most managers",
+        "rationale": "A video meeting solves the distance but not the clash of shifts. Some managers would miss it."
+      },
+      {
+        "id": "b",
+        "text": "Five separate video calls, with notes sent to everyone at the end",
+        "rationale": "Each manager would see the options, but the talk could differ from call to call, and no one could answer the others."
+      },
+      {
+        "id": "c",
+        "text": "A web page with the options, a recorded talk and a shared comment area",
+        "rationale": "Each manager can view the same material at any hour and reply to what the others have written."
+      },
+      {
+        "id": "d",
+        "text": "A printed booklet of the options, sent to each terminal with a reply form",
+        "rationale": "The forms go back to the designer one by one, so the managers do not see or answer each other's comments."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When an audience cannot be together in place or time, use a presentation that people can open when it suits them. A web page keeps the material the same for everyone and gathers the comments in one place. A live call removes distance but still needs a shared hour.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Presentation Techniques",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2323",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A restaurant's private dining room will have clay plaster on the walls (610 sq ft), cork on the floor (340 sq ft), wool fabric on the bench (85 sq ft) and brass trim (6 sq ft). The client loves the fabric, and the brass costs the most per square foot. The designer wants the sample board to show the balance of materials that people will see in the room. Place each sample on the board.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-3-sample-board.svg",
+      "alt": "An empty sample board with four outlined spaces of different sizes and a title strip. Space A, upper left, is the largest at 340 by 270 units. Space B, upper right, is 245 by 210 units. Space C, lower right, is 150 by 80 units. Space D, lower left, is the smallest at 130 by 40 units.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Space A, upper left, largest",
+          "shape": {
+            "x": 45,
+            "y": 45,
+            "w": 340,
+            "h": 270
+          },
+          "rationale": "Clay plaster. The walls have the largest area, so this finish will dominate what people see."
+        },
+        {
+          "id": "B",
+          "label": "Space B, upper right, second largest",
+          "shape": {
+            "x": 410,
+            "y": 45,
+            "w": 245,
+            "h": 210
+          },
+          "rationale": "Cork. The floor is the second largest surface in the room."
+        },
+        {
+          "id": "C",
+          "label": "Space C, lower right, third largest",
+          "shape": {
+            "x": 410,
+            "y": 280,
+            "w": 150,
+            "h": 80
+          },
+          "rationale": "Bench fabric. The client loves it, but it covers a small part of the room."
+        },
+        {
+          "id": "D",
+          "label": "Space D, lower left, smallest",
+          "shape": {
+            "x": 45,
+            "y": 340,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "Brass trim. It is a thin accent. Its price does not make it more visible."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "fabric",
+          "label": "Wool fabric"
+        },
+        {
+          "id": "plaster",
+          "label": "Clay plaster"
+        },
+        {
+          "id": "brass",
+          "label": "Brass trim"
+        },
+        {
+          "id": "cork",
+          "label": "Cork"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "plaster": "A",
+        "cork": "B",
+        "fabric": "C",
+        "brass": "D"
+      }
+    },
+    "explanation": "Samples sized in proportion to the area of each material give a fair preview of the room. An accent shown as large as a wall finish makes the scheme look stronger than it will be. Cost and personal favorites matter in the discussion, but they do not change how much of a material people will see.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Communicating Recommendations for Materials and Furnishings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  }
+]
