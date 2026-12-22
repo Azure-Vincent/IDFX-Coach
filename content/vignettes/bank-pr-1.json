@@ -1,0 +1,18 @@
+[
+  {
+    "id": "VG-231",
+    "title": "Rowing club in a former warehouse",
+    "scenario": [
+      "A rowing club with 240 members is losing its old boathouse. The city has offered it a suite on the ground floor of a riverside warehouse. The suite measures 9,600 sq ft inside its own walls. All the club's rooms, the aisles between them and the interior partitions must fit in that area. Stairs and mechanical rooms are elsewhere in the building.",
+      "A volunteer wrote the draft program shown in the exhibit. In this project, net area means the floor inside a listed room. The planner will reserve 25 percent of the suite area for aisles and interior partitions.",
+      "Sign-in records for the past year show that no more than 22 members were ever changing at the same time in either locker room. Crews arrive and leave in waves. Most members come once or twice a week, and many change at home.",
+      "The boats are up to 34 ft long. Two people carry each one by hand, so it cannot go around a tight corner. About three boats a week go from their racks to the repair workshop and back. The office staff answer phones and email. Members visit the office about once a year to renew. The club room will also be rented to outside groups, but the draft says nothing about those events."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-pr-1-rowing-program.svg",
+      "alt": "Draft program table with three columns: space, net square feet, and how the draft sized it. Boat bay, 3,600, rack drawings for 12 boats. Machine room, not set, 60 square feet per rowing machine. Two locker rooms, 420 each, 3.5 square feet for each of 240 members. Club room, 840, with \"Club room\" as the only note. Office, 300, three staff at 100 square feet each. Repair workshop, 480, one boat on stands with room to work.",
+      "width": 700,
+      "height": 400
+    }
+  }
+]

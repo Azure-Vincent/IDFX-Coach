@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="430" fill="#ffffff"/>
+<g fill="#f3f5f4" stroke="#7b8984" stroke-width="1.500">
+<rect x="30" y="25" width="640" height="86"/><rect x="30" y="123" width="640" height="86"/><rect x="30" y="221" width="640" height="86"/><rect x="30" y="319" width="640" height="86"/>
+</g>
+<g font-size="17" font-weight="600" fill="#1d2624">
+<text x="50" y="62">Net area</text><text x="50" y="160">Added to reach usable area</text><text x="50" y="258">Added to reach rentable area</text><text x="50" y="356">Added to reach gross area</text>
+</g>
+<g font-size="15" fill="#1d2624">
+<text x="50" y="87">Inside the rooms on the program list</text><text x="50" y="185">The rest of the tenant's own suite</text><text x="50" y="283">Floor space all tenants use in common</text><text x="50" y="381">All else, to the outer face of exterior walls</text>
+</g>
+<g fill="#ffffff" stroke="#1d2624" stroke-width="1.500" stroke-dasharray="6 4"><rect x="440" y="44" width="210" height="48"/><rect x="440" y="142" width="210" height="48"/><rect x="440" y="240" width="210" height="48"/><rect x="440" y="338" width="210" height="48"/></g>
+</svg>

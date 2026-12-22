@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="460" fill="#ffffff"/>
+<rect x="60" y="40" width="580" height="370" fill="#ffffff" stroke="#1d2624" stroke-width="8"/>
+<rect x="64" y="200" width="346" height="50" fill="#eef1f0"/>
+<g stroke="#1d2624" stroke-width="5">
+<line x1="60" y1="200" x2="410" y2="200"/><line x1="60" y1="250" x2="410" y2="250"/>
+<line x1="230" y1="40" x2="230" y2="200"/><line x1="410" y1="40" x2="410" y2="410"/><line x1="535" y1="40" x2="535" y2="410"/>
+<line x1="535" y1="225" x2="640" y2="225"/><line x1="350" y1="40" x2="350" y2="95"/><line x1="350" y1="95" x2="410" y2="95"/>
+</g>
+<g fill="#ffffff">
+<rect x="55" y="206" width="10" height="38"/>
+<rect x="75" y="196" width="32" height="8"/><rect x="180" y="196" width="32" height="8"/><rect x="250" y="196" width="32" height="8"/>
+<rect x="75" y="246" width="32" height="8"/><rect x="340" y="246" width="32" height="8"/>
+<rect x="406" y="209" width="8" height="32"/><rect x="531" y="150" width="8" height="32"/><rect x="531" y="270" width="8" height="32"/>
+<rect x="346" y="58" width="8" height="28"/><rect x="200" y="405" width="36" height="10"/>
+</g>
+<g stroke="#1d2624" stroke-width="2.200">
+<line x1="60" y1="206" x2="98" y2="206"/><line x1="75" y1="200" x2="75" y2="168"/><line x1="212" y1="200" x2="212" y2="168"/><line x1="250" y1="200" x2="250" y2="168"/>
+<line x1="75" y1="250" x2="75" y2="282"/><line x1="372" y1="250" x2="372" y2="282"/>
+<line x1="410" y1="209" x2="442" y2="209"/><line x1="535" y1="182" x2="567" y2="182"/><line x1="535" y1="270" x2="567" y2="270"/>
+<line x1="350" y1="86" x2="322" y2="86"/><line x1="200" y1="410" x2="200" y2="446"/>
+</g>
+<g stroke="#7b8984" stroke-width="1.200" fill="none">
+<path d="M98 206 A38 38 0 0 1 60 244"/><path d="M107 200 A32 32 0 0 0 75 168"/><path d="M180 200 A32 32 0 0 1 212 168"/><path d="M282 200 A32 32 0 0 0 250 168"/>
+<path d="M107 250 A32 32 0 0 1 75 282"/><path d="M340 250 A32 32 0 0 0 372 282"/>
+<path d="M442 209 A32 32 0 0 1 410 241"/><path d="M567 182 A32 32 0 0 0 535 150"/><path d="M567 270 A32 32 0 0 1 535 302"/>
+<path d="M322 86 A28 28 0 0 1 350 58"/><path d="M200 446 A36 36 0 0 0 236 410"/>
+</g>
+<g font-size="14" fill="#1d2624" text-anchor="middle">
+<text x="145" y="72">Pottery</text><text x="290" y="72">Painting</text><text x="380" y="72">Closet</text><text x="473" y="72">Dance</text><text x="588" y="72">Music</text><text x="588" y="390">Costumes</text><text x="200" y="312">Drama</text>
+<text x="230" y="230">Corridor</text>
+</g>
+<text x="8" y="230" font-size="14" fill="#1d2624">Entry</text>
+<text x="246" y="440" font-size="14" fill="#1d2624">Emergency exit only</text>
+</svg>

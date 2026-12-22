@@ -1,0 +1,1530 @@
+[
+  {
+    "id": "PR-2101",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A radio station's draft program says the news desk must be next to the recordings archive. The rule dates from when reporters carried tapes to and from the shelves all day. Every recording is now digital and opened from the reporters' computers. Someone enters the archive about once a month. How should the designer treat this adjacency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the rating, because the staff listed it as a firm requirement",
+        "rationale": "The requirement describes a way of working that has ended. Keeping it would use up a valuable position for no benefit."
+      },
+      {
+        "id": "b",
+        "text": "Move the archive into the news desk area so that the trip is even shorter",
+        "rationale": "This gives prime floor area to shelves that are visited once a month."
+      },
+      {
+        "id": "c",
+        "text": "Lower the rating and ask the station manager to confirm the change",
+        "rationale": "The need for closeness has gone. The manager's agreement makes the revised rating part of the program."
+      },
+      {
+        "id": "d",
+        "text": "Remove the archive from the program, since the recordings are digital",
+        "rationale": "The room is still visited, and nobody has said the originals can be discarded. Only its position is in question."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An adjacency should reflect how work happens now. Constant trips with tapes once justified the shared wall. With files opened on screen and one visit a month, the link no longer needs any physical closeness, so the space beside the news desk can go to something that does.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Task and Activity Analysis",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2102",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A school district is testing whether its program for a central kitchen fits an existing wing. Openings are fixed, and food must move one way only: checked in, stored, prepared, then served. Diners collect food as they enter and drop off dirty trays as they leave. Dirty trays must not pass through any room where food is stored, prepared or served. Place each room.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-1-kitchen-blocks.svg",
+      "alt": "Block plan of a kitchen wing with a dining hall to its right. The kitchen has a top row of three rooms and a bottom row of two rooms with a trash corridor between them. Zone D is top left, Zone A top middle and Zone C top right. Zone B is bottom left and Zone E bottom right. The loading dock opens into Zone B. Zone B has openings to Zone D above it and to the trash corridor. Zone D opens to Zone A, and Zone A opens to Zone C. Zone C has an opening to the dining hall near the door where diners enter. Zone E has an opening to the dining hall near the door where diners leave, and another to the trash corridor.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, top middle room",
+          "shape": {
+            "x": 221,
+            "y": 90,
+            "w": 113,
+            "h": 44
+          },
+          "rationale": "Food preparation. It takes goods from storage on one side and passes finished food to serving on the other."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, bottom left room",
+          "shape": {
+            "x": 96,
+            "y": 375,
+            "w": 113,
+            "h": 40
+          },
+          "rationale": "Receiving. This is the only room that opens to the loading dock, so deliveries are checked in here."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, top right room",
+          "shape": {
+            "x": 345,
+            "y": 195,
+            "w": 110,
+            "h": 36
+          },
+          "rationale": "Serving. It takes food from preparation and opens to the dining hall where diners come in."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, top left room",
+          "shape": {
+            "x": 96,
+            "y": 90,
+            "w": 113,
+            "h": 44
+          },
+          "rationale": "Food storage. Goods come straight from receiving, and the next room on the route is preparation."
+        },
+        {
+          "id": "E",
+          "label": "Zone E, bottom right room",
+          "shape": {
+            "x": 345,
+            "y": 245,
+            "w": 110,
+            "h": 38
+          },
+          "rationale": "Tray washing. Diners pass this opening as they leave, and the room has no link to the food route."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "prep",
+          "label": "Food preparation"
+        },
+        {
+          "id": "wash",
+          "label": "Tray washing"
+        },
+        {
+          "id": "rec",
+          "label": "Receiving"
+        },
+        {
+          "id": "serve",
+          "label": "Serving"
+        },
+        {
+          "id": "sto",
+          "label": "Food storage"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rec": "B",
+        "sto": "D",
+        "prep": "A",
+        "serve": "C",
+        "wash": "E"
+      }
+    },
+    "explanation": "Start with the fixed points. Deliveries come through the dock, so the receiving room is beside it. Only one room opens from receiving on the food route, and that is storage. Preparation follows, then the serving room near the diners' entrance. Trays return near the exit, where washing can send waste down the trash corridor without crossing the food route.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 510: Food Service (2017; section 5.2, p. 20)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/spaceplanning_healthfac_510_2017.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2103",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A rehearsal building needs a drum room, a voice recording room and one shared instrument store. Musicians carry instruments from the store to both rooms many times a day. The recording room must be kept away from the drum noise. All three rooms are the same depth and open to one corridor. Which order along the corridor BEST meets the program?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drum room, recording room, store",
+        "rationale": "The recording room shares a wall with the drums, and drum players must pass it to reach the store."
+      },
+      {
+        "id": "b",
+        "text": "Drum room, store, recording room",
+        "rationale": "The store touches both rooms and separates the loud one from the quiet one."
+      },
+      {
+        "id": "c",
+        "text": "Store, drum room, recording room",
+        "rationale": "The drums and the recording room share a wall, which is the conflict the program warns about."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The store needs to be close to both rooms, and the two rooms need to be apart. Putting the store in the middle does both at once, because a room full of stored goods separates the noise from the microphones.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 14, Room Geometry and Planning Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2104",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A youth arts center gave each room in its program only the floor area its own activity needs. The designer is checking that program against the existing plan. Judging by the doors drawn, which activity will lose working floor area because people must walk through its room to reach other rooms? Select the room's number.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-1-arts-plan.svg",
+      "alt": "Plan of a youth arts center. The entry is in the left wall and leads into a corridor that runs to the right. Room 1, pottery, and room 2, painting, are above the corridor. Pottery has two doors to the corridor. Painting has one door to the corridor and one to its own closet. Room 6, drama, is below the corridor, with two doors to the corridor and an outside door marked emergency exit only. The corridor ends at a door into room 3, dance, which is as tall as the whole plan. In the right wall of the dance room, one door leads to room 4, music, and another to room 5, costumes. Rooms 4 and 5 have no other doors.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Room 1, pottery",
+          "shape": {
+            "x": 127,
+            "y": 105,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "Pottery has two doors, but both open to the corridor. Nobody needs to cross it to get anywhere else."
+        },
+        {
+          "id": "2",
+          "label": "Room 2, painting",
+          "shape": {
+            "x": 272,
+            "y": 115,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "Its second door leads only to its own closet, so the people who cross the room are the ones using it."
+        },
+        {
+          "id": "3",
+          "label": "Room 3, dance",
+          "shape": {
+            "x": 455,
+            "y": 295,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "The corridor stops at this room. Everyone going to music or costumes must cross the dance floor."
+        },
+        {
+          "id": "4",
+          "label": "Room 4, music",
+          "shape": {
+            "x": 580,
+            "y": 100,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "Music is at the end of a route. It has one door, and nobody passes through it."
+        },
+        {
+          "id": "5",
+          "label": "Room 5, costumes",
+          "shape": {
+            "x": 580,
+            "y": 325,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "Costumes is also at the end of a route, with one door and no through traffic."
+        },
+        {
+          "id": "6",
+          "label": "Room 6, drama",
+          "shape": {
+            "x": 182,
+            "y": 335,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "The outside door is for emergencies only, and both other doors open to the corridor, so there is no daily route across the room."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Trace the route from the entry to every room. The corridor ends at the dance room, and the music and costume rooms open only from there. A walking route across the dance floor must stay clear, so that part of the floor is no longer available for dancing. The program needs extra area in that room, or the plan needs another route.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA Child Care Center Design Guide, PBS-140 (2003; section 5.10.2, p. 5-4)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2105",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A designer's last project was an indoor sports hall, where circulation came to 12 percent of the net area, meaning the floor inside the listed rooms. The next project, a counseling center, has about the same net area but is made up of 26 small private rooms and several waiting areas. What circulation allowance should the first draft of the program use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A larger percentage than the hall needed, checked with a rough layout",
+        "rationale": "Every small room needs its own access, so corridors take a larger share. The rough layout tests the estimate."
+      },
+      {
+        "id": "b",
+        "text": "The same 12 percent, because the two projects have about the same net area",
+        "rationale": "Circulation depends on how the area is divided up, and here it is divided into many small rooms."
+      },
+      {
+        "id": "c",
+        "text": "The same 12 percent, with each counseling room made slightly smaller",
+        "rationale": "Shrinking the rooms hides the shortage. It does not provide the corridors that reach them."
+      },
+      {
+        "id": "d",
+        "text": "No allowance yet, because corridor area is known only after the plan is drawn",
+        "rationale": "The exact figure does come later, but a program without an allowance will understate the space the client must find."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Net area alone does not predict circulation. One large hall needs few aisles, while 26 separate rooms each need a door on a corridor. A larger starting allowance suits the new project, and a rough layout then shows whether it is realistic.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2106",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A textile wholesaler wants to rent part of an old mill floor. The listed rooms total 6,400 net square feet, meaning floor inside the rooms only. The planner adds 25 percent of net area for the small aisles between rooms and displays. That percentage does not cover the mill's existing main corridor, 180 feet long and 6 feet wide, which lies inside the rented area. How much floor area should the program show in total?",
+    "answer": {
+      "value": 9080,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "A circulation percentage covers only what its author says it covers. Here it allows for the small aisles, so the main corridor must be measured and added as its own item. Leaving it out would make the program 1,080 square feet too small.",
+    "steps": [
+      "Small aisles: 6,400 x 0.25 = 1,600 square feet",
+      "Rooms and small aisles: 6,400 + 1,600 = 8,000 square feet",
+      "Main corridor: 180 x 6 = 1,080 square feet",
+      "Total: 8,000 + 1,080 = 9,080 square feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; sections 5.5 and 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2107",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "An animal shelter's program has two routes from the building's doors to the animal rooms: one for families who come to adopt, and one for newly arrived animals that may be infectious. New animals arrive without warning at all hours. The shelter's veterinarian requires the two groups to stay apart. The program is over its area limit, and a board member calls the second route wasted space. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Combine the routes and schedule adoption visits for quieter hours",
+        "rationale": "New animals arrive without warning, so no hour can be kept free of them."
+      },
+      {
+        "id": "b",
+        "text": "Combine the routes and use an easily cleaned floor along the shared part",
+        "rationale": "Cleaning helps, but families and new animals would still meet in the corridor."
+      },
+      {
+        "id": "c",
+        "text": "Keep both routes but list only one of them in the program's area total",
+        "rationale": "The second route would still take up floor area. Leaving it out only hides the shortage until the layout is drawn."
+      },
+      {
+        "id": "d",
+        "text": "Keep both routes and ask the board which other space can be reduced",
+        "rationale": "The separation is a real requirement. The board can decide which lower-priority area to give up."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Circulation is part of what the program must do. Here the separate route controls infection, and arrivals cannot be predicted, so neither a timetable nor a shared corridor meets the veterinarian's requirement. The area has to come from something the shelter can do without.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CDC Guidelines for Environmental Infection Control in Health-Care Facilities (2003, updated July 2019; Research Animals in Health-Care Facilities, pp. 126-127)",
+        "url": "https://www.cdc.gov/infection-control/media/pdfs/guideline-environmental-h.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.9)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2108",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A day spa will rent a suite on one floor of a tall building. The designer is explaining to the owner how a floor area grows from net to gross, using the definitions in the chart. Each row lists only what is added at that step. Place each part of the building in the row where it is FIRST counted.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-1-area-steps.svg",
+      "alt": "Chart with four rows, each with an empty zone at the right. Row 1, Zone A: net area, inside the rooms on the program list. Row 2, Zone B: added to reach usable area, the rest of the tenant's own suite. Row 3, Zone C: added to reach rentable area, floor space all tenants use in common. Row 4, Zone D: added to reach gross area, all else, to the outer face of the exterior walls.",
+      "width": 700,
+      "height": 430,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, net area row",
+          "shape": {
+            "x": 440,
+            "y": 44,
+            "w": 210,
+            "h": 48
+          },
+          "rationale": "Massage rooms. They are rooms on the spa's own program list."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, row added to reach usable area",
+          "shape": {
+            "x": 440,
+            "y": 142,
+            "w": 210,
+            "h": 48
+          },
+          "rationale": "Spa aisles. They are inside the suite but are not a listed room."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, row added to reach rentable area",
+          "shape": {
+            "x": 440,
+            "y": 240,
+            "w": 210,
+            "h": 48
+          },
+          "rationale": "Shared toilets. They are outside the suite, and tenants use them in common."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, row added to reach gross area",
+          "shape": {
+            "x": 440,
+            "y": 338,
+            "w": 210,
+            "h": 48
+          },
+          "rationale": "Elevator shaft. It is part of the building, but nobody can occupy its floor area."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "ele",
+          "label": "Elevator shaft"
+        },
+        {
+          "id": "ais",
+          "label": "Spa aisles"
+        },
+        {
+          "id": "toi",
+          "label": "Shared toilets"
+        },
+        {
+          "id": "mas",
+          "label": "Massage rooms"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "mas": "A",
+        "ais": "B",
+        "toi": "C",
+        "ele": "D"
+      }
+    },
+    "explanation": "Work outward from the room list. Massage rooms are listed rooms. The aisles between them are not on the list, but they are inside the spa's own suite. Toilets shared by the tenants belong to nobody's suite, though everyone uses them. The elevator shaft is not floor space that a tenant can use, so it appears only in the gross area. Definitions vary between sources, so a program should state its own.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Gross Area, pp. 16-19; Rentable Area, p. 20)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area; Determining the Rentable Area",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2109",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "An artists' cooperative is checking a building of 24,000 gross square feet, measured to the outside of the exterior walls. It defines efficiency as usable area divided by gross area, and usable area as everything inside the studio suites. The survey lists stairs and shafts, 1,700; mechanical rooms, 1,300; shared corridors and toilets, 2,400; exterior walls, 600; aisles inside the suites, 3,100; and closets inside the suites, 900. What is the building's efficiency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "58 percent",
+        "rationale": "This also subtracts the aisles and closets, but the cooperative's definition counts everything inside the suites as usable."
+      },
+      {
+        "id": "b",
+        "text": "75 percent",
+        "rationale": "Only the 6,000 square feet outside the suites is subtracted, which leaves 18,000 of 24,000."
+      },
+      {
+        "id": "c",
+        "text": "78 percent",
+        "rationale": "This leaves out the 600 square feet of exterior walls, although the gross area includes them."
+      },
+      {
+        "id": "d",
+        "text": "88 percent",
+        "rationale": "This subtracts only the stairs, shafts and mechanical rooms. Shared corridors and toilets are outside the suites too."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The definition decides what to subtract. Stairs, shafts, mechanical rooms, shared corridors, shared toilets and exterior walls lie outside the suites: 1,700 + 1,300 + 2,400 + 600 = 6,000. That leaves 18,000 usable square feet, and 18,000 / 24,000 = 75 percent. Aisles and closets inside the suites are already part of the usable area.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "2024 P100, Facilities Standards for the Public Buildings Service (section 1.8.2, p. 25)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Gross Area, pp. 16-19)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2110",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A draft program for a new community sports building starts with department areas that total 20,000 square feet. A note says these already include the aisles and walls inside each department. The draft multiplies the total by 1.30 \"for circulation inside departments,\" then divides by 0.80, the planned ratio of department area to gross area. Gross area is the whole building, exterior walls included. The result is 32,500 gross square feet. What should the designer correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Take out the 1.30 step and keep the 0.80 step",
+        "rationale": "The note shows that aisles and walls inside departments are already counted. The shared building parts are not."
+      },
+      {
+        "id": "b",
+        "text": "Take out the 0.80 step and keep the 1.30 step",
+        "rationale": "This keeps the step that counts aisles twice and drops the only one that adds stairs, shafts and shared corridors."
+      },
+      {
+        "id": "c",
+        "text": "Take out both steps, because 20,000 is the gross area",
+        "rationale": "Department areas leave out the parts of the building that no department owns, so the total is not yet gross."
+      },
+      {
+        "id": "d",
+        "text": "Keep both steps, because they cover different parts",
+        "rationale": "The two steps do cover different parts, but the part covered by the 1.30 step is already in the 20,000."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Each factor should be used once, on the area it was meant for. The department areas already contain their own aisles and walls, so multiplying by 1.30 counts those twice. The 0.80 ratio is still needed, because it brings in shared corridors, stairs, shafts, equipment rooms and exterior walls. The corrected gross area is 20,000 / 0.80 = 25,000 square feet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA PG-18-9 Space Planning Criteria, Chapter 256 (2022; Building Gross and Department Net to Gross factors, p. 4; section 3.F, p. 8)",
+        "url": "https://www.wbdg.org/FFC/VA/VASPACE/spChapter256.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 510: Food Service (2017; section 5.1, p. 20)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/spaceplanning_healthfac_510_2017.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2111",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A stained-glass business has two spaces. For this exercise, use these made-up occupant load factors: 25 net square feet per person for the studio and 45 gross square feet per person for the shop. Net leaves out closets and other unoccupied support areas. Gross leaves out nothing within the space. The studio measures 1,180 square feet, including 180 of supply closets. The shop measures 900 square feet, including a 90 square foot closet. What is the total occupant load?",
+    "answer": {
+      "value": 60,
+      "unit": "people",
+      "rounding": "Enter a whole number of people.",
+      "tolerance": 0
+    },
+    "explanation": "The word after each factor tells you which area to divide. The studio's factor is net, so its closets come out first. The shop's factor is gross, so its closet stays in. Each space is then worked out with its own factor, and the results are added.",
+    "steps": [
+      "Studio net area: 1,180 - 180 = 1,000 square feet",
+      "Studio: 1,000 / 25 = 40 people",
+      "Shop: 900 / 45 = 20 people, with the closet left in",
+      "Total: 40 + 20 = 60 people"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103-104",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-2112",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A distillery's main tasting room has a calculated occupant load of 48. Two private tasting rooms, with loads of 14 and 10, have only one way out, through the main room. A packing room with a load of 6 opens to its own exit and does not lead through the main room. What occupant load should be used to plan the exits from the main tasting room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "48",
+        "rationale": "This counts only people who start in the main room and ignores the 24 who must cross it to get out."
+      },
+      {
+        "id": "b",
+        "text": "62",
+        "rationale": "This adds only the larger private room. Both private rooms empty through the main room, possibly at the same moment."
+      },
+      {
+        "id": "c",
+        "text": "72",
+        "rationale": "This counts everyone who leaves by way of the main room and nobody who leaves another way."
+      },
+      {
+        "id": "d",
+        "text": "78",
+        "rationale": "This adds the packing room, whose six people have their own exit."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "People leaving an inner room add to the number leaving the room they pass through. The main room must handle its own 48 people plus the 14 and 10 from the private rooms: 48 + 14 + 10 = 72. The packing staff leave another way, so they do not add to this room.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "107",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cumulative load rule also confirmed in the user's 2021 IBC."
+    }
+  },
+  {
+    "id": "PR-2113",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A magician is turning a shop into a small dinner theater with loose tables and chairs. Using the code's load factor, the designer finds an occupant load of 90 for the dining area. The magician's income depends on seating 115. A layout for 115 fits, and that number is still within the code's limit on crowding. The room cannot be enlarged. How should the program deal with the number of people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plan for 90, and let the magician add chairs once the theater has opened",
+        "rationale": "The exits would be planned for fewer people than the client already intends to admit."
+      },
+      {
+        "id": "b",
+        "text": "Plan the exits for 115, but the toilets for 90, the number from the floor area",
+        "rationale": "Exits and toilet fixtures both follow the occupant load, so one number must serve for both."
+      },
+      {
+        "id": "c",
+        "text": "Use 115 for the seating layout only, because the tables and aisles fit",
+        "rationale": "A layout that fits is useful evidence, but the exits and toilets must also suit the number of people the room will hold."
+      },
+      {
+        "id": "d",
+        "text": "Use 115 for exits, aisles and toilets, and keep the layout ready for review",
+        "rationale": "The higher number is allowed only if everything that depends on it is planned for it. The code official may ask to see the layout that supports it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A load factor gives the number the space must at least be designed for. A client may plan for more people, up to the limit the code sets, but the higher number then replaces the calculated one everywhere. Exits, aisles and toilet fixtures all depend on it. The code official may want a seating plan that supports the increase, so raise it early.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100, 106",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-2114",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A sign-painting school is updating its program before it moves. The number of students and the classes taught will stay the same. Which change gives the designer the strongest reason to look again at the occupancy classification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Classes will start two hours earlier, so the building will open before sunrise",
+        "rationale": "Earlier hours do not change the activity, the number of people or the hazards."
+      },
+      {
+        "id": "b",
+        "text": "It will store flammable solvent in bulk for three other schools",
+        "rationale": "Bulk flammable storage is an unusual hazard and can affect how the space is classified."
+      },
+      {
+        "id": "c",
+        "text": "Tools now kept in wall cabinets will move to one central tool room",
+        "rationale": "Moving the same tools to another room changes the layout, not the risk to the people inside."
+      },
+      {
+        "id": "d",
+        "text": "The worn vinyl floor will be replaced with sealed concrete throughout",
+        "rationale": "The new floor must suit its use, but a floor finish does not change what the building is used for."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Three facts drive the classification: what people do, how many there are, and any unusual hazards. Keeping a large stock of flammable liquid adds a hazard that ordinary classroom use does not have, so the classification and the limits on that storage should be checked before the plan goes further.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "63-64",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2115",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A shop owner is programming a building that is half cheese shop and half restaurant. The two uses fall in different occupancy classifications, and neither is small enough to count as a minor part of the other. The owner wants one wide opening between them, with no doors. What should the designer do before fixing the areas in the program?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare a fire-rated separation with an open plan under stricter limits",
+        "rationale": "Both routes may be possible, and each affects cost, area and the wide opening the owner wants."
+      },
+      {
+        "id": "b",
+        "text": "Treat the restaurant as part of the shop, since one owner runs both",
+        "rationale": "Classification depends on use, people and risk. Who owns the business makes no difference."
+      },
+      {
+        "id": "c",
+        "text": "Treat a change of flooring at the opening as the line between the two uses",
+        "rationale": "A change of flooring marks a boundary for customers, but it does not separate the uses for fire safety."
+      },
+      {
+        "id": "d",
+        "text": "Classify the whole building by the use that brings in the most income",
+        "rationale": "Income has nothing to do with risk, and it would leave one of the two uses out of the code review."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "When two sizable uses share a building, the program has to choose how the code will treat them. Fire-rated separation costs money and limits openings. Leaving the uses open to each other can bring stricter limits to more of the building. Either choice can change the size, cost and openness of the space, so it belongs in the program stage.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "92-94",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; separated and nonseparated routes also confirmed in the user's 2021 IBC."
+    }
+  },
+  {
+    "id": "PR-2116",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A grief support group needs a room where everyone sits in one circle and can see everyone else. With its chairs and the space behind them, the circle needs a clear, round floor space 18 feet across. The program asks only for \"about 440 square feet,\" and all four of these rooms have that area. Which room will work? Select its letter.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-1-four-rooms.svg",
+      "alt": "Outlines of four rooms drawn to the same scale. Room A is a rectangle 36 feet 6 inches long and 12 feet wide. Room B is a square, 21 feet on each side, with a column in the center. Room C is L-shaped, 25 feet by 25 feet overall. Its upper arm is 8 feet deep and its right arm is 14 feet wide. Room D is a rectangle 23 feet long and 19 feet wide with nothing inside it.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Room A",
+          "shape": {
+            "x": 30,
+            "y": 80,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The room is only 12 feet wide, so the chairs would form a long, flattened ring, not an 18-foot circle."
+        },
+        {
+          "id": "B",
+          "label": "Room B",
+          "shape": {
+            "x": 390,
+            "y": 72,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The square is wide enough, but the column stands in the center, inside the circle and in people's line of sight."
+        },
+        {
+          "id": "C",
+          "label": "Room C",
+          "shape": {
+            "x": 30,
+            "y": 340,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The arms are 8 and 14 feet across, and even the corner where they meet is too small for an 18-foot circle."
+        },
+        {
+          "id": "D",
+          "label": "Room D",
+          "shape": {
+            "x": 390,
+            "y": 302,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "At 19 by 23 feet with no obstruction, an 18-foot circle fits."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "All four rooms pass the area test, so shape decides. An 18-foot circle needs at least 18 clear feet in both directions with nothing in the middle. Only the 19 by 23 foot room offers that. The program should record the shape and clear size as well as the area.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 6, C.3, p. 20)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2117",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A circus school plans to move into the ground floor of an old printing plant. The program lists the floor area of each room, and the total fits. The ceiling beams are 11 feet above the floor. Among the rooms is a hall where students learn to climb and swing from fabric hung overhead. What should be added to the program FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The wall and floor colors that would make the hall look taller",
+        "rationale": "Color can change how tall a room feels, but it gives a climber no more height."
+      },
+      {
+        "id": "b",
+        "text": "The clear height needed above the floor for the aerial hall",
+        "rationale": "This tells the team whether the activity can happen in this building at all."
+      },
+      {
+        "id": "c",
+        "text": "A larger floor area for the hall, to make up for the low beams",
+        "rationale": "Extra floor area cannot replace height for people who work above the floor."
+      },
+      {
+        "id": "d",
+        "text": "The number of chairs the hall will hold on performance nights",
+        "rationale": "Seating matters later. It is not worth settling if the main activity cannot fit."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Floor area describes only two dimensions. Aerial work needs height, and if the beams are too low, the hall cannot work here whatever its area. A required clear height, along with the support for the rigging, should be known before more time is spent on this building.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2118",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A passport office asks for a larger waiting room. It has ten benches, each for three people. At the busiest time 27 people wait, yet eight to ten of them stand while places on the benches stay empty. Observers note that strangers sit at the two ends and leave the middle free. The floor can hold 30 seats of any kind. What should the designer recommend FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add five benches in a larger room, so that there is a seat for everyone",
+        "rationale": "More benches would leave more empty middles, and the client would pay for area that goes unused."
+      },
+      {
+        "id": "b",
+        "text": "Replace the benches with longer ones that leave more room at each end",
+        "rationale": "Longer benches still have ends and a middle, so strangers would go on spreading out."
+      },
+      {
+        "id": "c",
+        "text": "Replace the benches with 30 single seats, then count again at busy times",
+        "rationale": "Separate seats remove the unwanted middle place, and the count tests the result before any area is added."
+      },
+      {
+        "id": "d",
+        "text": "Keep the benches, because they already have more places than people waiting",
+        "rationale": "The places exist on paper, but eight to ten people still stand because they will not take the middle ones."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The shortage is in seats people are willing to use, not in seats provided. Strangers avoid the middle of a bench because it puts them too close to others. Single seats give each person a place of their own, so the same room may serve the crowd. A new count will show whether more area is still needed.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Proxemics",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-2119",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A violin repair shop has two rows of workbenches with a 4-foot aisle between them that both rows share. Each bench is 6 feet wide and 2.5 feet deep, and the repairer needs a strip 3 feet deep along the bench, clear of the aisle. The program gives each station its bench, its strip and half of the aisle beside it. What area should the program list per station?",
+    "options": [
+      {
+        "id": "a",
+        "text": "33 square feet",
+        "rationale": "This is the bench and working strip only. It leaves nobody a way to reach the bench."
+      },
+      {
+        "id": "b",
+        "text": "45 square feet",
+        "rationale": "This is 6 feet by 7.5 feet: bench, working strip and half of the shared aisle."
+      },
+      {
+        "id": "c",
+        "text": "57 square feet",
+        "rationale": "This gives the full 4-foot aisle to each station, so the shared aisle is counted twice."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Build the allocation from what the person uses. The depth is 2.5 feet of bench, 3 feet of working strip and 2 feet of aisle, or 7.5 feet. Multiplied by the 6-foot width, that is 45 square feet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2120",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A stadium feeds 390 event workers in its staff canteen. They eat in three sittings of equal size, and every seat is free again before the next sitting. The client wants 10 percent more seats than one sitting needs. Its own standard allows 18 square feet per seat, including the space between tables. What seating area should the program list?",
+    "answer": {
+      "value": 2574,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "Size the room for the people who are there at the same time, not for everyone served in a day. One sitting is 130 people. The spare seats are added before multiplying by the area per seat. Allowing for all 390 workers would make the room about three times too large.",
+    "steps": [
+      "One sitting: 390 / 3 = 130 seats",
+      "With 10 percent more: 130 x 1.10 = 143 seats",
+      "Area: 143 x 18 = 2,574 square feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 510: Food Service (2017; section 4.7, p. 17)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/spaceplanning_healthfac_510_2017.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2121",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "For a hotel, the first draft of the program set the kitchen at 40 percent of the restaurant dining area, a common rule of thumb. The client then cut the dining area by one third. The same kitchen will also cook for a banquet hall and for room service, and neither of those has changed. What should the designer do with the kitchen area?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cut it by one third as well, so that it stays at 40 percent of dining",
+        "rationale": "This follows the ratio, but the kitchen's work has not fallen by a third. Two of its three jobs are unchanged."
+      },
+      {
+        "id": "b",
+        "text": "Leave it at the first figure, because the other two services are unchanged",
+        "rationale": "The first figure never counted those two services, so there is no reason to trust it now."
+      },
+      {
+        "id": "c",
+        "text": "Size it again from the peak number of meals for all three services",
+        "rationale": "This bases the area on the work the kitchen must do, which the ratio does not capture."
+      },
+      {
+        "id": "d",
+        "text": "Raise the ratio to 60 percent of dining, which restores the first figure",
+        "rationale": "This picks a percentage to reach the old answer. The kitchen's real workload is still missing."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A rule of thumb works only when its assumption holds. The percentage assumes that the kitchen serves the dining room alone. Here the banquet hall and room service may set the peak, so the area should be based on all the meals cooked and the equipment that needs.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 510: Food Service (2017; sections 2.1.F to 2.3, p. 7)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/spaceplanning_healthfac_510_2017.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2122",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "vignetteId": "VG-231",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Use the net areas in the draft program and the planner's allowance. Once every other listed space has its area, all the remaining net area will go to the machine room. How many rowing machines can the machine room hold?",
+    "answer": {
+      "value": 19,
+      "unit": "machines",
+      "rounding": "Enter a whole number of machines.",
+      "tolerance": 0
+    },
+    "explanation": "The allowance is a share of the suite, so take it from the 9,600 square feet first. What is left is the most net area the rooms can have. Adding 25 percent to the net areas is a different calculation and would suggest far more machines than fit.",
+    "steps": [
+      "Aisles and partitions: 9,600 x 0.25 = 2,400 square feet",
+      "Net area available: 9,600 - 2,400 = 7,200 square feet",
+      "Other spaces: 3,600 + (2 x 420) + 840 + 300 + 480 = 6,060 square feet",
+      "Left for the machine room: 7,200 - 6,060 = 1,140 square feet",
+      "Machines: 1,140 / 60 = 19"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.6, p. 40)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2123",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-231",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The designer doubts the way the draft sized the locker rooms. Which basis is BEST for checking their area?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The largest group changing at once in each room, and the bench and locker space they need",
+        "rationale": "The sign-in records give this number, and it reflects the busy waves when crews come and go."
+      },
+      {
+        "id": "b",
+        "text": "The full membership divided equally between the two rooms, so that no member is left out",
+        "rationale": "Most members come once or twice a week and many change at home, so all 240 are never there together."
+      },
+      {
+        "id": "c",
+        "text": "The average number of people changing over a normal day, so that the rooms are never oversized",
+        "rationale": "An average is far below the busy waves, so the rooms would be crowded whenever crews arrive."
+      },
+      {
+        "id": "d",
+        "text": "The net area left in the suite after the other rooms have been given the space they need",
+        "rationale": "Leftover area shows what is available. It says nothing about how much the locker rooms need."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A shared room should be sized for the people who use it at once. The records show that most members are elsewhere at any given time, and that crews arrive in waves. The largest group in one room, plus what each person needs, is a direct measure of demand. Total membership is not.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 510: Food Service (2017; section 4.7, p. 17)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/spaceplanning_healthfac_510_2017.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2124",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-231",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The club room line in the draft does not say enough for the team to check the room's occupancy classification. Which entry would help MOST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The furniture, finishes and lighting that members and renters expect",
+        "rationale": "These guide the design of the room, but they follow from the activity and do not identify it."
+      },
+      {
+        "id": "b",
+        "text": "The number of rental days a year and the income the club expects",
+        "rationale": "How often the room is rented and what it earns do not describe what happens in it or how many people attend."
+      },
+      {
+        "id": "c",
+        "text": "The share of the suite's total area that the club room will take up",
+        "rationale": "Its share of the area may matter later, but only after the use itself is known."
+      },
+      {
+        "id": "d",
+        "text": "The events planned, the most people expected, and any special hazards",
+        "rationale": "Activity, number of people and hazards are the facts on which a classification rests."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A room name does not classify a space. The code looks at what people do there, how many take part and any unusual hazard. Outside events could change all three, so the program should describe them. The other entries help with furnishing, income or area.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62-64",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  },
+  {
+    "id": "PR-2125",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-231",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Besides its door to the dock, the boat bay has one long inside wall where another space can open straight into it. Which space should get that position?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Locker rooms",
+        "rationale": "Crews do go from the lockers to the boats, but people can walk along an ordinary aisle with a turn in it."
+      },
+      {
+        "id": "b",
+        "text": "Office",
+        "rationale": "The staff work by phone and email and handle no boats, so a direct opening to the bay has little use."
+      },
+      {
+        "id": "c",
+        "text": "Repair workshop",
+        "rationale": "Long boats move in and out several times a week and cannot go around a tight corner."
+      },
+      {
+        "id": "d",
+        "text": "Club room",
+        "rationale": "Neither its members nor its renters need to move boats, so other links matter more."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Give the closest position to the link that cannot work any other way. Boats 34 feet long, carried by hand, need a straight path between their racks and the workshop several times a week. The other spaces need a route for people, and people can turn corners.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis; Task and Activity Analysis",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and support the item."
+    }
+  }
+]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="460" fill="#ffffff"/>
+<g fill="#ffffff" stroke="#1d2624" stroke-width="5">
+<rect x="80" y="70" width="183" height="60"/>
+<rect x="440" y="40" width="105" height="105"/>
+<path d="M90 270 H215 V395 H145 V310 H90 Z"/>
+<rect x="435" y="275" width="115" height="95"/>
+</g>
+<rect x="486" y="86" width="13" height="13" fill="#1d2624"/>
+<text x="506" y="122" font-size="14" text-anchor="middle" fill="#1d2624">Column</text>
+<g font-size="14" fill="#1d2624">
+<text x="171" y="58" text-anchor="middle">36 ft 6 in.</text><text x="272" y="105">12 ft</text>
+<text x="492" y="28" text-anchor="middle">21 ft</text><text x="554" y="97">21 ft</text>
+<text x="152" y="258" text-anchor="middle">25 ft</text><text x="224" y="338">25 ft</text><text x="82" y="295" text-anchor="end">8 ft</text><text x="180" y="414" text-anchor="middle">14 ft</text>
+<text x="492" y="263" text-anchor="middle">23 ft</text><text x="559" y="328">19 ft</text>
+</g>
+</svg>

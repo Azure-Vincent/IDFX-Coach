@@ -1,0 +1,18 @@
+[
+ {
+  "id": "VG-242",
+  "title": "Watchmaking school on an upper floor",
+  "scenario": [
+   "A nonprofit watchmaking school in the northern United States is moving to the third floor of a former department store. The exhibit shows the floor. No nearby building shades the windows.",
+   "Students work at their benches from 9 a.m. to 5 p.m. They handle tiny metal parts, so the school wants steady daylight at the benches with as little direct sun as possible. Several students are deaf or hard of hearing and read lips.",
+   "The school also needs an archive of 5,000 bound trade journals packed on movable shelving, a small lounge with loose chairs, and a talk room where 70 people will attend evening lectures. The first sketch puts the lounge just east of the core.",
+   "An old escalator opening west of the core was filled in with light framing. The structural engineer reports that this area is safe for people passing through and a few loose chairs, but not for crowds, machines or dense storage. The engineer has not yet studied the original floor for the archive."
+  ],
+  "exhibit": {
+   "file": "exhibits/bank-sp-2-watch.svg",
+   "alt": "Floor plan of an upper floor, a wide rectangle with north up. Windows run along the north, south and west walls. The east wall is shared with the next building and has no windows. An elevator and toilet rooms form a core in the middle. There is an exit stair at the middle of the west wall and another at the middle of the east wall. A hatched square just west of the core is labeled infilled opening. The rest of the floor is open.",
+   "width": 700,
+   "height": 435
+  }
+ }
+]

@@ -1,0 +1,1476 @@
+[
+ {
+  "id": "SP-2201",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A union's banquet hall needs a second door for people to leave by. The existing door stays. The corridor wraps two sides of the hall and leads to both building exits. The second door should give the best chance that one fire cannot block both doors, and it must open onto a route people can rely on. Select the BEST position.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-2-hall.svg",
+   "width": 700,
+   "height": 410,
+   "alt": "Floor plan of a rectangular banquet hall. The existing door is in the south wall near its west end and opens to a corridor. The corridor runs along the south side of the hall, turns the corner and runs up the east side. It has one building exit at its west end and another at the north end of the east leg. Along the north side of the hall are a chair storage room and, east of it, a kitchen. A coat room lies along the west side. Position 1 is in the south wall close to the existing door. Position 2 is in the south wall near its east end. Position 3 is in the east wall, toward the north, and opens to the east leg of the corridor. Position 4 is in the north wall and opens to the kitchen.",
+   "targets": [
+    {
+     "id": "1",
+     "label": "Position 1, south wall",
+     "shape": {
+      "x": 223,
+      "y": 314,
+      "w": 34,
+      "h": 34
+     },
+     "rationale": "This door is only a few steps from the existing one. Fire near that end of the hall could block both."
+    },
+    {
+     "id": "2",
+     "label": "Position 2, south wall near its east end",
+     "shape": {
+      "x": 513,
+      "y": 314,
+      "w": 34,
+      "h": 34
+     },
+     "rationale": "This is better than a door beside the existing one, but it is closer than position 3 and opens to the same leg of the corridor. Smoke along the south side could affect both doors."
+    },
+    {
+     "id": "3",
+     "label": "Position 3, east wall",
+     "shape": {
+      "x": 574,
+      "y": 123,
+      "w": 34,
+      "h": 34
+     },
+     "rationale": "This is the farthest position from the existing door. It opens to the other leg of the corridor, close to an exit, so one incident is least likely to block both routes."
+    },
+    {
+     "id": "4",
+     "label": "Position 4, north wall",
+     "shape": {
+      "x": 493,
+      "y": 82,
+      "w": 34,
+      "h": 34
+     },
+     "rationale": "The door is well separated, but it sends guests through a kitchen, where a fire is more likely to start and equipment can block the way."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "3"
+  },
+  "explanation": "Two ways out protect people only if one incident cannot close both. That calls for distance between the doors, and each door must open onto a dependable route. Position 3 is the farthest from the existing door and opens straight into the corridor beside an exit.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "198",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "169",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2202",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "In a boat-building workshop, a person at the most remote bench walks 22 feet along a single aisle to a cross aisle. To the left, the cross aisle ends after 12 feet at a tool cage with no way out. To the right, it runs 31 feet to the main aisle. From there, one exit is 18 feet north and a separate exit is 40 feet south. How long is the common path of travel?",
+  "answer": {
+   "value": 53,
+   "unit": "feet",
+   "rounding": "Enter a whole number of feet.",
+   "tolerance": 0
+  },
+  "explanation": "The common path of travel lasts until a person can choose between two separate ways out. The first junction is not a real choice, because the left branch leads nowhere. The choice begins at the main aisle, so the distance beyond that point counts toward travel distance to an exit but not toward the common path.",
+  "steps": [
+   "First junction: the left branch ends at the tool cage, so there is still only one way out.",
+   "Main aisle: people can turn north or south to separate exits, so the common path ends here.",
+   "Common path: 22 + 31 = 53 feet"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "201-202",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2203",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A community theater is adding a lecture room beside a corridor that people use to leave the building. Because of the size of the audience, the room's door must swing toward the corridor. On the plan, the open door would block much of the corridor. Structural walls fix the corridor's width. Which change is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Reverse the swing so that the door opens into the lecture room",
+    "rationale": "A crowd pressing toward a door that opens inward can hold it shut. The stem says that this door has to open toward the corridor."
+   },
+   {
+    "id": "b",
+    "text": "Add a strong closer so that the door is seldom left standing open",
+    "rationale": "The door would still swing across the corridor when the audience leaves, which is when the corridor needs its full width."
+   },
+   {
+    "id": "c",
+    "text": "Set the door back in an alcove so that it swings clear of the corridor",
+    "rationale": "The alcove takes the swing of the door, so the room can empty while others keep moving past in the corridor."
+   },
+   {
+    "id": "d",
+    "text": "Mark the door swing on the corridor floor with a contrasting finish",
+    "rationale": "A marking warns people about the obstruction but does not remove it from the escape route."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "A door that serves a crowd should open in the direction people leave, yet it must not choke the route it opens onto. An alcove gives the door its own space to swing. The room loses a little area and the corridor keeps its width.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "151",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2204",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "drag_place",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "The plan shows a potter's route from the wheel studio to the city street. The passage is enclosed by fire-rated walls and doors and has no other use. The walled court belongs to the building and leads only to the street. Label each part of the way out. Use each label once.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-2-route.svg",
+   "width": 700,
+   "height": 430,
+   "alt": "Ground floor plan of a pottery school. A dashed line with an arrow starts at a dot in the wheel studio. It passes through the studio door into an ordinary corridor, which holds zone 1. It continues through a door into a passage with thick walls labeled fire-rated passage, which holds zone 2. It then goes out through an exterior door to a walled court that is open to the sky, which holds zone 3. Finally it passes through a gate to a city street, which holds zone 4.",
+   "targets": [
+    {
+     "id": "1",
+     "label": "Zone 1, corridor",
+     "shape": {
+      "x": 190,
+      "y": 186,
+      "w": 112,
+      "h": 40
+     },
+     "rationale": "Exit access. The corridor leads people to the protected passage but does not have the same protection."
+    },
+    {
+     "id": "2",
+     "label": "Zone 2, fire-rated passage",
+     "shape": {
+      "x": 380,
+      "y": 192,
+      "w": 112,
+      "h": 40
+     },
+     "rationale": "Exit. The rated enclosure, used only for leaving, separates people from the rest of the building."
+    },
+    {
+     "id": "3",
+     "label": "Zone 3, walled court",
+     "shape": {
+      "x": 535,
+      "y": 190,
+      "w": 116,
+      "h": 40
+     },
+     "rationale": "Exit discharge. The court connects the end of the exit to the street. It is outdoors but is still part of the way out."
+    },
+    {
+     "id": "4",
+     "label": "Zone 4, city street",
+     "shape": {
+      "x": 535,
+      "y": 371,
+      "w": 116,
+      "h": 40
+     },
+     "rationale": "Public way. The street is the destination, where people have left the building and its site."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "discharge",
+     "label": "Exit discharge"
+    },
+    {
+     "id": "access",
+     "label": "Exit access"
+    },
+    {
+     "id": "public",
+     "label": "Public way"
+    },
+    {
+     "id": "exit",
+     "label": "Exit"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "access": "1",
+    "exit": "2",
+    "discharge": "3",
+    "public": "4"
+   }
+  },
+  "explanation": "A means of egress is a sequence. The exit access is everything a person crosses before reaching the protected exit. The exit is the protected part. The exit discharge links the end of the exit to the public way. Naming the parts correctly matters because each has its own requirements for protection, width and use.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "144, 146-147",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "173-174",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "181-182",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2205",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "On an upper floor, a shared corridor loops around the core and links two exit stairs. A language lab leases suites on both sides of the north part of the loop. It wants to close that part and build across it. The door of a photo studio next door would then open onto a long leftover stub that leads out in one direction only. How should the designer respond?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Support the plan, because both stairs stay open and neither one changes in size",
+    "rationale": "Open stairs do not help people who cannot reach them. The plan leaves the photo studio with a single direction of travel."
+   },
+   {
+    "id": "b",
+    "text": "Revise the plan so that the photo studio still has a corridor leading two ways",
+    "rationale": "This keeps a choice of direction for every tenant. The lab can still gain space elsewhere on its own side of the corridor."
+   },
+   {
+    "id": "c",
+    "text": "Support the plan if exit signs in the stub point toward the one remaining direction",
+    "rationale": "Signs do not create a second way out, and smoke in the stub could hide them."
+   },
+   {
+    "id": "d",
+    "text": "Support the plan if doors at each end of the lab are kept locked and neighbors hold keys",
+    "rationale": "An escape route cannot rely on people finding a key and passing through another tenant's locked space."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "A change inside one tenant's space can harm the way out for a neighbor. Today the photo studio's visitors can turn either way. Closing the loop leaves them in a dead end, where smoke can hide the way and force people to turn back. The through route has to survive in the new plan.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "206-207",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "184, 198",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2206",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A bookshop wants an open stair between its two floors. The plan shows the steel framing of the upper floor, which carries a concrete deck. Four outlines of the same size show possible floor openings, and the stair suits all four. An engineer will design the final opening. To cut the LEAST structure, which outline should the designer propose?",
+  "exhibit": {
+   "file": "exhibits/bank-sp-2-framing.svg",
+   "width": 700,
+   "height": 445,
+   "alt": "Structural framing plan, three bays wide and two bays deep, with north up. Columns stand where the grid lines cross and beams run along every grid line. In each bay, closely spaced joists run north to south between the beams. Outline 1 is in the northwest bay, away from the beams, with its long side running north to south. Outline 2 is in the north middle bay, away from the beams, with its long side running east to west. Outline 3 has its long side running north to south and crosses the beam between the two eastern bays. Outline 4 has its long side running north to south and is centered on an interior column.",
+   "targets": [
+    {
+     "id": "1",
+     "label": "Outline 1, northwest bay",
+     "shape": {
+      "x": 140,
+      "y": 90,
+      "w": 40,
+      "h": 100
+     },
+     "rationale": "The outline sits inside one bay and runs with the joists, so it cuts two joists and no beam."
+    },
+    {
+     "id": "2",
+     "label": "Outline 2, north middle bay",
+     "shape": {
+      "x": 290,
+      "y": 120,
+      "w": 100,
+      "h": 40
+     },
+     "rationale": "The outline misses the beams, but it lies across the joists and cuts at least twice as many as an outline that runs with them."
+    },
+    {
+     "id": "3",
+     "label": "Outline 3, across the two eastern bays",
+     "shape": {
+      "x": 500,
+      "y": 170,
+      "w": 40,
+      "h": 100
+     },
+     "rationale": "This outline cuts through a beam that supports joists on both sides, which is a far larger change than cutting joists."
+    },
+    {
+     "id": "4",
+     "label": "Outline 4, middle of the plan on the west side",
+     "shape": {
+      "x": 230,
+      "y": 170,
+      "w": 40,
+      "h": 100
+     },
+     "rationale": "This outline sits on a column and the beams that meet there. The stair could not use the space, and the main frame would be cut."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "1"
+  },
+  "explanation": "Beams and columns carry the joists, so an opening should stay clear of them. Inside a bay, a long opening that runs the same way as the joists slips between most of them. Turn the same outline across the joists and it cuts many more. The engineer still has to design support around the edges.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 12, Types of Structural Systems: Steel",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 12, Floor Penetrations",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. PPI supports keeping large openings off beams and columns and framing their edges; the joist count (2 against at least 4) is read from the drawing."
+  }
+ },
+ {
+  "id": "SP-2207",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A former rail repair shop will become a recreation center. Fit these uses into the four spaces shown, using the structure as it is:\nJudo: one clear mat area of 40 by 60 feet.\nFree weights: racks and heavy bars that members sometimes drop.\nStretch class: a clear floor of 25 by 40 feet for quiet exercise with no equipment.\nCafe: counter service that opens from the lobby.\nPlace each use.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-2-railshop.svg",
+   "width": 700,
+   "height": 425,
+   "alt": "Two plans. The ground floor has a concrete slab on soil. It has a main hall of 60 by 75 feet with no columns, which holds zone A. Beside it is a side bay of 36 by 75 feet with three rows of closely spaced columns, which holds zone B. At the front are a lobby with the street entry and, opening from the lobby, a front room of 20 by 50 feet, which holds zone C. The second plan shows a mezzanine of 30 by 50 feet with no columns, reached by a stair and an elevator, which holds zone D. An engineer's note says that the mezzanine floor will carry people and light furniture but no heavy equipment.",
+   "targets": [
+    {
+     "id": "A",
+     "label": "Zone A, main hall",
+     "shape": {
+      "x": 80,
+      "y": 170,
+      "w": 140,
+      "h": 44
+     },
+     "rationale": "Judo. This is the only space with a clear area as large as the mat."
+    },
+    {
+     "id": "B",
+     "label": "Zone B, side bay",
+     "shape": {
+      "x": 290,
+      "y": 142,
+      "w": 130,
+      "h": 36
+     },
+     "rationale": "Free weights. The slab rests on soil, so it suits racks and dropped bars, and the equipment can stand between the columns."
+    },
+    {
+     "id": "C",
+     "label": "Zone C, front room",
+     "shape": {
+      "x": 250,
+      "y": 334,
+      "w": 150,
+      "h": 38
+     },
+     "rationale": "Cafe. This is the only space left that opens from the lobby."
+    },
+    {
+     "id": "D",
+     "label": "Zone D, mezzanine",
+     "shape": {
+      "x": 505,
+      "y": 150,
+      "w": 130,
+      "h": 44
+     },
+     "rationale": "Stretch class. The space is free of columns and large enough, and the activity adds only people to a floor that cannot take heavy equipment."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "weights",
+     "label": "Free weights"
+    },
+    {
+     "id": "cafe",
+     "label": "Cafe"
+    },
+    {
+     "id": "judo",
+     "label": "Judo"
+    },
+    {
+     "id": "stretch",
+     "label": "Stretch class"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "judo": "A",
+    "weights": "B",
+    "stretch": "D",
+    "cafe": "C"
+   }
+  },
+  "explanation": "Match each use to what the building already does well. Column spacing sets the largest clear area, and the floor sets how much load a use can bring. Judo and the stretch class both need open floor, so they take the two spaces without columns. The weights go on the slab on soil, where racks can stand between the columns.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Existing Conditions",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 12, Loads on Buildings: Gravity Loads",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2208",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A natural history museum needs a lecture room 32 feet wide. The columns stand in rows 24 feet apart, and the rows run the length of the room. Every seat must have a clear view of the screen on the end wall. Strips up to 5 feet wide along the side walls can serve as aisles. How should the designer place the side walls?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Center the room on one bay, with a column row near each side wall",
+    "rationale": "A 4 foot strip lies outside each row and works as an aisle. The seats fill the clear bay between the rows."
+   },
+   {
+    "id": "b",
+    "text": "Center the room on a column row, with an equal width of seats on each side",
+    "rationale": "The columns would stand down the middle of the audience and block the screen from many seats."
+   },
+   {
+    "id": "c",
+    "text": "Line up one side wall with a column row, so only one row is in the room",
+    "rationale": "That row would stand 8 feet from the opposite wall. The strip is too wide to be only an aisle, and columns would block the view from any seats placed there."
+   },
+   {
+    "id": "d",
+    "text": "Fit the walls to other needs and remove the columns that fall inside",
+    "rationale": "Columns hold up the building and cannot be treated as movable parts of an interior plan."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "The room is wider than one bay, so columns will stand inside it. Centering the room on a bay leaves (32 - 24) / 2 = 4 feet outside each column row. Those strips become aisles, and the 24 feet between the rows holds all the seats.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Existing Conditions",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2209",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "In the lobby of an exhibition center, a metal cover strip crosses the floor and continues up the walls and over the ceiling. The structural drawings show that it covers a joint between two parts of the building that move separately. The client wants a long stone reception counter centered in the lobby, right across the strip. What is the BEST response?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Run one continuous floor finish over the strip, then center the counter on it",
+    "rationale": "The finish would hide and restrain the cover. Movement would tear the finish, and the counter would still bridge the joint."
+   },
+   {
+    "id": "b",
+    "text": "Anchor the counter firmly to the floor on both sides so that it holds the joint still",
+    "rationale": "Building parts can move with great force. The counter and its anchors would fail before they stopped that movement."
+   },
+   {
+    "id": "c",
+    "text": "Center the counter on a raised wood platform that spans the strip",
+    "rationale": "The platform still ties the two sides together and blocks access to the joint cover."
+   },
+   {
+    "id": "d",
+    "text": "Move the counter so that it stands on one side of the strip",
+    "rationale": "The counter then moves with one part of the building only, and the joint stays free to work."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "A building joint lets two structures move apart, together or past each other. Anything rigid that bridges it may crack, bind the joint or tear loose. The plan should keep partitions, fixed furniture and covering finishes off the joint, so the counter moves and the strip stays.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 12, Building Movement",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2210",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The fifth floor of a former office tower is becoming shared housing. The building has a steel frame and no load-bearing partitions. The client sends four late requests. Which one should a structural engineer review BEFORE the designer settles the plan?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Moving three metal stud partitions to make the bedrooms equal in size",
+    "rationale": "Light partitions of this kind fall within the normal allowance, and none of them carries the building."
+   },
+   {
+    "id": "b",
+    "text": "Building the lounge wall from solid salvaged brick, floor to ceiling",
+    "rationale": "Solid brick is unusually heavy for an upper floor that was planned for light partitions, so its position depends on what the structure can carry."
+   },
+   {
+    "id": "c",
+    "text": "Lowering part of the lounge ceiling with a small gypsum board soffit",
+    "rationale": "A small soffit adds little weight. It needs coordination with lights and ducts more than a check of the floor."
+   },
+   {
+    "id": "d",
+    "text": "Changing the kitchen counters from laminate to solid surface",
+    "rationale": "This changes the cost and look of the kitchen, but the added weight is minor and spread along the base cabinets."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Floors are designed with an average allowance for ordinary partitions, people and furniture. A solid masonry wall puts far more weight along one line. If the floor cannot carry it, the wall must move, become lighter or be dropped, so the question comes before the plan is settled.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 12, Loads on Buildings: Gravity Loads",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2211",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A former cannery floor, 120 feet long and 52 feet wide, will become an art school. Both long walls have continuous windows with the top of the glass 10 feet above the floor. The end walls have none. For this exercise, assume that useful daylight reaches in from each window wall a distance of 1.5 times the height of the top of the glass. How much floor area lies beyond the daylight and suits storage and other rooms that need none?",
+  "answer": {
+   "value": 2640,
+   "unit": "square feet",
+   "rounding": "Enter a whole number of square feet.",
+   "tolerance": 0
+  },
+  "explanation": "The height of the top of the glass governs how far daylight reaches, so the planner can sketch the dark middle strip before placing any rooms. Published rules of thumb use different multiples of that height, so apply the one that the problem gives. Here daylight enters from two sides, so both lit strips come off the width. The strip that remains is the natural place for storage and other rooms that do not need windows.",
+  "steps": [
+   "Reach from each window wall: 1.5 x 10 = 15 feet",
+   "Two window walls: 2 x 15 = 30 feet",
+   "Strip beyond the daylight: 52 - 30 = 22 feet wide",
+   "Area: 22 x 120 = 2,640 square feet"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 79 (printed Daylighting and Windows p. 73)"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Daylighting",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. The 1.5 factor is supplied in the stem and matches the DOE manual; PPI gives a different rule of thumb and is cited only for the role of glass height."
+  }
+ },
+ {
+  "id": "SP-2212",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A classroom in a one-story village school has windows in one long wall only. Desks beside the glass are very bright, while the far side is dim, so teachers close the blinds and use electric light all day. The opposite wall is an exterior wall that faces a shaded garden. Which change would BEST even out the daylight?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Enlarge the existing windows so that more light reaches the far side",
+    "rationale": "The desks near the glass would become brighter still. Light would still enter from one side only, so the strong contrast would remain."
+   },
+   {
+    "id": "b",
+    "text": "Paint the window wall a deep color so that the glass seems less harsh",
+    "rationale": "A dark surface around bright glass increases the contrast at the windows and absorbs light that the room could use."
+   },
+   {
+    "id": "c",
+    "text": "Add high windows in the opposite wall so that light enters from two sides",
+    "rationale": "Daylight from the second side reaches the dim desks and balances the bright ones."
+   },
+   {
+    "id": "d",
+    "text": "Add a row of brighter ceiling lights along the far side for daytime use",
+    "rationale": "This treats the dim side with electric light, which is what the school already does. It does nothing to spread the daylight."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "With windows on one side, light is strong at the glass and falls off quickly. A second source of daylight on the opposite side lifts the dim part of the room and reduces the contrast. High glass throws light deeper and leaves the wall below free.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 75 (printed Daylighting and Windows p. 69)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2213",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A ski lodge dining hall has two rows of booths running parallel to a window wall that looks out on the mountains. The tall booth backs also run parallel to the glass. Guests in the second row see only the backs of the first row. The owner wants to keep the tall backs and the number of booths. Which change gives the MOST guests a mountain view?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Turn every booth so that the backs run at right angles to the windows",
+    "rationale": "Each table then looks along an open lane to the glass, so the second row gains the view and the first row keeps it."
+   },
+   {
+    "id": "b",
+    "text": "Widen the aisle between the first row and the second row of booths",
+    "rationale": "The tall backs would still stand between the second row and the glass. A wider aisle only moves guests farther from it."
+   },
+   {
+    "id": "c",
+    "text": "Seat the largest groups in the first row and small groups in the second",
+    "rationale": "More guests might sit near the glass, but the second row would still have no view."
+   },
+   {
+    "id": "d",
+    "text": "Hang large mirrors on the inner wall across from the window wall",
+    "rationale": "Guests in the second row would see parts of a reflection above the seat backs, not the mountains themselves."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "The tall backs act like low walls, so their direction decides who sees out. When the backs run toward the glass, the spaces between them become open lanes, and guests in both rows can look along a lane to the windows.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Daylighting",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Existing Conditions",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+    "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 226"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2214",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A tai chi hall will open in a street-level storefront with tall windows. People on the sidewalk can look straight in, and the view at eye level is of parked cars. Above that, the glass shows trees and sky. Classes run all day, and the teacher wants privacy, daylight and calm. Which approach is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Fit opaque shades across the windows and lower them during each class",
+    "rationale": "Classes run all day, so the shades would stay down and the hall would lose its daylight and its view of the trees."
+   },
+   {
+    "id": "b",
+    "text": "Line the windows with tall storage units that hold mats and equipment",
+    "rationale": "The units would hide the street, but they would also block most of the daylight."
+   },
+   {
+    "id": "c",
+    "text": "Apply a dark reflective film to the whole height of the glass",
+    "rationale": "This cuts daylight and dulls the view of the trees. After dark, with the lights on, people outside could see in."
+   },
+   {
+    "id": "d",
+    "text": "Apply a translucent film to the lower panes and keep the upper panes clear",
+    "rationale": "The film blurs the street and the people inside while light still passes through. The trees and sky stay in view above."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "A window does several jobs, and each part of it can be treated differently. The lower panes cause the privacy problem and hold the poor view, so they should pass light but not a clear image. The upper panes bring in daylight and the view of trees, so they stay clear.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Existing Conditions",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Daylighting",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2215",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A botanical glasshouse has one long looping path with exhibits along its whole length. Staff report that many older visitors turn back early because they tire. The path is just wide enough for its crowds. Which plan BEST helps people who tire easily without slowing everyone else?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Create one generous lounge at the halfway point, with a clear sign at the entrance",
+    "rationale": "People who tire before the halfway point, or soon after it, still have nowhere to stop."
+   },
+   {
+    "id": "b",
+    "text": "Set seats with backs and arms at regular intervals in recesses beside the path",
+    "rationale": "A rest is never far away, and people who are sitting do not narrow the path for others."
+   },
+   {
+    "id": "c",
+    "text": "Place backless benches along the center of the path, where all visitors can see them",
+    "rationale": "The benches would take width from a path that has none to spare. Without backs or arms, they are also harder to use."
+   },
+   {
+    "id": "d",
+    "text": "Mark a shorter route that skips the far exhibits for visitors who tire easily",
+    "rationale": "This gives some visitors a lesser visit. Rest places would let them see the same exhibits as everyone else."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Universal design aims for low physical effort. Regular places to rest let people take the route at their own pace. Seats beside the path, not on it, keep the way clear, and backs and arms help people sit and stand.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "The 7 Principles - Centre for Excellence in Universal Design",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 2: Entrances and Horizontal Circulation (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/2-Entrances-and-Horizontal-Circulation.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 34"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 7: Building Types (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/7-Building-Types_2024-09-23-161756_zblk.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 48"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 6: Facilities in Buildings (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/6-Facilities_2024-09-23-155749_tyhz.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 15"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2216",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "An ice rink will have two single-user restrooms side by side, both sized for wheelchair users. The contractor suggests building two identical rooms to simplify the work. In that layout, the open space beside each toilet would be on the left. Which response would let the MOST people use the rooms without help?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Accept identical rooms, so that people always know what to expect inside",
+    "rationale": "Consistency helps people find things, but both rooms would then exclude those who can move across from the other side only."
+   },
+   {
+    "id": "b",
+    "text": "Accept identical rooms, and make both of them larger in every direction",
+    "rationale": "Extra space helps with turning and assistance, but the open space would still be on the same side of each toilet."
+   },
+   {
+    "id": "c",
+    "text": "Mirror one room, so that the open space is on the left in one and the right in the other",
+    "rationale": "Users can choose the room that suits the side they move from, so the pair works for more people."
+   },
+   {
+    "id": "d",
+    "text": "Keep one room as drawn, and turn the other into a family room with a changing table",
+    "rationale": "A changing table helps parents, but wheelchair users would still have only one side to move from."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "People move from a wheelchair to a toilet in different ways, and many can do so from one side only. Two matching rooms serve one group twice. Mirroring one room offers a left and a right approach at almost no extra cost, which is flexibility in use.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 5: Sanitary Facilities (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/5-Sanitary-Facilities_2024-09-23-155725_oquq.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 34-36"
+   },
+   {
+    "id": "WEB",
+    "title": "The 7 Principles - Centre for Excellence in Universal Design",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2217",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A developer is planning two-story townhouses for buyers who expect to stay for decades. The goal is that a resident who suddenly cannot climb stairs could live on the entry level for months, in reasonable privacy, without construction or new equipment. The kitchen and living room are already there. What should the designer add to the entry level?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A half bath and a wide opening that joins the kitchen and the living room",
+    "rationale": "The resident could not bathe on this level and would have to sleep in an open, shared space."
+   },
+   {
+    "id": "b",
+    "text": "A half bath and a closet sized so that an elevator could be installed later",
+    "rationale": "The closet is useful for the long term, but installing an elevator means construction and new equipment."
+   },
+   {
+    "id": "c",
+    "text": "A full bathroom and a stair with a gentle slope and handrails on both sides",
+    "rationale": "A good stair helps many people, but not someone who cannot climb. There would also be no private place to sleep."
+   },
+   {
+    "id": "d",
+    "text": "A full bathroom and a study with a door that has room for a bed",
+    "rationale": "The resident could sleep, wash and cook on one level at once. The study serves other uses until it is needed."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Universal design in a home plans for change before it happens. To live on one level, a person needs somewhere to cook, sit, sleep and wash. The plan already covers the first two. A room that can become a bedroom and a full bathroom complete the set and are useful every day until then.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 7: Building Types (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/7-Building-Types_2024-09-23-161756_zblk.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 93"
+   },
+   {
+    "id": "WEB",
+    "title": "The 7 Principles - Centre for Excellence in Universal Design",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2218",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Visitors to a glassblowing center watch the furnace floor below from the edge of a level balcony. The sketch shows a solid guard that reaches the chest of a standing adult. Children, shorter adults and people who use wheelchairs come in mixed groups and want to watch together. Which change to the balcony edge is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Use a transparent guard from near the floor to the rail along the whole edge",
+    "rationale": "People can see the work below at any eye height and from any place on the balcony."
+   },
+   {
+    "id": "b",
+    "text": "Keep the solid guard and add two steps behind it so that people can stand higher",
+    "rationale": "The steps help some shorter visitors, but people who use wheelchairs could not climb them and would lose the edge."
+   },
+   {
+    "id": "c",
+    "text": "Keep the solid guard and add one transparent section at the end with a sign",
+    "rationale": "A single marked section sends some people away from the main viewing area and splits up mixed groups."
+   },
+   {
+    "id": "d",
+    "text": "Keep the solid guard and show live video of the furnace on the wall behind",
+    "rationale": "Visitors who cannot see over the guard would get a screen while others watch the real work."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Universal design gives seated and standing people a clear line of sight to what matters, and it avoids setting anyone apart. A see-through guard along the whole edge opens the view at every eye height, so a group can stand or sit anywhere together.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "The 7 Principles - Centre for Excellence in Universal Design",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 6: Facilities in Buildings (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/6-Facilities_2024-09-23-155749_tyhz.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 51-52"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2219",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "hot_spot",
+  "vignetteId": "VG-242",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "Each zone marked on the plan can be enlarged to hold all of the benches. Select the BEST zone for the student benches.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-2-watch.svg",
+   "width": 700,
+   "height": 435,
+   "alt": "Floor plan of an upper floor, a wide rectangle with north up. Windows run along the north, south and west walls. The east wall is shared with the next building and has no windows. An elevator and toilet rooms form a core in the middle. There is an exit stair at the middle of the west wall and another at the middle of the east wall. A hatched square just west of the core is labeled infilled opening. The rest of the floor is open. Zone A is along the north windows, north of the core. Zone B is along the south windows, south of the core. Zone C is in the southwest corner, beside the south and west windows. Zone D is east of the core, away from the windows.",
+   "targets": [
+    {
+     "id": "A",
+     "label": "Zone A, north side",
+     "shape": {
+      "x": 300,
+      "y": 100,
+      "w": 110,
+      "h": 50
+     },
+     "rationale": "North windows give the most even daylight here and very little direct sun, which suits close work all day."
+    },
+    {
+     "id": "B",
+     "label": "Zone B, south side",
+     "shape": {
+      "x": 300,
+      "y": 310,
+      "w": 110,
+      "h": 50
+     },
+     "rationale": "South windows bring direct sun for much of the day, so students would face glare and moving shadows on small metal parts."
+    },
+    {
+     "id": "C",
+     "label": "Zone C, southwest corner",
+     "shape": {
+      "x": 110,
+      "y": 310,
+      "w": 110,
+      "h": 50
+     },
+     "rationale": "This corner takes direct sun from the south and then low sun from the west, which is the hardest to shade."
+    },
+    {
+     "id": "D",
+     "label": "Zone D, east of the core",
+     "shape": {
+      "x": 450,
+      "y": 195,
+      "w": 100,
+      "h": 50
+     },
+     "rationale": "No window is close, so the benches would depend on electric light. This area suits uses that need little or no daylight."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "A"
+  },
+  "explanation": "The school needs steady daylight at the benches for the whole day with little direct sun. In the northern United States, the sun stays in the south for most of the day and is low in the west late in the day. North windows receive mostly even light from the sky, so glare and moving shadows are less of a problem for fine work.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 79 (printed Daylighting and Windows p. 73)"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Daylighting",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2220",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "vignetteId": "VG-242",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The founder wants to put the archive on the infilled opening, because it is central and away from the windows. What should the designer recommend?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Keep the archive there and use lower shelves that hold half as many journals on each unit",
+    "rationale": "Half of a very dense load is still dense storage, which the engineer has ruled out for this area."
+   },
+   {
+    "id": "b",
+    "text": "Swap it with the lounge east of the core, and have an engineer check the floor there",
+    "rationale": "The lounge is light enough for the infilled area. The archive moves to original floor away from the windows, with its weight confirmed first."
+   },
+   {
+    "id": "c",
+    "text": "Keep the archive there and lay thick plywood below the shelves to spread the weight",
+    "rationale": "Spreading the load does not reduce the total weight on the light framing, and the engineer's limit still applies."
+   },
+   {
+    "id": "d",
+    "text": "Move it to the original floor beside the south windows, and leave the lounge as planned",
+    "rationale": "The floor may be stronger there, but the archive would take up window space and expose the journals to the sun."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "The infilled area is the weakest part of the floor, and packed paper is one of the heaviest things a school can store. The lounge brings only loose chairs and a few people, so it suits the infilled area. The archive goes to original floor away from the windows, and an engineer still checks it because dense storage may exceed what any upper floor was built to carry.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Existing Conditions",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 12, Loads on Buildings: Gravity Loads",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2221",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "vignetteId": "VG-242",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The talk room has a door at the front and a second door at the back. Each leads to a different stair. Which seating plan BEST lets a full audience leave safely?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A wide center aisle to the front door, with the last row close against the back door",
+    "rationale": "The last row blocks the second door, so everyone would depend on the front door."
+   },
+   {
+    "id": "b",
+    "text": "Rows from wall to wall for the most seats, with one cross aisle at the front door",
+    "rationale": "People at the back could reach a door only by climbing past every row, and the back door would be cut off."
+   },
+   {
+    "id": "c",
+    "text": "An aisle along each side wall that connects to both doors with every chair in place",
+    "rationale": "Each row empties to an aisle, and each aisle leads to both doors. A blocked door still leaves a clear way out."
+   },
+   {
+    "id": "d",
+    "text": "Loose chairs with no fixed rows, so that people can clear a path to the nearer door",
+    "rationale": "In an emergency, moved and fallen chairs would block the way. The path must not depend on moving furniture."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "A second door helps only if people can reach it. Aisles made by furniture are part of the way out, so they must stay open when every chair is in use. Side aisles that run the length of the room connect each row to both doors without anyone moving a chair.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "166, 169",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th",
+    "page": "198",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "SP-2222",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "vignetteId": "VG-242",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "One of the bench rooms has windows along one long wall. The instructor explains each step to the whole group before students return to their benches. Where should the instructor stand so that the students described in the scenario can follow BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Near the wall across from the windows, with the group between them and the glass",
+    "rationale": "Daylight falls on the instructor's face, and every student can see it."
+   },
+   {
+    "id": "b",
+    "text": "In front of the windows, so that the instructor and the parts have the most light",
+    "rationale": "The light would come from behind. The instructor's face would be in silhouette, so lips would be hard to read."
+   },
+   {
+    "id": "c",
+    "text": "In the center of the room, with the group standing in a full circle around them",
+    "rationale": "The instructor would have their back to some of the students at every moment."
+   },
+   {
+    "id": "d",
+    "text": "Beside the benches, moving from one student to the next while explaining each step",
+    "rationale": "The instructor's face would keep turning away, and the group would not see the step together."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "People who read lips need light on the speaker's face and a clear view of it. When the bright window is behind the speaker, the face becomes a dark shape. Across from the windows, daylight falls on the face, and the whole group can look the same way.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 28"
+   },
+   {
+    "id": "WEB",
+    "title": "The 7 Principles - Centre for Excellence in Universal Design",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ }
+]

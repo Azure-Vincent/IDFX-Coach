@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" width="700" height="410" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="410" fill="#ffffff"/>
+<rect x="40" y="40" width="620" height="8" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="40" width="8" height="356" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="652" y="40" width="8" height="356" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="40" y="388" width="620" height="8" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="48" y="96" width="546" height="6" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="588" y="96" width="6" height="238" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="90" y="328" width="504" height="6" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="90" y="96" width="6" height="238" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="48" y="328" width="48" height="6" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="48" width="6" height="48" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="48" y="48" width="292" height="48" fill="#eef1f0" stroke="none" stroke-width="1.5"/>
+<rect x="346" y="48" width="248" height="48" fill="#eef1f0" stroke="none" stroke-width="1.5"/>
+<rect x="588" y="48" width="6" height="48" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="48" y="102" width="42" height="226" fill="#eef1f0" stroke="none" stroke-width="1.5"/>
+<text x="194" y="77" text-anchor="middle" font-size="14" font-weight="400">Chair storage</text>
+<text x="430" y="77" text-anchor="middle" font-size="14" font-weight="400">Kitchen</text>
+<text x="69" y="215" text-anchor="middle" font-size="14" transform="rotate(-90 69 215)">Coats</text>
+<text x="330" y="190" text-anchor="middle" font-size="14" font-weight="600">Banquet hall</text>
+<text x="330" y="366" text-anchor="middle" font-size="14" font-weight="400">Corridor</text>
+<text x="628" y="265" text-anchor="middle" font-size="14" transform="rotate(-90 628 265)">Corridor</text>
+<rect x="126" y="327" width="36" height="8" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="126" y1="331" x2="126" y2="366" stroke="#1d2624" stroke-width="2"/>
+<path d="M126 366 A36 36 0 0 0 162 331" stroke="#7b8984" stroke-width="1" fill="none"/>
+<text x="144" y="318" text-anchor="middle" font-size="14" font-weight="400">Existing door</text>
+<rect x="39" y="342" width="10" height="36" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="44" y1="342" x2="10" y2="342" stroke="#1d2624" stroke-width="2"/>
+<path d="M10 342 A34 34 0 0 0 44 378" stroke="#7b8984" stroke-width="1" fill="none"/>
+<text x="80" y="366" text-anchor="middle" font-size="14" font-weight="600">Exit</text>
+<rect x="606" y="39" width="36" height="10" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="606" y1="44" x2="606" y2="10" stroke="#1d2624" stroke-width="2"/>
+<path d="M606 10 A34 34 0 0 1 641 44" stroke="#7b8984" stroke-width="1" fill="none"/>
+<text x="623" y="70" text-anchor="middle" font-size="14" font-weight="600">Exit</text>
+</svg>

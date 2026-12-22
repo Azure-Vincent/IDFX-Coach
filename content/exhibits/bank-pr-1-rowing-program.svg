@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="400" fill="#ffffff"/>
+<text x="25" y="32" font-size="17" font-weight="600" fill="#1d2624">Draft program: net area of each space</text>
+<rect x="25" y="48" width="650" height="38" fill="#e3e7e5"/>
+<g stroke="#7b8984" stroke-width="1.200" fill="none">
+<rect x="25" y="48" width="650" height="326"/>
+<line x1="25" y1="86" x2="675" y2="86"/><line x1="25" y1="134" x2="675" y2="134"/><line x1="25" y1="182" x2="675" y2="182"/><line x1="25" y1="230" x2="675" y2="230"/><line x1="25" y1="278" x2="675" y2="278"/><line x1="25" y1="326" x2="675" y2="326"/>
+<line x1="225" y1="48" x2="225" y2="374"/><line x1="350" y1="48" x2="350" y2="374"/>
+</g>
+<g font-size="15" font-weight="600" fill="#1d2624"><text x="38" y="73">Space</text><text x="238" y="73">Net sq ft</text><text x="363" y="73">How the draft sized it</text></g>
+<g font-size="15" fill="#1d2624">
+<text x="38" y="116">Boat bay</text><text x="238" y="116">3,600</text><text x="363" y="116">Rack drawings for 12 boats</text>
+<text x="38" y="164">Machine room</text><text x="238" y="164">Not set</text><text x="363" y="164">60 sq ft per rowing machine</text>
+<text x="38" y="212">Locker rooms, 2</text><text x="238" y="212">420 each</text><text x="363" y="212">3.5 sq ft for each of 240 members</text>
+<text x="38" y="260">Club room</text><text x="238" y="260">840</text><text x="363" y="260">"Club room" is the only note</text>
+<text x="38" y="308">Office</text><text x="238" y="308">300</text><text x="363" y="308">3 staff at 100 sq ft each</text>
+<text x="38" y="356">Repair workshop</text><text x="238" y="356">480</text><text x="363" y="356">One boat on stands, with room to work</text>
+</g>
+</svg>
