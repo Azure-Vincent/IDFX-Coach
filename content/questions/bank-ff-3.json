@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "FF-2301",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A toy museum wants to buy a glass-front cabinet that comes fully assembled. It is 82 inches high, 60 inches long and 34 inches deep. It must stay upright and will be rolled narrow end first on a dolly that raises it 6 inches. The mover needs at least 1 inch to spare in width and in height, and has confirmed that the cabinet can make every turn. At which point on the route will it NOT get through?",
+    "exhibit": {
+      "file": "exhibits/bank-ff-3-cabinet-route.svg",
+      "width": 700,
+      "height": 470,
+      "alt": "Two plan strips show a delivery route from the street, along a first-floor corridor to a freight elevator, then along a second-floor hall to the doll gallery. A table gives the clear size at five points. A, loading door, 60 inches wide and 96 high. B, corridor under the duct, 72 wide and 90 high. C, elevator door, 42 wide and 90 high, with a car 72 inches deep and 96 high. D, hall under the beam, 66 wide and 86 high. E, gallery door, 36 wide and 90 high.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Point A, loading door",
+          "shape": {
+            "x": 76,
+            "y": 72,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The opening is wider and higher than the cabinet on its dolly, with plenty to spare."
+        },
+        {
+          "id": "B",
+          "label": "Point B, corridor under the duct",
+          "shape": {
+            "x": 285,
+            "y": 72,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The duct leaves 90 inches. The cabinet on its dolly is 88 inches high, so it clears by 2 inches."
+        },
+        {
+          "id": "C",
+          "label": "Point C, freight elevator door",
+          "shape": {
+            "x": 506,
+            "y": 72,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The 42 by 90 inch opening takes the 34 by 88 inch end of the load, and the 60-inch length fits in the 72-inch car."
+        },
+        {
+          "id": "D",
+          "label": "Point D, second-floor hall under the beam",
+          "shape": {
+            "x": 303,
+            "y": 216,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The beam leaves only 86 inches. The cabinet alone would pass, but on its dolly it is 88 inches high."
+        },
+        {
+          "id": "E",
+          "label": "Point E, gallery door",
+          "shape": {
+            "x": 422,
+            "y": 216,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "This is the narrowest point, but 36 inches leaves 2 inches beside the 34-inch depth, and the height also works."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Check a large piece as it will travel, not only as it will stand. On the dolly the cabinet is 82 + 6 = 88 inches high, and the mover needs 89 inches with the spare inch. The hall under the beam has only 86 inches. The gallery door looks like the tight spot because it is narrow, but its size is enough. Finding this before the order leaves time to ask for a cabinet that comes in sections or to choose a lower one.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), sections 1.3.1 and 3.1",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration (coordinate with the space available)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2302",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A seafood restaurant on the second floor of an old warehouse wants a live fish tank at its entrance. The water in the tank will measure 6 feet long, 2 feet deep and 2.5 feet high. The empty tank and its stand weigh 540 pounds, and the gravel and rock weigh 300 pounds. The stand spreads the load evenly over a 6 by 2 foot base. Water weighs 62.4 pounds per cubic foot. What floor load should the designer report to the structural engineer?",
+    "answer": {
+      "value": 226,
+      "unit": "pounds per square foot",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "explanation": "Equipment has to be judged at its working weight. The empty tank and stand weigh only 540 pounds, but the filled tank weighs 2,712 pounds on 12 square feet of floor. A structural engineer needs the total weight, the size of the base and the position to decide whether the floor can carry it or needs to be strengthened. That answer should come before the tank is ordered.",
+    "steps": [
+      "Water volume: 6 x 2 x 2.5 = 30 cubic feet",
+      "Water weight: 30 x 62.4 = 1,872 pounds",
+      "Total weight: 1,872 + 540 + 300 = 2,712 pounds",
+      "Base area: 6 x 2 = 12 square feet",
+      "Floor load: 2,712 / 12 = 226 pounds per square foot"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loads on Buildings: Gravity Loads; ch. 5, Building Systems Coordination",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2303",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "An animal rescue service is choosing radio consoles for its dispatch room. The dealer has confirmed that the preferred line is within budget and still in production. The client will decide at a meeting in five weeks and wants to try a full-size mock-up there. The factory needs a little over four weeks to build and ship one. Which request should the designer make FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fabric and laminate samples for the console panels",
+        "rationale": "Small samples usually arrive in days and can be requested later without harm."
+      },
+      {
+        "id": "b",
+        "text": "A full-size mock-up of one console from the factory",
+        "rationale": "It takes almost all of the time before the meeting, so any delay in asking means it will arrive too late."
+      },
+      {
+        "id": "c",
+        "text": "A final written quote for the full number of consoles",
+        "rationale": "The price is already known to be within budget, and the final count and options depend on the decision at the meeting."
+      },
+      {
+        "id": "d",
+        "text": "The maker's certificates for low chemical emissions",
+        "rationale": "These are documents that the maker can send at once. They do not need to be first."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "When several pieces of product information are needed for one decision, start with the one that takes longest to get. A mock-up must be built and shipped, so it uses nearly the whole five weeks. Samples, certificates and quotes come quickly and can follow while the mock-up is being made.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research (steps 4 and 5); Samples and Mockups",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2304",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A marina is refreshing its clubhouse. The budget does not allow any new outlets, piping, drains or ducts. The plan shows the services that already exist at each of five places, and the table lists what each new piece needs. All five pieces fit in any of the places. Put each piece where it will work.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-3-marina-services.svg",
+      "width": 700,
+      "height": 470,
+      "alt": "Plan of a rectangular clubhouse with five equipment places. Place 1, top left, has a power outlet and an exhaust duct. Place 2, top center, has a power outlet, cold water and a floor drain. Place 3, top right, has a floor drain only. Place 4, bottom left, has a power outlet only. Place 5, bottom right, has a power outlet and cold water. A table lists the needs. Ice maker: power, water and drain. Coffee brewer: power and water. Wet-gear dryer: power and exhaust. Snack machine: power. Unlit trophy case: nothing.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Place 1, top left",
+          "shape": {
+            "x": 44,
+            "y": 38,
+            "w": 136,
+            "h": 44
+          },
+          "rationale": "Wet-gear dryer. This is the only place with an exhaust duct to carry the damp air out."
+        },
+        {
+          "id": "2",
+          "label": "Place 2, top center",
+          "shape": {
+            "x": 282,
+            "y": 38,
+            "w": 136,
+            "h": 44
+          },
+          "rationale": "Ice maker. This is the only place with power, water and a drain together."
+        },
+        {
+          "id": "3",
+          "label": "Place 3, top right",
+          "shape": {
+            "x": 520,
+            "y": 38,
+            "w": 136,
+            "h": 44
+          },
+          "rationale": "Trophy case. It is the only piece that works without power."
+        },
+        {
+          "id": "4",
+          "label": "Place 4, bottom left",
+          "shape": {
+            "x": 44,
+            "y": 202,
+            "w": 136,
+            "h": 44
+          },
+          "rationale": "Snack machine. An outlet is all it needs, and the other powered places are taken by pieces that need more."
+        },
+        {
+          "id": "5",
+          "label": "Place 5, bottom right",
+          "shape": {
+            "x": 520,
+            "y": 202,
+            "w": 136,
+            "h": 44
+          },
+          "rationale": "Coffee brewer. It needs power and water, and the other place with both is needed for the ice maker."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "snack",
+          "label": "Snack machine"
+        },
+        {
+          "id": "ice",
+          "label": "Ice maker"
+        },
+        {
+          "id": "trophy",
+          "label": "Trophy case"
+        },
+        {
+          "id": "dryer",
+          "label": "Wet-gear dryer"
+        },
+        {
+          "id": "coffee",
+          "label": "Coffee brewer"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "snack": "4",
+        "ice": "2",
+        "trophy": "3",
+        "dryer": "1",
+        "coffee": "5"
+      }
+    },
+    "explanation": "Equipment is feasible only where its services are. Place the most demanding piece first: only one place has power, water and a drain, so the ice maker must go there. The dryer needs the only exhaust duct. The coffee brewer then takes the other place with water. The snack machine and the trophy case, which need the least, fill what is left. Giving the ice maker's place to a simpler piece would leave the ice maker with nowhere to go.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration; ch. 4, Checklist of Required Information: Furnishings and Equipment",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2305",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A tugboat company wants two rows of recliners in its crew lounge, one row behind the other, facing a screen on the end wall. A recliner is 39 inches deep when closed and 66 inches deep when fully open. When open, it needs 5 inches clear behind its back, and that space may not be part of a walkway. The company wants a 36-inch walkway in front of the open footrests of each row. How far is it from the back wall to the front edge of the front walkway?",
+    "answer": {
+      "value": 214,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "Furniture that moves has to be planned at its largest size. A recliner looks compact when closed, but people use it open. If the closed depth were used, the total would come out 54 inches short, and the open footrests would block both walkways. The 5 inches behind the front row are added to the walkway because the two spaces may not overlap.",
+    "steps": [
+      "One row in use: 5 inches behind + 66 inches open + 36 inches of walkway = 107 inches",
+      "Two rows: 2 x 107 = 214 inches"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout (pieces, the space around them and the access to them)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2306",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A bingo hall has $70,000 in total for new chairs and will not go over it. The owner wants to hold back 8% of that total as a contingency. Each chair costs $385. Freight adds 10% of the chair price, and installation costs $18 per chair. The hall pays no sales tax. What is the greatest number of chairs it can buy?",
+    "answer": {
+      "value": 145,
+      "unit": "chairs",
+      "rounding": "Round down to a whole chair.",
+      "tolerance": 0
+    },
+    "explanation": "With a fixed total, work backward. Take the contingency off first, then divide what is left by the full cost of one chair in place, not by its list price. Dividing $70,000 by $385 would suggest 181 chairs, which the hall could not pay to ship and install.",
+    "steps": [
+      "Money to spend: $70,000 x 0.92 = $64,400",
+      "Cost of one chair in place: $385 + $38.50 freight + $18 installation = $441.50",
+      "Number of chairs: $64,400 / $441.50 = 145.87, rounded down to 145",
+      "Check: 145 x $441.50 = $64,017.50, and 146 chairs would cost $64,459"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Methods of Estimating; Contingencies",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), section 3-4.1 (purchase cost includes shipping and installation)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2307",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "Custom-color display tables for a hat maker's showroom have left the factory and will arrive in four days. The showroom floor was delayed and will not be finished for five weeks. The site is dusty and has no room that can be locked. The trucking company accepts damage claims for only a few days after delivery. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refuse the truck so that the factory keeps the tables until the floor is done",
+        "rationale": "The tables were made to order and have already shipped. Refusing them would bring return freight, extra handling and a dispute with the maker."
+      },
+      {
+        "id": "b",
+        "text": "Bring them into the showroom, cover them with plastic and move them as the floor is laid",
+        "rationale": "They would be in the installers' way, exposed to dust and damage, and unlocked for five weeks."
+      },
+      {
+        "id": "c",
+        "text": "Send them to the dealer's warehouse, inspect them there and budget for the storage",
+        "rationale": "The tables stay clean and safe, any freight damage is found in time to claim, and the owner knows the added cost now."
+      },
+      {
+        "id": "d",
+        "text": "Send them to the dealer's warehouse and leave the cartons sealed until the floor is done",
+        "rationale": "Storage is right, but damage found five weeks later would be past the date for a freight claim."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When construction slips, furniture that is already on its way needs a clean, dry and secure place to wait, usually off site. Storage does not postpone the inspection. The time allowed for freight claims starts at delivery, so the cartons should be opened and checked at the warehouse. The cost of storage and a second trip belongs in the FF&E budget as soon as it is known.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), sections 1.7.2 and 1.7.3",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 32, Duties and Responsibilities of the Vendor (warehousing)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Procurement Process (inspect goods delivered to a warehouse and report damage)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2308",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A veterans' hall has two quotes for the same tables and chairs. Dealer 1 asks $48,200, which includes delivery into the hall, assembly and removal of the packing. Dealer 2 asks $44,900 for delivery to the curb only. The members cannot do any of the work themselves, and a local installer would charge $4,600 to bring everything in, assemble it and clear the packing. Lead times and warranties are equal. What should the designer tell the client?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dealer 2 costs $3,300 less, since both quotes cover the same tables and chairs",
+        "rationale": "The products are the same but the services are not. The hall would still have to pay someone to finish the job."
+      },
+      {
+        "id": "b",
+        "text": "Dealer 1 costs $1,300 less once the furniture is in place and ready to use",
+        "rationale": "Dealer 2's price plus the installer comes to $49,500, against $48,200 from Dealer 1 for the same result."
+      },
+      {
+        "id": "c",
+        "text": "The quotes cost the same in the end, since the installer makes up the difference",
+        "rationale": "The installer's $4,600 is more than the $3,300 gap between the quotes, so the totals are not equal."
+      },
+      {
+        "id": "d",
+        "text": "The quotes cannot be compared until both dealers price delivery to the curb only",
+        "rationale": "The installer's price already allows a fair comparison of the complete job, which is what the hall has to pay for."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Compare furniture quotes by the cost of the pieces in place. Dealer 2 needs $44,900 + $4,600 = $49,500 to reach the same point that Dealer 1 reaches for $48,200. Freight, delivery into the building, assembly and removal of packing can turn the lower product price into the higher project cost.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), sections 1.3 and 3.4",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Dealerships; Procurement Process (delivery and labor in the client's agreement)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2309",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "An inn is ordering one desk chair for each of its 36 rooms. The maker says that the chair will go out of production after this order. The owner expects to lose one or two chairs a year to breakage, will not rent a room without its chair, and wants all the rooms to match for the next five years. The inn has a dry storeroom. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Order ten extra finished chairs now and keep them in the storeroom",
+        "rationale": "Spare chairs cover the expected losses, match exactly and can be in a room the same day."
+      },
+      {
+        "id": "b",
+        "text": "Order extra yards of the chair fabric now and keep it in the storeroom",
+        "rationale": "Fabric repairs stains and tears. It does not replace a broken frame when the maker no longer builds the chair."
+      },
+      {
+        "id": "c",
+        "text": "Pay the maker for a longer warranty that covers the full five years",
+        "rationale": "A maker that has stopped building the chair may offer a refund or a different model, and neither one keeps the rooms matched."
+      },
+      {
+        "id": "d",
+        "text": "Order the 36 chairs now and buy the closest match as chairs break",
+        "rationale": "This saves money today but gives up the matching rooms the owner asked for, and a room would sit empty while a chair is found."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Extra stock bought with the original order protects a client when a product will be hard to get later. Here a missing chair means lost room income, the line is ending and the look must stay the same. Ten complete chairs cover up to two losses a year for five years. The cost belongs in the first FF&E budget, along with a place to store them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration (attic stock)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2310",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A design team is furnishing the lobby of a community theater. The team has listed five things it needs from the furniture trade. For each need, place the one source that serves it most directly. Use each source once.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-3-trade-sources.svg",
+      "width": 700,
+      "height": 410,
+      "alt": "A list of five needs, each with an empty box beside it. Need 1: sit in lounge chairs from a dozen makers in a single afternoon. Need 2: place one order for chairs from three makers, with delivery and installation included. Need 3: learn what a chair durability test measures, from a body that favors no single brand. Need 4: ask one large factory whether it will build its standard table in a special length. Need 5: get a price for hand-turned stools from a two-person shop that sells only direct.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, chairs from a dozen makers in one afternoon",
+          "shape": {
+            "x": 484,
+            "y": 56,
+            "w": 192,
+            "h": 48
+          },
+          "rationale": "Merchandise mart. It gathers the showrooms of many makers in one building."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, one order with delivery and installation",
+          "shape": {
+            "x": 484,
+            "y": 128,
+            "w": 192,
+            "h": 48
+          },
+          "rationale": "Full-service dealer. It can sell several makers' lines and also deliver and install them."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, what a chair test measures",
+          "shape": {
+            "x": 484,
+            "y": 200,
+            "w": 192,
+            "h": 48
+          },
+          "rationale": "Trade association. It writes and explains standards for a whole industry, not for one brand."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, special length from one large factory",
+          "shape": {
+            "x": 484,
+            "y": 272,
+            "w": 192,
+            "h": 48
+          },
+          "rationale": "Factory sales rep. The rep works for that maker and can take a special request to the factory."
+        },
+        {
+          "id": "5",
+          "label": "Box 5, price from a two-person shop",
+          "shape": {
+            "x": 484,
+            "y": 344,
+            "w": 192,
+            "h": 48
+          },
+          "rationale": "The maker directly. A small shop with no dealers or reps has to be asked itself."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "rep",
+          "label": "Factory sales rep"
+        },
+        {
+          "id": "maker",
+          "label": "The maker directly"
+        },
+        {
+          "id": "dealer",
+          "label": "Full-service dealer"
+        },
+        {
+          "id": "mart",
+          "label": "Merchandise mart"
+        },
+        {
+          "id": "assoc",
+          "label": "Trade association"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rep": "4",
+        "maker": "5",
+        "dealer": "2",
+        "mart": "1",
+        "assoc": "3"
+      }
+    },
+    "explanation": "Each trade source does a different job. A mart is for seeing many lines at once. A full-service dealer handles the order, delivery and installation. A factory rep speaks for one maker and can ask it for a special size, but does not usually deliver or install. A trade association gives information without promoting one brand. A small workshop without a sales network has to be contacted itself.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Trade Sources; ch. 19, Trade Associations",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2311",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "Two food banks are merging and will share one new building. Each has rooms full of desks, shelving and tables bought at different times. The board wants to reuse as much as it sensibly can and has asked for a furniture budget. No one has a list of what either group owns. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Get a dealer's price for a full set of new furniture as an upper limit",
+        "rationale": "A price for everything new says nothing about how much must be bought, which depends on what can be reused."
+      },
+      {
+        "id": "b",
+        "text": "Draw the furniture plan with typical sizes, then look for pieces that match it",
+        "rationale": "Typical sizes may not match what the groups own, so usable pieces could be left out or the plan drawn twice."
+      },
+      {
+        "id": "c",
+        "text": "Set an age limit and sell every piece from either group that is older than that",
+        "rationale": "Age alone does not show condition. Sound pieces could be sold before anyone knows whether they are needed."
+      },
+      {
+        "id": "d",
+        "text": "Count and measure the pieces in both places and record their condition",
+        "rationale": "The list shows what can be reused, what needs repair and what is missing. Both the plan and the budget depend on it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Reuse starts with an inventory. The count, sizes and condition show which pieces can go into the new plan, and the gaps show what has to be bought. Only then can the budget cover new purchases, repairs, storage and moving with any confidence.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), sections 3-4.3 and C-2.4 (item 11)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout (measuring existing furniture)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2312",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A noodle shop open 14 hours a day needs 50 chairs that will last at least six years. The owner found a home-store chair for $89 that looks almost the same as the $168 chair the designer proposed. Both are comfortable and easy to clean. Which fact about the $168 chair is the BEST reason to pay more?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It comes in eight more stain colors than the $89 chair",
+        "rationale": "More colors do not matter, since the two chairs already look almost the same."
+      },
+      {
+        "id": "b",
+        "text": "It is tested and warranted for restaurant use",
+        "rationale": "The chair is proven for the wear this shop will give it, and the owner is covered if it fails."
+      },
+      {
+        "id": "c",
+        "text": "It weighs five pounds more than the $89 chair",
+        "rationale": "Weight does not prove strength. A heavy chair can still have weak joints, and it is harder for staff to move."
+      },
+      {
+        "id": "d",
+        "text": "It has won awards from two national design magazines",
+        "rationale": "Awards mostly recognize appearance and ideas. They do not show how the chair stands up to daily use."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Compare products by the use they are built and warranted for. A chair made for a home may get a few sittings a day, while this one will get dozens. Test results and a warranty that apply to restaurant use are evidence that the chair will last six years. If the cheaper chair had to be replaced once, 50 chairs would cost about $178 per seat before any lost time.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Standards; ch. 20, Selection Criteria; Warranties",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2313",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The owner of a steakhouse bought 14 brass pendant lights at a workshop abroad and wants them wired over the booths. They carry no safety mark of any kind. The local electrical inspector will not pass a light fixture without independent proof that it meets the safety standards used in the United States. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have an electrician replace the sockets and wire with parts that carry a safety mark",
+        "rationale": "Marked parts have been tested as parts. They do not show that the finished pendant is safe."
+      },
+      {
+        "id": "b",
+        "text": "Get a signed letter from the workshop describing how it made and checked the pendants",
+        "rationale": "The workshop is judging its own product, so the letter is not independent proof."
+      },
+      {
+        "id": "c",
+        "text": "Fit low-wattage LED lamps so that the pendants cannot overheat",
+        "rationale": "LED lamps lower the heat but prove nothing about the wiring, the grounding or the body of the fixture."
+      },
+      {
+        "id": "d",
+        "text": "Have a recognized testing laboratory examine and label the pendants",
+        "rationale": "An independent laboratory checks the complete fixture, and its label gives the inspector the proof required."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Light fixtures from other countries or from custom makers may never have been tested to the standards used here. A testing laboratory can evaluate the finished fixture and label it. The time and cost of the evaluation, and the risk of failure, belong in the discussion before a client buys unmarked fixtures.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "33, 387",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2314",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A college is buying new sofas for the lounge of a residence hall. No construction is planned. The city has adopted both the International Building Code and the International Fire Code. The designer needs to know whether the sofas must pass a flammability test. Where should the designer look FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the fire code, in its chapter on finishes, decoration and furnishings",
+        "rationale": "The fire code covers the contents of a building in use, including upholstered furniture, and sorts the rules by type of occupancy."
+      },
+      {
+        "id": "b",
+        "text": "In the building code, in its chapter on wall, ceiling and floor finishes",
+        "rationale": "That chapter covers finishes fixed to the building. Requirements for loose furniture are not there."
+      },
+      {
+        "id": "c",
+        "text": "In the sofa maker's brochure, under its list of test results",
+        "rationale": "The brochure shows which tests a sofa has passed, not which ones this building requires."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Furniture is not part of the construction, so the building code is the wrong place to look. The fire code regulates contents such as upholstered furniture and mattresses, and special requirements can apply to particular occupancies. Once the required test is known, the designer can compare it with the results in the maker's literature.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "486-487",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2315",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A shelter for families is buying a tall dresser for each of its 20 bedrooms. Many of the children who stay there are under six. The staff worry that a child will pull out the drawers and climb them. Which specification MOST reliably keeps a dresser from falling on a child?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dresser fastened to the wall framing with the maker's hardware",
+        "rationale": "The connection holds the dresser even when the drawers are open and a child's weight pulls it forward."
+      },
+      {
+        "id": "b",
+        "text": "A dresser made of solid oak, which is much heavier than laminate",
+        "rationale": "Open drawers and a climbing child can still move the balance point past the front legs, and a heavier piece does more harm."
+      },
+      {
+        "id": "c",
+        "text": "A dresser with a warning label and a leaflet for each family",
+        "rationale": "Small children cannot read a label, and tired parents may miss it. It does nothing to hold the dresser."
+      },
+      {
+        "id": "d",
+        "text": "A dresser set on carpet, with the heaviest items kept in the bottom drawer",
+        "rationale": "This depends on every family packing the drawers in the right way, and nothing holds the dresser when a child climbs it."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Tall storage needs a physical connection to the building wherever children may climb it. Weight, labels and careful packing reduce the risk only when conditions are right. The designer should put the anchors in the furniture specification, make someone responsible for installing them and check that the wall offers solid framing or blocking to fasten to.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA Child Care Center Directors' Desk Guide (2022), page 22: tall furniture must be secured to the wall or to other furniture",
+        "url": "https://www.gsa.gov/system/files/Child_Care_Center_Directors_Desk_Guide_2022_(1).pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 3.3.2 (items g and h)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Child Care Center Design Guide, PBS-140 (July 2003), pages 7-6 and 7-10 (securing storage against tipping)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2316",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A radio station has replaced the carpet in its studio with a smooth rubber floor. The hosts kept their chairs, which roll on hard casters made for carpet. Now the chairs slide away too easily, rattle on the air and leave marks. The hosts still need to roll between two microphones. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace the casters with fixed glides",
+        "rationale": "Glides would stop the rolling, but the hosts have to move between two microphones."
+      },
+      {
+        "id": "b",
+        "text": "Replace the casters with ones made for smooth, hard floors",
+        "rationale": "These casters are matched to the new floor, and the chairs can still roll between the two microphones."
+      },
+      {
+        "id": "c",
+        "text": "Replace the casters with larger ones of the same type",
+        "rationale": "A larger caster of the same type is still made for carpet, so the cause of the trouble stays."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A chair and its floor have to be chosen together. The casters on these chairs were made for carpet, and the floor is now smooth rubber. The remedy is to change the caster to one made for the new surface and keep the chair mobile, because the hosts need to roll. A change of floor finish is a good moment to check the casters and glides on all the furniture that will stay.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 2.2 (casters and glides to suit the floor material)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating brochure (March 2022), seating pages: hard wheels for carpeted floors; task stool with seat height adjustment and adjustable foot ring",
+        "url": "https://www.gsa.gov/system/files/ErgoSeatingBrochure_March_2022.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DHA Performance Criteria 12 52 00 Seating (September 2021), section 2.1: casters chosen for the installed floor finish; adjustable foot ring on task stools",
+        "url": "https://www.wbdg.org/FFC/DHA/DHA%2012%2052%2000.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2317",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A nature center is buying one table for its map room, where visitors spread out trail maps. Someone using a wheelchair must be able to roll up to a long side and work facing the table. The client wants to meet the 2010 ADA Standards for that approach: clear space under the table at least 30 inches wide, with at least 27 inches of height for the knees and at least 17 inches of depth for the feet. Which table should the designer choose?",
+    "exhibit": {
+      "file": "exhibits/bank-ff-3-map-tables.svg",
+      "width": 700,
+      "height": 480,
+      "alt": "Front views of four tables, each with its top 30 inches above the floor. Table A has four legs and a deep frame under the top: open width 56 inches, open height under the frame 25 inches, open depth 24 inches. Table B has a leg at each end joined by a low crossbar: open width 56 inches, open height 28 inches, open depth to the crossbar 10 inches. Table C is a short table with four legs: open width 26 inches, open height 28 inches, open depth 24 inches. Table D has two columns on small feet: open width between the feet 34 inches, open height 28 inches, open depth 24 inches.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Table A, four legs with a deep frame",
+          "shape": {
+            "x": 155,
+            "y": 44,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "There is plenty of width and depth, but the frame leaves only 25 inches of height, so knees would hit it."
+        },
+        {
+          "id": "B",
+          "label": "Table B, end legs with a crossbar",
+          "shape": {
+            "x": 505,
+            "y": 44,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The width and height work, but the low crossbar stops the feet and footrests 10 inches in."
+        },
+        {
+          "id": "C",
+          "label": "Table C, short table with four legs",
+          "shape": {
+            "x": 155,
+            "y": 254,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The height and depth work, but the 26 inches between the legs is too narrow for the wheelchair."
+        },
+        {
+          "id": "D",
+          "label": "Table D, two columns",
+          "shape": {
+            "x": 505,
+            "y": 254,
+            "w": 40,
+            "h": 34
+          },
+          "rationale": "The 34-inch width, 28-inch height and 24-inch depth all meet the three minimums."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "A table's usable space depends on what is under it, not on the size of its top. The three limits work together, and one failure is enough to rule a table out. Table A fails on height, Table B on depth and Table C on width. Table D is the only one that clears all three, even though its opening is narrower than that of A or B. The Standards allow the knee space to become shallower as it rises, but that does not affect the choice here, because the space under Table D is 28 inches high for its full depth.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "2010 ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "306.2.3",
+        "statement": "Where toe clearance is required as part of a clear floor space, it must reach at least 17 inches under the element.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "2010 ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "306.3.1 and 306.3.3",
+        "statement": "Knee clearance is measured from 9 to 27 inches above the floor. It must be at least 11 inches deep at the 9-inch height and at least 8 inches deep at the 27-inch height.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "2010 ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "306.2.5 and 306.3.5",
+        "statement": "Knee clearance and toe clearance must each be at least 30 inches wide.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "2010 ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "902.2 and 902.3",
+        "statement": "Dining and work surfaces need a clear floor space for a forward approach with knee and toe clearance, and a top 28 to 34 inches above the floor.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "U.S. Access Board, ADA Accessibility Standards, sections 306 and 902",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; ADA 306.2, 306.3 and 902 read again at access-board.gov."
+    }
+  },
+  {
+    "id": "FF-2318",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A law office that prepares wills is replacing the seats in its waiting area. Most visitors are in their seventies and eighties and wait about ten minutes. The staff often see people struggle to get up from the present sofas. Four designs suit the budget and the look of the room. Which one should fill MOST of the seats?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low lounge chair with a deep, soft cushion and wide padded arms",
+        "rationale": "People sink into a low, soft seat, so their hips end up below their knees and rising takes more effort, even with arms."
+      },
+      {
+        "id": "b",
+        "text": "Long upholstered bench with a firm cushion and no back or arms",
+        "rationale": "The firm cushion helps, but there is nothing to push on when rising and nothing to lean against."
+      },
+      {
+        "id": "c",
+        "text": "Upright chair with a firm, slightly raised seat and arms",
+        "rationale": "The firm, higher seat keeps the hips up, and the arms give people something to push on as they stand."
+      },
+      {
+        "id": "d",
+        "text": "Swivel tub chair with a firm cushion and low, curved arms",
+        "rationale": "A seat that turns can move just as a person shifts weight to stand, and low arms give little help."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Choose seating for the people who will use it and for the hardest moment of use, which here is standing up. A firm cushion, a slightly higher seat, a supportive back and arms at a useful height all make rising easier. A few chairs without arms should still be offered for people who need more width.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 6, Facilities in Buildings, section 6.5 (seating), pages 14 and 15",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 2, Entrances and Horizontal Circulation, page 24 (firm padded seats, backrests and armrests, some chairs without arms)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Types of Furniture (seating); Selection Criteria",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2319",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "In a bus pass office, clerks work behind a 42-inch-high counter so that they are at eye level with standing customers. The counter is staying. Clerks of very different heights share the same places and now want to sit for their six-hour shifts. A separate low window serves customers who need one. Which seat should the designer specify behind the high counter?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Standard desk chair with a fully adjustable back, set to its highest position",
+        "rationale": "A desk chair is made for a desk. Even at its highest setting it leaves the clerk too low for a 42-inch counter."
+      },
+      {
+        "id": "b",
+        "text": "Drafting-height chair with an adjustable seat, back and foot ring",
+        "rationale": "It reaches the high counter, adjusts to each clerk and gives the feet a support they could not find on the floor."
+      },
+      {
+        "id": "c",
+        "text": "Padded bar stool with a back and a fixed seat height made for 42-inch counters",
+        "rationale": "The average height may be right, but one fixed seat and footrest cannot suit clerks of very different heights for six hours."
+      },
+      {
+        "id": "d",
+        "text": "Leaning stool with a sloped seat that adjusts to each clerk's height",
+        "rationale": "It supports someone who is half standing for a short time. The legs still carry much of the load, which is tiring over a full shift."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The seat, the work surface and the support for the feet form one system. If the counter is fixed high, the seat must rise to it, and then the feet no longer reach the floor. An adjustable foot ring restores that support. Because clerks of different heights share the places, the seat and the ring must both adjust.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Ergonomics",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating brochure (March 2022), seating pages: hard wheels for carpeted floors; task stool with seat height adjustment and adjustable foot ring",
+        "url": "https://www.gsa.gov/system/files/ErgoSeatingBrochure_March_2022.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DHA Performance Criteria 12 52 00 Seating (September 2021), section 2.1: casters chosen for the installed floor finish; adjustable foot ring on task stools",
+        "url": "https://www.wbdg.org/FFC/DHA/DHA%2012%2052%2000.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2320",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A chess hall is about to order 80 chairs. Two models remain. They cost the same, have passed the same strength tests and both suit the room. Players range from teenagers to retirees, and a tournament game can last five hours. Comfort over a whole game will decide the choice. Both makers will lend chairs for two weeks. How should the designer settle it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Visit both showrooms with the owner and sit in each chair for several minutes",
+        "rationale": "A few minutes with one or two people shows first impressions. It cannot show how a chair feels in the fifth hour or to other bodies."
+      },
+      {
+        "id": "b",
+        "text": "Compare the foam density and the seat dimensions on the two makers' data sheets",
+        "rationale": "The numbers help to narrow a list, but they do not show how a cushion and shape work together over hours of sitting."
+      },
+      {
+        "id": "c",
+        "text": "Ask the two makers for ratings from other customers who bought the chairs",
+        "rationale": "Those customers may use the chairs for short meetings or meals, and the makers choose whose comments to share."
+      },
+      {
+        "id": "d",
+        "text": "Borrow samples of each and have players of varied size and age use them for full games",
+        "rationale": "The chairs are judged by the people who will use them, for the length of time that matters."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A trial should copy the real use. Discomfort from pressure and poor back support builds up over time and differs with body size, so a short sit by the owner can be misleading. A loan costs little next to an order for 80 chairs. The samples should be requested early, because arranging them takes time.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Samples and Mockups; ch. 20, Selection Criteria; ch. 4, Human Factors: Anthropometrics",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2321",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-253",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Using the exhibit, which sofa can be delivered to the club's lounge in time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alder",
+        "rationale": "It arrives early and is slim enough for the doorways, but one piece is 92 inches long and the limit is 78."
+      },
+      {
+        "id": "b",
+        "text": "Birch",
+        "rationale": "It is short enough and arrives first, but its smallest dimension is 36 inches and the doorways are 34."
+      },
+      {
+        "id": "c",
+        "text": "Cedar",
+        "rationale": "Each half is 46 inches long, its 32-inch height passes a 34-inch doorway on its side, and it arrives in 11 weeks."
+      },
+      {
+        "id": "d",
+        "text": "Dune",
+        "rationale": "The small sections pass easily, but they arrive in 17 weeks, after the 14-week limit."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A sofa has to pass three checks here: length, doorway and date. Unscrewing the legs of Alder makes it lower but not shorter. Birch looks compact, yet no side of it is under 34 inches. Dune is the easiest to carry but comes too late. Cedar is the only one that passes all three.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), sections 1.3 and 3.1",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Initial Selection (budget and lead time); ch. 20, Fixture and Equipment Integration (space and delivery time)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2322",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-253",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "All four chairs below fit the budget, the route and the schedule. Which one suits the main room BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Upholstered oak chair, 26 pounds, stacks 3 high",
+        "rationale": "It is comfortable, but 96 heavy chairs in short stacks mean a long night for two people and a lot of floor in the closet."
+      },
+      {
+        "id": "b",
+        "text": "Molded plywood folding chair, 8 pounds, 40 to a cart",
+        "rationale": "It is the quickest to clear away, but it repeats the hard seats that guests complained about."
+      },
+      {
+        "id": "c",
+        "text": "Padded swivel chair on casters, 31 pounds, does not stack",
+        "rationale": "It rolls easily, but 96 chairs that do not stack would need far more room than a closet offers."
+      },
+      {
+        "id": "d",
+        "text": "Padded steel chair, 12 pounds, stacks 10 to a cart",
+        "rationale": "The padding suits a two-hour show, and two people can roll 96 chairs away in about ten loads."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The chair has two groups of users. Guests need a padded seat for two hours, and two employees have to clear 96 chairs every night. Only the padded, light, stacking chair with a cart serves both. A chair that is chosen for the guests alone, or for the staff alone, fails the other group.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Types of Furniture (seating); Selection Criteria",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2323",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-253",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The client is ready to approve the furniture budget using the dealer's present quote. What should the designer do before the client signs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Advise the client to sign now and let the contingency cover any difference",
+        "rationale": "The change is already known. A contingency is for surprises, and the client would approve a figure that is probably wrong."
+      },
+      {
+        "id": "b",
+        "text": "Have the dealer price two Sunday mornings, and reserve the elevator for them",
+        "rationale": "The client then approves the real cost, and the two mornings are secured within the 14 weeks."
+      },
+      {
+        "id": "c",
+        "text": "Have the dealer deliver to the street-level lobby and carry pieces up during the week",
+        "rationale": "The landlord allows furniture in the elevator only on Sundays, so the pieces would be stranded in the lobby."
+      },
+      {
+        "id": "d",
+        "text": "Move the delivery to the last Sunday before opening, so that one trip is enough",
+        "rationale": "The dealer expects to need two mornings, and the last Sunday would be after the 14-week limit."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A building's rules for deliveries affect both cost and schedule. The present quote assumes one weekday, which the landlord does not allow. Weekend labor and a second trip are likely to cost more, so the price should be corrected before approval. The elevator time must be reserved early because the club can use only two short windows.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Rules, Regulations, and Standards for Leased Buildings (service access and freight elevator)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 3.1 (scheduling elevators and docks)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), section 3-4 (known additional costs)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  },
+  {
+    "id": "FF-2324",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-253",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The owner wants a small glowing lamp on every table in the main room during shows. How should the designer provide them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechargeable lamps that go on a charging cart in the closet",
+        "rationale": "They need no wiring at the tables, travel with the nightly clearing and charge at the outlets in the closet."
+      },
+      {
+        "id": "b",
+        "text": "Plug-in lamps with cords run under rugs to the wall outlets",
+        "rationale": "Cords under rugs wear unseen and can trip people, and they would have to be laid and taken up every day."
+      },
+      {
+        "id": "c",
+        "text": "Plug-in lamps with a flush floor outlet below each table",
+        "rationale": "The sprung dance floor may not be cut, and the tables may not return to the same spots each night."
+      },
+      {
+        "id": "d",
+        "text": "Wired lamps built into tables that link end to end from the wall",
+        "rationale": "Linked tables would have to be connected and taken apart every day, and they would replace the small separate tables with long rows."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Power for movable furniture has to suit how often the furniture moves and what the building allows. These tables are cleared every night, the floor may not be cut and the outlets are only on the side walls. Battery lamps avoid all three problems, and the closet outlets make charging part of the nightly routine. The designer should check that the battery lasts through an evening of shows.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration; ch. 4, Checklist of Required Information: Furnishings and Equipment",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "NPS Reference Manual 50B, chapter 45, Office Safety: Use of Extension Cords (no tripping hazard, no damage to the cord)",
+        "url": "https://www.nps.gov/subjects/policy/upload/RM-50B_Chp45_Office_Safety-508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; sources reopened."
+    }
+  }
+]

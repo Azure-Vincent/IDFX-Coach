@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="480" fill="#ffffff"/>
+<text x="24" y="24" font-size="15" fill="#1d2624">Four tables seen from the long side. Every top is 30 in above the floor.</text>
+<g stroke="#1d2624" stroke-width="1.5" fill="#eef2f1">
+<!-- A: 66 long, scale 3 per in; floor y=180, top y=90 -->
+<rect x="76" y="90" width="198" height="6"/><rect x="82" y="96" width="186" height="9"/><rect x="82" y="105" width="9" height="75"/><rect x="259" y="105" width="9" height="75"/>
+<!-- B: 72 long trestle with crossbar -->
+<rect x="417" y="90" width="216" height="6"/><rect x="432" y="96" width="9" height="84"/><rect x="609" y="96" width="9" height="84"/><rect x="441" y="156" width="168" height="9"/>
+<!-- C: 34 long four legs; floor y=390, top y=300 -->
+<rect x="124" y="300" width="102" height="6"/><rect x="127" y="306" width="9" height="84"/><rect x="214" y="306" width="9" height="84"/>
+<!-- D: 72 long, two columns -->
+<rect x="417" y="300" width="216" height="6"/><rect x="450" y="306" width="12" height="78"/><rect x="588" y="306" width="12" height="78"/><rect x="438" y="384" width="36" height="6"/><rect x="576" y="384" width="36" height="6"/>
+</g>
+<g stroke="#7b8984" stroke-width="2"><line x1="40" y1="180" x2="320" y2="180"/><line x1="386" y1="180" x2="664" y2="180"/><line x1="40" y1="390" x2="320" y2="390"/><line x1="386" y1="390" x2="664" y2="390"/></g>
+<g font-size="17" font-weight="bold" text-anchor="middle" fill="#1d2624"><text x="175" y="66">A</text><text x="525" y="66">B</text><text x="175" y="276">C</text><text x="525" y="276">D</text></g>
+<g font-size="14" fill="#1d2624">
+<text x="40" y="200">Open width between legs: 56 in</text><text x="40" y="219">Open height under frame: 25 in</text><text x="40" y="238">Open depth from edge: 24 in</text>
+<text x="386" y="200">Open width between legs: 56 in</text><text x="386" y="219">Open height under top: 28 in</text><text x="386" y="238">Open depth to crossbar: 10 in</text>
+<text x="40" y="410">Open width between legs: 26 in</text><text x="40" y="429">Open height under top: 28 in</text><text x="40" y="448">Open depth from edge: 24 in</text>
+<text x="386" y="410">Open width between feet: 34 in</text><text x="386" y="429">Open height under top: 28 in</text><text x="386" y="448">Open depth from edge: 24 in</text></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="270" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" font-weight="bold" fill="#1d2624">Lounge sofas under consideration</text>
+<g font-size="15" fill="#1d2624">
+<g font-weight="bold"><text x="24" y="66">Sofa</text><text x="104" y="66">How it is delivered</text><text x="368" y="66">Largest piece, L x D x H</text><text x="580" y="66">Arrives in</text></g>
+<line x1="24" y1="76" x2="676" y2="76" stroke="#1d2624" stroke-width="1.4"/>
+<text x="24" y="104">Alder</text><text x="104" y="104">One piece, legs unscrewed</text><text x="368" y="104">92 x 33 x 26 in</text><text x="580" y="104">8 weeks</text>
+<line x1="24" y1="118" x2="676" y2="118" stroke="#b9c3c0"/>
+<text x="24" y="146">Birch</text><text x="104" y="146">One piece</text><text x="368" y="146">74 x 38 x 36 in</text><text x="580" y="146">6 weeks</text>
+<line x1="24" y1="160" x2="676" y2="160" stroke="#b9c3c0"/>
+<text x="24" y="188">Cedar</text><text x="104" y="188">Two halves, bolted on site</text><text x="368" y="188">46 x 35 x 32 in</text><text x="580" y="188">11 weeks</text>
+<line x1="24" y1="202" x2="676" y2="202" stroke="#b9c3c0"/>
+<text x="24" y="230">Dune</text><text x="104" y="230">Three sections, clipped on site</text><text x="368" y="230">31 x 33 x 30 in</text><text x="580" y="230">17 weeks</text>
+<line x1="24" y1="244" x2="676" y2="244" stroke="#1d2624" stroke-width="1.4"/></g>
+</svg>

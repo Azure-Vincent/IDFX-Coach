@@ -1,0 +1,19 @@
+[
+  {
+    "id": "VG-253",
+    "title": "Comedy club above the shops",
+    "scenario": [
+      "A comedy club is moving to the third floor of a former shirt factory. It will open in 15 weeks, and all of the furniture must be in the building within 14 weeks. The furniture order can be placed today.",
+      "The mover has checked the route from the street. No single piece longer than 78 inches can be brought up by the elevator or the stairs. Every doorway on the route is 34 inches wide in the clear. A piece may be turned on its side or its end, but one of its three dimensions must be small enough to pass through the doorways.",
+      "The landlord allows furniture in the elevator only on Sundays from 8 a.m. to noon, and the elevator must be reserved. The dealer's quote is based on one full weekday for delivery and installation. The dealer now thinks the job will take two Sunday mornings.",
+      "The main room seats 96 people at small tables. Shows last about two hours, and guests at the old club complained about its hard seats. A dance school uses the same floor every morning. After each show, two employees will clear all the chairs and tables into a closet next to the room.",
+      "The closet has several outlets. The main room has outlets on the side walls only. The floor is a new sprung dance floor that may not be cut."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-ff-3-club-sofas.svg",
+      "width": 700,
+      "height": 270,
+      "alt": "Table of four lounge sofas. Alder is delivered in one piece with the legs unscrewed, largest piece 92 inches long, 33 deep and 26 high, and arrives in 8 weeks. Birch is delivered in one piece, 74 inches long, 38 deep and 36 high, and arrives in 6 weeks. Cedar is delivered as two halves that are bolted on site, largest piece 46 inches long, 35 deep and 32 high, and arrives in 11 weeks. Dune is delivered as three sections that are clipped on site, largest piece 31 inches long, 33 deep and 30 high, and arrives in 17 weeks."
+    }
+  }
+]

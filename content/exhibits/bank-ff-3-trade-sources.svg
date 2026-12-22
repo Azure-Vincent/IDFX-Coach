@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="410" fill="#ffffff"/>
+<text x="24" y="32" font-size="16" font-weight="bold" fill="#1d2624">What the team needs</text>
+<text x="500" y="32" font-size="16" font-weight="bold" fill="#1d2624">Go to</text>
+<g stroke="#b9c3c0" stroke-width="1.2"><line x1="24" y1="44" x2="676" y2="44"/><line x1="24" y1="116" x2="676" y2="116"/><line x1="24" y1="188" x2="676" y2="188"/><line x1="24" y1="260" x2="676" y2="260"/><line x1="24" y1="332" x2="676" y2="332"/><line x1="24" y1="404" x2="676" y2="404"/></g>
+<g font-size="16" font-weight="bold" fill="#1d2624"><text x="26" y="86">1</text><text x="26" y="158">2</text><text x="26" y="230">3</text><text x="26" y="302">4</text><text x="26" y="374">5</text></g>
+<g font-size="15" fill="#1d2624">
+<text x="54" y="76">Sit in lounge chairs from a dozen makers in</text><text x="54" y="98">a single afternoon</text>
+<text x="54" y="148">Place one order for chairs from three makers,</text><text x="54" y="170">with delivery and installation included</text>
+<text x="54" y="220">Learn what a chair durability test measures,</text><text x="54" y="242">from a body that favors no single brand</text>
+<text x="54" y="292">Ask one large factory whether it will build its</text><text x="54" y="314">standard table in a special length</text>
+<text x="54" y="364">Get a price for hand-turned stools from a</text><text x="54" y="386">two-person shop that sells only direct</text></g>
+<g fill="#f3f6f5" stroke="#7b8984" stroke-width="1.3"><rect x="484" y="56" width="192" height="48"/><rect x="484" y="128" width="192" height="48"/><rect x="484" y="200" width="192" height="48"/><rect x="484" y="272" width="192" height="48"/><rect x="484" y="344" width="192" height="48"/></g>
+</svg>
