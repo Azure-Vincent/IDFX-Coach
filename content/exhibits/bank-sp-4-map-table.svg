@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624" viewBox="0 0 700 394">
+<rect width="700" height="464" fill="#fff" stroke="none"/>
+<g transform="translate(0 -70)">
+<line x1="24" y1="106" x2="24" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="60" y1="106" x2="60" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="96" y1="106" x2="96" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="132" y1="106" x2="132" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="168" y1="106" x2="168" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="204" y1="106" x2="204" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="240" y1="106" x2="240" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="276" y1="106" x2="276" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="312" y1="106" x2="312" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="348" y1="106" x2="348" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="384" y1="106" x2="384" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="420" y1="106" x2="420" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="456" y1="106" x2="456" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="492" y1="106" x2="492" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="528" y1="106" x2="528" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="564" y1="106" x2="564" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="600" y1="106" x2="600" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="636" y1="106" x2="636" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="672" y1="106" x2="672" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="106" x2="672" y2="106" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="142" x2="672" y2="142" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="178" x2="672" y2="178" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="214" x2="672" y2="214" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="250" x2="672" y2="250" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="286" x2="672" y2="286" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="322" x2="672" y2="322" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="358" x2="672" y2="358" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="394" x2="672" y2="394" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="430" x2="672" y2="430" stroke="#dfe5e3" stroke-width="1" />
+<line x1="24" y1="106" x2="672" y2="106" stroke="#1d2624" stroke-width="4" />
+<line x1="24" y1="430" x2="672" y2="430" stroke="#1d2624" stroke-width="4" />
+<text x="24" y="90" text-anchor="start" >Ceiling</text>
+<text x="24" y="452" text-anchor="start" >Floor</text>
+<text x="672" y="452" text-anchor="end" >Each grid square is 1 ft</text>
+<circle cx="228" cy="250" r="20" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M214 270 L206 350 L212 430 M240 268 L246 350 L240 430 M214 270 Q227 262 240 268" fill="none" stroke="#1d2624" stroke-width="2" />
+<circle cx="240" cy="250" r="4" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<text x="200" y="240" text-anchor="end" >Eye</text>
+<rect x="276" y="322" width="216" height="10" fill="#d3dad7" stroke="#1d2624" stroke-width="1.5" />
+<line x1="290" y1="332" x2="290" y2="430" stroke="#1d2624" stroke-width="1.5" />
+<line x1="478" y1="332" x2="478" y2="430" stroke="#1d2624" stroke-width="1.5" />
+<text x="384" y="356" text-anchor="middle" >Glass table top</text>
+<line x1="240" y1="250" x2="294" y2="322" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M286 314 L302 330 M302 314 L286 330" fill="none" stroke="#1d2624" stroke-width="2.2" />
+<text x="306" y="312" text-anchor="start" >Point X</text>
+<rect x="136" y="106" width="28" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="280" y="106" width="28" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="442" y="106" width="28" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="604" y="106" width="28" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+</g>
+</svg>

@@ -754,7 +754,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve after revision matched; net and gross use agrees with guidebook pp. 103-104 and the 2021 IBC definitions. Factors are made up."
+    }
   },
   {
     "id": "PR-2112",
@@ -855,7 +860,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve after revision matched; guidebook pp. 100 and 106 and 2021 IBC section 1004 support the key."
+    }
   },
   {
     "id": "PR-2114",
@@ -1151,7 +1161,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve after revision matched; PPI ch. 1, Proxemics, supports the key."
+    }
   },
   {
     "id": "PR-2119",

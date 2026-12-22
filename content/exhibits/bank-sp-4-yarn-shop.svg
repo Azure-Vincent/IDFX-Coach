@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624" viewBox="0 0 700 466">
+<rect width="700" height="466" fill="#fff" stroke="none"/>
+<rect x="24" y="24" width="652" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="24" y="24" width="8" height="412" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="668" y="24" width="8" height="412" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="24" y="428" width="276" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="370" y="428" width="306" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<line x1="300" y1="432" x2="300" y2="366" stroke="#1d2624" stroke-width="1.5" />
+<path d="M300 366 A66 66 0 0 1 366 432" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="40" y="32" width="620" height="26" fill="#e8ecea" stroke="#1d2624" stroke-width="1.5" />
+<line x1="102" y1="32" x2="102" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="164" y1="32" x2="164" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="226" y1="32" x2="226" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="288" y1="32" x2="288" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="350" y1="32" x2="350" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="412" y1="32" x2="412" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="474" y1="32" x2="474" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="536" y1="32" x2="536" y2="58" stroke="#7b8984" stroke-width="1" />
+<line x1="598" y1="32" x2="598" y2="58" stroke="#7b8984" stroke-width="1" />
+<text x="350" y="78" text-anchor="middle" >Yarn shelves, floor to ceiling, stocked by color</text>
+<rect x="60" y="190" width="38" height="190" fill="#d3dad7" stroke="#1d2624" stroke-width="1.5" />
+<text x="112" y="200" text-anchor="start" >Cutting counter,</text>
+<text x="112" y="218" text-anchor="start" >built in</text>
+<rect x="285" y="176" width="64" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="375" y="176" width="64" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="285" y="292" width="64" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="375" y="292" width="64" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="362" y="166" text-anchor="middle" >Display tables, moved monthly</text>
+<rect x="520" y="196" width="34" height="34" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.2" rx="6"/>
+<rect x="606" y="196" width="34" height="34" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.2" rx="6"/>
+<rect x="520" y="318" width="34" height="34" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.2" rx="6"/>
+<rect x="606" y="318" width="34" height="34" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.2" rx="6"/>
+<text x="580" y="166" text-anchor="middle" >Armchairs, customers</text>
+<text x="580" y="184" text-anchor="middle" >pull into new groups</text>
+<text x="580" y="188" text-anchor="middle" ></text>
+<circle cx="580" cy="214" r="6" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="577" y1="211" x2="577" y2="217" stroke="#1d2624" stroke-width="1" />
+<line x1="583" y1="211" x2="583" y2="217" stroke="#1d2624" stroke-width="1" />
+<circle cx="580" cy="336" r="6" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="577" y1="333" x2="577" y2="339" stroke="#1d2624" stroke-width="1" />
+<line x1="583" y1="333" x2="583" y2="339" stroke="#1d2624" stroke-width="1" />
+<text x="580" y="378" text-anchor="middle" >Outlets in the floor</text>
+<text x="335" y="456" text-anchor="middle" >Entry</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624" viewBox="0 0 700 480">
+<rect width="700" height="480" fill="#fff" stroke="none"/>
+<rect x="130" y="64" width="500" height="46" fill="#d3dad7" stroke="#1d2624" stroke-width="1.5" />
+<text x="120" y="92" text-anchor="end" >Structure</text>
+<line x1="130" y1="152" x2="618" y2="152" stroke="#1d2624" stroke-width="3" />
+<text x="120" y="157" text-anchor="end" >Ceiling</text>
+<line x1="130" y1="440" x2="640" y2="440" stroke="#1d2624" stroke-width="4" />
+<text x="120" y="445" text-anchor="end" >Floor</text>
+<rect x="610" y="110" width="12" height="330" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="500" y="110" width="48" height="27" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<line x1="500" y1="110" x2="548" y2="137" stroke="#1d2624" stroke-width="1" />
+<line x1="548" y1="110" x2="500" y2="137" stroke="#1d2624" stroke-width="1" />
+<rect x="560" y="110" width="34" height="9" fill="#7b8984" stroke="#1d2624" stroke-width="1" />
+<rect x="535" y="332" width="75" height="8" fill="#e8ecea" stroke="#1d2624" stroke-width="1.5" />
+<rect x="541" y="340" width="69" height="92" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<text x="500" y="466" text-anchor="middle" >Kitchen counter and person, seen from the side</text>
+<circle cx="486" cy="262" r="17" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M484 279 Q470 320 476 370 L472 438 M476 370 L488 438 M482 292 L506 326 L548 326" fill="none" stroke="#1d2624" stroke-width="2.2" />
+<text x="370" y="22" text-anchor="middle" >Clear depth above the ceiling, under the lowest obstruction</text>
+<text x="340" y="48" text-anchor="middle" >14 in.</text>
+<line x1="340" y1="53" x2="340" y2="62" stroke="#7b8984" stroke-width="1" />
+<text x="436" y="48" text-anchor="middle" >14 in.</text>
+<line x1="436" y1="53" x2="436" y2="62" stroke="#7b8984" stroke-width="1" />
+<text x="518" y="48" text-anchor="middle" >5 in.</text>
+<line x1="518" y1="53" x2="518" y2="62" stroke="#7b8984" stroke-width="1" />
+<text x="577" y="48" text-anchor="middle" >11 in.</text>
+<line x1="577" y1="53" x2="577" y2="62" stroke="#7b8984" stroke-width="1" />
+<line x1="340" y1="112" x2="340" y2="150" stroke="#7b8984" stroke-width="1" />
+<line x1="436" y1="112" x2="436" y2="150" stroke="#7b8984" stroke-width="1" />
+<line x1="518" y1="138" x2="518" y2="150" stroke="#7b8984" stroke-width="1" />
+<line x1="577" y1="120" x2="577" y2="150" stroke="#7b8984" stroke-width="1" />
+</svg>

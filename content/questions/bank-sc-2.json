@@ -630,7 +630,12 @@
       }
     ],
     "usesCodeValue": false,
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve after revision matched; ADA.gov regulation analysis, ADA.gov child care page and guidebook p. 47 support the key."
+    }
   },
   {
     "id": "SC-2212",

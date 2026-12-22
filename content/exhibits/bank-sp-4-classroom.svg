@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624" viewBox="0 0 700 470">
+<rect width="700" height="470" fill="#fff" stroke="none"/>
+<rect x="24" y="24" width="652" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="24" y="24" width="8" height="412" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="668" y="24" width="8" height="412" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="24" y="428" width="176" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="200" y="428" width="476" height="8" fill="#fff" stroke="#1d2624" stroke-width="1.2" />
+<line x1="200" y1="432" x2="676" y2="432" stroke="#1d2624" stroke-width="1" />
+<rect x="196" y="24" width="8" height="276" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<rect x="196" y="366" width="8" height="70" fill="#1d2624" stroke="#1d2624" stroke-width="0" />
+<line x1="204" y1="366" x2="270" y2="366" stroke="#1d2624" stroke-width="1.5" />
+<path d="M270 366 A66 66 0 0 0 204 300" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="340" y="34" width="200" height="6" fill="#7b8984" stroke="#1d2624" stroke-width="1" />
+<text x="440" y="60" text-anchor="middle" >Screen</text>
+<text x="114" y="60" text-anchor="middle" >Exhibit hall</text>
+<circle cx="114" cy="130" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="107" y1="130" x2="121" y2="130" stroke="#1d2624" stroke-width="1" />
+<line x1="114" y1="123" x2="114" y2="137" stroke="#1d2624" stroke-width="1" />
+<circle cx="114" cy="210" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="107" y1="210" x2="121" y2="210" stroke="#1d2624" stroke-width="1" />
+<line x1="114" y1="203" x2="114" y2="217" stroke="#1d2624" stroke-width="1" />
+<circle cx="114" cy="290" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="107" y1="290" x2="121" y2="290" stroke="#1d2624" stroke-width="1" />
+<line x1="114" y1="283" x2="114" y2="297" stroke="#1d2624" stroke-width="1" />
+<circle cx="114" cy="370" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="107" y1="370" x2="121" y2="370" stroke="#1d2624" stroke-width="1" />
+<line x1="114" y1="363" x2="114" y2="377" stroke="#1d2624" stroke-width="1" />
+<rect x="40" y="90" width="16" height="300" fill="#e8ecea" stroke="#1d2624" stroke-width="1" />
+<circle cx="320" cy="86" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="313" y1="86" x2="327" y2="86" stroke="#1d2624" stroke-width="1" />
+<line x1="320" y1="79" x2="320" y2="93" stroke="#1d2624" stroke-width="1" />
+<circle cx="440" cy="86" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="433" y1="86" x2="447" y2="86" stroke="#1d2624" stroke-width="1" />
+<line x1="440" y1="79" x2="440" y2="93" stroke="#1d2624" stroke-width="1" />
+<circle cx="560" cy="86" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="553" y1="86" x2="567" y2="86" stroke="#1d2624" stroke-width="1" />
+<line x1="560" y1="79" x2="560" y2="93" stroke="#1d2624" stroke-width="1" />
+<rect x="310" y="200" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="358" y="200" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="406" y="200" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="454" y="200" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="502" y="200" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="550" y="200" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="310" y="262" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="358" y="262" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="406" y="262" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="454" y="262" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="502" y="262" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<rect x="550" y="262" width="20" height="20" fill="#f1f4f3" stroke="#7b8984" stroke-width="1" rx="4"/>
+<circle cx="300" cy="176" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="293" y1="176" x2="307" y2="176" stroke="#1d2624" stroke-width="1" />
+<line x1="300" y1="169" x2="300" y2="183" stroke="#1d2624" stroke-width="1" />
+<circle cx="300" cy="242" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="293" y1="242" x2="307" y2="242" stroke="#1d2624" stroke-width="1" />
+<line x1="300" y1="235" x2="300" y2="249" stroke="#1d2624" stroke-width="1" />
+<circle cx="440" cy="176" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="433" y1="176" x2="447" y2="176" stroke="#1d2624" stroke-width="1" />
+<line x1="440" y1="169" x2="440" y2="183" stroke="#1d2624" stroke-width="1" />
+<circle cx="440" cy="242" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="433" y1="242" x2="447" y2="242" stroke="#1d2624" stroke-width="1" />
+<line x1="440" y1="235" x2="440" y2="249" stroke="#1d2624" stroke-width="1" />
+<circle cx="580" cy="176" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="573" y1="176" x2="587" y2="176" stroke="#1d2624" stroke-width="1" />
+<line x1="580" y1="169" x2="580" y2="183" stroke="#1d2624" stroke-width="1" />
+<circle cx="580" cy="242" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="573" y1="242" x2="587" y2="242" stroke="#1d2624" stroke-width="1" />
+<line x1="580" y1="235" x2="580" y2="249" stroke="#1d2624" stroke-width="1" />
+<text x="440" y="306" text-anchor="middle" >Audience chairs</text>
+<rect x="300" y="396" width="330" height="20" fill="#e8ecea" stroke="#1d2624" stroke-width="1.5" />
+<text x="465" y="411" text-anchor="middle" >Hive models on a bench</text>
+<circle cx="320" cy="380" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="313" y1="380" x2="327" y2="380" stroke="#1d2624" stroke-width="1" />
+<line x1="320" y1="373" x2="320" y2="387" stroke="#1d2624" stroke-width="1" />
+<circle cx="440" cy="380" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="433" y1="380" x2="447" y2="380" stroke="#1d2624" stroke-width="1" />
+<line x1="440" y1="373" x2="440" y2="387" stroke="#1d2624" stroke-width="1" />
+<circle cx="560" cy="380" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="553" y1="380" x2="567" y2="380" stroke="#1d2624" stroke-width="1" />
+<line x1="560" y1="373" x2="560" y2="387" stroke="#1d2624" stroke-width="1" />
+<text x="440" y="456" text-anchor="middle" >Windows, full width of the room</text>
+<circle cx="60" cy="452" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="53" y1="452" x2="67" y2="452" stroke="#1d2624" stroke-width="1" />
+<line x1="60" y1="445" x2="60" y2="459" stroke="#1d2624" stroke-width="1" />
+<text x="74" y="457" text-anchor="start" >= ceiling light</text>
+</svg>

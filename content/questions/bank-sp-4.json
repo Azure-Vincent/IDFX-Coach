@@ -1,0 +1,1530 @@
+[
+ {
+  "id": "SP-2401",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A chess club hall was sketched with hanging lights that send almost all of their light upward. The owner has now decided to keep the dark stained timber ceiling exactly as it is. A quick test shows about a third of the light the players need on the boards. Which change to the preliminary layout BEST solves this?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Double the number of upward lights, in the same rows",
+    "rationale": "Twice as many lights would still fall short of what the players need, because the dark timber absorbs most of the light sent up to it. The club would also pay for twice the power."
+   },
+   {
+    "id": "b",
+    "text": "Hang the same lights lower, well clear of the timber",
+    "rationale": "The light still has to bounce off the same dark surface before it reaches the boards, so little is gained."
+   },
+   {
+    "id": "c",
+    "text": "Use hanging lights that send most light downward",
+    "rationale": "The light no longer depends on the ceiling. Fixtures with a diffuser or shield will keep the lamps from glaring at players who sit below."
+   },
+   {
+    "id": "d",
+    "text": "Keep the lights and repaint the walls in a pale, matte color",
+    "rationale": "Pale walls help a little, but the light leaves the fixture toward the timber, and most of it is lost there first."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Light sent upward is useful only if the ceiling reflects it. When the ceiling is dark and must stay dark, change the direction of the light, not the number of fixtures. Sending most of it down gets it to the boards, and shielding or diffusing the source controls glare.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Lighting Types: Lighting Systems; Lighting Calculations (surface reflectances)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "SP-2402",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A housing charity approved this intent for its public hall: \"People should feel welcome and at ease the moment they step in.\" The first ceiling plan shows only narrow recessed downlights. The light level on the floor and counters is as planned, but in the 3D view the hall looks like a cave, with dark walls and shadowed faces. Which revision BEST serves the intent?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Choose stronger lamps for all of the recessed downlights",
+    "rationale": "More light would land on the floor, which already has enough. The walls stay dark, and the contrast and facial shadows get harsher."
+   },
+   {
+    "id": "b",
+    "text": "Light the long walls evenly, and soften the light of the downlights",
+    "rationale": "People judge how bright a room is mostly by its walls, and light reflected from the walls also fills in the faces."
+   },
+   {
+    "id": "c",
+    "text": "Add bright spots on the logo and on the plants near the door",
+    "rationale": "A few bright spots against dark walls add drama. They do not make the whole hall read as open, and they do little for faces."
+   },
+   {
+    "id": "d",
+    "text": "Change all the downlights to a warmer light color",
+    "rationale": "A warmer color changes the tint of the same pattern. The walls and faces are still in shadow."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "A room can have enough light on the floor and still feel gloomy. Its brightness is judged largely by vertical surfaces. Lighting the walls evenly makes the hall look brighter and more cheerful, and the reflected light softens shadows on faces, which is what the intent asks for.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 154 (printed Lighting and Electrical Systems p. 148)"
+   },
+   {
+    "id": "WEB",
+    "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+    "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 223"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2403",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "In a restorative yoga room, people lie on their backs for most of each class. The mats move from class to class. The ceiling is pale and matte, and the teacher wants gentle light that can be raised for cleaning. Which preliminary layout is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Recessed downlights with clear lenses, spaced evenly across the whole floor",
+    "rationale": "Someone lying down looks straight into the nearest downlight. With mats that move, no position is safe from it."
+   },
+   {
+    "id": "b",
+    "text": "Frosted glass globes, hung low and centered over the room",
+    "rationale": "The globes would be bright objects in the middle of everyone's view, only a short distance above their faces."
+   },
+   {
+    "id": "c",
+    "text": "Flat diffusing panels, one above each of the usual mat positions",
+    "rationale": "A panel is softer than a bare lamp, but it still puts a bright surface directly above the eyes, and the mats do not stay put."
+   },
+   {
+    "id": "d",
+    "text": "Dimmable, hidden lights along the walls, aimed at the ceiling",
+    "rationale": "The pale ceiling becomes a large, soft source, and no lamp is visible wherever a mat is placed."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Check glare from the position people really use. Here they look at the ceiling, so any visible source overhead is in the line of sight. Light bounced off a pale ceiling from hidden sources spreads the brightness out, and dimming covers both class and cleaning.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+    "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 224 (visual comfort)"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Light Quality; Lighting Systems",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2404",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The plan shows a yarn shop. The owner has told you what stays put and what moves. Place each type of light in the area where it fits the furniture and the task BEST. Use each type once.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-4-yarn-shop.svg",
+   "alt": "Plan of a yarn shop with the entry at the bottom. The whole top wall is covered by floor-to-ceiling shelves of yarn sorted by color; zone 1 is in front of them. On the left is a built-in cutting counter; zone 2 is at the counter. In the center are four display tables, dashed, that are moved monthly; zone 3 is among them. On the right are four armchairs that customers pull into new groups, with two outlets in the floor; zone 4 is among them.",
+   "width": 700,
+   "height": 466,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Zone 1, in front of the top wall",
+     "shape": {
+      "x": 280,
+      "y": 90,
+      "w": 140,
+      "h": 38
+     },
+     "rationale": "The shelves are a tall vertical face, and color matters here. A row of wall washers spreads light from top to bottom."
+    },
+    {
+     "id": "2",
+     "label": "Zone 2, at the left side of the shop",
+     "shape": {
+      "x": 104,
+      "y": 262,
+      "w": 140,
+      "h": 38
+     },
+     "rationale": "The counter is built in, so a light can hang right over it. The shade keeps the lamp out of the eyes of staff and customers."
+    },
+    {
+     "id": "3",
+     "label": "Zone 3, in the center of the shop",
+     "shape": {
+      "x": 290,
+      "y": 232,
+      "w": 140,
+      "h": 38
+     },
+     "rationale": "The tables move every month. Track heads can be shifted and aimed again without opening the ceiling."
+    },
+    {
+     "id": "4",
+     "label": "Zone 4, at the right side of the shop",
+     "shape": {
+      "x": 510,
+      "y": 268,
+      "w": 140,
+      "h": 38
+     },
+     "rationale": "Customers move the chairs. A lamp that plugs into a floor outlet can follow them and puts light by each knitter's hands."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "track",
+     "label": "Adjustable track"
+    },
+    {
+     "id": "floor",
+     "label": "Floor lamps"
+    },
+    {
+     "id": "wash",
+     "label": "Wall washers"
+    },
+    {
+     "id": "pend",
+     "label": "Shaded pendants"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "wash": "1",
+    "pend": "2",
+    "track": "3",
+    "floor": "4"
+   }
+  },
+  "explanation": "Match the light to what it serves and to how fixed that thing is. A wall of goods needs light on the vertical face. A built-in counter can have a light fixed above it. Tables that move need heads that can be moved and aimed. Chairs that customers drag around need lamps that can go with them.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Lighting Types: Recessed, Suspended and Freestanding Fixtures",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Design Process (retail example)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997, older guide)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 7.11 (track lighting where displays change)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2405",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "River pilots study charts under a flat glass table top. The section shows a pilot looking at point X, and four possible positions for a ceiling light. A light in one position would be mirrored in the glass at X and hide the chart from this pilot. Which position is it? Select its letter.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-4-map-table.svg",
+   "alt": "Section through a chart room on a 1 ft grid. The ceiling is 9 ft above the floor. A glass table top is 3 ft above the floor. A standing pilot is at the left end of the table. The pilot's eye is 5 ft above the floor. A dashed line runs from the eye down to point X on the glass, 1.5 ft to the right of the eye. Four light positions are at the ceiling: A is 4 ft to the left of X, B is directly above X, C is 4.5 ft to the right of X, and D is 9 ft to the right of X.",
+   "width": 700,
+   "height": 394,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Position A, ceiling, 4 ft left of X",
+     "shape": {
+      "x": 128,
+      "y": 46,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "This light is behind the pilot. Its reflection at X would travel to the right, away from the pilot's eye."
+    },
+    {
+     "id": "B",
+     "label": "Position B, ceiling, directly above X",
+     "shape": {
+      "x": 272,
+      "y": 46,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "Light arriving straight down at X is reflected straight back up, not toward the eye on the left."
+    },
+    {
+     "id": "C",
+     "label": "Position C, ceiling, 4.5 ft right of X",
+     "shape": {
+      "x": 434,
+      "y": 46,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "The slope from X to this light is 4.5 ft across for 6 ft up. That equals the slope from X to the eye, 1.5 ft across for 2 ft up, so the pilot sees the lamp in the glass at X."
+    },
+    {
+     "id": "D",
+     "label": "Position D, ceiling, 9 ft right of X",
+     "shape": {
+      "x": 596,
+      "y": 46,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "This light arrives at a much flatter angle than the pilot's line of sight, so its reflection at X passes below the eye."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "C"
+  },
+  "explanation": "A flat, shiny surface reflects light at the same angle at which it arrives. The eye is 2 ft above the glass and 1.5 ft to the left of X, a slope of 1.5 ft across for 2 ft up. The mirrored light must follow the same slope on the other side of X. The ceiling is 6 ft above the glass, so the light is 4.5 ft to the right of X. In the layout, keep lights out of that zone, or light the table from the side.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Light Quality (reflected glare, veiling reflections)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997, older guide)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 3.5-3.6 (reflecting glare, specular reflection)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2406",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "hot_spot",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A recessed downlight will light the work at this kitchen counter. The chosen fixture needs 8 in. of clear depth above the ceiling. The section shows four possible positions, with the clear depth at each. Which position is BEST? Select its number.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-4-kitchen-section.svg",
+   "alt": "Section through a kitchen. A person stands facing right at a counter that runs along the right wall. Above the ceiling is a space with obstructions, and above that the structure. Four light positions are marked along the ceiling from left to right. Position 1 is out in the room, well behind the person, with 14 in. clear depth. Position 2 is just behind the person's head, with 14 in. clear. Position 3 is above the person's hands at the front edge of the counter, below a duct, with 5 in. clear. Position 4 is above the middle of the counter, below a shallow beam, with 11 in. clear.",
+   "width": 700,
+   "height": 480,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Position 1, out in the room, 14 in. clear",
+     "shape": {
+      "x": 320,
+      "y": 160,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "The fixture fits, but the light comes from behind, so the person's body throws a shadow on the counter."
+    },
+    {
+     "id": "2",
+     "label": "Position 2, just behind the head, 14 in. clear",
+     "shape": {
+      "x": 416,
+      "y": 160,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "The fixture fits, but the head and shoulders stand between the light and the work."
+    },
+    {
+     "id": "3",
+     "label": "Position 3, above the front edge of the counter, 5 in. clear",
+     "shape": {
+      "x": 498,
+      "y": 160,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "The duct leaves only 5 in., and the fixture needs 8 in. It cannot be recessed here."
+    },
+    {
+     "id": "4",
+     "label": "Position 4, above the middle of the counter, 11 in. clear",
+     "shape": {
+      "x": 557,
+      "y": 160,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "There is enough depth for the fixture, and the light falls on the work from in front of the person."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "4"
+  },
+  "explanation": "Two checks decide the position. The fixture must fit below the structure, ducts and other obstructions above the ceiling. The light must also reach the counter without the person's head and body blocking it, so it belongs above the counter, not behind the person. Only one position passes both checks.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Clearances for Luminaires",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Universal Design Guidelines for Homes in Ireland, Section 4: Elements and Systems (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/Section-4-Elements-and-Systems_2024-09-24-122859_xnua.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 172 (Artificial Lighting)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2407",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The plan shows the ceiling lights for a beekeepers' classroom and the exhibit hall beside it. Speakers show slides at most talks while the audience takes notes, and window shades close during the slides. The hive bench is used on open days with the shades up. The exhibit hall has no windows and keeps fixed hours. Place each control on the group of lights it suits BEST.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-4-classroom.svg",
+   "alt": "Plan of two spaces side by side. On the left is a narrow exhibit hall with a display along its outer wall and four ceiling lights in a line; zone 1 is on these lights. On the right is a classroom. Its top wall has a screen, with a row of three ceiling lights close to it; zone 2 is on that row. The middle has two rows of audience chairs with six ceiling lights above; zone 3 is there. The bottom wall is windows for the full width, with hive models on a bench below them and a row of three ceiling lights; zone 4 is on that row.",
+   "width": 700,
+   "height": 470,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Zone 1, lights in the hall at the left",
+     "shape": {
+      "x": 36,
+      "y": 232,
+      "w": 156,
+      "h": 38
+     },
+     "rationale": "There is no daylight here and the hours are known, so a time schedule can turn these lights on and off."
+    },
+    {
+     "id": "2",
+     "label": "Zone 2, row of lights at the top of the classroom",
+     "shape": {
+      "x": 362,
+      "y": 94,
+      "w": 156,
+      "h": 38
+     },
+     "rationale": "These lights shine on the screen and wash out the slides. They must go off while the rest of the room stays lit."
+    },
+    {
+     "id": "3",
+     "label": "Zone 3, lights in the middle of the classroom",
+     "shape": {
+      "x": 362,
+      "y": 204,
+      "w": 156,
+      "h": 38
+     },
+     "rationale": "The audience needs a little light to write by during the slides, so this group is lowered and not switched off."
+    },
+    {
+     "id": "4",
+     "label": "Zone 4, row of lights at the bottom of the classroom",
+     "shape": {
+      "x": 362,
+      "y": 332,
+      "w": 156,
+      "h": 36
+     },
+     "rationale": "This row is beside the windows. On open days, daylight does much of its work, so it can dim automatically."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "day",
+     "label": "Dim as daylight rises"
+    },
+    {
+     "id": "time",
+     "label": "On a time schedule"
+    },
+    {
+     "id": "off",
+     "label": "Off during slides"
+    },
+    {
+     "id": "dim",
+     "label": "Low level for notes"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "off": "2",
+    "dim": "3",
+    "day": "4",
+    "time": "1"
+   }
+  },
+  "explanation": "Group lights by what they serve and by what makes them change. Lights that spill on a screen must go off by themselves. Lights over the audience need a low setting for notes. Lights beside the windows can follow the daylight. A windowless hall with fixed hours can follow the clock.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "LED Lighting and Controls Guidance for Federal Buildings (GSA)",
+    "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 31-32 (zones by location and use), 48 (Scheduling)"
+   },
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF pp. 155, 181 (printed Lighting and Electrical Systems pp. 149, 175)"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Circuiting",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2408",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A village hall hosts film nights, dances, meals and meetings. Different volunteers open it each time. The present room has nine unlabeled switches, and most people just turn everything on. The new lighting has four groups of dimmable lights. Which control layout should the preliminary plan show?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Four dimmers by the door, each marked with its circuit number",
+    "rationale": "A circuit number tells a volunteer nothing. Each person would have to guess four settings every night."
+   },
+   {
+    "id": "b",
+    "text": "One panel by the door with a few named settings, such as Film, Meal and Meeting, and Off",
+    "rationale": "One touch sets all four groups for the event, and names let a first-time volunteer choose correctly."
+   },
+   {
+    "id": "c",
+    "text": "Motion sensors that bring all four groups to full whenever people are present",
+    "rationale": "The sensors save energy in an empty hall, but they would keep the lights full during a film or a dance."
+   },
+   {
+    "id": "d",
+    "text": "One switch by the door that turns all four groups on and off together",
+    "rationale": "This is easy to use, but it gives up the different light levels that the four groups were designed to provide."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Controls work only if the people in the room understand them. A multi-use room needs several light settings, and users who change each time need those settings to be obvious. A few presets, named for the events and placed at the entrance, provide both.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 155 (printed Lighting and Electrical Systems p. 149)"
+   },
+   {
+    "id": "WEB",
+    "title": "LED Lighting and Controls Guidance for Federal Buildings (GSA)",
+    "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 31 (Limit the total number of zones)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2409",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A costume sewing room is 36 ft by 24 ft and needs an average of 50 footcandles at the tables. Use this method: fixtures needed = (footcandles x floor area) / (lumens per fixture x utilization factor x light loss factor). Each fixture gives 4,000 lumens. The utilization factor is 0.70 and the light loss factor is 0.80. The ceiling pattern allows only full rows of 6 fixtures. How many fixtures should the preliminary layout show?",
+  "answer": {
+   "value": 24,
+   "unit": "fixtures",
+   "rounding": "Whole number of fixtures, in full rows of 6",
+   "tolerance": 0
+  },
+  "explanation": "The utilization factor accounts for light that never reaches the tables, and the light loss factor accounts for aging and dirt. Both reduce the useful light per fixture, so they belong in the bottom of the fraction. Round up, since rounding down would leave the room short of its target, and then complete the row.",
+  "steps": [
+   "Floor area: 36 ft x 24 ft = 864 sq ft.",
+   "Light needed at the tables: 50 x 864 = 43,200 lumens.",
+   "Useful light per fixture: 4,000 x 0.70 x 0.80 = 2,240 lumens.",
+   "Fixtures needed: 43,200 / 2,240 = 19.3, so at least 20.",
+   "Full rows of 6: 20 / 6 = 3.3, so 4 rows. 4 x 6 = 24 fixtures."
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Lighting Calculations",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2410",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A toy shop has 1,450 sq ft of floor. For this exercise, assume a made-up lighting limit of 1.10 watts per sq ft, and assume that every light counts toward it. The preliminary plan already has 26 ceiling panels at 29 watts each, 5 counter pendants at 12 watts each, and 48 ft of shelf lighting at 4 watts per ft. The rest of the allowance can go to display spotlights at 11 watts each. What is the largest number of spotlights the plan can show?",
+  "answer": {
+   "value": 53,
+   "unit": "spotlights",
+   "rounding": "Round down to a whole number",
+   "tolerance": 0
+  },
+  "explanation": "Every layer draws on one power allowance. Add up the layers that are already planned, subtract them from the total, and divide what is left by the watts per spotlight. Round down, because one more spotlight would go over the limit.",
+  "steps": [
+   "Total allowance: 1,450 x 1.10 = 1,595 watts.",
+   "Ceiling panels: 26 x 29 = 754 watts.",
+   "Counter pendants: 5 x 12 = 60 watts.",
+   "Shelf lighting: 48 x 4 = 192 watts.",
+   "Remaining: 1,595 - 754 - 60 - 192 = 589 watts.",
+   "Spotlights: 589 / 11 = 53.5, so 53."
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "CG",
+    "title": "The Codes Guidebook for Interiors",
+    "edition": "8th ed.",
+    "page": "395-396",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Energy Conservation",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2411",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Citizenship classes will meet from 6 p.m. to 9 p.m. all year in a glass-walled garden pavilion. A noon survey showed plenty of daylight within 14 ft of the glass, so the preliminary plan has no ceiling lights in that strip. Half of the desks are there. What should the designer change?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Add ceiling lights over the strip, on their own dimming control",
+    "rationale": "For much of the year the classes meet after dark, so this strip must work on electric light alone. Its own dimmer saves energy when there is daylight."
+   },
+   {
+    "id": "b",
+    "text": "Specify clearer glass, so that more of the daylight reaches the desks",
+    "rationale": "Clearer glass gives more light only while the sun is up. It does nothing for a winter class at 7 p.m."
+   },
+   {
+    "id": "c",
+    "text": "Turn the desks in the strip so that students face the glass",
+    "rationale": "The view changes but the light does not. After dark, the glass gives the desks no light in any direction."
+   },
+   {
+    "id": "d",
+    "text": "Aim the nearest row of ceiling lights sideways toward the strip",
+    "rationale": "Lights tilted across the room shine into eyes and still leave uneven light on desks up to 14 ft away."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Daylight is one layer of the plan, and it disappears at night. The electric layout must light the whole room by itself during the hours of darkness. The daylit area can then have separate control so that its lights are lowered when the sun does the work.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 28"
+   },
+   {
+    "id": "WEB",
+    "title": "LED Lighting and Controls Guidance for Federal Buildings (GSA)",
+    "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 31 (group zones by location)"
+   },
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF p. 155 (printed Lighting and Electrical Systems p. 149)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2412",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A high hall with a dark ceiling will hold three indoor tennis courts, side by side, with walkways between them and along the outer walls. Players look up again and again to follow high balls. The same total light output is planned in every scheme. Which arrangement of ceiling lights is BEST for the players?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Round fixtures in an even grid over the courts and the walkways",
+    "rationale": "The floor would be evenly lit, but many bright lamps would hang right above the courts, where players look up to follow the ball."
+   },
+   {
+    "id": "b",
+    "text": "One bright row directly above each net, running the width of the court",
+    "rationale": "High balls pass over the net, so players on both sides would track them straight into the brightest lights in the hall."
+   },
+   {
+    "id": "c",
+    "text": "Long, shielded rows above the walkways, parallel to the sidelines",
+    "rationale": "The lamps stay to the side of the usual line of sight along the court, while light still reaches the ball and the floor from both sides."
+   },
+   {
+    "id": "d",
+    "text": "Floodlights high on the two end walls, aimed along the courts",
+    "rationale": "Each player faces an opponent at the far end, so half of the floodlights would point straight at every player."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Plan glare from the way people look, not only from where they stand. Tennis players look along the court and upward, so the zone above the court should be free of bright lamps. Shielded rows at the sides, parallel to the direction of play, light the ball without sitting behind it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "UFC 3-530-01 Design: Interior and Exterior Lighting and Controls (US Department of Defense, 2006, superseded)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_530_01_2006.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 7-24 (Tennis Courts; written for outdoor courts, same glare principle)"
+   },
+   {
+    "id": "WEB",
+    "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
+    "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+    "openedOn": "2026-12-22",
+    "page": "PDF pp. 185-186 (printed Lighting and Electrical Systems pp. 179-180)"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Light Quality (direct glare)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "SP-2413",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A culture center will show deeply carved masks of dark wood. Each stands about 3 ft in front of a dark gray wall. The curators' brief says, \"Visitors should feel the depth of the carving, and the whole outline of each mask should show clearly against the wall.\" Which preliminary lighting scheme meets the brief BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A wide, soft light from directly in front of each mask, at the eye level of the visitors",
+    "rationale": "Frontal light fills the hollows, so the carving looks flat. A lamp behind visitors also puts their shadows on the mask."
+   },
+   {
+    "id": "b",
+    "text": "One narrow beam from straight above each mask, with the wall left unlit",
+    "rationale": "The beam makes deep shadows, but it lights mainly the top of the mask. The shaded lower parts merge with the dark wall, so much of the outline is lost."
+   },
+   {
+    "id": "c",
+    "text": "Even light across the wall only, so that each mask appears as a dark shape",
+    "rationale": "The masks would stand out as outlines, but the carving would be lost because no light falls on their faces."
+   },
+   {
+    "id": "d",
+    "text": "A beam from above and to one side of each mask, with soft light on the wall behind",
+    "rationale": "The angled beam makes shadows that describe the carving, and the lit wall separates the mask from its background."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Two requirements need two layers. Directional light from the side and above models a three-dimensional object, since shadows show its depth. Light on the surface behind it separates the object from the background. Each of the other schemes gives up one of the two.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997, older guide)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 7.11-7.12 (lighting of artwork and three-dimensional objects)"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "SP-2414",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A bathhouse passage has a level stone floor. The preliminary design puts small spotlights behind wood slats along one side, and these throw hard dark bands across the floor. In a mock-up, bathers slowed down and felt for a step with one foot. What is the BEST revision?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Replace the slatted spots with soft, even light along the passage",
+    "rationale": "The false edges disappear, so the floor looks as level as it is. Real changes of level elsewhere will also be easier to notice."
+   },
+   {
+    "id": "b",
+    "text": "Dim the slatted spots until the dark bands on the floor look less severe",
+    "rationale": "The bands would be fainter, but so would the whole floor. The false edges are still there, now with less light to judge them by."
+   },
+   {
+    "id": "c",
+    "text": "Set a contrasting stone strip in the floor at each dark band",
+    "rationale": "A strip at each band makes it look even more like the edge of a step, on a floor that has none."
+   },
+   {
+    "id": "d",
+    "text": "Add a handrail along the passage and keep the slatted spots",
+    "rationale": "A handrail gives support, but people would still see steps that do not exist and hesitate."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Strong shadows across a floor can look like a change in level, and they can also hide a real one. Light on a walking route should be even enough to show the floor as it is. Remove the misleading pattern before adding other aids.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 28-29"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2415",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A designer centers one row of lights along the ceiling of a chapel. The mechanical engineer's draft shows air outlets on the same center line, and the sprinkler designer has just sent a first layout. The client meeting is next week. What should the designer do FIRST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Show only the lights, and note that other ceiling items are by the engineers",
+    "rationale": "The note hides the conflict. The client could approve a clean row of lights that cannot be built as drawn."
+   },
+   {
+    "id": "b",
+    "text": "Move the row of lights to one side, clear of the center line, and show that",
+    "rationale": "This guesses at a fix. The row may now hit the sprinklers, and it gives up the symmetry before anyone has asked whether the air outlets can move."
+   },
+   {
+    "id": "c",
+    "text": "Overlay all the ceiling items on one ceiling plan and settle the conflicts with the engineers",
+    "rationale": "One plan with everything on it shows each clash, so the designer and the engineers can agree on what moves while every layout is still a draft."
+   },
+   {
+    "id": "d",
+    "text": "Keep the row as drawn, and ask the electrician to adjust it around the other items on site",
+    "rationale": "By then ducts and pipes are in place. The electrician would make design decisions one light at a time."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Lights, air outlets, sprinklers, speakers and access panels share one surface. The designer's reflected ceiling plan should show all of them, even those that engineers design, so that the finished ceiling can be judged and conflicts can be settled early.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 24, Reflected Ceiling Plans",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Clearances for Luminaires",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2416",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A designer drew four quick lighting sketches for rooms in a seaside retreat. Pale areas are lit and dark areas are not. The owner approved a short statement of intent for each room. Match each statement to the sketch that expresses it BEST.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-4-light-sketches.svg",
+   "alt": "Four dark room sketches seen from the side, in two rows of two, each with a zone below it. Sketch 1, top left: a shaded lamp hangs low and lights only a table in the middle of the room. Sketch 2, top right: a hidden light covers the whole right end wall, which has a panel on it, while two people stand at the left in the dark. Sketch 3, bottom left: hidden lights on ledges near the tops of both side walls light the whole ceiling above two people. Sketch 4, bottom right: a row of low lights makes pools on the floor from left to right, ending at a door, with one person at the left.",
+   "width": 700,
+   "height": 466,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Zone 1, below the top left sketch",
+     "shape": {
+      "x": 94,
+      "y": 174,
+      "w": 170,
+      "h": 38
+     },
+     "rationale": "The only light is on the table. The dark room around it draws people in close."
+    },
+    {
+     "id": "2",
+     "label": "Zone 2, below the top right sketch",
+     "shape": {
+      "x": 436,
+      "y": 174,
+      "w": 170,
+      "h": 38
+     },
+     "rationale": "The end wall is the brightest surface, so the eye goes across the room to what is on it."
+    },
+    {
+     "id": "3",
+     "label": "Zone 3, below the bottom left sketch",
+     "shape": {
+      "x": 94,
+      "y": 398,
+      "w": 170,
+      "h": 38
+     },
+     "rationale": "Hidden light spreads over the ceiling. The brightest surface is overhead, so the room feels open and high."
+    },
+    {
+     "id": "4",
+     "label": "Zone 4, below the bottom right sketch",
+     "shape": {
+      "x": 436,
+      "y": 398,
+      "w": 170,
+      "h": 38
+     },
+     "rationale": "Pools of light, one after another, lead a person along the floor to the door."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "path",
+     "label": "\"Follow the way\""
+    },
+    {
+     "id": "ceil",
+     "label": "\"Tall and airy\""
+    },
+    {
+     "id": "table",
+     "label": "\"Gather close\""
+    },
+    {
+     "id": "wall",
+     "label": "\"Look to the far end\""
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "table": "1",
+    "wall": "2",
+    "ceil": "3",
+    "path": "4"
+   }
+  },
+  "explanation": "In an early sketch, the pattern of light and dark should say what the room is about. People look toward the brightest area. A lit table draws a group in, a lit end wall pulls the eye across the room, a lit ceiling makes the room feel more open overhead, and a line of lit spots on the floor leads people forward.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997, older guide)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22",
+    "page": "pp. 4.5, 4.8, 5.23 (emphasis; light and the sense of space; designing with light)"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Components of a Design Concept",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "UFC 3-530-01 Design: Interior and Exterior Lighting and Controls (US Department of Defense, 2006, superseded)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_530_01_2006.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 2-2 (Way finding)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2417",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The approved concept for an olive oil shop is \"one unbroken wood band that carries you from the door to the tasting bar.\" The band is a flat strip hung just below the ceiling. An engineer now reports that a duct must cross the middle of the shop, 5 in. lower than the top of the band. There is ample headroom along the whole route. Which revision keeps the intent BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Stop the band on each side of the duct, and paint the duct to match the wood",
+    "rationale": "The band is now in two pieces with a duct between them. Matching paint does not make it one element that carries people through."
+   },
+   {
+    "id": "b",
+    "text": "Drop the band below the duct for a few feet, and return it to its height on the far side",
+    "rationale": "The band stays connected, but the dip becomes the main event and marks the middle of the shop, not the tasting bar."
+   },
+   {
+    "id": "c",
+    "text": "End the band at the duct, and mark the rest of the route with a line of floor tile",
+    "rationale": "Two different elements now share the job, and the band no longer reaches the tasting bar."
+   },
+   {
+    "id": "d",
+    "text": "Lower the whole band by the same amount, so that it passes under the duct at one height",
+    "rationale": "The band is still one straight, unbroken line from door to bar. The spare headroom makes this change possible."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "When a technical problem forces a change, test each fix against the approved idea. Here the idea is an unbroken line that leads to one place. Lowering all of it solves the conflict and keeps that line. The other fixes solve the conflict too, but each one breaks the line or moves attention away from the bar.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 21, Design Intent",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2418",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The owner of a ferry terminal cafe loves one pendant light and asks for a first ceiling plan that uses it everywhere. The furniture plan shows a counter, window seats and a back room marked \"for whatever comes up.\" The owner has given no other information about how the cafe will run. What should the designer settle FIRST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "How many pendants fit across the ceiling in evenly spaced rows",
+    "rationale": "Even rows would be drawn before anyone knows where strong light, soft light or no pendant at all is needed."
+   },
+   {
+    "id": "b",
+    "text": "What people will do in each area, and at what times of day",
+    "rationale": "The activities and hours set how much light each area needs and what kind. Until they are known, no fixture or spacing can be judged."
+   },
+   {
+    "id": "c",
+    "text": "Which lamp color and wattage to order for the chosen pendant",
+    "rationale": "This assumes that the pendant is right for every area. That can only be tested against the work and the people it has to serve."
+   },
+   {
+    "id": "d",
+    "text": "Which switch by the entry will control each row of pendants",
+    "rationale": "Switching follows the way the areas are used. With the uses still unknown, any grouping would be a guess."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "A lighting layout starts with the use of the space: the tasks, the hours, and any special conditions. These lead to the light levels, then to lamps and fixtures, and last to their number and position. A fixture that the client loves can still have a place, once it is clear which area it suits.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Design Process",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Circuiting",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "UFC 3-530-01 Design: Interior and Exterior Lighting and Controls (US Department of Defense, 2006, superseded)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_530_01_2006.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 2-1 (Task visibility)"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "SP-2419",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Which preliminary lighting scheme expresses the approved statement BEST and still suits the way people work?",
+  "vignetteId": "VG-244",
+  "options": [
+   {
+    "id": "a",
+    "text": "Low, soft light through the room, with brighter shaded lights over the work",
+    "rationale": "The bright work areas stand out against the quiet room, and there is still enough light to carry heavy trays safely."
+   },
+   {
+    "id": "b",
+    "text": "Rows of bright, even panels across the whole ceiling, all dimmed for the readings",
+    "rationale": "With the same light everywhere, nothing glows. Dimming the panels makes the whole shop dull, not the room quiet and the work bright."
+   },
+   {
+    "id": "c",
+    "text": "Strong spotlights on the brick walls, with small floor lamps beside the benches",
+    "rationale": "The walls become the brightest things in the shop, so the eye goes to them and not to the work. Floor lamps also get in the way of the trays."
+   },
+   {
+    "id": "d",
+    "text": "Narrow spotlights on the benches and presses, with no other light in the room",
+    "rationale": "The work glows, but the contrast is harsh, and people would carry heavy trays through near darkness between the pools of light."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "The statement asks for contrast: bright work, quiet room. A low general layer with stronger local light does that. The general layer is still needed, because people move between tasks, and very strong contrast tires the eyes.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+    "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 223 (layering, luminance balance)"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997, older guide)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 5.31 (ambient and task lighting)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2420",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The designer drew the ceiling plan first. The furniture plan was then revised after a meeting with the printers. Both are shown here at the same scale, with the same column lines. Which work light on the ceiling plan must move to match the latest furniture plan? Select its label.",
+  "vignetteId": "VG-244",
+  "exhibit": {
+   "file": "exhibits/bank-sp-4-print-shop.svg",
+   "alt": "Two plans of the same room, side by side, with column lines A to D running up and down. Two more lines divide the room into three equal bands. Latest furniture plan: top band, a type bench between A and B, a type bench between B and C, and a press between C and D. Middle band, visitors' chairs between A and B, nothing between B and C, and a press between C and D. Bottom band, an ink table between A and B. The entry is at the bottom, between B and C. First-draft ceiling plan: work lights P1 between A and B, P2 between B and C, and P3 between C and D in the top band; P4 between A and B and P5 between C and D in the middle band. A row of small general lights runs along the bottom band.",
+   "width": 700,
+   "height": 394,
+   "targets": [
+    {
+     "id": "P1",
+     "label": "Light P1, top band, between A and B",
+     "shape": {
+      "x": 406,
+      "y": 101,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "This light is still centered over a type bench."
+    },
+    {
+     "id": "P2",
+     "label": "Light P2, top band, between B and C",
+     "shape": {
+      "x": 502,
+      "y": 101,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "This light is still centered over a type bench."
+    },
+    {
+     "id": "P3",
+     "label": "Light P3, top band, between C and D",
+     "shape": {
+      "x": 598,
+      "y": 101,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "This light is still centered over a press."
+    },
+    {
+     "id": "P4",
+     "label": "Light P4, middle band, between A and B",
+     "shape": {
+      "x": 406,
+      "y": 179,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "The chairs are here now. The ink table has moved to the bottom band, so its light has to move with it."
+    },
+    {
+     "id": "P5",
+     "label": "Light P5, middle band, between C and D",
+     "shape": {
+      "x": 598,
+      "y": 179,
+      "w": 40,
+      "h": 34
+     },
+     "rationale": "This light is still centered over a press."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "P4"
+  },
+  "explanation": "Lay the ceiling plan over the current furniture plan and check every light against what it serves. The column lines make this possible. Four lights still sit above a bench or a press. The fifth is over the visitors' chairs, and the ink table that needs it has no work light above it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 24, Reflected Ceiling Plans",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+    "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 231 (Specific Lighting Requirements)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2421",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The top of a type bench is 3 ft 3 in. above the floor. One shaded light will hang directly over it. For this exercise, use footcandles = candelas / distance squared, with the distance in feet from the lamp to the bench top. The lamp sends 1,800 candelas straight down. The printers want 75 footcandles at the point just below it. Ignore all other light. How high above the FLOOR should the lamp be?",
+  "vignetteId": "VG-244",
+  "answer": {
+   "value": 8.1,
+   "unit": "ft",
+   "rounding": "Do not round until the end. Round the final answer to the nearest tenth of a foot",
+   "tolerance": 0
+  },
+  "explanation": "Light from a small source falls off with the square of the distance. Solve the formula for the distance first. That distance is measured from the bench top, so add the height of the bench to get a mounting height above the floor.",
+  "steps": [
+   "75 = 1,800 / distance squared, so distance squared = 1,800 / 75 = 24.",
+   "Distance = square root of 24 = 4.899 ft from the lamp to the bench top.",
+   "Bench height: 3 ft 3 in. = 3.25 ft.",
+   "Height above the floor: 4.899 + 3.25 = 8.149 ft, which rounds to 8.1 ft."
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Lighting Calculations",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ },
+ {
+  "id": "SP-2422",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.2",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The owner loves the look of clear, bare vintage bulbs. They ask to hang them just above eye level at the type benches in place of the shaded lights. The printers stand there for hours reading small, shiny metal letters. What should the designer propose?",
+  "vignetteId": "VG-244",
+  "options": [
+   {
+    "id": "a",
+    "text": "Hang the bare bulbs at the benches, and dim them until they are comfortable to look at",
+    "rationale": "Dimming enough to be comfortable leaves too little light for reading small letters, which is the main task in the shop."
+   },
+   {
+    "id": "b",
+    "text": "Hang the bare bulbs at the benches, and add bright ceiling panels to reduce the contrast",
+    "rationale": "The bulbs would still reflect in the metal type, and bright panels would undo the quiet room that the owner approved."
+   },
+   {
+    "id": "c",
+    "text": "Keep shaded lights at the benches, and hang a few dimmed bare bulbs by the card shelf",
+    "rationale": "The printers keep strong light without glare. The owner still gets the vintage look in a place where no one does close work."
+   },
+   {
+    "id": "d",
+    "text": "Hang the bare bulbs behind the printers, so that the lamps are out of their direct view",
+    "rationale": "The printers' own bodies would shade the type, and visitors in the chairs would now look at the bare bulbs."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "A bare bulb near eye level is a bright source in the line of sight, and shiny type mirrors it back. Shielding the lamps at the work solves both problems. A decorative light can still carry the look the client wants, if it is kept low and placed away from demanding tasks.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 15, Light Quality (direct and reflected glare)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+    "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 224 (visual comfort)"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and confirmed."
+  }
+ }
+]

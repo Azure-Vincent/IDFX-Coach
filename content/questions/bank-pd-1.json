@@ -241,7 +241,12 @@
   "explanation": "Tolerance for error is one of the principles of universal design. People will make mistakes, so plan for the result. A warning helps only if someone acts on it. A feature that fails safely protects beginners and experts alike, even when nobody is watching.",
   "usesCodeValue": false,
   "sources": [{"id": "WEB", "title": "The 7 Principles - Centre for Excellence in Universal Design", "page": "Principle 5", "url": "https://universaldesign.ie/about-universal-design/the-7-principles", "openedOn": "2026-12-22"}],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+    "checkedOn": "2026-12-22",
+    "resolvedIndependently": true,
+    "note": "Blind solve after revision matched; Principle 5 (fail-safe features) supports the key."
+  }
  },
  {
   "id": "PD-2115", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "judge", "pool": "practice",
