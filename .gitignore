@@ -1,0 +1,11 @@
+# Source books and anything extracted from them never enter the repository
+sources/
+*.pdf
+*.extracted.txt
+node_modules/
+dist/
+out/
+release/
+*.db
+*.sqlite
+*.idfxbackup

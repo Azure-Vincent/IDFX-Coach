@@ -1,0 +1,96 @@
+# Stage 1: source report
+
+Checked 22 December 2026. "CG p." means a printed page of *The Codes Guidebook for Interiors*, 8th ed.
+
+## Result
+
+Your area names, weights, item count, time, scoring and code editions all match CIDQ's published documents. The page map needs additions in all six areas. Two CIDQ rules you did not mention change the app's design.
+
+## What CIDQ confirms
+
+| Item | Confirmed | CIDQ document |
+|---|---|---|
+| Weights 14/15/16/19/16/20; 115 items, 15 unscored; 3 hours | Yes | [IDFX blueprint][bp] |
+| Scale 200-800, 500 passes; 3- and 4-option multiple choice | Yes | [Candidate Handbook][hb], pp. 19, 32 |
+| IBC, IRC and IPC 2021; A117.1-2017 | Yes | [Exam codes document][codes] |
+| Conceptual knowledge of ANSI, NEC and NFPA | Yes | [Blueprint FAQ][faq], Q5 |
+| Vignettes: one scenario, 3-5 questions | Yes, but the FAQ calls split screen "likely", and the blueprint and Handbook do not list vignettes as an item type | [Blueprint FAQ][faq], Q10-11 |
+
+## New facts that change the app
+
+1. **The exam gives you the code text.** CIDQ says a Building Code Document, without images, is supplied with exam questions. Its contents list names the exact chapters and sections. Code Lookup should therefore train finding the right section quickly in plain text, and pure recall of code numbers should be rare.
+2. **A break locks earlier questions.** After any break you cannot return to questions already viewed, including flagged ones, and the clock keeps running (Handbook p. 26). The mock exam will do the same, with a warning.
+3. **Only an on-screen calculator is allowed.** The mock will include one.
+4. **Reference standards to recognize:** ASHRAE, ASTM, BIFMA, ETL, OSHA and UL (FAQ Q4), in addition to ANSI, NEC and NFPA.
+5. **Life safety and universal design are broad terms.** Life safety includes slip resistance and toxicity. Universal design includes neurodiversity, bariatric, aging in place and gender neutrality (FAQ Q2-3).
+6. **Dropped from the exam:** BOMA calculation, professional ethics and business structures (FAQ Q7-9). Rentable versus usable area is still fair game.
+7. The code contents list omits the IEBC, the Life Safety Code, the NEC and the ADA Standards. These will be taught as concepts, not as numbers.
+
+## Blueprint topics missing from your list
+
+| Area | Add |
+|---|---|
+| Existing Conditions | solar orientation, change of use, transportation, seismic, air quality, extreme weather and sound; life safety and occupancy load in the initial code analysis |
+| Pre-Design | market sectors, market analysis, material usage, design elements and principles, informational hierarchy, spatial awareness, visioning |
+| Programming | occupancy types, circulation, gross building components, benchmarking, demographics, cultural context, universal design |
+| Space Planning | human factors, spatial relationships, finish plans, graphic standards |
+| Preliminary FF&E and Finishes | color theory, reference standards, universal design, human factors, FF&E special requirements |
+| Schematics | elements and principles, spatial awareness, wayfinding strategies, visualization software |
+
+The full list of 16 tasks and their topics is in `config/exam.json`.
+
+## Corrected source map
+
+The +34 page offset is right: 585 pages carry a readable printed number that matches it, and none contradicted it. Your chapter ranges are right too.
+
+| Area | Codes Guidebook, printed pages | Change | Must come from other sources (D) |
+|---|---|---|---|
+| Existing Conditions | 1-36, 61-115, 117-142, 541-550 | Add xxiii-xxiv (when code research happens) and 143-149 (egress overview) | Nearly all of site analysis; hazardous materials, since asbestos and lead paint get one passing mention (p. 544) |
+| Pre-Design | 37-60, 525-540 | Keep, but ch. 2 is about accessibility and itself says universal design is different and broader (p. 51) | Universal design, evidence-based design, research methods, color, elements and principles, market sectors, wayfinding |
+| Programming | 99-113 | Add 62-98 (occupancy types, mixed use) and 37-60 | Diagrams, square footage allocations, ergonomics, sensory conditions: most of this area |
+| Space Planning | 37-60, 143-219, 312-349 | Add 463-470 (furniture clearances) and 386-399 (light fixtures, lighting controls) | Drawing conventions, ceiling plans, lighting layout, daylight, structural limits |
+| Preliminary FF&E and Finishes | 419-490, 525-540 | None | Budget, lead times, sourcing, color, millwork versus FF&E |
+| Schematics | 209-213, 475-477, 498-512; ch. 6, 7, 9 overview | Add each chapter's "Research: Using the Codes" section (from pp. 35, 58, 113, 139, 214, 273, 307, 360, 414, 486) for Code Lookup | Presentation methods, visualization, concept refinement, wayfinding |
+
+**PPI excerpt.** Your page notes are correct. Its old exam had 125 items, not 115, and a check-all-that-apply type the 2026 blueprint does not list. Its advice of 1 minute 15 seconds per question was for that exam. With 115 items, keeping 20 minutes in reserve allows about 83 seconds each.
+
+**The largest gap.** Of the 16 blueprint tasks, the guidebook substantially supports about five: EC.3, PD.1 in part, SP.1, FF.1 in part, and SC.2. Stage 4 will need more outside research than writing from the book.
+
+## Conflict log
+
+The exam edition wins in every case. "Hold" means no question may use the value until it is seen in the exam edition.
+
+| # | Where | Conflict | Action |
+|---|---|---|---|
+| 1 | CG p. 105 and p. 102 | The example uses 100 gross for business areas; the guide's own table says 150 gross | Use 150; at 125 people the area becomes 18,750 sq ft, not 12,500. Teach as an edition trap |
+| 2 | CG p. 103 | The occupant load table is captioned "2015" with a 2021 copyright | Hold |
+| 3 | CG p. 106 and p. 102 | Text says 15 "gross" for tables and chairs; the table says 15 net | Use net |
+| 4 | CG p. 106 | Concentrated business density is printed as occupants per square foot, which is reversed | Hold; read IBC 1004.8 |
+| 5 | CG p. 206 and p. 185 | A sprinklered business tenant is checked against a 75 ft common path; the table gives 100 ft | Use the table; re-solve the example |
+| 6 | CG p. 203 | The travel distance table is captioned and copyrighted 2015 | Hold |
+| 7 | CG p. 137 | The allowable area table is captioned 2018 | Hold |
+| 8 | CG pp. 450, 513 | The IBC wall and ceiling finish table is called 803.5 in one place and 803.11 in another | Hold; find the 2021 number |
+| 9 | CG p. 451 | The only finish-class table shown is from the Life Safety Code, not the IBC, and is copyright 2017 | Do not use for IBC questions. The IBC table must come from ICC |
+| 10 | CG p. 451 and p. 431 | Class II floor finish is "not more than 0.22" in one place and "minimum 0.22" in the other | Use minimum 0.22 to below 0.45; confirm |
+| 11 | CG pp. 334-337 and Figs. 8.5, 5.11 | Text gives 67 in. turning space for new construction under A117.1-2017; the diagrams still show 60 in. | Use 67 new, 60 existing, and 60 for ADA |
+| 12 | CG pp. 143, 149 | The guide says its figures show the strictest rule. Conflict 11 shows that is not always true | Never take a clearance from a figure alone |
+| 13 | CG p. 467 and pp. 323, 325 | Wheelchair floor space is 36 by 48/52 in. in one place, 30 by 48/52 in. in others | Hold; read A117.1 section 305 |
+| 14 | CG pp. 189-190, 194 | Egress width: the IBC allows reduced factors with sprinklers plus a voice alarm; the Life Safety Code no longer does. The worked example uses the Life Safety Code | Teach the IBC method; explain the difference |
+| 15 | CG p. 396 and p. 395 | Text says 1.0 and 1.2 W/sq ft for offices and schools; the 2021 table says 0.64 and 0.72 | Do not use the text values |
+| 16 | CG pp. 163, 184, 202 | Wrong cross-references: corridor width is Table 1020.3, not 1020.2; exits per story is 1006.3.3, not 1006.3.1; common path is in Fig. 5.17, not 5.18 | Cite the correct table |
+| 17 | CG p. 101 | Commercial kitchen: 200 sq ft per person in the IBC, 100 in the Life Safety Code | Use 200; name the code in the question |
+| 18 | CIDQ reference list | Still lists the 7th edition guidebook and a 2018 IBC, while stating the exam uses 2021 codes | Follow the 2021 statement |
+| 19 | PPI excerpt | IBC 2018 and A117.1-2009, as you noted | No code values used |
+
+This log comes from the pages opened for stage 1. I have not yet read all 586 text pages, so expect more entries as lessons are written.
+
+## What I could not check
+
+- **ICC's free viewer** (`codes.iccsafe.org`) refuses automated requests. I have not opened any 2021 code text directly, so **no code value is verified yet**.
+- **PPI's exam page** asks for human verification, so I have not read source C. CIDQ's own documents cover the format; only PPI's study advice is missing.
+- The FAQ dates from February 2025, before the exam launched. The blueprint and Handbook are newer and win if they disagree.
+
+[bp]: https://www.cidq.org/wp-content/uploads/2025/12/CIDQ_IDFX_Blueprint.pdf
+[hb]: https://www.cidq.org/wp-content/uploads/2026/01/NCIDQ-Candidate-Handbook-FINAL-1225.pdf
+[codes]: https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf
+[faq]: https://www.cidq.org/faqs-with-links-for-new-exam-blueprints_final/

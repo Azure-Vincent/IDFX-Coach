@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDFX Coach screens</title>
+<style>
+:root{color-scheme:light;--bg:#f4f5f2;--panel:#fff;--ink:#1d2624;--soft:#53605c;--line:#cfd5d1;--accent:#0f5c56;--on:#fff;--tint:#dfebe8;--warn:#8a3b12}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#151b1a;--panel:#1e2624;--ink:#e8ecea;--soft:#a9b5b1;--line:#3a4643;--accent:#7cc7bd;--on:#10201d;--tint:#26403b;--warn:#f0a77d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#151b1a;--panel:#1e2624;--ink:#e8ecea;--soft:#a9b5b1;--line:#3a4643;--accent:#7cc7bd;--on:#10201d;--tint:#26403b;--warn:#f0a77d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:2rem 1.25rem 4rem}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.2;text-wrap:balance}
+h1{font-size:2.4rem;margin:0 0 .5rem}h2{font-size:1.6rem;margin:3.5rem 0 .25rem}h3{font-size:1.3rem;margin:0 0 .5rem}
+p{max-width:68ch;margin:.25rem 0 1rem}.soft{color:var(--soft)}
+.win{background:var(--panel);border:1px solid var(--line);display:grid;grid-template-columns:180px 1fr;min-height:440px}
+.win.full{display:block;min-height:0}
+nav{border-right:1px solid var(--line);padding:1.25rem 0}
+nav b{display:block;padding:0 1rem 1rem;font:1.15rem Georgia,serif}
+nav span{display:block;padding:.35rem 1rem;color:var(--soft)}nav .on{background:var(--tint);color:var(--ink);font-weight:600}
+.body{padding:1.5rem;min-width:0}
+.btn{display:inline-block;padding:.5rem 1rem;border:1px solid var(--accent);color:var(--accent);margin:.25rem .4rem .25rem 0}
+.btn.p{background:var(--accent);color:var(--on)}
+.next{border-bottom:1px solid var(--line);padding-bottom:1.25rem;margin-bottom:1.25rem}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.4rem .75rem .4rem 0;border-bottom:1px solid var(--line)}th{font-weight:600;color:var(--soft)}
+.bar{height:.6rem;background:var(--tint);min-width:110px}.bar i{display:block;height:100%;background:var(--accent)}
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;border-bottom:1px solid var(--line);padding:.75rem 1.5rem}
+.split{display:grid;grid-template-columns:1fr 1fr}.split>div{padding:1.5rem;min-width:0}.split>div+div{border-left:1px solid var(--line)}
+.opt{border:1px solid var(--line);padding:.6rem .8rem;margin:.5rem 0}.opt.sel{border:2px solid var(--accent);background:var(--tint)}
+.why{padding:.5rem 0;border-bottom:1px solid var(--line)}.bad{color:var(--warn);font-weight:600}.good{color:var(--accent);font-weight:600}
+svg{width:100%;height:auto;display:block}svg text{fill:var(--ink);font:13px "Segoe UI",sans-serif}
+.w{stroke:var(--ink);fill:none;stroke-width:4}.t{fill:var(--tint);stroke:var(--accent);stroke-width:1.5}.t.f{stroke-width:4}
+.scroll{overflow-x:auto}
+@media(max-width:760px){.win,.split{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line)}nav span{display:inline-block}.split>div+div{border-left:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body><main>
+<h1>IDFX Coach screens</h1>
+<p>Wireframes for review. The layout and wording are proposals, and every number is sample data.</p>
+
+<h2>Today</h2>
+<p class="soft">Opens first. One recommendation, then the evidence behind it.</p>
+<div class="win"><nav aria-label="App sections"><b>IDFX Coach</b><span class="on">Today</span><span>Plan</span><span>Lessons</span><span>Practice</span><span>Flashcards</span><span>Labs</span><span>Mistakes</span><span>Mock exam</span><span>Settings</span></nav>
+<div class="body"><div class="next"><p class="soft">Study this next. 41 days left.</p><h3>Create programmatic diagrams</h3><p>Programming is 16% of the exam, and you were confident on 4 of the 7 diagram questions you missed.</p><span class="btn p">Start lesson, 15 min</span><span class="btn">Practice instead</span></div>
+<div class="scroll"><table><thead><tr><th>Area</th><th>Weight</th><th>Mastery</th><th></th><th>Trend</th></tr></thead><tbody>
+<tr><td>Existing Conditions</td><td>14%</td><td>71%</td><td><div class="bar"><i style="width:71%"></i></div></td><td>Up 6</td></tr>
+<tr><td>Pre-Design</td><td>15%</td><td>64%</td><td><div class="bar"><i style="width:64%"></i></div></td><td>Up 2</td></tr>
+<tr><td>Programming</td><td>16%</td><td>48%</td><td><div class="bar"><i style="width:48%"></i></div></td><td>Down 3</td></tr>
+<tr><td>Space Planning</td><td>19%</td><td>66%</td><td><div class="bar"><i style="width:66%"></i></div></td><td>Up 9</td></tr>
+<tr><td>FF&amp;E and Finishes</td><td>16%</td><td>Not enough data</td><td></td><td>6 answers</td></tr>
+<tr><td>Schematics</td><td>20%</td><td>59%</td><td><div class="bar"><i style="width:59%"></i></div></td><td>Up 1</td></tr></tbody></table></div>
+<p style="margin-top:1rem">Readiness: 58-70% correct, based on 142 unseen questions. This is not a predicted exam score.</p></div></div>
+
+<h2>Lesson</h2>
+<p class="soft">Reading column on the left; terms and page references stay in view.</p>
+<div class="win full"><div class="top"><span>Programming, task 2 of 3</span><span>15 min</span></div><div class="split"><div><h3>From matrix to bubble diagram</h3><p>The lesson explains the idea in short sections, then works one example step by step.</p><p><b>Worked example.</b> A small clinic, six rooms, two conflicting requests.</p><p><b>Common trap.</b> Treating bubble size as final room size.</p><span class="btn p">Check yourself, 3 questions</span></div><div><p><b>Key terms</b><br>Adjacency, bubble diagram, block plan, parti</p><p><b>Diagram</b></p>
+<svg viewBox="0 0 400 170" role="img" aria-label="Bubble diagram: reception linked to waiting and exam rooms"><path d="M95 85H200M200 85L310 45M200 85L310 130" stroke="var(--ink)" stroke-width="3"/><circle cx="85" cy="85" r="42" class="t"/><circle cx="205" cy="85" r="46" class="t"/><circle cx="325" cy="42" r="36" class="t"/><circle cx="325" cy="132" r="32" class="t"/><g text-anchor="middle"><text x="85" y="89">Waiting</text><text x="205" y="89">Reception</text><text x="325" y="46">Exam</text><text x="325" y="136">Staff</text></g></svg>
+<p style="margin-top:1rem"><b>Read next</b><br>Codes Guidebook pp. 99-113 <span class="btn">Open my PDF at p. 99</span></p></div></div></div>
+
+<h2>Practice question with feedback</h2>
+<p class="soft">You choose an answer, state your confidence, then see why each option is right or wrong.</p>
+<div class="win full"><div class="top"><span>Programming, judgment</span><span>1:12</span></div><div class="split"><div><p>Two department heads disagree about which rooms must be near reception. What should the designer do FIRST?</p><div class="opt">A. Draw a block plan with both groups beside reception</div><div class="opt sel">B. Review required adjacencies with both and record them in a matrix</div><div class="opt">C. Give the position to the larger department</div><p>How sure are you?</p><span class="btn">Guess</span><span class="btn">Fairly sure</span><span class="btn p">Certain</span></div><div><p class="good">Correct</p><div class="why"><b>A.</b> Commits to a layout before the relationships are agreed.</div><div class="why"><b>B.</b> Settles the disagreement and records priorities first.</div><div class="why"><b>C.</b> Size does not show how often people move between rooms.</div><p style="margin-top:1rem"><b>Source</b><br>Named source, page or link, and date checked</p><span class="btn">Report a problem</span><span class="btn">Edit</span></div></div></div>
+
+<h2>Hot spot and drag-and-place</h2>
+<p class="soft">Mouse, or keyboard only: Tab moves between numbered zones and Enter selects. Zone names never hint at the answer.</p>
+<div class="win full"><div class="split"><div><p>Select the zone where a visitor first has to choose a direction.</p><p>Zone 2 is selected.</p><span class="btn p">Submit</span><span class="btn">Clear</span></div><div><svg viewBox="0 0 440 240" role="img" aria-label="Sample floor plan with three numbered zones"><rect x="20" y="20" width="400" height="200" class="w"/><path d="M20 130H150M200 130H280M330 130H420M240 20V130" class="w"/><rect x="40" y="150" width="70" height="50" class="t"/><rect x="185" y="150" width="70" height="50" class="t f"/><rect x="335" y="45" width="60" height="50" class="t"/><g text-anchor="middle"><text x="75" y="180">1</text><text x="220" y="180">2</text><text x="365" y="75">3</text></g></svg></div></div></div>
+
+<h2>Mock exam</h2>
+<p class="soft">Copies CIDQ's published rules: on-screen calculator, text-only code document, no feedback, and earlier questions lock after a break.</p>
+<div class="win full"><div class="top"><span>Question 47 of 115</span><span>1:48:20 left</span><span>Calculator &nbsp; Code document &nbsp; Take a break</span></div><div class="split"><div><p><b>Scenario, questions 46-49</b></p><p>A tenant is moving into the second floor of an existing building. The scenario stays here while you answer its linked questions.</p></div><div><p>Question text and options appear here.</p><div class="opt">A. First option</div><div class="opt">B. Second option</div><div class="opt">C. Third option</div><span class="btn">Previous</span><span class="btn">Flag</span><span class="btn p">Next</span></div></div></div>
+
+<h2>Code Lab</h2>
+<p class="soft">Pick a skill, change the numbers, and see each step. It opens only when its code values are confirmed.</p>
+<div class="win full"><div class="split"><div><p><b>Find the occupant load</b></p><p>Use of space: classroom<br>Area: 900 sq ft</p><p>Your answer, in whole people:</p><div class="opt">45</div><span class="btn p">Check</span><span class="btn">New numbers</span></div><div><p class="good">Correct</p><div class="why"><b>1.</b> Choose the factor by use of the space, not by occupancy group.</div><div class="why"><b>2.</b> Decide whether the area is net or gross.</div><div class="why"><b>3.</b> 900 / 20 net = 45 people.</div><p style="margin-top:1rem"><b>Code reference</b><br>IBC 2021, Table 1004.5. Value awaiting confirmation.</p></div></div></div>
+
+<h2>Mistakes</h2>
+<p class="soft">A question leaves this list after three correct answers on different days.</p>
+<div class="win full"><div class="body scroll"><table><thead><tr><th>Question</th><th>Cause</th><th>Confidence</th><th>Right on</th><th>Next test</th></tr></thead><tbody><tr><td>Stacking diagram, four floors</td><td>Concept gap</td><td class="bad">Certain</td><td>1 of 3 days</td><td>Tomorrow</td></tr><tr><td>Net or gross area</td><td>Misread</td><td>Fairly sure</td><td>2 of 3 days</td><td>Friday</td></tr><tr><td>Exit width, 180 people</td><td>Calculation</td><td>Guess</td><td>0 of 3 days</td><td>Today</td></tr></tbody></table></div></div>
+
+<h2>Remaining screens</h2>
+<p>These reuse the layouts above: Setup (test date, weekly hours, diagnostic), Plan (weeks with reading pages), Flashcards, Plan Reading, Code Lookup, exam results, and Settings (theme, text size, PDF link, backup).</p>
+</main></body></html>

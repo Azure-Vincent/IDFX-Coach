@@ -1,0 +1,314 @@
+{
+  "$comment": "Single editable exam definition. Area weights are integers that must total 100.",
+  "examId": "IDFX-2026",
+  "blueprint": {
+    "url": "https://www.cidq.org/wp-content/uploads/2025/12/CIDQ_IDFX_Blueprint.pdf",
+    "status": "confirmed",
+    "checkedOn": "2026-12-22",
+    "documentDate": "2025-12-10"
+  },
+  "items": {
+    "total": 115,
+    "scored": 100,
+    "unscored": 15
+  },
+  "minutes": 180,
+  "scale": {
+    "min": 200,
+    "max": 800,
+    "pass": 500
+  },
+  "codes": [
+    {
+      "id": "IBC",
+      "edition": "2021"
+    },
+    {
+      "id": "IRC",
+      "edition": "2021"
+    },
+    {
+      "id": "IPC",
+      "edition": "2021"
+    },
+    {
+      "id": "A117.1",
+      "edition": "2017"
+    }
+  ],
+  "conceptualOnly": [
+    "ANSI",
+    "NEC",
+    "NFPA"
+  ],
+  "bankTarget": 345,
+  "areas": [
+    {
+      "id": "EC",
+      "name": "Existing Conditions",
+      "weight": 14,
+      "tasks": [
+        {
+          "id": "EC.1",
+          "name": "Perform Site Analysis",
+          "knowledge": [
+            "building location",
+            "building types",
+            "change of use",
+            "environmental impacts",
+            "historical information",
+            "site conditions and constraints",
+            "solar orientation",
+            "transportation",
+            "views",
+            "zoning"
+          ]
+        },
+        {
+          "id": "EC.2",
+          "name": "Evaluate Existing Building Conditions",
+          "knowledge": [
+            "construction types",
+            "contextual influences",
+            "critical interior architectural constraints",
+            "hazardous materials",
+            "occupancy types"
+          ]
+        },
+        {
+          "id": "EC.3",
+          "name": "Perform Initial Code Analysis",
+          "knowledge": [
+            "applicable codes and reference standards",
+            "life safety",
+            "occupancy load",
+            "occupancy types"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PD",
+      "name": "Pre-Design",
+      "weight": 15,
+      "tasks": [
+        {
+          "id": "PD.1",
+          "name": "Establish Best Practices of Design",
+          "knowledge": [
+            "client/brand standards",
+            "evidence-based design",
+            "market sectors",
+            "sustainability and wellness",
+            "universal design",
+            "signage and wayfinding"
+          ]
+        },
+        {
+          "id": "PD.2",
+          "name": "Perform Project Research and Development",
+          "knowledge": [
+            "appropriate material usage or application",
+            "contextual influences",
+            "market analysis",
+            "research methods"
+          ]
+        },
+        {
+          "id": "PD.3",
+          "name": "Determine Design Intent",
+          "knowledge": [
+            "client expectations and goals",
+            "color theory",
+            "design concept",
+            "design elements and principles",
+            "informational hierarchy",
+            "spatial awareness",
+            "visioning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PR",
+      "name": "Programming",
+      "weight": 16,
+      "tasks": [
+        {
+          "id": "PR.1",
+          "name": "Validate Project Program",
+          "knowledge": [
+            "adjacencies",
+            "circulation",
+            "gross building components",
+            "occupancy load",
+            "occupancy types",
+            "spatial awareness",
+            "typical square footage allocations"
+          ]
+        },
+        {
+          "id": "PR.2",
+          "name": "Create Programmatic Diagrams",
+          "knowledge": [
+            "adjacency matrices",
+            "block diagrams",
+            "bubble diagrams",
+            "parti diagrams",
+            "stacking diagrams"
+          ]
+        },
+        {
+          "id": "PR.3",
+          "name": "Determine User Needs",
+          "knowledge": [
+            "benchmarking",
+            "cultural context",
+            "demographics",
+            "ergonomics",
+            "human factors",
+            "sensory considerations",
+            "specific user needs",
+            "universal design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SP",
+      "name": "Space Planning",
+      "weight": 19,
+      "tasks": [
+        {
+          "id": "SP.1",
+          "name": "Complete Space Planning",
+          "knowledge": [
+            "circulation",
+            "human factors",
+            "life safety",
+            "natural daylight and views",
+            "spatial relationships",
+            "structural limitations",
+            "universal design"
+          ]
+        },
+        {
+          "id": "SP.2",
+          "name": "Create Initial Drawings",
+          "knowledge": [
+            "design intent",
+            "graphic standards",
+            "preliminary lighting layouts",
+            "requisite drawings to communicate design intent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FF",
+      "name": "Preliminary FF&E and Finishes",
+      "weight": 16,
+      "tasks": [
+        {
+          "id": "FF.1",
+          "name": "Identify Finish Materials",
+          "knowledge": [
+            "aesthetics",
+            "budgets and lead times",
+            "color theory",
+            "material applications",
+            "material sourcing",
+            "material sustainability",
+            "reference standards and guidelines",
+            "universal design"
+          ]
+        },
+        {
+          "id": "FF.2",
+          "name": "Identify Significant FF&E",
+          "knowledge": [
+            "FF&E customization",
+            "FF&E feasibility",
+            "FF&E impacts to budgets and lead times",
+            "FF&E sourcing",
+            "FF&E special requirements",
+            "how to scope construction (millwork) vs FF&E products",
+            "human factors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC",
+      "name": "Schematics",
+      "weight": 20,
+      "tasks": [
+        {
+          "id": "SC.1",
+          "name": "Refine Design Intent",
+          "knowledge": [
+            "client expectations and goals",
+            "design concept",
+            "design elements and principles",
+            "spatial awareness",
+            "signage and wayfinding strategies"
+          ]
+        },
+        {
+          "id": "SC.2",
+          "name": "Perform Code Review",
+          "knowledge": [
+            "applicable codes and reference standards",
+            "life safety",
+            "universal design"
+          ]
+        },
+        {
+          "id": "SC.3",
+          "name": "Visualize Design",
+          "knowledge": [
+            "presentation methods",
+            "visualization software",
+            "visualization techniques",
+            "visualization tools"
+          ]
+        }
+      ]
+    }
+  ],
+  "itemTypes": [
+    "multiple_choice",
+    "drag_place",
+    "hot_spot",
+    "fill_blank"
+  ],
+  "multipleChoiceOptions": [
+    3,
+    4
+  ],
+  "vignettes": {
+    "questionsEach": [
+      3,
+      5
+    ],
+    "layout": "split_screen",
+    "source": "CIDQ blueprint FAQ, Feb 2025: planned, layout described as likely"
+  },
+  "onScreen": {
+    "calculator": true,
+    "codeDocument": true,
+    "codeDocumentHasImages": false
+  },
+  "breaks": {
+    "clockRuns": true,
+    "viewedQuestionsLock": true
+  },
+  "referenceStandards": [
+    "ASHRAE",
+    "ASTM",
+    "BIFMA",
+    "ETL",
+    "OSHA",
+    "UL"
+  ]
+}

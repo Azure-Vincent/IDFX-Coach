@@ -1,0 +1,22 @@
+{
+  "id": "PR-0001",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.2",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A clinic's department heads each submitted a list of rooms and areas. Two of them disagree about which rooms must be near reception. What should the designer do FIRST?",
+  "options": [
+    { "id": "a", "text": "Draw a block plan that places both groups beside reception", "rationale": "A plan commits to a layout before the relationships behind it are agreed." },
+    { "id": "b", "text": "Review required adjacencies with both heads and record them in a matrix", "rationale": "This settles the disagreement and documents priorities before any layout is drawn." },
+    { "id": "c", "text": "Give the position to the department with the larger floor area", "rationale": "Size says nothing about how often people move between the rooms." },
+    { "id": "d", "text": "Enlarge the reception area until every room can touch it", "rationale": "This adds unprogrammed area and leaves the disagreement unresolved." }
+  ],
+  "answer": { "optionId": "b" },
+  "explanation": "Relationships have to be agreed before they can be drawn. A matrix makes each pairing explicit, so the client can approve priorities.",
+  "usesCodeValue": false,
+  "sources": [],
+  "status": "needs_review"
+}
