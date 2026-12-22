@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="330" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">Carpet quotes</text>
+<rect x="16" y="52" width="668" height="52" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="24" y="74" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">Option</text>
+<text x="200" y="74" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">Pattern</text>
+<text x="400" y="74" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">Price per</text>
+<text x="400" y="94" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">sq yd</text>
+<text x="500" y="74" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">Minimum</text>
+<text x="500" y="94" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">order</text>
+<text x="610" y="74" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">Arrives</text>
+<text x="610" y="94" font-size="15" text-anchor="start" font-weight="bold" fill="#1d2624">in</text>
+<rect x="16" y="104" width="668" height="48" fill="#ffffff" stroke="#7b8984" stroke-width="1"/>
+<text x="24" y="134" font-size="15" text-anchor="start" fill="#1d2624">Woven carpet</text>
+<text x="200" y="134" font-size="15" text-anchor="start" fill="#1d2624">Family's star and skate</text>
+<text x="400" y="134" font-size="15" text-anchor="start" fill="#1d2624">$52</text>
+<text x="500" y="134" font-size="15" text-anchor="start" fill="#1d2624">400 sq yd</text>
+<text x="610" y="134" font-size="15" text-anchor="start" fill="#1d2624">17 weeks</text>
+<rect x="16" y="152" width="668" height="48" fill="#ffffff" stroke="#7b8984" stroke-width="1"/>
+<text x="24" y="182" font-size="15" text-anchor="start" fill="#1d2624">Printed tile</text>
+<text x="200" y="182" font-size="15" text-anchor="start" fill="#1d2624">Family's star and skate</text>
+<text x="400" y="182" font-size="15" text-anchor="start" fill="#1d2624">$46</text>
+<text x="500" y="182" font-size="15" text-anchor="start" fill="#1d2624">150 sq yd</text>
+<text x="610" y="182" font-size="15" text-anchor="start" fill="#1d2624">9 weeks</text>
+<rect x="16" y="200" width="668" height="48" fill="#ffffff" stroke="#7b8984" stroke-width="1"/>
+<text x="24" y="230" font-size="15" text-anchor="start" fill="#1d2624">Stock broadloom</text>
+<text x="200" y="230" font-size="15" text-anchor="start" fill="#1d2624">Confetti</text>
+<text x="400" y="230" font-size="15" text-anchor="start" fill="#1d2624">$31</text>
+<text x="500" y="230" font-size="15" text-anchor="start" fill="#1d2624">None</text>
+<text x="610" y="230" font-size="15" text-anchor="start" fill="#1d2624">2 weeks</text>
+<rect x="16" y="248" width="668" height="48" fill="#ffffff" stroke="#7b8984" stroke-width="1"/>
+<text x="24" y="269" font-size="15" text-anchor="start" fill="#1d2624">Plain carpet</text>
+<text x="24" y="288" font-size="15" text-anchor="start" fill="#1d2624">with insets</text>
+<text x="200" y="269" font-size="15" text-anchor="start" fill="#1d2624">Family's star and skate,</text>
+<text x="200" y="288" font-size="15" text-anchor="start" fill="#1d2624">as cut insets</text>
+<text x="400" y="269" font-size="15" text-anchor="start" fill="#1d2624">$38, plus</text>
+<text x="400" y="288" font-size="15" text-anchor="start" fill="#1d2624">$3,200 *</text>
+<text x="500" y="278" font-size="15" text-anchor="start" fill="#1d2624">None</text>
+<text x="610" y="278" font-size="15" text-anchor="start" fill="#1d2624">6 weeks</text>
+<rect x="16" y="52" width="668" height="244" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="24" y="318" font-size="14" text-anchor="start" fill="#1d2624">* One price for all the insets in the lounge.</text>
+</svg>

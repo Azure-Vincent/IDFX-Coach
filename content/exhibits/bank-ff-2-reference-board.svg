@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">Finish research board</text>
+<text x="572" y="34" font-size="15" text-anchor="middle" font-weight="bold" fill="#1d2624">Look it up in</text>
+<rect x="20" y="52" width="430" height="64" fill="#f4f7f6" stroke="#1d2624" stroke-width="2"/>
+<text x="40" y="90" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">1</text>
+<text x="70" y="79" font-size="15" text-anchor="start" fill="#1d2624">Which flame spread class must the walls of</text>
+<text x="70" y="100" font-size="15" text-anchor="start" fill="#1d2624">this building's exit corridor have?</text>
+<path d="M450 84 H475" stroke="#7b8984" stroke-width="2"/>
+<rect x="475" y="62" width="195" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="20" y="127" width="430" height="64" fill="#f4f7f6" stroke="#1d2624" stroke-width="2"/>
+<text x="40" y="165" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">2</text>
+<text x="70" y="154" font-size="15" text-anchor="start" fill="#1d2624">How was the wallcovering sample mounted</text>
+<text x="70" y="175" font-size="15" text-anchor="start" fill="#1d2624">and burned to get its result?</text>
+<path d="M450 159 H475" stroke="#7b8984" stroke-width="2"/>
+<rect x="475" y="137" width="195" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="20" y="202" width="430" height="64" fill="#f4f7f6" stroke="#1d2624" stroke-width="2"/>
+<text x="40" y="240" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">3</text>
+<text x="70" y="229" font-size="15" text-anchor="start" fill="#1d2624">How tight must the joints be, and how should</text>
+<text x="70" y="250" font-size="15" text-anchor="start" fill="#1d2624">the veneer match, in the courtroom paneling?</text>
+<path d="M450 234 H475" stroke="#7b8984" stroke-width="2"/>
+<rect x="475" y="212" width="195" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="20" y="277" width="430" height="64" fill="#f4f7f6" stroke="#1d2624" stroke-width="2"/>
+<text x="40" y="315" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">4</text>
+<text x="70" y="304" font-size="15" text-anchor="start" fill="#1d2624">Has an outside body checked what the carpet</text>
+<text x="70" y="325" font-size="15" text-anchor="start" fill="#1d2624">releases into the air?</text>
+<path d="M450 309 H475" stroke="#7b8984" stroke-width="2"/>
+<rect x="475" y="287" width="195" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="20" y="352" width="430" height="64" fill="#f4f7f6" stroke="#1d2624" stroke-width="2"/>
+<text x="40" y="390" font-size="18" text-anchor="start" font-weight="bold" fill="#1d2624">5</text>
+<text x="70" y="379" font-size="15" text-anchor="start" fill="#1d2624">Which disinfectants will damage the vinyl</text>
+<text x="70" y="400" font-size="15" text-anchor="start" fill="#1d2624">chosen for the holding rooms?</text>
+<path d="M450 384 H475" stroke="#7b8984" stroke-width="2"/>
+<rect x="475" y="362" width="195" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+</svg>

@@ -1,0 +1,1600 @@
+[
+  {
+    "id": "FF-2201",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A sailing club wants a new wood dance floor. The installers start 24 weeks from today, and the boards must be ready for them by then. Once the club picks a species, these steps follow one another: finish sample made and approved, 3 weeks; milling and factory finishing, 8 weeks; trucking, 2 weeks; and boards resting in the heated room, 2 weeks. The new slab needs 5 weeks to dry, which can happen during milling. What is the longest the club can take to pick a species?",
+    "answer": {
+      "value": 9,
+      "unit": "weeks",
+      "rounding": "Enter a whole number of weeks.",
+      "tolerance": 0
+    },
+    "explanation": "Work back from the date the installers start and add only the steps that must follow one another. Slab drying runs alongside milling and is shorter, so it does not lengthen the chain. What remains is the time left for the decision. Presenting the species choice with that date attached helps the client see why it cannot drift.",
+    "steps": [
+      "Steps in sequence: 3 + 8 + 2 + 2 = 15 weeks",
+      "Slab drying: 5 weeks, inside the 8 weeks of milling, so it adds 0 weeks",
+      "Time left for the decision: 24 - 15 = 9 weeks"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection: Function (Availability; Installation method)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), section 5-1",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Arithmetic worked independently; every cited source opened. UFC 3-120-10 (2018) is superseded and used for general practice only."
+    }
+  },
+  {
+    "id": "FF-2202",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The finish team for a courthouse annex has five open questions pinned to its research board. For each question, place the one reference that answers it most directly. Use each reference once.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-2-reference-board.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "A research board with five question cards, each beside an empty slot. Card 1: Which flame spread class must the walls of this building's exit corridor have? Card 2: How was the wallcovering sample mounted and burned to get its result? Card 3: How tight must the joints be, and how should the veneer match, in the courtroom paneling? Card 4: Has an outside body checked what the carpet releases into the air? Card 5: Which disinfectants will damage the vinyl chosen for the holding rooms?",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Slot 1, beside the question about the exit corridor walls",
+          "shape": {
+            "x": 475,
+            "y": 62,
+            "w": 195,
+            "h": 44
+          },
+          "rationale": "Building code. The class a wall finish must reach depends on the building's use and the location, and the code sets it."
+        },
+        {
+          "id": "2",
+          "label": "Slot 2, beside the question about the burned sample",
+          "shape": {
+            "x": 475,
+            "y": 137,
+            "w": 195,
+            "h": 44
+          },
+          "rationale": "Fire test standard. The test method fixes how a sample is mounted, exposed to flame and measured."
+        },
+        {
+          "id": "3",
+          "label": "Slot 3, beside the question about the courtroom paneling",
+          "shape": {
+            "x": 475,
+            "y": 212,
+            "w": 195,
+            "h": 44
+          },
+          "rationale": "Woodwork standard. Architectural woodwork standards define grades of material, joinery and matching, so the designer can cite a grade."
+        },
+        {
+          "id": "4",
+          "label": "Slot 4, beside the question about the carpet",
+          "shape": {
+            "x": 475,
+            "y": 287,
+            "w": 195,
+            "h": 44
+          },
+          "rationale": "Emissions certificate. A certification program has the product tested for the compounds it gives off."
+        },
+        {
+          "id": "5",
+          "label": "Slot 5, beside the question about the vinyl",
+          "shape": {
+            "x": 475,
+            "y": 362,
+            "w": 195,
+            "h": 44
+          },
+          "rationale": "Maker's care guide. Resistance to a given cleaner is specific to a product, so its maker states which chemicals are safe."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "cert",
+          "label": "Emissions certificate"
+        },
+        {
+          "id": "code",
+          "label": "Building code"
+        },
+        {
+          "id": "care",
+          "label": "Maker's care guide"
+        },
+        {
+          "id": "wood",
+          "label": "Woodwork standard"
+        },
+        {
+          "id": "test",
+          "label": "Fire test standard"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "cert": "4",
+        "code": "1",
+        "care": "5",
+        "wood": "3",
+        "test": "2"
+      }
+    },
+    "explanation": "Each kind of reference has its own job. A building code sets the result a location must reach. A test standard explains how a result is produced. A trade quality standard describes workmanship. A product certificate reports what an outside body checked. The maker knows which chemicals its own product tolerates. Going to the right one first saves time and avoids relying on a document that cannot answer the question.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "423-425, 429, 449-450, 484",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, introduction (Architectural Woodwork Standards); ch. 20, Criteria for Selection: Durability (Chemical resistance)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2203",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Bid documents for an aquarium lobby go out next week. The wall behind the ticket desk will be faced in natural stone. The owner will choose the slabs at a stone yard next month, and prices there vary widely. The owner wants the stone in the contract and wants all the bids to be comparable. How should the designer handle it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have each bidder price a stone that it considers suitable",
+        "rationale": "Each bidder would assume a different stone, so the totals would differ for reasons that have nothing to do with the work."
+      },
+      {
+        "id": "b",
+        "text": "State one dollar allowance for the stone in the specifications",
+        "rationale": "Every bidder carries the same sum, so the bids can be compared and the stone stays in the contract."
+      },
+      {
+        "id": "c",
+        "text": "Omit the stone and add it by change order after the award",
+        "rationale": "The bids would match, but the stone would be outside the contract the owner is awarding."
+      },
+      {
+        "id": "d",
+        "text": "Let each bidder carry a contingency for the stone",
+        "rationale": "Each bidder would choose a different amount, which hides the real differences between the bids."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "An allowance is a set sum, written into the specifications, that holds a place for an item whose cost is not yet known. Because every bidder carries the same sum, differences between bids reflect the rest of the work. When the real price is known, the contract sum is adjusted up or down.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Methods of Estimating: Parameter (allowance)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 30, Cost Control: Allowances",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2204",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A brewery wants salvaged gym flooring in its taproom. The salvage yard has one lot, 1,300 square feet of usable boards, and nothing like it is expected again. The main room is 1,050 square feet and the bar zone beside it is 250. The installer says to add 12% of the floor area for waste. The owner will not accept boards that do not match. Which plan is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lay both areas and buy similar boards elsewhere for any shortfall",
+        "rationale": "A shortfall is certain with the stated waste, and boards from another source would not match."
+      },
+      {
+        "id": "b",
+        "text": "Lay both areas and have the installer work with no waste allowance",
+        "rationale": "The installer has given the waste the job needs. Planning on zero leaves the floor about 156 square feet short."
+      },
+      {
+        "id": "c",
+        "text": "Buy the lot now and decide where it stops once laying is under way",
+        "rationale": "The stopping point would fall wherever the boards run out, perhaps in the middle of a room."
+      },
+      {
+        "id": "d",
+        "text": "Lay the main room only and use a contrasting tile in the bar zone",
+        "rationale": "The main room needs 1,176 square feet with waste, so the lot covers it and leaves some boards for repairs."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Test the quantity before the design depends on a one-time lot. Both areas need 1,300 x 1.12 = 1,456 square feet, which is more than the yard has. The main room alone needs 1,050 x 1.12 = 1,176, which fits and leaves about 120 square feet for later repairs. Ending the salvaged floor at a clear change of zone makes the limit look intended.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Criteria for Evaluating Building Materials: Use of Salvaged Materials; ch. 20, Criteria for Selection: Function (Availability)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2205",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A research station on a remote island receives one supply boat every four months. Local builders will lay the bathhouse floor. They set tile well, but none is trained in seam welding or resin coatings. The station must be able to repair damage within a week, using local labor and materials. All four floors below suit a wet room. Which one should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porcelain tile stocked by the island's building supplier",
+        "rationale": "Local builders can lay it, and replacement tile is on the island when something breaks."
+      },
+      {
+        "id": "b",
+        "text": "Sheet vinyl with welded seams and a spare roll kept on site",
+        "rationale": "The material would be at hand, but no one on the island can weld a repair."
+      },
+      {
+        "id": "c",
+        "text": "A poured resin floor laid by a visiting certified crew",
+        "rationale": "The first installation may go well, but every repair would need the crew to come back."
+      },
+      {
+        "id": "d",
+        "text": "Glass mosaic made overseas in the exact quantity needed",
+        "rationale": "Local builders could set it, but replacement pieces would have to be made and shipped by boat."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "On a remote project, supply and skills are selection criteria, just like slip resistance and color. The best floor here is one that island builders can lay and that an island supplier can replace. A product with better performance on paper is a poor choice if each repair waits for a boat or a specialist.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection: Function (Availability; Installation method)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Criteria for Evaluating Building Materials: Use of local materials",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2206",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "In a train station, a recess has been cast in the slab. Its depth allows for the specified porcelain tile on the thinnest setting bed that will work, so that the tile finishes level with the terrazzo around it. The specification allows an approved equal, and the contractor proposes a cheaper tile. It meets every listed performance requirement, and the designer likes the sample. Which difference from the specified tile matters MOST before approval?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It comes from a maker the designer has not used before",
+        "rationale": "A new maker calls for a check of its record, but it is not a reason to doubt a product that meets the requirements."
+      },
+      {
+        "id": "b",
+        "text": "It will arrive three weeks later, still ahead of the installer",
+        "rationale": "The delivery is later but still in time, so the schedule is not affected."
+      },
+      {
+        "id": "c",
+        "text": "It is 1/4 inch thicker than the specified tile",
+        "rationale": "The setting bed is already at its thinnest, so this tile would sit above the terrazzo unless the slab is cut down."
+      },
+      {
+        "id": "d",
+        "text": "It is packed in smaller cartons, so more are needed",
+        "rationale": "Carton size changes the count on the order, not the finished floor."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An approved equal has to do the same job in the same place, not just look alike and pass the same tests. Here the building is already shaped around the specified thickness, and the setting bed has no depth to give up. A thicker tile would stand above the terrazzo, which creates an edge where many people walk. Other differences can be accepted if they do not affect fit, performance or the schedule.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 25, Types of Specifications: Base-Bid Specifications",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 30, Bidding Procedures: Substitutions",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2207",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A university is choosing between two linoleum sheet floors from different makers for a dormitory. They match in color, wear and price. The student housing council wants the one with the lower environmental impact from raw material through disposal. What should the designer request to make the FAIREST comparison?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A life-cycle study from each maker, with boundaries set by that maker",
+        "rationale": "Two studies can leave out different stages, so their totals may not measure the same thing."
+      },
+      {
+        "id": "b",
+        "text": "A product-specific declaration for each, under the same category rules",
+        "rationale": "The shared rules make the two reports count the same things, and each report covers one maker's product."
+      },
+      {
+        "id": "c",
+        "text": "The industry-wide declaration for linoleum, in its latest edition",
+        "rationale": "It describes linoleum in general, so it cannot show which maker's product has the lower impact."
+      },
+      {
+        "id": "d",
+        "text": "The recycled content and shipping distance of each, certified by a lab",
+        "rationale": "These cover two parts of the picture and leave out manufacturing, use and disposal."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "An environmental product declaration (EPD) reports impacts over a product's life, based on a life-cycle assessment and checked by a third party. Product category rules fix what is counted and how it is reported, so two declarations under the same rules can be set side by side. To separate two makers, each declaration must cover the maker's own product.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Materials: Life-Cycle Assessment; Environmental Product Declarations",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2208",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A music therapy studio treats people who react strongly to odors and chemicals. The floor will be finished only two days before the first sessions, and the studio's main environmental goal is clean indoor air. All four floors suit the use, the budget and the look. Which one BEST meets that goal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cork tile from renewable bark, made with a urea-formaldehyde binder",
+        "rationale": "Cork is renewable, but this binder can release formaldehyde indoors."
+      },
+      {
+        "id": "b",
+        "text": "Tile made from recycled tires, with a high share of post-consumer content",
+        "rationale": "Recycled content saves resources, but tire rubber and its binders can give off pollutants, and no emissions data is offered."
+      },
+      {
+        "id": "c",
+        "text": "Salvaged maple boards, sanded and varnished in place",
+        "rationale": "Reusing the boards saves wood, but the varnish would be giving off vapors in the room days before the first session."
+      },
+      {
+        "id": "d",
+        "text": "Linoleum with certified low emissions, laid in low-VOC adhesive",
+        "rationale": "Both the floor and the adhesive are chosen for what they release, which is the studio's goal."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Environmental claims are not interchangeable. Renewable, recycled and salvaged content all save resources, but none of them says what a floor releases into the room. When indoor air is the goal, look at the whole installation: the product, its binder, the adhesive and any finish applied on site. Third-party emissions testing is the most direct evidence.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Materials: Finishes (Adhesives; Flooring)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Volatile Organic Compounds' Impact on Indoor Air Quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480-484",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2209",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "An art gallery has a three-year lease. It wants a warm wood or masonry feature wall that it can take down whole and use again at its next address. It also wants to leave the landlord's drywall easy to patch. Which wall finish should the designer propose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wood-veneer panels hung on metal clips",
+        "rationale": "The panels lift off whole, and only the screw holes for the clips need patching."
+      },
+      {
+        "id": "b",
+        "text": "Wood-veneer panels bonded with low-VOC adhesive",
+        "rationale": "The adhesive helps indoor air, but it bonds the panels to the drywall and both would be damaged on removal."
+      },
+      {
+        "id": "c",
+        "text": "Wood-look wallcovering with recycled content",
+        "rationale": "The covering is pasted on, so it would not come off in a condition to be hung again."
+      },
+      {
+        "id": "d",
+        "text": "Thin bricks cut from salvaged masonry, set in mortar",
+        "rationale": "The brick has already been reused once, but mortar makes a clean removal unlikely."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A finish is easy to reuse when it can come apart without damage. Mechanical connections that can be reached, such as clips, screws and bolts, allow that. Adhesive and mortar bond a finish to the wall, so removing it tends to ruin both. Recycled or low-emission content is worthwhile, but it does not make a product removable.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Criteria for Evaluating Building Materials: Reusability",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Paneling (cleats and Z-clips)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2210",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A diner's fixed booths need new seat and back upholstery. The booths sit in a sunny window, and staff wipe them every night with diluted bleach. The fire official has asked for flammability results for upholstered seating. The exhibit shows the fabric maker's data card. Which line does NOT support this use? Select its marker.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-2-fabric-card.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Data card for a woven upholstery and wall fabric, with five lines, each with a marker. Line A, abrasion: ASTM D4157, 100,000 double rubs, no visible wear. Line B, light: AATCC 16, 100 hours, no color change. Line C, flammability: ASTM E84, tested glued to wallboard, passed. Line D, rubbing: AATCC 8, no color transfer, wet or dry. Line E, cleaning: soap and water, or bleach diluted 1 to 10, then rinse.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Marker A, abrasion line",
+          "shape": {
+            "x": 32,
+            "y": 92,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "The result shows high resistance to rubbing, which suits people sliding in and out of booths."
+        },
+        {
+          "id": "B",
+          "label": "Marker B, light line",
+          "shape": {
+            "x": 32,
+            "y": 154,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "The fabric held its color under long light exposure, which suits a sunny window."
+        },
+        {
+          "id": "C",
+          "label": "Marker C, flammability line",
+          "shape": {
+            "x": 32,
+            "y": 216,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "The fabric was tested as a wall finish glued to wallboard. The booths need results for upholstered seating."
+        },
+        {
+          "id": "D",
+          "label": "Marker D, rubbing line",
+          "shape": {
+            "x": 32,
+            "y": 278,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "No color comes off in rubbing, wet or dry, so it should not mark customers' clothes."
+        },
+        {
+          "id": "E",
+          "label": "Marker E, cleaning line",
+          "shape": {
+            "x": 32,
+            "y": 340,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "The directions allow diluted bleach, which is what the staff use."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "A test result belongs to an application, not just to a material. This fabric was burned as a wall finish, glued to wallboard. That says nothing certain about how it behaves over seat padding, and finished seating is judged by its own tests. The other lines answer the wear, sun, clothing and cleaning conditions of a booth. The designer should ask the maker for upholstery results or choose a fabric that has them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "424-425, 458-459",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Standards: Wearability and Durability Standards",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2211",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-252",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Which carpet option should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Woven carpet",
+        "rationale": "The mill's 400 square yard minimum brings the order to $20,800, and it would arrive after week 12."
+      },
+      {
+        "id": "b",
+        "text": "Stock broadloom",
+        "rationale": "It is the cheapest and fastest, but the confetti pattern is not the family's star-and-skate pattern."
+      },
+      {
+        "id": "c",
+        "text": "Printed tile",
+        "rationale": "It shows the family's pattern, costs $8,740 for 190 square yards and arrives in week 9."
+      },
+      {
+        "id": "d",
+        "text": "Plain carpet with insets",
+        "rationale": "It would arrive in time, but 190 x $38 plus $3,200 comes to $10,420, which is over the budget."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Screen each option against every limit: design, date and total cost, including any minimum order. The printed tile costs 190 x $46 = $8,740, meets the 150 square yard minimum and arrives in week 9 of 12. A minimum order can make a custom product far more expensive than its unit price suggests, so ask about it in the first call.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, FF&E Research Needs: Initial Selection",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection: Function (Availability; Choice of color); Cost",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Methods of Estimating: Parameter",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2212",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-252",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The owner wants to pick the bench fabric with the higher abrasion number because it should wear longer. How should the designer respond?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agree, because both numbers count rubbing cycles on a fabric sample",
+        "rationale": "Both tests rub a sample, but on different machines and with separate methods, so 60,000 on one is not known to beat 50,000 on the other."
+      },
+      {
+        "id": "b",
+        "text": "Ask for results on both fabrics from one test method, then compare",
+        "rationale": "With a single method, the difference between the numbers reflects the fabrics and not the machines."
+      },
+      {
+        "id": "c",
+        "text": "Count each double rub as two cycles, then compare",
+        "rationale": "This changes how the strokes are counted, but the two numbers still come from different tests on different machines."
+      },
+      {
+        "id": "d",
+        "text": "Set the numbers aside and judge the fabrics by thickness and feel",
+        "rationale": "Test data is useful here once it is comparable. Thickness and feel are weaker evidence of wear."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The two numbers come from different test methods, each with its own machine and procedure, so a bigger number on one is not proof of better wear. Ask each maker for a result from one method, then weigh abrasion along with cleaning, seams and color. Industry standards allow a valid comparison because everyone is measured the same way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Standards: Wearability and Durability Standards (ASTM D4157, Wyzenbeek; ASTM D4966, Martindale)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "425, 429",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2213",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A winery's tasting room can afford one custom-designed piece. Everything else will come from standard lines, which are offered in the winery's colors. Sixteen guests must sit together in the center of the room, where a structural column stands. Where should the designer spend the custom budget?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the 16 dining chairs",
+        "rationale": "Chairs are hard to design well, and standard lines already offer them in the right colors."
+      },
+      {
+        "id": "b",
+        "text": "On the server's adjustable stool",
+        "rationale": "Adjustable seating depends on proven mechanisms, and standard products do this well."
+      },
+      {
+        "id": "c",
+        "text": "On the pair of lounge sofas",
+        "rationale": "Nothing in the room calls for an unusual sofa, so custom work would add cost without solving a problem."
+      },
+      {
+        "id": "d",
+        "text": "On the shared tasting table",
+        "rationale": "The column rules out an ordinary table, so this is the piece that needs its own design."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Custom work earns its cost where no standard product solves the problem. A table that seats 16 around a column is a one-off, and tables can be built well as millwork. Seating is harder to design well, and with a standard chair the client can sit in it before buying.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment (custom-designed furniture)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2214",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A recital hall needs 24 upholstered side chairs. The maker offers them at $640 each in its own fabric, or at $540 each if the client supplies the fabric. The client's fabric costs $64 per yard. Each chair takes 1.75 yards, and matching the pattern adds 20% to the total yardage. The mill sells whole yards only and charges $180 to ship the fabric to the maker. Ignore tax. How much more do the chairs cost with the client's fabric?",
+    "answer": {
+      "value": 1044,
+      "unit": "dollars",
+      "rounding": "Round the yardage up to a whole yard, then enter a whole dollar amount.",
+      "tolerance": 0
+    },
+    "explanation": "With customer's own material (COM), the lower chair price is only part of the cost. Add the fabric, the extra yardage for the pattern and the freight to the furniture maker, then compare totals. COM also adds a second delivery to track, because the maker cannot start upholstery until the fabric arrives.",
+    "steps": [
+      "Plain yardage: 24 x 1.75 = 42 yards",
+      "With pattern matching: 42 x 1.20 = 50.4, rounded up to 51 yards",
+      "Fabric: 51 x $64 = $3,264",
+      "Chairs without fabric: 24 x $540 = $12,960",
+      "Total with the client's fabric: $12,960 + $3,264 + $180 = $16,404",
+      "Total with the maker's fabric: 24 x $640 = $15,360",
+      "Difference: $16,404 - $15,360 = $1,044"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Integration of Furniture, Fixtures, and Equipment: Furniture Integration (COM)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Arithmetic worked independently; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2215",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A watch shop will add custom display cabinets beside a teak wall unit from 1964. The old finish has darkened with age, and the owner wants to keep it as it is. The new cabinets must look like part of the same set. The cabinet shop is ready to order veneer. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose the shop's closest standard stain and adjust it on the first cabinet",
+        "rationale": "By then the veneer is bought and one cabinet is built, so a poor match is costly to fix."
+      },
+      {
+        "id": "b",
+        "text": "Send color-corrected photographs and have the shop match the stain to them",
+        "rationale": "Photographs lose sheen and grain, and their color shifts with the camera, the screen and the light."
+      },
+      {
+        "id": "c",
+        "text": "Lend the shop an old door and approve stain samples on the new veneer",
+        "rationale": "The shop can match a real piece, and the designer sees the result on the actual wood before fabrication."
+      },
+      {
+        "id": "d",
+        "text": "Have the shop finish the new cabinets first and tone the old unit to match",
+        "rationale": "The owner wants the old finish left alone, so the new work has to do the matching."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A custom finish is approved on the real material, before the piece is made. Wood species, age, stain and sheen all change the result, so the shop needs something real to match and the designer needs a sample to approve. Correcting color after fabrication costs far more than another round of samples.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Millwork Finishes: Stains (finish samples)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 2.2.2.3 Fabric and Finish",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2216",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A fitness company will open 12 studios in different cities over three years. Each reception area should be recognizable as the same brand, and damaged pieces must be easy to replace. The company has no warehouse. Which approach to the reception furniture is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One standard line the maker will keep in production, with a custom logo panel",
+        "rationale": "The line can be reordered for each opening and repair, and the panel carries the brand."
+      },
+      {
+        "id": "b",
+        "text": "One custom design, built for each studio by a woodworker in that city",
+        "rationale": "Twelve shops would interpret the design in twelve ways, and each repair would be a new commission."
+      },
+      {
+        "id": "c",
+        "text": "A line that is being closed out, bought at a discount as each studio opens",
+        "rationale": "The line could be gone before the later studios open, and there is no warehouse to hold stock."
+      },
+      {
+        "id": "d",
+        "text": "The best standard pieces available in each city, all ordered in brand colors",
+        "rationale": "Color alone would not make different furniture look the same, and each studio would need its own replacement parts."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "For a rollout, supply over time matters as much as the first look. A standard line that will stay in production can be reordered for the last studio and for repairs. One small custom element carries the identity at low cost. The more of the furniture that is custom or mixed, the harder it is to repeat and replace.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), Appendix C-2.4",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 2.2 Furniture Requirements",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment (ready-made and custom-designed furniture)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened. UFC 3-120-10 (2018) is superseded and used for general practice only."
+    }
+  },
+  {
+    "id": "FF-2217",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A bookshop is fitting out a leased space. A woodworker made all five numbered pieces to match. The owner has agreed that anything fixed to the building goes in the construction contract and anything that can be moved without repairs goes in the FF&E package. Judging by the plan and its key, which piece belongs in the FF&E package?",
+    "exhibit": {
+      "file": "exhibits/bank-ff-2-bookshop-plan.svg",
+      "width": 700,
+      "height": 470,
+      "alt": "Plan of a rectangular bookshop with a key of four symbols: a black square is a fastener into the wall or floor, diagonal hatching is trim nailed to the wall, a small open circle is a leveling foot, and a circled E is a hardwired power connection. Piece 1, shelves in an alcove in the top wall, has hatching along both sides and no other symbol. Piece 2, a cash desk standing alone in the middle of the floor, has four leveling feet, two black squares and a circled E. Piece 3, a tall cabinet set closely between a column and the right wall, has four leveling feet and no other symbol. Piece 4, a bench under the front window at the bottom, has three black squares along the wall. Piece 5, a row of bookcases along the left wall, has four leveling feet and three black squares along the wall.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Marker 1, shelves in the alcove at the top",
+          "shape": {
+            "x": 236,
+            "y": 72,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The hatching shows trim nailed to the alcove walls. Taking the shelves out would leave the walls to repair."
+        },
+        {
+          "id": "2",
+          "label": "Marker 2, cash desk in the middle of the floor",
+          "shape": {
+            "x": 316,
+            "y": 206,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "It stands away from the walls, but it is fastened to the floor and wired in, so it is part of the building work."
+        },
+        {
+          "id": "3",
+          "label": "Marker 3, tall cabinet between the column and the right wall",
+          "shape": {
+            "x": 580,
+            "y": 144,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "It fits closely in its place, but it only stands on leveling feet and can be moved without repairs."
+        },
+        {
+          "id": "4",
+          "label": "Marker 4, bench under the front window",
+          "shape": {
+            "x": 316,
+            "y": 311,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The black squares show that it is fastened to the wall along its length."
+        },
+        {
+          "id": "5",
+          "label": "Marker 5, bookcases along the left wall",
+          "shape": {
+            "x": 62,
+            "y": 206,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "It has leveling feet, but it is also fastened to the wall, so removing it would leave damage."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Classify a piece by how it meets the building, not by who made it, how large it is or where it stands. The tall cabinet fits tightly between a column and a wall, but it stands on leveling feet with no fasteners, trim or wiring, so it can be carried away. Leveling feet alone prove nothing, since fixed pieces can have them too.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment (FF&E described; built-in furniture)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), sections 1-2 and 1-5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2218",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A new elementary school will have built-in wall cabinets on metal-stud partitions. The cabinet shop draws from dimensions checked on site after the drywall is finished, and it cuts nothing until the designer has approved its drawings. Place the five steps in order. The bars show the progress of the room.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-2-casework-sequence.svg",
+      "width": 700,
+      "height": 300,
+      "alt": "A timeline from left to right with five empty step boxes in a row above an arrow. Bars above show the progress of the room. The first bar, studs up and still open, sits above step 1. The second bar, drywall finished, ceiling and painting still to come, runs above steps 2, 3 and 4. The third bar, ceiling and paint complete, air conditioning on, sits above step 5.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Step 1, first box from the left",
+          "shape": {
+            "x": 14,
+            "y": 172,
+            "w": 126,
+            "h": 54
+          },
+          "rationale": "Set wall blocking. It is fixed to the studs, so it must go in before the drywall closes the wall."
+        },
+        {
+          "id": "2",
+          "label": "Step 2, second box from the left",
+          "shape": {
+            "x": 150,
+            "y": 172,
+            "w": 126,
+            "h": 54
+          },
+          "rationale": "Measure on site. The finished walls are in place, so the shop can take true dimensions."
+        },
+        {
+          "id": "3",
+          "label": "Step 3, middle box",
+          "shape": {
+            "x": 286,
+            "y": 172,
+            "w": 126,
+            "h": 54
+          },
+          "rationale": "Approve shop drawings. The drawings use the site dimensions and must be approved before anything is cut."
+        },
+        {
+          "id": "4",
+          "label": "Step 4, fourth box from the left",
+          "shape": {
+            "x": 422,
+            "y": 172,
+            "w": 126,
+            "h": 54
+          },
+          "rationale": "Build in the shop. Approval releases fabrication while the room is being finished."
+        },
+        {
+          "id": "5",
+          "label": "Step 5, last box",
+          "shape": {
+            "x": 558,
+            "y": 172,
+            "w": 126,
+            "h": 54
+          },
+          "rationale": "Install cabinets. The room is dry and conditioned, and the ceiling and paint are complete."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "draw",
+          "label": "Approve drawings"
+        },
+        {
+          "id": "install",
+          "label": "Install cabinets"
+        },
+        {
+          "id": "block",
+          "label": "Set wall blocking"
+        },
+        {
+          "id": "build",
+          "label": "Build in the shop"
+        },
+        {
+          "id": "measure",
+          "label": "Measure on site"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "draw": "3",
+        "install": "5",
+        "block": "1",
+        "build": "4",
+        "measure": "2"
+      }
+    },
+    "explanation": "Built-in casework is tied to the rest of the construction. Blocking has to go in while the studs are open. On this job the shop draws from the finished walls, so measuring comes before the drawings. Approved drawings release the work in the shop. The cabinets arrive last, once the room is dry and conditioned and the ceiling and paint are complete. This chain is a main reason to put built-ins in the construction contract, where one contractor controls the sequence.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Cabinetwork: Upper Cabinets (wood blocking)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10 Plastic-Laminate-Clad Architectural Cabinets (August 2025), sections 1.4 to 1.7 and 2.11 (field measurements)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2219",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A nonprofit rents ten rooms to start-up companies. About every six months it reassigns them, and a room may change from a workshop to an office or a meeting room. Each room needs storage, but the amount and position change with each tenant. Built-in cabinets would cost slightly less per foot. Which storage should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Built-in cabinets along one full wall of each room",
+        "rationale": "They would hold the most, but every tenant would get the same amount in the same place."
+      },
+      {
+        "id": "b",
+        "text": "Matching freestanding cabinets on locking casters",
+        "rationale": "Staff can add, remove or reposition them at each change without touching the building."
+      },
+      {
+        "id": "c",
+        "text": "Built-in cabinets with adjustable shelves and removable doors",
+        "rationale": "The insides can change, but the position and total size of the storage cannot."
+      },
+      {
+        "id": "d",
+        "text": "Freestanding cabinets custom-sized to the longest wall of each room",
+        "rationale": "They are not attached, but pieces made for one wall will not suit another layout or room."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Built-ins use space well and can cost less, but they fix one arrangement in place. When the use of a room changes often, the cost of working around or removing them soon outweighs a small saving. Movable pieces in one product line can be combined, rolled away or sent to another room, and they belong in the FF&E package.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment (built-in furniture)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), sections 1-2 and 1-5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened. UFC 3-120-10 (2018) is superseded and used for general practice only."
+    }
+  },
+  {
+    "id": "FF-2220",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer is checking two estimates for a bakery cafe before giving the owner one project cost. The contractor's estimate is $184,000. The furniture dealer's is $71,500. The menu boards appear in both: the contractor priced them at $6,200 and the dealer at $5,900. They will stay with the contractor. The upholstered backs for the wall bench appear in neither, and the contractor has now quoted $8,400 to add them. What is the corrected project cost?",
+    "answer": {
+      "value": 258000,
+      "unit": "dollars",
+      "rounding": "Enter a whole dollar amount.",
+      "tolerance": 0
+    },
+    "explanation": "When work is split between construction and FF&E, an item can be counted twice or not at all. Check that each item has one home, then correct the totals. Take out the duplicate from the package that will not supply it, and add the missing item to the package that will. A list that names one responsible party for each item prevents both errors.",
+    "steps": [
+      "Sum of both estimates: $184,000 + $71,500 = $255,500",
+      "Remove the dealer's menu boards: $255,500 - $5,900 = $249,600",
+      "Add the bench backs: $249,600 + $8,400 = $258,000"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment (separate contracts); ch. 18, Methods of Estimating",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), sections 1-2 and 1-5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Arithmetic worked independently; every cited source opened. UFC 3-120-10 (2018) is superseded and used for general practice only."
+    }
+  },
+  {
+    "id": "FF-2221",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A school district is building 14 identical art rooms. Each needs the same run of plain base cabinets with a sink, in ordinary widths. The cabinets must stay in place for decades. The district wants a modest price, dependable delivery and matching replacement doors in later years. Which way of providing the cabinets is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Custom millwork in the highest quality grade, in the construction contract",
+        "rationale": "It would last, but the district would pay for a level of finish and custom work that plain cabinets do not need."
+      },
+      {
+        "id": "b",
+        "text": "Rolling carts and portable sinks, in the furniture package",
+        "rationale": "The storage has to stay in place, and each room needs a plumbed sink."
+      },
+      {
+        "id": "c",
+        "text": "Cabinets built in each room by the contractor's carpenters",
+        "rationale": "Quality and timing would depend on site work, and there would be no product line to match later."
+      },
+      {
+        "id": "d",
+        "text": "Manufacturer's modular casework, in the construction contract",
+        "rationale": "It comes in ordinary widths from a standard line, and the contractor can fix and plumb it with the other trades."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Choose the least custom route that does the job. Plain, repeated cabinets in ordinary widths are what manufacturers' modular casework is made for, and a standard product line makes later matching easier. They are fixed and plumbed, so they belong in the construction contract. Custom millwork is worth its extra time and cost where size, shape or finish is out of the ordinary.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, introduction (modular casework; grades of millwork)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026), sections 1-2 and 1-5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened. UFC 3-120-10 (2018) is superseded and used for general practice only."
+    }
+  },
+  {
+    "id": "FF-2222",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A custom ticket desk for a concert hall is priced well over budget. The public side has a curved walnut front and a stone top. The staff side has 12 drawers in special widths, with walnut veneer inside and out. The client cares most about the first impression on arriving audiences, and staff need all the storage. Which change should the designer propose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paint the curved front and keep the walnut drawers",
+        "rationale": "This cuts the part the audience sees and keeps the expensive part they do not."
+      },
+      {
+        "id": "b",
+        "text": "Use standard drawer widths with a plain laminate lining",
+        "rationale": "It lowers the cost of the hidden parts and keeps both the public face and all the storage."
+      },
+      {
+        "id": "c",
+        "text": "Replace the stone top with laminate to match the wall trim",
+        "rationale": "The top is what each customer sees and touches, so the saving would come out of the first impression."
+      },
+      {
+        "id": "d",
+        "text": "Build six of the drawers now and add the rest later",
+        "rationale": "Staff need all the storage from the start, and a second visit from the shop adds cost."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Look for cost that adds little to what the client values. The audience sees the front and the top, so custom work pays off there. Few people see inside a drawer, and staff need the drawers to work, not to be walnut. Standard sizes and a durable plain lining do the same job for less.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Value Engineering; ch. 21, Reviewing Design Details: Costs",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10 Plastic-Laminate-Clad Architectural Cabinets (August 2025), sections 2.4 and 2.5",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2223",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-252",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "How should the designer provide the bench along the curved wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shop-built in the construction contract, to the curve measured on site",
+        "rationale": "It fits the actual wall with no gaps, and the contractor can coordinate the outlets with the bench."
+      },
+      {
+        "id": "b",
+        "text": "Shop-built in the construction contract, to the curve on the design drawings",
+        "rationale": "Built walls rarely match the drawings exactly, and small errors along 28 feet of curve would show as gaps."
+      },
+      {
+        "id": "c",
+        "text": "The dealer's curved modules, in the furniture package, in the closer radius",
+        "rationale": "Both radii are tighter than the wall, so gaps would open behind the modules."
+      },
+      {
+        "id": "d",
+        "text": "The dealer's straight modules, in the furniture package, with loose filler cushions",
+        "rationale": "This repeats today's wedge-shaped gaps, and loose cushions would not keep food out."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "This bench has to fit one particular curve, carry wiring and stay for years, so it makes sense as built-in work. Built-in pieces should be made to dimensions taken from the finished wall, because the wall may differ from the drawings. Placing the bench in the construction contract lets one contractor coordinate the wall, the outlets and the bench.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment (built-in furniture); ch. 17, Cabinetwork (scribe pieces)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10 Plastic-Laminate-Clad Architectural Cabinets (August 2025), sections 1.4 to 1.7 and 2.11 (field measurements)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  },
+  {
+    "id": "FF-2224",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-252",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The snack counter is ready to be drawn. The supplier has now confirmed the model of both machines. How should the drawings for the counter treat them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave them off, because the supplier is responsible for them",
+        "rationale": "The cabinet shop would not know the openings, clearances or connections to allow for."
+      },
+      {
+        "id": "b",
+        "text": "List them in the millwork so that one contractor controls the fit",
+        "rationale": "The supplier already owns and installs them, so the contractor would be pricing something it does not provide."
+      },
+      {
+        "id": "c",
+        "text": "Show the size, clearances and connections of each, marked as by others",
+        "rationale": "The shop can build to the real machines, and the note keeps them out of its price."
+      },
+      {
+        "id": "d",
+        "text": "Show openings for typical machines, with filler panels to take up any slack",
+        "rationale": "The models are known, so typical sizes add a risk of poor fit or poor air flow for no benefit."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Equipment and millwork can come from different parties, but they meet in the same few inches. The counter drawings need the size of each chosen machine, the space it needs around it and its connections. They also need a note that says who supplies and installs it. That keeps the machines out of the contractor's price and makes sure they fit.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Integration of Furniture, Fixtures, and Equipment: Fixture and Equipment Integration; ch. 32, General Conditions of the Contract for Construction: Work by Owner or Separate Contractors",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 1.3 Services",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one defensible answer; every cited source opened."
+    }
+  }
+]

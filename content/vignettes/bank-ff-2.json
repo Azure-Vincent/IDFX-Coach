@@ -1,0 +1,19 @@
+[
+  {
+    "id": "VG-252",
+    "title": "Roller rink snack lounge",
+    "scenario": [
+      "A family-owned roller rink is renovating its snack lounge. A general contractor will do the building work, including shop-built millwork. A furniture dealer will supply the movable furniture under a separate contract.",
+      "Skaters change their skates on benches along a new curved wall, 28 feet long. The straight benches there now leave wedge-shaped gaps that collect food and lost gloves. The new bench needs charging outlets under the seat, and the family does not plan to move it for at least 15 years. The dealer sells curved modules in two radii, both tighter than this wall.",
+      "A new snack counter with a sink will be fixed in place. The family's food supplier will own, deliver and install two machines that sit within the counter: a freezer below it and a shake machine on top.",
+      "The lounge needs 190 square yards of new carpet, with waste included. It must arrive within 12 weeks and cost no more than $9,500 for materials. It must show the star-and-skate pattern that the family drew for the rink in 1962. The exhibit lists four quotes.",
+      "Two vinyl fabrics are being considered for the bench. The maker of Fabric 1 reports 60,000 double rubs on the Wyzenbeek test. The maker of Fabric 2 reports 50,000 cycles on the Martindale test. Both fabrics suit the cleaning routine and meet the flammability requirement."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-ff-2-carpet-quotes.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Table of four carpet quotes. Woven carpet: family's pattern, 52 dollars per square yard, minimum order 400 square yards, arrives in 17 weeks. Printed tile: family's pattern, 46 dollars per square yard, minimum order 150 square yards, arrives in 9 weeks. Stock broadloom: confetti pattern, 31 dollars per square yard, no minimum, arrives in 2 weeks. Plain carpet with insets: family's pattern as cut insets, 38 dollars per square yard plus 3,200 dollars for all the insets, no minimum, arrives in 6 weeks."
+    }
+  }
+]
