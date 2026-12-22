@@ -112,7 +112,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised item. Second solver's blind answer matched; cited sources reopened and support the answer."
+    }
   },
   {
     "id": "EC-2203",
@@ -294,7 +299,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised item. Second solver's blind answer matched; cited sources reopened and support the answer."
+    }
   },
   {
     "id": "EC-2205",
@@ -1001,7 +1011,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised item. Second solver's blind answer matched; cited sources reopened and support the answer."
+    }
   },
   {
     "id": "EC-2217",
