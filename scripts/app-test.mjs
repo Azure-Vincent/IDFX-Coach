@@ -26,7 +26,9 @@ async function launch() {
   page.on('console', m => m.type() === 'error' && problems.push(`console: ${m.text()}`))
   await page.getByRole('heading', { name: 'Practice', level: 1 }).waitFor()
 }
-async function crash() { const p = app.process(); const gone = new Promise(r => p.once('exit', r)); p.kill('SIGKILL'); await gone }
+async function crash() { const p = app.process(); const gone = new Promise(r => p.once('exit', r)); p.kill('SIGKILL'); await gone
+  // On Windows the killed app's helper processes hold its data folder for a moment longer.
+  await new Promise(r => setTimeout(r, 2000)) }
 const shot = async name => { if (shots) await page.screenshot({ path: join(shots, `${name}.png`) }) }
 async function tabTo(locator, back = false) {
   for (let i = 0; i < 70; i++) {
