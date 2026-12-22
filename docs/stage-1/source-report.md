@@ -54,6 +54,8 @@ The +34 page offset is right: 585 pages carry a readable printed number that mat
 
 **PPI excerpt.** Your page notes are correct. Its old exam had 125 items, not 115, and a check-all-that-apply type the 2026 blueprint does not list. Its advice of 1 minute 15 seconds per question was for that exam. With 115 items, keeping 20 minutes in reserve allows about 83 seconds each.
 
+**PPI manual, added in stage 3.** You supplied your own copy of the full 7th edition (2021). It is a supporting source for design topics. It uses the 2018 codes, so no code value comes from it, and its exam details are ignored. The e-text has no printed page numbers, so lessons cite the chapter and heading. Its text, tables, figures and practice questions are not copied, and the file stays out of the app and this repository.
+
 **The largest gap.** Of the 16 blueprint tasks, the guidebook substantially supports about five: EC.3, PD.1 in part, SP.1, FF.1 in part, and SC.2. Stage 4 will need more outside research than writing from the book.
 
 ## Conflict log
