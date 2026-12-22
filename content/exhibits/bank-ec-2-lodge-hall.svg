@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="470" fill="#fff"/>
+<!-- ground floor -->
+<rect x="50" y="40" width="270" height="110" fill="none" stroke="#1d2624" stroke-width="7"/>
+<rect x="50" y="150" width="270" height="240" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M230 150V390" stroke="#1d2624" stroke-width="4"/>
+<g fill="#fff"><rect x="150" y="145" width="36" height="10"/><rect x="258" y="385" width="36" height="10"/><rect x="226" y="330" width="8" height="34"/><rect x="45" y="70" width="10" height="50"/></g>
+<rect x="70" y="386" width="140" height="8" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<g stroke="#7b8984" stroke-width="1.5" fill="none"><path d="M150 150V114A36 36 0 0 1 186 150M258 390V354A36 36 0 0 1 294 390M230 330H196A34 34 0 0 0 230 364"/><path d="M50 70H100A50 50 0 0 1 50 120"/><rect x="246" y="170" width="62" height="120"/><path d="M246 182H308M246 194H308M246 206H308M246 218H308M246 230H308M246 242H308M246 254H308M246 266H308M246 278H308"/></g>
+<text x="215" y="72" text-anchor="middle">Rear wing, 1951</text><text x="215" y="92" text-anchor="middle">Slab on the ground</text>
+<text x="138" y="250" text-anchor="middle">Front shop</text><text x="138" y="270" text-anchor="middle">Basement below</text>
+<text x="275" y="312" text-anchor="middle">Entry, stair</text>
+<text x="185" y="420" text-anchor="middle" font-weight="700">Ground floor</text>
+<text x="185" y="440" text-anchor="middle">Street</text>
+<!-- second floor -->
+<rect x="390" y="150" width="270" height="240" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M570 150V390M570 300H660" stroke="#1d2624" stroke-width="4"/>
+<path d="M390 286H570" stroke="#1d2624" stroke-width="1.5"/><path d="M390 291H570" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="406" y="284" width="32" height="9" fill="#fff"/><path d="M406 285V292M438 285V292" stroke="#1d2624" stroke-width="1.5"/><path d="M406 291V323A32 32 0 0 0 438 291" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<path d="M394 190H568" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<g fill="#fff"><rect x="566" y="250" width="8" height="30"/><rect x="566" y="310" width="8" height="30"/></g>
+<g fill="#fff" stroke="#1d2624" stroke-width="1.5"><rect x="410" y="386" width="50" height="8"/><rect x="490" y="386" width="50" height="8"/></g>
+<g stroke="#7b8984" stroke-width="1.5" fill="none"><rect x="586" y="164" width="62" height="76"/><path d="M586 176H648M586 188H648M586 200H648M586 212H648M586 224H648M570 250H540A30 30 0 0 0 570 280M570 310H540A30 30 0 0 0 570 340"/></g>
+<text x="480" y="177" text-anchor="middle">Stage</text>
+<text x="475" y="230" text-anchor="middle">Meeting hall, 1924</text>
+<text x="475" y="278" text-anchor="middle">Partition, 1974</text>
+<text x="475" y="365" text-anchor="middle">Meeting hall, 1924</text>
+<text x="617" y="265" text-anchor="middle">Stair</text>
+<text x="615" y="345" text-anchor="middle">Cloakroom</text>
+<text x="525" y="420" text-anchor="middle" font-weight="700">Second floor</text>
+<text x="525" y="440" text-anchor="middle">Street</text>
+<text x="525" y="80" text-anchor="middle">Second floor covers the</text><text x="525" y="100" text-anchor="middle">1924 building only</text>
+</svg>

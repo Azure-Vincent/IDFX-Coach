@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="470" fill="#fff"/>
+<rect x="60" y="50" width="540" height="340" fill="none" stroke="#1d2624" stroke-width="8"/>
+<g stroke="#1d2624" stroke-width="4"><path d="M240 50V390M240 200H600M240 250H600M420 250V390"/></g>
+<!-- openings: big door to A, doors to rooms, entry -->
+<g fill="#fff"><rect x="236" y="205" width="8" height="40"/><rect x="380" y="196" width="60" height="8"/><rect x="310" y="246" width="36" height="8"/><rect x="490" y="246" width="36" height="8"/><rect x="595" y="207" width="10" height="36"/><rect x="595" y="90" width="10" height="80"/></g>
+<g fill="none" stroke="#7b8984" stroke-width="1.5"><path d="M310 250V286A36 36 0 0 0 346 250M490 250V286A36 36 0 0 0 526 250M600 207H564A36 36 0 0 0 600 243M380 200V170A30 30 0 0 1 410 200M440 200V170A30 30 0 0 0 410 200M240 205H220A20 20 0 0 0 240 225M240 245H220A20 20 0 0 1 240 225"/></g>
+<path d="M600 90V170" stroke="#1d2624" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="612" y="112">Roll-up</text><text x="612" y="130">door to</text><text x="612" y="148">truck yard</text>
+<!-- windows on south -->
+<g><rect x="440" y="385" width="140" height="10" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M440 390H580M486 385V395M533 385V395" stroke="#1d2624" stroke-width="1.5"/><rect x="595" y="275" width="10" height="95" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M600 275V370M595 322H605" stroke="#1d2624" stroke-width="1.5"/></g>
+<!-- columns in B -->
+<g><rect x="325" y="118" width="12" height="12"/><rect x="505" y="118" width="12" height="12"/></g>
+<!-- water and drain -->
+<g fill="#fff" stroke="#1d2624" stroke-width="2.5"><circle cx="262" cy="372" r="7"/><circle cx="286" cy="372" r="7"/><circle cx="310" cy="372" r="7"/></g>
+<text x="150" y="85" text-anchor="middle">Clear height 20 ft</text><text x="150" y="105" text-anchor="middle">No columns</text>
+<text x="420" y="78" text-anchor="middle">Clear height 9 ft</text>
+<text x="330" y="355" text-anchor="middle">Clear height 9 ft</text>
+<text x="510" y="372" text-anchor="middle">Clear height 9 ft</text>
+<text x="330" y="230">Corridor</text>
+<circle cx="660" cy="45" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M660 32L667 54L660 49L653 54Z"/><text x="660" y="24" text-anchor="middle" font-weight="700">N</text>
+<circle cx="70" cy="432" r="7" fill="#fff" stroke="#1d2624" stroke-width="2.5"/><text x="86" y="437">Existing water and floor drain</text>
+<rect x="320" y="427" width="40" height="10" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M320 432H360" stroke="#1d2624" stroke-width="1.5"/><text x="370" y="437">Window</text>
+<rect x="460" y="426" width="12" height="12"/><text x="482" y="437">Column</text>
+</svg>

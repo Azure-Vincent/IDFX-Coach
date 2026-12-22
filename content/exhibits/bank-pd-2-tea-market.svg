@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="460" fill="#fff"/>
+<rect x="130" y="30" width="520" height="340" fill="#f6f8f7" stroke="#7b8984" stroke-width="1.5"/>
+<path d="M390 30V370M130 200H650" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M130 370H650M130 370V30" stroke="#1d2624" stroke-width="2.5"/>
+<g text-anchor="middle">
+<text x="260" y="394">Quick stop</text><text x="520" y="394">Long stay</text>
+<text x="70" y="110">$12</text><text x="70" y="130">or more</text>
+<text x="70" y="280">Under</text><text x="70" y="300">$12</text>
+</g>
+<text x="390" y="418" text-anchor="middle" font-weight="600">How long a visit lasts</text>
+<text x="20" y="22" font-weight="600">Spend per visit</text>
+<g fill="#1d2624"><circle cx="165" cy="235" r="8"/><circle cx="205" cy="330" r="8"/><circle cx="235" cy="225" r="8"/><circle cx="300" cy="345" r="8"/><circle cx="340" cy="230" r="8"/><circle cx="365" cy="320" r="8"/>
+<circle cx="425" cy="60" r="8"/><circle cx="600" cy="75" r="8"/><circle cx="560" cy="175" r="8"/>
+<circle cx="430" cy="340" r="8"/></g>
+<circle cx="252" cy="440" r="8"/><text x="268" y="445">One existing tea house or cafe</text>
+</svg>

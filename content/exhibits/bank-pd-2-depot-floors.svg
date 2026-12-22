@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="440" fill="#fff"/>
+<rect x="60" y="30" width="580" height="330" fill="#f6f8f7"/>
+<g stroke="#1d2624" stroke-width="8" fill="none" stroke-linecap="square">
+<path d="M60 30H640V360H380M320 360H60V30"/>
+</g>
+<g stroke="#1d2624" stroke-width="5" fill="none">
+<path d="M60 160H200M240 160H260M260 30V160M260 160H400M440 160H640M450 30V160M250 210V360M250 210H640"/>
+</g>
+<path d="M250 210V360M450 210V360" stroke="#1d2624" stroke-width="5"/>
+<rect x="315" y="206" width="70" height="8" fill="#f6f8f7"/>
+<rect x="246" y="270" width="8" height="40" fill="#f6f8f7"/>
+<rect x="545" y="206" width="40" height="8" fill="#f6f8f7"/>
+<rect x="545" y="156" width="40" height="8" fill="#f6f8f7"/>
+<rect x="400" y="156" width="40" height="8" fill="#f6f8f7"/>
+<g stroke="#7b8984" stroke-width="1.5" fill="none">
+<path d="M200 160V120A40 40 0 0 1 240 160M400 160V120A40 40 0 0 1 440 160M545 160V120A40 40 0 0 1 585 160M585 210V250A40 40 0 0 1 545 210M250 270H210A40 40 0 0 0 250 310"/>
+<path d="M320 360V330A30 30 0 0 1 350 360A30 30 0 0 1 380 330V360"/>
+</g>
+<g text-anchor="middle">
+<text x="160" y="58">Drivers' shower room</text>
+<text x="355" y="58">Radio repair room</text>
+<text x="545" y="58">Dispatch call room</text>
+<text x="350" y="236">Platform entry</text>
+<text x="545" y="300" fill="#4c5a55">Tickets</text>
+<text x="150" y="250" fill="#4c5a55">Waiting</text>
+<text x="450" y="190" fill="#4c5a55">Corridor</text>
+<text x="350" y="400">Open bus platform</text>
+</g>
+<path d="M60 376H640" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="8 6"/>
+</svg>

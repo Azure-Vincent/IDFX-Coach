@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect width="700" height="470" fill="#fff"/>
+<rect x="20" y="14" width="660" height="442" fill="#f6f8f7" stroke="#7b8984" stroke-width="1.5"/>
+<text x="40" y="46" font-size="18" font-weight="600">Break room questionnaire: draft</text>
+<path d="M40 60H660M40 138H660M40 216H660M40 294H660M40 372H660" stroke="#7b8984" stroke-width="1"/>
+<g>
+<text x="40" y="88">1. Which shift do you usually work?</text>
+<text x="40" y="166">2. On how many days a week do you eat in the break room?</text>
+<text x="40" y="244">3. Is the break room quiet and large enough for you?</text>
+<text x="40" y="322">4. How easy is it to find a seat when your break starts?</text>
+<text x="40" y="400">5. Where do you eat when you do not use the break room?</text>
+</g>
+<g fill="none" stroke="#1d2624" stroke-width="1.5">
+<rect x="60" y="104" width="14" height="14"/><rect x="150" y="104" width="14" height="14"/><rect x="260" y="104" width="14" height="14"/>
+<rect x="60" y="182" width="14" height="14"/><rect x="150" y="182" width="14" height="14"/><rect x="260" y="182" width="14" height="14"/>
+<rect x="60" y="260" width="14" height="14"/><rect x="150" y="260" width="14" height="14"/>
+<rect x="60" y="338" width="14" height="14"/><rect x="150" y="338" width="14" height="14"/><rect x="280" y="338" width="14" height="14"/><rect x="370" y="338" width="14" height="14"/>
+<path d="M60 432H470"/>
+</g>
+<g font-size="15">
+<text x="82" y="117">Day</text><text x="172" y="117">Evening</text><text x="282" y="117">Night</text>
+<text x="82" y="195">0 to 1</text><text x="172" y="195">2 to 3</text><text x="282" y="195">4 or more</text>
+<text x="82" y="273">Yes</text><text x="172" y="273">No</text>
+<text x="82" y="351">Easy</text><text x="172" y="351">Fairly easy</text><text x="302" y="351">Hard</text><text x="392" y="351">Very hard</text>
+</g>
+</svg>

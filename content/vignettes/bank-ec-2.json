@@ -1,0 +1,17 @@
+[
+{
+"id":"VG-212",
+"title":"Lodge hall into a weaving center",
+"scenario":[
+"Two weavers have bought a two-story lodge hall built in 1924. It is listed in the National Register of Historic Places for its use as a lodge from 1924 to 1950. The owners will apply for the federal historic tax credit, so the work must meet the Secretary of the Interior's Standards for Rehabilitation. They plan a shop, one large room for classes and talks, and storage for yarn and pattern books.",
+"A structural engineer and the designer surveyed the building. In the 1924 part, brick outer walls carry closely spaced wood joists at both floors and at the roof. There are no steel members and no large timbers. A full basement lies below, and water stands on its floor after heavy rain. A one-story rear wing was added in 1951. It is dry and has a thick concrete slab poured on the ground.",
+"Upstairs, the meeting hall still has its stage, patterned plaster ceiling and paneled walls. A plain stud partition built in 1974 divides the hall in two. The National Register papers do not mention it. It was fastened over the paneling and stops at the plaster without cutting it.",
+"An accredited inspector has finished an asbestos survey of the whole building and found it in two places. One is the pipe insulation in the locked boiler room, which is in good condition and where no work is planned. The other is the backing of the sheet flooring in the front shop. That flooring is torn and lifting, and the owners have decided it must come up. No other material tested positive."
+],
+"exhibit":{
+"file":"exhibits/bank-ec-2-lodge-hall.svg",
+"alt":"Ground floor and second floor plans of the lodge hall, with the street at the bottom. On the ground floor, the front shop fills the left side of the 1924 building, over the basement, and the entry and stair fill the right side. The rear wing from 1951, on a slab on the ground, runs across the back and has a side door and a door from the shop. On the second floor, over the 1924 building only, the meeting hall fills the left side. Its stage is at the back, and a partition from 1974, with a door in it, crosses the hall and splits it into a rear part and a street part. The stair and a cloakroom are on the right.",
+"width":700,"height":470
+}
+}
+]

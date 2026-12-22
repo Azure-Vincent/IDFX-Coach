@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect width="700" height="450" fill="#fff"/>
+<text x="24" y="34" font-size="17" font-weight="600">What the team must learn</text>
+<text x="500" y="34" font-size="17" font-weight="600">Method</text>
+<g fill="#f6f8f7" stroke="#7b8984" stroke-width="1.5">
+<rect x="20" y="48" width="660" height="70"/><rect x="20" y="126" width="660" height="70"/><rect x="20" y="204" width="660" height="70"/><rect x="20" y="282" width="660" height="70"/><rect x="20" y="360" width="660" height="70"/>
+</g>
+<g font-weight="600"><text x="34" y="88">1</text><text x="34" y="166">2</text><text x="34" y="244">3</text><text x="34" y="322">4</text><text x="34" y="400">5</text></g>
+<g>
+<text x="60" y="78">The same facts about files and equipment from</text><text x="60" y="100">340 staff in nine departments, within two weeks</text>
+<text x="60" y="156">Where visitors stop, wait and turn back in the</text><text x="60" y="178">main hall, without contacting any of them</text>
+<text x="60" y="234">Why two department heads object to sharing a</text><text x="60" y="256">counter, with room to follow up on each answer</text>
+<text x="60" y="312">How many footcandles reach the permit counter</text><text x="60" y="334">in the morning, at noon and at closing time</text>
+<text x="60" y="390">How one finished town hall of similar size works</text><text x="60" y="412">as a whole, and which parts of it failed</text>
+</g>
+</svg>

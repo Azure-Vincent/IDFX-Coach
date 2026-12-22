@@ -1,0 +1,18 @@
+[
+  {
+    "id": "VG-222",
+    "title": "Reopening a 1938 movie theater",
+    "scenario": [
+      "A nonprofit is reopening a single-screen movie theater on the main street of a small town. The first phase covers only the lobby, including a new concession counter. The budget is modest, and the board wants research to guide the program.",
+      "The exhibit shows a survey mailed to addresses picked at random within a 20-minute drive. Each person in a household was asked whether they would come at least once a month and what they most wanted in the lobby. Separately, 48 members of the theater's classic film club filled out a form at one of their own meetings, and 40 of them asked for a wine bar.",
+      "The lobby still has its original terrazzo floor with a large star, its plaster ceiling, and a ticket booth just inside the entrance. A state grant pays for half of the work. It requires the project to follow the Secretary of the Interior's Standards for Rehabilitation.",
+      "Behind the planned counter is a plain storage alcove with a dry, level concrete floor. Staff will work there. The popcorn machine spits hot oil, and spilled drinks will often sit on the floor until closing. Volunteers can sweep and damp mop each night. No one is available to polish, wax or refinish a floor."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-pd-2-theater-survey.svg",
+      "alt": "Table of mailed survey results for people within a 20-minute drive. Teenagers: 1,200 people, 45% would come at least monthly, most wanted places to meet friends. Adults 19 to 34: 2,600 people, 28%, drinks and small plates. Parents and children: 3,800 people, 30%, stroller space and quick snacks. Adults 50 to 64: 3,000 people, 20%, fast ticket pickup. Adults 65 and over: 5,400 people, 15%, seats while they wait.",
+      "width": 700,
+      "height": 400
+    }
+  }
+]

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="460" fill="#fff"/>
+<path d="M0 300H100V435H600V300H700V460H0Z" fill="#dde3e1"/>
+<path d="M0 300H100M600 300H700" stroke="#1d2624" stroke-width="2"/>
+<rect x="100" y="90" width="500" height="340" fill="#fff" stroke="#1d2624" stroke-width="8"/>
+<path d="M84 92L350 24L616 92" fill="#fff" stroke="#1d2624" stroke-width="5"/>
+<path d="M100 195H600M100 300H600" stroke="#1d2624" stroke-width="6"/><path d="M350 90V430" stroke="#1d2624" stroke-width="4"/>
+<text x="350" y="74" text-anchor="middle">Attic</text>
+<text x="225" y="118" text-anchor="middle">Classroom</text><text x="225" y="137" text-anchor="middle">Lessons every day</text>
+<text x="475" y="118" text-anchor="middle">Staff room</text><text x="475" y="137" text-anchor="middle">Used every day</text>
+<text x="225" y="222" text-anchor="middle">Costume closet</text><text x="225" y="241" text-anchor="middle">Opened twice a year</text>
+<text x="475" y="222" text-anchor="middle">Entrance hall</text><text x="475" y="241" text-anchor="middle">Used every day</text>
+<text x="225" y="328" text-anchor="middle">Old coal store</text><text x="225" y="347" text-anchor="middle">Kept locked and empty</text>
+<text x="475" y="328" text-anchor="middle">Pottery room</text><text x="475" y="347" text-anchor="middle">Lessons every day</text>
+<text x="20" y="290">Ground</text><text x="610" y="400">Soil</text><text x="50" y="400" text-anchor="middle">Soil</text>
+</svg>

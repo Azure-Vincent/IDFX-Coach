@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="480" fill="#fff"/>
+<g stroke="#c5cecb" stroke-width="1.5" fill="none"><rect x="8" y="8" width="338" height="228"/><rect x="354" y="8" width="338" height="228"/><rect x="8" y="244" width="338" height="228"/><rect x="354" y="244" width="338" height="228"/></g>
+<!-- A steel and concrete -->
+<g>
+<g fill="#dde3e1" stroke="#1d2624" stroke-width="1.5"><rect x="24" y="40" width="120" height="12"/><rect x="24" y="118" width="120" height="12"/><rect x="24" y="200" width="120" height="12"/></g>
+<g stroke="#1d2624" stroke-width="5"><path d="M31 52V118M84 52V118M137 52V118M31 130V200M84 130V200M137 130V200"/></g>
+<g stroke="#1d2624" stroke-width="3"><path d="M24 58H144M24 136H144"/></g>
+<text x="160" y="46" font-weight="700">Building A</text><text x="160" y="72">Steel columns, beams</text><text x="160" y="94">Concrete floors, roof</text><text x="160" y="116">Metal stud partitions</text>
+</g>
+<!-- B brick with light joists -->
+<g transform="translate(346 0)">
+<g fill="#b9c2bf" stroke="#1d2624" stroke-width="1.5"><rect x="24" y="34" width="14" height="178"/><rect x="130" y="34" width="14" height="178"/></g>
+<g stroke="#7b8984" stroke-width="1"><path d="M24 48H38M24 62H38M24 76H38M24 90H38M24 104H38M24 118H38M24 132H38M24 146H38M24 160H38M24 174H38M24 188H38M24 202H38M130 48H144M130 62H144M130 76H144M130 90H144M130 104H144M130 118H144M130 132H144M130 146H144M130 160H144M130 174H144M130 188H144M130 202H144"/></g>
+<g fill="none" stroke="#1d2624" stroke-width="1.5"><path d="M38 42H130M38 122H130M38 204H130"/></g>
+<g stroke="#1d2624" stroke-width="2"><path d="M46 42V54M56 42V54M66 42V54M76 42V54M86 42V54M96 42V54M106 42V54M116 42V54M124 42V54M46 122V134M56 122V134M66 122V134M76 122V134M86 122V134M96 122V134M106 122V134M116 122V134M124 122V134"/></g>
+<text x="160" y="46" font-weight="700">Building B</text><text x="160" y="72">Brick bearing walls</text><text x="160" y="94">Thin wood floor joists,</text><text x="160" y="116">thin wood roof joists</text>
+</g>
+<!-- C brick with timbers -->
+<g transform="translate(0 236)">
+<g fill="#b9c2bf" stroke="#1d2624" stroke-width="1.5"><rect x="24" y="34" width="14" height="178"/><rect x="130" y="34" width="14" height="178"/></g>
+<g stroke="#7b8984" stroke-width="1"><path d="M24 48H38M24 62H38M24 76H38M24 90H38M24 104H38M24 118H38M24 132H38M24 146H38M24 160H38M24 174H38M24 188H38M24 202H38M130 48H144M130 62H144M130 76H144M130 90H144M130 104H144M130 118H144M130 132H144M130 146H144M130 160H144M130 174H144M130 188H144M130 202H144"/></g>
+<g fill="#fff" stroke="#1d2624" stroke-width="1.5"><rect x="38" y="38" width="92" height="7"/><rect x="38" y="45" width="92" height="16"/><rect x="38" y="116" width="92" height="7"/><rect x="38" y="123" width="92" height="16"/><rect x="76" y="61" width="16" height="55"/><rect x="76" y="139" width="16" height="65"/></g><path d="M38 204H130" stroke="#1d2624" stroke-width="1.5"/>
+<text x="160" y="46" font-weight="700">Building C</text><text x="160" y="72">Brick bearing walls</text><text x="160" y="94">Large solid wood posts</text><text x="160" y="116">and beams, plank floors</text>
+</g>
+<!-- D wood stud with veneer -->
+<g transform="translate(346 236)">
+<g fill="#b9c2bf" stroke="#1d2624" stroke-width="1"><rect x="22" y="70" width="6" height="142"/><rect x="140" y="70" width="6" height="142"/></g>
+<g fill="#fff" stroke="#1d2624" stroke-width="1.5"><rect x="32" y="70" width="8" height="134"/><rect x="128" y="70" width="8" height="134"/></g>
+<path d="M18 72L84 30L150 72" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<g stroke="#1d2624" stroke-width="1.5"><path d="M40 72H128M40 134H128M32 204H136"/></g>
+<g stroke="#1d2624" stroke-width="2"><path d="M48 134V145M58 134V145M68 134V145M78 134V145M88 134V145M98 134V145M108 134V145M118 134V145"/></g>
+<text x="160" y="46" font-weight="700">Building D</text><text x="160" y="72">Wood stud bearing walls</text><text x="160" y="94">Brick veneer outside</text><text x="160" y="116">Wood joists, rafters</text>
+</g>
+</svg>

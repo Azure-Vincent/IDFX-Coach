@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<text x="20" y="32" font-size="17" font-weight="600">Mailed survey: people within a 20-minute drive</text>
+<rect x="20" y="50" width="660" height="60" fill="#e4ebe8"/>
+<g font-weight="600"><text x="34" y="85">Group</text><text x="290" y="76" text-anchor="end">People in</text><text x="290" y="96" text-anchor="end">the group</text><text x="430" y="76" text-anchor="end">Would come at</text><text x="430" y="96" text-anchor="end">least monthly</text><text x="456" y="85">Most wanted in the lobby</text></g>
+<g>
+<text x="34" y="142">Teenagers</text><text x="290" y="142" text-anchor="end">1,200</text><text x="430" y="142" text-anchor="end">45%</text><text x="456" y="142">Places to meet friends</text>
+<text x="34" y="196">Adults 19 to 34</text><text x="290" y="196" text-anchor="end">2,600</text><text x="430" y="196" text-anchor="end">28%</text><text x="456" y="196">Drinks and small plates</text>
+<text x="34" y="250">Parents and children</text><text x="290" y="250" text-anchor="end">3,800</text><text x="430" y="250" text-anchor="end">30%</text><text x="456" y="250">Stroller space, quick snacks</text>
+<text x="34" y="304">Adults 50 to 64</text><text x="290" y="304" text-anchor="end">3,000</text><text x="430" y="304" text-anchor="end">20%</text><text x="456" y="304">Fast ticket pickup</text>
+<text x="34" y="358">Adults 65 and over</text><text x="290" y="358" text-anchor="end">5,400</text><text x="430" y="358" text-anchor="end">15%</text><text x="456" y="358">Seats while they wait</text>
+</g>
+<g stroke="#7b8984" fill="none"><path d="M20 164H680M20 218H680M20 272H680M20 326H680" stroke-width="1"/><rect x="20" y="50" width="660" height="332" stroke-width="1.5"/></g>
+</svg>

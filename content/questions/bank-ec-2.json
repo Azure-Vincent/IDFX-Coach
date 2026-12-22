@@ -1,0 +1,1336 @@
+[
+  {
+    "id": "EC-2201",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A ski shop leases space in a building with a steel frame and concrete floors. The owner wants a mezzanine for boot fitting, framed with posts and joists salvaged from a barn. A structural engineer says the slab can carry it. What should the designer settle FIRST about the framing itself?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the shop's sprinkler system can be extended below the mezzanine",
+        "rationale": "Coverage below the platform will matter later. It does not answer whether a wood structure belongs in this building at all."
+      },
+      {
+        "id": "b",
+        "text": "Whether the building's construction type permits wood structure there",
+        "rationale": "A steel and concrete building is probably classed as noncombustible. A mezzanine is part of the building's construction, so combustible posts and joists could conflict with that class."
+      },
+      {
+        "id": "c",
+        "text": "Whether the salvaged posts can line up with the building's columns",
+        "rationale": "Alignment affects the layout and the load path, which the engineer has already looked at. It has no bearing on whether wood framing is allowed."
+      },
+      {
+        "id": "d",
+        "text": "Whether a clear fire-retardant coating will preserve the barn finish",
+        "rationale": "This assumes that a coating would make the framing acceptable. The limits set by the construction type have to be known before any treatment is considered."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "New structure inside an existing building has to suit that building's construction type. Combustible framing placed in a building classed as noncombustible can put the classification at risk, however well the framing carries its load. Identify the type and what it allows, then choose the framing material.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "120",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "130",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2202",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A bakery fills the front half of a one-story property and has leased the rear half too. The front was built in 1962 with a steel frame. The rear was built in 1989 with wood framing. A thick masonry wall between them runs the full width of the property and rises above both roofs. The owner wants a 20-foot opening in it. Which question matters MOST in deciding whether an opening that wide can be allowed at all?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Does the wall contain pipes or wiring that would have to be moved?",
+        "rationale": "Hidden services add cost and can be rerouted. They would not explain why the wall crosses the whole property and passes through the roof."
+      },
+      {
+        "id": "b",
+        "text": "Does the wall hold up either roof, so that a new beam is needed?",
+        "rationale": "The structure must be checked, but a new beam can usually solve that problem. The answer would say how to build the opening, not whether the wall may be opened."
+      },
+      {
+        "id": "c",
+        "text": "Does the wall divide the property into two separate buildings under the code?",
+        "rationale": "The full width, the height above the roofs, and a different structure on each side all suggest a fire wall. Openings in one are tightly limited, so a 20-foot gap could undo the reason both halves are legal."
+      },
+      {
+        "id": "d",
+        "text": "Does the wall sit at a change in floor level that customers would notice?",
+        "rationale": "A level change would affect the route and accessibility and is worth recording. Nothing in the survey facts points to one, and it could be solved with a ramp."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "One building has one construction type. Two types can stand together only if they are formally separated, often by a fire wall that stands unbroken from the footing up to the roof or past it, and from one outer wall to the other. This wall shows those signs. If it is a fire wall, a wide opening may not be possible, and the bakery's whole plan changes.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "127",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "225",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2203",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A developer owns four small buildings and wants a first guess at the construction type of each before hiring a team. The survey sketches show what holds each building up and what its walls are made of. Match each International Building Code construction type to the building it most likely describes. The code official will confirm the final answer.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-2-survey-sketches.svg",
+      "alt": "Four sketches of two-story buildings cut through to show their structure, each with survey notes. Building A: steel columns and beams, concrete floors and roof, metal stud partitions. Building B: brick bearing walls, thin wood floor joists, thin wood roof joists. Building C: brick bearing walls, large solid wood posts and beams, plank floors. Building D: wood stud bearing walls, brick veneer outside, wood joists and rafters.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Box for Building A, steel columns and concrete floors",
+          "shape": {
+            "x": 170,
+            "y": 160,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Type I or II. The structure is steel and concrete, and even the partition studs are metal, so the building is essentially noncombustible. The fire ratings would decide between the two types."
+        },
+        {
+          "id": "B",
+          "label": "Box for Building B, brick bearing walls and thin joists",
+          "shape": {
+            "x": 516,
+            "y": 160,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Type III. The outer walls are noncombustible brick that carries load, while the floors and roof inside are ordinary light wood framing."
+        },
+        {
+          "id": "C",
+          "label": "Box for Building C, brick bearing walls and large posts",
+          "shape": {
+            "x": 170,
+            "y": 396,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Type IV. The brick shell looks like Building B, but the inside is made of large solid timbers and thick planks, which char slowly instead of burning through quickly."
+        },
+        {
+          "id": "D",
+          "label": "Box for Building D, stud walls and brick veneer",
+          "shape": {
+            "x": 516,
+            "y": 396,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Type V. The brick is only a skin. Wood studs carry the load, so this is a wood-framed building."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "t5",
+          "label": "Type V"
+        },
+        {
+          "id": "t12",
+          "label": "Type I or II"
+        },
+        {
+          "id": "t4",
+          "label": "Type IV"
+        },
+        {
+          "id": "t3",
+          "label": "Type III"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "t12": "A",
+        "t3": "B",
+        "t4": "C",
+        "t5": "D"
+      }
+    },
+    "explanation": "Look past the outside skin to what carries the load. Steel and concrete throughout points to Type I or II. Masonry outer walls with light wood inside points to Type III, and masonry with large solid timbers points to Type IV. Wood stud bearing walls mean Type V, even with a brick veneer.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "126",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "127",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2204",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A tango society wants to hold weekly dances, with drinks and low lighting, for about 180 people in a former lamp showroom. It will bring its own folding tables and speakers, and no walls will move. The landlord says that with no construction there is nothing for the city to review. What should the designer tell the society?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The landlord is right, because the walls, doors and exits all stay as they are",
+        "rationale": "This looks only at construction. A new kind of use can bring new requirements to rooms that have not been touched."
+      },
+      {
+        "id": "b",
+        "text": "The tables and speakers are the issue, so list them for the fire department",
+        "rationale": "Loose furniture can block a way out and is worth planning. It is a detail of the event, and it does not settle whether the space suits a dance hall."
+      },
+      {
+        "id": "c",
+        "text": "A review is needed only if the society builds a bar, a stage or a raised floor",
+        "rationale": "Those additions could raise further issues. A crowd that gathers to dance and drink is already a different use from a store."
+      },
+      {
+        "id": "d",
+        "text": "The occupancy classification may change, so ask the code official before leasing",
+        "rationale": "A showroom and a crowded dance hall carry different risks. The space may have to meet requirements that it was never built for."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Occupancy classification follows what people do in a space, how many gather and how well they know it, not whether anything is being built. A change in classification can bring new requirements for exits, alarms, sprinklers and finishes. Finding that out before the lease is signed protects the client.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "66",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "67",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "87",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2205",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A 60-room inn washes all its own linen in a large room with commercial gas dryers, just off the lobby. The room has solid walls and a heavy self-closing door. The new owner wants to replace the lobby wall with open shelves of folded towels so that guests can see the work. The wall is not bearing. How should the survey notes treat this wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As a possible required separation, to be checked before it is opened",
+        "rationale": "A large laundry is the kind of support room that codes treat as a higher hazard than the spaces around it. The solid walls and self-closing door suggest that the enclosure was put there on purpose."
+      },
+      {
+        "id": "b",
+        "text": "As a flexible partition, because it carries no load from above",
+        "rationale": "Being nonbearing answers the structural question only. A wall can carry no load and still be needed to hold back fire and smoke."
+      },
+      {
+        "id": "c",
+        "text": "As a boundary between two occupancies, because laundry work is industrial",
+        "rationale": "A laundry that serves the inn is normally a support use within it. It needs protection because of its hazard, not because it is a separate business."
+      },
+      {
+        "id": "d",
+        "text": "As a sound barrier, to be replaced by glass that blocks the same noise",
+        "rationale": "Dryer noise in the lobby is a fair concern. Matching the noise control would still leave the fire and smoke question open."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Some rooms, such as boiler rooms and large laundries, are hazardous enough that codes ask for extra protection between them and the main use. The protection may include rated walls, smoke-tight walls, sprinklers or a mix. The designer should look up what applies to this room before calling the wall flexible.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "90",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "236",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2206",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A bicycle store fills a two-story building with 12,000 square feet on the ground floor and 9,500 square feet on the second floor. The second floor already has a 240 square foot booking office and a 315 square foot coffee counter. Both are treated as accessory to the store. The owner wants to add a small classroom on the second floor. For this exercise only, use this made-up rule: all accessory uses on a floor, added together, may take up no more than 8% of that floor's area. What is the largest classroom that keeps the second floor within the rule?",
+    "answer": {
+      "value": 205,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "The rule in this exercise compares the accessory uses with the floor they are on, not with the whole building, and it counts them together. Find the limit for the second floor, then subtract the two uses that are already there. In real work, read the limit in the adopted code.",
+    "steps": [
+      "Limit for the second floor: 9,500 x 0.08 = 760 square feet",
+      "Accessory uses already there: 240 + 315 = 555 square feet",
+      "Largest classroom: 760 - 555 = 205 square feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "90",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "91",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2207",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A 1958 roadside motel is listed as historic for its own design: flat roof, terrazzo lobby floor and plain metal trim. It stands two blocks from a street of 1890s houses that draws most visitors to the town. The owner seeks a historic tax credit and wants the lobby to feel like it belongs with that street. Which direction should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add carved wood trim and patterned wallpaper based on the 1890s houses",
+        "rationale": "This would give the motel a past it never had. Borrowing details from other buildings creates a false sense of history, which the federal standards reject."
+      },
+      {
+        "id": "b",
+        "text": "Keep the 1958 lobby and refer to the town through changeable displays and art",
+        "rationale": "The motel is significant for its own period. Displays and art can connect guests to the town without altering or disguising the lobby."
+      },
+      {
+        "id": "c",
+        "text": "Cover the terrazzo with wood planks, and store the metal trim for a later owner",
+        "rationale": "Storing the trim still removes a feature that defines the lobby, and the planks hide another. The character is lost while the work is in place."
+      },
+      {
+        "id": "d",
+        "text": "Remove the 1958 finishes and build a neutral lobby that suits both periods",
+        "rationale": "Neutral does not mean harmless here. It would strip out the very features for which the motel was listed."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Context includes the neighborhood, but a listed building is first judged by its own time and use. The Secretary of the Interior's Standards call for keeping the features that give a property its character and avoiding elements taken from other buildings. The town's story can be told with things that are easy to change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for Rehabilitation (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/secretarys-standards-rehabilitation.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2208",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A travel company is moving its call center into a listed 1930 concrete warehouse. The floor is plain, open and very tall, with large factory windows that rise almost to the slab. Staff need a lower acoustic ceiling over the desks in the middle of the floor. The project must meet federal historic rehabilitation standards. How should the new ceiling meet the window walls?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Run it to the window walls at the height of the middle window bar",
+        "rationale": "The ceiling would cut across the glass, block daylight and show from the street as a dark band behind the windows."
+      },
+      {
+        "id": "b",
+        "text": "Run it to new furred-out walls that frame each window as a niche",
+        "rationale": "Furring out the walls changes the depth and proportions of the windows and hides original surfaces. It adds a second problem to the first."
+      },
+      {
+        "id": "c",
+        "text": "Stop it well short of the window walls and leave the full height there",
+        "rationale": "The desks get the sound control they need. The windows and the tall edge of the room stay visible from inside and outside."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "In a plain industrial building, the height, structure and windows often carry the character. National Park Service guidance accepts lowered ceilings in such spaces when they stay well back from the windows, where they cannot be seen from outside. The need is in the middle of the floor, so the ceiling can stop there.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2209",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A 1912 bank is becoming a wine shop. The bronze teller grilles, tile floor and plaster cornice will stay where they are. Everything added in the 1980s will go. A demolition crew that has never seen the building starts next week. What should the designer do to make sure the crew removes only the right things?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Walk the foreman through the rooms on the first morning and point out what stays",
+        "rationale": "A walk-through helps, but spoken directions fade and may never reach every worker. Nothing is left on the drawings or in the room to check against."
+      },
+      {
+        "id": "b",
+        "text": "Photograph the items that stay, then mark them on the plans and in the building",
+        "rationale": "Photographs record the condition before work begins. Marks on the drawings and on the items themselves tell every worker what must not be touched."
+      },
+      {
+        "id": "c",
+        "text": "Have the grilles, tile and cornice taken out and stored until the crew has finished",
+        "rationale": "These items are meant to stay in place. Tile and plaster are easily broken when they are removed, so storage would add the damage it is meant to prevent."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Finding the features that give a building its character is only half of the survey. The finding has to reach the people doing the work. Record the features in photographs, show them on the plans, label them on site and cover them where work could cause harm.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2210",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A rowing gym leases the 14th floor of a tower. The client wants 30 rowing machines in the open middle of the floor, each with power, and suggests drilling 30 small holes for floor outlets. The record drawings call the slab \"post-tensioned.\" Rows may shift as classes grow. Which approach should the designer take into planning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drill the holes in a regular grid, because holes this small do not weaken a slab",
+        "rationale": "Hole size is the wrong test. A small drill can still cut a stressed steel strand, which is dangerous and weakens the floor."
+      },
+      {
+        "id": "b",
+        "text": "Drill each hole beside a column, where the slab is thickest and strongest",
+        "rationale": "Openings are kept away from the place where a column meets a slab, because the forces are concentrated there. The slab is still post-tensioned beside a column, so strands could be cut."
+      },
+      {
+        "id": "c",
+        "text": "Cut shallow grooves in the top of the slab, and lay the wiring in them",
+        "rationale": "Grooves still cut into the slab and can reach the strands or the concrete protecting them. They also fix the rows in place."
+      },
+      {
+        "id": "d",
+        "text": "Bring power from above or through a low raised floor, and leave the slab alone",
+        "rationale": "This avoids the stressed strands in the slab. Overhead or raised-floor wiring can also move with the rows."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A post-tensioned slab contains steel strands that stay under great tension for the life of the building, so the floor should not be cut casually. Treat that note as a constraint on the plan and look for ways to serve the space without entering the slab. If any hole proves unavoidable, a structural engineer must decide whether and where.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Floor Penetrations",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Space for Ducts, Pipes, and Mixing Boxes",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2211",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A mediation firm needs six private rooms in an existing suite. To stop voices from carrying over the walls, the designer plans to extend the partitions through the suspended ceiling to the slab above. Above the ceiling, the survey shows ducts connected to the supply grilles. The return grilles are open to the ceiling space, with no ducts attached. What problem should the designer raise with the mechanical engineer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The new walls would cut off the path that air uses to leave each room",
+        "rationale": "Open return grilles mean the ceiling space itself carries air back to the system. Six sealed boxes would block it unless a new air path is planned."
+      },
+      {
+        "id": "b",
+        "text": "The supply ducts would lose pressure because the walls are taller",
+        "rationale": "The supply air travels inside ducts. Taller walls do not change the pressure there, though the ducts must be sealed where they pass through."
+      },
+      {
+        "id": "c",
+        "text": "The return grilles were left unfinished and need ducts before work starts",
+        "rationale": "Grilles without ducts are normal where the ceiling space is used for return air. Reading them as a defect misses how the system works."
+      },
+      {
+        "id": "d",
+        "text": "The walls would add weight that the ceiling grid was not built to carry",
+        "rationale": "Partitions built to the slab are supported by the floor and braced to the structure. They do not hang from the ceiling grid."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "When return grilles have no ducts, the space between the ceiling and the slab is acting as a return-air plenum. Walls built up to the slab give privacy but divide that space. The engineer needs to plan a way for air to return, such as openings or short ducts between spaces, and to check any rated walls that the path crosses.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "356",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2212",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A hotel wants the highest flat ceiling that will fit in an existing foyer. The survey found 156 inches from the existing floor to the underside of the slab above. The deepest beam hangs 22 inches below that slab. An air duct, 16 inches deep with its insulation, must cross under the beam with a 1 inch gap. Below the duct, allow 5 inches for sprinkler pipes, then 4 inches for recessed lights, then 2 inches for the ceiling itself. A new floor will add 2 inches above the existing floor. How high will the finished ceiling be above the new floor?",
+    "answer": {
+      "value": 104,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "A flat ceiling is set by the lowest stack of obstructions, which here is where the duct crosses under the deepest beam. Work down from the slab through every layer, then subtract the new floor, because people stand on the new surface. Leaving out the beam or the floor build-up gives a height that cannot be built.",
+    "steps": [
+      "Underside of beam: 156 - 22 = 134 inches",
+      "Underside of duct: 134 - 1 - 16 = 117 inches",
+      "Below the pipes and lights: 117 - 5 - 4 = 108 inches",
+      "Underside of ceiling above the existing floor: 108 - 2 = 106 inches",
+      "Above the new floor: 106 - 2 = 104 inches"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Plenum Requirements",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2213",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A tea importer is leasing an open suite in a tower and wants a tasting counter with a sink inside it. The landlord's rules are: connect only to an existing water and drain pipe, keep the sink within 10 feet of that pipe, and run no water piping above the electrical room on the floor below. Which marked spot works for the counter?",
+    "exhibit": {
+      "file": "exhibits/bank-ec-2-tower-suite.svg",
+      "alt": "Partial plan of a tower floor. The leased suite is one open room on the left. To its right are the shared toilets, the elevator lobby and an exit stair, all outside the suite. The suite has six columns in two rows of three. The middle column in the top row and the right column in the bottom row are wet columns with water and drain pipes. A dashed, hatched area around the middle column in the top row shows the electrical room on the floor below. The left column in the bottom row is a plain column. The shared toilets have their own water and drain pipes. Spot A is beside the left column in the bottom row. Spot B is beside the middle column in the top row, inside the hatched area. Spot C is beside the right column in the bottom row. Spot D is in the shared toilets beside their pipes. A bar shows a length of 10 feet.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Spot A, beside the left column in the bottom row",
+          "shape": {
+            "x": 116,
+            "y": 280,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "This column has no pipes beside it, and the nearest wet column is far more than 10 feet away."
+        },
+        {
+          "id": "B",
+          "label": "Spot B, beside the middle column in the top row",
+          "shape": {
+            "x": 212,
+            "y": 100,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "There is a wet column here, but the electrical room lies directly below. The landlord allows no water piping above it."
+        },
+        {
+          "id": "C",
+          "label": "Spot C, beside the right column in the bottom row",
+          "shape": {
+            "x": 362,
+            "y": 280,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "This spot is inside the suite, next to a wet column, within 10 feet of the pipes and clear of the electrical room."
+        },
+        {
+          "id": "D",
+          "label": "Spot D, in the shared toilets",
+          "shape": {
+            "x": 568,
+            "y": 100,
+            "w": 46,
+            "h": 40
+          },
+          "rationale": "The pipes are close, but this room is outside the leased suite and serves the whole floor."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "In a tower, water and drain lines run in fixed places, usually at the core and at a few wet columns. A sink is easiest beside one of them. Check each possible pipe against the edge of the suite and the rooms below. Only one wet column in this suite passes every rule.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2214",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "An opera company will make its scenery and costumes in this one-story building. It wants to keep the walls, pipes, windows and outside doors as they are. The needs are:\nScenery painting: panels 16 feet tall, stood upright on an open floor.\nReceiving: pallets of lumber and cloth unloaded from trucks each day.\nDye room: several sinks and wet floors that must drain.\nSewing room: daylight at the work tables.\nPlace each room so that the existing building does the most work.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-2-opera-workshop.svg",
+      "alt": "Plan of a one-story building with north at the top. Zone A fills the west side. It has a clear height of 20 feet, no columns, no windows, and an inside door to the corridor. Zone B is in the northeast. It has a clear height of 9 feet, two columns, a roll-up door to the truck yard on the east side, and a pair of doors to the corridor. Zone C is south of the corridor in the middle. It has a clear height of 9 feet, three existing water and floor drain points, and no windows. Zone D is in the southeast corner. It has a clear height of 9 feet and large windows in its south and east walls, and no pipes. The corridor runs from Zone A to an outside door on the east side.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, west side of the building",
+          "shape": {
+            "x": 80,
+            "y": 200,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Scenery painting. This is the only zone tall enough for 16-foot panels, and it has no columns in the way."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, northeast part of the building",
+          "shape": {
+            "x": 350,
+            "y": 102,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Receiving. The roll-up door opens straight to the truck yard, so pallets do not cross any other room."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, south of the corridor in the middle",
+          "shape": {
+            "x": 260,
+            "y": 292,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Dye room. Water supply and floor drains are already here, and dyeing does not need daylight or height."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, southeast corner of the building",
+          "shape": {
+            "x": 440,
+            "y": 292,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Sewing room. This is the only zone with windows, so the work tables get daylight on two sides."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "sew",
+          "label": "Sewing room"
+        },
+        {
+          "id": "dye",
+          "label": "Dye room"
+        },
+        {
+          "id": "paint",
+          "label": "Scenery painting"
+        },
+        {
+          "id": "recv",
+          "label": "Receiving"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "paint": "A",
+        "recv": "B",
+        "dye": "C",
+        "sew": "D"
+      }
+    },
+    "explanation": "Start with the need that the fewest zones can meet. Height, a truck door, floor drains and windows are costly to add, so each room goes where its hardest need already exists. The easier needs then fall into place.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2215",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A preschool in a 1955 church hall wants its worn wood window frames sanded and repainted. The paint is flaking and has never been tested. The preschool plans to pay its own handyperson, who has no lead training, to do the work over a long weekend while the children are away. What should the designer advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Go ahead, if the room is vacuumed and aired out before the children return",
+        "rationale": "Sanding old paint can leave fine lead dust on sills, floors and toys. Ordinary vacuuming and fresh air do not deal with it reliably."
+      },
+      {
+        "id": "b",
+        "text": "Go ahead, but have the frames scraped and brushed by hand and not sanded",
+        "rationale": "Dry scraping also makes lead dust and chips. The tool changes, but the hazard and the untrained worker stay."
+      },
+      {
+        "id": "c",
+        "text": "Hire a firm certified in lead-safe work to handle the painted frames",
+        "rationale": "The building dates from before 1978 and young children use it, so paid work that disturbs its paint calls for a certified firm and lead-safe methods."
+      },
+      {
+        "id": "d",
+        "text": "Paint over the frames as they are, so that no old paint is disturbed",
+        "rationale": "New paint will not hold on flaking paint, and opening the windows will keep rubbing it loose. The hazard would soon return."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Paint in a building from before 1978 may contain lead, and young children face the greatest harm from its dust. Federal rules require certified firms for paid work that disturbs painted surfaces in child care facilities of that age. Keeping the children away during the work does not remove the dust it leaves.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Lead Renovation, Repair and Painting Program | US EPA",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Lead-Safe Renovations for DIYers | US EPA",
+        "url": "https://www.epa.gov/lead/lead-safe-renovations-diyers",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2216",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A vintage clothing shop is moving into a 1962 showroom. The owner loves the original fluorescent light fixtures and wants to clean them, add new tubes and keep using them. Maintenance records show that no part of the fixtures except the tubes has ever been replaced. Which concern should make the designer stop and have the fixtures evaluated before anyone works on them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their old ballasts may contain PCBs and could leak or burst",
+        "rationale": "Ballasts of this age may contain PCBs, and they are long past their expected life. A failure could expose people and be costly to clean up."
+      },
+      {
+        "id": "b",
+        "text": "Their light may distort the colors of the clothes on display",
+        "rationale": "Color quality matters to a clothing shop, but new tubes can improve it. It can be judged after the fixtures are known to be safe."
+      },
+      {
+        "id": "c",
+        "text": "Their old tubes may use more power than current lamps do",
+        "rationale": "Energy use is a fair reason to update the lighting. It affects the owner's bills, and nobody is put at risk by leaving it until later."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The ballast is the part that starts and controls a fluorescent lamp. Original ones from this period may contain PCBs, and any still in service are well past their design life. The owner may be able to keep the look of the fixtures once a qualified person has checked the ballasts and dealt with them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Polychlorinated Biphenyls (PCBs) in Building Materials | US EPA",
+        "url": "https://www.epa.gov/pcbs/polychlorinated-biphenyls-pcbs-building-materials",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "PCB-Containing Fluorescent Light Ballasts (FLBs) in School Buildings | US EPA",
+        "url": "https://www.epa.gov/pcbs/polychlorinated-biphenyl-pcb-containing-fluorescent-light-ballasts-flbs-school-buildings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2217",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A small private school will renovate an old house it has used for years. No one has ever tested it for radon. The section shows how each room is used. Following US Environmental Protection Agency advice on which rooms in a school to test first, which of the four marked rooms belongs in the first round?",
+    "exhibit": {
+      "file": "exhibits/bank-ec-2-school-section.svg",
+      "alt": "Section through a house with a basement, a ground floor, an upper floor and an attic. The basement is below the ground line with soil on both sides. Room A is on the upper floor: a classroom with lessons every day. Room B is on the ground floor: a costume closet opened twice a year. Room C is in the basement: a pottery room with lessons every day. Room D is in the basement: an old coal store, kept locked and empty. Two rooms have no marker: a staff room on the upper floor and an entrance hall on the ground floor, both used every day.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Room A, classroom on the upper floor",
+          "shape": {
+            "x": 195,
+            "y": 146,
+            "w": 60,
+            "h": 38
+          },
+          "rationale": "The room is busy, but it is above the ground floor. Radon enters from the soil, so rooms at or below ground level come first."
+        },
+        {
+          "id": "B",
+          "label": "Room B, costume closet on the ground floor",
+          "shape": {
+            "x": 195,
+            "y": 250,
+            "w": 60,
+            "h": 38
+          },
+          "rationale": "People are hardly ever in this closet, so it says little about exposure. The basement also separates it from the soil."
+        },
+        {
+          "id": "C",
+          "label": "Room C, pottery room in the basement",
+          "shape": {
+            "x": 445,
+            "y": 362,
+            "w": 60,
+            "h": 38
+          },
+          "rationale": "Children and staff use this room every day, and it is surrounded by soil. It meets both parts of the advice."
+        },
+        {
+          "id": "D",
+          "label": "Room D, coal store in the basement",
+          "shape": {
+            "x": 195,
+            "y": 362,
+            "w": 60,
+            "h": 38
+          },
+          "rationale": "The room is below ground, but it is locked and empty, so no one spends time there."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Radon is a gas that seeps in from the soil. It cannot be seen or smelled, so only a test can find it. The agency advises schools to begin with every room that is used often and touches the ground.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Radon in Schools | US EPA",
+        "url": "https://www.epa.gov/radon/radon-schools",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Managing Radon in Schools | US EPA",
+        "url": "https://www.epa.gov/iaq-schools/managing-radon-schools",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2218",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-212",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The owners need one large room for classes and talks. What should the designer recommend for the 1974 partition in the meeting hall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep it, because it is now part of the building's history",
+        "rationale": "Some later changes do gain importance of their own. This one is plain, falls outside the listed period and is not mentioned in the National Register papers."
+      },
+      {
+        "id": "b",
+        "text": "Remove it, and repair the marks it left on the paneling",
+        "rationale": "The partition is a later addition with no importance of its own, and it did little damage. Taking it out restores the hall and gives the owners their large room."
+      },
+      {
+        "id": "c",
+        "text": "Replace it with a glass wall on the same line",
+        "rationale": "Glass would let people see through, but the hall would still be two rooms. The owners need one."
+      },
+      {
+        "id": "d",
+        "text": "Leave it, and hold the classes in the front shop",
+        "rationale": "This gives up the best large room in the building and takes the space the owners need for selling."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Ask whether a later change has become significant and how much it harmed. An added wall that has no significance and left the original finishes mostly whole can come out. The hall gets back its original size and shape, which is what the historic standards favor, and the new use fits it well.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for Rehabilitation (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/secretarys-standards-rehabilitation.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2219",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-212",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The owners' contractor calls the 1924 part \"a noncombustible brick building.\" Until the code official confirms its construction type, which description should the designer use in the survey notes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Noncombustible construction, because the outer walls are brick",
+        "rationale": "This looks at the shell only. The floors and roof are wood, so the building as a whole is not noncombustible."
+      },
+      {
+        "id": "b",
+        "text": "Heavy timber construction, because brick walls enclose a wood structure",
+        "rationale": "Heavy timber means large solid posts and beams. The survey found closely spaced joists and no large timbers."
+      },
+      {
+        "id": "c",
+        "text": "Wood-frame construction, because the floors and roof are wood",
+        "rationale": "In that type the walls are framed in wood as well. Here the brick walls carry the joists."
+      },
+      {
+        "id": "d",
+        "text": "Combustible construction, because brick walls carry wood joists",
+        "rationale": "This matches the survey. Brick bearing walls with light wood framing inside point to the mixed type that codes treat as combustible."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Construction type depends on all the main parts of a building, not only on its outer walls. Masonry walls around ordinary wood floors and roof usually indicate Type III, which counts as combustible. Calling the building noncombustible could lead the team to wrong assumptions about its fire resistance and allowed uses.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "123",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "126",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "127",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2220",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-212",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The owners want movable shelving on tracks for the yarn and pattern books. When full, it will be far heavier than anything the building has held. They hope to avoid strengthening a floor, and the stock must stay dry. Which location should the designer send to the structural engineer as the first choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The rear wing",
+        "rationale": "Its thick slab rests directly on the ground, so the load does not depend on joists. The wing is also dry and has its own outside door for deliveries."
+      },
+      {
+        "id": "b",
+        "text": "The basement",
+        "rationale": "A basement floor could suit the weight, but water stands on this one after heavy rain. The yarn and books would be at risk."
+      },
+      {
+        "id": "c",
+        "text": "The front shop",
+        "rationale": "The shop floor is held up by wood joists over the basement. A load this heavy would probably mean strengthening them."
+      },
+      {
+        "id": "d",
+        "text": "The cloakroom",
+        "rationale": "The room is out of the way, but it is on the upper floor. Its wood joists would have to carry a very concentrated load."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Dense storage is one of the heaviest loads an interior designer places, so let the structure choose its location. A slab on the ground passes the weight to the soil, while framed floors must span across open space. The engineer still has to confirm that this slab is adequate.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Gravity Loads",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2221",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-212",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The owners want to protect everyone in the building without paying for asbestos work that the survey results do not call for. Which plan should the designer recommend that they discuss with an asbestos professional?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove both materials now, before any other trade starts",
+        "rationale": "This disturbs sound pipe insulation that no one plans to touch. It adds cost and a risk of released fibers with no clear gain."
+      },
+      {
+        "id": "b",
+        "text": "Seal the torn flooring under a new floor, and remove the pipe insulation",
+        "rationale": "This has the two reversed. The flooring is damaged and the owners have decided that it must come up, while the insulation is sound and out of the way."
+      },
+      {
+        "id": "c",
+        "text": "Manage the pipe insulation in place, and have accredited workers remove the flooring",
+        "rationale": "The insulation is sound and no work will touch it, so it can stay and be checked over time. The flooring is damaged and must come up, which calls for people accredited to handle asbestos."
+      },
+      {
+        "id": "d",
+        "text": "Leave the pipe insulation, and have the flooring installer wet the old sheet and lift it",
+        "rationale": "Leaving the insulation is sound. Wetting helps to limit dust, but it does not replace accredited workers and the controls they use."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The condition of the material and the planned work decide the response, not the word asbestos alone. Sound material that no one will disturb is usually best left in place and watched. Material that is damaged or in the way of the work goes to trained and accredited professionals.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Information for Owners and Managers of Buildings that Contain Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/information-owners-and-managers-buildings-contain-asbestos",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  }
+]

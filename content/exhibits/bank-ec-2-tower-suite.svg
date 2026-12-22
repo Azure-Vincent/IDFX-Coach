@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#a7b2ae" stroke-width="1.5"/></pattern></defs>
+<rect width="700" height="480" fill="#fff"/>
+<rect x="190" y="62" width="160" height="126" fill="url(#h)" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="40" y="50" width="450" height="310" fill="none" stroke="#1d2624" stroke-width="7"/>
+<g stroke="#fff" stroke-width="4"><path d="M60 360H470M40 70V340"/></g>
+<rect x="490" y="50" width="170" height="310" fill="none" stroke="#1d2624" stroke-width="3"/>
+<g stroke="#1d2624" stroke-width="2"><path d="M490 210H660M490 285H660"/></g>
+<rect x="487" y="228" width="7" height="40" fill="#fff"/><path d="M494 228H454A40 40 0 0 0 494 268" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<text x="575" y="80" text-anchor="middle">Shared toilets</text>
+<text x="575" y="252" text-anchor="middle">Elevator lobby</text>
+<text x="575" y="328" text-anchor="middle">Exit stair</text>
+<g fill="#1d2624"><rect x="92" y="112" width="16" height="16"/><rect x="262" y="112" width="16" height="16"/><rect x="412" y="112" width="16" height="16"/><rect x="92" y="292" width="16" height="16"/><rect x="262" y="292" width="16" height="16"/><rect x="412" y="292" width="16" height="16"/></g>
+<g fill="#fff" stroke="#1d2624" stroke-width="2.5"><circle cx="287" cy="120" r="7"/><circle cx="437" cy="300" r="7"/><circle cx="628" cy="120" r="7"/></g>
+<text x="125" y="215">Guest lounge, open plan</text>
+<!-- key -->
+<rect x="44" y="392" width="16" height="16"/><text x="70" y="405">Column</text>
+<rect x="44" y="424" width="16" height="16"/><circle cx="69" cy="432" r="7" fill="#fff" stroke="#1d2624" stroke-width="2.5"/><text x="86" y="437">Wet column</text>
+<circle cx="215" cy="400" r="7" fill="#fff" stroke="#1d2624" stroke-width="2.5"/><text x="232" y="405">Water and drain pipes</text>
+<rect x="204" y="422" width="22" height="18" fill="url(#h)" stroke="#7b8984" stroke-dasharray="6 4"/><text x="236" y="437">Electrical room on floor below</text>
+<path d="M470 402H498" stroke="#1d2624" stroke-width="7"/><text x="508" y="407">Edge of leased suite</text>
+<path d="M470 434H530M470 428V440M530 428V440" stroke="#1d2624" stroke-width="2"/><text x="540" y="439">10 ft</text>
+</svg>

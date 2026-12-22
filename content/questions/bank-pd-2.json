@@ -1,0 +1,1407 @@
+[
+  {
+    "id": "PD-2201",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A martial arts studio is moving into a ground-floor suite whose concrete slab was poured seven weeks ago. The slab looks and feels dry. The designer wants to recommend sheet rubber glued straight to it, and the owner is ready to order the rubber this afternoon. What should the designer find out BEFORE recommending the order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether a thicker sheet would hide small marks and joints in the slab",
+        "rationale": "Thickness affects feel and how flat the floor looks. It does nothing about moisture coming up under a glued sheet."
+      },
+      {
+        "id": "b",
+        "text": "Whether fans run for a week would leave the slab an even, light color",
+        "rationale": "Color shows only the condition of the surface. Concrete can still release moisture from below after the top looks dry."
+      },
+      {
+        "id": "c",
+        "text": "Whether tests show moisture and alkalinity within the rubber maker's limits",
+        "rationale": "A slab this young can hold enough moisture to spoil adhesive, and look and touch cannot measure it. Test results can be compared with the maker's limits."
+      },
+      {
+        "id": "d",
+        "text": "Whether the studio can open with loose mats until the rubber is delivered",
+        "rationale": "This is about the schedule. The rubber would still be ordered for a slab in unknown condition."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A glued resilient floor depends on the slab beneath it. Moisture and alkalis in concrete can break down the adhesive, and neither can be judged by eye. Test the slab, compare the results with the flooring maker's limits, and only then recommend the product, a treatment or a different floor.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Testing Concrete for Moisture Content and Alkalinity",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2202",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A regional bus depot is choosing floors for four rooms. Use each floor once.\nPlatform entry: slush and grit come in on shoes all winter and should settle below the surface people walk on.\nDrivers' shower room: the floor stays wet for hours each day.\nRadio repair room: a static discharge can ruin open circuit boards.\nDispatch call room: eight people talk at once, and the hard walls and ceiling must stay.\nPlace each floor in the room it suits best.",
+    "exhibit": {
+      "file": "exhibits/bank-pd-2-depot-floors.svg",
+      "alt": "Plan of a small bus depot. Three rooms line the top: a drivers' shower room at the left, a radio repair room in the center and a dispatch call room at the right. Each opens to a corridor below. Under the corridor, the platform entry is in the center, with double doors to an open bus platform at the bottom. An open waiting area is at the left and a ticket office at the right.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, platform entry",
+          "shape": {
+            "x": 275,
+            "y": 264,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Raised-stud rubber. Dirt and moisture fall below the wearing surface, so shoes meet the tops of the studs."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, drivers' shower room",
+          "shape": {
+            "x": 85,
+            "y": 72,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Porcelain mosaic tile. It takes up almost no water, so hours of wetting do not harm it."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, radio repair room",
+          "shape": {
+            "x": 278,
+            "y": 72,
+            "w": 115,
+            "h": 44
+          },
+          "rationale": "Static-conductive tile. It carries static away before it can reach the open circuit boards."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, dispatch call room",
+          "shape": {
+            "x": 470,
+            "y": 72,
+            "w": 150,
+            "h": 44
+          },
+          "rationale": "Cut-pile carpet tile. It absorbs some of the talk in a room where the walls and ceiling cannot change."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "carpet",
+          "label": "Cut-pile carpet tile"
+        },
+        {
+          "id": "mosaic",
+          "label": "Porcelain mosaic"
+        },
+        {
+          "id": "rubber",
+          "label": "Raised-stud rubber"
+        },
+        {
+          "id": "static",
+          "label": "Static-control tile"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rubber": "A",
+        "mosaic": "B",
+        "static": "C",
+        "carpet": "D"
+      }
+    },
+    "explanation": "Start with the condition that would make each floor fail. The repair room needs a floor that dissipates static, and the shower needs one that standing water cannot harm. In the call room, carpet is the only choice here that absorbs much sound. Rubber with raised studs then suits the entry, because grit and meltwater drop between the studs.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide",
+        "edition": "September 1997",
+        "page": "6.10 to 6.12, 6.32 to 6.33",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Resilient Flooring; Tile",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2203",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A hotel is replacing the seat fabric in a glass-roofed garden lounge that gets direct sun most of the day. The old cotton seats turned pale within two years, but they were hardly worn, because few guests use the room. The four fabrics below meet the project's fire requirements and cost about the same. Which one is the BEST choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cotton velvet with the highest abrasion result of the four and a clear color change in the light test",
+        "rationale": "It answers a wear problem that this lounge does not have, and it would fade as the old seats did."
+      },
+      {
+        "id": "b",
+        "text": "Acrylic weave with a mid-range abrasion result and almost no color change in the light test",
+        "rationale": "The old seats failed by fading, so the light test matters most. A mid-range abrasion result is enough for light use."
+      },
+      {
+        "id": "c",
+        "text": "Cotton weave like the old one, with a stain-repellent finish and a clear color change in the light test",
+        "rationale": "The finish deals with spills. The room's problem is sunlight, and this fabric still changes color."
+      },
+      {
+        "id": "d",
+        "text": "Olefin weave with a high abrasion result, good stain resistance and a clear color change in the light test",
+        "rationale": "Good wear and stain results do not help in a sunny room when the fabric loses its color."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Look at how the last material failed, then choose by the test that measures that failure. These seats faded while staying almost unworn, so colorfastness to light outranks abrasion. A very high abrasion result would pay for durability that the lounge does not need.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Types and Characteristics of Fabrics; Selecting Fabrics; Fade-Ometer test",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2204",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A swim school needs fabric-wrapped acoustic panels in the parents' gallery, which is open to an indoor pool. The air is humid all year. The panels have a sound-absorbing core, and the fabric is the only thing left to choose. Which fabric is MOST likely to keep the panels both flat and effective?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Open cotton weave with no backing",
+        "rationale": "Sound passes through it, but cotton takes in moisture and holds it. In this air it is likely to sag."
+      },
+      {
+        "id": "b",
+        "text": "Polyester weave with a vinyl face coating",
+        "rationale": "The coating resists moisture, but it also seals the surface, so much of the sound never reaches the core."
+      },
+      {
+        "id": "c",
+        "text": "Tight polyester weave with an acrylic backing",
+        "rationale": "Polyester stays stable in humid air, but the backing closes the openings that sound must pass through."
+      },
+      {
+        "id": "d",
+        "text": "Open polyester weave with no backing",
+        "rationale": "Polyester takes in little moisture, and an open, unbacked weave lets sound pass into the core."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The fabric on an absorbing panel has two jobs here. It must let sound through to the core, which rules out coatings and backings. It must also stay stable in humid air, which rules out fibers that take in moisture. Only an open, unbacked weave of a fiber that does not absorb water does both.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Acoustic Panels",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2205",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A ferry terminal shop has 1,800 sq ft of floor. One option costs $9.00 per sq ft installed, lasts 10 years, and costs $0.70 per sq ft each year to maintain. The study period is 15 years. The floor would be replaced once, at the end of year 10, at the same price. At the end of year 15, credit the unused share of the second floor's life at its installed cost, in equal yearly parts. Ignore inflation, discounting and removal. What is the total cost over the study period?",
+    "answer": {
+      "value": 43200,
+      "unit": "dollars",
+      "rounding": "Enter a whole number of dollars.",
+      "tolerance": 0
+    },
+    "explanation": "A study period rarely matches a product's life. Count every installation inside the period, add the yearly costs, then subtract the value still left in the last floor. Without that credit, a floor with half its life remaining would look more expensive than it is when it is compared with other options over the same 15 years.",
+    "steps": [
+      "One installation: 1,800 x $9.00 = $16,200",
+      "Two installations: $16,200 x 2 = $32,400",
+      "Maintenance: 1,800 x $0.70 x 15 = $18,900",
+      "Second floor at year 15: 5 of 10 years used, 5 of 10 left",
+      "Credit: $16,200 x 5/10 = $8,100",
+      "Total: $32,400 + $18,900 - $8,100 = $43,200"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Life-Cycle Cost Analysis (LCCA) (WBDG)",
+        "page": "Description, B. Costs, Residual Values; C. Study period",
+        "url": "https://www.wbdg.org/article/resources/life-cycle-cost-analysis-lcca",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2206",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A client is planning a tea house in a town center and asks which position in the market to design for. The chart plots every tea house and cafe within walking distance by spend per visit and length of stay. A survey of 400 people in the same area asked which kind of visit they would make most often:\nUnder $12, quick stop: 41%\nUnder $12, long stay: 37%\n$12 or more, long stay: 16%\n$12 or more, quick stop: 6%\nTreat each share as the demand for that kind of visit, and assume that each existing place can meet about 6% of all demand. Which position has the most demand still unmet? Select its zone.",
+    "exhibit": {
+      "file": "exhibits/bank-pd-2-tea-market.svg",
+      "alt": "Chart divided into four equal parts. Spend per visit runs up the left side, from under $12 at the bottom to $12 or more at the top. Length of visit runs along the bottom, from quick stop at the left to long stay at the right. Each dot is one existing tea house or cafe. Zone A, top left, $12 or more and quick stop, has no dots. Zone B, top right, $12 or more and long stay, has three dots. Zone C, bottom left, under $12 and quick stop, has six dots. Zone D, bottom right, under $12 and long stay, has one dot.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, $12 or more, quick stop",
+          "shape": {
+            "x": 220,
+            "y": 92,
+            "w": 80,
+            "h": 46
+          },
+          "rationale": "No one competes here, but only 6% of people want this kind of visit most often. The empty area reflects low demand."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, $12 or more, long stay",
+          "shape": {
+            "x": 480,
+            "y": 92,
+            "w": 80,
+            "h": 46
+          },
+          "rationale": "Three places can meet about 18% of demand, and only 16% of people prefer this visit. Nothing is left over."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, under $12, quick stop",
+          "shape": {
+            "x": 220,
+            "y": 262,
+            "w": 80,
+            "h": 46
+          },
+          "rationale": "This group is the largest at 41%, but six places can already meet about 36%. Only about 5% is left."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, under $12, long stay",
+          "shape": {
+            "x": 480,
+            "y": 262,
+            "w": 80,
+            "h": 46
+          },
+          "rationale": "37% want this visit most often, and the one existing place can meet about 6%. That leaves about 31%."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "A gap in the market needs two things: people who want something, and too few places that offer it. The largest group may already be well served, and an empty area on the chart may be empty because hardly anyone wants it. Here about 31% of demand is for an inexpensive place to linger that does not exist yet, so comfortable seating and a layout that tolerates long visits become design priorities.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "7 to 8 (Market; Customers) and 11 (Competition)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-2207",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The owner of a planned dumpling shop asks how many lunch seats to program. Market research found 6,500 people working within a ten-minute walk. On a typical weekday, 40% of them buy lunch out. The owner expects to win 5% of those buyers, and 80% of the shop's lunch customers will eat in. Over the lunch period, each seat will serve 4 customers, one after another. How many seats does this estimate support?",
+    "answer": {
+      "value": 26,
+      "unit": "seats",
+      "rounding": "Enter a whole number of seats.",
+      "tolerance": 0
+    },
+    "explanation": "Work from the market down to the room. Start with everyone nearby, then apply each share in turn to the group left by the step before. The last step changes customers into seats, because one seat serves several people during lunch. The result is only as good as the shares, so the 5% deserves the closest check.",
+    "steps": [
+      "People who buy lunch out: 6,500 x 0.40 = 2,600",
+      "Customers won: 2,600 x 0.05 = 130",
+      "Customers who eat in: 130 x 0.80 = 104",
+      "Seats: 104 / 4 = 26"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "8 (Customers: size of the segment and likely purchase volume)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2208",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A client is opening a climbing gym for beginners. Market research shows that most customers will be parents looking for a weekend activity for children aged 6 to 12, within a 20-minute drive. The designer has two days to study competitors before programming starts. Which places are MOST useful to visit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The trampoline park and the family swim center in the same town",
+        "rationale": "These places compete for the same families, the same free hours and the same short drive, even though they offer a different sport."
+      },
+      {
+        "id": "b",
+        "text": "The two training gyms for competitive climbers in the next city",
+        "rationale": "They share the sport but not the customer. Serious climbers accept long drives and different comforts."
+      },
+      {
+        "id": "c",
+        "text": "The three climbing gyms that won national design awards last year",
+        "rationale": "They may give ideas for climbing walls, but they do not show what local families can choose today."
+      },
+      {
+        "id": "d",
+        "text": "The outdoor equipment stores that sell climbing gear in the town",
+        "rationale": "They sell to some climbers. They do not offer families a weekend activity."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A competitor is whatever the target customer would choose instead. These parents are choosing a weekend outing, so the real rivals are other family venues nearby. Seeing what those places do well or badly, such as party rooms, places for parents to sit and shoe storage, tells the client what the program must match or improve.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "8 (Customers) and 11 (Competition)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2209",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The cafe in a garden center will be rebuilt. The client reports that customers stay 45 minutes on average and asks for one type of seat to suit that visit. The designer looks at the times behind the average: out of 100 visits, 62 lasted about 12 minutes and 38 lasted about 100 minutes. The client wants to keep both kinds of customer. Which seating plan do the data support?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medium-comfort chairs at small tables throughout, chosen for a 45-minute stay",
+        "rationale": "The average describes almost nobody. These seats would take space from quick visitors and tire those who stay."
+      },
+      {
+        "id": "b",
+        "text": "Stools at a counter throughout, because most of the visits recorded were short",
+        "rationale": "Short visits are the majority, but 38 of 100 customers stay far longer, and the client wants to keep them."
+      },
+      {
+        "id": "c",
+        "text": "A few stools near the order point, and a larger area of comfortable seats beyond",
+        "rationale": "It serves both groups. Long visits fill far more seat time than short ones, so the settled area needs more of the seats."
+      },
+      {
+        "id": "d",
+        "text": "Deep armchairs throughout, because long visits take up most of the seat time",
+        "rationale": "It is true that long visits use more seat time, but this leaves the 62 quick visitors without a suitable place."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An average can describe a customer who does not exist. These visits form two groups with different needs, so treat them as two market segments. Next, weigh them by time as well as by number: 62 visits of 12 minutes use 744 seat-minutes, while 38 visits of 100 minutes use 3,800. Both groups need a place, and the longer visits need more seats.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "8 (Customers: market segments and their specific needs)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2210",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer is planning the research for a town hall renovation. The board lists five things the team must learn. Each method can be used once. Place each method beside the item it suits best.",
+    "exhibit": {
+      "file": "exhibits/bank-pd-2-method-board.svg",
+      "alt": "Board with five numbered rows and an empty method space at the end of each. Row 1: the same facts about files and equipment from 340 staff in nine departments, within two weeks. Row 2: where visitors stop, wait and turn back in the main hall, without contacting any of them. Row 3: why two department heads object to sharing a counter, with room to follow up on each answer. Row 4: how many footcandles reach the permit counter in the morning, at noon and at closing time. Row 5: how one finished town hall of similar size works as a whole, and which parts of it failed.",
+      "width": 700,
+      "height": 450,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Method space for row 1",
+          "shape": {
+            "x": 490,
+            "y": 60,
+            "w": 175,
+            "h": 46
+          },
+          "rationale": "Questionnaire. It collects the same facts from many people in a short time."
+        },
+        {
+          "id": "2",
+          "label": "Method space for row 2",
+          "shape": {
+            "x": 490,
+            "y": 138,
+            "w": 175,
+            "h": 46
+          },
+          "rationale": "Observation. It records what the public does without stopping or questioning anyone."
+        },
+        {
+          "id": "3",
+          "label": "Method space for row 3",
+          "shape": {
+            "x": 490,
+            "y": 216,
+            "w": 175,
+            "h": 46
+          },
+          "rationale": "Interview. The interviewer can follow up and draw out reasons."
+        },
+        {
+          "id": "4",
+          "label": "Method space for row 4",
+          "shape": {
+            "x": 490,
+            "y": 294,
+            "w": 175,
+            "h": 46
+          },
+          "rationale": "Light meter readings. The question asks for a measured amount at set times."
+        },
+        {
+          "id": "5",
+          "label": "Method space for row 5",
+          "shape": {
+            "x": 490,
+            "y": 372,
+            "w": 175,
+            "h": 46
+          },
+          "rationale": "Case study. It examines one whole facility, including what went wrong."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "interview",
+          "label": "Interview"
+        },
+        {
+          "id": "case",
+          "label": "Case study"
+        },
+        {
+          "id": "quest",
+          "label": "Questionnaire"
+        },
+        {
+          "id": "measure",
+          "label": "Light meter readings"
+        },
+        {
+          "id": "observe",
+          "label": "Observation"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "quest": "1",
+        "observe": "2",
+        "interview": "3",
+        "measure": "4",
+        "case": "5"
+      }
+    },
+    "explanation": "Choose the method by the kind of answer needed. Many people and the same facts call for a questionnaire. Public behavior calls for observation. Reasons and follow-up questions call for an interview. A physical condition calls for a meter. Learning how a finished place works as a whole calls for a case study.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview, Questionnaires, Observation, Field Surveys, Case Studies",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2211",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A designer has drafted a questionnaire about the break room for 260 warehouse workers. A colleague reviews it before it goes out. One item will produce answers that the designer cannot interpret, however carefully people fill it in. Select the marker for the item that must be rewritten.",
+    "exhibit": {
+      "file": "exhibits/bank-pd-2-break-room-form.svg",
+      "alt": "Draft questionnaire with five items and a marker to the right of each. Item 1: Which shift do you usually work? Choices are day, evening, night. Item 2: On how many days a week do you eat in the break room? Choices are 0 to 1, 2 to 3, 4 or more. Item 3: Is the break room quiet and large enough for you? Choices are yes, no. Item 4: How easy is it to find a seat when your break starts? Choices are easy, fairly easy, hard, very hard. Item 5: Where do you eat when you do not use the break room? A blank line follows.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Marker for item 1, usual shift",
+          "shape": {
+            "x": 580,
+            "y": 78,
+            "w": 70,
+            "h": 44
+          },
+          "rationale": "One clear fact with choices that do not overlap. It lets the designer compare shifts."
+        },
+        {
+          "id": "2",
+          "label": "Marker for item 2, days per week",
+          "shape": {
+            "x": 580,
+            "y": 156,
+            "w": 70,
+            "h": 44
+          },
+          "rationale": "The ranges cover every answer without overlapping, so replies can be counted."
+        },
+        {
+          "id": "3",
+          "label": "Marker for item 3, quiet and large enough",
+          "shape": {
+            "x": 580,
+            "y": 234,
+            "w": 70,
+            "h": 44
+          },
+          "rationale": "Two questions share one yes or no. A 'no' does not say whether noise or size is the problem."
+        },
+        {
+          "id": "4",
+          "label": "Marker for item 4, finding a seat",
+          "shape": {
+            "x": 580,
+            "y": 312,
+            "w": 70,
+            "h": 44
+          },
+          "rationale": "One topic, tied to a clear moment, on a scale that runs from easy to very hard."
+        },
+        {
+          "id": "5",
+          "label": "Marker for item 5, other eating places",
+          "shape": {
+            "x": 580,
+            "y": 390,
+            "w": 70,
+            "h": 44
+          },
+          "rationale": "An open answer takes longer to sort, but it is clear and may name places the designer would not have listed."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Each item should ask about one thing. Someone who finds the room quiet but crowded has no honest answer to item 3, and a 'no' could mean noise, size or both. Split it into two items, then try the form on a few workers before sending it to everyone.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Questionnaires",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2212",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "For five days, a research team counted people at an airport gate. Up to 30 passengers at a time sat on the floor along the east wall, while seats nearby were empty. The airport manager concludes that travelers like sitting on the floor and wants a carpeted floor lounge there. Which step would BEST show what the design should provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repeat the count at four more gates to learn how common the habit is",
+        "rationale": "More counts show how many people do it and where. They still leave the reason open."
+      },
+      {
+        "id": "b",
+        "text": "Size a floor lounge for the highest number of people counted at the wall",
+        "rationale": "This accepts the manager's explanation, which nobody has checked."
+      },
+      {
+        "id": "c",
+        "text": "Turn the empty seats to face the wall, since the wall is what draws people",
+        "rationale": "This assumes that the wall is the attraction. It could be outlets, a view of the gate or room for bags."
+      },
+      {
+        "id": "d",
+        "text": "Ask some of those passengers, at different hours, why they chose the floor",
+        "rationale": "The count shows what people do. Only the passengers can say what they were after, such as power, space or a view."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Observation shows behavior and leaves the reason open. People may sit on that floor for an outlet or a view of the desk, and each reason leads to a different design. Use what was observed to frame a question, ask it, and only then decide what to build.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Observation",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2213",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A designer is programming a small music school. The firm's four past music schools average 110 sq ft per student, measured over the whole leased area. The new program comes to 74 sq ft per student, found by adding up only the rooms on the client's list. The client worries that the school will be too small. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raise the program toward 110 sq ft per student and present the change to the client",
+        "rationale": "The two figures measure different things, so this could add space that the school does not need."
+      },
+      {
+        "id": "b",
+        "text": "Put both figures on the same area basis, then judge whether there is a real gap",
+        "rationale": "One figure includes corridors, restrooms and walls, and the other does not. The difference may shrink or vanish once they match."
+      },
+      {
+        "id": "c",
+        "text": "Look for a fifth school with a lower figure so that the average is more balanced",
+        "rationale": "Picking a project to move the average hides the problem and still compares unlike areas."
+      },
+      {
+        "id": "d",
+        "text": "Tell the client that schools differ too much for past projects to be a useful guide",
+        "rationale": "Past projects of the same type can help here, once they are measured in the same way."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A benchmark is useful only when both numbers count the same things. Before reacting to a gap, check what each area includes, who was counted and when. Here the past projects include shared and support space that the client's list leaves out, so the comparison means nothing yet.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Benchmarking; Space Requirements Listed by Activity Area",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2214",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer holds a group interview with twelve line workers about new locker rooms at a food plant. The plant manager sits in and answers most of the questions. The workers glance at the manager and say little. The designer still needs to know what the workers need. What is the BEST next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Meet the workers in smaller groups without the manager and ask the same questions",
+        "rationale": "People often hold back in front of a supervisor. Smaller groups without the manager make it easier to speak, and the same questions keep the answers comparable."
+      },
+      {
+        "id": "b",
+        "text": "Ask the manager to collect the workers' comments and send the designer a summary",
+        "rationale": "Comments passed through the manager are filtered by the person whose presence kept the workers quiet."
+      },
+      {
+        "id": "c",
+        "text": "Hold one larger session with every shift so that more workers have a chance to speak",
+        "rationale": "A larger group usually makes fewer people speak up, and the manager would still be there."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Who is in the room shapes what is said. When a supervisor's presence quiets a group, change the setting before relying on the notes. Meet the manager too, but separately, because that view is useful in its own right.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, The Client Interview",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2215",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Students in a residence hall are asking for a third study lounge. The designer counts occupied seats in the two existing lounges at the same four times on one weekday.\nLounge 1 has 24 seats. Counts: 18, 12, 6 and 12.\nLounge 2 has 16 seats. Counts: 14, 12, 8 and 6.\nTaking both lounges and all four counts together, what percentage of the available seats was in use?",
+    "answer": {
+      "value": 55,
+      "unit": "percent",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "explanation": "Compare all the seats in use with all the seats available over every count. Averaging the two lounge rates, 50% and 62.5%, gives 56.25%, because it treats a 24-seat room and a 16-seat room as equals. An overall rate can also hide a busy hour, so look at the peak count and ask students why they want more space before deciding.",
+    "steps": [
+      "Seats in use, Lounge 1: 18 + 12 + 6 + 12 = 48",
+      "Seats in use, Lounge 2: 14 + 12 + 8 + 6 = 40",
+      "Total in use: 48 + 40 = 88",
+      "Seats available: (24 + 16) x 4 counts = 160",
+      "88 / 160 = 0.55, or 55 percent"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "12 (observed work habits), 22 (Time/Space Utilization) and 58 (rooms in use as a share of time)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2216",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A coffee chain is opening in a town where wooden boats are still built for a living. At a public meeting, residents asked for a shop that shows the town as a working place and not as a theme. The chain needs customers to recognize the brand as soon as they walk in. Which approach BEST answers both?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the chain's colors, and add rope, anchors and ship's wheels from a decor supplier",
+        "rationale": "The brand stays clear, but bought props are exactly the theme that residents asked the chain to avoid."
+      },
+      {
+        "id": "b",
+        "text": "Replace the chain's look with an interior copied from the town's old customs house",
+        "rationale": "It borrows from the town's past, not from its working life, and customers would not recognize the chain."
+      },
+      {
+        "id": "c",
+        "text": "Keep the chain's standard interior, and add a mural of sailboats at sunset near the door",
+        "rationale": "The brand stays clear, but the mural is scenery. It says nothing about the work done in the town."
+      },
+      {
+        "id": "d",
+        "text": "Keep the chain's colors, and have a local boatyard build the counter with its hull methods",
+        "rationale": "Customers see familiar colors, and the main feature shows the skill that the town lives by today."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Regional character is strongest when it comes from something real, such as local skills, materials and habits. Pictures and props can be bought anywhere. A counter made by the boatyard puts the town's own work at the center of the room and leaves the brand's colors alone.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, social and cultural influences: Symbolism; Regionalism",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide",
+        "edition": "September 1997",
+        "page": "Appendix A, Data Analysis (regional preferences)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2217",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A funeral home serves families from six faith communities and wants one ceremony room that all of them can use. The owner suggests white walls and fixed rows of seats because 'white feels peaceful to everyone.' What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose a neutral gray scheme and let each family bring its own decorations",
+        "rationale": "This avoids the question. The fixed rows, or the gray itself, might still conflict with how a community holds its ceremonies."
+      },
+      {
+        "id": "b",
+        "text": "Meet with people from each community about their ceremonies, colors and seating",
+        "rationale": "The people who will use the room can say what colors and arrangements mean to them and what their ceremonies need."
+      },
+      {
+        "id": "c",
+        "text": "Look up color meanings in a general guide and choose a color with no bad ones",
+        "rationale": "A general guide cannot describe these six communities, and it says nothing about seating or ceremony."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Responses to color and arrangement depend on culture, so one person's sense of what is peaceful is a weak basis for a room shared by many groups. Ask the communities first. The answers may change the seating, the lighting and the storage as well as the wall color.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, social and cultural influences",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide",
+        "edition": "September 1997",
+        "page": "2.4 (cultural response to space)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2218",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "An auction house is planning new offices. Its director has seen a software company's shared benches and wants the same. Interviews show that specialists price items in closed one-to-one reviews with a supervisor, several times a day. The director confirms that this process will stay. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Install the benches as shown, because staff will adapt their reviews to the new room",
+        "rationale": "The director has said that the process stays. A layout that fights it is likely to fail."
+      },
+      {
+        "id": "b",
+        "text": "Split the floor evenly between benches and closed offices, so both views are included",
+        "rationale": "An even split is a compromise between opinions. It is not based on how many reviews happen or who needs them."
+      },
+      {
+        "id": "c",
+        "text": "Plan around the closed reviews, and explain why benches alone would work against them",
+        "rationale": "The layout supports the way the organization really works, and the director learns why the borrowed model does not fit."
+      },
+      {
+        "id": "d",
+        "text": "Collect the software company's staff satisfaction scores before choosing a direction",
+        "rationale": "High scores would show that benches suit that company's work. They would not show that benches suit closed reviews."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The way an organization works is part of the project's context, as real as the columns in the room. A layout that conflicts with it succeeds only if the way of working changes too. The director has ruled that out, so the plan should fit the reviews.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide",
+        "edition": "September 1997",
+        "page": "Appendix B.6 (corporate culture and planning)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2219",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A credit union is renovating its main branch a year after the town's largest employer closed. In interviews, members say they worry about fees, and several complain that a nearby bank 'spent our money' on a marble lobby. They also ask whether the credit union will still be here in ten years. Which design direction BEST answers what members said?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Restored oak counters, plain hard-wearing finishes, and well-lit desks for private talks",
+        "rationale": "Repair and plain finishes show care with money, and solid, lasting materials suggest that the credit union means to stay."
+      },
+      {
+        "id": "b",
+        "text": "Stone floors, bronze trim and a tall entry wall that show the strength of the institution",
+        "rationale": "It suggests permanence, but it repeats the display of spending that members already resent."
+      },
+      {
+        "id": "c",
+        "text": "Folding tables, exposed studs and bare bulbs that make every dollar saved easy to see",
+        "rationale": "It looks thrifty, but it also looks temporary, which feeds the worry about whether the credit union will last."
+      },
+      {
+        "id": "d",
+        "text": "Bright lounge seating, games and large screens that take people's minds off the closing",
+        "rationale": "It avoids both concerns. Members asked about fees and staying power, not about entertainment."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Local economic conditions change how people read an interior. The interviews hold two messages: do not waste our money, and show us that you will last. A direction that answers only one fails. Restored counters and plain, durable finishes speak to both.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, social and cultural influences: Economic conditions; Symbolism",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2220",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-222",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The board wants the first design direction to serve the group in the mailed survey that is likely to send the most people each month. Which direction do the survey results support?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rows of cushioned seats facing the ticket booth",
+        "rationale": "This suits adults 65 and over. They are the largest group, but 15% of 5,400 is 810 people."
+      },
+      {
+        "id": "b",
+        "text": "Booths and standing tables where friends can gather",
+        "rationale": "This suits teenagers. They have the highest rate, but 45% of 1,200 is only 540 people."
+      },
+      {
+        "id": "c",
+        "text": "A small bar with counter seats and a menu of plates",
+        "rationale": "This suits adults 19 to 34, who come to 28% of 2,600, or 728 people."
+      },
+      {
+        "id": "d",
+        "text": "Open floor for strollers and a fast line for snacks",
+        "rationale": "This suits parents and children. 30% of 3,800 is 1,140 people, the most of any group."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Neither the size of a group nor its level of interest is enough alone. Multiply them. The result, 1,140 likely monthly visitors, puts parents and children first, and what they asked for becomes the first layout priority. The other groups still belong in the program, in order of their numbers and needs.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "7 to 8 (Market; Customers)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2221",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-222",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The board chair wants the wine bar written into the program. The chair argues that 40 of 48 is far higher than any percentage in the mailed survey. How should the designer treat the film club result?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Record it as the wish of one group, and test the idea with people like those in the mailed survey",
+        "rationale": "Club members chose to join and filled out the form at their own meeting. The result describes them, and a wider sample can show whether others agree."
+      },
+      {
+        "id": "b",
+        "text": "Give it more weight than the mailed survey, because it shows the strongest agreement of any group",
+        "rationale": "Strong agreement within one group does not show what the rest of the area wants."
+      },
+      {
+        "id": "c",
+        "text": "Add the 48 forms to the mailed survey, and work out one new percentage for each lobby feature",
+        "rationale": "The two were gathered in different ways from different kinds of people. Mixing them would tilt the survey toward the club."
+      },
+      {
+        "id": "d",
+        "text": "Leave it out of the report, because a result from 48 people cannot tell the project anything useful",
+        "rationale": "The club is a real group of users, and its wishes are worth recording for what they are."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Before asking how high a percentage is, ask who was asked. The mailed survey went to addresses picked at random, so it can speak for the area. The club form reached only people who already share an interest. Keep the finding, say whose view it is, and check it with a cross section before it shapes the program.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, The Client Interview (cross section of those questioned); Questionnaires",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "22 (representative sample)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2222",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-222",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The board has four ideas for placing the new concession counter. Each one looks new and costs about the same. Which idea BEST fits the terms of the grant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Set the counter into a recess cut in the terrazzo so that its base sits level with the floor",
+        "rationale": "Cutting the floor destroys part of an original feature, and the piece cannot be put back as it was."
+      },
+      {
+        "id": "b",
+        "text": "Stand the counter on the terrazzo without fastening it down, clear of the star and the booth",
+        "rationale": "The original floor and booth stay whole and visible, and the lobby would be unharmed if the counter were removed."
+      },
+      {
+        "id": "c",
+        "text": "Glue new tile over the terrazzo in front of the counter, with a star copied into the pattern",
+        "rationale": "Adhesive is likely to harm the terrazzo when the tile comes up, and the original star would be hidden."
+      },
+      {
+        "id": "d",
+        "text": "Move the ticket booth to the rear wall, and put the counter in the place where it stood",
+        "rationale": "The booth's position by the entrance is part of the lobby's character. Moving it also risks damaging the booth."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The Standards named in the grant ask a project to keep the features that give a historic place its character. New work should not destroy them, and it should be possible to take it away later without harm. In this lobby, that means leaving the floor, the ceiling and the booth intact and letting the counter stand free.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for Rehabilitation (National Park Service)",
+        "page": "Standards on historic character, distinctive features and new work",
+        "url": "https://www.nps.gov/subjects/taxincentives/secretarys-standards-rehabilitation.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "PD-2223",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-222",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The designer must recommend a floor for the alcove behind the counter. All four products meet the project's slip and fire requirements and fit the budget. Which one BEST suits the conditions and the care described?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vinyl composition tile with a floor polish",
+        "rationale": "It resists oil, but standing liquid harms it, and it needs regular care to keep its finish. No one is available to do that."
+      },
+      {
+        "id": "b",
+        "text": "Cork tile with a wax finish",
+        "rationale": "It is quiet and soft underfoot, but it stains, and the wax has to be renewed about once a year."
+      },
+      {
+        "id": "c",
+        "text": "Sheet vinyl with welded seams",
+        "rationale": "It resists oil and is waterproof. With the seams welded, pooled drinks have no joints to enter, and damp mopping is enough."
+      },
+      {
+        "id": "d",
+        "text": "Smooth rubber tile with a matte surface",
+        "rationale": "It is comfortable to stand on, but rubber resists oil and grease poorly, and the popcorn machine spits oil every night."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Test each floor against every condition. Here those are hot oil, liquid left until closing, and a crew that can only sweep and mop. One weak point is enough to rule a product out. Sheet vinyl with welded seams handles all three, while each of the others fails on oil, liquid or upkeep.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide",
+        "edition": "September 1997",
+        "page": "6.11 to 6.12, 6.32",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Resilient Flooring",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  }
+]
