@@ -26,9 +26,13 @@ async function launch() {
   page.on('console', m => m.type() === 'error' && problems.push(`console: ${m.text()}`))
   await page.getByRole('heading', { name: 'Practice', level: 1 }).waitFor()
 }
-async function crash() { const p = app.process(); const gone = new Promise(r => p.once('exit', r)); p.kill('SIGKILL'); await gone
-  // On Windows the killed app's helper processes hold its data folder for a moment longer.
-  await new Promise(r => setTimeout(r, 2000)) }
+async function crash() {
+  // On Windows, Playwright starts the app through a shell, so app.process() is the shell. Kill the app itself.
+  const pid = await app.evaluate(() => process.pid)
+  const gone = new Promise(r => app.process().once('exit', r))
+  process.kill(pid, 'SIGKILL'); await gone
+  await new Promise(r => setTimeout(r, 500))
+}
 const shot = async name => { if (shots) await page.screenshot({ path: join(shots, `${name}.png`) }) }
 async function tabTo(locator, back = false) {
   for (let i = 0; i < 70; i++) {
