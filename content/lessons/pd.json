@@ -455,13 +455,27 @@
         "edition": "2019",
         "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color: Color Basics; Effect of Color on Spatial Perception; Color Schemes",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Proportion",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every cited page reopened and each claim checked; close wording and working definitions reworded; no code values. Diagrams, if any, rendered and viewed."
+      "note": "Every cited page reopened and each claim checked; close wording and working definitions reworded; no code values. Diagrams, if any, rendered and viewed. PPI manual, 7th ed., citations added 2026-12-22 were opened and support the existing text."
     }
   }
 ]

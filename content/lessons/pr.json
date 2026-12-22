@@ -1,7 +1,7 @@
 [
   {
     "id": "L-PR.1",
-    "revision": 1,
+    "revision": 2,
     "area": "PR",
     "task": "PR.1",
     "title": "Testing the program before you draw",
@@ -17,11 +17,11 @@
       },
       {
         "heading": "Build up from net to gross",
-        "markdown": "Room lists normally give **net area**, the space inside each room or workstation. Work outward in two steps:\n\n1. Add a **circulation factor** for the aisles and interior partitions of the suite. At 30 percent of net, multiply by 1.30. The result is close to the **usable area** the client must occupy.\n2. Allow for the rest of the building: stairs, elevators, shared toilets, equipment rooms and exterior walls. **Building efficiency** is usable area divided by **gross area**. At 80 percent efficiency, divide the usable area by 0.80.\n\nNotice that one step multiplies and the other divides. Always ask what a percentage is a percentage *of*, and what it already includes. Definitions differ between owners and measurement standards, so write yours into the program.\n\nNo single factor suits every project. Small groups, irregular floors and tight column spacing often need more circulation than a large, simple floor."
+        "markdown": "Room lists normally give **net area**, the space inside each room or workstation. Work outward in two steps:\n\n1. Add a **circulation factor** for the aisles and interior partitions of the suite. At 30 percent of net, multiply by 1.30. The result is close to the **usable area** the client must occupy.\n2. Allow for the rest of the building: stairs, elevators, shared toilets, equipment rooms and exterior walls. **Building efficiency** is usable area divided by **gross area**. At 80 percent efficiency, divide the usable area by 0.80.\n\nNotice that one step multiplies and the other divides. Always ask what a percentage is a percentage *of*, and what it already includes. Definitions differ between owners and measurement standards, so write yours into the program.\n\nSome references replace step 1 with an **efficiency factor**, net area divided by usable area. Divide by it, and do not add a circulation factor as well. At 0.75, 6,000 net square feet needs 8,000 usable. Adding 25 percent gives only 7,500, which is too small.\n\nDo not confuse the two ratios. The efficiency factor covers the inside of the suite, from net to usable. Building efficiency covers the rest of the building, from usable to gross. Some books use \"efficiency\" and \"gross\" for either step, so check which two areas are being compared.\n\nPublished efficiency factors are rules of thumb, not requirements, and they vary. One manual lists about 0.75 to 0.80 for offices and 0.54 to 0.66 for hospitals. Use them for a first estimate, then let the layout decide.\n\nIf the client leases, multiply usable area by the owner's building load factor to get **rentable area**. That factor covers shared building space. It is not the occupant load factor.\n\nNo single factor suits every project. Small groups, irregular floors and tight column spacing often need more circulation than a large, simple floor."
       },
       {
         "heading": "Compare the numbers with real places",
-        "markdown": "Next, ask whether each allocation is typical. Compare the area per person or per room with the owner's standards and with published guidance for that space type. If the client already has a facility, measure it and adjust for growth or change. If the client is new, use a similar facility.\n\nA difference is a question, not an error. Extra equipment, privacy or storage may explain it. If nobody can explain it, the number may be a guess."
+        "markdown": "Next, ask whether each allocation is typical. Find out what sets the size: the number of people, a piece of equipment, or the rules of the activity, as on a sports court. Compare the area per person or per room with the owner's standards and with published guidance for that space type. If the client already has a facility, measure it and adjust for growth or change. If the client is new, use a similar facility.\n\nA difference is a question, not an error. Extra equipment, privacy or storage may explain it. If nobody can explain it, the number may be a guess."
       },
       {
         "heading": "Check connections and real space",
@@ -56,6 +56,14 @@
       {
         "term": "Occupancy classification",
         "meaning": "The code category given to a building or space because of its use, its occupants and its risks."
+      },
+      {
+        "term": "Efficiency factor",
+        "meaning": "As used here, net area divided by the usable area of a suite. Divide net area by it to estimate usable area. It is not building efficiency, which compares usable area with gross area."
+      },
+      {
+        "term": "Rentable area",
+        "meaning": "The area a tenant pays rent on: the space it occupies plus a share of the building's common areas."
       }
     ],
     "workedExample": {
@@ -146,13 +154,27 @@
         "edition": "8th",
         "page": "110",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Required Area",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every claim checked against the reopened sources; worked example recalculated; diagrams and check questions reviewed."
+      "note": "Every claim checked against the reopened sources; worked example recalculated; diagrams and check questions reviewed. 2026-12-22 additions checked against the cited chapters of the PPI manual, 7th ed.; every number recomputed. The office and hospital ranges are planning rules of thumb, not code values."
     }
   },
   {

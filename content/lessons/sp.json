@@ -1,7 +1,7 @@
 [
   {
     "id": "L-SP.1",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "title": "Turn a program into a plan that works",
@@ -25,7 +25,7 @@
       },
       {
         "heading": "Plan for real bodies",
-        "markdown": "**Human factors** means fitting the space to how people see, reach, sit, and move. Check sight lines for seated and standing users, comfortable reach, and room for assistive devices or a helper.\n\n**Accessibility** is a legal minimum. **Universal design** is broader, is not required by code, and aims to serve everyone. Prefer one entrance and one route that all people use, instead of a separate accessible path at the back.\n\nClearances work as a set. A bookcase in the space beside a door latch can defeat a door that is wide enough. A tempting way to gain space is to count a chair as movable, but the required path must be clear with everything in its normal place."
+        "markdown": "**Human factors** means fitting the space to how people see, reach, sit, and move. Check sight lines for seated and standing users, comfortable reach, and room for assistive devices or a helper.\n\nTwo fields supply the facts. **Anthropometrics** measures bodies at rest and in motion. **Ergonomics** applies those facts to the fit between a person and the thing in use, such as the height of a keyboard. Draw each furniture group as one unit: the pieces, the room to use them, and a way in. Route through traffic around the whole unit, outside the space a pulled-out chair needs.\n\n**Accessibility** is a legal minimum. **Universal design** is broader, is not required by code, and aims to serve everyone. Prefer one entrance and one route that all people use, instead of a separate accessible path at the back.\n\nClearances work as a set. A bookcase in the space beside a door latch can defeat a door that is wide enough. A tempting way to gain space is to count a chair as movable, but the required path must be clear with everything in its normal place."
       },
       {
         "heading": "Turning space: one term, two sizes",
@@ -64,6 +64,10 @@
       {
         "term": "Universal design",
         "meaning": "Design meant to serve all people, whatever their age or ability. It goes beyond the legal minimum."
+      },
+      {
+        "term": "Anthropometrics",
+        "meaning": "Measurement of the human body, both at rest and in motion, used to size furniture and the space around it."
       }
     ],
     "workedExample": {
@@ -214,13 +218,27 @@
         "url": "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-04-non-destructive-evaluation.pdf",
         "openedOn": "2026-12-22",
         "page": "PDF p. 3"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Furnishings Layout",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "needs_review"
   },
   {
     "id": "L-SP.2",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.2",
     "title": "Draw the idea so others can judge it",
@@ -233,6 +251,10 @@
       {
         "heading": "Choose the drawings that carry the intent",
         "markdown": "Match each question to a view:\n\n- **Floor plan:** layout, sizes, doors, routes, and adjacencies. Label the rooms.\n- **Furniture plan:** whether people and equipment fit, with the clearances that matter for access and exits.\n- **Finish plan:** which materials go where, and the lines where one meets another. Notes on key materials may be enough at first.\n- **Reflected ceiling plan:** what happens overhead, such as the ceiling layout, lights, air outlets, exit signs, and detectors.\n- **Section:** heights and vertical relationships. Place the cut through the spot people are asking about, such as a stair, a double-height space, or a lowered ceiling.\n- **Interior elevation:** one wall seen straight on, with its finishes, millwork, and key dimensions.\n- **Perspective or rendering:** the experience from a person's viewpoint. It is not to scale, so never use it to prove a dimension.\n\nPick the few that answer the open questions. A permit set needs more, such as partition, power, and life safety plans, but that comes later. A useful order is to draw the plan first, since every other view is taken from it. Add the furniture, then cut sections and develop the ceiling where the plan raises questions. If a view repeats what another already says, leave it out."
+      },
+      {
+        "heading": "Read the ceiling and finish plans",
+        "markdown": "Picture a mirror covering the floor. A **reflected ceiling plan** draws the ceiling as you would see it in that mirror. Left and right match the floor plan, and north points the same way on both. A view looking straight up would be flipped. Use one scale for both plans, so a light above a desk lands on the desk when you overlay them.\n\nShow the walls that reach the ceiling, each change in ceiling height, and everything mounted there. Low partitions normally drop out.\n\nFor finishes, a **finish schedule** lists rooms and materials in a table. It suits rooms with one finish per wall. Where a wall carries several, a finish plan with short codes and a legend is clearer."
       },
       {
         "heading": "Use graphic standards so nobody has to guess",
@@ -279,6 +301,10 @@
       {
         "term": "Task light",
         "meaning": "Light placed at the work itself, so the whole room does not need the higher level."
+      },
+      {
+        "term": "Finish schedule",
+        "meaning": "A table that lists each room and its finishes, such as floor, base and walls."
       }
     ],
     "workedExample": {
@@ -375,13 +401,27 @@
         "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
         "openedOn": "2026-12-22",
         "page": "PDF p. 326"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans; Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. HABS covers historic documentation and is used only for general drafting principles; UFC 3-120-10 (2018) is superseded and is used only for general practice. No code value used."
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. HABS covers historic documentation and is used only for general drafting principles; UFC 3-120-10 (2018) is superseded and is used only for general practice. No code value used. 2026-12-22 additions checked against the cited chapters of the PPI manual, 7th ed.; the note that a direct upward view is flipped follows from the mirror principle stated there."
     }
   }
 ]

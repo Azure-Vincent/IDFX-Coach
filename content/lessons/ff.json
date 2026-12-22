@@ -1,7 +1,7 @@
 [
   {
     "id": "L-FF.1",
-    "revision": 1,
+    "revision": 2,
     "area": "FF",
     "task": "FF.1",
     "title": "Choosing finish materials that work",
@@ -18,6 +18,10 @@
       {
         "heading": "Use color as a tool",
         "markdown": "Describe a color by three qualities. **Hue** is the color family, such as red or blue. **Value**, also called lightness, is how light or dark it is. **Chroma** is its intensity.\n\nValue does much of the practical work. **Light reflectance value** (LRV) runs from 0 for black to 100 for white. A red and a green may differ strongly in hue but have nearly the same LRV, so a person with low vision may not see where one ends. Irish universal design guidance suggests a difference of 30 points for good contrast between adjoining surfaces and treats less than 20 as probably too little. Small items need more difference than large ones. This is design guidance, not a US code rule.\n\nLight changes color. Two white light sources can look alike and still render a finish differently, because their spectra differ. Compare the real samples together, under the lighting the room will have, before the client approves them."
+      },
+      {
+        "heading": "Make the colors work together",
+        "markdown": "Give every scheme a clear leader. In a **complementary** or **triad** scheme, strong hues compete, so mute the large surfaces and save full intensity for small accents. An **analogous** scheme is calmer, yet it still needs one hue in charge.\n\nNeighbors change how a color looks. The same gray seems lighter on a dark wall than on a pale one, an effect called **simultaneous contrast**. Opposite hues placed side by side make each other look stronger. So judge a sample next to the finishes it will touch, not alone on a table.\n\nWarm hues usually seem to come forward, and cool ones seem to move back. To quiet a bulky cabinet on a light wall, choose a light color close to the color of the wall. These are tendencies, not rules."
       },
       {
         "heading": "Design for every user",
@@ -56,6 +60,10 @@
       {
         "term": "Life cycle assessment (LCA)",
         "meaning": "A study of a product's environmental impacts from raw material to the end of its life."
+      },
+      {
+        "term": "Simultaneous contrast",
+        "meaning": "A change in how a color looks because of the color around it. A gray looks lighter on black than on white."
       }
     ],
     "workedExample": {
@@ -185,18 +193,25 @@
         "title": "Guidance on Life-Cycle Cost Analysis Required by Executive Order 13123 (April 2005)",
         "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light; Effect of Color on Spatial Perception; Color Schemes",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used."
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used. 2026-12-22 additions checked against the cited chapters of the PPI manual, 7th ed.; color effects are stated as tendencies."
     }
   },
   {
     "id": "L-FF.2",
-    "revision": 1,
+    "revision": 2,
     "area": "FF",
     "task": "FF.2",
     "title": "Identifying and scoping significant FF&E",
@@ -221,6 +236,10 @@
       {
         "heading": "Customize only where it earns its place",
         "markdown": "Customization runs from choosing a standard finish, to using the **customer's own material** (COM), to designing a new piece. Each step away from the standard line can add cost, approvals and time.\n\nCOM deserves special care. A chair that passed a full-scale fire test with one fabric has not passed with yours. If the exact combination was never tested, testing it costs money and time and destroys the sample. The maker's own graded fabrics are often the safer route.\n\nSpend custom effort where people will notice it or where no standard item works. Elsewhere, stay within one manufacturer's product family and standard line."
+      },
+      {
+        "heading": "Source early, slowest items first",
+        "markdown": "Manufacturers, dealers and their representatives have the latest facts on availability, price and test results. They also want the sale, so check rival products against an independent source or a trade association.\n\nIn the first call, test feasibility: can the item meet the budget, the date and the required standards? A good look is not enough.\n\nA **long-lead item** could control the opening date. Ask for its samples and mockups first, because they can take weeks. COM adds a second date to track, since the fabric must reach the furniture maker in time to be used.\n\nIf an item cannot be priced yet, carry an **allowance**. Replace that placeholder sum once the choice is made."
       },
       {
         "heading": "Work the budget and schedule backward",
@@ -251,6 +270,14 @@
       {
         "term": "Human factors",
         "meaning": "How people's bodies, abilities and tasks shape the design of an item or space."
+      },
+      {
+        "term": "Long-lead item",
+        "meaning": "As used here, an item that takes so long to arrive that it could control the opening date."
+      },
+      {
+        "term": "Allowance",
+        "meaning": "A stated sum held in the budget for an item that cannot be priced exactly yet."
       }
     ],
     "workedExample": {
@@ -340,13 +367,34 @@
         "title": "The 7 Principles of Universal Design",
         "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Methods of Estimating: Parameter",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research; FF&E Research Needs; Information Sources",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. UFC 3-120-10 (2018) is superseded and is used only for general practice. 2026-12-22 additions checked against the cited chapters of the PPI manual, 7th ed.; \"long-lead item\" is a working term defined in the lesson, not a term from that manual."
     }
   }
 ]

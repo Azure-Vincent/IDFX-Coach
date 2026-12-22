@@ -155,13 +155,34 @@
         "edition": "8th",
         "page": "209-213, 475-477",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Scale; Effect of Color on Spatial Perception",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Balance; Harmony and Unity; Emphasis and Focus",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used. UFC 3-120-10 (2018) is superseded and is used only for general practice. PPI manual, 7th ed., citations added 2026-12-22 were opened and support the existing text."
     }
   },
   {

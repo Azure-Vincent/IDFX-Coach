@@ -191,6 +191,75 @@
     }
   },
   {
+    "id": "FC-PR.1-09",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "Net area is 3,000 square feet. The efficiency factor, net area divided by usable area, is 0.75. What usable area do you plan for?",
+    "back": "4,000 square feet: 3,000 / 0.75. Adding 25 percent gives 3,750, which is too small.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Required Area",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading. Arithmetic recomputed."
+    }
+  },
+  {
+    "id": "FC-PR.1-10",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "How does rentable area differ from the area a tenant occupies?",
+    "back": "Rentable area adds a share of the building's common spaces, such as shared corridors and restrooms. Multiply occupied area by the building's load factor.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining the Rentable Area",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-PR.1-11",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "No standard gives a size for a room. What three things can set it?",
+    "back": "The number of people, the size of equipment, or fixed rules of the activity, as on a sports court.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
     "id": "FC-PR.2-01",
     "revision": 1,
     "area": "PR",

@@ -190,6 +190,75 @@
     }
   },
   {
+    "id": "FC-FF.1-09",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "What is simultaneous contrast?",
+    "back": "A color looks lighter or darker depending on what surrounds it. The same gray seems lighter on a dark surface and darker on a pale one.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-FF.1-10",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "A client wants blue and orange in one lounge. How do you keep the pair from feeling harsh?",
+    "back": "Let one hue lead and mute the large areas. Keep strong color for small accents.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-FF.1-11",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "A bulky cabinet stands on a light wall. How can color make it less noticeable?",
+    "back": "Give it a light color close to the wall color. A clear difference from the background would draw the eye.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effect of Color on Spatial Perception; ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
     "id": "FC-FF.2-01",
     "revision": 1,
     "area": "FF",
@@ -383,6 +452,75 @@
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
       "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-09",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "Which source is best for current price and availability, and which for a fair comparison?",
+    "back": "Ask the manufacturer, dealer or representative for current facts. Use an independent source or trade association to compare rival products.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Information Sources",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-FF.2-10",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "A chair will use customer's own material. Which extra date must you track?",
+    "back": "The day the fabric reaches the furniture maker. If it arrives late, the chairs can be late too.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-FF.2-11",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "What is an allowance in an early FF&E budget?",
+    "back": "A stated sum that holds money for an item you cannot price yet. Adjust the budget when the real cost is known.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Methods of Estimating: Parameter",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
     }
   }
 ]

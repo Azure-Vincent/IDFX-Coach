@@ -217,6 +217,75 @@
     }
   },
   {
+    "id": "FC-SP.1-09",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "How do anthropometrics and ergonomics differ?",
+    "back": "Anthropometrics measures the body, both at rest and in motion. Ergonomics applies those measurements to the fit between a person and what they use, such as keyboard height.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-SP.1-10",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "You are sizing the space behind a desk chair. Why are measurements of a person sitting still not enough?",
+    "back": "People push back, turn, and open drawers. Plan with measurements of the body in motion too.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; ch. 6, Space Planning: Furnishings Layout",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-SP.1-11",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "What should you draw for a furniture group besides the furniture?",
+    "back": "The room people need to use it and a clear way into it. Then run general circulation around the group.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Furnishings Layout",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
     "id": "FC-SP.2-01",
     "revision": 1,
     "area": "SP",
@@ -412,6 +481,75 @@
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
       "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-09",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "Why is a ceiling plan drawn as a reflection?",
+    "back": "So that it lines up with the floor plan. North and left and right match on both sheets. A direct view upward would be flipped.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans; ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-SP.2-10",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "Finish schedule or finish plan: when is the plan the better choice?",
+    "back": "When one wall carries several finishes or the pattern is complex. A schedule suits rooms with one finish on each wall.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
+    }
+  },
+  {
+    "id": "FC-SP.2-11",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "A partition stops well below the ceiling. Does it belong on the reflected ceiling plan?",
+    "back": "Normally no. The plan shows walls that touch the ceiling. Offices sometimes add other items to help the reader stay oriented.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited chapter and heading."
     }
   }
 ]
