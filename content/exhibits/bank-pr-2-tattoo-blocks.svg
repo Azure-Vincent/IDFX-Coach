@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 372" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="372" fill="#ffffff"/>
+<rect x="38" y="30" width="156" height="156" fill="#f3f5f4" stroke="#1d2624" stroke-width="3" />
+<text x="116.0" y="113.0" text-anchor="middle" font-size="16" font-weight="400" fill="#1d2624">Shop</text>
+<rect x="194" y="30" width="208" height="156" fill="#f3f5f4" stroke="#1d2624" stroke-width="3" />
+<text x="298.0" y="113.0" text-anchor="middle" font-size="16" font-weight="400" fill="#1d2624">Lounge</text>
+<rect x="402" y="30" width="260" height="156" fill="#f3f5f4" stroke="#1d2624" stroke-width="3" />
+<text x="532.0" y="113.0" text-anchor="middle" font-size="16" font-weight="400" fill="#1d2624">Studio floor</text>
+<rect x="38" y="186" width="260" height="156" fill="#f3f5f4" stroke="#1d2624" stroke-width="3" />
+<text x="168.0" y="269.0" text-anchor="middle" font-size="16" font-weight="400" fill="#1d2624">Reception</text>
+<rect x="298" y="186" width="104" height="156" fill="#f3f5f4" stroke="#1d2624" stroke-width="3" />
+<text x="350.0" y="269.0" text-anchor="middle" font-size="16" font-weight="400" fill="#1d2624">Laundry</text>
+<rect x="402" y="186" width="260" height="156" fill="#f3f5f4" stroke="#1d2624" stroke-width="3" />
+<text x="532.0" y="269.0" text-anchor="middle" font-size="16" font-weight="400" fill="#1d2624">Supply room</text>
+</svg>

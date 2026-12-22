@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="370" fill="#ffffff"/>
+<rect x="86" y="50" width="264" height="176" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<rect x="86" y="226" width="264" height="88" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<rect x="350" y="50" width="88" height="132" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<rect x="438" y="50" width="176" height="132" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<rect x="350" y="182" width="132" height="132" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<rect x="482" y="182" width="88" height="132" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<rect x="570" y="182" width="44" height="132" fill="#ffffff" stroke="#1d2624" stroke-width="2" />
+<line x1="130" y1="50" x2="130" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="174" y1="50" x2="174" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="218" y1="50" x2="218" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="262" y1="50" x2="262" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="306" y1="50" x2="306" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="350" y1="50" x2="350" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="394" y1="50" x2="394" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="438" y1="50" x2="438" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="482" y1="50" x2="482" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="526" y1="50" x2="526" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="570" y1="50" x2="570" y2="314" stroke="#aab4b1" stroke-width="1" />
+<line x1="86" y1="94" x2="614" y2="94" stroke="#aab4b1" stroke-width="1" />
+<line x1="86" y1="138" x2="614" y2="138" stroke="#aab4b1" stroke-width="1" />
+<line x1="86" y1="182" x2="614" y2="182" stroke="#aab4b1" stroke-width="1" />
+<line x1="86" y1="226" x2="614" y2="226" stroke="#aab4b1" stroke-width="1" />
+<line x1="86" y1="270" x2="614" y2="270" stroke="#aab4b1" stroke-width="1" />
+<rect x="86" y="50" width="264" height="176" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="163.0" y="127.0" width="110" height="22" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="218.0" y="143.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Climbing hall</text>
+<rect x="86" y="226" width="264" height="88" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="163.0" y="259.0" width="110" height="22" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="218.0" y="275.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Training room</text>
+<rect x="350" y="50" width="88" height="132" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="363.0" y="105.0" width="62" height="22" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="394.0" y="121.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Storage</text>
+<rect x="438" y="50" width="176" height="132" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="467.0" y="105.0" width="118" height="22" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="526.0" y="121.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Changing rooms</text>
+<rect x="350" y="182" width="132" height="132" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="377.0" y="237.0" width="78" height="22" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="416.0" y="253.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Reception</text>
+<rect x="482" y="182" width="88" height="132" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="507.0" y="237.0" width="38" height="22" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="526.0" y="253.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Cafe</text>
+<rect x="86" y="50" width="528" height="264" fill="none" stroke="#1d2624" stroke-width="5" />
+<line x1="592.0" y1="294" x2="592.0" y2="338" stroke="#7b8984" stroke-width="1.5" />
+<text x="614" y="356" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">Unassigned</text>
+<rect x="86" y="338" width="22" height="22" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<text x="118" y="355" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">One grid square = 10 ft x 10 ft</text>
+</svg>

@@ -1,0 +1,1889 @@
+[
+  {
+    "id": "PR-2201",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A bakery will make pastry on the second floor and sell it on the first, because neither floor can hold both. Trays must go down every ten minutes all morning. Bakers and shop staff say they rarely need to meet. The draft matrix rates kitchen and shop \"must be adjacent.\" How should the designer revise this entry?",
+    "explanation": "Ask what has to move between two spaces: people, goods or information. Each calls for a different response. Goods can travel by lift or conveyor, so a strong goods link does not always need a shared wall or a shared floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the rating and move part of the kitchen down to the shop floor.",
+        "rationale": "The floor cannot hold both uses, and splitting the kitchen would divide one work process to meet a rating that names the wrong need."
+      },
+      {
+        "id": "b",
+        "text": "Change the pair to \"no relationship,\" since the two teams work separately.",
+        "rationale": "The teams do not need to meet, but trays move between the spaces all morning. Dropping the link would hide that need from every later diagram."
+      },
+      {
+        "id": "c",
+        "text": "Record a goods link, and plan a tray lift between the two spaces.",
+        "rationale": "The need is to move trays, not to bring people together. Naming it as a goods link lets a lift serve it across floors."
+      },
+      {
+        "id": "d",
+        "text": "Record a staff link, and plan an open stair between the two floors.",
+        "rationale": "An open stair serves people who need to meet. These teams do not, and carrying trays down it every ten minutes would be slow and risky."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2202",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "An outdoor gear company is planning a new three-floor headquarters. During one meeting the client makes the five requests shown. Match each request with the diagram that answers it most directly.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-client-requests.svg",
+      "alt": "Five client requests, each with an empty box beside it. 1: We have three floors. Who goes on which one? 2: List every pair of teams and say how close they must be, with the reason. 3: Give me the one arrangement behind the whole design, in a few strokes. 4: Show all the links at once. Leave sizes and walls out for now. 5: Take the second floor. Do the areas fit, drawn to scale inside its walls?",
+      "width": 700,
+      "height": 444,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, which floor each team goes on",
+          "shape": {
+            "x": 470,
+            "y": 59,
+            "w": 180,
+            "h": 36
+          },
+          "rationale": "Stacking diagram. It places groups floor by floor, which is the choice this request is about."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, each pair and how close",
+          "shape": {
+            "x": 470,
+            "y": 137,
+            "w": 180,
+            "h": 36
+          },
+          "rationale": "Adjacency matrix. It takes the pairs one at a time and has room for a rating and a reason."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, one arrangement in a few strokes",
+          "shape": {
+            "x": 470,
+            "y": 215,
+            "w": 180,
+            "h": 36
+          },
+          "rationale": "Parti diagram. It leaves out names and areas and shows only the basic arrangement."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, all the links at once",
+          "shape": {
+            "x": 470,
+            "y": 293,
+            "w": 180,
+            "h": 36
+          },
+          "rationale": "Bubble diagram. It shows the whole pattern of links without real sizes or walls."
+        },
+        {
+          "id": "5",
+          "label": "Box 5, areas at scale on one floor",
+          "shape": {
+            "x": 470,
+            "y": 371,
+            "w": 180,
+            "h": 36
+          },
+          "rationale": "Block diagram. It draws the areas to scale inside the real outline of a floor to test fit."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "block",
+          "label": "Block diagram"
+        },
+        {
+          "id": "matrix",
+          "label": "Adjacency matrix"
+        },
+        {
+          "id": "parti",
+          "label": "Parti diagram"
+        },
+        {
+          "id": "stack",
+          "label": "Stacking diagram"
+        },
+        {
+          "id": "bubble",
+          "label": "Bubble diagram"
+        }
+      ]
+    },
+    "explanation": "Each diagram answers one kind of question. A matrix rates pairs, a bubble diagram shows the links together, a block diagram tests areas at scale on a floor, a stacking diagram assigns groups to floors, and a parti states the basic arrangement.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA",
+        "url": "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "placements": {
+        "block": "5",
+        "matrix": "2",
+        "parti": "3",
+        "stack": "1",
+        "bubble": "4"
+      }
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2203",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer has drawn a block diagram for a climbing gym. The program areas, with circulation included, are: climbing hall 2,400 square feet, training room 1,200, changing rooms 1,500, reception 900, cafe 600 and storage 600. Compare the drawing with the program. Which block must be corrected?",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-gym-block-grid.svg",
+      "alt": "Block diagram on a grid 12 squares wide and 6 squares deep. One grid square is 10 ft by 10 ft. Climbing hall: 6 squares wide by 4 deep. Training room: 6 wide by 2 deep. Storage: 2 wide by 3 deep. Changing rooms: 4 wide by 3 deep. Reception: 3 wide by 3 deep. Cafe: 2 wide by 3 deep. Unassigned strip: 1 wide by 3 deep.",
+      "width": 700,
+      "height": 370
+    },
+    "explanation": "A block diagram is only useful if each block has its program area. Count the squares instead of judging by eye. The changing rooms look generous next to the cafe, yet they are the block that falls short. The unassigned strip beside them has the missing 300 square feet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cafe",
+        "rationale": "The cafe covers 2 by 3 squares, or 600 square feet. It is one of the smallest blocks, but that is what the program asks for."
+      },
+      {
+        "id": "b",
+        "text": "Changing rooms",
+        "rationale": "The block covers 4 by 3 squares, or 1,200 square feet. The program calls for 1,500, so it is 300 square feet short."
+      },
+      {
+        "id": "c",
+        "text": "Reception",
+        "rationale": "Reception covers 3 by 3 squares, or 900 square feet, which matches the program."
+      },
+      {
+        "id": "d",
+        "text": "Training room",
+        "rationale": "The training room covers 6 by 2 squares, or 1,200 square feet. Its shape is long, but the area matches the program."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2204",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The program for an adventure park's visitor building lists 14 spaces. The designer is using a folded adjacency matrix, so each pair of different spaces is rated only once. The owner has already approved every rating among the 5 staff spaces. How many pairs are still to be rated?",
+    "explanation": "In a folded matrix, each space meets every other space once, and no space meets itself. For any group, multiply the number of spaces by one less than that number, then divide by 2. Subtract the pairs inside the staff group. Pairs that join a staff space to one of the other 9 spaces still need a rating.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "value": 81,
+      "unit": "pairs",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "All pairs: 14 x 13 / 2 = 91",
+      "Pairs within the staff group: 5 x 4 / 2 = 10",
+      "Still to rate: 91 - 10 = 81 pairs"
+    ],
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2205",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A nonprofit will move into three floors of an older building. The adjacency matrix and the area of each department are approved, but nobody has decided which departments go on which floor. The director wants to see a furniture plan of the first floor next week. What should the designer do FIRST?",
+    "explanation": "A stacking diagram comes before detailed planning of any floor. It uses the approved areas and links to decide who shares a floor and to check that each floor has room. Detailed plans then start from a stable base.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assign the departments to floors, and total the area on each floor.",
+        "rationale": "The first floor cannot be planned until it is known who is on it. The matrix and the areas are enough to make and test that choice."
+      },
+      {
+        "id": "b",
+        "text": "Plan the first floor in detail, and let the other floors take the rest.",
+        "rationale": "The first floor would fill up by chance. Teams that must be close could be split before anyone looks at the whole building."
+      },
+      {
+        "id": "c",
+        "text": "Lay out furniture for each department to confirm the approved areas.",
+        "rationale": "The areas are already approved. Furniture layouts now would add detail without settling where each department goes."
+      },
+      {
+        "id": "d",
+        "text": "Ask each department head to pick a floor, and plan around the answers.",
+        "rationale": "Preferences may help later, but separate choices ignore the approved links and may put too much area on one floor."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2206",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A nature education center has this concept: visitors enter one round hall. From the hall, visitors can turn straight into any of three teaching wings. Each wing points to a different garden, and each can be made longer later without disturbing the hall or the other wings. The round hall is shaded in every sketch. Select the parti sketch that BEST carries this concept.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-parti-sketches.svg",
+      "alt": "Four small parti sketches, each with one shaded round hall. Sketch A: the hall is at the left end of a straight path, and three parallel wings hang from the path one after another. Sketch B: three wings run out from the hall in three different directions, each with a free outer end. Sketch C: the hall is in the middle and rooms wrap all around it inside one rectangle. Sketch D: the hall is at the left end of three rooms in a single row.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Marker for sketch A, wings along a path",
+          "shape": {
+            "x": 155,
+            "y": 194,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "The wings can grow, but they hang from a path that leaves one side of the hall. Visitors must pass the first wing to reach the others, and all three point the same way."
+        },
+        {
+          "id": "B",
+          "label": "Marker for sketch B, wings in three directions",
+          "shape": {
+            "x": 500,
+            "y": 194,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "Each wing starts at the hall, points its own way and has a free end that can be lengthened."
+        },
+        {
+          "id": "C",
+          "label": "Marker for sketch C, rooms around the hall",
+          "shape": {
+            "x": 160,
+            "y": 424,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "Every room is near the hall, but the rooms form a closed ring. None can be lengthened without changing its neighbors or the outline."
+        },
+        {
+          "id": "D",
+          "label": "Marker for sketch D, rooms in a row",
+          "shape": {
+            "x": 500,
+            "y": 424,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "The row can grow only at its far end, and visitors must pass one room to reach the next."
+        }
+      ]
+    },
+    "explanation": "This is a radial arrangement: a central space with arms that extend from it. Test a parti by checking each part of the concept against it. Here the direct choice at the hall, the three directions and the free outer ends must all be visible in the sketch.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "targetId": "B"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2207",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A board game venue will have six game rooms, a party room, a host station and storage. The designer's first block diagram uses net areas and fills the floor edge to edge. Every required pair shares an edge, but three game rooms can be reached only through another game room. The program with its circulation allowance also fits the floor. What should the designer do NEXT?",
+    "explanation": "Circulation is part of the arrangement, not what is left over. Blocks drawn at net area can satisfy every link and still not work, because people cannot reach the rooms. Draw the main route together with the blocks, using the allowance in the program.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the blocks, and solve access when partitions and doors are drawn.",
+        "rationale": "Access is what is wrong with the arrangement. By the time doors are drawn, the blocks will leave no space for a route."
+      },
+      {
+        "id": "b",
+        "text": "Join the game rooms with doors, so that guests pass through to the rear.",
+        "rationale": "Guests would walk through games in progress. The shared edges would remain, but three rooms could not be used undisturbed."
+      },
+      {
+        "id": "c",
+        "text": "Cut a short passage out of the larger blocks wherever a room lacks access.",
+        "rationale": "This patches each room separately. It tends to leave crooked passages and takes area from rooms that need it."
+      },
+      {
+        "id": "d",
+        "text": "Lay out a main route first, and rearrange the blocks along it.",
+        "rationale": "The allowance shows there is room for a route. Setting it now lets each room open to it while the required pairs are kept."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2208",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "At a regional theater, the costume shop head rates the link to the dressing rooms \"essential\" because of repairs during shows. The dressing room manager rates the same pair \"not needed.\" Both have explained their reasons, and neither will change. The rating decides which group gets the space beside the stage. What should the designer do NEXT?",
+    "explanation": "Each department sees its own part of the work. When their ratings conflict, ask someone who understands the whole operation and has authority over both groups to decide. Record the rating and the reason, so that later diagrams rest on a decision rather than a guess.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enter a middle rating, since the two views balance each other.",
+        "rationale": "A middle rating matches neither account. It hides the disagreement and gives the diagrams a need that nobody stated."
+      },
+      {
+        "id": "b",
+        "text": "Enter \"essential,\" since the higher rating is the safer one.",
+        "rationale": "Taking the higher rating every time lets the strongest claim win the best space, whether or not the whole theater benefits."
+      },
+      {
+        "id": "c",
+        "text": "Ask the production director, who oversees both, to settle the rating.",
+        "rationale": "Someone responsible for the whole production can judge how much the repairs matter against other needs. The rating then has an owner and a reason."
+      },
+      {
+        "id": "d",
+        "text": "Leave the pair blank until the block diagram shows whether it fits.",
+        "rationale": "The block diagram depends on this rating. A blank would be read as no need, and the space beside the stage might go to another group."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2209",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A shared commercial kitchen rents space to small food makers. The designer drew this matrix from these interview notes:\nCooks fetch from dry storage all day, through a door between the two.\nFinished food goes from the kitchens straight into packing.\nCooks take scraps out hourly. The walk should be short, but the waste room must not open into the kitchens.\nPacked goods take on odors, so waste must be well away from packing.\nThe office checks packing now and then, and a short walk is fine.\nNo other needs were raised. Select the marker beside the rating that must be corrected.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-kitchen-matrix.svg",
+      "alt": "Triangular adjacency matrix for five spaces: kitchens, dry storage, packing, waste room and office. Kitchens and dry storage: direct, marker A. Kitchens and packing: direct, marker B. Kitchens and waste room: near, marker C. Packing and waste room: near, marker D. Packing and office: near, marker E. All other pairs are blank, which means no need. The key also has a symbol for keep apart.",
+      "width": 700,
+      "height": 340,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Marker A, kitchens and dry storage, rated direct",
+          "shape": {
+            "x": 194,
+            "y": 118,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "Correct as drawn. Constant trips through a connecting door call for direct access."
+        },
+        {
+          "id": "B",
+          "label": "Marker B, kitchens and packing, rated direct",
+          "shape": {
+            "x": 194,
+            "y": 170,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "Correct as drawn. Food goes straight from one space into the other."
+        },
+        {
+          "id": "C",
+          "label": "Marker C, kitchens and waste room, rated near",
+          "shape": {
+            "x": 194,
+            "y": 222,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "Correct as drawn. The notes ask for a short walk with no opening between the two, which is near and not direct."
+        },
+        {
+          "id": "D",
+          "label": "Marker D, packing and waste room, rated near",
+          "shape": {
+            "x": 378,
+            "y": 222,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "This is the error. The notes ask for distance because of odors, so the pair should be rated keep apart."
+        },
+        {
+          "id": "E",
+          "label": "Marker E, packing and office, rated near",
+          "shape": {
+            "x": 378,
+            "y": 274,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "Correct as drawn. Occasional visits with a short walk match near."
+        }
+      ]
+    },
+    "explanation": "Check every matrix entry against the notes before drawing anything from it. The waste room has two different needs: close to the kitchens, far from packing. The matrix gives both pairs the same symbol, so the second need would be lost in the bubble diagram.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "targetId": "D"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2210",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A youth hostel's bubble diagram has 14 links, all drawn as the same thin line. The approved matrix rates 4 links mandatory and 10 preferred. The board will use the diagram to discuss which links it could give up. Which revision would help the board MOST?",
+    "explanation": "Line weight, or the number of lines, carries the strength of a link in a bubble diagram. If all lines look alike, the ranking in the matrix is lost. A key makes the meaning clear to readers who are not designers.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Draw the four mandatory links as heavier lines, and add a key.",
+        "rationale": "The board can then see at once which links are fixed and which are open to discussion, while all 14 stay in view."
+      },
+      {
+        "id": "b",
+        "text": "Draw the spaces with mandatory links as larger bubbles, and add a key.",
+        "rationale": "A larger bubble suggests a larger room. It also cannot show which of a space's several links is the mandatory one."
+      },
+      {
+        "id": "c",
+        "text": "Remove the ten preferred links, and list them on another sheet.",
+        "rationale": "The preferred links are the ones the board may give up, so taking them off the drawing removes the subject of the meeting."
+      },
+      {
+        "id": "d",
+        "text": "Replace the lines with arrows, and point each to the busier space.",
+        "rationale": "Arrows show direction of movement. They do not tell the board how strong a link is."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2211",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "An auction house wants one staffed checkpoint. Staff alone may go beyond it. Buyers walk in from the street to view the gallery and to bid in the sale room. Sellers without staff passes bring items to the appraisal room. The catalog office holds confidential seller records. The bubble diagram shows every connection. Select the link where the checkpoint should go. Emergency exits will be planned separately.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-auction-bubbles.svg",
+      "alt": "Bubble diagram of an auction house. The street leads to the lobby. The lobby links to the gallery at marker A, to the restrooms, and to the appraisal room at marker B. The gallery links to the sale room. The appraisal room links to the catalog office at marker C. The catalog office links to the vault at marker D. There are no other links.",
+      "width": 700,
+      "height": 410,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Marker A, link between lobby and gallery",
+          "shape": {
+            "x": 151,
+            "y": 116,
+            "w": 38,
+            "h": 38
+          },
+          "rationale": "Buyers use this link to reach the gallery and the sale room. A staff-only checkpoint here would shut out the public and protect no private room."
+        },
+        {
+          "id": "B",
+          "label": "Marker B, link between lobby and appraisal room",
+          "shape": {
+            "x": 246,
+            "y": 181,
+            "w": 38,
+            "h": 38
+          },
+          "rationale": "This would protect the private rooms, but sellers could no longer reach the appraisal room."
+        },
+        {
+          "id": "C",
+          "label": "Marker C, link between appraisal room and catalog office",
+          "shape": {
+            "x": 441,
+            "y": 181,
+            "w": 38,
+            "h": 38
+          },
+          "rationale": "Public access ends here. Sellers and buyers reach every space they use, and both the catalog office and the vault lie beyond."
+        },
+        {
+          "id": "D",
+          "label": "Marker D, link between catalog office and vault",
+          "shape": {
+            "x": 541,
+            "y": 256,
+            "w": 38,
+            "h": 38
+          },
+          "rationale": "The vault would be safe, but the catalog office and its confidential records would be open to visitors."
+        }
+      ]
+    },
+    "explanation": "Sort the bubbles by who may enter, then find the link where public access ends. Every space beyond that link should be staff-only, and every space before it should be open to someone from outside. One control placed there protects two rooms.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Public Versus Private",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "targetId": "C"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2212",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer is adding link types to the bubble diagram for an indoor play center. The types are: direct access (a door between the two), near (a short walk), view only (sight, with no way through) and keep apart. Staff said:\nParty hosts must carry hot food into the party room without entering a hall.\nThe front desk attendant watches the slides, but children must not be able to get to the desk from there.\nThe manager visits the staff room several times a day and has no need of a private door.\nThe pump that feeds the inflatables hums all day, and some children need a calm place.\nPlace each link type on its pair.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-play-center-links.svg",
+      "alt": "Four pairs of bubbles, each joined by a dashed line with an empty box in the middle. Row 1: party room and kitchenette. Row 2: front desk and slide zone. Row 3: manager's office and staff room. Row 4: quiet room and air pump room.",
+      "width": 700,
+      "height": 450,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, party room and kitchenette",
+          "shape": {
+            "x": 280,
+            "y": 60,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "Direct access. Hot food must pass between the rooms without crossing a hall, so they need a shared door."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, front desk and slide zone",
+          "shape": {
+            "x": 280,
+            "y": 165,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "View only. The attendant needs to see the slides, while children are kept from walking through to the desk."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, manager's office and staff room",
+          "shape": {
+            "x": 280,
+            "y": 270,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "Near. A few visits a day call for a short walk, and a door between the rooms is not needed."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, quiet room and air pump room",
+          "shape": {
+            "x": 280,
+            "y": 375,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "Keep apart. The constant hum would spoil the calm that the quiet room is for."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "near",
+          "label": "Near"
+        },
+        {
+          "id": "apart",
+          "label": "Keep apart"
+        },
+        {
+          "id": "direct",
+          "label": "Direct access"
+        },
+        {
+          "id": "view",
+          "label": "View only"
+        }
+      ]
+    },
+    "explanation": "Turn what people say into the kind of connection they need. Listen for what passes between the spaces: food, a line of sight, an occasional visit or unwanted noise. A single \"adjacent\" rating would have hidden four different needs.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 15-16)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "placements": {
+        "near": "3",
+        "apart": "4",
+        "direct": "1",
+        "view": "2"
+      }
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2213",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A florist approved a bubble diagram that links the sales floor, workroom, cooler, office and restroom. The first block diagram keeps every link. Yet flowers arriving in wet buckets, which trucks can bring only to the alley door, must cross the sales floor to reach the cooler. What did the bubble diagram leave out?",
+    "explanation": "A bubble diagram should include links to the outside, such as visitors, deliveries and views, as well as links between rooms. Doors that cannot move are strong anchors. If they are missing, a plan can keep every room-to-room link and still send goods through the public area.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Adjacencies",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "A heavier line between the workroom and the cooler",
+        "rationale": "That link was drawn and the block diagram keeps it. Making it stronger would not change the way flowers enter the shop."
+      },
+      {
+        "id": "b",
+        "text": "The alley door as a fixed point, linked to the cooler",
+        "rationale": "The delivery path starts outside. With the door on the diagram, the cooler would have been drawn toward it before the blocks were set."
+      },
+      {
+        "id": "c",
+        "text": "The area of the cooler, noted inside its bubble",
+        "rationale": "Area matters for the block diagram, but a cooler of the right size could still sit on the wrong side of the shop."
+      },
+      {
+        "id": "d",
+        "text": "The main sales aisle, drawn between the bubbles",
+        "rationale": "The aisle serves customers. Drawing it would record the conflict without showing where deliveries come from."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2214",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The block diagram for a wedding dress workshop keeps all three mandatory shared edges. Two preferred pairs do not touch, but each is joined by a few steps along the same corridor. A junior designer has drawn a new version in which both preferred pairs touch and one mandatory pair is split. Nothing else differs. Which version should go forward?",
+    "explanation": "Protect the mandatory links first. Preferred links can often be served by a short corridor instead of a shared wall. A layout that gives up one mandatory link to gain two preferred ones is weaker, even though more pairs touch.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "The new version, because it has more pairs that touch",
+        "rationale": "Counting pairs treats all links as equal. The matrix does not, and the split pair is one the work cannot do without."
+      },
+      {
+        "id": "b",
+        "text": "The new version, with a corridor linking the split pair",
+        "rationale": "A corridor is a fair answer for a preferred link. For a mandatory shared edge, it gives less than the program requires."
+      },
+      {
+        "id": "c",
+        "text": "Neither, until a layout is found where all five pairs touch",
+        "rationale": "It is rare for a plan to meet every wish. Holding out for that delays the work when a sound layout already exists."
+      },
+      {
+        "id": "d",
+        "text": "The first version, with the corridor serving the preferred pairs",
+        "rationale": "All mandatory edges are kept, and the short corridor gives the preferred pairs the easy access they need."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2215",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A coffee roastery is moving into this shell. Restrooms stay. Areas, with circulation included, are: cafe 1,800 square feet, roasting hall 1,700, packing 380, kitchen 350 and office 360. The approved needs are:\nThe cafe opens to the street, and the roasting hall opens to the loading door.\nPacking shares an edge with both the cafe and the roasting hall.\nThe kitchen shares an edge with the cafe and touches the plumbing wall.\nThe office has a window and shares an edge with the roasting hall.\nCorners that only meet do not count. Two zones stay empty. Place the blocks.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-roastery-blocks.svg",
+      "alt": "Plan of a shell 100 ft wide by 60 ft deep, north up. The loading door from the alley is in the north wall and the street door is in the south wall. A plumbing wall runs along the whole west side. West column from north to south: Zone 1, 20 by 20 ft, no window; existing restrooms, 20 by 20 ft; Zone 7, 20 by 20 ft, no window. Middle: Zone 2 at the north, 60 by 30 ft, containing the loading door; Zone 6 at the south, 60 by 30 ft, containing the street door and street windows. East column from north to south: Zone 3, 20 by 20 ft, with a window in the east wall; Zone 4, 20 by 20 ft, no window, spanning the line between Zones 2 and 6; Zone 5, 20 by 20 ft, no window.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Zone 1, northwest corner, 20 by 20 feet",
+          "shape": {
+            "x": 65,
+            "y": 76,
+            "w": 110,
+            "h": 40
+          },
+          "rationale": "Stays empty. It touches the plumbing wall and Zone 2, but not Zone 6, and it has no window."
+        },
+        {
+          "id": "2",
+          "label": "Zone 2, north middle, 60 by 30 feet, loading door",
+          "shape": {
+            "x": 280,
+            "y": 110,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "Roasting hall. This is the only large zone with the loading door."
+        },
+        {
+          "id": "3",
+          "label": "Zone 3, northeast corner, 20 by 20 feet, window",
+          "shape": {
+            "x": 525,
+            "y": 76,
+            "w": 110,
+            "h": 40
+          },
+          "rationale": "Office. It is the one small zone with a window, and it shares an edge with the roasting hall."
+        },
+        {
+          "id": "4",
+          "label": "Zone 4, middle of the east side, 20 by 20 feet",
+          "shape": {
+            "x": 525,
+            "y": 192,
+            "w": 110,
+            "h": 40
+          },
+          "rationale": "Packing. It is the only open small zone that shares an edge with both large blocks."
+        },
+        {
+          "id": "5",
+          "label": "Zone 5, southeast corner, 20 by 20 feet",
+          "shape": {
+            "x": 525,
+            "y": 308,
+            "w": 110,
+            "h": 40
+          },
+          "rationale": "Stays empty. It shares an edge with the cafe, but it is far from the plumbing wall and does not touch the roasting hall."
+        },
+        {
+          "id": "6",
+          "label": "Zone 6, south middle, 60 by 30 feet, street door",
+          "shape": {
+            "x": 280,
+            "y": 284,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "Cafe. This is the only large zone that opens to the street."
+        },
+        {
+          "id": "7",
+          "label": "Zone 7, southwest corner, 20 by 20 feet",
+          "shape": {
+            "x": 65,
+            "y": 308,
+            "w": 110,
+            "h": 40
+          },
+          "rationale": "Kitchen. It touches the plumbing wall and shares an edge with the cafe."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "packing",
+          "label": "Packing"
+        },
+        {
+          "id": "cafe",
+          "label": "Cafe"
+        },
+        {
+          "id": "office",
+          "label": "Office"
+        },
+        {
+          "id": "kitchen",
+          "label": "Kitchen"
+        },
+        {
+          "id": "roasting",
+          "label": "Roasting hall"
+        }
+      ]
+    },
+    "explanation": "Start with what the building fixes: the street door, the loading door, the plumbing wall and the window. Those place the two large blocks. Then use the shared edges to place the small ones. The two zones left empty each meet some of a room's needs but not all, so check every condition before settling.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "placements": {
+        "packing": "4",
+        "cafe": "6",
+        "office": "3",
+        "kitchen": "7",
+        "roasting": "2"
+      }
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2216",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer scores each block diagram for a tattoo studio in the same way. A direct pair that shares an edge earns 4 points, a near pair that shares an edge earns 1 point, and a keep-apart pair that shares an edge loses 5 points. Blocks that meet only at a corner do not share an edge.\nDirect: reception and shop; reception and lounge; lounge and studio floor; studio floor and supply room.\nNear: shop and lounge; laundry and supply room; shop and studio floor.\nKeep apart: laundry and studio floor; laundry and lounge.\nWhat is the score of the layout shown?",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-tattoo-blocks.svg",
+      "alt": "Block diagram with two rows. Top row from left to right: shop, lounge, studio floor. Bottom row from left to right: reception, laundry, supply room. Reception lies below all of the shop and the left half of the lounge. Laundry lies below the right half of the lounge and ends exactly where the lounge ends. The supply room lies below the whole studio floor. Laundry and studio floor meet only at a corner.",
+      "width": 700,
+      "height": 372
+    },
+    "explanation": "A fixed scoring rule lets options be compared on the approved links instead of on looks. Read the drawing carefully: a corner contact earns or loses nothing. This layout keeps all four direct links, but laundry against the lounge costs more than one direct link earns.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "value": 13,
+      "unit": "points",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Direct pairs that share an edge: all 4. 4 x 4 = 16",
+      "Near pairs that share an edge: shop and lounge, laundry and supply room. 2 x 1 = 2",
+      "Shop and studio floor are separated by the lounge: 0",
+      "Laundry and studio floor meet only at a corner: 0",
+      "Laundry and lounge share an edge: -5",
+      "Score: 16 + 2 - 5 = 13 points"
+    ],
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2217",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A film archive is moving into a three-story former bank. The first floor is full, with the lobby, a public gallery, and an 1,800 square foot staff workroom in the old vault area. The third floor holds the 1,800 square foot film store, which will have dense movable shelving. The engineer reports that only the old vault area can carry that shelving, and there is no money to strengthen floors. Few people visit the workroom. Which revision to the stack is BEST?",
+    "explanation": "A stack has to respect what each floor can carry as well as who visits it. Place the load that has only one possible location first. Then move out the use that loses least by leaving. Spaces that few people visit suit upper floors better than public ones.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; pp. 34, 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions (Structural considerations)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave the film store upstairs, and spread its shelving along the outside walls.",
+        "rationale": "The engineer has ruled out the upper floor for this load. Spreading the shelves also goes against the need for dense storage."
+      },
+      {
+        "id": "b",
+        "text": "Move the film store to the vault area, and the workroom to the third floor.",
+        "rationale": "The heavy store lands on the one floor area that can carry it. The workroom has the same area and few visitors, so it can go upstairs."
+      },
+      {
+        "id": "c",
+        "text": "Move the film store to the vault area, and the gallery to the third floor.",
+        "rationale": "The store is in the right place, but the gallery is the space the public comes for, so it should stay near the entrance. This option also displaces the workroom without giving it a new location."
+      },
+      {
+        "id": "d",
+        "text": "Split the film store between the vault area and the third floor.",
+        "rationale": "The part left upstairs would still be too heavy for that floor, and staff would run one collection in two places."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2218",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A textile museum will fill one long bay of a former mill. Visitors follow a single story from raw fiber to finished cloth and see every gallery in order. Two more galleries will be added at the far end in five years. Which basic arrangement fits BEST as the parti?",
+    "explanation": "A linear arrangement suits a fixed sequence and a long space, and it is easy to extend. Choose the parti from what the program asks people to do and how the place is expected to change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "A grid of equal galleries with several aisles crossing it",
+        "rationale": "Crossing aisles let visitors choose their own order, so the story would not unfold in sequence."
+      },
+      {
+        "id": "b",
+        "text": "A central hall with galleries placed all around it",
+        "rationale": "A central hall sends visitors out in any order and draws attention to the hall. It also has no far end to extend."
+      },
+      {
+        "id": "c",
+        "text": "A single row of galleries along one continuous path",
+        "rationale": "One path sets the order of the story, fits a long bay and can be lengthened at its end."
+      },
+      {
+        "id": "d",
+        "text": "Two crossing axes with a featured gallery at each end",
+        "rationale": "Crossing axes offer four directions at the center. They suit several destinations, not one story told in order."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2219",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A retreat center's approved parti is a shared commons in the middle, with a quiet guest wing on each side. The client now wants a room for music and dancing that all guests will use together every evening. The site has space for each option below. Which one keeps the parti and the quiet of the wings?",
+    "explanation": "A parti is a test for later changes. State the basic arrangement in a sentence: shared in the middle, quiet at the sides. Then ask which option still fits that sentence. New area can be added without harm if it goes where the arrangement already puts that kind of activity.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA",
+        "url": "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Public Versus Private",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Build it off the garden side of the commons, away from both wings.",
+        "rationale": "Group life stays in the middle and grows there. Both wings keep their place and stay clear of the evening noise."
+      },
+      {
+        "id": "b",
+        "text": "Build it at the outer end of the east wing, past the last guest room.",
+        "rationale": "Every evening the whole group would walk past the guest rooms, and the music would be next to some of them."
+      },
+      {
+        "id": "c",
+        "text": "Divide the commons in two, and hold half of the event beside each wing.",
+        "rationale": "The one shared center would be gone, and the guests could no longer gather together. It also brings noise to both sides."
+      },
+      {
+        "id": "d",
+        "text": "Move the commons to the end of the west wing, and build beside it there.",
+        "rationale": "This leaves the middle empty and turns one quiet wing into the busy end. The approved arrangement is lost."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2220",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A culinary school is stacking five floors. One group is already placed on each floor, and the open area left on each is shown. The remaining groups, with circulation included, are:\nRestaurant, 2,500 square feet: guests come in from the street, also in the evening when the upper floors are locked.\nIngredient store, 900: on the same floor as the teaching kitchens.\nStudy room, 2,200: on the same floor as the library.\nDemonstration theater, 2,400: no more than one floor from the teaching kitchens.\nRecords office, 1,900: no more than one floor from the admin offices.\nEach floor takes one group. Place them.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-culinary-stack.svg",
+      "alt": "Stacking diagram of a five-story building in section, with a stair and elevator on the right serving all floors. Floor 1, at street level: lobby placed, 2,600 square feet open. Floor 2: library placed, 2,600 open. Floor 3: teaching kitchens placed, 2,600 open. Floor 4: admin offices placed, 2,600 open. Floor 5: mechanical room placed, 2,000 open.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "5",
+          "label": "Floor 5, beside the mechanical room, 2,000 square feet open",
+          "shape": {
+            "x": 280,
+            "y": 57,
+            "w": 200,
+            "h": 40
+          },
+          "rationale": "Records office. At 1,900 square feet it fits the smaller floor, and it is one floor from the admin offices."
+        },
+        {
+          "id": "4",
+          "label": "Floor 4, beside the admin offices, 2,600 square feet open",
+          "shape": {
+            "x": 280,
+            "y": 131,
+            "w": 200,
+            "h": 40
+          },
+          "rationale": "Demonstration theater. It is one floor above the teaching kitchens. Floor 2 would also be close enough, but the study room needs that floor."
+        },
+        {
+          "id": "3",
+          "label": "Floor 3, beside the teaching kitchens, 2,600 square feet open",
+          "shape": {
+            "x": 280,
+            "y": 205,
+            "w": 200,
+            "h": 40
+          },
+          "rationale": "Ingredient store. It must be on the same floor as the teaching kitchens, even though it leaves much of the area open."
+        },
+        {
+          "id": "2",
+          "label": "Floor 2, beside the library, 2,600 square feet open",
+          "shape": {
+            "x": 280,
+            "y": 279,
+            "w": 200,
+            "h": 40
+          },
+          "rationale": "Study room. It must share a floor with the library."
+        },
+        {
+          "id": "1",
+          "label": "Floor 1, beside the lobby, 2,600 square feet open",
+          "shape": {
+            "x": 280,
+            "y": 353,
+            "w": 200,
+            "h": 40
+          },
+          "rationale": "Restaurant. Guests enter from the street and can use it when the upper floors are locked."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "theater",
+          "label": "Demonstration theater"
+        },
+        {
+          "id": "records",
+          "label": "Records office"
+        },
+        {
+          "id": "restaurant",
+          "label": "Restaurant"
+        },
+        {
+          "id": "store",
+          "label": "Ingredient store"
+        },
+        {
+          "id": "study",
+          "label": "Study room"
+        }
+      ]
+    },
+    "explanation": "Place the groups that have only one possible floor first. The restaurant, the ingredient store and the study room each fix a floor. The theater could have gone on floor 2 or 4, and only floor 4 is left. The records office then takes floor 5, which it fits and which is one floor from the admin offices.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "placements": {
+        "theater": "4",
+        "records": "5",
+        "restaurant": "1",
+        "store": "3",
+        "study": "2"
+      }
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2221",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A game studio leases floors 2, 3 and 4 of a tower, 6,000 square feet each. Areas in square feet, with circulation included, are: art 2,800, programming 3,000, sound 2,000, marketing 3,800 and administration 2,500. Art and programming work side by side all day. Sound meets programming most days and can be at most one floor from it. Which stack is BEST?",
+    "explanation": "The three production groups total 7,800 square feet, so they cannot share one floor. Split the group at its weakest link, which is sound, and keep the split to one floor. Then add up each floor to confirm that it fits.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Floor 2: art, sound. Floor 3: programming, administration. Floor 4: marketing.",
+        "rationale": "Every floor fits, but art and programming are on different floors although they work together all day."
+      },
+      {
+        "id": "b",
+        "text": "Floor 2: art, programming. Floor 3: marketing. Floor 4: sound, administration.",
+        "rationale": "Art and programming are together and every floor fits, but sound is two floors from programming."
+      },
+      {
+        "id": "c",
+        "text": "Floor 2: art, programming, sound. Floor 3: marketing. Floor 4: administration.",
+        "rationale": "All the links are kept, but floor 2 would need 7,800 square feet and has only 6,000."
+      },
+      {
+        "id": "d",
+        "text": "Floor 2: marketing. Floor 3: art, programming. Floor 4: sound, administration.",
+        "rationale": "Art and programming share floor 3 at 5,800 square feet. Sound is one floor above, at 4,500 with administration, and marketing takes 3,800."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2222",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-232",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The lobby desk manager asks for the lobby and the staff office to be rated \"direct.\" The two teams trade about thirty messages a day through a shared calendar. They almost never meet and pass no paper or goods. How should the designer handle the request?",
+    "explanation": "A strong relationship is not always a physical one. When only information passes between two spaces, a data or phone link can meet the need. Keep the space ratings for people and goods that have to move.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rate the pair direct, and move the staff office to the first floor.",
+        "rationale": "This gives up the office's near link to the ballet studios for a pair that does not need to meet."
+      },
+      {
+        "id": "b",
+        "text": "Leave the pair unrated, and note the need for a shared data link.",
+        "rationale": "What passes between the teams is information, which already travels well without closeness. The note keeps the need in the program."
+      },
+      {
+        "id": "c",
+        "text": "Rate the pair near, and set the office beside the top of the stair.",
+        "rationale": "Near means people make the trip. These teams almost never do, so the rating would use up a good location for nothing."
+      },
+      {
+        "id": "d",
+        "text": "Rate the pair direct, and add a private stair between the two spaces.",
+        "rationale": "A private stair is costly and takes area on both floors. It serves visits that do not take place."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2223",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "vignetteId": "VG-232",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The designer is placing the scenery store on this first-floor block diagram. The truck door and the stage cannot move. Scenery must go straight from the truck door into the store, and straight from the store onto the stage, without crossing any other space. Each open zone is large enough. Select the BEST zone.",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-dance-first-floor.svg",
+      "alt": "First-floor block diagram, north up. The performance hall is in the center, with its stage across the north end. The lobby is south of the hall, with the street entry in the south wall. The parent lounge is in the southeast corner. The truck door is in the north wall near the west end. Zone A is in the northeast corner, touching the east side of the stage. Zone B is in the northwest corner, touching the west side of the stage and containing the truck door. Zone C is on the east side, touching the seating part of the hall and the parent lounge. Zone D is on the west side, touching the seating part of the hall and the lobby.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, northeast corner",
+          "shape": {
+            "x": 500,
+            "y": 72,
+            "w": 70,
+            "h": 45
+          },
+          "rationale": "It touches the stage, but the truck door is on the other side. Scenery would have to cross the stage to reach the store."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, northwest corner",
+          "shape": {
+            "x": 95,
+            "y": 95,
+            "w": 70,
+            "h": 45
+          },
+          "rationale": "The truck door opens into this zone, and it shares an edge with the stage. Scenery crosses no other space."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, east side",
+          "shape": {
+            "x": 500,
+            "y": 197,
+            "w": 70,
+            "h": 45
+          },
+          "rationale": "It touches the hall at the seats, not at the stage, and it is across the hall from the truck door."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, west side",
+          "shape": {
+            "x": 95,
+            "y": 270,
+            "w": 70,
+            "h": 45
+          },
+          "rationale": "It is on the same side as the truck door but does not touch it. It meets the hall at the seats, so scenery would pass through the audience area."
+        }
+      ]
+    },
+    "explanation": "The store has two fixed partners, the truck door and the stage, so look for the zone that touches both. Matching only the direct rating in the matrix would leave all four zones in play, since each one touches the hall. The path of the goods decides between them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "answer": {
+      "targetId": "B"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2224",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-232",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "After the matrix and the stack are approved, the board adds a 300 square foot scenery workshop with power saws and spray paint. The first floor has unassigned area beside the parent lounge that is big enough. What should the designer do FIRST?",
+    "explanation": "A new space changes the relationships first, and the drawings follow from them. Go back to the matrix and rate the space against all the others, including pairs to keep apart. Then update the bubble diagram, stack and blocks, and get them approved again.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "Place the workshop in the open area, and send the board a revised stack.",
+        "rationale": "The area fits, but saws and spray paint beside a parent lounge may be a poor match. Fit alone does not show that."
+      },
+      {
+        "id": "b",
+        "text": "Draw a workshop bubble beside the scenery store, and ask the board to approve it.",
+        "rationale": "That link is likely, but it is only one of many. The noise and fumes have not been checked against the other spaces."
+      },
+      {
+        "id": "c",
+        "text": "Add up the first floor again, and send the board a new block diagram.",
+        "rationale": "The total is not the open question, since the area is known to fit. A block diagram drawn now would rest on unstated needs."
+      },
+      {
+        "id": "d",
+        "text": "Rate the workshop against each space in the matrix, and record the reasons.",
+        "rationale": "The workshop brings noise, fumes and goods movement. Its needs and conflicts must be known before it can be placed in any later diagram."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  },
+  {
+    "id": "PR-2225",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-232",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The designer has drawn block diagrams of both floors. The second floor keeps every rating between the rooms on that floor. Compare the two floors, using the approved matrix. Which condition must be corrected?",
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-dance-two-floors.svg",
+      "alt": "Two block diagrams side by side at one scale, with the second floor lying exactly over the first. First floor: the performance hall is at the top center, the lobby is at the bottom center, and other uses fill the left and right sides. Second floor: the tap studios are at the top center, the staff office is at the bottom center, the ballet studios fill the right side and touch both, and the left side is open area.",
+      "width": 700,
+      "height": 320
+    },
+    "explanation": "Ratings apply between floors as well as across a floor. Two rooms that are far apart on paper can share a floor slab. Lay one block diagram over the other and check each keep-apart pair for rooms above or below each other. Here the open area gives the designer room to rearrange the second floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "options": [
+      {
+        "id": "a",
+        "text": "The tap studios are directly above the performance hall.",
+        "rationale": "The matrix says to keep these two apart because tap classes send impact noise and vibration through the floor during shows."
+      },
+      {
+        "id": "b",
+        "text": "The tap studios share an edge with the ballet studios.",
+        "rationale": "The matrix rates this pair near, so a shared edge is allowed."
+      },
+      {
+        "id": "c",
+        "text": "The staff office is directly above the lobby.",
+        "rationale": "The matrix has no rating for this pair, so there is nothing to correct."
+      },
+      {
+        "id": "d",
+        "text": "The open area is as far as possible from the ballet studios.",
+        "rationale": "Open area is not in the matrix. Its position breaks no rating, and it offers space for a correction."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
+  }
+]

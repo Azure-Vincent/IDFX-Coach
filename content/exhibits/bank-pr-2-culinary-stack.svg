@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<text x="170" y="28" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Already placed</text>
+<text x="410" y="28" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Open area</text>
+<text x="62" y="82" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">Floor 5</text>
+<rect x="75" y="40" width="190" height="74" fill="#dfe4e2" stroke="#1d2624" stroke-width="2" />
+<text x="170" y="82" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Mechanical</text>
+<rect x="265" y="40" width="300" height="74" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<text x="552" y="74" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">2,000</text>
+<text x="552" y="93" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">sq ft</text>
+<rect x="565" y="40" width="60" height="74" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<text x="62" y="156" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">Floor 4</text>
+<rect x="75" y="114" width="190" height="74" fill="#dfe4e2" stroke="#1d2624" stroke-width="2" />
+<text x="170" y="156" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Admin offices</text>
+<rect x="265" y="114" width="300" height="74" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<text x="552" y="148" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">2,600</text>
+<text x="552" y="167" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">sq ft</text>
+<rect x="565" y="114" width="60" height="74" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<text x="62" y="230" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">Floor 3</text>
+<rect x="75" y="188" width="190" height="74" fill="#dfe4e2" stroke="#1d2624" stroke-width="2" />
+<text x="170" y="230" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Teaching kitchens</text>
+<rect x="265" y="188" width="300" height="74" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<text x="552" y="222" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">2,600</text>
+<text x="552" y="241" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">sq ft</text>
+<rect x="565" y="188" width="60" height="74" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<text x="62" y="304" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">Floor 2</text>
+<rect x="75" y="262" width="190" height="74" fill="#dfe4e2" stroke="#1d2624" stroke-width="2" />
+<text x="170" y="304" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Library</text>
+<rect x="265" y="262" width="300" height="74" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<text x="552" y="296" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">2,600</text>
+<text x="552" y="315" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">sq ft</text>
+<rect x="565" y="262" width="60" height="74" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<text x="62" y="378" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">Floor 1</text>
+<rect x="75" y="336" width="190" height="74" fill="#dfe4e2" stroke="#1d2624" stroke-width="2" />
+<text x="170" y="378" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Lobby</text>
+<rect x="265" y="336" width="300" height="74" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<text x="552" y="370" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">2,600</text>
+<text x="552" y="389" text-anchor="end" font-size="14" font-weight="400" fill="#1d2624">sq ft</text>
+<rect x="565" y="336" width="60" height="74" fill="#eef1f0" stroke="#1d2624" stroke-width="2" />
+<line x1="30" y1="410" x2="680" y2="410" stroke="#1d2624" stroke-width="4" />
+<text x="595" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Stair, elevator</text>
+<text x="75" y="432" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Street level</text>
+</svg>

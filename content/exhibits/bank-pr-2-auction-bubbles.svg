@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="410" fill="#ffffff"/>
+<line x1="170" y1="200" x2="170" y2="70" stroke="#7b8984" stroke-width="4" />
+<line x1="170" y1="70" x2="430" y2="70" stroke="#7b8984" stroke-width="4" />
+<line x1="170" y1="200" x2="170" y2="330" stroke="#7b8984" stroke-width="4" />
+<line x1="170" y1="200" x2="360" y2="200" stroke="#7b8984" stroke-width="4" />
+<line x1="360" y1="200" x2="560" y2="200" stroke="#7b8984" stroke-width="4" />
+<line x1="560" y1="200" x2="560" y2="350" stroke="#7b8984" stroke-width="4" />
+<line x1="40" y1="200" x2="100" y2="200" stroke="#1d2624" stroke-width="3" /><path d="M108 200 L94 193 L94 207 Z" fill="#1d2624"/><text x="14" y="176" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Street</text>
+<ellipse cx="170" cy="200" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="170" y="205.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Lobby</text>
+<ellipse cx="170" cy="70" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="170" y="75.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Gallery</text>
+<ellipse cx="430" cy="70" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="430" y="75.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Sale room</text>
+<ellipse cx="170" cy="330" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="170" y="335.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Restrooms</text>
+<ellipse cx="360" cy="200" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="360" y="196.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Appraisal</text>
+<text x="360" y="214.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">room</text>
+<ellipse cx="560" cy="200" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="560" y="196.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Catalog</text>
+<text x="560" y="214.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">office</text>
+<ellipse cx="560" cy="350" rx="62" ry="36" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<text x="560" y="355.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Vault</text>
+</svg>

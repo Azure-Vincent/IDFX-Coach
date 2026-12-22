@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="340" fill="#ffffff"/>
+<text x="140" y="91" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">1 Kitchens</text>
+<text x="196.0" y="48" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">1</text>
+<text x="140" y="143" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">2 Dry storage</text>
+<text x="288.0" y="48" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">2</text>
+<rect x="150" y="112" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<text x="140" y="195" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">3 Packing</text>
+<text x="380.0" y="48" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">3</text>
+<rect x="150" y="164" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="242" y="164" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<text x="140" y="247" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">4 Waste room</text>
+<text x="472.0" y="48" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">4</text>
+<rect x="150" y="216" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="242" y="216" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="334" y="216" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<text x="140" y="299" text-anchor="end" font-size="15" font-weight="400" fill="#1d2624">5 Office</text>
+<rect x="150" y="268" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="242" y="268" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="334" y="268" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="426" y="268" width="92" height="52" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<circle cx="174" cy="138" r="9" fill="#1d2624" stroke="#1d2624" stroke-width="2"/>
+<circle cx="174" cy="190" r="9" fill="#1d2624" stroke="#1d2624" stroke-width="2"/>
+<circle cx="174" cy="242" r="9" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<circle cx="358" cy="242" r="9" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<circle cx="358" cy="294" r="9" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="545" y="80" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">Key</text>
+<circle cx="555" cy="110" r="9" fill="#1d2624" stroke="#1d2624" stroke-width="2"/>
+<text x="576" y="115" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Direct</text>
+<circle cx="555" cy="142" r="9" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="576" y="147" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Near</text>
+<line x1="547" y1="166" x2="563" y2="182" stroke="#1d2624" stroke-width="3" /><line x1="547" y1="182" x2="563" y2="166" stroke="#1d2624" stroke-width="3" />
+<text x="576" y="179" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Keep apart</text>
+<text x="545" y="211" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Blank: no need</text>
+</svg>

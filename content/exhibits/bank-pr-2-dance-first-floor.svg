@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<rect x="60" y="50" width="560" height="350" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="200" y="50" width="250" height="230" fill="#f3f5f4" stroke="#1d2624" stroke-width="2" />
+<rect x="200" y="50" width="250" height="60" fill="#dfe4e2" stroke="#1d2624" stroke-width="2" />
+<text x="325" y="85" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Stage</text>
+<text x="325" y="190" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Performance hall</text>
+<rect x="200" y="280" width="250" height="120" fill="#f3f5f4" stroke="#1d2624" stroke-width="2" />
+<text x="325" y="345" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Lobby</text>
+<rect x="450" y="280" width="170" height="120" fill="#f3f5f4" stroke="#1d2624" stroke-width="2" />
+<text x="535" y="345" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Parent lounge</text>
+<rect x="60" y="50" width="140" height="140" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="60" y="190" width="140" height="210" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="450" y="50" width="170" height="110" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="450" y="160" width="170" height="120" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="60" y="50" width="560" height="350" fill="none" stroke="#1d2624" stroke-width="7" />
+<rect x="96" y="45" width="64" height="10" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="96" y1="46" x2="96" y2="54" stroke="#1d2624" stroke-width="2" />
+<line x1="160" y1="46" x2="160" y2="54" stroke="#1d2624" stroke-width="2" />
+<text x="128" y="34" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Truck door</text>
+<rect x="300" y="395" width="50" height="10" fill="#fff" stroke="none" stroke-width="0" />
+<line x1="300" y1="396" x2="300" y2="404" stroke="#1d2624" stroke-width="2" />
+<line x1="350" y1="396" x2="350" y2="404" stroke="#1d2624" stroke-width="2" />
+<text x="325" y="424" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Street entry</text>
+<path d="M660 40 L651 66 L660 59 L669 66 Z" fill="#1d2624"/><text x="660" y="34" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">N</text>
+</svg>

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "VG-232",
+    "title": "Dance academy on two floors",
+    "scenario": [
+      "A dance academy is moving into a two-story former furniture store. The board has approved the adjacency matrix in the exhibit.",
+      "The board has also approved a stack. The first floor has the lobby, parent lounge, performance hall and scenery store. The second floor has the ballet studios, tap studios and staff office. Some area on each floor is still unassigned.",
+      "Large scenery arrives by truck and is rolled onto the stage before each show. Tap classes run every evening, also while shows are on. Their impact noise and vibration are the reason for the keep-apart rating."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-pr-2-dance-matrix.svg",
+      "alt": "Triangular adjacency matrix for seven spaces. Direct: lobby and parent lounge, lobby and performance hall, performance hall and scenery store. Near: ballet studios and tap studios, ballet studios and staff office. Keep apart: performance hall and tap studios. All other pairs are blank, which means no need.",
+      "width": 700,
+      "height": 326
+    }
+  }
+]

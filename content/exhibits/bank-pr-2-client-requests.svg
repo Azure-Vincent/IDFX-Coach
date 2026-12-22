@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 444" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="444" fill="#ffffff"/>
+<text x="30" y="28" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">What the client asked for</text>
+<text x="560" y="28" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Diagram to bring</text>
+<rect x="20" y="44" width="400" height="66" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" />
+<text x="36" y="72" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">We have three floors.</text>
+<text x="36" y="93" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Who goes on which one?</text>
+<line x1="420" y1="77" x2="450" y2="77" stroke="#7b8984" stroke-width="2" />
+<rect x="450" y="44" width="220" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="20" y="122" width="400" height="66" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" />
+<text x="36" y="150" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">List every pair of teams and say</text>
+<text x="36" y="171" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">how close they must be, with the reason.</text>
+<line x1="420" y1="155" x2="450" y2="155" stroke="#7b8984" stroke-width="2" />
+<rect x="450" y="122" width="220" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="20" y="200" width="400" height="66" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" />
+<text x="36" y="228" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Give me the one arrangement behind</text>
+<text x="36" y="249" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">the whole design, in a few strokes.</text>
+<line x1="420" y1="233" x2="450" y2="233" stroke="#7b8984" stroke-width="2" />
+<rect x="450" y="200" width="220" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="20" y="278" width="400" height="66" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" />
+<text x="36" y="306" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Show all the links at once.</text>
+<text x="36" y="327" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Leave sizes and walls out for now.</text>
+<line x1="420" y1="311" x2="450" y2="311" stroke="#7b8984" stroke-width="2" />
+<rect x="450" y="278" width="220" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="20" y="356" width="400" height="66" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" />
+<text x="36" y="384" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Take the second floor. Do the areas</text>
+<text x="36" y="405" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">fit, drawn to scale inside its walls?</text>
+<line x1="420" y1="389" x2="450" y2="389" stroke="#7b8984" stroke-width="2" />
+<rect x="450" y="356" width="220" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+</svg>

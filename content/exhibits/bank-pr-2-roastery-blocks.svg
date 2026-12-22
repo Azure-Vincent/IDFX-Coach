@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<rect x="60.0" y="56.0" width="116.0" height="116.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="176.0" y="56.0" width="348.0" height="174.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="524.0" y="56.0" width="116.0" height="116.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="524.0" y="172.0" width="116.0" height="116.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="524.0" y="288.0" width="116.0" height="116.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="176.0" y="230.0" width="348.0" height="174.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="60.0" y="288.0" width="116.0" height="116.0" fill="#fff" stroke="#7b8984" stroke-width="1.5" />
+<rect x="60.0" y="172.0" width="116.0" height="116.0" fill="#dfe4e2" stroke="#7b8984" stroke-width="1.5" />
+<text x="118.0" y="226.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Restrooms</text>
+<text x="118.0" y="246.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">(existing)</text>
+<rect x="60" y="56" width="580.0" height="348.0" fill="none" stroke="#1d2624" stroke-width="8" />
+<rect x="636.0" y="74" width="8" height="80" fill="#ffffff" stroke="none" stroke-width="0" /><rect x="636.0" y="74" width="8" height="80" fill="#fff" stroke="#1d2624" stroke-width="1.5" /><line x1="640.0" y1="74" x2="640.0" y2="154" stroke="#1d2624" stroke-width="1" />
+<rect x="210" y="400.0" width="130" height="8" fill="#ffffff" stroke="none" stroke-width="0" /><rect x="210" y="400.0" width="130" height="8" fill="#fff" stroke="#1d2624" stroke-width="1.5" /><line x1="210" y1="404.0" x2="340" y2="404.0" stroke="#1d2624" stroke-width="1" />
+<rect x="390" y="400.0" width="110" height="8" fill="#ffffff" stroke="none" stroke-width="0" /><rect x="390" y="400.0" width="110" height="8" fill="#fff" stroke="#1d2624" stroke-width="1.5" /><line x1="390" y1="404.0" x2="500" y2="404.0" stroke="#1d2624" stroke-width="1" />
+<rect x="300" y="51" width="70" height="10" fill="#ffffff" stroke="none" stroke-width="0" />
+<line x1="300" y1="52" x2="300" y2="60" stroke="#1d2624" stroke-width="2" /><line x1="370" y1="52" x2="370" y2="60" stroke="#1d2624" stroke-width="2" />
+<rect x="350" y="399.0" width="30" height="10" fill="#ffffff" stroke="none" stroke-width="0" />
+<text x="335" y="42" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Loading door from alley</text>
+<text x="365" y="426.0" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Street door</text>
+<text x="60" y="426.0" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Plumbing wall</text>
+<line x1="50" y1="56" x2="50" y2="404.0" stroke="#7b8984" stroke-width="4" stroke-dasharray="10 5"/>
+<text transform="translate(655 114) rotate(90)" text-anchor="middle" font-size="15" fill="#1d2624">Window</text>
+<text x="118.0" y="158.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">20 ft x 20 ft</text>
+<text x="350.0" y="216.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">60 ft x 30 ft</text>
+<text x="582.0" y="158.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">20 ft x 20 ft</text>
+<text x="582.0" y="274.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">20 ft x 20 ft</text>
+<text x="582.0" y="390.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">20 ft x 20 ft</text>
+<text x="350.0" y="390.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">60 ft x 30 ft</text>
+<text x="118.0" y="390.0" text-anchor="middle" font-size="14" font-weight="400" fill="#4a5753">20 ft x 20 ft</text>
+<path d="M672 30 L663 56 L672 49 L681 56 Z" fill="#1d2624"/><text x="672" y="24" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">N</text>
+</svg>
