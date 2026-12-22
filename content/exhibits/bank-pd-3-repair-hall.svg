@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="420" fill="#ffffff"/>
+<g fill="none" stroke="#1d2624" stroke-width="1.8"><rect x="20" y="20" width="660" height="380"/><rect x="200" y="90" width="300" height="140"/><path d="M20 20L200 90M680 20L500 90M20 400L200 230M680 400L500 230"/></g>
+<path d="M42 118L186 134V206L42 254Z" fill="#f1f4f3" stroke="#1d2624" stroke-width="1.4"/>
+<g fill="none" stroke="#1d2624" stroke-width="1.4"><rect x="225" y="130" width="250" height="100" fill="#f1f4f3"/><path d="M225 155H475M225 180H475M225 205H475M288 130V230M350 130V230M412 130V230"/></g>
+<g fill="#f1f4f3" stroke="#1d2624" stroke-width="1.4"><path d="M170 282L185 268H345L330 282Z"/><rect x="170" y="282" width="160" height="56"/><path d="M375 282L385 268H545L535 282Z"/><rect x="375" y="282" width="160" height="56"/><circle cx="415" cy="248" r="8"/><path d="M405 268V262Q415 254 425 262V268"/><circle cx="490" cy="248" r="8"/><path d="M480 268V262Q490 254 500 262V268"/></g>
+<g font-size="14" text-anchor="middle"><text x="104" y="106">Donor names</text><text x="350" y="118">Parts shelves</text><text x="250" y="360">Check-in desk</text><text x="455" y="360">Repair benches</text></g>
+<text x="350" y="392" font-size="14" text-anchor="middle">View from just inside the entrance</text>
+</svg>

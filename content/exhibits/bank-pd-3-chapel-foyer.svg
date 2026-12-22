@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="460" fill="#ffffff"/>
+<path d="M208 38H492V422H208Z" fill="#1d2624"/>
+<path d="M220 50H480V410H220Z" fill="#ffffff"/>
+<g fill="#ffffff"><rect x="312" y="408" width="76" height="16"/><rect x="478" y="172" width="16" height="66"/></g>
+<g fill="#e9eeec" stroke="#1d2624" stroke-width="1.4"><rect x="188" y="92" width="32" height="38"/><rect x="188" y="147" width="32" height="38"/><rect x="188" y="202" width="32" height="38"/><rect x="188" y="257" width="32" height="38"/><rect x="188" y="312" width="32" height="38"/></g>
+<g fill="none" stroke="#1d2624" stroke-width="1.4"><path d="M312 410V372M388 410V372"/><path d="M312 372A38 38 0 0 1 350 410A38 38 0 0 1 388 372" stroke="#7b8984"/><path d="M492 172H525M492 238H525"/><path d="M525 172A33 33 0 0 1 492 205A33 33 0 0 1 525 238" stroke="#7b8984"/></g>
+<path d="M350 440V205H470" fill="none" stroke="#7b8984" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path d="M466 198L480 205L466 212Z" fill="#7b8984"/>
+<g font-size="14"><text x="364" y="446">Entrance</text><text x="536" y="200">Chapel</text><text x="536" y="218">doors</text><text x="362" y="228">Walking</text><text x="362" y="245">route</text><text x="176" y="206" text-anchor="end">Row of five</text><text x="176" y="224" text-anchor="end">identical</text><text x="176" y="242" text-anchor="end">niches</text><text x="290" y="130" text-anchor="middle">Foyer</text></g>
+<g transform="translate(630 70)"><path d="M0 30V-20M-7 -8L0 -22L7 -8" fill="none" stroke="#1d2624" stroke-width="1.8"/><text x="0" y="-28" text-anchor="middle">N</text></g>
+</svg>

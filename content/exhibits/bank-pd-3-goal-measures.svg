@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="420" fill="#ffffff"/>
+<rect x="20" y="20" width="660" height="380" fill="none" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="20" y="20" width="660" height="40" fill="#e9eeec" stroke="#1d2624" stroke-width="1.6"/>
+<path d="M450 20V400M20 128H680M20 196H680M20 264H680M20 332H680" stroke="#7b8984" stroke-width="1.2"/>
+<g font-weight="600"><text x="36" y="46">Approved goal</text><text x="466" y="46">Measure</text></g>
+<text x="36" y="90">A. New visitors reach the right desk</text><text x="57" y="111">without help.</text>
+<text x="36" y="158">B. Shared rooms are in use all day,</text><text x="57" y="179">not only in the morning.</text>
+<text x="36" y="226">C. Job seekers can talk about money or</text><text x="57" y="247">health without being overheard.</text>
+<text x="36" y="294">D. The training and job placement teams</text><text x="57" y="315">work together more often.</text>
+<text x="36" y="362">E. The center costs less to heat, cool</text><text x="57" y="383">and light than the old one.</text>
+</svg>

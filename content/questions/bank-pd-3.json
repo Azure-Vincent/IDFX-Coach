@@ -1,0 +1,1504 @@
+[
+ {
+  "id": "PD-2301",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The owner of an auto repair shop is redoing the customer area. Many customers say they doubt that the work they pay for is really needed. Before any design starts, the designer wants one goal statement that the owner can approve and that the team can use to judge very different layouts. Which statement is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Install a glass wall between the waiting area and the repair bays, with stools facing it.",
+    "rationale": "This is already one physical answer. It would rule out other good ways to show customers the work before anyone has compared them."
+   },
+   {
+    "id": "b",
+    "text": "Create an open, honest and modern customer area that sets the shop apart from its rivals.",
+    "rationale": "These are mood words. Two people could look at the same layout and disagree about whether it is honest, so the statement cannot settle a choice."
+   },
+   {
+    "id": "c",
+    "text": "Let customers see the problem on their own car and discuss it before they approve the work.",
+    "rationale": "This says what must happen for customers and leaves the means open. A window, a screen or a guided visit to the car could each be checked against it."
+   },
+   {
+    "id": "d",
+    "text": "Raise the share of customers who return to the shop within a year of their first repair.",
+    "rationale": "This is a business result. It can be counted, but it depends on price and workmanship too, and it gives no way to compare layouts on paper."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "A useful goal sits between a wish and a solution. It describes what people must be able to do, ties to the client's real problem (customers doubt the work), and lets the team ask of every layout, \"Does this do it?\" The physical answer comes later, once several have been compared.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, The Five-Step Process (establishing goals; uncovering and testing concepts)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "23 (Evaluation Criteria)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2302",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A county is moving its employment center into a former post office. The client has approved the five goals in the table and wants one measure for each, taken over the year before the move and again over the first full year after it. Place each measure beside the goal it tests MOST directly. Use each measure once.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-3-goal-measures.svg",
+   "alt": "Table with five approved goals and an empty space for a measure beside each. A: new visitors reach the right desk without help. B: shared rooms are in use all day, not only in the morning. C: job seekers can talk about money or health without being overheard. D: the training and job placement teams work together more often. E: the center costs less to heat, cool and light than the old one.",
+   "width": 700,
+   "height": 420,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Space A, new visitors reach the right desk without help",
+     "shape": {
+      "x": 470,
+      "y": 74,
+      "w": 190,
+      "h": 40
+     },
+     "rationale": "Directions asked for. If people find the desk on their own, staff are asked the way less often."
+    },
+    {
+     "id": "B",
+     "label": "Space B, shared rooms are in use all day",
+     "shape": {
+      "x": 470,
+      "y": 142,
+      "w": 190,
+      "h": 40
+     },
+     "rationale": "Hourly room counts. Only a count taken through the day shows whether use has spread beyond the morning."
+    },
+    {
+     "id": "C",
+     "label": "Space C, private talks are not overheard",
+     "shape": {
+      "x": 470,
+      "y": 210,
+      "w": 190,
+      "h": 40
+     },
+     "rationale": "Listening test. Someone outside the interview rooms checks whether words can be made out."
+    },
+    {
+     "id": "D",
+     "label": "Space D, two teams work together more often",
+     "shape": {
+      "x": 470,
+      "y": 278,
+      "w": 190,
+      "h": 40
+     },
+     "rationale": "Joint cases logged. Cases handled by both teams are direct evidence of shared work."
+    },
+    {
+     "id": "E",
+     "label": "Space E, the center costs less to heat, cool and light",
+     "shape": {
+      "x": 470,
+      "y": 346,
+      "w": 190,
+      "h": 40
+     },
+     "rationale": "Yearly utility bills. They show what was paid for heating, cooling and lighting, and a full year before and after covers every season."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "listen",
+     "label": "Listening test"
+    },
+    {
+     "id": "bills",
+     "label": "Yearly utility bills"
+    },
+    {
+     "id": "joint",
+     "label": "Joint cases logged"
+    },
+    {
+     "id": "ask",
+     "label": "Directions asked for"
+    },
+    {
+     "id": "rooms",
+     "label": "Hourly room counts"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "ask": "A",
+    "rooms": "B",
+    "listen": "C",
+    "joint": "D",
+    "bills": "E"
+   }
+  },
+  "explanation": "Agreeing on measures at the start turns broad goals into something the team can aim at and later check. The best measure watches the behavior or condition named in the goal. Taking it before the move gives the later result something to be compared with.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "23 (Evaluation Criteria)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "33 (Balanced Scorecard goals, strategies and metrics)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "PD-2303",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A fishing cooperative is planning its headquarters. In the kickoff meeting the elected chair said, \"We are all equals here, and the building should show it.\" Two days later the chair sends the designer a private sketch with a corner office for the chair, twice the size of any other. No goals have been written down yet. What should the designer do NEXT?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Raise the difference with the chair, agree what the offices should say about rank, and note it.",
+    "rationale": "Rank is a goal like any other. The client has given two answers, so the designer brings it into the open and writes down the result before planning starts."
+   },
+   {
+    "id": "b",
+    "text": "Plan equal offices, since the statement in the meeting was made in front of the whole group.",
+    "rationale": "This picks one of the client's two messages without asking. The real expectation would come back as an objection once the plan is drawn."
+   },
+   {
+    "id": "c",
+    "text": "Plan the larger corner office, since the sketch is the more recent and the more specific instruction.",
+    "rationale": "This follows the sketch and ignores a stated aim that conflicts with it. The other members may reject a plan that contradicts what they heard."
+   },
+   {
+    "id": "d",
+    "text": "Draw one plan each way and let the members vote on them at the next general meeting.",
+    "rationale": "This spends design time on an unsettled goal and exposes a private request in public before the chair has had a chance to explain it."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Room size and position signal status, whether or not the client says so. When words and requests point in different directions, the designer raises the subject with the client and documents the answer as part of the project's goals. It costs little now and a great deal after layouts exist.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Status",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, The Five-Step Process (establishing goals; uncovering and testing concepts)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2304",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A designer is leading a visioning session for a county road department. It must end with a shared picture of how the department works now and how it wants to work in the future. Twenty minutes in, the road crews and the engineers are arguing about which team will sit by the windows. What is the BEST move?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Take a quick vote on the windows so that the group can put the question behind it.",
+    "rationale": "A vote decides a layout detail before anyone knows what the layout is for, and it leaves one team as the losers for the rest of the session."
+   },
+   {
+    "id": "b",
+    "text": "Write each team's window request on the board as a goal, then have the group rank them.",
+    "rationale": "This treats positions as goals. The board fills with claims to space and still says nothing about how the department wants to work."
+   },
+   {
+    "id": "c",
+    "text": "Show three floor plans that share the windows in different ways, and ask for reactions.",
+    "rationale": "Plans pull the group further into who sits where. Floor plans belong after the goals that would be used to judge them."
+   },
+   {
+    "id": "d",
+    "text": "Have mixed groups pick images of vehicles that show the department now and later.",
+    "rationale": "The pictures move people from claims to space toward what the organization is like and what it should become, which is the purpose of the session."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Visioning is about the organization, so the leader has to steer away from who gets which space. Describing today and tomorrow through familiar images lets people with rival interests agree on direction first. The windows can be handled later, against goals that everyone helped set.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "67 (Starting With Organizational Goals)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "22 (Culture Cards)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2305",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A visioning session for a private ambulance company produced four goals for its new station. The designer is turning them into criteria for judging the design. Which goal should be handed back to management and left out of the design criteria?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Crews reach their vehicles faster after a call comes in.",
+    "rationale": "The design can affect this directly through the location of crew rooms, doors and vehicle bays, so it belongs in the criteria."
+   },
+   {
+    "id": "b",
+    "text": "Replacement parts arrive sooner from the vehicle maker.",
+    "rationale": "This depends on the supplier and on purchasing. No arrangement of the station would change it, so it cannot be used to judge a design."
+   },
+   {
+    "id": "c",
+    "text": "Crews get better rest between calls on the night shift.",
+    "rationale": "Room location, sound control and lighting all affect rest, so the design can be judged against this goal."
+   },
+   {
+    "id": "d",
+    "text": "Dispatchers and crews talk face to face more often.",
+    "rationale": "Distance, sight lines and shared rooms affect how often people meet, so this goal can guide the plan."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "A visioning session brings up everything people want for the organization. Some of it is worth doing and still has nothing to do with the space. Sorting out those goals early keeps the design criteria honest and tells management which ones it must pursue by other means.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "32 (Building Consensus)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2306",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A translation firm is leasing a floor with tall windows along one side. Its owner brings photographs of an old monastery where each copyist had a desk in a window recess off a quiet walkway, and says, \"Our people need to concentrate the way they did.\" Which design direction makes the BEST use of this precedent?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Pointed arches and stone-pattern panels around the open desks, with iron lanterns above.",
+    "rationale": "This copies the look of the monastery. The desks are still open to every interruption, so the lesson about concentration is lost."
+   },
+   {
+    "id": "b",
+    "text": "One long oak table down the middle of the floor, where all of the translators work together.",
+    "rationale": "The oak may recall the period, but the shared table removes the separate places that made the old rooms work."
+   },
+   {
+    "id": "c",
+    "text": "Single desks in shallow bays along the windows, reached from a carpeted aisle behind them.",
+    "rationale": "This takes what the photographs show about concentrating, a separate place with daylight off a quiet path, and builds it in the firm's own space."
+   },
+   {
+    "id": "d",
+    "text": "A neutral open plan, with the photographs enlarged as wall art to inspire the staff.",
+    "rationale": "Hanging the pictures refers to the precedent without using it. Nothing about the way people work would change."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "A precedent is most valuable for how it solved a problem. Ask what made the old place work, then find a current way to do the same thing. Borrowed ornament can recall a period, but it does not carry the solution with it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Historic Precedent",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2307",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A freight company is building a rest lounge at its depot. Research shows that drivers usually have about 30 minutes, arrive alone after hours on the highway, and say they want to stop looking, listening and talking for a while. Which design concept answers their problem BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The Open Road: long sight lines, bold lane markings and murals of famous routes",
+    "rationale": "The theme fits the trade, but it surrounds drivers with the thing they need a break from and keeps their eyes busy."
+   },
+   {
+    "id": "b",
+    "text": "A Row of Porches: low-lit single seats, each sheltered and facing a garden",
+    "rationale": "Each driver gets a place alone with little to look at or listen to. The idea comes from the research and guides layout, light and seating."
+   },
+   {
+    "id": "c",
+    "text": "The Roadside Diner: a bright shared counter, a jukebox and booths for four",
+    "rationale": "This is familiar and friendly, but it is built around company, bright light and sound, which tired drivers said they want to escape."
+   },
+   {
+    "id": "d",
+    "text": "The Engine Room: exposed ducts, metal surfaces and gauges that show depot activity",
+    "rationale": "The idea celebrates the company's machinery. It adds hard, noisy surfaces and more information to people who want less of both."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "All four ideas are vivid, and each could produce a consistent room. The test is whether the idea comes from the users' problem. These drivers need a short break from sights, sounds and conversation, so the concept should reduce all three. A theme taken from the client's industry is not automatically an answer.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Psychological and Social Influences (introduction); Cue Inconsistency and Cooperation of the Senses",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "Appendix B.10 (design intent)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "2.5 (visual privacy; protected back)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2308",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A cemetery is redesigning the foyer of its chapel. A stand holding the memorial book should be the first thing that draws people's eyes as they come through the entrance, and it must not stand in the walking route. All four numbered places have the same lighting and the stand is the same in each. Which place gives the stand the STRONGEST emphasis? Select its number.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-3-chapel-foyer.svg",
+   "alt": "Plan of a rectangular foyer, longer from north to south, with north up. The double entrance doors are centered in the short south wall. The chapel doors are in the east wall, a little north of the middle. The dashed walking route runs straight north from the entrance along the center of the foyer, then turns east to the chapel doors. The west wall has a row of five identical niches, evenly spaced. Place 1 is centered against the north wall, straight ahead of the entrance and beyond the point where the route turns. Place 2 is in the middle niche of the west wall. Place 3 is on the center of the foyer between the entrance and the turn in the route. Place 4 is against the south wall, just to the left of the entrance doors as people walk in.",
+   "width": 700,
+   "height": 460,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Place 1, centered on the north wall",
+     "shape": {
+      "x": 330,
+      "y": 54,
+      "w": 40,
+      "h": 36
+     },
+     "rationale": "The stand ends the line of view from the entrance, so people look straight at it. The route turns before reaching it and stays clear."
+    },
+    {
+     "id": "2",
+     "label": "Place 2, middle niche on the west wall",
+     "shape": {
+      "x": 184,
+      "y": 203,
+      "w": 40,
+      "h": 36
+     },
+     "rationale": "One of five matching niches reads as part of a steady rhythm. The stand would be off to the side and share attention with its neighbors."
+    },
+    {
+     "id": "3",
+     "label": "Place 3, center of the foyer near the entrance",
+     "shape": {
+      "x": 330,
+      "y": 300,
+      "w": 40,
+      "h": 36
+     },
+     "rationale": "The stand would certainly be seen here, but it stands in the walking route and people would have to go around it."
+    },
+    {
+     "id": "4",
+     "label": "Place 4, south wall beside the entrance",
+     "shape": {
+      "x": 240,
+      "y": 370,
+      "w": 40,
+      "h": 36
+     },
+     "rationale": "This place is beside and behind people once they step in, so most would pass it on the way to the chapel."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "1"
+  },
+  "explanation": "Position alone can create emphasis. The strongest position here is the end of the line that people face as they enter, where nothing competes with the stand. A place within a regular row is absorbed by the row, and a place beside the door is out of view.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 3, Emphasis and Focus",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.5 (rhythm; emphasis)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2309",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "Nine farmers from one valley meet each month to agree on how to share irrigation water. In the past, the two largest farms dominated the talks. The council's stated goal for its new meeting room is that no seat should look like the seat in charge. Which seating arrangement supports this goal BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Nine matching chairs around one circular table",
+    "rationale": "Every seat has the same relation to the center and to its neighbors, and there is no end or front that suggests a leader."
+   },
+   {
+    "id": "b",
+    "text": "Nine matching chairs along both sides and one end of a long table",
+    "rationale": "The single chair at the end faces everyone else and reads as the head of the table, even though the chairs match."
+   },
+   {
+    "id": "c",
+    "text": "Nine matching chairs in a U shape, open toward a presenter's table",
+    "rationale": "The open side becomes the front of the room and gives whoever sits there a leading position."
+   },
+   {
+    "id": "d",
+    "text": "Nine matching chairs in three rows, facing a small speaker's stand",
+    "rationale": "The speaker's stand holds the authority, and people in the rows see the backs of others instead of their faces."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Seat position tells people who is in charge before anyone speaks. A circle is arranged evenly about its center, so no place outranks another. Arrangements with an end, a front or a single facing seat create a leader even when all the chairs are the same.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Group Interaction",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 3, Radial Balance",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2310",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "On one wall of a ski inn's breakfast room, a dark, heavily carved cabinet stands to the left of the centerline. A smaller, plain, pale table stands the same distance to the right. The wall itself is pale. The owner says the wall \"tips to the left.\" Both pieces must stay as they are and where they are. Which addition would improve the balance MOST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A pale, plain weaving hung above the cabinet",
+    "rationale": "This adds to the side that already looks heavier, even if a pale weaving adds only a little."
+   },
+   {
+    "id": "b",
+    "text": "A large round mirror hung on the centerline",
+    "rationale": "An object on the centerline adds equally to both sides, so the cabinet still outweighs the table."
+   },
+   {
+    "id": "c",
+    "text": "A pair of small matching lamps, one placed on each piece",
+    "rationale": "Each side gains the same amount, so the difference between them stays where it was."
+   },
+   {
+    "id": "d",
+    "text": "A dark, heavily textured weaving above the table",
+    "rationale": "Dark value and strong texture add visual weight, and they add it on the side that needs it."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Visual weight comes from more than size. Dark, textured and detailed things look heavier than pale, plain ones. With the furniture fixed, the way to even out the wall is to add those qualities on the lighter side. Matching additions or a centered one leave the difference unchanged.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 3, Balance",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2311",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A fencing club will hang 12 portraits of past champions in one straight line. All the frames and photographs match in size and style. They cover three generations, with four portraits from each, in date order. Members should see three sets at a glance from across the hall, without reading any captions. What should the designer do?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Space the portraits evenly and set a small date plate below each one",
+    "rationale": "The dates are correct, but they must be read up close. From across the hall the row still looks like one set of 12."
+   },
+   {
+    "id": "b",
+    "text": "Leave a wider gap after the fourth portrait and after the eighth",
+    "rationale": "Things close together look as though they belong together, so two wider gaps turn one row into three sets of four."
+   },
+   {
+    "id": "c",
+    "text": "Hang every fourth portrait slightly higher than the other nine",
+    "rationale": "The raised portraits stand out as a set of three spread along the row, which cuts across the generations."
+   },
+   {
+    "id": "d",
+    "text": "Alternate light and dark mats around the photographs along the row",
+    "rationale": "People group things that look alike, so this suggests two sets, light and dark, mixed along the row."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "People sort what they see into groups before they think about it, and closeness is one of the strongest cues. When the objects are all alike, spacing alone can show which ones belong together. Changes in height or tone also create groups, so they must fall where the real groups are.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Gestalt Psychology (grouping)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2312",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The concept for a surf shop is a swell building toward the shore. Five fabric panels will hang side by side along a wall that is 22 feet long. The gaps between panels are 6 inches each, and the first and last panels end at the ends of the wall. Each panel is 6 inches wider than the one before it. How wide is the WIDEST panel?",
+  "answer": {
+   "value": 60,
+   "unit": "inches",
+   "tolerance": 0,
+   "rounding": "Give a whole number of inches. No rounding is needed."
+  },
+  "steps": [
+   "Wall length: 22 ft x 12 = 264 in",
+   "Gaps between five panels: 4 x 6 = 24 in",
+   "Total width of the panels: 264 - 24 = 240 in",
+   "Let the narrowest panel be w. The widths are w, w + 6, w + 12, w + 18 and w + 24",
+   "Sum: 5w + 60 = 240, so w = 36 in",
+   "Widest panel: 36 + 24 = 60 in",
+   "Check: 36 + 42 + 48 + 54 + 60 = 240 in"
+  ],
+  "explanation": "Changing size in equal steps creates a rhythm that seems to move, which suits a swell. Equal panels would give a steady beat instead. To set out a graded row, subtract the gaps first, then share the remaining length so that every step is the same.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 3, Rhythm (gradation)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.5 (rhythm; emphasis)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2313",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A children's puppet theater has moved into a former drill hall with a ceiling about 40 feet high. The ticket counter stands alone at the far end. Staff report that young children stop at the door and will not walk up to it. The hall's size and structure must stay. Which change would make the counter feel MOST approachable to them?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Carry a wall of one bold color up behind the counter to the full height of the hall",
+    "rationale": "The counter becomes easier to find, but the tall wall draws attention to the size of the hall and makes the counter look even smaller."
+   },
+   {
+    "id": "b",
+    "text": "Hang long banners from the roof trusses down to both sides of the counter",
+    "rationale": "Tall vertical shapes make a space look higher, which adds to the feeling that children already have."
+   },
+   {
+    "id": "c",
+    "text": "Set the counter under a low canopy, with a ledge at children's height",
+    "rationale": "The canopy and ledge give children something close to their own size to walk toward, within a hall that has not changed."
+   },
+   {
+    "id": "d",
+    "text": "Widen the counter until it fills most of the end wall",
+    "rationale": "A bigger counter suits the hall better than it suits a child. It gives an impression of power and formality."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "People judge a space against their own bodies. A very large scale can feel powerful and formal, and a smaller one feels closer and friendlier. The hall cannot shrink, so the designer adds a smaller place inside it that is sized to the people who use it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 2, Scale; Line",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.6 (scale)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2314",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The cafe at a roller rink is painted in the owner's two brand colors, orange and blue, both at full strength. The orange walls and the blue seating cover about the same area. Customers say the room is hard on their eyes. The owner insists that both colors stay recognizable. Which revision is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Swap them, so that the walls are blue and the seating is orange, at the same strength",
+    "rationale": "The same two colors still meet at full strength in equal amounts, so the harsh effect stays."
+   },
+   {
+    "id": "b",
+    "text": "Break both colors into narrow stripes that run across the walls and the seating",
+    "rationale": "Stripes multiply the edges where the two opposites meet, and each makes the other look stronger."
+   },
+   {
+    "id": "c",
+    "text": "Add yellow at full strength on the ceiling and floor to separate the other two",
+    "rationale": "A third strong color gives the eye more to deal with and no place to rest."
+   },
+   {
+    "id": "d",
+    "text": "Gray both colors on large surfaces, and keep strong orange for small accents",
+    "rationale": "Both hues remain, but the large areas become quieter. The strong color works because there is only a little of it."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Orange and blue sit opposite each other on the color wheel, and each heightens the other. At full strength in equal areas, they compete. The usual answer is to lower the chroma of the large areas and save the strong color for small ones, so that one part leads and the hues do not have to change.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 2, Color Schemes; Effects of Adjacent Colors and Light",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.3 (color harmonies)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2315",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "An aquarium keeps one gallery dim so that the tanks stand out. Visitors must be able to pick out the benches from the floor, including visitors who confuse some hues. The drawing shows four color pairs for the benches and floor. Value runs from 0 (black) to 10 (white), and a higher chroma number means a stronger color. Which pair will be EASIEST to tell apart? Select its number.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-3-bench-pairs.svg",
+   "alt": "Four cards, each showing a bench color on a floor color with written color data. Pair 1: red bench, value 5, chroma 12, on a green floor, value 5, chroma 8. Pair 2: gray bench, value 8, chroma 1, on a blue floor, value 3, chroma 4. Pair 3: yellow-green bench, value 7, chroma 8, on a yellow floor, value 7, chroma 10. Pair 4: blue bench, value 4, chroma 8, on a violet floor, value 4, chroma 9.",
+   "width": 700,
+   "height": 450,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Pair 1, red bench on a green floor",
+     "shape": {
+      "x": 22,
+      "y": 152,
+      "w": 44,
+      "h": 38
+     },
+     "rationale": "The two hues are opposites and both are strong, but their values match. In dim light, or to someone who confuses red and green, the bench can disappear."
+    },
+    {
+     "id": "2",
+     "label": "Pair 2, gray bench on a blue floor",
+     "shape": {
+      "x": 362,
+      "y": 152,
+      "w": 44,
+      "h": 38
+     },
+     "rationale": "The bench is five value steps lighter than the floor. That difference does not depend on seeing the hue."
+    },
+    {
+     "id": "3",
+     "label": "Pair 3, yellow-green bench on a yellow floor",
+     "shape": {
+      "x": 22,
+      "y": 367,
+      "w": 44,
+      "h": 38
+     },
+     "rationale": "Both colors are light and strong, but they are close neighbors in hue and equal in value, so the edge of the bench is weak."
+    },
+    {
+     "id": "4",
+     "label": "Pair 4, blue bench on a violet floor",
+     "shape": {
+      "x": 362,
+      "y": 367,
+      "w": 44,
+      "h": 38
+     },
+     "rationale": "The values match and the hues are close. Both will look like dark shapes when the light is low."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "2"
+  },
+  "explanation": "Compare values before hues. A difference between light and dark still shows when dim light weakens hue, and it helps people who cannot tell certain hues apart. A strong or opposite hue adds little if both colors are equally light. Three of these pairs have no value difference at all.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "3.4 to 3.6 (brightness, contrast, value)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 2, Effects of Adjacent Colors and Light",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Harpers Ferry Center accessibility guidelines (National Park Service): red/green combinations; color blindness",
+    "url": "https://www.nps.gov/features/hfc/guidelines/",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2316",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Workers in a packing house watch bright red tomatoes pass on a belt for hours. When they look up at the plain white walls, they see greenish patches. Visitors who have just walked in see none. The manager thinks that the white paint has discolored and asks the designer for advice. What should the designer recommend?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Leave the paint, since the patches come from staring at red for so long.",
+    "rationale": "Only the people who have been watching red see the patches, so the cause is in how their eyes respond. Fresh paint would not change that."
+   },
+   {
+    "id": "b",
+    "text": "Repaint in a cleaner white, since the old coat has picked up a green tint.",
+    "rationale": "A tint in the paint would be there for visitors too. After the work, the tomato crew would look up at a white wall and see the same patches."
+   },
+   {
+    "id": "c",
+    "text": "Replace the lamps, since their light is casting a green tint on the walls.",
+    "rationale": "Lamps can shift the look of a color, but everyone in the room would see it. Visitors under the same lamps see plain white walls."
+   },
+   {
+    "id": "d",
+    "text": "Repaint in a pale yellow, since a warm wall color will cancel out the green.",
+    "rationale": "This treats the patches as a color on the wall that can be covered. They would still be produced by the hours spent watching red."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "After a long look at one strong color, a person who turns to a white surface sees an afterimage in that color's complement. The complement of red is green. The clue is who sees the patches: a fault in the paint or the lamps would show to everyone, but only the workers who watch the belt are affected. Find the cause of a color complaint before changing a finish.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 2, Effects of Adjacent Colors and Light",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "PD-2317",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The guest cabins on a canal boat hotel measure about 7 feet by 10 feet and cannot be enlarged. The walls, the door, its trim and the built-in cupboards are each finished in a different color, and guests call the cabins cramped. The owner wants them to feel as spacious as possible. Which color direction is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "One deep, warm color on all four walls, with a white ceiling to give relief",
+    "rationale": "This unifies the walls, but dark, warm surfaces tend to close in and make a small room feel smaller."
+   },
+   {
+    "id": "b",
+    "text": "One light color carried across the walls, door, trim and cupboards",
+    "rationale": "Light surfaces that run together leave few edges to mark how close everything is, so the cabin tends to feel larger."
+   },
+   {
+    "id": "c",
+    "text": "Pale walls, with the door, trim and cupboards outlined in dark blue",
+    "rationale": "The pale walls help, but the dark outlines cut the cabin into small pieces and point out every edge."
+   },
+   {
+    "id": "d",
+    "text": "A strong red wall at the far end, with pale colors on the other three",
+    "rationale": "A strong warm color seems to come forward, which would make a cabin that is already short look even shorter."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Two color effects help here. Light colors tend to make a room seem larger, and one continuous color lets surfaces merge so that the eye does not count separate parts. These are tendencies, but they point the same way, and neither one needs any extra space.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.8 to 4.9 (color and the perception of space)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 2, Effect of Color on Spatial Perception",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2318",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "At each stop on a salt mine tour, visitors have 90 seconds. The guide wants them to spend 40 seconds of it looking at the rock face and the rest reading one panel. For this exercise, assume that visitors read 3 words per second. The panel has a 6-word headline, a 39-word main message and 3 detail captions of equal length. If everything on the panel must be read in the time available, what is the MOST words each caption can have?",
+  "answer": {
+   "value": 35,
+   "unit": "words",
+   "tolerance": 0,
+   "rounding": "Give a whole number of words. No rounding is needed."
+  },
+  "steps": [
+   "Reading time: 90 - 40 = 50 seconds",
+   "Total words: 50 x 3 = 150 words",
+   "Words left for captions: 150 - 6 - 39 = 105 words",
+   "Each caption: 105 / 3 = 35 words"
+  ],
+  "explanation": "Informational hierarchy covers how much each level says as well as how it looks. Protect the headline and main message first, because everyone needs them. The detail level gets what is left. Setting a length for each level early gives the writer a clear limit and keeps the panel from growing until no one finishes it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Park Service Exhibit Planning, Design, and Fabrication Specifications",
+    "page": "61 (Hierarchy of text)",
+    "edition": "2019",
+    "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Harpers Ferry Center accessibility guidelines (National Park Service): signs, content and layout",
+    "url": "https://www.nps.gov/features/hfc/guidelines/",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2319",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A wholesale flower market has notice boards at six gates. Different staff members made them over the years. Each mixes prices, gate closings and general rules in its own order, and buyers with loaded carts say they miss the closings. All six boards will be replaced. What should the designer settle FIRST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Which larger type size to use for everything on the boards",
+    "rationale": "Larger type for everything is easier to read, but the closings would still look no more important than the rules."
+   },
+   {
+    "id": "b",
+    "text": "Which color and layout to give each gate so that every board is distinct",
+    "rationale": "This may help people recognize a gate, but buyers would have to learn six different ways to find the same information."
+   },
+   {
+    "id": "c",
+    "text": "How urgently buyers need each kind of notice, and one look for each level",
+    "rationale": "The order of importance decides what leads. Using the same look for each level on all six boards means that buyers learn it once."
+   },
+   {
+    "id": "d",
+    "text": "Which gate has the most buyers, so that its board can be designed first",
+    "rationale": "This sets a work schedule. The first board would still need a ranking of its content before anyone could lay it out."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Size, color and position can only show an order of importance that already exists. Here nobody has set one, so the closings get lost. Rank the content by what buyers need, then give each level one consistent treatment and use it on every board.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "National Park Service Exhibit Planning, Design, and Fabrication Specifications",
+    "page": "61 (Hierarchy of text)",
+    "edition": "2019",
+    "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Harpers Ferry Center accessibility guidelines (National Park Service): signs, content and layout",
+    "url": "https://www.nps.gov/features/hfc/guidelines/",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2320",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "vignetteId": "VG-223",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The board chair arrives at the first design meeting with photographs of a sleek electronics store and says, \"This is what we expect.\" The designer asks what works so well there, and the chair names four things. Which one supports the goals that the board approved, and should be carried into the concept for the hall?",
+  "options": [
+   {
+    "id": "a",
+    "text": "\"Shoppers can pick up the devices on the tables and try them out.\"",
+    "rationale": "Tables that invite people to handle things support the goal of learning by taking part. The idea can be used without copying the look of the store."
+   },
+   {
+    "id": "b",
+    "text": "\"Every surface is spotless, and nothing in the room looks used.\"",
+    "rationale": "A perfect room makes a worn item look out of place. The first goal is for people to feel at ease bringing in something shabby."
+   },
+   {
+    "id": "c",
+    "text": "\"There are no signs to spoil the look. You simply ask the staff.\"",
+    "rationale": "This works against the goal that new visitors should know what to do without asking. Newcomers at the old space left when they could not tell where to go."
+   },
+   {
+    "id": "d",
+    "text": "\"The room is so refined that people lower their voices inside.\"",
+    "rationale": "Hushed voices suggest a formal place. Visitors already described the old space as cold and formal, and the goal is to put them at ease."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Photographs start a useful conversation about expectations, but they are not the brief. Break the image into separate qualities and test each one against the approved goals. One quality may fit well while others from the same picture work against what the client agreed to.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, The Five-Step Process (establishing goals; uncovering and testing concepts)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "WorkPlace Matters (US General Services Administration)",
+    "page": "23 (Evaluation Criteria)",
+    "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "PD-2321",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "drag_place",
+  "vignetteId": "VG-223",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The drawing shows the hall as a visitor sees it from just inside the entrance. The designer wants a clear order of attention that follows the approved goals and the interviews. Place each treatment on the part of the hall that it suits BEST. Use each treatment once.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-3-repair-hall.svg",
+   "alt": "View into a large hall from just inside the entrance. Zone A is the panel of donor names on the left wall. Zone B is a unit of tall open parts shelves on the back wall. Zone C is the check-in desk, which stands on the floor ahead and slightly to the left. Zone D is the repair bench area, with two people at work, on the floor ahead and to the right.",
+   "width": 700,
+   "height": 420,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Zone A, donor names on the left wall",
+     "shape": {
+      "x": 38,
+      "y": 172,
+      "w": 150,
+      "h": 36
+     },
+     "rationale": "Small, read up close. The promise was that people who want to can walk up and read the names. They do not need to compete with anything from the door."
+    },
+    {
+     "id": "B",
+     "label": "Zone B, parts shelves on the back wall",
+     "shape": {
+      "x": 275,
+      "y": 164,
+      "w": 150,
+      "h": 36
+     },
+     "rationale": "Same color as walls. The shelves are untidy and visitors do not use them, so they should drop into the background."
+    },
+    {
+     "id": "C",
+     "label": "Zone C, check-in desk",
+     "shape": {
+      "x": 175,
+      "y": 290,
+      "w": 150,
+      "h": 36
+     },
+     "rationale": "Brightest, boldest. Newcomers stopped at the door and left because they could not tell where to go, so this must be seen first."
+    },
+    {
+     "id": "D",
+     "label": "Zone D, repair benches",
+     "shape": {
+      "x": 380,
+      "y": 290,
+      "w": 150,
+      "h": 36
+     },
+     "rationale": "Softer glow, second. Watching repairs made people curious after they had checked in, so the benches should attract attention without beating the desk."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "wall",
+     "label": "Same color as walls"
+    },
+    {
+     "id": "glow",
+     "label": "Softer glow, second"
+    },
+    {
+     "id": "close",
+     "label": "Small, read up close"
+    },
+    {
+     "id": "bold",
+     "label": "Brightest, boldest"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "bold": "C",
+    "glow": "D",
+    "close": "A",
+    "wall": "B"
+   }
+  },
+  "explanation": "Decide what people need to notice and in what order, then give each part a matching amount of contrast. The research supplies the order here: find the desk, see the repairs, read the names if interested, ignore the storage. If all four were treated strongly, the newcomer at the door would be lost again.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 3, Emphasis and Focus",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.5 (rhythm; emphasis)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2322",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "vignetteId": "VG-223",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Each repair bench will be a sturdy rectangular table, about 3 feet by 5 feet, open on all sides. Usually one volunteer and one visitor will work on a single small item. Based on the approved goals, how should their two seats be placed?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Facing each other across the bench, each with the same amount of space",
+    "rationale": "Facing seats across a table feel more formal and suit a transaction. The item is also upside down for one of the two people."
+   },
+   {
+    "id": "b",
+    "text": "At opposite corners of the bench, so that neither crowds the other",
+    "rationale": "This is how people sit when they want to avoid contact. The visitor would be too far away to help with the repair."
+   },
+   {
+    "id": "c",
+    "text": "Around one corner of the bench, each on an adjoining side",
+    "rationale": "The two are close enough to talk easily, share tools and reach the same small item, so the visitor can take part."
+   },
+   {
+    "id": "d",
+    "text": "The volunteer at the bench, with the visitor in a chair a few feet back",
+    "rationale": "The visitor becomes someone who waits and watches, which is the drop-off experience the board wants to avoid."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Seat position shapes how people relate. Corner seating keeps two people near each other without a barrier between them, and it suits conversation and shared work. Sitting across a table sets up two sides. The goal is learning by taking part, so the seats must bring both people to the same item.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Group Interaction",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ },
+ {
+  "id": "PD-2323",
+  "revision": 1,
+  "area": "PD",
+  "task": "PD.3",
+  "type": "multiple_choice",
+  "vignetteId": "VG-223",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The designer is choosing an overall direction for texture and color, before selecting any products. Which direction responds BEST to what visitors said about the old space?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Smooth, polished metal with cool, pale blues",
+    "rationale": "Smooth surfaces and cool colors both tend to seem cold and reserved, which repeats what visitors disliked."
+   },
+   {
+    "id": "b",
+    "text": "Smooth, dark stone with deep greens and purples",
+    "rationale": "Deep, saturated colors of this kind tend to suggest status and dignity. That adds to the formality visitors complained about."
+   },
+   {
+    "id": "c",
+    "text": "Glossy white panels with thin black outlines",
+    "rationale": "The look is crisp, but hard, spotless surfaces make worn belongings look worse and add no warmth."
+   },
+   {
+    "id": "d",
+    "text": "Rough, matte wood with soft, warm oranges",
+    "rationale": "Rough textures tend to seem natural and warm, and warm hues make a room seem friendly, so both answer \"cold and formal.\""
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Texture and color temperature both carry a mood, and they work best when they agree. Visitors felt the old space was cold and formal, so the new direction should be warm to look at and relaxed about wear. These links are tendencies, so the designer should still test samples with visitors.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers), older guide used for design principles only",
+    "page": "4.2 to 4.3, 4.8 (texture; warm and cool colors; saturated colors)",
+    "edition": "September 1997",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; cited sources reopened and support the answer."
+  }
+ }
+]
