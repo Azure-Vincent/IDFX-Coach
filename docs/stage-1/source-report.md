@@ -56,6 +56,8 @@ The +34 page offset is right: 585 pages carry a readable printed number that mat
 
 **PPI manual, added in stage 3.** You supplied your own copy of the full 7th edition (2021). It is a supporting source for design topics. It uses the 2018 codes, so no code value comes from it, and its exam details are ignored. The e-text has no printed page numbers, so lessons cite the chapter and heading. Its text, tables, figures and practice questions are not copied, and the file stays out of the app and this repository.
 
+**2021 IBC, added in stage 4.** You supplied a PDF of the 2021 International Building Code and asked me to use it. It is a first printing (October 2020) from a third-party site, not from ICC. I raised that before you decided. It is used only to confirm facts in my own words, and neither the PDF nor its text is in the app or repository. I checked 291 facts in it: 207 agree with the guidebook, 26 differ, and 58 are not in the guidebook. ICC has published errata that I cannot open, so a value could have been corrected since. The IRC, the IPC and ICC A117.1-2017 are still unavailable, so their values stay on hold.
+
 **The largest gap.** Of the 16 blueprint tasks, the guidebook substantially supports about five: EC.3, PD.1 in part, SP.1, FF.1 in part, and SC.2. Stage 4 will need more outside research than writing from the book.
 
 ## Conflict log
@@ -64,31 +66,31 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 
 | # | Where | Conflict | Action |
 |---|---|---|---|
-| 1 | CG p. 105 and p. 102 | The example uses 100 gross for business areas; the guide's own table says 150 gross | Use 150; at 125 people the area becomes 18,750 sq ft, not 12,500. Teach as an edition trap |
-| 2 | CG p. 103 | The occupant load table is captioned "2015" with a 2021 copyright | Hold |
-| 3 | CG p. 106 and p. 102 | Text says 15 "gross" for tables and chairs; the table says 15 net | Use net |
-| 4 | CG p. 106 | Concentrated business density is printed as occupants per square foot, which is reversed | Hold; read IBC 1004.8 |
-| 5 | CG p. 206 and p. 185 | A sprinklered business tenant is checked against a 75 ft common path; the table gives 100 ft | Use the table; re-solve the example |
-| 6 | CG p. 203 | The travel distance table is captioned and copyrighted 2015 | Hold |
-| 7 | CG p. 137 | The allowable area table is captioned 2018 | Hold |
-| 8 | CG pp. 450, 513 | The IBC wall and ceiling finish table is called 803.5 in one place and 803.11 in another | Hold; find the 2021 number |
-| 9 | CG p. 451 | The only finish-class table shown is from the Life Safety Code, not the IBC, and is copyright 2017 | Do not use for IBC questions. The IBC table must come from ICC |
-| 10 | CG p. 451 and p. 431 | Class II floor finish is "not more than 0.22" in one place and "minimum 0.22" in the other | Use minimum 0.22 to below 0.45; confirm |
+| 1 | CG p. 105 and p. 102 | The example uses 100 gross for business areas; the guide's own table says 150 gross | Resolved. IBC 2021 Table 1004.5 (p. 10-3) gives 150 gross for business areas. At 125 people the area is 18,750 sq ft, not 12,500. Teach as an edition trap |
+| 2 | CG p. 103 | The occupant load table is captioned "2015" with a 2021 copyright | Resolved. Every row of the guide's table matches IBC 2021 Table 1004.5 (p. 10-3), so the values may be used. The "2015" caption is out of date |
+| 3 | CG p. 106 and p. 102 | Text says 15 "gross" for tables and chairs; the table says 15 net | Resolved. IBC 2021 Table 1004.5 (p. 10-3) gives 15 net for tables and chairs |
+| 4 | CG p. 106 | Concentrated business density is printed as occupants per square foot, which is reversed | Resolved. IBC 2021 section 1004.8 (p. 10-4): where approved, the actual load is used, but not less than one occupant per 50 sq ft gross. The guide prints the ratio upside down |
+| 5 | CG p. 206 and p. 185 | A sprinklered business tenant is checked against a 75 ft common path; the table gives 100 ft | Resolved. IBC 2021 Table 1006.2.1 (p. 10-6) gives 100 ft for a sprinklered Group B space with up to 49 people. Re-solve the example with 100 ft |
+| 6 | CG p. 203 | The travel distance table is captioned and copyrighted 2015 | Resolved. The guide's table matches IBC 2021 Table 1017.2 (p. 10-32), so the values may be used. The "2015" caption is out of date |
+| 7 | CG p. 137 | The allowable area table is captioned 2018 | Resolved. The rows checked (A-2 in Types IIB, IIIB, VA and VB; B in IIB, IIIB, VA and VB; E in VB) match IBC 2021 Table 506.2 (p. 5-7). The "2018" caption is out of date. Check any other cell against the code before using it |
+| 8 | CG pp. 450, 513 | The IBC wall and ceiling finish table is called 803.5 in one place and 803.11 in another | Resolved. The 2021 number is Table 803.13 (p. 8-3). In 2021, section 803.5 covers textile wall coverings and 803.11 covers laminated products with a wood substrate |
+| 9 | CG p. 451 | The only finish-class table shown is from the Life Safety Code, not the IBC, and is copyright 2017 | Resolved. Use IBC 2021 Table 803.13 (p. 8-3) for IBC questions; common values are in CODE-VALUES.md, section 9. Do not use the Life Safety Code table for IBC questions |
+| 10 | CG p. 451 and p. 431 | Class II floor finish is "not more than 0.22" in one place and "minimum 0.22" in the other | Resolved. IBC 2021 section 804.2 (p. 8-4): Class I is 0.45 W/sq cm or more; Class II is 0.22 or more. "Not more than 0.22" is a misprint |
 | 11 | CG pp. 334-337 and Figs. 8.5, 5.11 | Text gives 67 in. turning space for new construction under A117.1-2017; the diagrams still show 60 in. | Use 67 new, 60 existing, and 60 for ADA |
 | 12 | CG pp. 143, 149 | The guide says its figures show the strictest rule. Conflict 11 shows that is not always true | Never take a clearance from a figure alone |
-| 13 | CG p. 467 and pp. 323, 325 | Wheelchair floor space is 36 by 48/52 in. in one place, 30 by 48/52 in. in others | Hold; read A117.1 section 305 |
-| 14 | CG pp. 189-190, 194 | Egress width: the IBC allows reduced factors with sprinklers plus a voice alarm; the Life Safety Code no longer does. The worked example uses the Life Safety Code | Teach the IBC method; explain the difference |
+| 13 | CG p. 467 and pp. 323, 325 | Wheelchair floor space is 36 by 48/52 in. in one place, 30 by 48/52 in. in others | Partly resolved. IBC 2021 section 1009.6.3 (p. 10-11) sizes a wheelchair space in an area of refuge at 30 by 52 in. For the general clear floor space, still hold; read ICC A117.1-2017 section 305 |
+| 14 | CG pp. 189-190, 194 | Egress width: the IBC allows reduced factors with sprinklers plus a voice alarm; the Life Safety Code no longer does. The worked example uses the Life Safety Code | Resolved for the IBC. Sections 1005.3.1 and 1005.3.2 (p. 10-4): 0.3 in. per person for stairs and 0.2 for other parts; 0.2 and 0.15 with both sprinklers and an emergency voice/alarm system, except in Groups H and I-2. Teach the IBC method; explain the difference |
 | 15 | CG p. 396 and p. 395 | Text says 1.0 and 1.2 W/sq ft for offices and schools; the 2021 table says 0.64 and 0.72 | Do not use the text values |
-| 16 | CG pp. 163, 184, 202 | Wrong cross-references: corridor width is Table 1020.3, not 1020.2; exits per story is 1006.3.3, not 1006.3.1; common path is in Fig. 5.17, not 5.18 | Cite the correct table |
-| 17 | CG p. 101 | Commercial kitchen: 200 sq ft per person in the IBC, 100 in the Life Safety Code | Use 200; name the code in the question |
+| 16 | CG pp. 163, 184, 202 | Wrong cross-references: corridor width is Table 1020.3, not 1020.2; exits per story is 1006.3.3, not 1006.3.1; common path is in Fig. 5.17, not 5.18 | Resolved. IBC 2021: corridor width is Table 1020.3 and corridor rating is Table 1020.2 (p. 10-34); exits per story is Table 1006.3.3 (p. 10-7); common path is Table 1006.2.1 (p. 10-6) |
+| 17 | CG p. 101 | Commercial kitchen: 200 sq ft per person in the IBC, 100 in the Life Safety Code | Resolved for the IBC. Table 1004.5 (p. 10-3) gives 200 gross for commercial kitchens. Name the code in the question |
 | 18 | CIDQ reference list | Still lists the 7th edition guidebook and a 2018 IBC, while stating the exam uses 2021 codes | Follow the 2021 statement |
 | 19 | PPI excerpt | IBC 2018 and A117.1-2009, as you noted | No code values used |
-| 20 | CG p. 139 and p. 136 | Allowable area for a sprinklered, multistory A-2 space in Type IIIB: 28,000 in the text, 28,500 in the table | Hold; neither is used |
-| 21 | CG p. 138 and p. 134 | Text gives Type V business height as 50-70 ft; the table gives 50/70 for VA and 40/60 for VB | Hold; read the 2021 table |
+| 20 | CG p. 139 and p. 136 | Allowable area for a sprinklered, multistory A-2 space in Type IIIB: 28,000 in the text, 28,500 in the table | Resolved. IBC 2021 Table 506.2 (p. 5-7) gives 28,500 sq ft. The 28,000 in the text is a misprint |
+| 21 | CG p. 138 and p. 134 | Text gives Type V business height as 50-70 ft; the table gives 50/70 for VA and 40/60 for VB | Resolved. IBC 2021 Table 504.3 (p. 5-3), Group B: VA is 50 ft without sprinklers and 70 ft with; VB is 40 ft and 60 ft. The text describes VA only |
 | 22 | CG pp. 92, 112, 144 | Wrong chapter references: rated assemblies are in ch. 6, egress in ch. 5, plumbing and mechanical in ch. 8 | Cite the right chapter |
 | 23 | CG p. 471 and p. 472 | STC is expanded as "Coefficient" on one page and "class" on the next; NRC is said to rate a room, then each finish | Teach Sound Transmission Class; NRC rates a material |
 | 24 | CG p. 488 and p. 45 | One page says ADA Titles I or II govern a project; the other says II and III | Use II and III; Title I is employment |
-| 25 | CG p. 432 and p. 474 | Wall base rules differ, and p. 474 does not say which code it means | Hold; read the 2021 IBC |
+| 25 | CG p. 432 and p. 474 | Wall base rules differ, and p. 474 does not say which code it means | Resolved for the IBC. Section 806.8 (p. 8-6): base up to 6 in. high is tested as floor finish and is at least Class II, or Class I where the floor must be Class I, unless it meets the trim rule in 806.7. This matches p. 474. The choice on p. 432 is the NFPA rule |
 | 26 | CG p. 23 and pp. 39, 43 | Fair Housing Act dated 1967 on one page, 1968 on the others | Use 1968 |
 | 27 | CG p. 23 and pp. 39, 45 | ADA dated 1991 on one page, 1990 on the others | Use 1990 |
 | 28 | CG pp. 394-395 and p. 396 | Lighting power tables are numbered C405.3.2(1) and (2), then C405.4.2(1) and (2) | Hold; cite no table number |
@@ -103,7 +105,7 @@ Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lesson
 
 ## What I could not check
 
-- **ICC's free viewer** (`codes.iccsafe.org`) refuses automated requests. I have not opened any 2021 code text directly, so **no code value is verified yet**.
+- **ICC's free viewer** (`codes.iccsafe.org`) refuses automated requests. Since stage 4, IBC values are confirmed in the PDF you supplied. **No IRC, IPC or A117.1-2017 value is verified yet.**
 - **PPI's exam page** asks for human verification, so I have not read source C. CIDQ's own documents cover the format; only PPI's study advice is missing.
 - The FAQ dates from February 2025, before the exam launched. The blueprint and Handbook are newer and win if they disagree.
 
