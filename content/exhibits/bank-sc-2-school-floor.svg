@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect x="0" y="0" width="700" height="460" fill="#fff"/>
+<rect x="30" y="30" width="640" height="370" fill="#fff" stroke="#1d2624" stroke-width="4"/>
+<g stroke="#7b8984" stroke-width="3" fill="none">
+<path d="M190 200H226M262 200H290V30M430 30V200H470M506 200H550"/>
+<path d="M30 260H140M176 260H300M300 260H410M482 260H670M300 260V400"/>
+</g>
+<g stroke="#7b8984" stroke-width="1.5" fill="none">
+<path d="M226 200V164A36 36 0 0 1 262 200M470 200V164A36 36 0 0 1 506 200"/>
+<path d="M140 260V224A36 36 0 0 1 176 260"/>
+<path d="M410 260V224A36 36 0 0 1 446 260A36 36 0 0 1 482 224V260"/>
+</g>
+<rect x="320" y="32" width="80" height="60" fill="#f3f5f4" stroke="#1d2624" stroke-width="2"/>
+<path d="M320 32L400 92M400 32L320 92" stroke="#7b8984" stroke-width="1"/>
+<path d="M336 92H384" stroke="#fff" stroke-width="5"/><path d="M336 90H384M336 94H384" stroke="#1d2624" stroke-width="1"/>
+<text x="360" y="112" text-anchor="middle">Elevator</text>
+<text x="360" y="190" text-anchor="middle">Open lobby</text>
+<g fill="none" stroke="#1d2624" stroke-width="8">
+<path d="M30 30H190V200H172M136 200H30V30"/>
+<path d="M550 200V30H670V200H628M592 200H550"/>
+</g>
+<g stroke="#7b8984" stroke-width="1.5" fill="none">
+<path d="M136 200V164A36 36 0 0 1 172 200M592 200V164A36 36 0 0 1 628 200"/>
+</g>
+<g stroke="#1d2624" stroke-width="1.2" fill="none">
+<rect x="106" y="34" width="80" height="96"/><path d="M146 34V130"/>
+<path d="M106 46H186M106 58H186M106 70H186M106 82H186M106 94H186M106 106H186M106 118H186"/>
+<rect x="554" y="34" width="112" height="96"/><path d="M610 34V130"/>
+<path d="M554 46H666M554 58H666M554 70H666M554 82H666M554 94H666M554 106H666M554 118H666"/>
+</g>
+<text x="70" y="60" text-anchor="middle">Stair A</text>
+<text x="42" y="222">Stair A door</text>
+<text x="650" y="222" text-anchor="end">Stair B door</text>
+<text x="240" y="110" text-anchor="middle">Shop</text>
+<text x="490" y="110" text-anchor="middle">Office</text>
+<text x="280" y="244" text-anchor="middle">Corridor</text>
+<text x="165" y="340" text-anchor="middle">Teaching kitchen</text>
+<rect x="310" y="290" width="50" height="90" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5"/>
+<g fill="#f3f5f4" stroke="#7b8984" stroke-width="1">
+<rect x="400" y="312" width="16" height="70"/><rect x="430" y="312" width="16" height="70"/><rect x="460" y="312" width="16" height="70"/><rect x="490" y="312" width="16" height="70"/><rect x="520" y="312" width="16" height="70"/><rect x="550" y="312" width="16" height="70"/>
+</g>
+<text x="500" y="298" text-anchor="middle">Demonstration hall</text>
+<path d="M40 432H90" stroke="#1d2624" stroke-width="8"/><text x="100" y="437">Fire-rated enclosure</text>
+<path d="M270 432H320" stroke="#7b8984" stroke-width="3"/><text x="330" y="437">Ordinary partition, not rated</text>
+</svg>

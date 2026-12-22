@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect x="0" y="0" width="700" height="470" fill="#fff"/>
+<g fill="none" stroke="#1d2624" stroke-width="5">
+<path d="M30 60H490V170H565V380"/>
+<path d="M30 60V340H290V230"/>
+<path d="M30 170H90M126 170H240M276 170H345M345 60V170M190 60V170"/>
+<path d="M345 170H385M421 170H490"/>
+<path d="M30 230H62M98 230H190M226 230H505V380"/>
+<path d="M150 230V270M150 306V340"/>
+<path d="M517 380H480V450H590V380H553"/>
+</g>
+<g stroke="#7b8984" stroke-width="1.5" fill="none">
+<path d="M90 170V134A36 36 0 0 1 126 170M240 170V134A36 36 0 0 1 276 170"/>
+<path d="M385 170V206A36 36 0 0 0 421 170"/>
+<path d="M62 230V266A36 36 0 0 0 98 230"/>
+<path d="M190 230V266A36 36 0 0 0 226 230"/>
+<path d="M150 270H114A36 36 0 0 0 150 306"/>
+<path d="M517 380V416A36 36 0 0 0 553 380"/>
+</g>
+<g stroke="#1d2624" stroke-width="1.2" fill="none">
+<path d="M349 66H371V130H349M349 78H371M349 90H371M349 102H371M349 114H371"/>
+<path d="M36 284H100V336M48 284V336M61 284V336M74 284V336M87 284V336"/>
+<path d="M556 386H586V446M556 386V446H586M556 398H586M556 410H586M556 422H586M556 434H586"/>
+</g>
+<text x="110" y="110" text-anchor="middle">Meeting room 1</text>
+<text x="267" y="110" text-anchor="middle">Meeting room 2</text>
+<text x="388" y="84">Stair down</text><text x="388" y="102">to basement</text><text x="388" y="120">storage only</text>
+<text x="250" y="206" text-anchor="middle">Corridor</text>
+<text x="34" y="358">Stair 2, exit sign in place</text>
+<text x="156" y="286">Protected room,</text><text x="156" y="304">call station, for</text><text x="156" y="322">people who wait</text>
+<text x="470" y="442" text-anchor="end">Stair 1, leads outside</text>
+<g stroke="#1d2624" stroke-width="1.2" stroke-dasharray="4 3" fill="none">
+<path d="M535 200H578"/><path d="M535 372V330H578"/><path d="M403 170V142H380V48"/><path d="M208 230L272 262V380"/>
+</g>
+<g fill="#1d2624"><circle cx="535" cy="200" r="5"/><circle cx="535" cy="374" r="5"/><circle cx="403" cy="170" r="5"/><circle cx="208" cy="230" r="5"/></g>
+</svg>

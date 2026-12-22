@@ -1,0 +1,1456 @@
+[
+  {
+    "id": "SC-2201",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-262",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Which building code should the designer base the schematic plan on?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The edition the city enforces today, since the design work began under it",
+        "rationale": "The start date of the design does not fix the code. The ordinance gives no grace period, so drawings submitted in July would be reviewed under the later edition."
+      },
+      {
+        "id": "b",
+        "text": "Whichever of the two city editions asks for less on each item",
+        "rationale": "A project cannot collect the easier rules from two editions. The city will review the drawings under one edition, the one in force when they are submitted."
+      },
+      {
+        "id": "c",
+        "text": "The edition that takes effect on June 1, with the city's amendments",
+        "rationale": "The drawings go to the city in July, after this edition takes over with no grace period. Working to it now avoids a redesign just before submission."
+      },
+      {
+        "id": "d",
+        "text": "The newest edition the publisher has printed, as the most current",
+        "rationale": "A new edition has no force in the city until the city adopts it. The scenario says that the city has not adopted this one."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Permit drawings must meet the code in force on the day they are submitted. When an adoption falls between design and submission, compare the calendar of the project with the calendar of the code. The local amendments come with the edition, so read them together.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499, 501",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2202",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-262",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The adopted building code sets the stricter limit for the hall's aisles. The Life Safety Code sets the stricter limit for the route from the hall to the stairs. The hall can be planned to meet either limit in both places. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow the building code in both places, because the city adopted it by law",
+        "rationale": "The fire marshal also has authority over the hall. A plan that meets only the building code would fail that review at the route to the stairs."
+      },
+      {
+        "id": "b",
+        "text": "Follow the Life Safety Code in both places, because it deals with escape",
+        "rationale": "The Life Safety Code does concentrate on evacuation, but that does not cancel the building code. The aisles would then break a stricter rule that the city enforces."
+      },
+      {
+        "id": "c",
+        "text": "Meet the building code at the aisles and the Life Safety Code on the route",
+        "rationale": "Both documents are enforced, so the plan has to satisfy both. Taking the stricter limit at each place does that, and the hall has room for it."
+      },
+      {
+        "id": "d",
+        "text": "Note both limits on the plan and let the reviewers settle on one document",
+        "rationale": "Officials can help when two rules cannot both be met. Here they can, so this only delays a decision the designer is able to make."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When two enforced codes cover the same space, the design must satisfy both. Compare them item by item, because one document is rarely the stricter one throughout. Ask the officials to decide when the two requirements truly cannot be met together.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "15, 35",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "503",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2203",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-262",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "At each event, volunteers from the audience cook beside the instructor. The owner has sketched a counter on a platform with two steps so that people in the back rows can see. Which revision BEST gives every volunteer the same experience and keeps the view?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the platform, and add a lower counter in front of it for volunteers who cannot climb steps",
+        "rationale": "People can take part, but at a different counter, away from the instructor and the other volunteers. The plan still separates them because of the steps."
+      },
+      {
+        "id": "b",
+        "text": "Set the counter on the main floor, and show the work surface on screens above it",
+        "rationale": "Everyone reaches the same counter in the same way and works beside the instructor. The screens solve the viewing problem that led to the platform."
+      },
+      {
+        "id": "c",
+        "text": "Keep the platform, and add a lift behind the stage that staff unlock when it is needed",
+        "rationale": "A lift reaches the platform, but some volunteers would have to wait for staff and arrive from behind the stage. Others would simply walk up the steps."
+      },
+      {
+        "id": "d",
+        "text": "Set the counter on the main floor, and ask people in the back rows to stand during events",
+        "rationale": "The counter is now easy to reach, but the view depends on standing. That fails people who cannot stand and blocks the view of others."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Universal design looks for one means of use that works for everyone before it turns to a separate one. Here the platform served only the view. Solving the view another way removes the barrier instead of adding equipment to get around it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2204",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "vignetteId": "VG-262",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The city has confirmed that this floor needs an area of refuge, where people who cannot use the stairs can wait for help. The elevator is not equipped for use in a fire. Which numbered spot is BEST to develop for this purpose?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-2-school-floor.svg",
+      "alt": "Second floor plan. A corridor runs left to right across the middle. Above it, from left to right, are Stair A, the shop, an open elevator lobby, the office, and Stair B. Below it are the teaching kitchen on the left and the demonstration hall on the right. Heavy lines show that Stair A and Stair B have fire-rated enclosures. All other partitions are ordinary and not rated. Spot 1 is inside Stair A, in a wide open bay to the left of the stair flights. The door from the corridor opens to the right of this bay, in line with the flights. Spot 2 is inside Stair B, on the landing between the corridor door and the stair flights, which fill the full width of the enclosure. Spot 3 is in the elevator lobby, which is open to the corridor. Spot 4 is in the back right corner of the demonstration hall, behind the last row of seats.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Spot 1, bay inside Stair A",
+          "shape": {
+            "x": 46,
+            "y": 84,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The bay is inside a rated enclosure at an exit stair. It is wide enough for people to wait beside the flights, and it leaves the path from the door to the stairs clear."
+        },
+        {
+          "id": "2",
+          "label": "Spot 2, landing inside Stair B",
+          "shape": {
+            "x": 566,
+            "y": 138,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "This spot is protected, but it lies between the door and the flights. Anyone waiting here would stand in the way of everyone who uses Stair B."
+        },
+        {
+          "id": "3",
+          "label": "Spot 3, elevator lobby",
+          "shape": {
+            "x": 338,
+            "y": 128,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The lobby has no rated enclosure and is open to the corridor. The elevator is not equipped for use in a fire, so it gives no way out."
+        },
+        {
+          "id": "4",
+          "label": "Spot 4, back corner of the demonstration hall",
+          "shape": {
+            "x": 614,
+            "y": 346,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The hall has ordinary partitions and is a likely place for a fire or a crowd. It has no direct link to a stair, so rescuers would have to search for the people waiting."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "1"
+    },
+    "explanation": "An area of refuge needs three things at once: protection from fire, a direct link to an exit stair or a suitable elevator, and floor space outside the path of people who are leaving. Check all three on the plan. The details still need the city's approval, along with signs and two-way communication.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "178-180",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2205",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A builder of single-family houses asks a designer to help with a first larger project. It is one new building with a cafe at street level and three floors of rental apartments above, reached by shared corridors and stairs. The city has adopted the full family of International codes. Which code should the designer research for the building?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The International Residential Code for the apartments, and the International Building Code for the cafe",
+        "rationale": "The word residential is misleading here. That code is written for houses, duplexes and townhouses, not for apartments stacked over shared corridors."
+      },
+      {
+        "id": "b",
+        "text": "The International Building Code for the cafe and the apartments",
+        "rationale": "Apartment buildings and commercial spaces both fall under the building code. It also covers how the two uses are separated and how the shared stairs work."
+      },
+      {
+        "id": "c",
+        "text": "The International Residential Code for the whole building, because most of the floor area is housing",
+        "rationale": "The larger use does not choose the code. This building has shared corridors, many homes and a cafe, and all of these are outside the scope of the code for houses."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The International Residential Code is a complete code for a narrow group of buildings: detached houses, duplexes and townhouses that have their own way out. Other places where people live, such as apartment buildings, dormitories and hotels, go to the International Building Code.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "21",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2206",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A federal agency will lease one floor of a privately owned office building for a public benefits center with staff work rooms behind it. The firm's accessibility checklist is based only on the 2010 ADA Standards. What should the project team do with the checklist?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave it as it is, because a private company owns the building",
+        "rationale": "Private ownership brings in the ADA, but it is not the only test. The Architectural Barriers Act also covers space that a federal agency leases."
+      },
+      {
+        "id": "b",
+        "text": "Replace it with the ABA Standards for the whole building, since the agency is federal",
+        "rationale": "The lease does not turn the rest of the building into a federal facility. The owner's building is still covered by the ADA."
+      },
+      {
+        "id": "c",
+        "text": "Leave it as it is, because the ADA and ABA Standards were written to match",
+        "rationale": "The two are closely matched but not identical. Their scoping differs, and work areas for employees are one place where the ABA Standards usually ask for more."
+      },
+      {
+        "id": "d",
+        "text": "Add the ABA Standards for the leased floor, and check where the two differ",
+        "rationale": "The leased floor is covered by both laws. A comparison will show the differences, such as fuller access to the staff work rooms, while the plan can still change."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask who owns the space, who leases it and who pays for it. A private building open to business falls under the ADA. A federal lease brings the Architectural Barriers Act and its own standards to the leased space as well. The technical chapters are similar, so concentrate on the scoping differences.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ABA Accessibility Standards, Chapter 1: Using the ABA Standards (U.S. Access Board)",
+        "url": "https://www.access-board.gov/aba/guides/chapter-1-using-the-aba-standards/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "43, 58",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2207",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A supplier's report shows that a lobby wall panel passed the newest edition of an ASTM fire test. The designer knows that the test has been revised several times. Where should the designer look to find out which edition of the test this project must meet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The list of referenced standards in the building code the city adopted",
+        "rationale": "A standard has legal force through the code that cites it. The adopted code lists the edition of each standard, so this is the edition the project must meet."
+      },
+      {
+        "id": "b",
+        "text": "The current standards page on the ASTM website, which shows the latest edition",
+        "rationale": "ASTM shows what it publishes now. The city's code may cite an earlier edition, and that is the one the code official will apply."
+      },
+      {
+        "id": "c",
+        "text": "The supplier's product data sheet, which names the edition used in the test",
+        "rationale": "The data sheet shows what was tested, not what is required. The designer needs the required edition first and can then compare the two."
+      },
+      {
+        "id": "d",
+        "text": "The list of referenced standards in the newest building code in print",
+        "rationale": "The newest model code may point to a different edition. It does not control the project unless the city has adopted that code."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A test standard gains legal force when an adopted code refers to it, and the code names the edition it means. Find the required edition in the adopted code, then compare the supplier's report with it. If they differ, ask the supplier or the code official whether the report can be accepted.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25-26",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2208",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A hotel meeting suite has a pantry where guests help themselves to coffee. The designer is placing outlets on the wall behind the counter, close to the sink. There are two questions: do the outlets need shock protection, and can a guest who uses a wheelchair reach them? Where should the designer look for the answers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The plumbing code for shock protection, and the accessibility standard for reach",
+        "rationale": "The sink is the reason for concern, but the plumbing code deals with fixtures and piping. Protection of outlets near water is an electrical rule."
+      },
+      {
+        "id": "b",
+        "text": "The National Electrical Code for both shock protection and reach",
+        "rationale": "The electrical code covers protection near water. It is not the document that sets reach ranges for people with disabilities."
+      },
+      {
+        "id": "c",
+        "text": "The plumbing code for shock protection, and the National Electrical Code for reach",
+        "rationale": "Neither match is right. The plumbing code does not cover outlets, and the electrical code does not set accessible reach."
+      },
+      {
+        "id": "d",
+        "text": "The National Electrical Code for shock protection, and the accessibility standard for reach",
+        "rationale": "The electrical code covers outlets near sinks and other water. The accessibility standard covers reach over a counter. One outlet has to satisfy both."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "One small item on a plan can answer to several documents. For an outlet, the National Electrical Code governs electrical safety, and the accessibility standard governs whether people can reach it. Check both before fixing the counter layout, and coordinate the circuit with the electrical engineer.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "17, 379",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "382-384",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2209",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A vendor offers a folding shower seat for a hotel gym. The brochure says the seat is \"ANSI approved, so no further code check is needed.\" It gives no other technical information. What should the designer do with this claim?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept it, because approval by ANSI covers the codes that jurisdictions adopt",
+        "rationale": "ANSI does not review products against each city's codes. The phrase alone does not show what was tested or whether the test matters here."
+      },
+      {
+        "id": "b",
+        "text": "Ask which numbered standard the seat meets, and check whether the project requires that one",
+        "rationale": "ANSI oversees how standards are developed, and other organizations write them. Only the standard's number and edition can be compared with what the adopted codes ask for."
+      },
+      {
+        "id": "c",
+        "text": "Reject the seat, because ANSI standards are voluntary and carry no legal weight",
+        "rationale": "A voluntary standard becomes enforceable when an adopted code cites it. The seat may well meet a required standard, so more information is needed first."
+      },
+      {
+        "id": "d",
+        "text": "Send a sample to ANSI for testing, and ask for a letter that names this project",
+        "rationale": "ANSI coordinates the process for developing standards. It is not a product testing laboratory and would not test a seat for one project."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "ANSI accredits the process that many organizations use to develop standards. A general claim of approval says little. Ask for the organization, the number and the edition of the standard and for the test report, then compare them with the documents the project must meet.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25-26",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2210",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "An accounting firm is refreshing its own floor in an eight-story office tower from 1985. The work includes some moved partitions and new lighting. The use will not change. The city has adopted the International Existing Building Code. The contractor says that any permit means the whole tower must be brought up to the current code. Which fact BEST settles how much must be upgraded?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The age of the tower, because the code brings older buildings fully up to date when a permit is issued",
+        "rationale": "Existing conditions are usually allowed to stay when they are not being changed. Age alone does not make the owner rebuild floors that are outside the project."
+      },
+      {
+        "id": "b",
+        "text": "The cost of the work, because larger contracts bring more floors into the project",
+        "rationale": "Cost is not how this code classifies the work. An expensive refresh of one floor can still be a limited alteration."
+      },
+      {
+        "id": "c",
+        "text": "The kind of work and how far it extends, because the code sets requirements by class of work",
+        "rationale": "The code sorts projects into repairs, alterations, changes of occupancy and additions. More extensive work brings more requirements, so this fact comes first."
+      },
+      {
+        "id": "d",
+        "text": "The terms of the lease, because the tenant is responsible only for its own floor",
+        "rationale": "A lease can divide duties between owner and tenant. It does not change what the city may require for a permit."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Codes do not usually require a whole existing building to be updated because one part is altered. The existing building code asks what is being done and how much of the building it affects. Agree on the class of work with the code official early, because an official can ask for more when a change is significant.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "21-22, 543-545",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2211",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A congregation's building has a worship hall, a preschool that the congregation runs itself, and an empty wing. The preschool accepts children from any family in town. An independent yoga company will lease the empty wing and sell classes to anyone who wants to join. To which of the two programs, the preschool or the yoga studio, does Title III of the ADA apply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The yoga studio only, because an independent business runs it in leased space",
+        "rationale": "The studio is a private business that serves the public, and no religious organization controls it. Leasing space from a congregation does not exempt it, so its wing needs an ADA review."
+      },
+      {
+        "id": "b",
+        "text": "Neither program, because both are in a building that a congregation owns",
+        "rationale": "The exemption follows the organization that runs the program. It does not pass to an independent business because of who owns the building."
+      },
+      {
+        "id": "c",
+        "text": "Both programs, because both are open to people from outside the congregation",
+        "rationale": "Being open to everyone does not remove the exemption. The congregation runs the preschool itself, so Title III does not reach that program."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Look at who runs each program, not at who owns the building or who may attend. Title III does not cover programs that a religious organization controls. It does cover an independent business that leases space there. State or local codes may still set accessibility rules for the whole building, so check those separately.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ADA Title III Regulations, section-by-section analysis of 36.104, \"Religious entity\" (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/regulations/title-iii-regulations/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Commonly Asked Questions about Child Care Centers and the Americans with Disabilities Act (ADA.gov)",
+        "url": "https://www.ada.gov/resources/child-care-centers/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "47",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2212",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A private developer is planning a new 60-unit apartment building with elevators. There is no public funding. The leasing office on the ground floor is open to anyone looking for a home. Which federal accessibility laws should the designer expect to shape the apartments and the leasing office?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Americans with Disabilities Act for both the apartments and the leasing office",
+        "rationale": "The ADA reaches the leasing office because it serves the public. For privately developed apartments, the design rules come from fair housing law."
+      },
+      {
+        "id": "b",
+        "text": "The Fair Housing Act for the apartments, and the Americans with Disabilities Act for the leasing office",
+        "rationale": "New housing with this many homes falls under the Fair Housing Act. The leasing office is a place where a business serves the public, so the ADA applies there."
+      },
+      {
+        "id": "c",
+        "text": "The Fair Housing Act for both the apartments and the leasing office",
+        "rationale": "The Fair Housing Act covers the homes. A leasing office open to the public must also meet the ADA, which this answer misses."
+      },
+      {
+        "id": "d",
+        "text": "The Architectural Barriers Act for the apartments, and the Americans with Disabilities Act for the leasing office",
+        "rationale": "The Architectural Barriers Act follows federal ownership, leasing or funding. This project is private and has no public funding."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "One building can answer to more than one federal law. The Fair Housing Act sets design requirements for homes in new multifamily buildings. The ADA covers the parts where a business deals with the public, such as a leasing office. State and local codes apply as well.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23, 43-45",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2213",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A bookstore loses stock through its rear door, which is a required exit. The owner wants the door locked during business hours. Customers and staff must still be able to leave that way at any time. Which door arrangement BEST meets both needs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A keyed deadbolt, with the key hanging on a hook beside the door",
+        "rationale": "In smoke or darkness, people may not find the key or may drop it. A key should not stand between occupants and a required exit."
+      },
+      {
+        "id": "b",
+        "text": "A keypad lock, with the code known to every member of staff",
+        "rationale": "Customers do not know the code, and staff may not be nearby. The door would stop the people it is meant to let out."
+      },
+      {
+        "id": "c",
+        "text": "A push bar on the inside, with an alarm that sounds when it is used",
+        "rationale": "Anyone can leave by pushing the bar, and the door can stay locked from the outside. The alarm warns staff when someone uses the door."
+      },
+      {
+        "id": "d",
+        "text": "A chain and padlock, which the manager removes when the fire alarm sounds",
+        "rationale": "The exit would depend on one person arriving in time. A locked chain blocks the door in the moments that matter most."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "People must be able to open a required exit door from inside without a key, a code or help. Security can come from other measures: a lock that works only against entry, an alarm on the door, or a better view from the staff counter.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "154",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "211, 411",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2214",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A hidden bar behind a barber shop is meant to feel like a private library. Its second required exit stands in the middle of a wall of bookcases. The client wants nothing to break the illusion. Which design for this door should the designer support?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cover the door with a false bookcase, and mount a lit exit sign directly above it",
+        "rationale": "The sign says that there is an exit, but people would see only shelves below it. They could waste time looking for the door itself."
+      },
+      {
+        "id": "b",
+        "text": "Leave the door plain with its exit sign, and stop the bookcases on each side of it",
+        "rationale": "The door reads as a door at a glance, and guests can find it in dim light. The library effect continues on the rest of the wall."
+      },
+      {
+        "id": "c",
+        "text": "Face the door with mirror so that it reflects the shelves, and train staff to point it out",
+        "rationale": "A mirror hides the door and can confuse people about the way out. Staff may be busy or may leave with the first group."
+      },
+      {
+        "id": "d",
+        "text": "Hang a velvet curtain across the door, matched to the other curtains in the room",
+        "rationale": "A curtain hides the door and makes it look like the other curtains. Guests who have never used it would not know that it is an exit."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "An exit has to be recognized by someone who has never been in the room before. Decoration may not hide the door, block it or make it look like something else. Let the theme stop at the exit, and keep the sign distinct from the finishes around it.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "209-211",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "215-216",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2215",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "In a school for children who use wheelchairs and walkers, a pair of fire-rated doors crosses the main corridor. The closers make the doors heavy, so staff wedge them open all day. The doors must still protect the corridor in a fire. Which solution should the designer propose to the fire official?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove the closers from both doors so that the doors stay wherever people leave them",
+        "rationale": "The daily problem goes away, but so does the protection. An open rated door does nothing to hold back fire and smoke."
+      },
+      {
+        "id": "b",
+        "text": "Keep the wedges, and assign a staff member to remove them during an alarm",
+        "rationale": "The children need help to leave during an alarm, and staff will be busy with that. Protection should not depend on someone remembering the wedges."
+      },
+      {
+        "id": "c",
+        "text": "Replace the pair with lighter doors that have no fire rating",
+        "rationale": "The doors would be easier to push, but the wall would lose its rated opening. The corridor would no longer be protected in a fire."
+      },
+      {
+        "id": "d",
+        "text": "Hold the doors open with magnets that release them when the fire alarm sounds",
+        "rationale": "The children pass through freely every day. When the alarm sounds, the magnets let go and the closers shut the doors without anyone's help."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "When a rated door gets in the way every day, people defeat it. Devices that hold the door open and release it on alarm serve daily movement and fire protection together. The doors keep their closers and their rating. Confirm the device and its release with the fire official.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "253",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2216",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A residence hall is being renovated. Students who are deaf or hard of hearing may be assigned to any floor, and some take out their hearing aids at night. The current fire alarm is a loud horn in each corridor. Which addition would BEST wake these students in their own rooms, without relying on another person?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Louder horns in the corridors, set to sound for longer",
+        "rationale": "More volume does not help a student who cannot hear the horn. Very loud alarms can also distress and confuse other people."
+      },
+      {
+        "id": "b",
+        "text": "Bright flashing lights in the corridors, outside each group of rooms",
+        "rationale": "The light adds a second signal, but it stays in the corridor. A student asleep behind a closed door would not see it."
+      },
+      {
+        "id": "c",
+        "text": "A flashing light and a bed vibrator in the rooms, both linked to the fire alarm",
+        "rationale": "Light and vibration reach a sleeping student without sound. Because both are linked to the alarm, they start by themselves in the room where they are needed."
+      },
+      {
+        "id": "d",
+        "text": "A floor assistant on every floor who is assigned to wake these students",
+        "rationale": "The plan fails when the helper is away, asleep or hurt. The warning would rely on another person, which the renovation is meant to avoid."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Safety information should reach people through more than one sense, and it has to reach them where they are. Compare the signals with the real situation: asleep, in a closed room, without hearing aids. Vibration and light in the room fit that situation, while corridor signals do not.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, section 4.12 (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22",
+        "page": "Booklet 4, 76-77"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2217",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A town swimming pool has one group changing room for women and one for men. Staff often see a parent with an older child of another gender, or an adult with a caregiver of another gender, who have no suitable place to change. The town will fund one improvement. Which would BEST serve these visitors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One private changing room of generous size, entered directly from the pool lobby",
+        "rationale": "Any pair can use it together, with room for help, and nobody has to enter a group room that does not fit them. It is also useful for people who simply want privacy."
+      },
+      {
+        "id": "b",
+        "text": "One larger cubicle inside each of the two group rooms, with a bench and a lock",
+        "rationale": "The cubicles give privacy, but the pair must still walk through a group room meant for one gender. That is the problem staff described."
+      },
+      {
+        "id": "c",
+        "text": "Set hours each day when one of the group rooms is kept for families and caregivers",
+        "rationale": "The visitors could swim only at certain times, while everyone else could come whenever they liked. The room would also be closed to its usual users."
+      },
+      {
+        "id": "d",
+        "text": "Use of the staff changing room, with a key that visitors can request at the desk",
+        "rationale": "People would have to explain their needs to strangers and wait for a key. A borrowed room is not an equal service."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Test a layout with real pairs of people, not only with individuals. A private room off a shared area lets a person be helped by someone of another gender. It should stand near the group rooms and be as easy to find and as pleasant to use as they are.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 5, section 5.8 (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22",
+        "page": "Booklet 5, 64"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2218",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A hotel lounge sits one step below the lobby. Guests often stumble there, and people with luggage go around it. The wood floor of the lounge is being rebuilt, so its height can be changed. The owner still wants the lounge to feel like its own place. Which solution is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raise the lounge to the lobby level, and set it apart with lower lighting, a rug and screens",
+        "rationale": "The hazard and the barrier both disappear, and the rebuilt floor makes this possible. Light, floor finish and screens can still give the lounge its own character."
+      },
+      {
+        "id": "b",
+        "text": "Keep the step, and add a bright strip along its edge, a handrail at each side and a warning sign",
+        "rationale": "These make the step easier to notice, but it is still there. Guests with luggage, wheels or poor balance gain little."
+      },
+      {
+        "id": "c",
+        "text": "Keep the step along the front, and build a short ramp behind the bar for guests with wheels",
+        "rationale": "A ramp behind the bar sends some guests on a hidden route, and the step that causes the stumbles stays in the main path."
+      },
+      {
+        "id": "d",
+        "text": "Lower the lounge further so that three steps replace one, and add handrails and good lighting",
+        "rationale": "Several steps are easier to notice than one, but the lounge becomes harder to enter for anyone who has trouble with steps."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Remove a hazard when you can, and warn about it only when you cannot. A single step is easy to miss, and it excludes people who cannot climb it. Because the floor is being rebuilt, the level change can go, and the sense of a separate place can come from light, finishes and furniture.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 3, sections 3.4 to 3.6 (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22",
+        "page": "Booklet 3, 13, 17, 25"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2219",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer has four quick questions from different projects:\nBanquet exits: how many exits a hotel banquet floor needs.\nBanquet toilets: how many toilets the same floor needs.\nGrab bars: exactly where the bars go in an accessible toilet room.\nBedroom window: how large an escape window must be in a detached house.\nPlace each question on the document written to answer it, even if another document repeats the rule. One document is not needed.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-2-document-shelf.svg",
+      "alt": "Five documents standing in a row, each with a blank space below its title. From left to right: 1, International Residential Code. 2, ICC A117.1, accessible buildings. 3, International Building Code. 4, National Electrical Code. 5, International Plumbing Code.",
+      "width": 700,
+      "height": 250,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Document 1, International Residential Code",
+          "shape": {
+            "x": 15,
+            "y": 130,
+            "w": 118,
+            "h": 50
+          },
+          "rationale": "This code covers houses, duplexes and townhouses. The escape window of a bedroom in a detached house belongs here."
+        },
+        {
+          "id": "2",
+          "label": "Document 2, ICC A117.1",
+          "shape": {
+            "x": 153,
+            "y": 130,
+            "w": 118,
+            "h": 50
+          },
+          "rationale": "This standard gives the technical details of accessible elements, such as where grab bars go. The building code decides where accessible elements are required."
+        },
+        {
+          "id": "3",
+          "label": "Document 3, International Building Code",
+          "shape": {
+            "x": 291,
+            "y": 130,
+            "w": 118,
+            "h": 50
+          },
+          "rationale": "The building code covers means of egress for buildings such as hotels, including how many exits a space needs."
+        },
+        {
+          "id": "4",
+          "label": "Document 4, National Electrical Code",
+          "shape": {
+            "x": 429,
+            "y": 130,
+            "w": 118,
+            "h": 50
+          },
+          "rationale": "This code covers wiring, outlets and other electrical work. None of the four questions is electrical, so it stays empty."
+        },
+        {
+          "id": "5",
+          "label": "Document 5, International Plumbing Code",
+          "shape": {
+            "x": 567,
+            "y": 130,
+            "w": 118,
+            "h": 50
+          },
+          "rationale": "The plumbing code is written to set the minimum number of toilets and other fixtures. The building code repeats that section."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "exits",
+          "label": "Banquet exits"
+        },
+        {
+          "id": "toilets",
+          "label": "Banquet toilets"
+        },
+        {
+          "id": "bars",
+          "label": "Grab bars"
+        },
+        {
+          "id": "window",
+          "label": "Bedroom window"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "exits": "3",
+        "toilets": "5",
+        "bars": "2",
+        "window": "1"
+      }
+    },
+    "explanation": "Name the question first, then choose the document. The building code covers use, exits and where accessibility is required. ICC A117.1 covers how accessible elements are laid out. The plumbing code sets fixture counts, and the residential code covers houses. Knowing the split saves time in any search.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "16, 21, 312",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "41-42, 554",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "184, 214-215",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2220",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The plan shows a conference floor. The exit sign at Stair 2 is already in place. Four signs are still needed, one at each dot. Each will be read by people who approach its dot along the corridor. Place each sign where it does the most to help people who do not know the building.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-2-sign-plan.svg",
+      "alt": "Plan of a conference floor. A corridor runs left to right. At its right end it turns down and continues to Stair 1. Above the corridor, from left to right, are meeting room 1, meeting room 2, and a stair that leads down to basement storage only. Below the corridor at the left is Stair 2, with its exit sign already in place. Beside Stair 2 is a protected room with a call station for people who wait, with doors to the corridor and to Stair 2. There are four dots. Dot 1 is at the corner where the corridor turns down. Stair 1 cannot be seen from the meeting room doors. Dot 2 is at the door of Stair 1, which leads outside. Dot 3 is at the corridor door of the stair to basement storage. Dot 4 is at the corridor door of the protected room.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Sign 1, at the corner of the corridor",
+          "shape": {
+            "x": 578,
+            "y": 180,
+            "w": 118,
+            "h": 40
+          },
+          "rationale": "People leaving the meeting rooms cannot see Stair 1, because the corridor turns. At the corner they need to know that the route continues and which way it goes."
+        },
+        {
+          "id": "2",
+          "label": "Sign 2, at the door of Stair 1",
+          "shape": {
+            "x": 578,
+            "y": 310,
+            "w": 118,
+            "h": 40
+          },
+          "rationale": "This door is the exit itself, and it is straight ahead of people who have turned the corner. The word alone is enough."
+        },
+        {
+          "id": "3",
+          "label": "Sign 3, at the door of the stair to the basement storage room",
+          "shape": {
+            "x": 322,
+            "y": 8,
+            "w": 118,
+            "h": 40
+          },
+          "rationale": "In a hurry, people could take this stair for a way out and end up in a basement with no exit. The sign has to stop them."
+        },
+        {
+          "id": "4",
+          "label": "Sign 4, at the corridor door of the protected room",
+          "shape": {
+            "x": 214,
+            "y": 380,
+            "w": 118,
+            "h": 40
+          },
+          "rationale": "People who cannot use the stairs need to find this room and know its purpose. An ordinary exit sign would not explain it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "exit",
+          "label": "EXIT"
+        },
+        {
+          "id": "arrow",
+          "label": "EXIT with arrow"
+        },
+        {
+          "id": "noexit",
+          "label": "NO EXIT"
+        },
+        {
+          "id": "refuge",
+          "label": "AREA OF REFUGE"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "arrow": "1",
+        "exit": "2",
+        "noexit": "3",
+        "refuge": "4"
+      }
+    },
+    "explanation": "Walk the plan as a stranger would. At a door that is an exit, the sign names it. Where the route turns and the exit is out of sight, the sign points the way. A door that could be mistaken for an exit needs a sign that says it is not one. A protected waiting place needs a sign so that people can find it.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "209-212",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2221",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A storage building will become a taproom with a music hall. A junior designer has drafted this code summary. Which line should be corrected FIRST, so that the lines that depend on it can then be redone only once?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-2-code-summary.svg",
+      "alt": "Table titled Code summary, first draft: taproom and music hall. It has three columns: item, entry and basis. Line A, adopted codes: city list and amendments, from the code department this month. Line B, occupancy: storage, same as the last tenant. Line C, occupant load: area by storage factor, from the factor table and measured area. Line D, exits: keep the two doors, based on the occupant load above. Line E, toilets: keep the one toilet room, based on the occupant load above.",
+      "width": 700,
+      "height": 400,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Line A, adopted codes",
+          "shape": {
+            "x": 28,
+            "y": 99,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The city confirmed this line recently, and it includes the amendments. It is a sound start for the rest of the review."
+        },
+        {
+          "id": "B",
+          "label": "Line B, occupancy",
+          "shape": {
+            "x": 28,
+            "y": 157,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The use is changing from storage to food, drink and live music, so the last tenant's class cannot simply be carried over. The occupant load, exits and toilets all rest on this line."
+        },
+        {
+          "id": "C",
+          "label": "Line C, occupant load",
+          "shape": {
+            "x": 28,
+            "y": 215,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The load is wrong because it uses the storage factor. That factor came from the class in the line above, so a new load now would still rest on an unsettled class."
+        },
+        {
+          "id": "D",
+          "label": "Line D, exits",
+          "shape": {
+            "x": 28,
+            "y": 273,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "The two doors may not be enough for a crowd. That cannot be checked until the occupant load is right, and the load depends on an earlier line."
+        },
+        {
+          "id": "E",
+          "label": "Line E, toilets",
+          "shape": {
+            "x": 28,
+            "y": 331,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "One toilet room is probably too little for a taproom. The count depends on the use and the occupant load, so it comes later."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Code research runs in a chain: jurisdiction, occupancy, occupant load, then exits and fixtures. An error near the start repeats in every later line. Look for the earliest line that has a weak basis, correct it, and then work down the page.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "63",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100, 501",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2222",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "One exit route from a comedy club passes through a door, along a corridor and down a stair. For this exercise only, use these made-up factors: 0.4 inch of clear width per person for doors and corridors, and 0.6 inch per person for stairs. The door has 34 inches of clear width, the corridor 60 inches and the stair 48 inches. How many people can this route serve?",
+    "steps": [
+      "Door: 34 ÷ 0.4 = 85 people",
+      "Corridor: 60 ÷ 0.4 = 150 people",
+      "Stair: 48 ÷ 0.6 = 80 people",
+      "The route serves the lowest of the three: 80 people"
+    ],
+    "answer": {
+      "value": 80,
+      "unit": "people",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "explanation": "Everyone on the route must pass through every part of it, so the part with the lowest capacity sets the limit. The narrowest part is not always that one. Here the door is narrower than the stair, but people move more slowly on stairs, so the stair needs more width per person and serves fewer people.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "188-189, 195",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2223",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A museum is replacing two steps between its lobby and gallery with one gentle slope that every visitor will use. The gallery floor is 9 inches higher than the lobby. The museum's own universal design standard asks for 24 inches of horizontal run for each inch of rise, plus a level landing 5 feet long at the top and at the bottom. What total horizontal length should the designer reserve for the slope and both landings?",
+    "steps": [
+      "Slope: 9 inches of rise × 24 = 216 inches",
+      "216 inches ÷ 12 = 18 feet",
+      "Landings: 2 × 5 feet = 10 feet",
+      "Total: 18 + 10 = 28 feet"
+    ],
+    "answer": {
+      "value": 28,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "Work out the slope first, then add the level parts, because landings use floor area too. One route for every visitor takes more length than a pair of steps, so reserve the space while the layout can still change. The client's standard is separate from the code, which must also be checked.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 3, section 3.6 (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22",
+        "page": "Booklet 3, 25-26"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  }
+]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect x="0" y="0" width="700" height="400" fill="#fff"/>
+<text x="20" y="34" font-size="18" font-weight="600">Code summary, first draft: taproom and music hall</text>
+<rect x="20" y="52" width="660" height="38" fill="#e8ecea"/>
+<g font-weight="600"><text x="90" y="76">Item</text><text x="230" y="76">Entry</text><text x="450" y="76">Basis</text></g>
+<g fill="none" stroke="#7b8984" stroke-width="1.5">
+<rect x="20" y="52" width="660" height="328"/>
+<path d="M20 90H680M20 148H680M20 206H680M20 264H680M20 322H680M80 52V380M220 52V380M440 52V380"/>
+</g>
+<text x="90" y="124">Adopted codes</text><text x="230" y="124">City list and amendments</text><text x="450" y="124">Code department, this month</text>
+<text x="90" y="182">Occupancy</text><text x="230" y="182">Storage</text><text x="450" y="182">Same as the last tenant</text>
+<text x="90" y="240">Occupant load</text><text x="230" y="240">Area by storage factor</text><text x="450" y="240">Factor table, measured area</text>
+<text x="90" y="298">Exits</text><text x="230" y="298">Keep the two doors</text><text x="450" y="298">Occupant load above</text>
+<text x="90" y="356">Toilets</text><text x="230" y="356">Keep the one toilet room</text><text x="450" y="356">Occupant load above</text>
+</svg>
