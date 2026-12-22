@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect x="0" y="0" width="700" height="400" fill="#fff"/>
+<g fill="none" stroke="#1d2624" stroke-width="6"><path d="M670 30H30V300H200V262M200 226V30M200 190H420M456 190H670V30M200 300H670"/></g>
+<path d="M200 226H164A36 36 0 0 0 200 262M420 190V154A36 36 0 0 1 456 190" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<g stroke="#7b8984" stroke-width="1.2" fill="none"><path d="M46 60H150M46 74H150M46 88H150M46 102H150M46 116H150M46 130H150M98 46V130"/></g>
+<g stroke="#7b8984" stroke-width="1.5" fill="#f3f5f4"><rect x="500" y="80" width="120" height="50" rx="6"/></g>
+<text x="42" y="288">Exit stair</text><text x="222" y="60">Meeting room</text><text x="222" y="286">Corridor</text><text x="660" y="218" text-anchor="end">To second exit stair</text>
+<rect x="200" y="322" width="470" height="62" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5"/><text x="222" y="358">Not allowed in this building</text>
+</svg>

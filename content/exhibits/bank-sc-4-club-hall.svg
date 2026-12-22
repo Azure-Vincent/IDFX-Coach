@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect x="0" y="0" width="700" height="480" fill="#fff"/>
+<path d="M130 50H562V374H247M229 374H130V50" fill="none" stroke="#1d2624" stroke-width="7" stroke-linecap="square"/>
+<path d="M229 374V392A18 18 0 0 0 247 374" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<g stroke="#7b8984" stroke-width="1" fill="none"><path d="M238 395V466M394 395V424M436 395V446M544 395V466M85 266H108M85 374H122M130 382V424"/></g>
+<path d="M130 414L238 414" stroke="#1d2624" stroke-width="1.2"/><path d="M130 408V420M238 408V420" stroke="#1d2624" stroke-width="1.2"/><text x="184.0" y="408" text-anchor="middle">18 ft</text>
+<path d="M238 414L394 414" stroke="#1d2624" stroke-width="1.2"/><path d="M238 408V420M394 408V420" stroke="#1d2624" stroke-width="1.2"/><text x="316.0" y="408" text-anchor="middle">26 ft</text>
+<path d="M238 436L436 436" stroke="#1d2624" stroke-width="1.2"/><path d="M238 430V442M436 430V442" stroke="#1d2624" stroke-width="1.2"/><text x="337.0" y="430" text-anchor="middle">33 ft</text>
+<path d="M238 458L544 458" stroke="#1d2624" stroke-width="1.2"/><path d="M238 452V464M544 452V464" stroke="#1d2624" stroke-width="1.2"/><text x="391.0" y="452" text-anchor="middle">51 ft</text>
+<path d="M92 266L92 374" stroke="#1d2624" stroke-width="1.2"/><path d="M86 266H98M86 374H98" stroke="#1d2624" stroke-width="1.2"/><text x="84" y="325.0" text-anchor="end">18 ft</text>
+<path d="M130 28L562 28" stroke="#1d2624" stroke-width="1.2"/><path d="M130 22V34M562 22V34" stroke="#1d2624" stroke-width="1.2"/><text x="346.0" y="22" text-anchor="middle">72 ft</text>
+<path d="M590 50V374M584 50H596M584 374H596" stroke="#1d2624" stroke-width="1.2" fill="none"/><text x="600" y="217">54 ft</text>
+<text x="346" y="190" text-anchor="middle" font-size="17">Club hall</text><text x="346" y="214" text-anchor="middle">140 people</text><text x="238" y="350" text-anchor="middle">Door 1</text>
+<text x="60" y="120" text-anchor="middle">Outdoors</text><text x="60" y="444" text-anchor="middle">Outdoors</text>
+</svg>

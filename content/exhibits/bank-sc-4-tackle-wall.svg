@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect x="0" y="0" width="700" height="390" fill="#fff"/>
+<path d="M20 30H680M20 340H680" stroke="#1d2624" stroke-width="2.5"/><path d="M20 30V340M680 30V340" stroke="#7b8984" stroke-width="1.2"/>
+<g stroke="#1d2624" stroke-width="2" fill="#f3f5f4"><rect x="40" y="110" width="84" height="230"/><rect x="150" y="110" width="116" height="230"/><rect x="292" y="110" width="112" height="124"/><rect x="430" y="132" width="104" height="102"/><rect x="560" y="110" width="104" height="180"/></g>
+<g stroke="#7b8984" stroke-width="1.3" fill="none"><rect x="48" y="118" width="68" height="222"/><path d="M208 118V332M158 118H258V332H158ZM300 118H396V226H300ZM348 118V226M438 140H526V226H438ZM560 155H664M560 200H664M560 245H664"/><circle cx="108" cy="236" r="3"/></g>
+<g text-anchor="middle"><text x="82" y="366">Door</text><text x="208" y="366">Rod cabinet</text><text x="348" y="366">Window</text><text x="482" y="366">Notice board</text><text x="612" y="366">Reel shelves</text></g>
+</svg>

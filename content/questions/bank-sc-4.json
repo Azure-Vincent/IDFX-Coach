@@ -1,0 +1,1597 @@
+[
+  {
+    "id": "SC-2401",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-264",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The range is wide and low. Its whole ceiling will be covered with narrow wood boards of one color. Which layout of the boards BEST expresses the approved concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rows across the range, parallel to the shooting line, in an even rhythm from front to back",
+        "rationale": "The rhythm is calm, but every row crosses the direction of the concept. The eye is led from side wall to side wall."
+      },
+      {
+        "id": "b",
+        "text": "A zigzag of diagonal rows across the range, to add energy to a low ceiling",
+        "rationale": "Diagonals are lively and suggest movement in changing directions. That works against a calm, single line."
+      },
+      {
+        "id": "c",
+        "text": "Long rows that run without a break from the lounge doorway toward the targets",
+        "rationale": "The rows lead the eye along the path of the arrow, from the entry to the target. They stay quiet because they are even and unbroken."
+      },
+      {
+        "id": "d",
+        "text": "Rings around the middle of the range, to echo the circles on the target faces",
+        "rationale": "The rings copy a symbol but pull attention to the center of the ceiling. They say nothing about a line from the door to the target."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A line has direction, and people read that direction at once. Boards that run the way the arrow flies make the concept visible without a word or a symbol. The same boards turned across the room, zigzagged or bent into rings would each tell the eye to do something else.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Line",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2402",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-264",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Guests often walk into the range while others are shooting. They must stop at the waiting line until the instructor calls them. Which approach would BEST help a first-time guest do this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Change the floor color and texture at the line, and set a short \"Wait here\" sign beside it",
+        "rationale": "The limit can be seen and felt at the place where the guest must stop, and the sign gives one short instruction there."
+      },
+      {
+        "id": "b",
+        "text": "Post the full range rules on a large board in the lounge, where all guests pass on their way in",
+        "rationale": "A guest has to read, understand and remember a long text, then connect it with a line that they have not yet seen."
+      },
+      {
+        "id": "c",
+        "text": "Hang a large \"Danger\" sign over the targets, since everyone in the range looks that way",
+        "rationale": "The sign names a risk but does not say where to stop. It also adds a loud element behind the targets, which must stay calm."
+      },
+      {
+        "id": "d",
+        "text": "Ask the instructor to explain the line at the start of each class, and leave the floor plain",
+        "rationale": "Guests walk in before a class starts and while the instructor is busy. Nothing in the room tells them where to stop."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Put the message where the action happens. A clear change in the floor marks the limit before anyone reads a word, and a short sign explains it. Long rules read earlier, or a sign far away, do not help at the moment when the guest must stop.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "14"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, interior signs section (Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-3-1"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2403",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "vignetteId": "VG-264",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The club hall beside the lounge (Group A-3) needs two exit doorways. Door 1 is fixed. The club wants Door 2 as close to Door 1 as the code allows, to keep the other walls free for displays. The building is fully sprinklered. For that case the 2021 IBC requires a distance between the two doorways of at least one third of the longest diagonal of the area served. All four positions lead outdoors, each doorway is 3 feet wide, and dimensions run to the center of each doorway. Which position should the designer choose?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-4-club-hall.svg",
+      "alt": "Plan of a rectangular club hall for 140 people, 72 feet wide and 54 feet deep. Door 1 is in the bottom wall, 18 feet from the lower left corner. Four numbered positions for Door 2 are marked. Position 1 is in the left wall, 18 feet up from the same corner. Positions 2, 3 and 4 are in the bottom wall to the right of Door 1, at 26 feet, 33 feet and 51 feet from it. The bottom and left walls face outdoors.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Position 1, left wall, 18 feet up from the corner",
+          "shape": {
+            "x": 112,
+            "y": 248,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "Along the walls it is 36 feet from Door 1, but the code measures in a straight line. That line is only about 25 1/2 feet, less than 30."
+        },
+        {
+          "id": "2",
+          "label": "Position 2, bottom wall, 26 feet from Door 1",
+          "shape": {
+            "x": 376,
+            "y": 356,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "This is the nearest position on the same wall, but 26 feet is less than one third of the 90-foot diagonal."
+        },
+        {
+          "id": "3",
+          "label": "Position 3, bottom wall, 33 feet from Door 1",
+          "shape": {
+            "x": 418,
+            "y": 356,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "The hall's diagonal is 90 feet, so the doorways must be at least 30 feet apart. At 33 feet this position passes, and it is the nearest one that does."
+        },
+        {
+          "id": "4",
+          "label": "Position 4, bottom wall, 51 feet from Door 1",
+          "shape": {
+            "x": 526,
+            "y": 356,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "It passes the test with room to spare, and equals more than half the diagonal. The club asked for the closest position that is allowed, and a nearer one also passes."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Work out the diagonal first: the square root of 72 squared plus 54 squared is 90 feet, and one third is 30 feet. Then measure straight from door to door, because one fire can block two doors that are close together, however long the walk along the walls is. The distance around a corner always looks better than it is.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1",
+        "statement": "Where two exits or exit access doorways are required in a building with sprinklers throughout, they must be at least one third of the longest overall diagonal of the area served apart, measured in a straight line. Without sprinklers the share is one half.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1.1",
+        "statement": "The distance may be measured to any point along the width of a doorway. With doorways 3 feet wide, positions 1 and 2 stay under 30 feet even between the far edges.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1007.1.1 and 1007.1.1.1, printed page 10-8",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "198",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": true,
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2404",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-264",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The designer has 30 minutes at the members' evening, before the vote. What is the BEST way to begin the presentation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Show the most striking color view of the lounge, to win interest before the plan appears",
+        "rationale": "The last meeting was lost to a debate about chair colors. A finished color view invites the same talk and hides the question for the vote."
+      },
+      {
+        "id": "b",
+        "text": "Recall the approved goals, then follow a first-time guest through the plan",
+        "rationale": "The goals give members a fair way to judge, and the walk shows how the layout meets them. Both lead straight to the vote."
+      },
+      {
+        "id": "c",
+        "text": "Go through the drawings in sheet order, and take comments after each one",
+        "rationale": "Sheet order suits a construction set, not this audience. With comments after each sheet, the time may run out before the layout is clear."
+      },
+      {
+        "id": "d",
+        "text": "Explain the exits, sprinklers and toilet counts that led to the present layout",
+        "rationale": "These facts matter, but members did not ask about them. The vote is about whether the layout meets the goals."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Open with the goals that the members will use to judge the layout, then let them see the layout through the eyes of a guest. The drawings then answer a question that the audience already has.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Communicating the Program, Presentation Techniques",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Stating the Problem",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service, 2019)",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22",
+        "page": "50"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2405",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The board of a therapeutic riding center has praised a schematic plan. One approved goal promises nervous riders a quiet place to wait. Checking the plan against the goals, the designer sees that the quiet seats stand on the only path to the arena. Nobody else has noticed. The final schematic review is next week. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the approved layout, and choose high-backed seats and soft light for this spot later",
+        "rationale": "Seat backs and light do not move the traffic. The goal would still fail, and the center would not know it."
+      },
+      {
+        "id": "b",
+        "text": "Move the seats in the next drawing set, since the change only brings the plan back to the goals",
+        "rationale": "The intent is good, but the board has praised one plan and would receive another. Changes to what the client has seen should be shown to them."
+      },
+      {
+        "id": "c",
+        "text": "Leave the plan as it is, because the board has seen it and raised no objection",
+        "rationale": "The board trusted the designer to check the plan. Silence from people who missed the problem is not approval of it."
+      },
+      {
+        "id": "d",
+        "text": "Point out the gap at the review, and bring a sketch that moves the seats",
+        "rationale": "The board learns that a goal is not met, sees a solution, and can decide while a change is still easy."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Praise for a plan is not proof that it meets the goals. The designer is the person who checks, so a gap found in that check goes to the client openly, with a way to fix it. In the schematic phase, seats can still be moved with little effort.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Stating the Problem",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 21, introduction",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2406",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A museum of pipe organs has approved the concept \"a held breath, then a full sound.\" The hall with the largest organ is 40 feet high and full of daylight. Which arrival sequence would BEST express the concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A low, narrow, dimly lit passage that opens straight into the tall, bright hall",
+        "rationale": "The passage holds visitors back, and the hall releases them. The strong contrast gives the \"full sound\" its force."
+      },
+      {
+        "id": "b",
+        "text": "A tall, bright entry room like the hall, so that visitors feel the grandeur from the door",
+        "rationale": "The effect starts too early. With no quiet moment before it, the hall is only more of the same."
+      },
+      {
+        "id": "c",
+        "text": "A chain of rooms, each slightly taller and brighter, so that the change is hardly noticed",
+        "rationale": "The change happens, but it is spread so thin that nobody feels it. The concept asks for a pause and then a clear moment."
+      },
+      {
+        "id": "d",
+        "text": "A passage with a mural of organ pipes, as high and bright as the hall that follows",
+        "rationale": "The mural tells visitors about the subject. The space itself does not change, so the idea stays a picture."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A concept about a change needs a change in the space. People judge height and light against what they have just left, so a low, dim passage makes the tall hall feel taller and brighter. If the two spaces are alike, or the change is too gentle to notice, nothing is released.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Contrast and Variety",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2407",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The concept for a fishing tackle shop is \"one long horizon.\" On each wall, the tops of all items should line up at one height, while the items below may differ in size. Which item on this wall should the designer revise?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-4-tackle-wall.svg",
+      "alt": "Elevation of one shop wall with five items from left to right. The door is 84 inches high. The rod cabinet stands on the floor and is 84 inches high. The window runs from 39 to 84 inches above the floor. The notice board runs from 39 to 76 inches. The reel shelves hang on the wall from 18 to 84 inches.",
+      "width": 700,
+      "height": 390,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, door",
+          "shape": {
+            "x": 60,
+            "y": 180,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The top of the door is at 84 inches, level with the cabinet beside it."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, rod cabinet",
+          "shape": {
+            "x": 188,
+            "y": 180,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The cabinet is the largest item, but its top is at 84 inches, on the common line."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, window",
+          "shape": {
+            "x": 328,
+            "y": 160,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The window starts well above the floor, which the concept allows. Its top is at 84 inches."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, notice board",
+          "shape": {
+            "x": 462,
+            "y": 164,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The bottom of the board lines up with the window, but its top is 8 inches below the common line. It makes a dip in the horizon."
+        },
+        {
+          "id": "5",
+          "label": "Item 5, reel shelves",
+          "shape": {
+            "x": 592,
+            "y": 180,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "The bottom of the shelves is at its own height, which the concept allows. The top is at 84 inches."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "Different things look as if they belong together when they share one clear feature. Here the shared feature is the top edge. Check that edge first, and let the rest vary, because the variety keeps the wall from being dull.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Harmony and Unity",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Rhythm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2408",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A kayak shop has a large oval test tank. Its position is fixed, close to one long wall of a rectangular room. The curve leaves two awkward corners against that wall, where loose racks have collected clutter. The shop has no closed storage. The tank should be the one clear feature of the room. Which change would do the MOST for the room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the racks, and paint them and the corners in the same pale color as the wall",
+        "rationale": "The corners would stand out less, but the clutter and the odd shapes stay, and the shop still has no closed storage."
+      },
+      {
+        "id": "b",
+        "text": "Put a tall, lit glass display case in each corner, to give the corners a purpose",
+        "rationale": "The corners gain a use, but two bright cases compete with the tank, and stock still has nowhere to go."
+      },
+      {
+        "id": "c",
+        "text": "Fill both corners with closed storage, with fronts that follow the curve of the tank",
+        "rationale": "The clutter disappears behind doors, the shop gains storage, and the room now seems to be shaped around the tank."
+      },
+      {
+        "id": "d",
+        "text": "Clear both corners, and leave them empty so that the tank stands free",
+        "rationale": "The tank would be easier to see, but the odd shapes remain as wasted floor, and the racks and stock have no place."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The space left over around a form is part of the design too. Here the leftover corners can take the storage that the shop lacks, and the shape of the storage can repeat the curve of the tank. One move solves the clutter, the need and the odd shape.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Volume",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Harmony and Unity",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2409",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A photo mural for a bus drivers' canteen must keep its proportion of 3 wide to 2 high. The wall is 12 feet wide and 8 feet high. At least 12 inches of bare wall must stay on all four sides. What is the width of the largest mural that fits?",
+    "steps": [
+      "Free width: 144 - 24 = 120 inches",
+      "Free height: 96 - 24 = 72 inches",
+      "At the full free width, the height would be 120 × 2 ÷ 3 = 80 inches, which is more than 72, so the height sets the limit",
+      "Width at 72 inches high: 72 × 3 ÷ 2 = 108 inches"
+    ],
+    "answer": {
+      "value": 108,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "A shape with a fixed proportion grows until it meets the first limit. Test both directions. Here the height runs out first, so the mural cannot use the full width that is free, and the side margins become wider than the minimum.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Proportion",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2410",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A three-story self-storage building has one elevator. On each floor, a long corridor runs from the elevator with units on both sides. A new wing will later extend each corridor at its far end. Customers come alone, with only a unit number on their phone. Which numbering plan would help them BEST, now and later?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One run of numbers through the whole building, rising from the elevator on each floor",
+        "rationale": "Customers cannot tell from the number which floor to choose. When the first floor grows, its new numbers will not follow on."
+      },
+      {
+        "id": "b",
+        "text": "A letter for the size of the unit, then a number within that size on each floor",
+        "rationale": "The size matters when a unit is rented, not when it is looked for. Units of one size are scattered, so the numbers jump along the corridor."
+      },
+      {
+        "id": "c",
+        "text": "The floor digit first, then numbers that rise from the far end toward the elevator",
+        "rationale": "The pattern is clear today, but the lowest number stands where the wing will join. New units would need new numbers before it."
+      },
+      {
+        "id": "d",
+        "text": "The floor digit first, then numbers that rise from the elevator, odd and even on opposite sides",
+        "rationale": "The number leads to the floor, then the direction, then the side. The wing can continue the count at the far end."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A number can work as a direction if it follows the building. The first digit names the floor, the numbers rise along the route from the point of arrival, and odd and even tell people which side to watch. Growth belongs at the end where the building will grow, so that no unit has to be renamed.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards for Military Health System Facilities (Defense Health Agency, 2022)",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-22",
+        "page": "26"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2411",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A new three-story building will house a language school for adults (Group B). The occupant loads are 150 on the first floor, 340 on the second and 260 on the third. Two equal exit stairs serve both upper floors and lead outdoors at the first floor. The building has sprinklers but no voice alarm system, so the 2021 IBC asks for 0.3 inch of stair width per person, and never less than 44 inches. How wide must each stair be between the second and first floors, if each takes half of the load?",
+    "steps": [
+      "Each story counts alone, so the largest story above sets the width: 340 people",
+      "People for each stair: 340 ÷ 2 = 170",
+      "170 × 0.3 inch = 51 inches",
+      "51 inches is more than the 44-inch minimum, so it governs"
+    ],
+    "answer": {
+      "value": 51,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "The code looks at the stories one at a time and does not add their loads together for a stair. The largest single story that uses the stair sets the width from there down. Adding the floors together would make the stair much too large. The result is then compared with the fixed minimum.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.3.1",
+        "statement": "Stair width is the occupant load times 0.3 inch, unless the building has both sprinklers and an emergency voice/alarm system. Where a stair serves several stories, each story is considered alone.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-4",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1011.2",
+        "statement": "An egress stair is at least 44 inches wide, or 36 inches where it serves fewer than 50 people.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-22",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.3.1 and 1011.2, printed pages 10-4 and 10-22",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "188-189",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": true,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked, code section read in the 2021 IBC."
+    }
+  },
+  {
+    "id": "SC-2412",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A sprinklered building will have four small office suites (Group B). The owner wants one doorway from each suite to the corridor. For this use, the 2021 IBC allows a single doorway only if the suite holds no more than 49 people and the common path of travel is no longer than 100 feet. Dashed lines show the walking route from the farthest point of each suite. Which suite needs a second doorway?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-4-suite-floor.svg",
+      "alt": "Plan of four office suites on both sides of a corridor. Each has one doorway to the corridor and a dashed walking route from its farthest corner. Suite 1, upper left: 40 people, route of 45 feet and then 43 feet. Suite 2, upper right: 24 people, route of 65 feet and then 43 feet. Suite 3, lower left: 49 people, route of 44 feet and then 26 feet. Suite 4, lower right: 36 people, route of 68 feet and then 26 feet.",
+      "width": 700,
+      "height": 400,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Suite 1, upper left",
+          "shape": {
+            "x": 70,
+            "y": 100,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "It holds 40 people and the route is 45 + 43 = 88 feet. Both tests are met."
+        },
+        {
+          "id": "2",
+          "label": "Suite 2, upper right",
+          "shape": {
+            "x": 530,
+            "y": 100,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "It has the fewest people, but the route is 65 + 43 = 108 feet. That is more than 100, so one doorway is not enough."
+        },
+        {
+          "id": "3",
+          "label": "Suite 3, lower left",
+          "shape": {
+            "x": 70,
+            "y": 284,
+            "w": 60,
+            "h": 40
+          },
+          "rationale": "The load of 49 is right at the limit, which still passes. The route is 44 + 26 = 70 feet."
+        },
+        {
+          "id": "4",
+          "label": "Suite 4, lower right",
+          "shape": {
+            "x": 530,
+            "y": 284,
+            "w": 60,
+            "h": 40
+          },
+          "rationale": "One leg of the route is the longest on the plan, but the whole route is 68 + 26 = 94 feet, and 36 people is within the limit."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "A space with one way out must pass two tests, people and distance, and failing either one is enough. Measure the distance as people walk, not across the furniture. A suite with few people can still be so long that a fire near the door would trap someone at the far end.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1006.2.1 and Table 1006.2.1",
+        "statement": "A Group B space in a sprinklered building may have one exit or exit access doorway if its load is not more than 49 and its common path of egress travel is not more than 100 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5 and 10-6",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "185, 204-205",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": true,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked, code section read in the 2021 IBC."
+    }
+  },
+  {
+    "id": "SC-2413",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Four full-height wall panels were tested by ASTM E84 for an upper floor of a four-story office building (Group B) without sprinklers. The 2021 IBC asks here for Class A in exit stairs, Class B in corridors and Class C in rooms. The flame spread limits are 25 for Class A, 75 for Class B and 200 for Class C. In every class, the smoke-developed index may not pass 450. Better classes cost more, so each place gets the panel that just meets its class. Place each panel by its test results.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-4-office-floor.svg",
+      "alt": "Plan of part of an office floor. An enclosed exit stair is at the left. Its door opens from a corridor that runs to the right, toward a second exit stair. A meeting room is above the corridor. There are four places. Place 1 is inside the exit stair. Place 2 is in the corridor. Place 3 is in the meeting room. Place 4 is a box below the plan for a panel that is not allowed in this building.",
+      "width": 700,
+      "height": 400,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Place 1, inside the exit stair",
+          "shape": {
+            "x": 38,
+            "y": 196,
+            "w": 154,
+            "h": 44
+          },
+          "rationale": "The stair needs Class A. Flame 24 is within 25, and smoke 430 is within 450."
+        },
+        {
+          "id": "2",
+          "label": "Place 2, corridor",
+          "shape": {
+            "x": 330,
+            "y": 222,
+            "w": 154,
+            "h": 44
+          },
+          "rationale": "The corridor needs Class B. Flame 70 is over the Class A limit but within 75, and smoke 300 is within 450."
+        },
+        {
+          "id": "3",
+          "label": "Place 3, meeting room",
+          "shape": {
+            "x": 242,
+            "y": 84,
+            "w": 154,
+            "h": 44
+          },
+          "rationale": "The room needs only Class C. Flame 140 is within 200, and smoke 400 is within 450."
+        },
+        {
+          "id": "4",
+          "label": "Place 4, not allowed in this building",
+          "shape": {
+            "x": 460,
+            "y": 331,
+            "w": 154,
+            "h": 44
+          },
+          "rationale": "Flame 10 is the best of the four, but smoke 500 is over the limit that applies to every class."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "p1",
+          "label": "Flame 140, smoke 400"
+        },
+        {
+          "id": "p2",
+          "label": "Flame 10, smoke 500"
+        },
+        {
+          "id": "p3",
+          "label": "Flame 24, smoke 430"
+        },
+        {
+          "id": "p4",
+          "label": "Flame 70, smoke 300"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "p1": "3",
+        "p2": "4",
+        "p3": "1",
+        "p4": "2"
+      }
+    },
+    "explanation": "Read both numbers of an E84 result. The flame spread index sorts materials into classes, but the smoke-developed index has one limit for all of them, so a panel with excellent flame spread can still be refused. The strictest class then goes to the protected stair, where everyone must pass, and the lightest to the rooms.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.1.2",
+        "statement": "Flame spread index: Class A 0 to 25, Class B 26 to 75, Class C 76 to 200. The smoke-developed index is 0 to 450 in all three classes.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-1",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 803.13",
+        "statement": "Group B without sprinklers: Class A in interior exit stairways, Class B in corridors, Class C in rooms. Lower classes are allowed in exits of buildings under three stories, so the item uses four stories.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-3",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2 and Table 803.13, printed pages 8-1 and 8-3",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "427",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": true,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked, code section read in the 2021 IBC."
+    }
+  },
+  {
+    "id": "SC-2414",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A crab house (Group A-2) will have 74 dining places on one level: tables in the main room, a long counter at the window, and tables on a terrace. All areas can be reached without steps. The 2021 IBC asks for at least 5 percent of the dining places to be accessible, and for these places to be spread throughout the facility. Which plan meets the code?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Three accessible places: one in the main room, one at the counter, one on the terrace",
+        "rationale": "The spread is right, but 3 of 74 is only about 4 percent. The share must be at least 5 percent, so the count rounds up."
+      },
+      {
+        "id": "b",
+        "text": "Four accessible places: two in the main room, one at the counter, one on the terrace",
+        "rationale": "Four of 74 is about 5.4 percent, and there is a place in each of the three areas."
+      },
+      {
+        "id": "c",
+        "text": "Six accessible places, all in the main room beside the entrance, where the route is shortest",
+        "rationale": "There are more than enough places, but they are not spread. Guests who need them could not sit at the window or on the terrace."
+      },
+      {
+        "id": "d",
+        "text": "Eight accessible places, all on the terrace, where the tables stand farthest apart",
+        "rationale": "The number is generous, but every accessible place is in one area, and it is outdoors. The code asks for them to be spread."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Two questions decide this: how many, and where. Five percent of 74 is 3.7, and since \"at least\" cannot be met by three, the count is four. The code also asks for accessible places to be spread through the facility. A guest who uses a wheelchair should have the same choice as anyone else, such as the window or the terrace.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1109.2.9.1",
+        "statement": "At least 5 percent of dining surfaces for seating and standing spaces, and at least one, must be accessible. They are spread throughout the facility on a level that an accessible route reaches.",
+        "confirmedIn": "2021 IBC, first printing, p. 11-11",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1109.2.9.1, printed page 11-11",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "467",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": true,
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2415",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A pet supply chain has a store plan that passed review in one state, where the 2021 IBC is in force. The next store will use the same plan in a city in another state. The city's website says that it has adopted the 2021 IBC too. What should the designer do FIRST, before relying on the plan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reuse the plan as it stands, since both places name the same edition of the code",
+        "rationale": "The edition is the same, but the enforced text may not be. The city can add, remove or change requirements."
+      },
+      {
+        "id": "b",
+        "text": "Check the plan against the newest edition of the IBC, as the safest version to follow",
+        "rationale": "A newer edition is not in force here and says nothing about what this city has changed."
+      },
+      {
+        "id": "c",
+        "text": "Send the first state's approval to the city, as proof that the plan meets the code",
+        "rationale": "An approval counts only where it was given. The new city reviews the plan under its own rules."
+      },
+      {
+        "id": "d",
+        "text": "Get the city's changes to the code, and check the plan against them",
+        "rationale": "The city enforces the model code as it has amended it, so these changes decide whether the plan still works."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A model code becomes law only when a state or city adopts it, and many change parts of it when they do. Two places can name the same edition and still enforce different rules. The local text is the one that the reviewer will use.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1, 6, 492",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2416",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A town will hold public meetings by daylight in an old boathouse. Many people who come lip-read or follow a sign language interpreter. The long wall facing the lake is all glass. The opposite long wall is plain. One end wall has a bright historic mural of boats, and the other holds the doors. The interpreter stands beside the speaker. Where should the two stand?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In front of the glass wall, so that people see the lake behind them",
+        "rationale": "With bright glass behind them, both people turn into dark shapes. Their faces and hands are hard to read."
+      },
+      {
+        "id": "b",
+        "text": "In front of the mural, so that people can find them at once",
+        "rationale": "The mural is easy to find, but its colors and shapes sit right behind the hands and faces that people must follow."
+      },
+      {
+        "id": "c",
+        "text": "In front of the plain wall, so that daylight falls on their faces",
+        "rationale": "The light comes from the front and the background is quiet, so lips, faces and hands stand out."
+      },
+      {
+        "id": "d",
+        "text": "In the middle of the room, so that nobody sits far from them",
+        "rationale": "The distance is short, but part of the audience would always be behind the two of them and could not see their faces."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "People who read lips and signs need to see faces and hands in good light, against something quiet. A window behind the speaker turns them into a dark outline, and a busy pattern competes with small movements of the hands. Daylight from the front, with a plain wall behind, gives the best view.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "21, 28"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2417",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The owner of a boxing gym has asked for four views from the computer model. The designer has set up six cameras on the plan. The black circle is the camera, and the shaded shape widens in the direction it looks. Place each requested view beside the camera that shows it. Two cameras are not needed.\nDesk on arrival: what a person sees on coming in.\nRing from office: what the coach sees from inside the office.\nRing from seats: what the audience sees.\nStreet from ring: what a boxer sees of the street.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-4-gym-cameras.svg",
+      "alt": "Plan of a boxing gym with six numbered cameras. The entrance is at the lower left, with the desk straight ahead of it. The ring is in the center, and a wide street window is in the bottom wall below the ring. The seats are to the right of the ring. Punching bags hang along the top wall. The office is in the upper left corner, with a window in its right wall. Camera 1 stands in the seats and looks up toward the punching bags. Camera 2 stands in the ring and looks down toward the street window. Camera 3 stands at the entrance and looks up toward the desk. Camera 4 stands in the office and looks right and down through the office window. Camera 5 stands behind the desk and looks down toward the entrance. Camera 6 stands in the seats and looks left.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Camera 1",
+          "shape": {
+            "x": 575,
+            "y": 46,
+            "w": 118,
+            "h": 42
+          },
+          "rationale": "This camera is in the seats, but it looks at the punching bags and not at the ring. It is not needed."
+        },
+        {
+          "id": "2",
+          "label": "Camera 2",
+          "shape": {
+            "x": 575,
+            "y": 112,
+            "w": 118,
+            "h": 42
+          },
+          "rationale": "It stands in the ring and looks through the wide window, which is what a boxer sees of the street."
+        },
+        {
+          "id": "3",
+          "label": "Camera 3",
+          "shape": {
+            "x": 575,
+            "y": 178,
+            "w": 118,
+            "h": 42
+          },
+          "rationale": "It stands at the entrance and looks into the gym, with the desk straight ahead."
+        },
+        {
+          "id": "4",
+          "label": "Camera 4",
+          "shape": {
+            "x": 575,
+            "y": 244,
+            "w": 118,
+            "h": 42
+          },
+          "rationale": "It stands inside the office and looks out through the office window to the ring."
+        },
+        {
+          "id": "5",
+          "label": "Camera 5",
+          "shape": {
+            "x": 575,
+            "y": 310,
+            "w": 118,
+            "h": 42
+          },
+          "rationale": "This camera looks from the desk to the entrance. That is the view of the staff, not of a person who comes in. It is not needed."
+        },
+        {
+          "id": "6",
+          "label": "Camera 6",
+          "shape": {
+            "x": 575,
+            "y": 376,
+            "w": 118,
+            "h": 42
+          },
+          "rationale": "It stands in the seats and looks left, straight at the ring."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "arrive",
+          "label": "Desk on arrival"
+        },
+        {
+          "id": "office",
+          "label": "Ring from office"
+        },
+        {
+          "id": "seats",
+          "label": "Ring from seats"
+        },
+        {
+          "id": "street",
+          "label": "Street from ring"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "arrive": "3",
+        "office": "4",
+        "seats": "6",
+        "street": "2"
+      }
+    },
+    "explanation": "A view needs a place to stand and a direction to look. Check both on the plan before you spend time on a rendering. A camera in the right place that looks the wrong way tells the client nothing, and so does one that looks the right way from a place where nobody stands.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service, 2019)",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22",
+        "page": "50-51"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2418",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "For a supper club in a basement, a designer has made a picture with an image generator. Its colors and mood are just right for the concept. It also shows tall arched windows and a 16-foot ceiling. The real room has no windows, and its ceiling is 8 feet high. The client meeting is tomorrow. How should the designer use the picture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rework it until the windows and the ceiling height match the real room, then show it",
+        "rationale": "The client can react to the colors and the mood without expecting windows or height that the basement cannot have."
+      },
+      {
+        "id": "b",
+        "text": "Show it as it is, and answer openly if the client asks about the windows or the ceiling",
+        "rationale": "The client may not ask. The designer knows that the picture is wrong, so it should not depend on a question."
+      },
+      {
+        "id": "c",
+        "text": "Show it as it is, with the words \"artist's impression\" printed small under the picture",
+        "rationale": "A general note does not say that the windows and the height are impossible. The client still sees a room that cannot be built."
+      },
+      {
+        "id": "d",
+        "text": "Show it as it is beside the floor plan, so that the client can compare the two",
+        "rationale": "A plan does not show ceiling height, and this leaves the client to find the error."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A picture makes a promise, whoever or whatever made it. A loose, early style is fine, but the space in the picture must be the space that the project has. Correct the room first, and then the picture can do its job of showing the mood.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service, 2019)",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22",
+        "page": "50"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2419",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A church hall serves breakfast in the morning, holds a sewing class in the afternoon and becomes a judo room at night. Volunteers move the furniture between uses. The designer wants one page that lets them see quickly what moves and what stays. What should the page show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One large plan with all three layouts drawn over each other, each in its own color",
+        "rationale": "Everything is on the page, but the lines cross and hide one another. Readers must pull the three layouts apart by themselves."
+      },
+      {
+        "id": "b",
+        "text": "Three perspective views, each from the spot where that layout looks its best",
+        "rationale": "Each view is attractive, but the viewpoint changes every time. Readers cannot tell whether a table moved or the viewer did."
+      },
+      {
+        "id": "c",
+        "text": "One finished color plan of the busiest layout, with a written list of the other two",
+        "rationale": "Only one layout can be seen. Volunteers would have to imagine the other two from words."
+      },
+      {
+        "id": "d",
+        "text": "Three small plans, same scale and direction, with the pieces that move shaded",
+        "rationale": "The room stays constant from plan to plan, so the only thing that changes on the page is the furniture that changes in the hall."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "To make a change easy to see, keep everything else the same. Three plans at one scale and in one direction let the eye jump between them, and shading leads it to the pieces that move. Change the view, the scale or the style, and readers have to work out what is really different.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Communicating the Program, Presentation Techniques",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2420",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer plans a computer animation of a walk through a covered market. The route is 180 feet long, and the camera moves at 3 feet per second. It also stops at three stalls for 4 seconds each. The animation uses 25 images per second, and the computer needs 40 seconds to render each image. For how many hours must the computer be reserved?",
+    "steps": [
+      "Walking time: 180 ÷ 3 = 60 seconds",
+      "Stops: 3 × 4 = 12 seconds",
+      "Length of the animation: 60 + 12 = 72 seconds",
+      "Images: 72 × 25 = 1,800",
+      "Render time: 1,800 × 40 = 72,000 seconds",
+      "72,000 ÷ 3,600 = 20 hours"
+    ],
+    "answer": {
+      "value": 20,
+      "unit": "hours",
+      "rounding": "Enter a whole number of hours.",
+      "tolerance": 0
+    },
+    "explanation": "A short film can take a long time to make, because every second is many separate images. Work it out before you promise a date. If the time is too long, shorten the route, cut the pauses or lower the finish of the images, and tell the client what they will get.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service, 2019)",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22",
+        "page": "50-51"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2421",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A model railway club will review a plan of its new rooms. Walls to be removed are drawn in red and walls to be built are drawn in green, all with the same solid line. Two members of the board cannot tell red from green. What is the BEST change to the drawing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a brighter red and a brighter green, so that the two sets of walls stand out more",
+        "rationale": "The walls stand out from the paper, but the two members still cannot tell one set from the other."
+      },
+      {
+        "id": "b",
+        "text": "Draw one set of walls dashed and the other solid, and show both line types in the key",
+        "rationale": "The line type now carries the meaning, so the plan can be read without seeing the colors."
+      },
+      {
+        "id": "c",
+        "text": "Add a larger color key beside the plan, with the words \"removed\" and \"new\" next to each color",
+        "rationale": "The words explain the colors, but the reader still has to match a color on the plan to a color in the key."
+      },
+      {
+        "id": "d",
+        "text": "Keep the drawing, and have the designer point out each wall while presenting it",
+        "rationale": "This helps for a moment in the meeting. The members cannot read the plan again later by themselves."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Never let color carry a message alone. A second difference, such as the type of line, works for people who see colors differently, for black-and-white prints and for poor projectors. The color can stay as an extra help.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide 1110-3-122, Design Guide for Interiors (U.S. Army Corps of Engineers; older document)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "section on perception of color, PDF page 26"
+      },
+      {
+        "id": "WEB",
+        "title": "Revised 508 Standards and 255 Guidelines (U.S. Access Board; written for information technology, cited for the principle)",
+        "url": "https://www.access-board.gov/ict/",
+        "openedOn": "2026-12-22",
+        "page": "section 410.1, Color Coding"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Demolition Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2422",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Eight weavers will share a new workshop. They do not agree on where the looms should stand, and none of them reads design software. The designer has one two-hour meeting with all eight. The room itself is still rented to someone else. The weavers want to try many layouts together. What should the designer bring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Color perspectives of the three layouts that the designer thinks work best",
+        "rationale": "Three finished views invite a vote on the designer's ideas. The weavers cannot try out their own."
+      },
+      {
+        "id": "b",
+        "text": "A detailed computer model on a laptop, with the designer making the changes",
+        "rationale": "Eight people would wait while one person works the model. The ideas would pass through the designer one at a time."
+      },
+      {
+        "id": "c",
+        "text": "A large printed plan of the room, with paper loom shapes cut to the same scale",
+        "rationale": "Everyone can stand around the plan, move the pieces and see at once what fits."
+      },
+      {
+        "id": "d",
+        "text": "Full-size cardboard looms, to be set out and moved around on a real floor",
+        "rationale": "Full-size pieces are good for testing reach, but the room is not free, and moving eight large shapes would use up the meeting."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Choose a tool that the whole group can use at the speed of the talk. Paper pieces on a plan are true to scale, cost nothing to move and belong to nobody, so every weaver can propose and change a layout. Finished drawings are for showing a choice, not for making one.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Conserve O Gram 4/11, Determining Museum Storage Space Requirements (National Park Service, 1997; older document)",
+        "url": "https://www.nps.gov/subjects/museums/upload/04-11_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "2"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Whole Building Design (Whole Building Design Guide)",
+        "url": "https://www.wbdg.org/article/resources/whole-building-design",
+        "openedOn": "2026-12-22",
+        "page": "Engage the Integrated Design Process, design charrette"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-2423",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A designer will turn an old stone lime kiln into a tea room. The round rooms lean, and the walls curve unevenly in every direction. No drawings exist. Built-in seats must fit closely against the stone. The site is open for one day, and there is money for a specialist. How should the designer record the rooms?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measure the width of each room with a tape at door height, and draw true circles",
+        "rationale": "The rooms are not true circles and they lean, so one width at one height would give a wrong shape everywhere else."
+      },
+      {
+        "id": "b",
+        "text": "Laser scan the rooms, and build the model from the points that the scan records",
+        "rationale": "The scan captures the uneven surfaces in one visit, and sections can be taken later at the height of the seats."
+      },
+      {
+        "id": "c",
+        "text": "Take wide photographs from the middle of each room, and shape the model by eye",
+        "rationale": "The photographs help memory, but a shape judged by eye is not close enough for seats that must fit the stone."
+      },
+      {
+        "id": "d",
+        "text": "Ask a land surveyor for a large-scale map of the site, and trace the outline of the kiln",
+        "rationale": "A map gives the outside outline from above. It says nothing about the inner walls or how they change with height."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Match the tool to the shape. A tape works well where walls are straight and a few dimensions describe the room. Where the surface changes at every point, a scan records many points in a short visit, and the model can be cut at any height for the seats.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Recording",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales and sources checked."
+    }
+  }
+]
