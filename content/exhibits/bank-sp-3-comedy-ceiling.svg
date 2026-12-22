@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 465" width="700" height="465" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="465" fill="#ffffff"/>
+<text x="160" y="28" text-anchor="middle" font-size="14" font-weight="600">Ceiling plan</text>
+<rect x="52" y="52" width="224" height="8" fill="#1d2624"/>
+<rect x="52" y="380" width="224" height="8" fill="#1d2624"/>
+<rect x="52" y="52" width="8" height="336" fill="#1d2624"/>
+<rect x="268" y="52" width="8" height="336" fill="#1d2624"/>
+<line x1="60" y1="140" x2="268" y2="140" stroke="#1d2624" stroke-width="1.2" />
+<line x1="60" y1="220" x2="268" y2="220" stroke="#1d2624" stroke-width="1.2" />
+<line x1="60" y1="300" x2="268" y2="300" stroke="#1d2624" stroke-width="1.2" />
+<line x1="235" y1="38" x2="235" y2="405" stroke="#1d2624" stroke-width="2.2" stroke-dasharray="22 5 5 5"/>
+<path d="M235 29L219 38L235 47Z" fill="#1d2624"/>
+<text x="252" y="43" text-anchor="middle" font-size="14" font-weight="600">A</text>
+<path d="M235 396L219 405L235 414Z" fill="#1d2624"/>
+<text x="252" y="410" text-anchor="middle" font-size="14" font-weight="600">A</text>
+<circle cx="330" cy="60" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M330 47L337 69L330 64L323 69Z" fill="#1d2624"/>
+<text x="330" y="40" text-anchor="middle" font-size="14" font-weight="600">N</text>
+<text x="500" y="150" text-anchor="middle" font-size="14" font-weight="600">Section A</text>
+<path d="M340 330V255V255H420V230H500V205H580V243H660V330Z" fill="#fff" stroke="#1d2624" stroke-width="7"/>
+<line x1="380" y1="266" x2="380" y2="288" stroke="#7b8984" stroke-width="1" />
+<line x1="380" y1="306" x2="380" y2="319" stroke="#7b8984" stroke-width="1" />
+<path d="M380 259L376 268L384 268Z" fill="#7b8984"/>
+<path d="M380 326L376 317L384 317Z" fill="#7b8984"/>
+<text x="380" y="302" text-anchor="middle" font-size="14" font-weight="400">9 ft 0 in.</text>
+<line x1="460" y1="241" x2="460" y2="288" stroke="#7b8984" stroke-width="1" />
+<line x1="460" y1="306" x2="460" y2="319" stroke="#7b8984" stroke-width="1" />
+<path d="M460 234L456 243L464 243Z" fill="#7b8984"/>
+<path d="M460 326L456 317L464 317Z" fill="#7b8984"/>
+<text x="460" y="302" text-anchor="middle" font-size="14" font-weight="400">12 ft 0 in.</text>
+<line x1="540" y1="216" x2="540" y2="288" stroke="#7b8984" stroke-width="1" />
+<line x1="540" y1="306" x2="540" y2="319" stroke="#7b8984" stroke-width="1" />
+<path d="M540 209L536 218L544 218Z" fill="#7b8984"/>
+<path d="M540 326L536 317L544 317Z" fill="#7b8984"/>
+<text x="540" y="302" text-anchor="middle" font-size="14" font-weight="400">15 ft 0 in.</text>
+<line x1="620" y1="254" x2="620" y2="288" stroke="#7b8984" stroke-width="1" />
+<line x1="620" y1="306" x2="620" y2="319" stroke="#7b8984" stroke-width="1" />
+<path d="M620 247L616 256L624 256Z" fill="#7b8984"/>
+<path d="M620 326L616 317L624 317Z" fill="#7b8984"/>
+<text x="620" y="302" text-anchor="middle" font-size="14" font-weight="400">10 ft 6 in.</text>
+<line x1="60" y1="445" x2="115" y2="445" stroke="#1d2624" stroke-width="2.2" stroke-dasharray="22 5 5 5"/>
+<text x="125" y="450" text-anchor="start" font-size="14" font-weight="400">Section cut; solid arrowheads point the way the view looks</text>
+</svg>

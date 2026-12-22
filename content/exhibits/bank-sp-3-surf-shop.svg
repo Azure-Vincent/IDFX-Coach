@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" width="700" height="410" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="410" fill="#ffffff"/>
+<circle cx="665" cy="55" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M665 42L672 64L665 59L658 64Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" /><text x="665" y="35" text-anchor="middle" font-size="14" font-weight="600" >N</text>
+<rect x="40" y="30" width="580" height="8" fill="#1d2624"/>
+<rect x="40" y="30" width="8" height="300" fill="#1d2624"/>
+<rect x="612" y="30" width="8" height="300" fill="#1d2624"/>
+<rect x="40" y="322" width="580" height="8" fill="#1d2624"/>
+<rect x="110" y="321" width="44" height="10" fill="#fff"/>
+<line x1="110" y1="326" x2="110" y2="282" stroke="#1d2624" stroke-width="2" />
+<path d="M110 282A44 44 0 0 1 154 326" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="300" y="130" width="26" height="26" fill="#1d2624"/>
+<text x="313" y="122" text-anchor="middle" font-size="14" font-weight="400" >Column, floor to ceiling</text>
+<rect x="90" y="90" width="120" height="34" fill="#fff" stroke="#1d2624" stroke-width="1" />
+<text x="150" y="80" text-anchor="middle" font-size="14" font-weight="400" >Counter, 3 ft high</text>
+<rect x="400" y="222" width="150" height="8" fill="#1d2624"/>
+<text x="475" y="212" text-anchor="middle" font-size="14" font-weight="400" >Partition, 3 ft 4 in. high</text>
+<rect x="440" y="38" width="172" height="52" fill="none" stroke="#1d2624" stroke-width="1.2" stroke-dasharray="8 5"/>
+<text x="526" y="110" text-anchor="middle" font-size="14" font-weight="400" >Shelf, 7 ft above floor</text>
+<rect x="230" y="250" width="90" height="40" fill="#fff" stroke="#1d2624" stroke-width="1" />
+<text x="275" y="240" text-anchor="middle" font-size="14" font-weight="400" >Bench, 18 in. high</text>
+<text x="40" y="362" text-anchor="start" font-size="14" font-weight="600" >Office line standard (plan cut 4 ft above the floor)</text>
+<rect x="40" y="382" width="40" height="8" fill="#1d2624"/>
+<text x="90" y="391" text-anchor="start" font-size="14" font-weight="400" >Cut by the plan</text>
+<line x1="225" y1="386" x2="265" y2="386" stroke="#1d2624" stroke-width="1" />
+<text x="275" y="391" text-anchor="start" font-size="14" font-weight="400" >Seen below the cut</text>
+<line x1="430" y1="386" x2="470" y2="386" stroke="#1d2624" stroke-width="1.2" stroke-dasharray="8 5"/>
+<text x="480" y="391" text-anchor="start" font-size="14" font-weight="400" >Above the cut</text>
+</svg>

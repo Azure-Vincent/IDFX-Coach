@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 390" width="700" height="390" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="390" fill="#ffffff"/>
+<text x="170" y="60" text-anchor="middle" font-size="14" font-weight="600" >Floor plan</text>
+<circle cx="345" cy="75" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M345 62L352 84L345 79L338 84Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" /><text x="345" y="55" text-anchor="middle" font-size="14" font-weight="600" >N</text>
+<rect x="20" y="80" width="300" height="8" fill="#1d2624"/>
+<rect x="20" y="292" width="300" height="8" fill="#1d2624"/>
+<rect x="20" y="80" width="8" height="220" fill="#1d2624"/>
+<rect x="312" y="80" width="8" height="220" fill="#1d2624"/>
+<rect x="45" y="79" width="36" height="10" fill="#fff"/>
+<line x1="45" y1="84" x2="45" y2="48" stroke="#1d2624" stroke-width="2" />
+<path d="M45 48A36 36 0 0 1 81 84" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="45" y="291" width="36" height="10" fill="#fff"/>
+<line x1="45" y1="296" x2="45" y2="332" stroke="#1d2624" stroke-width="2" />
+<path d="M45 332A36 36 0 0 0 81 296" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="120" y="88" width="110" height="26" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5" />
+<rect x="120" y="266" width="110" height="26" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5" />
+<text x="175" y="106" text-anchor="middle" font-size="14" font-weight="400" >Counter</text>
+<text x="175" y="284" text-anchor="middle" font-size="14" font-weight="400" >Counter</text>
+<rect x="270" y="88" width="42" height="30" fill="#c9d1ce" stroke="#1d2624" stroke-width="1.5" />
+<rect x="270" y="262" width="42" height="30" fill="#c9d1ce" stroke="#1d2624" stroke-width="1.5" />
+
+<rect x="306" y="140" width="6" height="100" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<text x="293" y="190" text-anchor="middle" font-size="14" transform="rotate(-90 293 190)">Pin board</text>
+<text x="45" y="188" text-anchor="middle" font-size="14" transform="rotate(-90 45 188)">Window</text>
+<rect x="19" y="150" width="10" height="70" fill="#fff"/>
+<line x1="20" y1="150" x2="20" y2="220" stroke="#1d2624" stroke-width="1" />
+<line x1="24" y1="150" x2="24" y2="220" stroke="#1d2624" stroke-width="1" />
+<line x1="28" y1="150" x2="28" y2="220" stroke="#1d2624" stroke-width="1" />
+<path d="M155 143L170 128L185 143Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<path d="M155 233L170 248L185 233Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<path d="M226 173L241 188L226 203Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<path d="M114 173L99 188L114 203Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<rect x="20" y="350" width="22" height="18" fill="#c9d1ce" stroke="#1d2624" stroke-width="1.5" />
+<text x="50" y="364" text-anchor="start" font-size="14" font-weight="400" >Tall cabinet</text>
+<path d="M150 367L161 350L172 367Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<text x="182" y="364" text-anchor="start" font-size="14" font-weight="400" >Points at the wall it shows</text>
+<text x="525" y="120" text-anchor="middle" font-size="14" font-weight="600" >Interior elevation</text>
+<rect x="367" y="150" width="300" height="8" fill="#1d2624"/>
+<rect x="367" y="150" width="8" height="128" fill="#1d2624"/>
+<rect x="659" y="150" width="8" height="128" fill="#1d2624"/>
+<rect x="367" y="270" width="300" height="8" fill="#1d2624"/>
+<rect x="375" y="170" width="42" height="100" fill="#c9d1ce" stroke="#1d2624" stroke-width="1.5" />
+<line x1="396" y1="170" x2="396" y2="270" stroke="#1d2624" stroke-width="1.5" />
+<rect x="457" y="226" width="110" height="44" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5" />
+<line x1="457" y1="232" x2="567" y2="232" stroke="#1d2624" stroke-width="1.5" />
+<line x1="494" y1="232" x2="494" y2="270" stroke="#7b8984" stroke-width="1" />
+<line x1="530" y1="232" x2="530" y2="270" stroke="#7b8984" stroke-width="1" />
+<rect x="606" y="184" width="36" height="86" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<circle cx="612" cy="230" r="2.5" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<text x="396" y="300" text-anchor="middle" font-size="14" font-weight="400" >Cabinet</text>
+<text x="512" y="300" text-anchor="middle" font-size="14" font-weight="400" >Counter</text>
+<text x="624" y="300" text-anchor="middle" font-size="14" font-weight="400" >Door</text>
+</svg>

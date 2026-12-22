@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 375" width="700" height="375" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="375" fill="#ffffff"/>
+<text x="344" y="30" text-anchor="middle" font-size="14" font-weight="600" >Section A (draft)</text>
+<rect x="72" y="102" width="544" height="8" fill="#1d2624"/>
+<rect x="72" y="330" width="544" height="8" fill="#1d2624"/>
+<rect x="72" y="110" width="8" height="220" fill="#1d2624"/>
+<rect x="608" y="110" width="8" height="220" fill="#1d2624"/>
+<rect x="71" y="176" width="10" height="121" fill="#fff"/>
+<line x1="72" y1="176" x2="72" y2="297" stroke="#1d2624" stroke-width="1" />
+<line x1="76" y1="176" x2="76" y2="297" stroke="#1d2624" stroke-width="1" />
+<line x1="80" y1="176" x2="80" y2="297" stroke="#1d2624" stroke-width="1" />
+<line x1="72" y1="176" x2="80" y2="176" stroke="#1d2624" stroke-width="1.5" />
+<line x1="72" y1="297" x2="80" y2="297" stroke="#1d2624" stroke-width="1.5" />
+<rect x="80" y="196" width="528" height="11" fill="#d5dcd9" stroke="#1d2624" stroke-width="1" />
+<line x1="80" y1="158" x2="608" y2="158" stroke="#1d2624" stroke-width="1.5" />
+<line x1="96" y1="158" x2="96" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="112" y1="158" x2="112" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="128" y1="158" x2="128" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="144" y1="158" x2="144" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="160" y1="158" x2="160" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="176" y1="158" x2="176" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="192" y1="158" x2="192" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="208" y1="158" x2="208" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="224" y1="158" x2="224" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="240" y1="158" x2="240" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="256" y1="158" x2="256" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="272" y1="158" x2="272" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="288" y1="158" x2="288" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="304" y1="158" x2="304" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="320" y1="158" x2="320" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="336" y1="158" x2="336" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="352" y1="158" x2="352" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="368" y1="158" x2="368" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="384" y1="158" x2="384" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="400" y1="158" x2="400" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="416" y1="158" x2="416" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="432" y1="158" x2="432" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="448" y1="158" x2="448" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="464" y1="158" x2="464" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="480" y1="158" x2="480" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="496" y1="158" x2="496" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="512" y1="158" x2="512" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="528" y1="158" x2="528" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="544" y1="158" x2="544" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="560" y1="158" x2="560" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="576" y1="158" x2="576" y2="196" stroke="#7b8984" stroke-width="1" />
+<line x1="592" y1="158" x2="592" y2="196" stroke="#7b8984" stroke-width="1" />
+<text x="344" y="140" text-anchor="middle" font-size="14" font-weight="400" >Mezzanine</text>
+<rect x="300" y="207" width="12" height="123" fill="#fff" stroke="#1d2624" stroke-width="1" />
+<rect x="480" y="207" width="12" height="123" fill="#fff" stroke="#1d2624" stroke-width="1" />
+<path d="M286 330V323.3H276V316.6H266V309.9H256V303.2H246V296.5H236V289.8H226V283.1H216V276.4H206V269.7H196V263.0H186V256.3H176V249.6H166V242.9H156V236.2H146V229.5H136V222.8H126V216.1H116V209.4H106V202.7H96V196" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<line x1="268" y1="330" x2="96" y2="209" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="330" y="292" width="130" height="38" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5" />
+<line x1="330" y1="298" x2="460" y2="298" stroke="#1d2624" stroke-width="1.5" />
+<rect x="530" y="253" width="36" height="77" fill="#d5dcd9" stroke="#1d2624" stroke-width="1.5" />
+<circle cx="548" cy="290" r="8" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+
+<text x="191" y="358" text-anchor="middle" font-size="14" font-weight="400" >Stair</text>
+<text x="395" y="358" text-anchor="middle" font-size="14" font-weight="400" >Teller counter</text>
+<text x="548" y="358" text-anchor="middle" font-size="14" font-weight="400" >Vault door</text>
+<text x="40" y="322" text-anchor="middle" font-size="14" font-weight="400" >Window</text>
+<text x="550" y="185" text-anchor="middle" font-size="14" font-weight="400" ></text>
+</svg>

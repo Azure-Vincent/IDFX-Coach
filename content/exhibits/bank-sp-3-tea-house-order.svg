@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="290" fill="#ffffff"/>
+<rect x="30" y="60" width="170" height="50" fill="#fff" stroke="#7b8984" stroke-width="1.2" />
+<text x="115" y="50" text-anchor="middle" font-size="14" font-weight="600" >Drawing 1</text>
+<rect x="265" y="60" width="170" height="50" fill="#fff" stroke="#7b8984" stroke-width="1.2" />
+<text x="350" y="50" text-anchor="middle" font-size="14" font-weight="600" >Drawing 2</text>
+<rect x="500" y="60" width="170" height="50" fill="#fff" stroke="#7b8984" stroke-width="1.2" />
+<text x="585" y="50" text-anchor="middle" font-size="14" font-weight="600" >Drawing 3</text>
+<rect x="500" y="200" width="170" height="50" fill="#fff" stroke="#7b8984" stroke-width="1.2" />
+<text x="585" y="190" text-anchor="middle" font-size="14" font-weight="600" >Drawing 4</text>
+<rect x="265" y="200" width="170" height="50" fill="#fff" stroke="#7b8984" stroke-width="1.2" />
+<text x="350" y="190" text-anchor="middle" font-size="14" font-weight="600" >Drawing 5</text>
+<line x1="205" y1="85" x2="260" y2="85" stroke="#1d2624" stroke-width="1.5" /><path d="M260 85L251 80L251 90Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<line x1="440" y1="85" x2="495" y2="85" stroke="#1d2624" stroke-width="1.5" /><path d="M495 85L486 80L486 90Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<line x1="585" y1="115" x2="585" y2="168" stroke="#1d2624" stroke-width="1.5" /><path d="M585 168L580 159L590 159Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<line x1="495" y1="225" x2="440" y2="225" stroke="#1d2624" stroke-width="1.5" /><path d="M440 225L449 220L449 230Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+</svg>

@@ -1,0 +1,1580 @@
+[
+  {
+    "id": "SP-2301",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A curling club will review its new lounge, 80 feet by 48 feet, on one printed sheet. The space for drawings is 34 inches wide and 18 inches high. Members want to check each light against the table below it and measure the walkways with an architect's scale. The office prints at 1/8, 1/4 or 1/2 inch to the foot. How should the floor plan and ceiling plan be drawn?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Floor plan at 1/4 inch and ceiling plan at 1/8 inch to the foot",
+        "rationale": "Both would fit, but a light and its table would be different distances from the walls on paper, so members could not compare them directly."
+      },
+      {
+        "id": "b",
+        "text": "Floor plan and ceiling plan both at 1/8 inch to the foot",
+        "rationale": "Each plan is 10 by 6 inches, both fit, distances match from one to the other, and an architect's scale reads them."
+      },
+      {
+        "id": "c",
+        "text": "Floor plan and ceiling plan both at 1/4 inch to the foot",
+        "rationale": "Each plan would be 20 by 12 inches. Side by side they need 40 inches of width, and stacked they need 24 inches of height. Turned on end, each is 20 inches tall, which is also too high for the sheet."
+      },
+      {
+        "id": "d",
+        "text": "Both plans enlarged to fill the sheet and marked \"not to scale\"",
+        "rationale": "The plans would match each other, but members could not measure the walkways, which is one of their two reasons for the review."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Two plans that will be read against each other should share one scale, and it should be a standard scale the reader can measure. At 1/8 inch to the foot each plan is 10 by 6 inches, so both fit. At 1/4 inch each is 20 by 12 inches, and two of them do not fit side by side, stacked or turned on end.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Commonly Used Scales",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2302",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A model railway club hands out a reduced copy of its floor plan. The title still reads 1/4 inch = 1 foot. The scale bar on the copy is marked from 0 to 16 feet and now measures 3 inches long. On the same copy, the layout room measures 4 1/2 inches wide. How wide is the real room?",
+    "answer": {
+      "value": 24,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "Reducing a drawing makes its written scale wrong, because the words do not shrink with the lines. A scale bar shrinks by the same amount as the plan, so it still gives a true reading. Using the written 1/4 inch scale here would give 18 feet, which is too small.",
+    "steps": [
+      "The scale bar shows that 3 inches on the copy = 16 feet",
+      "Room width in bar lengths: 4.5 / 3 = 1.5",
+      "Real width: 1.5 x 16 = 24 feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Graphic Scales",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2303",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer drew one interior elevation of a flower shop workroom but forgot to note which wall it shows. The plan has four elevation marks, each pointing at the wall that its elevation shows. Which mark belongs to the elevation on the right? Select it.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-flower-workroom.svg",
+      "alt": "Left: floor plan of a rectangular workroom, north at the top. The north wall has a door near its west end, a counter in the middle and a tall cabinet at its east end. The south wall has the same items in the same positions: door near the west end, counter in the middle, tall cabinet at the east end. The west wall has a window. The east wall has a pin board. Four elevation marks in the middle of the room point north (1), east (2), south (3) and west (4). Right: an interior elevation of one wall. From left to right it shows a tall cabinet, a counter and a door.",
+      "width": 700,
+      "height": 390,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Mark 1, pointing north",
+          "shape": {
+            "x": 153,
+            "y": 150,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "This wall has a cabinet, a counter and a door. But when you face north, west is on your left, so the door would be at the left of the drawing."
+        },
+        {
+          "id": "2",
+          "label": "Mark 2, pointing east",
+          "shape": {
+            "x": 188,
+            "y": 172,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The east wall has only a pin board."
+        },
+        {
+          "id": "3",
+          "label": "Mark 3, pointing south",
+          "shape": {
+            "x": 153,
+            "y": 194,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "Facing south puts east on your left. The cabinet is at the east end and the door at the west end, which matches the drawing."
+        },
+        {
+          "id": "4",
+          "label": "Mark 4, pointing west",
+          "shape": {
+            "x": 118,
+            "y": 172,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The west wall has only a window."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "An interior elevation is drawn as if you stand in the room and face the wall. Facing south, east is on your left and west is on your right. The south wall therefore reads cabinet, counter, door, even though the plan shows those items in the opposite order from left to right. The north wall has the same three items, but facing it the door is on the left.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Elevations",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2304",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A ramen shop's floor plan is finished. The office draws every ceiling plan so that it can lie directly over the floor plan, with each light above the furniture it serves. The four drafts are all printed the same way up as the floor plan. Which draft follows the office rule? Select it.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-ramen-ceiling.svg",
+      "alt": "Left: floor plan of a room with a rectangular bite cut out of its top right corner. A long counter with five stools stands near the top left. Three tables stand in a row near the bottom right. The door is at the bottom left. Right: four draft ceiling plans, each with the room outline, a lowered ceiling with five lamps, and three more lamps in a row. Draft 1: the cut corner is at top left, the lowered ceiling at top right and the row of three lamps at bottom left. Draft 2: the cut corner is at bottom right, the lowered ceiling at bottom left and the three lamps at top right. Draft 3: the cut corner is at top right, the lowered ceiling at top left and the three lamps at bottom right. Draft 4: the cut corner is at bottom left, the lowered ceiling at bottom right and the three lamps at top left.",
+      "width": 700,
+      "height": 430,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Draft 1, top left of the group",
+          "shape": {
+            "x": 418,
+            "y": 150,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "This is the view you would see looking straight up, reversed from side to side. Laid over the floor plan, its lowered ceiling misses most of the counter."
+        },
+        {
+          "id": "2",
+          "label": "Draft 2, top right of the group",
+          "shape": {
+            "x": 593,
+            "y": 150,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "This draft is flipped from top to bottom. The counter lamps would hang near the front of the shop."
+        },
+        {
+          "id": "3",
+          "label": "Draft 3, bottom left of the group",
+          "shape": {
+            "x": 418,
+            "y": 350,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The walls match the floor plan, five lamps sit over the counter and three sit over the tables."
+        },
+        {
+          "id": "4",
+          "label": "Draft 4, bottom right of the group",
+          "shape": {
+            "x": 593,
+            "y": 350,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "This draft is turned halfway around, so no lamp sits over the furniture it is meant to serve."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "A reflected ceiling plan is drawn as if the ceiling were seen in a mirror on the floor. This keeps north, and every wall, where the floor plan has it, so a point in one drawing sits over the same point in the other. A view drawn as if looking straight up would be reversed from side to side.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2305",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "An intern has drawn the first floor plan of a surf shop. The office line standard is printed below the plan. The height of each item is noted beside it. Which item is drawn with the wrong line for its height? Select its number.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-surf-shop.svg",
+      "alt": "Floor plan of a rectangular shop with a printed line standard: the plan is cut 4 feet above the floor, a heavy solid line means cut by the plan, a light solid line means seen below the cut, and a dashed line means above the cut. The outside walls are heavy. Item 1 is a counter 3 feet high, drawn with a light line. Item 2 is a column from floor to ceiling, drawn heavy and solid. Item 3 is a shelf 7 feet above the floor, drawn with a dashed line. Item 4 is a partition 3 feet 4 inches high, drawn heavy and solid. Item 5 is a bench 18 inches high, drawn with a light line.",
+      "width": 700,
+      "height": 410,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, counter 3 feet high",
+          "shape": {
+            "x": 133,
+            "y": 91,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The counter top is below the 4 foot cut, so a light solid line is right."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, column from floor to ceiling",
+          "shape": {
+            "x": 334,
+            "y": 127,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The column passes through the cut, so it should be heavy like the walls."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, shelf 7 feet above the floor",
+          "shape": {
+            "x": 509,
+            "y": 48,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The shelf is above the cut, so a dashed line is right."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, partition 3 feet 4 inches high",
+          "shape": {
+            "x": 558,
+            "y": 210,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The partition stops 8 inches below the cut. It should have a light line, but it is drawn like a full wall."
+        },
+        {
+          "id": "5",
+          "label": "Item 5, bench 18 inches high",
+          "shape": {
+            "x": 328,
+            "y": 254,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The bench is well below the cut, so a light solid line is right."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "A floor plan is a horizontal cut through the room. The line around each item tells the reader where it stands against that cut. Items that reach the cut are drawn heavy, lower items are drawn light, and items overhead are dashed. A low partition drawn as heavy as the walls tells the reader that it closes off the view.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Plans",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "section 4.3",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2306",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A comedy club has four ceiling areas in one long room, and each is at a different height. The section is finished, but the ceiling plan still needs its height notes. The same cut mark, A, ties the two drawings together. Place each ceiling height on the right area of the ceiling plan.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-comedy-ceiling.svg",
+      "alt": "Left: ceiling plan of a long room, north at the top, divided into four equal areas. From north to south they are zones A, B, C and D. A section cut line marked A runs north to south through all four areas, with solid arrowheads pointing west, the way the view looks. Right: Section A, showing a floor and a stepped ceiling in four equal parts. From left to right the ceiling heights are 9 feet 0 inches, 12 feet 0 inches, 15 feet 0 inches and 10 feet 6 inches.",
+      "width": 700,
+      "height": 465,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, the northernmost area",
+          "shape": {
+            "x": 80,
+            "y": 82,
+            "w": 115,
+            "h": 38
+          },
+          "rationale": "10 feet 6 inches. Facing west, north is at the right end of the section."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, second area from the north",
+          "shape": {
+            "x": 80,
+            "y": 162,
+            "w": 115,
+            "h": 38
+          },
+          "rationale": "15 feet 0 inches. This is the third part from the left, so it is the second from the north."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, third area from the north",
+          "shape": {
+            "x": 80,
+            "y": 242,
+            "w": 115,
+            "h": 38
+          },
+          "rationale": "12 feet 0 inches. This is the second part from the left, next to the southernmost area."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, the southernmost area",
+          "shape": {
+            "x": 80,
+            "y": 322,
+            "w": 115,
+            "h": 38
+          },
+          "rationale": "9 feet 0 inches. Facing west, south is at the left end of the section."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "h15",
+          "label": "15 ft 0 in."
+        },
+        {
+          "id": "h9",
+          "label": "9 ft 0 in."
+        },
+        {
+          "id": "h106",
+          "label": "10 ft 6 in."
+        },
+        {
+          "id": "h12",
+          "label": "12 ft 0 in."
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "h9": "D",
+        "h12": "C",
+        "h15": "B",
+        "h106": "A"
+      }
+    },
+    "explanation": "Read the cut mark first. The arrowheads point west, so the section is seen by someone facing west. South is then on the left and north on the right. The section reads 9 feet, 12 feet, 15 feet and 10 feet 6 inches from left to right, so those heights run from south to north on the plan. Heights must agree in both drawings, because the ceiling plan carries the notes and the section shows the steps.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2307",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "An empty shop will become a tea house. It was measured yesterday, and nothing has been drawn. Lamps will hang over the tables. A cut view must then prove that the lowered ceiling and lamps, once located, leave room for a duct above. The owner will be shown a view from the door, set up from the proven ceiling heights. Place the drawings in the order that saves the most redrawing.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-tea-house-order.svg",
+      "alt": "Five empty boxes joined by arrows in order, labeled Drawing 1, Drawing 2, Drawing 3, Drawing 4 and Drawing 5.",
+      "width": 700,
+      "height": 290,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box for Drawing 1",
+          "shape": {
+            "x": 30,
+            "y": 60,
+            "w": 170,
+            "h": 50
+          },
+          "rationale": "Measured base plan. Every other drawing takes its walls and openings from it."
+        },
+        {
+          "id": "2",
+          "label": "Box for Drawing 2",
+          "shape": {
+            "x": 265,
+            "y": 60,
+            "w": 170,
+            "h": 50
+          },
+          "rationale": "Furniture plan. The tables must be placed before anything can hang over them."
+        },
+        {
+          "id": "3",
+          "label": "Box for Drawing 3",
+          "shape": {
+            "x": 500,
+            "y": 60,
+            "w": 170,
+            "h": 50
+          },
+          "rationale": "Ceiling plan. It places the lamps over the tables and outlines the lowered ceiling."
+        },
+        {
+          "id": "4",
+          "label": "Box for Drawing 4",
+          "shape": {
+            "x": 500,
+            "y": 200,
+            "w": 170,
+            "h": 50
+          },
+          "rationale": "Section. It cuts through the lamps and ceiling already located and tests the heights."
+        },
+        {
+          "id": "5",
+          "label": "Box for Drawing 5",
+          "shape": {
+            "x": 265,
+            "y": 200,
+            "w": 170,
+            "h": 50
+          },
+          "rationale": "View from the door. It uses the tested heights, so it comes last."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "sect",
+          "label": "Section"
+        },
+        {
+          "id": "persp",
+          "label": "View from the door"
+        },
+        {
+          "id": "furn",
+          "label": "Furniture plan"
+        },
+        {
+          "id": "base",
+          "label": "Measured base plan"
+        },
+        {
+          "id": "rcp",
+          "label": "Ceiling plan"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "base": "1",
+        "furn": "2",
+        "rcp": "3",
+        "sect": "4",
+        "persp": "5"
+      }
+    },
+    "explanation": "Draw first what the other drawings depend on. Every drawing needs the measured walls. The lamps need the tables. The section needs the lamps and the lowered ceiling. The view from the door needs heights that the section has proved. Starting with the attractive view means redrawing it each time a height changes.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, introduction; Layering",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections; Perspective Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Submittal Matrix (2024) - Version 2.0",
+        "url": "https://www.gsa.gov/system/files/2024%20P100%20Submittal%20Matrix.pdf",
+        "page": "p. 37",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2308",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A cheese shop's plan needs marks that send readers to other drawings. The legend explains each mark. The builder must find:\nHow the platform is built inside, with its step heights.\nHow the tile and shelves are arranged on the wall.\nWhere the crowded wash-up room fixtures go, seen from above at a bigger size.\nThe rest of the shop, to the east.\nPlace each mark where it belongs.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-cheese-shop.svg",
+      "alt": "Plan of the west part of a cheese shop, north at the top. Zone A is at the step along the edge of a raised tasting platform in the southwest corner. Zone B is in front of a tiled wall with shelves on the north side. Zone C is in a small wash-up room with a row of fixtures on the south side. Zone D is at the east side, where the walls stop because the shop goes on. A legend explains four marks. Section mark: a cut, seen at a right angle to the plan. Elevation mark: a wall, seen straight on. Enlarged plan mark: the same view, redrawn larger. Match line: next sheet starts here.",
+      "width": 700,
+      "height": 465,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, edge of the raised platform",
+          "shape": {
+            "x": 160,
+            "y": 222,
+            "w": 125,
+            "h": 38
+          },
+          "rationale": "Section mark. Only a cut shows the inside of the platform and the height of each step."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, in front of the tiled wall",
+          "shape": {
+            "x": 217,
+            "y": 64,
+            "w": 125,
+            "h": 38
+          },
+          "rationale": "Elevation mark. Tile and shelf positions are read from a straight-on view of the wall."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, inside the wash-up room",
+          "shape": {
+            "x": 369,
+            "y": 214,
+            "w": 122,
+            "h": 38
+          },
+          "rationale": "Enlarged plan mark. The builder needs the same view from above, with more room for notes."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, east side of the plan",
+          "shape": {
+            "x": 540,
+            "y": 150,
+            "w": 125,
+            "h": 38
+          },
+          "rationale": "Match line. The plan stops here and goes on to another sheet."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "elev",
+          "label": "Elevation mark"
+        },
+        {
+          "id": "match",
+          "label": "Match line"
+        },
+        {
+          "id": "sec",
+          "label": "Section mark"
+        },
+        {
+          "id": "enl",
+          "label": "Enlarged plan mark"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "sec": "A",
+        "elev": "B",
+        "enl": "C",
+        "match": "D"
+      }
+    },
+    "explanation": "Each mark promises a certain kind of view. A section mark leads to a cut that shows what is hidden inside. An elevation mark leads to a wall surface seen straight on. An enlarged plan mark keeps the view from above and gives it more room. A match line shows where to join two sheets.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Title Blocks",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2309",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "One wall of a sneaker store will hold 46 display niches in five widths and six rows. The carpenter needs the width, height and position of every niche. The floor plan is cut 4 feet above the floor, so it passes through only one row, and its dimension notes already overlap. Where should the designer show the niche sizes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On an enlarged plan of the wall, cut at the same height",
+        "rationale": "More room would cure the crowded notes, but the cut would still pass through only one of the six rows."
+      },
+      {
+        "id": "b",
+        "text": "On a section cut through the wall at its center",
+        "rationale": "A section would show the row heights and the depth at one point. It would miss the widths and positions along the wall."
+      },
+      {
+        "id": "c",
+        "text": "On a larger-scale elevation of the wall",
+        "rationale": "It shows all six rows at once, with room for both horizontal and vertical dimensions."
+      },
+      {
+        "id": "d",
+        "text": "On a perspective of the wall, with a width noted in each niche",
+        "rationale": "The niches would shrink with distance, so their positions could not be measured or neatly dimensioned."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An elevation shows a whole wall straight on, so width, height and position can all be read in one place. It is often drawn larger than the floor plan, which leaves room for horizontal dimensions that would crowd the plan.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Elevations",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Elevations",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2310",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The night before a client meeting, a designer sees that the plan of a dog grooming salon puts the bathing tub on the east wall. The elevations put it on the north wall. Two people edited the drawings last week, and neither knows which version is newer. The client chose the tub position at the last review, and the meeting notes are on file. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Look up the approved tub position, then correct every drawing",
+        "rationale": "The notes settle which position is right. Then all the views can be made to agree with it."
+      },
+      {
+        "id": "b",
+        "text": "Change the elevations to match the plan, then check the ceiling plan against it",
+        "rationale": "This makes the set agree, but nobody has confirmed that the plan holds the client's choice."
+      },
+      {
+        "id": "c",
+        "text": "Add a note to the sheets saying that the plan governs where drawings differ",
+        "rationale": "The note leaves the conflict in place, and it may favor the wrong position."
+      },
+      {
+        "id": "d",
+        "text": "Take the tub off the elevations and return to it in the next phase",
+        "rationale": "The client has already chosen the position. Hiding the tub removes a decision they expect to see."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "When two drawings disagree, the question is what was decided. Find that out first, then correct every view that shows the item. Changing one drawing to match the other makes them agree, but both may then be wrong.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Coordination with the Consultant's Drawings; Reference Systems",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 28, Documenting; Meeting Notes",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2311",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A muralist will paint canvas panels off site, cut to fit one wall of a pizza restaurant. The wall has a doorway and a sloping ceiling line. So far the muralist has only the perspective of the dining room and has asked for \"something to measure from.\" Which drawing should the designer send?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A larger print of the perspective, with the ceiling height noted",
+        "rationale": "One noted height does not fix the rest. The wall still shrinks with distance across the picture."
+      },
+      {
+        "id": "b",
+        "text": "The floor plan, with the length of the wall dimensioned",
+        "rationale": "The plan gives the length and the doorway width, but not the slope of the ceiling or the door height."
+      },
+      {
+        "id": "c",
+        "text": "The ceiling plan, with the ceiling heights at each end noted",
+        "rationale": "It gives some heights but does not show the face of the wall or the doorway opening."
+      },
+      {
+        "id": "d",
+        "text": "A dimensioned elevation of the wall",
+        "rationale": "It shows the wall's true outline, the slope and the doorway at one scale."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A perspective shows how a room looks, but things shrink with distance, so sizes cannot be scaled from it. An elevation shows one wall straight on at a single scale, with its outline, its openings and its heights.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Elevations; Perspective Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "section 4.9",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2312",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A bowling alley has five party rooms. In each room, the walls change from paint to cork to tile along their length, and every finish runs from floor to ceiling. The draft finish schedule has one line per room and one column for walls. The estimator cannot tell where each finish starts and stops. What should the designer add?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A longer wall entry for each room that lists every finish in it",
+        "rationale": "The estimator would know which finishes are in the room, but still not where or how much."
+      },
+      {
+        "id": "b",
+        "text": "A finish plan with codes along the walls and a legend",
+        "rationale": "It marks where every finish starts and stops, and the legend says what each code means."
+      },
+      {
+        "id": "c",
+        "text": "A sample board for each room with all of its wall finishes",
+        "rationale": "Samples show color and texture. They do not show the extent of each finish."
+      },
+      {
+        "id": "d",
+        "text": "A second schedule that lists the finishes by manufacturer",
+        "rationale": "This helps with ordering, but it is even further from showing location."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A finish schedule with one line per room works when each wall has one finish. When finishes change along a wall, a finish plan shows where each one runs. A code on the plan and a legend keep the notes short. Because these finishes run full height, a plan is enough to show their extent. Elevations could show it too, but only with a view of every wall in all five rooms.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2313",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "In a candle-making studio, the owner asks to slide the pouring counter 5 feet along the north wall. The shelf fixed above it and the three lamps that hang over it will move too. No doors, walls or other furniture will change. Which drawing can stay as it is?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The floor plan",
+        "rationale": "The counter is on the floor plan, so its new position must be drawn there."
+      },
+      {
+        "id": "b",
+        "text": "The ceiling plan",
+        "rationale": "The three lamps move with the counter, so their positions change overhead."
+      },
+      {
+        "id": "c",
+        "text": "The elevation that looks at the south wall",
+        "rationale": "It looks away from the counter, the shelf and the lamps above it."
+      },
+      {
+        "id": "d",
+        "text": "The elevation that looks at the north wall",
+        "rationale": "The counter and the shelf stand against this wall, so both move in this view."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "One move can touch several drawings. List what moves, then ask which views show those things. The counter, shelf and lamps appear in the floor plan, the ceiling plan and the north elevation. A view that faces the opposite wall shows none of them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans; Elevations",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Coordination with the Consultant's Drawings",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2314",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The floor plan of a trampoline park is split over three sheets, because the notes are too small to read when the whole park is on one. Match lines show where the sheets join. At the first review, park staff could read each sheet but kept asking which part of the building it showed. What should the designer add to each sheet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A small outline of the whole park with that sheet's part shaded",
+        "rationale": "Staff can see at once which part of the building they are reading."
+      },
+      {
+        "id": "b",
+        "text": "A title that reads \"Floor plan, part 1 of 3\" and so on",
+        "rationale": "It counts the sheets but does not say where in the building each part is."
+      },
+      {
+        "id": "c",
+        "text": "A larger north arrow placed beside the drawing",
+        "rationale": "It gives direction, but all three sheets would carry the same arrow."
+      },
+      {
+        "id": "d",
+        "text": "A list of the rooms that appear on the other two sheets",
+        "rationale": "It says what is missing from the sheet, and staff would still have to piece the building together."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A key plan is a tiny outline of the whole building with the part on that sheet shaded. It answers \"where am I?\" at a glance. A match line answers a different question, which is where one sheet meets the next.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Title Blocks",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2315",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "In a small chapel, one wall stands at 45 degrees to the others. It is 17 feet long on the plan. On the elevation that looks straight at the north wall, the same angled wall scales only 12 feet wide. An upholsterer counted the wall panels from that elevation and ordered too few. Both drawings are at the scale noted on them. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Redraw the north elevation, stretching the angled wall to 17 feet",
+        "rationale": "The view would no longer line up with the plan, and the walls beside the angled one would be pushed out of place."
+      },
+      {
+        "id": "b",
+        "text": "Reprint the north elevation at a larger scale with the panel joints darker",
+        "rationale": "The wall would be bigger on paper but would still scale 12 feet wide."
+      },
+      {
+        "id": "c",
+        "text": "Add \"do not scale\" to the north elevation and keep it as the panel drawing",
+        "rationale": "The warning stops one mistake, but the upholsterer still has no view that shows the panels at their true width."
+      },
+      {
+        "id": "d",
+        "text": "Draw another elevation facing the angled wall, and show the panels there",
+        "rationale": "Seen straight on, the wall is its true 17 feet and every panel is its true width."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "An elevation shows true size only for surfaces parallel to the view. A wall set at an angle looks narrower than it is, which is called foreshortening. Nothing in the north elevation is wrong, but it is the wrong place to count panels. An angled wall needs its own view, drawn looking straight at it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Elevations",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "section 3.4.6",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2316",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A hair salon will have eight custom styling stations, each with an opening in its shelf for cords. An electrical engineer will design the wiring from the interior designer's plan. The outlets must line up with the shelf openings. What should the designer's plan give the engineer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The stations and a circuit number beside each outlet",
+        "rationale": "Circuit numbers come out of the engineer's design. The designer should not assign them."
+      },
+      {
+        "id": "b",
+        "text": "The stations, the outlet positions and the equipment at each",
+        "rationale": "The engineer learns where power is needed and for what, and can then design the wiring."
+      },
+      {
+        "id": "c",
+        "text": "The stations and a note that the engineer will locate the outlets",
+        "rationale": "The outlets have to match openings that the designer is drawing, so the engineer cannot place them alone."
+      },
+      {
+        "id": "d",
+        "text": "The stations and the wire and conduit size for each outlet",
+        "rationale": "Wire and conduit sizes are the engineer's work."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Outlet positions depend on the furniture, so the interior designer locates them. The electrical engineer then works out the circuits, wire and conduit. Each drawing shows what its author is responsible for, and the outlet positions on the two must agree.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Coordination with the Consultant's Drawings",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Power and Telephone Plans",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2317",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A costume rental shop's first plan review is tomorrow. The owner will check two things: that each room is big enough, and that rolling racks can pass between the fixed shelves. The draft carries 150 dimensions, down to the width of each shelf post, and several run across the shelving. Which change will help the owner MOST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep every dimension, and use smaller lettering so that none overlap",
+        "rationale": "The two answers the owner needs would still be buried among 150 numbers, and now harder to read."
+      },
+      {
+        "id": "b",
+        "text": "Remove every dimension, and let the owner rely on the noted scale",
+        "rationale": "The plan would be clean, but the owner would have to measure each room and aisle themselves."
+      },
+      {
+        "id": "c",
+        "text": "Keep the room sizes and clear aisle widths, and move them off the shelving",
+        "rationale": "These are the sizes the owner has to judge, and they can be read without covering the plan."
+      },
+      {
+        "id": "d",
+        "text": "Keep the shelf and rack sizes, and move the rest to a separate list",
+        "rationale": "The sizes of the pieces do not show whether a rack can pass. The clear width between shelves does."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Dimensions should serve the question at hand. A first review needs the sizes that a decision depends on, set where they do not cover the drawing. Exact sizes of small parts can wait for the drawings that build them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 5.7.5 and 5.7.6",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Submittal Matrix (2024) - Version 2.0",
+        "url": "https://www.gsa.gov/system/files/2024%20P100%20Submittal%20Matrix.pdf",
+        "page": "p. 37",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2318",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A jewelry gallery is a plain rectangular room, 22 feet by 16 feet. The designer will draw the elevations of all four walls in one row on a long sheet, at 3/8 inch to the foot. There will be a 1 1/2 inch gap between neighboring elevations. How long is the row, from the start of the first elevation to the end of the last?",
+    "answer": {
+      "value": 33,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "Turn the real lengths into drawing lengths first, then add the gaps, which are already in paper inches. Four drawings in a row have three gaps between them.",
+    "steps": [
+      "Total wall length: 22 + 16 + 22 + 16 = 76 feet",
+      "Drawn length: 76 x 3/8 = 28.5 inches",
+      "Gaps: 3 x 1.5 = 4.5 inches",
+      "Row: 28.5 + 4.5 = 33 inches"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Using Scales; Elevations",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2319",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "vignetteId": "VG-243",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "An intern has drafted Section A from the cut mark on the plan. The section shows a cut wall in heavy line and items beyond the cut in light line. Compare it with the plan. Which numbered item should NOT appear in this section? Select its number.",
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-bank-section.svg",
+      "alt": "Draft Section A through the banking hall. The floor, roof and two side walls are cut in heavy line. Item 1 is a window in the left side wall. Item 2 is a stair on the left that rises toward the left to a mezzanine. Item 3 is a teller counter standing on the floor near the middle. Item 4 is a vault door on the right, below the mezzanine. The mezzanine runs the full width with a railing and two columns under it.",
+      "width": 700,
+      "height": 375,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, window in the left wall",
+          "shape": {
+            "x": 28,
+            "y": 220,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The cut line passes through this window in the west wall, so it belongs at the left side of the section."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, stair on the left",
+          "shape": {
+            "x": 222,
+            "y": 222,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "The stair is north of the cut, beyond the line, and rises toward the west as the plan shows."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, teller counter near the middle",
+          "shape": {
+            "x": 377,
+            "y": 250,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "On the plan the counter is south of the cut line. The view looks north, so the counter is behind the viewer."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, vault door on the right",
+          "shape": {
+            "x": 571,
+            "y": 270,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "The vault door is north of the cut and faces south, so it is seen on the right, under the mezzanine."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "A section shows what the cut passes through and what lies beyond it, in the direction of the arrowheads. This cut looks north. The window is in the wall being cut, and the stair and vault door are north of the line. The teller counter is south of the line, behind the viewer, so it belongs in a section that looks the other way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "section 3.5",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2320",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "vignetteId": "VG-243",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Party seating will go under the mezzanine on a new platform 6 inches high. The bottom of the mezzanine framing is 11 feet 2 inches above the existing floor. A duct 12 inches deep must hang 2 inches below the framing. Lights need 4 inches between the duct and the back of the new ceiling, which is 1 inch thick. What is the greatest height the section can show from platform to finished ceiling?",
+    "answer": {
+      "value": 109,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "A section stacks everything between the floor and the structure, so it shows whether the parts fit. Work down from the framing to find the finished ceiling, then take off the platform, because guests will stand on it and not on the old floor. Here the result is 9 feet 1 inch.",
+    "steps": [
+      "Framing height: 11 feet 2 inches = 134 inches",
+      "Above and including the ceiling: 2 + 12 + 4 + 1 = 19 inches",
+      "Finished ceiling above the existing floor: 134 - 19 = 115 inches",
+      "Less the platform: 115 - 6 = 109 inches"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA P100 Submittal Matrix (2024) - Version 2.0",
+        "url": "https://www.gsa.gov/system/files/2024%20P100%20Submittal%20Matrix.pdf",
+        "page": "p. 37",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2321",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-243",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The landlord must approve which walls come out. The draft plan shows walls to keep in black, walls to remove in red and new walls in blue. The landlord's office will pass around black-and-white copies. Which change will make the plan work BEST for this approval?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the three colors and add a legend that names each one",
+        "rationale": "A legend that names colors cannot help once red and blue have both turned gray on the copies."
+      },
+      {
+        "id": "b",
+        "text": "Give the three kinds of wall different line types or fills, with a legend",
+        "rationale": "Dashed, solid and patterned walls stay distinct in black and white, and the legend explains them."
+      },
+      {
+        "id": "c",
+        "text": "Show only the finished layout, and describe the removals in a cover letter",
+        "rationale": "The landlord has to approve the removals, so they should see them on the plan."
+      },
+      {
+        "id": "d",
+        "text": "Use three shades of gray in place of the three colors",
+        "rationale": "Shades shift from copier to copier, and with no legend the landlord would have to guess what they mean."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A code that depends on color fails as soon as it is copied in black and white. Line type and fill survive copying. Conventions also vary between offices, so a legend on the sheet tells the reader what each one means.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "National Register Bulletin 16A: How to Complete the National Register Registration Form (National Park Service, 1997)",
+        "url": "https://www.nps.gov/subjects/nationalregister/upload/NRB16A-Complete.pdf",
+        "page": "p. 62",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Demolition Plans",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Title Blocks",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 4.2.3 and 5.9.2",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  },
+  {
+    "id": "SP-2322",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-243",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "At the landlord meeting, two prints of the plan are on the table. Both are titled \"Floor plan\" and look alike, but the stair is in a different place on each. Both were printed that morning. The landlord has signed one, and nobody can say whether it is the current plan. Which habit would BEST prevent this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Print the time and date of printing at the foot of every sheet",
+        "rationale": "An old file can be printed today. Both of these prints would carry the same morning's date."
+      },
+      {
+        "id": "b",
+        "text": "Mark every sheet \"draft\" until the landlord has approved the plan",
+        "rationale": "Both versions would say \"draft,\" so they would look just as alike."
+      },
+      {
+        "id": "c",
+        "text": "Add the word \"final\" to the title each time the plan changes",
+        "rationale": "After two changes there would be two final plans, with no way to rank them."
+      },
+      {
+        "id": "d",
+        "text": "Record each revision and its date in the title block",
+        "rationale": "Each version can be told apart on sight, and the signed print can be matched to the current one."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Drawings change many times, so each issue needs an identity of its own. A revision number, a date and a short note in the title block tell any reader which version they hold and what changed. An approval can then name the exact version.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Title Blocks",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sources opened and confirmed."
+    }
+  }
+]

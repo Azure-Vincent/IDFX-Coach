@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="430" fill="#ffffff"/>
+<text x="162" y="95" text-anchor="middle" font-size="14" font-weight="600" >Floor plan</text>
+<circle cx="325" cy="75" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M325 62L332 84L325 79L318 84Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" /><text x="325" y="55" text-anchor="middle" font-size="14" font-weight="600" >N</text>
+<path d="M30 120L224.7 120L224.7 169.5L294 169.5L294 285L30 285Z" fill="#fff" stroke="#1d2624" stroke-width="7" />
+<rect x="63.0" y="143.1" width="132.0" height="19.799999999999997" fill="#eef1f0" stroke="#1d2624" stroke-width="1.2" />
+<circle cx="76.19999999999999" cy="174.45" r="5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="102.6" cy="174.45" r="5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="129.0" cy="174.45" r="5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="155.39999999999998" cy="174.45" r="5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="181.79999999999998" cy="174.45" r="5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="129.0" y="157.125" text-anchor="middle" font-size="14" font-weight="400" >Counter</text>
+<rect x="143.75" y="233.75" width="20" height="20" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="146.75" y="221.75" width="14" height="8" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="146.75" y="257.75" width="14" height="8" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="193.25" y="233.75" width="20" height="20" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="196.25" y="221.75" width="14" height="8" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="196.25" y="257.75" width="14" height="8" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="242.75" y="233.75" width="20" height="20" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<rect x="245.75" y="221.75" width="14" height="8" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="245.75" y="257.75" width="14" height="8" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<text x="203.25" y="215.7" text-anchor="middle" font-size="14" font-weight="400" >Tables</text>
+<rect x="53.099999999999994" y="280.0" width="33" height="10" fill="#fff"/>
+<line x1="53.099999999999994" y1="285.0" x2="53.099999999999994" y2="252.0" stroke="#1d2624" stroke-width="2" />
+<path d="M53.099999999999994 252.0A33 33 0 0 1 86.1 285.0" fill="none" stroke="#7b8984" stroke-width="1" />
+<text x="69.1" y="307.0" text-anchor="middle" font-size="14" font-weight="400" >Door</text>
+<path d="M512.2 50L403.64 50L403.64 77.6L365 77.6L365 142L512.2 142Z" fill="#fff" stroke="#1d2624" stroke-width="5" />
+<rect x="411.0" y="55.52" width="95.68" height="29.44" fill="#d5dcd9" stroke="#7b8984" stroke-width="1" />
+<circle cx="486.44" cy="68.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="471.72" cy="68.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="457.0" cy="68.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="442.28" cy="68.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="427.56" cy="68.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="443.2" cy="119.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="415.6" cy="119.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="388.0" cy="119.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M540 142L648.56 142L648.56 114.4L687.2 114.4L687.2 50L540 50Z" fill="#fff" stroke="#1d2624" stroke-width="5" />
+<rect x="545.52" y="107.03999999999999" width="95.68" height="29.44" fill="#d5dcd9" stroke="#7b8984" stroke-width="1" />
+<circle cx="565.76" cy="123.60000000000001" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="580.48" cy="123.60000000000001" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="595.2" cy="123.60000000000001" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="609.92" cy="123.60000000000001" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="624.64" cy="123.60000000000001" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="609.0" cy="73.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="636.6" cy="73.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="664.2" cy="73.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M365 250L473.56 250L473.56 277.6L512.2 277.6L512.2 342L365 342Z" fill="#fff" stroke="#1d2624" stroke-width="5" />
+<rect x="370.52" y="255.52" width="95.68" height="29.44" fill="#d5dcd9" stroke="#7b8984" stroke-width="1" />
+<circle cx="390.76" cy="268.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="405.48" cy="268.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="420.2" cy="268.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="434.92" cy="268.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="449.64" cy="268.4" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="434.0" cy="319.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="461.6" cy="319.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="489.2" cy="319.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M687.2 342L578.64 342L578.64 314.4L540 314.4L540 250L687.2 250Z" fill="#fff" stroke="#1d2624" stroke-width="5" />
+<rect x="586.0" y="307.04" width="95.68" height="29.44" fill="#d5dcd9" stroke="#7b8984" stroke-width="1" />
+<circle cx="661.44" cy="323.6" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="646.72" cy="323.6" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="632.0" cy="323.6" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="617.28" cy="323.6" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="602.56" cy="323.6" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="618.2" cy="273.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="590.6" cy="273.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="563.0" cy="273.0" r="4" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="530" y="30" text-anchor="middle" font-size="14" font-weight="600" >Draft ceiling plans</text>
+<rect x="30" y="372" width="22" height="16" fill="#d5dcd9" stroke="#7b8984" stroke-width="1" />
+<text x="60" y="385" text-anchor="start" font-size="14" font-weight="400" >Lowered ceiling</text>
+<circle cx="41" cy="408" r="5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="60" y="413" text-anchor="start" font-size="14" font-weight="400" >Hanging lamp</text>
+</svg>

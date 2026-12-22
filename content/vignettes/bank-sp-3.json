@@ -1,0 +1,17 @@
+[
+  {
+    "id": "VG-243",
+    "title": "Board game cafe in a former bank",
+    "scenario": [
+      "Two partners are leasing a former bank to open a board game cafe. The banking hall is one tall room with a mezzanine along its north side. A stair, a vault and an old teller counter remain from the bank. The exhibit shows the hall as measured.",
+      "The project is in schematic design. The partners want game tables in the open hall, party seating under the mezzanine and a small kitchen in new walls that have not been placed yet. Some existing partitions elsewhere in the building will come out.",
+      "The landlord has to approve any wall that is removed and any change to the stair. The first meeting with the landlord is next week. The set for it will have a floor plan and Section A, and more drawings may follow."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-sp-3-bank-plan.svg",
+      "alt": "Plan of a rectangular banking hall, north at the top. A mezzanine runs along the north side; its edge is a dashed line with two columns under it. A vault is in the northeast corner, under the mezzanine, with its door facing south. A stair just south of the mezzanine edge rises toward the west wall. A window is near the middle of the west wall. The entry doors are in the south wall, west of center. A teller counter stands south of the middle of the hall. Section cut line A runs east to west through the west window, south of the stair and north of the teller counter. Its solid arrowheads point north, the way the view looks.",
+      "width": 700,
+      "height": 480
+    }
+  }
+]

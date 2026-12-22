@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 465" width="700" height="465" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="465" fill="#ffffff"/>
+<circle cx="665" cy="55" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M665 42L672 64L665 59L658 64Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" /><text x="665" y="35" text-anchor="middle" font-size="14" font-weight="600" >N</text>
+<rect x="40" y="40" width="560" height="8" fill="#1d2624"/>
+<rect x="40" y="302" width="560" height="8" fill="#1d2624"/>
+<rect x="40" y="40" width="8" height="270" fill="#1d2624"/>
+<text x="546" y="128" text-anchor="middle" font-size="14">Shop goes on</text>
+<rect x="130" y="48" width="300" height="12" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5" />
+<text x="280" y="122" text-anchor="middle" font-size="14" font-weight="400" >Tiled wall with shelves</text>
+<rect x="48" y="196" width="190" height="106" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5" />
+<line x1="226" y1="196" x2="226" y2="302" stroke="#1d2624" stroke-width="1" />
+<line x1="48" y1="208" x2="226" y2="208" stroke="#1d2624" stroke-width="1" />
+<text x="130" y="290" text-anchor="middle" font-size="14" font-weight="400" >Tasting platform</text>
+<rect x="360" y="180" width="140" height="8" fill="#1d2624"/>
+<rect x="360" y="180" width="8" height="122" fill="#1d2624"/>
+<rect x="492" y="180" width="8" height="122" fill="#1d2624"/>
+<rect x="359" y="250" width="10" height="34" fill="#fff"/>
+<line x1="364" y1="284" x2="330" y2="284" stroke="#1d2624" stroke-width="2" />
+<path d="M330 284A34 34 0 0 1 364 250" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="378" y="268" width="34" height="26" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="416" y="268" width="34" height="26" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<rect x="454" y="268" width="34" height="26" fill="#fff" stroke="#7b8984" stroke-width="1" />
+<text x="430" y="204" text-anchor="middle" font-size="14" font-weight="400" >Wash-up room</text>
+<text x="170" y="175" text-anchor="middle" font-size="14" font-weight="400" >Shop floor</text>
+<rect x="110" y="301" width="0" height="0" fill="#1d2624"/>
+<rect x="270" y="301" width="44" height="10" fill="#fff"/>
+
+<text x="292" y="328" text-anchor="middle" font-size="14" font-weight="400" >Door</text>
+<line x1="270" y1="306" x2="270" y2="262" stroke="#1d2624" stroke-width="2"/><path d="M270 262A44 44 0 0 1 314 306" fill="none" stroke="#7b8984" stroke-width="1"/>
+<text x="40" y="362" text-anchor="start" font-size="14" font-weight="600" >Legend</text>
+<line x1="40" y1="384" x2="70" y2="384" stroke="#1d2624" stroke-width="2" stroke-dasharray="12 4 4 4"/>
+<circle cx="76" cy="384" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M69 376L76 368L83 376Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<text x="92" y="389" text-anchor="start" font-size="14" font-weight="400" >Section mark: a cut, seen at a right angle to the plan</text>
+<circle cx="60" cy="412" r="7" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M53 405L60 397L67 405Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" />
+<text x="92" y="417" text-anchor="start" font-size="14" font-weight="400" >Elevation mark: a wall, seen straight on</text>
+<rect x="42" y="430" width="36" height="20" fill="none" stroke="#1d2624" stroke-width="1.5" rx="7" stroke-dasharray="8 5"/>
+<text x="92" y="445" text-anchor="start" font-size="14" font-weight="400" >Enlarged plan mark: the same view, redrawn larger</text>
+<line x1="500" y1="412" x2="540" y2="412" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="16 4 3 4"/>
+<text x="550" y="409" text-anchor="start" font-size="14" font-weight="400" >Match line: next</text>
+<text x="550" y="426" text-anchor="start" font-size="14" font-weight="400" >sheet starts here</text>
+</svg>
