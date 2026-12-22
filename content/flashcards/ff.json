@@ -1,0 +1,388 @@
+[
+  {
+    "id": "FC-FF.1-01",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "A carpet passed its floor finish test. Can you use that result to put it on a wall?",
+    "back": "No. The application decides which test applies, so ask for results for wall use.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "424-425",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-02",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "What three facts do you need before looking up a wall finish class in the building code?",
+    "back": "The occupancy, the location in the building (exit, corridor or other room), and whether the building has sprinklers.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "450",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-03",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "What does light reflectance value (LRV) tell you?",
+    "back": "How much light a surface reflects, from 0 for black to 100 for white. Compare the LRVs of two adjoining surfaces to judge their visual contrast.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-04",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "What is the difference between hue, value and chroma?",
+    "back": "Hue is the color family. Value, or lightness, is how light or dark it is. Chroma is how intense it is.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Tutorial: Background and Guidance for Using the ANSI/IES TM-30 Method for Evaluating Light Source Color Rendition",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-05",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "Why review finish samples under the lighting planned for the room?",
+    "back": "Light sources with different spectra can make the same finish look different, even when the light itself looks equally white.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Color Characteristics (Solid-State Lighting Technology Fact Sheet)",
+        "url": "https://www.energy.gov/sites/prod/files/2014/04/f14/led-color-characteristics-factsheet.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Tutorial: Background and Guidance for Using the ANSI/IES TM-30 Method for Evaluating Light Source Color Rendition",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-06",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "Why avoid bold stripes on a corridor floor?",
+    "back": "Some people may read a strong line as the edge of a step and trip. Quiet patterns are easier to understand.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-07",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "What does a single-attribute ecolabel leave out?",
+    "back": "It covers one environmental issue or one life stage. It says little about the product's other impacts.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.1-08",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "front": "What belongs in a life-cycle cost comparison of two finishes?",
+    "back": "Purchase, installation, maintenance and replacement, counted over the same number of years.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Guidance on Life-Cycle Cost Analysis Required by Executive Order 13123 (April 2005)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-01",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "What is the first question to ask when sorting millwork from FF&E?",
+    "back": "Is it built into or attached to the building? Built-in casework usually goes with construction. Movable furniture usually goes with FF&E.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-02",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "A workstation is movable but needs a floor power feed. Where does each part belong?",
+    "back": "The workstation can be FF&E. Show the feed on the construction drawings, and name who makes the connection.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-03",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "What does COM mean, and what is the main risk?",
+    "back": "Customer's own material. If the furniture was not tested with that fabric, earlier fire test results may not apply, and new testing adds cost and time.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "449",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-04",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "When should built-in cabinets be delivered to the site?",
+    "back": "Late: once the space is closed in and dry, wet trades are done, and the heating and cooling system is holding a stable indoor climate.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10 Plastic-Laminate-Clad Architectural Cabinets (August 2025)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-05",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "Which costs do people often miss when they total only the furniture prices?",
+    "back": "Shipping, installation, inflation and contingency. Show each as its own line in the estimate.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-06",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "How do you find the latest safe order date for an item?",
+    "back": "Start at the opening date. Subtract installation, delivery and production time. Then subtract approval time to find when the choice must be ready.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Client Enrichment Series Q&A: Introduction to Furniture Procurement (February 2015)",
+        "url": "https://www.gsa.gov/system/files/2015_02_-_FAQ_-_Introduction_to_Furniture_Procurement.docx_(1).pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-07",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "Why ask a structural engineer about a library stack area or file room?",
+    "back": "Concentrated furniture loads could exceed what the floor was designed to carry.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-FF.2-08",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "front": "When does a highly adjustable task chair matter most?",
+    "back": "When people sit for long periods or several people share the chair. More adjustment gives a better fit to more bodies and postures.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the cited sources."
+    }
+  }
+]

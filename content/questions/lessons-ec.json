@@ -1,0 +1,632 @@
+[
+  {
+    "id": "EC-1101",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A client has found a vacant warehouse for an indoor climbing gym and wants to sign the lease on Friday. The ceiling height is ideal, and the client asks for a layout by then. What should the designer advise FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Draw a quick layout to prove that the climbing walls fit",
+        "rationale": "The height already looks right. A layout does not show whether a gym may operate at this address."
+      },
+      {
+        "id": "b",
+        "text": "Ask the planning office whether zoning allows a gym there by right",
+        "rationale": "If the use needs a rezoning or special approval, the client could be paying rent on a space that cannot open. This is the fact that can stop the project."
+      },
+      {
+        "id": "c",
+        "text": "Ask the landlord to improve the lighting and entrance",
+        "rationale": "These items can be changed later. They matter only if the use is allowed on the site."
+      },
+      {
+        "id": "d",
+        "text": "Rely on the warehouse's current certificate of occupancy",
+        "rationale": "That approval covers the previous use. A gym is a new use and has to be checked as one."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Test the facts that can stop a project before the facts that shape it. Zoning controls which uses are allowed on a site and whether special approval is needed. The designer can suggest the question and help the client understand the answer before the client takes on the lease.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Climate Smart Brownfields Manual (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2021-06/documents/final_climate_smart_brownfields_manual_6-10-21_508_complaint.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1102",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A nonprofit in the continental United States will use this one-story building. Its phone counseling room is busy from 1 to 5 p.m. It needs low outside noise, a view of planting, and sun that a simple horizontal overhang can control. Based on the site plan, which zone suits the room best?",
+    "exhibit": {
+      "file": "exhibits/lc-ec-1102-site.svg",
+      "width": 700,
+      "height": 470,
+      "alt": "Site plan with north up. A rectangular one-story building sits in the center with a window along each side. North: a six-lane highway runs close to the building. East: a rail line runs close to the building. South: a planted garden lies between the building and a quiet residential area. West: an open lawn with low planting, with nothing tall beyond it. Zone 1 is inside the north wall, zone 2 inside the east wall, zone 3 inside the south wall, and zone 4 inside the west wall.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Zone 1, inside the north wall",
+          "shape": {
+            "x": 290,
+            "y": 165,
+            "w": 120,
+            "h": 38
+          },
+          "rationale": "North light is easy to control, but this side faces the highway. It fails on noise and has no planting to look at."
+        },
+        {
+          "id": "2",
+          "label": "Zone 2, inside the east wall",
+          "shape": {
+            "x": 422,
+            "y": 205,
+            "w": 48,
+            "h": 70
+          },
+          "rationale": "The afternoon sun is not a problem here, but the rail line is close and there is no garden view."
+        },
+        {
+          "id": "3",
+          "label": "Zone 3, inside the south wall",
+          "shape": {
+            "x": 290,
+            "y": 277,
+            "w": 120,
+            "h": 38
+          },
+          "rationale": "This side is away from the highway and rail line, looks onto the garden, and gets high sun that a horizontal overhang can shade."
+        },
+        {
+          "id": "4",
+          "label": "Zone 4, inside the west wall",
+          "shape": {
+            "x": 230,
+            "y": 205,
+            "w": 48,
+            "h": 70
+          },
+          "rationale": "It is fairly quiet and has planting, but in the late afternoon the low sun comes nearly straight in under an overhang."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Check each side against every need, not only the first one. Noise rules out the sides facing the highway and the rail line. The lawn side has a view, but low western sun arrives during the hours of use and passes under a horizontal overhang. The south side meets all three needs.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Child Care Center Design Guide (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WBDG - Provide Comfortable Environments",
+        "url": "https://www.wbdg.org/article/design-objectives/productive/provide-comfortable-environments",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1103",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "An adult literacy center is moving into a one-story building. Most learners come by bus, often after dark. The bus stop is outside a small street door. The existing lobby is at the rear, beside the parking lot. How should this finding affect the plan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the lobby at the rear and post signs that lead learners from the bus stop around the building",
+        "rationale": "Signs would direct people along a longer route in the dark. The plan would still serve the smaller group best."
+      },
+      {
+        "id": "b",
+        "text": "Put reception in the center of the building, out of sight of both doors",
+        "rationale": "People arriving at either door would have no one to meet them and no clear place to go."
+      },
+      {
+        "id": "c",
+        "text": "Leave the entrance question until the furniture plan, since both doors already exist",
+        "rationale": "The entrance controls circulation, reception, and security. Settling it late would mean replanning the rooms."
+      },
+      {
+        "id": "d",
+        "text": "Make the street door the main entrance and place reception there, with a clear route from the parking lot",
+        "rationale": "This follows the way most learners really arrive and still serves people who drive."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Transportation findings belong in the plan, not only in the site report. The route that most people use should set the main entrance and reception. An existing lobby is a convenience, but it reflects how earlier occupants arrived.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 3: Building Siting (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Location and Green Building | US EPA",
+        "url": "https://www.epa.gov/smartgrowth/location-and-green-building",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1201",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "In an existing office building, a client likes the look of raw steel. The client asks for the gypsum board around two structural columns to be removed. The building has sprinklers. How should the designer respond?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agree, because steel is noncombustible and will not burn",
+        "rationale": "Steel does not burn, but it loses strength quickly at high temperature. The covering may be there for that reason."
+      },
+      {
+        "id": "b",
+        "text": "Agree, because the sprinklers already protect the building",
+        "rationale": "Sprinklers and fire-resistant covering are separate forms of protection. One cannot be assumed to replace the other."
+      },
+      {
+        "id": "c",
+        "text": "Find out what fire rating the columns need and how it would be kept",
+        "rationale": "The covering may be part of a required rating. If it is removed without a replacement, the construction type of the whole building could be affected."
+      },
+      {
+        "id": "d",
+        "text": "Remove the board from one column first to see how the steel looks",
+        "rationale": "Even one unprotected column can reduce the building's rating. Appearance is not the first question."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A building keeps its construction type only while its main elements keep their required materials and ratings. Before you expose or cut into structure, learn the required rating and ask the architect, engineer, or code official about an acceptable way to maintain it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "118",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "122",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "123",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1202",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "During a site survey, a designer finds stained, soft wallboard and a musty smell below an office window. The client wants new vinyl wallcovering installed there next week. What should happen FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Find the source of the moisture and have it corrected",
+        "rationale": "Mold needs water to grow. New finishes over a damp wall would hide the problem while it continued."
+      },
+      {
+        "id": "b",
+        "text": "Replace the damaged board and then install the wallcovering",
+        "rationale": "New board would get wet in the same way. The damage would return behind the finish."
+      },
+      {
+        "id": "c",
+        "text": "Choose a wallcovering made to resist mold growth",
+        "rationale": "A resistant finish does not stop water entering the wall, and the material behind it can still be damaged."
+      },
+      {
+        "id": "d",
+        "text": "Increase the ventilation in the office until the smell is gone",
+        "rationale": "Fresh air may reduce the smell, but the wall would stay wet."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The visible damage is a symptom. Controlling moisture is the way to control mold indoors, so the water source comes before any finish work. The designer reports the condition, asks the owner to have it investigated, and holds the wallcovering until the wall is sound and dry.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 1 | US EPA",
+        "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-1",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1203",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A plain 1920s school in a historic district is becoming offices. The entrance hall, open stair, wide corridor, and auditorium survive. A row of former storerooms beside the boiler room has no original detail left. Where should the new toilets, copy room, and server room go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the auditorium, divided by new full-height walls",
+        "rationale": "The auditorium is a large public space. Some plain auditoriums can accept change, but there is no reason to lose the size and shape of this one when secondary rooms are free."
+      },
+      {
+        "id": "b",
+        "text": "In the row of former storerooms",
+        "rationale": "These are secondary, service spaces that have lost their original detail. They can take the most change with the least loss."
+      },
+      {
+        "id": "c",
+        "text": "Along one side of the wide corridor",
+        "rationale": "The corridor is part of the sequence of spaces that makes the building recognizable as a school. Narrowing it would damage that."
+      },
+      {
+        "id": "d",
+        "text": "In the entrance hall, under and around the open stair",
+        "rationale": "The entrance and stair are among the most important public spaces. Enclosing them would change how the building is understood."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "In a historic interior, separate primary spaces from secondary ones before you place new functions. Rooms that need heavy alteration belong in secondary spaces. A plain finish does not by itself make a main space secondary, because plan, size, and sequence can also carry character.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for Rehabilitation (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/secretarys-standards-rehabilitation.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1301",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A designer has a project in a city where the firm has never worked. The firm keeps a checklist based on the newest building code. A colleague thinks the state uses an older edition. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the newest edition, since it will satisfy any older one",
+        "rationale": "A newer edition is not always stricter on every point, and it has no force where it has not been adopted."
+      },
+      {
+        "id": "b",
+        "text": "Use the state edition, since a state always overrides a city",
+        "rationale": "The relationship between state and local codes varies from state to state. It has to be confirmed."
+      },
+      {
+        "id": "c",
+        "text": "Use the edition that was in force when the building was built",
+        "rationale": "New work must typically meet the codes in force now. The original code applies only in unusual cases with approval."
+      },
+      {
+        "id": "d",
+        "text": "Ask the code department which codes, editions, and amendments apply",
+        "rationale": "The jurisdiction decides what is adopted. Its answer sets the basis for all later research."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A code has legal force only when a jurisdiction adopts it, and jurisdictions update on their own schedules and make amendments. Confirm the codes, editions, and amendments before looking up any requirement. Otherwise the rest of the research may rest on the wrong text.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "493",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "543",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1302",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A dance and fitness studio wants to lease the third floor of a wood-framed building that has always held offices. The rooms are large enough, and the client expects big classes. Which question should the first code analysis settle BEFORE design begins?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Can this type of building hold the new occupancy on the third floor?",
+        "rationale": "Construction type, area, stories, and sprinklers limit where a crowded use can go. If the building cannot hold it on an upper floor, no layout will make the project work."
+      },
+      {
+        "id": "b",
+        "text": "Which flame spread class will the new wall finishes need to meet?",
+        "rationale": "Finishes matter, but they can be selected later to meet the rule. They do not decide whether the lease makes sense."
+      },
+      {
+        "id": "c",
+        "text": "How many plumbing fixtures will the new changing rooms need to have?",
+        "rationale": "The fixture count depends on the occupancy and occupant load, so it follows the more basic question."
+      },
+      {
+        "id": "d",
+        "text": "What type of hardware will the new studio doors need for large classes?",
+        "rationale": "Door hardware is a detail for a later phase. It can be changed at small cost."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Occupancy, construction type, number of stories, area, and sprinklers are tied together. A change from offices to a crowded activity can go past what the building allows on an upper floor. Settle that question first, because the answer may be to add sprinklers or find another space.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "140",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "132",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "131",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-1303",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A garden center has a sales hall with a workshop room at the back, where customers take planting classes. The only way out of the workshop is through the sales hall. For this exercise only, use these made-up factors: sales, 125 square feet gross per person; workshop, 25 square feet net per person. The sales hall is 3,000 square feet gross. The workshop is 960 square feet, which includes a 60 square foot supply closet. What occupant load should be used at the exit from the sales hall?",
+    "answer": {
+      "value": 60,
+      "unit": "occupants",
+      "rounding": "Enter a whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Workshop net area: 960 - 60 = 900 square feet. A net factor leaves out the closet.",
+      "Workshop load: 900 / 25 = 36 occupants.",
+      "Sales hall load: 3,000 / 125 = 24 occupants. A gross factor uses the full area.",
+      "People from both spaces use the same exit: 36 + 24 = 60 occupants."
+    ],
+    "explanation": "Work out each function with its own factor. Take out storage and similar spaces only when the factor is net. Then add the loads that share a path, because the exit has to serve everyone who passes through it. The factors here are invented for practice. On a real project, read them from the adopted code.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "104",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "107",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+    }
+  }
+]

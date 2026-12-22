@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="330" fill="#ffffff"/>
+<rect x="30" y="50" width="200" height="130" fill="#e1e1e1"/>
+<rect x="30" y="180" width="200" height="80" fill="#959595"/>
+<rect x="30" y="50" width="200" height="210" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="130" y="120" text-anchor="middle" font-size="16" fill="#1d2624">Wall LRV 75</text>
+<text x="130" y="226" text-anchor="middle" font-size="16" fill="#1d2624">Floor LRV 30</text>
+<text x="130" y="290" text-anchor="middle" font-size="15" fill="#1d2624">45 points: good</text>
+<rect x="250" y="50" width="200" height="130" fill="#e1e1e1"/>
+<rect x="250" y="180" width="200" height="80" fill="#bcbcbc"/>
+<rect x="250" y="50" width="200" height="210" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="120" text-anchor="middle" font-size="16" fill="#1d2624">Wall LRV 75</text>
+<text x="350" y="226" text-anchor="middle" font-size="16" fill="#1d2624">Floor LRV 50</text>
+<text x="350" y="290" text-anchor="middle" font-size="15" fill="#1d2624">25 points: may be enough</text>
+<rect x="470" y="50" width="200" height="130" fill="#e1e1e1"/>
+<rect x="470" y="180" width="200" height="80" fill="#d0d0d0"/>
+<rect x="470" y="50" width="200" height="210" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="570" y="120" text-anchor="middle" font-size="16" fill="#1d2624">Wall LRV 75</text>
+<text x="570" y="226" text-anchor="middle" font-size="16" fill="#1d2624">Floor LRV 63</text>
+<text x="570" y="290" text-anchor="middle" font-size="15" fill="#1d2624">12 points: likely too low</text>
+<text x="350" y="30" text-anchor="middle" font-size="16" fill="#1d2624">Same wall, three floors: compare the LRVs, not the color names</text>
+<text x="350" y="318" text-anchor="middle" font-size="14" fill="#1d2624">LRV = light reflectance value, 0 (black) to 100 (white)</text>
+</svg>

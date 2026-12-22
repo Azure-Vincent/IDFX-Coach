@@ -1,0 +1,352 @@
+[
+  {
+    "id": "L-FF.1",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "title": "Choosing finish materials that work",
+    "minutes": 20,
+    "body": [
+      {
+        "heading": "Start with the surface, not the sample",
+        "markdown": "A finish is right only for a particular surface, in a particular room, under a particular routine. Before you open a sample drawer, write down four facts for each surface: what it is (floor, wall, ceiling, window or upholstery), who uses the space, what will touch or wet it, and how it will be cleaned.\n\nA practical order for screening, as a working method and not an official rule:\n\n1. **Must pass:** fire test results, accessibility and slip resistance.\n2. **Must last:** wear, moisture, cleaning and maintenance.\n3. **Must be possible:** cost, availability and time.\n4. **Must belong:** color, texture, pattern and the design concept.\n\nAesthetics come last in the screening but not in importance. Every sample that reaches step 4 is already workable, so you can choose freely for the concept. Work the other way and the client may fall in love with something you have to take back."
+      },
+      {
+        "heading": "Match the evidence to the application",
+        "markdown": "The same material can need different tests in different places. Carpet on a floor is tested one way. Put that carpet on a wall and a different test applies. So ask two questions: which test fits this use, and which result does the code require here?\n\nTo find the requirement, go to the interior finish chapter of the building code. You will need the occupancy, the location (exit, corridor or room) and whether the building has sprinklers. Exits generally get the strictest finishes. Sleeping, immobile or confined occupants also tend to raise the requirement.\n\nKnow what each kind of reference does:\n\n- **ASTM, NFPA and UL** publish test methods and standards, many of them about fire.\n- **Industry standards** cover qualities such as colorfastness and abrasion. A code may not require them, but they let you compare products fairly.\n- **Manufacturers** supply the results. If they cannot, treat the product as untested.\n\nTesting or fire-retardant treatment may rescue an untested finish, but both add steps, and treatment can shrink, stiffen or discolor fabric. Another product is often the better answer."
+      },
+      {
+        "heading": "Use color as a tool",
+        "markdown": "Describe a color by three qualities. **Hue** is the color family, such as red or blue. **Value**, also called lightness, is how light or dark it is. **Chroma** is its intensity.\n\nValue does much of the practical work. **Light reflectance value** (LRV) runs from 0 for black to 100 for white. A red and a green may differ strongly in hue but have nearly the same LRV, so a person with low vision may not see where one ends. Irish universal design guidance suggests a difference of 30 points for good contrast between adjoining surfaces and treats less than 20 as probably too little. Small items need more difference than large ones. This is design guidance, not a US code rule.\n\nLight changes color. Two white light sources can look alike and still render a finish differently, because their spectra differ. Compare the real samples together, under the lighting the room will have, before the client approves them."
+      },
+      {
+        "heading": "Design for every user",
+        "markdown": "Accessible floor surfaces must be stable, firm and slip resistant. The ADA Standards set no single slip number, so consider water, grease, slope and upkeep, then ask for data that suits those conditions.\n\nUniversal design goes further. Large shiny floors cause glare and can look wet. Bold stripes can look like the edge of a step. Busy walls behind a reception desk distract people who lip read. Prefer matte or satin surfaces and quiet patterns, and save strong contrast for things people need to find, such as handrails, doors and changes of level. Balance hard and soft surfaces too, because hard rooms are harder to hear in."
+      },
+      {
+        "heading": "Check the claim behind the green label",
+        "markdown": "Paints, adhesives, building materials and furnishings can release **volatile organic compounds** (VOCs) into indoor air. Ask for emissions data as well as VOC content. For regulated composite wood, such as MDF, particleboard and hardwood plywood, look for the TSCA Title VI label on formaldehyde.\n\nThen ask how wide the claim is. A **single-attribute** label covers one issue or one life stage. A **multi-attribute** label covers several. Third-party verification is stronger than a maker's own claim. A product can have low emissions and still wear out early, travel far or be impossible to reuse. Durable materials and mechanical fasteners make later recovery easier."
+      },
+      {
+        "heading": "Compare cost and time honestly",
+        "markdown": "The cheapest finish to buy may be the most expensive to own. Compare **life-cycle cost**: purchase, installation, upkeep and replacement over the same number of years.\n\nCheck availability while the choice is still easy to change. Ask where the product comes from, whether the full quantity can arrive when the installer needs it, and what a substitute must match. On an overseas project, what the region supplies may set your palette. If a favorite finish cannot meet the date, change the finish early or limit it to one small feature."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Light reflectance value (LRV)",
+        "meaning": "How much light a surface reflects, from 0 for black to 100 for white. Used to judge visual contrast between surfaces."
+      },
+      {
+        "term": "Chroma",
+        "meaning": "The intensity of a color compared with a white area under the same light."
+      },
+      {
+        "term": "Life-cycle cost",
+        "meaning": "The total cost of buying, installing, maintaining and replacing an item over a set period."
+      },
+      {
+        "term": "VOCs",
+        "meaning": "Volatile organic compounds: chemicals that some products give off as gases, which can affect indoor air and health."
+      },
+      {
+        "term": "Single-attribute label",
+        "meaning": "A label that covers one environmental issue or one stage of a product's life."
+      },
+      {
+        "term": "Life cycle assessment (LCA)",
+        "meaning": "A study of a product's environmental impacts from raw material to the end of its life."
+      }
+    ],
+    "workedExample": {
+      "situation": "A public library opens in ten weeks. The director loves the woven fabric chosen for the lounge chairs and wants it to cover one full wall of the lobby. The fabric maker lists test results for upholstery only.",
+      "steps": [
+        "Name the new use. The fabric would be a wall finish in a public lobby, not a chair cover. The upholstery results do not answer the wall question.",
+        "Find the requirement. Use the occupancy, the location and the sprinkler status to look up the wall finish class. If the lobby is open to an exit route, check whether the stricter location applies.",
+        "Ask the maker for wall test results with the intended backing and adhesive. There are none, so treat the fabric as untested for this use.",
+        "Weigh the ways forward. A new test costs money and time. Treatment may change the feel or color, and the code official must accept it. A wallcovering already tested for walls avoids both problems.",
+        "Protect the idea. The director wants warmth and a link to the chairs. Find tested wallcoverings with a similar hue and value, then compare them with the chair fabric under the lobby lighting.",
+        "Confirm the rest: cleaning method, emissions data, price, and a delivery date that leaves time to install before opening."
+      ],
+      "result": "Recommend a tested textile-look wallcovering that coordinates with the chairs. It keeps the concept, gives the code official clear evidence and carries less schedule risk than testing or treating the original fabric."
+    },
+    "commonTrap": "Treating a test result as a property of the material. A result belongs to a use: the surface, and often the backing, adhesive or padding that was tested with it. When the application changes, ask for new evidence.",
+    "editionNote": "Some study books print a finish table from the Life Safety Code. The International Building Code table is organized differently and separates sprinklered from nonsprinklered buildings. On the exam, read the table in the code text you are given and do not rely on a remembered class.",
+    "diagram": {
+      "file": "exhibits/lesson-ff1-lrv-contrast.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Three pairs of grey wall and floor samples. The wall has a light reflectance value of 75 each time. A floor of 30 differs by 45 points, which is good contrast. A floor of 50 differs by 25 points, which may be enough. A floor of 63 differs by 12 points, which is likely too low."
+    },
+    "checkQuestionIds": [
+      "FF-1101",
+      "FF-1102",
+      "FF-1103"
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "419-430",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "448-464",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "466",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "471-472",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480-485",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "532-538",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Tutorial: Background and Guidance for Using the ANSI/IES TM-30 Method for Evaluating Light Source Color Rendition",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "LED Color Characteristics (Solid-State Lighting Technology Fact Sheet)",
+        "url": "https://www.energy.gov/sites/prod/files/2014/04/f14/led-color-characteristics-factsheet.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Floor and Ground Surfaces",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Volatile Organic Compounds' Impact on Indoor Air Quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Frequent Questions for Consumers about the Formaldehyde Standards for Composite Wood Products Act",
+        "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Guidance on Life-Cycle Cost Analysis Required by Executive Order 13123 (April 2005)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used."
+    }
+  },
+  {
+    "id": "L-FF.2",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "title": "Identifying and scoping significant FF&E",
+    "minutes": 20,
+    "body": [
+      {
+        "heading": "Find the items that can hurt the project",
+        "markdown": "At the preliminary stage you do not need every chair. You need the **significant** items: those that could change the plan, the building work, the budget or the opening date. As a working test, ask five questions:\n\n- Does it need power, data, water or extra floor strength?\n- Does its size control the room or the clearances?\n- Is it custom, or slow to arrive?\n- Is there a large quantity of it?\n- Must it meet a special fire, accessibility, cleaning or security need?\n\nOne yes puts the item on the early list. A powered training table belongs there. A side table usually does not."
+      },
+      {
+        "heading": "Decide what is millwork and what is FF&E",
+        "markdown": "Furniture, fixtures and equipment (FF&E) is, in broad terms, movable property. **Millwork**, or built-in casework, becomes part of the building. Owners draw this line differently, so agree on it in writing and give every item one home.\n\nThis working method is not an official rule. Ask in order:\n\n1. **Is it attached to or built into the building?** Lean toward the construction contract.\n2. **Must another trade finish work before or behind it?** Lean toward construction, where one contractor can sequence it.\n3. **Can it be moved, reused or replaced without repairs to the building?** Lean toward FF&E.\n\nSome items sit on the line. Powered workstations can be FF&E while their floor feeds are construction work. Show the feeds on the drawings and name who makes the final connection.\n\nThe choice has side effects. Built-in casework needs field measurements and shop drawings, and it should wait until the building is enclosed, the wet work is finished and the climate is controlled. Accessibility rules may also treat a fixed bench differently from a loose one."
+      },
+      {
+        "heading": "Check feasibility before you fall in love",
+        "markdown": "Place the item on the plan with its working clearances and the building around it. Check columns, windows, thermostats, switches, sprinklers and power. Tall panels can start to act like walls, so ask how the code official will treat them. Library shelving, dense filing and other concentrated loads need a structural engineer's review.\n\nThen collect the special requirements. Upholstered seating may need specific flammability results, and those can depend on the occupancy, the sprinklers and the exact mix of fabric and filling. Performance standards from BIFMA help you compare commercial furniture. Where people dine, write or are served, some surfaces must be accessible.\n\nDo not forget what the owner already has. Reuse can save money, but count the cost of inventory, storage, moving and matching."
+      },
+      {
+        "heading": "Fit people, not an average",
+        "markdown": "**Human factors** means matching the item to the body, the task and the time spent. There is no average user. Shared task seating needs a wide range of easy adjustment. As a general rule, work happens near elbow height, whether sitting or standing, with the feet supported.\n\nLet the duration and the number of users decide how much adjustment to buy. An all-day shared desk earns a highly adjustable chair. A room used for short meetings can do with less. Even an adjustable chair will not suit everyone, so allow for some special seating. Offer a real choice in waiting areas too, including different seat widths and seats with and without arms, so nobody has to use a conspicuous special chair."
+      },
+      {
+        "heading": "Customize only where it earns its place",
+        "markdown": "Customization runs from choosing a standard finish, to using the **customer's own material** (COM), to designing a new piece. Each step away from the standard line can add cost, approvals and time.\n\nCOM deserves special care. A chair that passed a full-scale fire test with one fabric has not passed with yours. If the exact combination was never tested, testing it costs money and time and destroys the sample. The maker's own graded fabrics are often the safer route.\n\nSpend custom effort where people will notice it or where no standard item works. Elsewhere, stay within one manufacturer's product family and standard line."
+      },
+      {
+        "heading": "Work the budget and schedule backward",
+        "markdown": "The product price is not the FF&E cost. Carry separate lines for shipping, installation, inflation and contingency. Replace percentages with real quotes when you can. Confirm who buys: a contractor purchase gives the owner one contact, while a separate owner purchase needs closer coordination with a construction schedule that keeps moving.\n\nFor time, start at the opening date and subtract installation, delivery and production. The result is the latest safe order date. Subtract approval time as well to find when the choice must be ready. If either date has already passed, change the item, not the arithmetic. Lead times vary widely, so get them in writing from the supplier.\n\nFinally, protect the delivery. Furniture that arrives early needs a dry, secure place, and someone must inspect it promptly for damage."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "FF&E",
+        "meaning": "Furniture, fixtures and equipment. Broadly, the movable items needed to use a space, usually documented apart from the building work."
+      },
+      {
+        "term": "Millwork",
+        "meaning": "Built-in casework and similar shop-made work that becomes part of the building."
+      },
+      {
+        "term": "Customer's own material (COM)",
+        "meaning": "Fabric or other material the customer selects outside the furniture maker's own offering."
+      },
+      {
+        "term": "Lead time",
+        "meaning": "The time from placing an order to receiving the product."
+      },
+      {
+        "term": "Shop drawings",
+        "meaning": "Detailed drawings of how a fabricated item will be made and attached, reviewed before fabrication."
+      },
+      {
+        "term": "Human factors",
+        "meaning": "How people's bodies, abilities and tasks shape the design of an item or space."
+      }
+    ],
+    "workedExample": {
+      "situation": "A law firm will open a new office at the end of week 30. The early list has three items: a reception desk with a stone top fixed to the floor, a powered high-density filing system, and 60 stackable guest chairs from a standard line. Today is the start of week 1.",
+      "steps": [
+        "Rank the risk. The filing system is heavy, powered and slow to arrive. The desk needs building trades. The chairs are standard and movable.",
+        "Scope the desk as millwork. It is fixed, and its wiring and floor finish must be coordinated. It needs field measurements, shop drawings and a stable indoor climate. The public side must also include an accessible place to be served.",
+        "Scope the filing system as FF&E with building work attached. Show its power on the construction drawings, and send its loaded weight to the structural engineer before the location is fixed.",
+        "Set the order date for the filing. The supplier quotes 14 weeks to deliver and 2 weeks to install. Week 30 minus 2 minus 14 is week 14. The client needs 3 weeks to approve, so the final package must reach them by the end of week 11.",
+        "Keep the chairs simple. Specify them in the FF&E package with a fabric the maker has already tested on that chair. Add shipping, installation and contingency as separate lines."
+      ],
+      "result": "The filing system leads the work, because its weight and power affect the building and its order date comes early. The desk goes in the construction contract. The chairs can follow later with little risk."
+    },
+    "commonTrap": "Leaving a gap between two packages. If the furniture package assumes the contractor will provide the power, and the contractor assumes the furniture dealer will, nobody has priced it. Give every item, feed, connection and installation step one named owner.",
+    "diagram": {
+      "file": "exhibits/lesson-ff2-scope-split.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "A three-way decision diagram that asks how an item meets the building. Fixed or built-in items, such as casework, go in the construction contract. Movable items that need building services, such as powered workstations, are coordinated in both, with feeds on the drawings and the item in the FF&E package. Movable items with no connection, such as chairs, go in the FF&E package."
+    },
+    "checkQuestionIds": [
+      "FF-1201",
+      "FF-1202",
+      "FF-1203"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10 Plastic-Laminate-Clad Architectural Cabinets (August 2025)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "448-449",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "466-470",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "483",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "NPS Reference Manual 50B, Chapter 45: Office Safety",
+        "url": "https://www.nps.gov/subjects/policy/upload/RM-50B_Chp45_Office_Safety-508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles of Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+    }
+  }
+]

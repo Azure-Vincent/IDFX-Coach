@@ -22,6 +22,8 @@ jobs:
       - run: npm run dist:win
       - name: Test the packaged app
         run: npm run test:app -- "release/win-unpacked/IDFX Coach.exe"
+      - name: Test the study features in the packaged app
+        run: npm run test:study -- "release/win-unpacked/IDFX Coach.exe"
       - uses: actions/upload-artifact@v4
         with:
           name: IDFX-Coach-Windows

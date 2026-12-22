@@ -68,7 +68,7 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
           <button className="primary" onClick={() => go('practice')}>Go to practice</button>
         </>}
         {(dueCards !== undefined || dueMistakes !== undefined) && <p className="due">
-          {dueCards !== undefined && <button className="link" onClick={() => go('cards')}>{dueCards} {dueCards === 1 ? 'flashcard' : 'flashcards'} due</button>}
+          {dueCards !== undefined && <button className="link" onClick={() => go('cards')}>{dueCards} {dueCards === 1 ? 'flashcard' : 'flashcards'} to study</button>}
           {dueMistakes !== undefined && <button className="link" onClick={() => go('mistakes')}>{dueMistakes} {dueMistakes === 1 ? 'mistake' : 'mistakes'} to retest</button>}</p>}
       </section>
 

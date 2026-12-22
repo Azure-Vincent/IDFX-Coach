@@ -2,7 +2,7 @@
 
 An offline Windows 10/11 study app for the NCIDQ Interior Design Fundamentals Exam (IDFX). No account, no telemetry, no network access.
 
-**Status: stage 2 of 6.** Practice works with every question type and saves progress. The 38 sample questions are original but **not verified**, so they are labelled as samples and kept out of your progress figures.
+**Status: stage 3 of 6.** Lessons, their 3-question checks, flashcards, weak spots, the mistake log, and the Today dashboard and weekly plan work. The lesson checks are the only verified questions so far. The larger question bank comes in stage 4, and mock exams and the code tools in stage 5. The 38 stage 2 sample questions are **not verified**, so they stay out of your progress figures.
 
 Not affiliated with CIDQ. No question here is, or claims to be, a real exam item.
 
@@ -27,6 +27,7 @@ Needs Node.js 22 or later.
 | `npm run check:content` | Validate questions, scenarios and drawings |
 | `npm test` | Scoring, session and database tests |
 | `npm run build` then `npm run test:app` | Drive the real app: every sample by keyboard, crash and resume, accessibility, offline |
+| `npm run build` then `npm run test:study` | Drive the study features: schedule, lesson and check, mistake log, flashcards, weak spots, restart |
 | `npm run dist:win` | Build the Windows installer (run on Windows) |
 
 ## Where things are

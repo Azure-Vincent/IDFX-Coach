@@ -17,8 +17,8 @@ const NAV: [ViewId, string, (p: ViewProps) => React.ReactNode][] = [
   ['today', 'Today', p => <Today {...p} />], ['lessons', 'Lessons', p => <LessonsView {...p} />], ['practice', 'Practice', p => <Home {...p} />],
   ['weak', 'Weak spots', p => <WeakView {...p} />], ['cards', 'Flashcards', p => <CardsView {...p} />], ['mistakes', 'Mistakes', p => <MistakesView {...p} />], ['settings', 'Settings', p => <SettingsView {...p} />]]
 function Today(p: ViewProps) {
-  const now = new Date(), due = counts(p.data.flashcards.filter(f => f.status === 'verified'), p.data.history, now)
-  return <TodayView {...p} dueCards={due.due + due.learning} dueMistakes={retest(openMistakes(p.data.questions, p.data.history, localDay(now))).length} />
+  const now = new Date(), cards = counts(p.data.flashcards.filter(f => f.status === 'verified'), p.data.history, now)
+  return <TodayView {...p} dueCards={cards.due + cards.learning + cards.new} dueMistakes={retest(openMistakes(p.data.questions, p.data.history, localDay(now))).length} />
 }
 /** The screen a session belongs to, and returns to. */
 const HOME: Record<Mode, ViewId> = { practice: 'practice', samples: 'practice', weak: 'weak', mistakes: 'mistakes', lesson: 'lessons' }

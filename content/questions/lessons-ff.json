@@ -1,0 +1,310 @@
+[
+  {
+    "id": "FF-1101",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A memory clinic has corridor walls with a light reflectance value (LRV) of 72. The project follows Irish universal design guidance for visual contrast, which treats a difference of 30 points or more as good and less than 20 as probably too little. Four floor finishes meet the fire, slip resistance, firmness and budget requirements. Many visitors have low vision or dementia. Which floor finish should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Polished stone in one plain color, LRV 30",
+        "rationale": "The LRV difference is good, but a large polished floor creates glare and reflections and can look wet."
+      },
+      {
+        "id": "b",
+        "text": "Satin vinyl with a quiet mottled pattern, LRV 60",
+        "rationale": "The surface and pattern suit the users, but the guidance treats a difference of 12 points from the wall as probably too little contrast."
+      },
+      {
+        "id": "c",
+        "text": "Satin vinyl with a quiet mottled pattern, LRV 35",
+        "rationale": "The low-glare surface, calm pattern and difference of 37 points from the wall all help these visitors read the space."
+      },
+      {
+        "id": "d",
+        "text": "Matte rubber with bold light and dark stripes, average LRV 35",
+        "rationale": "The surface is low glare, but strong stripes can be mistaken for the edge of a step."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Judge glare, pattern and contrast together. Compare the LRVs of adjoining surfaces for contrast, avoid large shiny areas, and keep strong lines off the floor where they could be read as steps.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-1102",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "In the design studio, a wall paint and a booth fabric looked like a close match. In the finished restaurant mock-up, under the specified LED lighting, the paint looks greener than the fabric. Records confirm that both products are the ones approved, and the lighting will not change. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reorder the fabric from another dye lot",
+        "rationale": "The records already confirm the fabric. Another lot does not deal with the difference in lighting between the two places."
+      },
+      {
+        "id": "b",
+        "text": "Compare adjusted paint samples with the fabric under the restaurant lighting",
+        "rationale": "The match failed when the light changed, so the new match has to be judged under the light that will be used."
+      },
+      {
+        "id": "c",
+        "text": "Choose a paint of the same hue with a higher light reflectance value",
+        "rationale": "This makes the paint lighter. The problem is a shift in color, and a guess in advance does not test the match."
+      },
+      {
+        "id": "d",
+        "text": "Raise the light level until the two surfaces look equally bright",
+        "rationale": "More light from the same source keeps the same spectrum, so the color mismatch would remain."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Light sources with different spectra can shift the apparent color of finishes by different amounts. Approve colors as a group, with real samples, under the lighting planned for the room.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Color Characteristics (Solid-State Lighting Technology Fact Sheet)",
+        "url": "https://www.energy.gov/sites/prod/files/2014/04/f14/led-color-characteristics-factsheet.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Tutorial: Background and Guidance for Using the ANSI/IES TM-30 Method for Evaluating Light Source Color Rendition",
+        "url": "https://www.energy.gov/sites/default/files/2022-04/ssl-royer-leukos-tm-30-tutorial-2022.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "FF-1103",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "An owner is choosing a floor finish for a 1,200 square foot staff area and will compare total cost over 12 years.\n\nFinish A costs $6.00 per square foot installed, needs $1.50 per square foot of maintenance each year, and must be replaced once, after year 6, at the same installed price.\nFinish B costs $14.00 per square foot installed, needs $0.75 per square foot of maintenance each year, and lasts the full 12 years.\n\nIgnore inflation, removal costs and waste. How much less does Finish B cost than Finish A over the 12 years?",
+    "answer": {
+      "value": 8400,
+      "unit": "dollars",
+      "tolerance": 0,
+      "rounding": "Enter a whole dollar amount."
+    },
+    "steps": [
+      "Finish A, installed twice: 2 x $6.00 = $12.00 per sq ft",
+      "Finish A maintenance: 12 x $1.50 = $18.00 per sq ft, so the total is $30.00 per sq ft",
+      "Finish B: $14.00 + (12 x $0.75) = $23.00 per sq ft",
+      "Difference: $30.00 - $23.00 = $7.00 per sq ft",
+      "$7.00 x 1,200 sq ft = $8,400"
+    ],
+    "explanation": "Life-cycle cost counts installation, maintenance and replacement over the same period. Finish B costs more than twice as much to install but less to own, which the first price alone would hide.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Guidance on Life-Cycle Cost Analysis Required by Executive Order 13123 (April 2005)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "FF-1201",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A company is buying 30 movable, height-adjustable benches directly from a dealer. Each row needs a power and data feed from the floor. A general contractor is renovating the space under a separate contract, and the floor has not been finished. How should the designer divide the scope?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Put the benches in the FF&E package and leave the feed locations to the furniture installers",
+        "rationale": "The installers arrive after the floor is finished. Feeds chosen then could mean cutting into completed work."
+      },
+      {
+        "id": "b",
+        "text": "Put the benches and the feeds in the construction documents as millwork",
+        "rationale": "The benches are movable products that the owner is buying directly. They are not built into the building."
+      },
+      {
+        "id": "c",
+        "text": "Put the benches and the floor feeds together in the FF&E package",
+        "rationale": "The feeds are building work that must go in before the floor finish, so the contractor needs them in the construction documents."
+      },
+      {
+        "id": "d",
+        "text": "Put the benches in the FF&E package and show the feeds in the construction documents",
+        "rationale": "Each part goes to the party that provides it, and the feeds can be placed before the floor is finished."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A movable product can still depend on building work. Specify the furniture for the buyer, show its services on the construction drawings, and settle their locations before the floor closes.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "FF-1202",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A hotel lobby must open in 18 weeks. The 40 lounge chairs must have flammability test results for the finished chair, including its fabric. The owner needs 2 weeks to approve a choice, and delivery and installation take another 2 weeks. All of the steps follow one another. Which chair should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A standard chair in a fabric the maker has already tested on it, with 10 weeks of production",
+        "rationale": "The total is 14 weeks, and the tested chair and fabric combination provides the evidence the project needs."
+      },
+      {
+        "id": "b",
+        "text": "A standard chair in the owner's own untested fabric, with 5 weeks of testing and 10 of production",
+        "rationale": "The total is 19 weeks, which misses the opening even if the new combination passes the test."
+      },
+      {
+        "id": "c",
+        "text": "A custom chair designed for the lobby and tested by the maker, with 16 weeks of production",
+        "rationale": "The total is 20 weeks, which is 2 weeks after the opening."
+      },
+      {
+        "id": "d",
+        "text": "An in-stock chair with test results for its fabric alone, ready to ship in 1 week",
+        "rationale": "It is the fastest choice, but results for the fabric alone do not cover the finished chair."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Add approval, testing, production and installation, then check the evidence. Changing the fabric or designing a custom piece can call for new testing, and a quick delivery does not make up for missing results.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "449",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "FF-1203",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A designer's furniture list for a small office totals $86,000 in product cost. The client has $100,000 for the complete FF&E purchase. The estimate must also include these allowances, each calculated on the product cost: shipping 8%, installation 12% and contingency 5%.\n\nIgnore tax. By how much does the estimate exceed the client's budget?",
+    "answer": {
+      "value": 7500,
+      "unit": "dollars",
+      "tolerance": 0,
+      "rounding": "Enter a whole dollar amount."
+    },
+    "steps": [
+      "Shipping: $86,000 x 0.08 = $6,880",
+      "Installation: $86,000 x 0.12 = $10,320",
+      "Contingency: $86,000 x 0.05 = $4,300",
+      "Estimate: $86,000 + $6,880 + $10,320 + $4,300 = $107,500",
+      "$107,500 - $100,000 = $7,500"
+    ],
+    "explanation": "Product prices alone can make an FF&E list look affordable. Shipping, installation and contingency belong in the estimate as separate lines, so the overrun shows up while the selections can still change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (2018, with Change 3, 2025; superseded July 2026)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  }
+]

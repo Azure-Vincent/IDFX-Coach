@@ -81,8 +81,14 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 17 | CG p. 101 | Commercial kitchen: 200 sq ft per person in the IBC, 100 in the Life Safety Code | Use 200; name the code in the question |
 | 18 | CIDQ reference list | Still lists the 7th edition guidebook and a 2018 IBC, while stating the exam uses 2021 codes | Follow the 2021 statement |
 | 19 | PPI excerpt | IBC 2018 and A117.1-2009, as you noted | No code values used |
+| 20 | CG p. 139 and p. 136 | Allowable area for a sprinklered, multistory A-2 space in Type IIIB: 28,000 in the text, 28,500 in the table | Hold; neither is used |
+| 21 | CG p. 138 and p. 134 | Text gives Type V business height as 50-70 ft; the table gives 50/70 for VA and 40/60 for VB | Hold; read the 2021 table |
+| 22 | CG pp. 92, 112, 144 | Wrong chapter references: rated assemblies are in ch. 6, egress in ch. 5, plumbing and mechanical in ch. 8 | Cite the right chapter |
+| 23 | CG p. 471 and p. 472 | STC is expanded as "Coefficient" on one page and "class" on the next; NRC is said to rate a room, then each finish | Teach Sound Transmission Class; NRC rates a material |
+| 24 | CG p. 488 and p. 45 | One page says ADA Titles I or II govern a project; the other says II and III | Use II and III; Title I is employment |
+| 25 | CG p. 432 and p. 474 | Wall base rules differ, and p. 474 does not say which code it means | Hold; read the 2021 IBC |
 
-This log comes from the pages opened for stage 1. I have not yet read all 586 text pages, so expect more entries as lessons are written.
+Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
 
 ## What I could not check
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="400" fill="#ffffff"/>
+<rect x="170" y="15" width="360" height="50" rx="8" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="46" text-anchor="middle" font-size="17" font-weight="bold" fill="#1d2624">How does the item meet the building?</text>
+<path d="M350 65 V90 M125 90 H575 M125 90 V105 M350 90 V105 M575 90 V105" fill="none" stroke="#1d2624" stroke-width="2"/>
+<polygon points="125,115 119,104 131,104" fill="#1d2624"/>
+<polygon points="350,115 344,104 356,104" fill="#1d2624"/>
+<polygon points="575,115 569,104 581,104" fill="#1d2624"/>
+<rect x="20" y="116" width="210" height="60" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="125" y="152" text-anchor="middle" font-size="15" font-weight="normal" fill="#1d2624">Fixed or built in</text>
+<rect x="20" y="176" width="210" height="38" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="125" y="201" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d2624">Construction contract</text>
+<rect x="20" y="214" width="210" height="165" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="125" y="242" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Built-in casework</text>
+<text x="125" y="266" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Fixed reception counter</text>
+<text x="125" y="290" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Shades in the base scope</text>
+<line x1="40" y1="308" x2="210" y2="308" stroke="#7b8984" stroke-width="1"/>
+<text x="125" y="336" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Shop drawings and</text>
+<text x="125" y="358" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">field measurements</text>
+<rect x="245" y="116" width="210" height="60" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="141" text-anchor="middle" font-size="15" font-weight="normal" fill="#1d2624">Movable, but needs</text>
+<text x="350" y="163" text-anchor="middle" font-size="15" font-weight="normal" fill="#1d2624">building services</text>
+<rect x="245" y="176" width="210" height="38" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="201" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d2624">Coordinate both</text>
+<rect x="245" y="214" width="210" height="165" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="242" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Powered workstations</text>
+<text x="350" y="266" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Powered filing</text>
+<text x="350" y="290" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Powered training tables</text>
+<line x1="265" y1="308" x2="435" y2="308" stroke="#7b8984" stroke-width="1"/>
+<text x="350" y="336" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Feeds on the drawings,</text>
+<text x="350" y="358" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">item in FF&amp;E package</text>
+<rect x="470" y="116" width="210" height="60" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="575" y="141" text-anchor="middle" font-size="15" font-weight="normal" fill="#1d2624">Movable, no</text>
+<text x="575" y="163" text-anchor="middle" font-size="15" font-weight="normal" fill="#1d2624">connection</text>
+<rect x="470" y="176" width="210" height="38" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="575" y="201" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d2624">FF&amp;E package</text>
+<rect x="470" y="214" width="210" height="165" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="575" y="242" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Chairs and lounge seating</text>
+<text x="575" y="266" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Loose tables</text>
+<text x="575" y="290" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Freestanding storage</text>
+<line x1="490" y1="308" x2="660" y2="308" stroke="#7b8984" stroke-width="1"/>
+<text x="575" y="336" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">Itemized specification</text>
+<text x="575" y="358" text-anchor="middle" font-size="14" font-weight="normal" fill="#1d2624">and purchase order</text>
+</svg>

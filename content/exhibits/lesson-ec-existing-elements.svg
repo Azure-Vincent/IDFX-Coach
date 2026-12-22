@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="Segoe UI, Arial, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker></defs><rect width="700" height="450" fill="#ffffff"/>
+<rect x="40" y="40" width="440" height="300" rx="0" fill="#ffffff" stroke="#1d2624" stroke-width="9"/>
+<line x1="260" y1="44" x2="260" y2="130" stroke="#1d2624" stroke-width="9"/>
+<line x1="260" y1="190" x2="260" y2="336" stroke="#1d2624" stroke-width="9"/>
+<rect x="142" y="122" width="16" height="16" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="142" y="242" width="16" height="16" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="362" y="122" width="16" height="16" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="362" y="242" width="16" height="16" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="44" y="44" width="70" height="86" rx="0" fill="#ffffff" stroke="#1d2624" stroke-width="6"/>
+<line x1="50" y1="58" x2="108" y2="58" stroke="#7b8984" stroke-width="1"/>
+<line x1="50" y1="69" x2="108" y2="69" stroke="#7b8984" stroke-width="1"/>
+<line x1="50" y1="80" x2="108" y2="80" stroke="#7b8984" stroke-width="1"/>
+<line x1="50" y1="91" x2="108" y2="91" stroke="#7b8984" stroke-width="1"/>
+<line x1="50" y1="102" x2="108" y2="102" stroke="#7b8984" stroke-width="1"/>
+<line x1="50" y1="113" x2="108" y2="113" stroke="#7b8984" stroke-width="1"/>
+<line x1="50" y1="124" x2="108" y2="124" stroke="#7b8984" stroke-width="1"/>
+<line x1="114" y1="94" x2="114" y2="124" stroke="#ffffff" stroke-width="8"/>
+<text x="79" y="150" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Stair</text>
+<rect x="400" y="44" width="76" height="50" rx="0" fill="#ffffff" stroke="#7b8984" stroke-width="2"/>
+<line x1="408" y1="94" x2="436" y2="94" stroke="#ffffff" stroke-width="4"/>
+<text x="438" y="74" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Toilets</text>
+<rect x="376" y="44" width="20" height="50" rx="0" fill="#c9d1cd" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="376" y1="44" x2="396" y2="94" stroke="#1d2624" stroke-width="1"/>
+<line x1="396" y1="44" x2="376" y2="94" stroke="#1d2624" stroke-width="1"/>
+<path d="M56 270 H140 V328 H56 Z" fill="#eef1ef" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="70" y1="270" x2="70" y2="328" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="84" y1="270" x2="84" y2="328" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="98" y1="270" x2="98" y2="328" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="112" y1="270" x2="112" y2="328" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="126" y1="270" x2="126" y2="328" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="56" y1="284.5" x2="140" y2="284.5" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="56" y1="299.0" x2="140" y2="299.0" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="56" y1="313.5" x2="140" y2="313.5" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="412" y1="250" x2="430" y2="250" stroke="#7b8984" stroke-width="2.5"/>
+<line x1="460" y1="250" x2="476" y2="250" stroke="#7b8984" stroke-width="2.5"/>
+<line x1="420" y1="250" x2="420" y2="336" stroke="#7b8984" stroke-width="2.5"/>
+<line x1="362" y1="250" x2="340" y2="250" stroke="#7b8984" stroke-width="2.5"/>
+<line x1="340" y1="250" x2="340" y2="336" stroke="#7b8984" stroke-width="2.5"/>
+<text x="380" y="300" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Office</text>
+<text x="449" y="300" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Office</text>
+<text x="200" y="90" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Open area</text>
+<text x="330" y="180" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Open area</text>
+<text x="506" y="56" font-size="16" text-anchor="start" font-weight="700" fill="#1d2624">Fixed</text>
+<line x1="506" y1="76" x2="536" y2="76" stroke="#1d2624" stroke-width="9"/>
+<text x="546" y="81" font-size="14" text-anchor="start" font-weight="400" fill="#1d2624">Outer or bearing wall</text>
+<rect x="513" y="92" width="16" height="16" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<text x="546" y="105" font-size="14" text-anchor="start" font-weight="400" fill="#1d2624">Column</text>
+<text x="506" y="146" font-size="16" text-anchor="start" font-weight="700" fill="#1d2624">Check first</text>
+<rect x="511" y="160" width="20" height="24" rx="0" fill="#c9d1cd" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="511" y1="160" x2="531" y2="184" stroke="#1d2624" stroke-width="1"/>
+<line x1="531" y1="160" x2="511" y2="184" stroke="#1d2624" stroke-width="1"/>
+<text x="546" y="177" font-size="14" text-anchor="start" font-weight="400" fill="#1d2624">Pipe chase</text>
+<rect x="506" y="196" width="30" height="26" rx="0" fill="#eef1ef" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="521" y1="196" x2="521" y2="222" stroke="#c3cbc7" stroke-width="1"/>
+<line x1="506" y1="209" x2="536" y2="209" stroke="#c3cbc7" stroke-width="1"/>
+<text x="546" y="214" font-size="14" text-anchor="start" font-weight="400" fill="#1d2624">Old floor tile</text>
+<text x="506" y="262" font-size="16" text-anchor="start" font-weight="700" fill="#1d2624">Flexible</text>
+<line x1="506" y1="282" x2="536" y2="282" stroke="#7b8984" stroke-width="2.5"/>
+<text x="546" y="287" font-size="14" text-anchor="start" font-weight="400" fill="#1d2624">Nonbearing partition</text>
+<rect x="40" y="372" width="620" height="54" rx="0" fill="#f4f6f5" stroke="#7b8984" stroke-width="1"/>
+<text x="350" y="395" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">Confirm on site and with the right specialist before you move an item from</text>
+<text x="350" y="414" font-size="14" text-anchor="middle" font-weight="400" fill="#1d2624">&quot;check first&quot; to &quot;flexible.&quot;</text></svg>

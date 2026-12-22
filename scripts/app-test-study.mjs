@@ -1,0 +1,81 @@
+// Study features: schedule, lesson and its check, mistake cause, flashcards, weak spots, and that all of it survives a restart.
+// Usage: node scripts/app-test-study.mjs [path to packaged app]
+import assert from 'node:assert/strict'
+import { app, audit, content, launch, nav, page, run, shot } from './app-driver.mjs'
+
+const questions = content('questions'), byStem = new Map(questions.map(q => [q.stem, q]))
+const lesson = content('lessons').find(l => l.status === 'verified' && l.checkQuestionIds.every(id => questions.some(q => q.id === id && q.status === 'verified' && ['multiple_choice', 'fill_blank'].includes(q.type))))
+const cards = content('flashcards').filter(c => c.status === 'verified')
+const button = name => page.getByRole('button', { name })
+
+async function answer(right) {
+  const q = byStem.get(await page.locator('.stem').textContent())
+  if (q.type === 'multiple_choice') {
+    const o = right ? q.options.find(o => o.id === q.answer.optionId) : q.options.find(o => o.id !== q.answer.optionId)
+    await page.locator('.option', { hasText: o.text }).click()
+  } else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + (right ? 0 : 7)))
+  else throw new Error(`no answer step for ${q.type}`)
+  await page.getByRole('radio', { name: 'Certain' }).check()
+  await button('Submit answer').click()
+  await page.getByRole('heading', { name: right ? 'Correct' : 'Not correct', exact: true }).waitFor()
+  return q
+}
+
+await run('Study test', async () => {
+  assert.ok(lesson, 'a verified lesson exists')
+  await audit('today first run'); await shot('today-first')
+  const d = new Date(Date.now() + 60 * 86_400_000)
+  await page.getByLabel('Test date').fill(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`)
+  await page.getByLabel('Study hours per week').fill('6')
+  await button('Save schedule').click()
+  await page.getByRole('heading', { name: 'This week' }).waitFor()
+  await audit('today with plan'); await shot('today-plan')
+
+  await nav('Lessons'); await audit('lessons'); await shot('lessons')
+  await button(lesson.title).click()
+  await page.getByRole('heading', { name: lesson.title, level: 1 }).waitFor()
+  await audit('lesson'); await shot('lesson')
+  // The guidebook button explains itself when no PDF is linked
+  await page.getByRole('button', { name: /Open my PDF/ }).first().click()
+  await page.getByText('Link your guidebook PDF in Settings first.').waitFor()
+  await button('Mark as read').click(); await button('Mark as unread').waitFor()
+
+  await button('Take the 3-question check').click()
+  const missed = await answer(false)
+  // The choice shows only once it is saved
+  await page.getByRole('radio', { name: 'Misread' }).click(); await page.getByRole('radio', { name: 'Misread', checked: true }).waitFor()
+  await audit('cause picker'); await shot('cause')
+  await button('Next question').click(); await answer(true); await button('Next question').click(); await answer(true)
+  await button('Finish session').click(); await page.getByText('2 of 3 correct').waitFor()
+  await button('Back to lesson').click(); await page.getByRole('heading', { name: lesson.title, level: 1 }).waitFor()
+
+  await nav('Mistakes')
+  await page.getByText(missed.stem).waitFor()
+  assert.equal(await page.locator(`#cause-${missed.id}`).inputValue(), 'misread', 'the cause is in the log')
+  await page.getByText('Right on 0 of 3 days').waitFor()
+  await audit('mistakes'); await shot('mistakes')
+
+  await nav('Flashcards')
+  await page.waitForFunction(() => document.activeElement?.tagName === 'MAIN')
+  for (const key of ['3', '1']) {
+    const front = await page.locator('.front').textContent()
+    assert.ok(cards.some(c => c.front === front), 'only verified cards appear')
+    await page.keyboard.press('Space'); await page.locator('.answer').waitFor()
+    if (key === '3') { await audit('flashcard'); await shot('flashcard') }
+    await page.keyboard.press(key)
+    await page.waitForFunction(f => document.querySelector('.front')?.textContent !== f, front)
+  }
+
+  await nav('Weak spots'); await audit('weak spots'); await shot('weak')
+  await page.getByRole('button', { name: /^Start/ }).click()
+  assert.equal(byStem.get(await page.locator('.stem').textContent()).status, 'verified', 'weak spots uses verified questions')
+  await button('Save and leave').click(); await button('Resume session').waitFor()
+
+  await app.close(); await launch()
+  await page.getByText(/days until your test/).waitFor()
+  await audit('today with history'); await shot('today-history')
+  await nav('Mistakes'); assert.equal(await page.locator(`#cause-${missed.id}`).inputValue(), 'misread', 'the cause survives a restart')
+  await nav('Weak spots'); await button('Resume session').waitFor()
+  await nav('Lessons'); await button(lesson.title).click(); await button('Mark as unread').waitFor()
+  return `lesson, check, mistake, ${cards.length} cards and weak spots, kept after a restart`
+})

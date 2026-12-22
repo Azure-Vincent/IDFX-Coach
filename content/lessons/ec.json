@@ -1,0 +1,785 @@
+[
+  {
+    "id": "L-EC.1",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "title": "Read the site before you plan the interior",
+    "minutes": 18,
+    "body": [
+      {
+        "heading": "Inventory first, then judge",
+        "markdown": "Site analysis has two steps. First record what is there: neighbors, streets, utilities, easements, sun, wind, noise, and views. Then decide what each fact means for the plan. Finish the inventory before you draw, because site facts influence whether a design works and what it costs.\n\nAn interior project rarely moves the building. The sorting question is therefore: **can this project change it?**\n\n- **Can stop the project:** the use is not allowed, or the site cannot support it.\n- **Cannot be changed, only answered:** orientation, a highway, a neighboring wall. Answer these by where you place rooms.\n- **Can be changed:** glare, a confusing entry, a poor use of a good view.\n\nWork in that order. A beautiful plan for a use the site cannot have is wasted work."
+      },
+      {
+        "heading": "Is the use allowed here?",
+        "markdown": "**Zoning** is local law about land use. It separates uses that may not belong together, and it can set density, setbacks, height, and parking. It is a different question from the building code, often with its own review and approval. Passing one does not mean passing the other.\n\nAsk the local planning office how the proposed use is treated. If it is allowed **by right**, no rezoning or special discretionary approval is needed. If not, the approval becomes a risk to the schedule that the client should hear about before signing a lease.\n\nLook at the **building type** and its **history** as well. A former theater, school, or warehouse was shaped for one purpose, and some special buildings are hard to convert without major alteration. A **change of use** can also bring the space under current code requirements, including an accessible entrance and route. If the property is historic, find out early who must review the work, since even interior work that shows from outside can be regulated."
+      },
+      {
+        "heading": "Sun, climate, and hazards",
+        "markdown": "Confirm true north, then ask what each side receives. This applies in the continental United States:\n\n- **North** glass gets mostly soft, indirect light. It suits work that needs light without glare.\n- **South** glass gets the most useful winter sun, and a horizontal overhang can shade it in summer.\n- **East and west** glass is hardest to shade, because low morning and late afternoon sun arrives nearly straight on, with heat and glare.\n\nCheck what blocks the sun too: trees, landforms, and other buildings.\n\nExtreme weather belongs in the inventory. Prevailing winter wind matters at entrances, where a protected side is better. Flood risk can limit construction. In earthquake regions, note the hazard early, because ceilings, partitions, and other parts that are not structure can fall and injure people even when the building stands."
+      },
+      {
+        "heading": "Sound, air, and views",
+        "markdown": "Highways, busy intersections, rail lines, and flight paths are **noise** sources. Fumes and dust can come from industry, loading areas, or traffic. Mark each on the plan with its direction. Use the plan first: put storage, copy rooms, or circulation toward the noise and quiet rooms away from it. If a quiet room cannot avoid the noise, sound control has to be built into the walls and windows.\n\nA **view** is an asset to give out on purpose. Ask who benefits most and for how long. A view shared by a staff room or waiting area usually does more good than one behind a storage door. When the best view faces west or a noisy street, weigh both facts together instead of planning for one."
+      },
+      {
+        "heading": "How people arrive",
+        "markdown": "**Building location** decides who can reach the project. Good transit links open it to more workers and customers, and nearby shops and services add to its value. Trace every route: from the bus stop, the sidewalk, the bicycle rack, and the parking area. Include visitors who do not drive and those who arrive after dark.\n\nLet the main arrival route set the entrance and reception, not the door that happens to have a lobby today. Finally, write each finding with its effect: \"bus stop on west side, so main entry and reception go west.\" A finding with no effect on the plan is only a note."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Site inventory",
+        "meaning": "A record of the existing features and limits of a site, made before any design decision."
+      },
+      {
+        "term": "Zoning",
+        "meaning": "Local law that controls how land is used and can set density, setbacks, height, and parking."
+      },
+      {
+        "term": "By right",
+        "meaning": "Allowed under the zoning rules without rezoning or special discretionary approval."
+      },
+      {
+        "term": "Change of use",
+        "meaning": "A new purpose or level of activity in an existing building, which can bring in current code requirements."
+      },
+      {
+        "term": "Solar orientation",
+        "meaning": "The direction a building side or window faces relative to the path of the sun."
+      },
+      {
+        "term": "Microclimate",
+        "meaning": "The particular sun, wind, and weather conditions at one site."
+      }
+    ],
+    "workedExample": {
+      "situation": "A counseling clinic wants to lease the ground floor of a former bank. The inventory finds a park and a quiet side street to the north, a busy avenue with a bus stop to the west, a neighbor's wall against the east side, and a walled court to the south. The bank hall and its front entrance face west. The building is in a local historic district.",
+      "steps": [
+        "Test for a stop. Ask the planning office whether a clinic is allowed by right and what the historic district reviews. Report the answers before the client signs.",
+        "Set the arrival. Many clients come by bus, and the original entrance is on that side, so reception belongs in the west hall.",
+        "Answer the west problems there. The hall takes late sun and street noise, but people stay only a short time. Plan shading and sound absorption for it.",
+        "Give the north side to counseling. It is the quietest side, its light is soft, and it looks toward the park. Check privacy from the sidewalk.",
+        "Use the rest. Storage and records go against the windowless east wall. The staff room takes the south court, with shading for summer sun."
+      ],
+      "result": "Every placement traces back to a site fact, and the two facts that could stop the project were tested first. The noisy, bright side serves the shortest visits, and the quiet side serves the most sensitive work."
+    },
+    "commonTrap": "Treating site analysis as a sun diagram. Orientation is easy to draw, so it gets attention first, while zoning, approvals, and the arrival route wait. Those can end or redirect the project, so settle them before you place any room.",
+    "diagram": {
+      "file": "exhibits/lesson-ec-site-inventory.svg",
+      "width": 700,
+      "height": 470,
+      "alt": "Site inventory plan of the clinic in the worked example. North is up. The building has a west entrance hall for reception facing an avenue with a bus stop, counseling rooms along the north side facing a quiet street and park, storage against a neighboring building on the east, and a staff room facing a walled court on the south. Notes mark low afternoon sun and noise on the west, soft light on the north, and high midday sun that can be shaded on the south."
+    },
+    "checkQuestionIds": [
+      "EC-1101",
+      "EC-1102",
+      "EC-1103"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 3: Building Siting (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Consumer Guide to Passive Solar Home Design (US Department of Energy)",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Climate Smart Brownfields Manual (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2021-06/documents/final_climate_smart_brownfields_manual_6-10-21_508_complaint.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Location and Green Building | US EPA",
+        "url": "https://www.epa.gov/smartgrowth/location-and-green-building",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Child Care Center Design Guide (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WBDG - Provide Comfortable Environments",
+        "url": "https://www.wbdg.org/article/design-objectives/productive/provide-comfortable-environments",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for the Treatment of Historic Properties (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/secretary-standards-treatment-historic-properties.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 41: The Seismic Rehabilitation of Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-41-seismic-rehabilitation.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "547",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim checked against the cited guidebook pages and re-fetched web pages; diagram rendered; no code value used."
+    }
+  },
+  {
+    "id": "L-EC.2",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "title": "Find what is fixed, what is flexible, and what is hazardous",
+    "minutes": 20,
+    "body": [
+      {
+        "heading": "Trust the building, not the drawings alone",
+        "markdown": "Original construction drawings are the best starting source for an existing building, but later work may have changed it. Walk the space with the drawings in hand. Measure, photograph, and record what differs. Then sort every element into one of three groups:\n\n- **Fixed:** leave it alone unless a specialist and the budget say otherwise.\n- **Check first:** it may be movable, but someone qualified must confirm.\n- **Flexible:** the plan can change it freely.\n\nUncertain items go into \"check first,\" never into \"flexible.\""
+      },
+      {
+        "heading": "Construction type sets the limits",
+        "markdown": "Building codes sort every building into five **construction types** by the materials and fire resistance of its main parts.\n\n- **Types I and II** are essentially noncombustible, such as steel and concrete. Type I has the higher ratings.\n- **Type III** usually has noncombustible outer walls with an interior that may be wood.\n- **Type IV** uses heavy or mass timber. It is common in old mills, and concealed spaces such as dropped ceilings are limited or need protection.\n- **Type V** is the most combustible, basically wood framing.\n\nThe type depends on every element meeting its requirement, so **one weakened part can lower the whole building**. That is why small interior work matters. Cutting into a floor slab for new plumbing, uncovering a column, or running a duct through a rated wall can reduce a rating. Before any of these, find out what rating is required and how it will be kept. If the type is unclear, an architect, structural engineer, or code official should help settle it. \"Protected\" construction describes fire-resistant covering, not sprinklers."
+      },
+      {
+        "heading": "Interior elements that control the plan",
+        "markdown": "**Structure comes first.** Bearing walls, columns, beams, and floor assemblies hold the building up. A nonbearing partition is usually easier to move, but it may still need a fire rating. Heavy new loads also need a structural engineer: a masonry wall, dense files, a library, large equipment, or an assembly area.\n\nNext, locate stairs, exits, and the existing heating, plumbing, and electrical systems. New rooms are simplest when they work with these. Record floor-to-ceiling height, window positions, and floor level changes, since they decide which rooms fit where."
+      },
+      {
+        "heading": "Hazardous materials: suspect, stop, test",
+        "markdown": "Age and condition raise suspicion. They do not prove anything.\n\n- **Asbestos** may be in floor tile and adhesive, pipe insulation, and textured coatings. You usually cannot identify it by eye. Sound material left undisturbed is often best left alone. Work that would disturb it is a job for accredited professionals, and commercial renovations require an inspection.\n- **Lead paint** is a concern in homes and child care buildings from before 1978. Sanding or cutting it makes dangerous dust.\n- **PCBs** may be in caulk, paint, and light ballasts from about 1950 to 1979.\n- **Mold** means moisture. Find and fix the water source before you replace finishes.\n- **Radon** cannot be seen or smelled, so only a test can find it.\n\nThe designer's part is to notice, tell the owner, and keep work away until a qualified person has tested. Do not take samples or promise that a material is safe."
+      },
+      {
+        "heading": "Occupancy and context",
+        "markdown": "Learn the building's **existing occupancy classification**. Buildings are classified by use, crowding, and hazard. If the new use differs, the space must typically meet current requirements for the new occupancy, so the old layout may not be enough.\n\nThen look at **context**. In a historic building, **primary spaces**, often lobbies, main stairs, and important assembly rooms, carry its character and should be kept. **Secondary spaces** such as storerooms and service corridors can accept more change. A plain building can matter as much as an ornate one. Place new toilets, equipment, and small rooms in secondary space, and choose a use that needs little alteration."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Construction type",
+        "meaning": "A code category, I through V, based on the materials and fire resistance of a building's main elements."
+      },
+      {
+        "term": "Bearing wall",
+        "meaning": "A wall that is part of the structure and helps support the weight of the building."
+      },
+      {
+        "term": "Fire-resistance rating",
+        "meaning": "The hours an element or assembly is rated to resist fire. It does not mean fireproof."
+      },
+      {
+        "term": "Live load",
+        "meaning": "Weight that is not part of the structure, such as people, furniture, books, and equipment."
+      },
+      {
+        "term": "Primary space",
+        "meaning": "A space essential to a historic building's character, often public or finely detailed."
+      },
+      {
+        "term": "Accredited asbestos inspector",
+        "meaning": "A trained professional who may assess conditions and sample suspected material."
+      }
+    ],
+    "workedExample": {
+      "situation": "A software company will move into one floor of a 1910 textile mill. The outer walls are brick. Large timber posts and beams are exposed, and the floor has old resilient tile. The client wants a smooth suspended ceiling, a bank of dense file storage at midspan, and new flooring.",
+      "steps": [
+        "Identify the construction. Brick walls with large timbers suggest Type IV, but Type III is possible. Ask the architect or code official to confirm, using original drawings if they exist.",
+        "Test the ceiling idea. If the building is Type IV, a suspended ceiling creates a concealed space that is limited or needs protection. It would also hide exposed structure and height, which often define a mill's character. Recommend leaving the ceiling open.",
+        "Test the file storage. Dense files concentrate weight. Send the location and weight to a structural engineer before drawing them in the plan.",
+        "Test the flooring. Old resilient tile and its adhesive may contain asbestos, and new work could disturb them. Ask the owner for an accredited inspection. No one lifts or sands tile until the results are in.",
+        "Check use. The mill was a factory and will become offices, so confirm the new occupancy with the code official."
+      ],
+      "result": "One client wish is redirected, and two are held until a specialist reports. The designer can keep planning in areas that depend on neither answer. Each hold has a named person who can release it."
+    },
+    "commonTrap": "Assuming that noncombustible or sprinklered means \"safe to alter.\" Steel loses strength quickly at high temperature, so its covering may be part of a required rating. Sprinklers are a separate system, so do not assume they make up for the covering you remove.",
+    "diagram": {
+      "file": "exhibits/lesson-ec-existing-elements.svg",
+      "width": 700,
+      "height": 450,
+      "alt": "Existing floor plan with three kinds of elements marked. Fixed: outer walls, a central bearing wall, four columns, and an enclosed stair. Check first: a pipe chase beside the toilets, and an area of old floor tile that may be hazardous. Flexible: light nonbearing partitions forming two small offices. A key explains the line styles."
+    },
+    "checkQuestionIds": [
+      "EC-1201",
+      "EC-1202",
+      "EC-1203"
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "117",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "118",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "119",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "120",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "122",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "123",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "126",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "130",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "544",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for Rehabilitation (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/secretarys-standards-rehabilitation.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for the Treatment of Historic Properties (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/secretary-standards-treatment-historic-properties.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Overview of the Asbestos National Emission Standards for Hazardous Air Pollutants (NESHAP) | US EPA",
+        "url": "https://www.epa.gov/asbestos/overview-asbestos-national-emission-standards-hazardous-air-pollutants-neshap",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Information for Owners and Managers of Buildings that Contain Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/information-owners-and-managers-buildings-contain-asbestos",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Lead Renovation, Repair and Painting Program | US EPA",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Polychlorinated Biphenyls (PCBs) in Building Materials | US EPA",
+        "url": "https://www.epa.gov/pcbs/polychlorinated-biphenyls-pcbs-building-materials",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Mold Remediation in Schools and Commercial Buildings Guide: Chapter 1 | US EPA",
+        "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Radon in Schools | US EPA",
+        "url": "https://www.epa.gov/radon/radon-schools",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "127",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim checked against the cited guidebook pages and re-fetched web pages; diagram rendered; no code value used."
+    }
+  },
+  {
+    "id": "L-EC.3",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "title": "Take a first look at the codes",
+    "minutes": 20,
+    "body": [
+      {
+        "heading": "Start with the rules, not the numbers",
+        "markdown": "The first code analysis happens in programming or early schematic design. Its purpose is to show which rules apply and whether the project fits the building. Aisle widths and finish classes come later.\n\nBegin with the **jurisdiction**, set by the building's location. A code has force only where a jurisdiction has adopted it. Ask the code department:\n\n1. Which codes apply: building, fire, plumbing, energy, existing building, accessibility?\n2. Which **edition** of each? It may not be the newest.\n3. What local amendments change the text?\n4. Do other agencies review this use, such as a health department, licensing agency, or historic commission?\n\nA **reference standard** gives detailed test methods or requirements. It becomes enforceable when an adopted code refers to it or the jurisdiction adopts it. If a code and the standard it references differ, the code governs. If two adopted codes conflict, plan for the stricter one, or work it out with the code official. Federal law, including the ADA, applies everywhere."
+      },
+      {
+        "heading": "Classify the occupancy",
+        "markdown": "**Occupancy classification** steers almost every later requirement, so do it first and carefully. You need three facts: the activity, the expected number of people, and any unusual hazard. The main groups are assembly, business, educational, factory, hazardous, institutional, mercantile, residential, storage, and utility. Room names mislead. A \"studio\" where a few people work may be a business use, while one that seats a crowd is usually an assembly use. Many people who may not know the building carry more risk.\n\nIf several uses share a building, ask how they relate:\n\n- A small use that supports the main one may be **accessory**.\n- **Separated** occupancies are divided by rated construction, and each follows its own rules.\n- **Nonseparated** occupancies have no rated division, so the strictest rules govern the whole area.\n\nSeparation costs money and closes the plan. No separation spreads the strictest rules. That is a design choice, so raise it early. When the class is uncertain, get the code official's agreement before going further."
+      },
+      {
+        "heading": "Estimate the occupant load",
+        "markdown": "The **occupant load** is the number of people for whom exits must be designed. It also feeds plumbing fixture counts. In the building code, look in the means of egress chapter for the table of floor area allowed per occupant. Then:\n\n1. Pick the row by the **function of the space**, not the occupancy class. A college classroom is a business occupancy but uses the classroom factor.\n2. Read whether the factor is **gross** or **net**. Gross counts everything inside the area. Net leaves out corridors, closets, toilets, and similar spaces.\n3. Divide the area by the factor, one function at a time.\n4. Add up the rooms that share an exit path. People who leave through another room are counted there too.\n\nFor fixed seats, count the seats. For a room with several uses, take the use that gives the largest number. The client's usual attendance does not lower the result without the code official's approval."
+      },
+      {
+        "heading": "Does the use fit the building?",
+        "markdown": "Now compare the occupancy with the **construction type**, number of stories, floor area, and sprinklers. The building code's chapter on heights and areas ties these together. A use may be allowed on the ground floor of a wood building but not upstairs, or only with sprinklers. Find this out before you draw. No furniture layout can solve it."
+      },
+      {
+        "heading": "Check life safety last, but early",
+        "markdown": "**Means of egress** is a continuous, unobstructed path from any point to a public way. It has three parts: **exit access**, the **exit**, and **exit discharge**. Trace it from the farthest corner. Ask whether the new load needs more or wider exits than the building has, whether any route passes through a door that could be locked, and whether people with disabilities have an accessible way out.\n\nIf anything is doubtful, meet the code official early. Record the codes and editions, occupancy, occupant load, construction type, and open questions in one summary. Mark assumptions so that nobody mistakes them for approvals."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Authority having jurisdiction (AHJ)",
+        "meaning": "The agency or official with the right to interpret and enforce the codes for a project."
+      },
+      {
+        "term": "Reference standard",
+        "meaning": "A document of test methods or requirements that becomes enforceable when an adopted code calls for it."
+      },
+      {
+        "term": "Occupancy classification",
+        "meaning": "The code category for a building or space, based on activity, people, and hazards."
+      },
+      {
+        "term": "Occupant load",
+        "meaning": "The number of people for whom the means of egress must be designed."
+      },
+      {
+        "term": "Gross area",
+        "meaning": "All floor area within the exterior walls, including corridors, closets, and toilets."
+      },
+      {
+        "term": "Net area",
+        "meaning": "Occupied floor area only, without corridors, closets, toilets, and similar spaces."
+      },
+      {
+        "term": "Means of egress",
+        "meaning": "The continuous path from any point in a building, through exit access, exit, and exit discharge, to a public way."
+      }
+    ],
+    "workedExample": {
+      "situation": "A community theater group wants to lease a one-story former furniture showroom. It plans an open performance room with movable chairs, which will also hold classes, plus a small costume shop and an office. The group says, \"It was open to the public before, so the codes are already met.\"",
+      "steps": [
+        "Find the rules. Call the code department for the adopted codes, editions, and amendments. Ask whether other agencies review the use.",
+        "Classify. A showroom that sells goods is a mercantile use. A room where people gather to watch a performance is an assembly use when the crowd is large enough. The occupancy is changing, so the old approval does not settle anything.",
+        "Relate the uses. The office and costume shop are small and serve the theater. Ask whether they can be treated as accessory.",
+        "Estimate the load. Work out each activity in the performance room from its own factor and keep the largest number. Rows of loose chairs will probably give more people than a class. Add the people who leave through this room from the shop and office.",
+        "Test the fit. Compare an assembly use of this area with the construction type and sprinkler status. Then compare the load with the existing exits.",
+        "Meet the code official with a one-page summary and the open questions."
+      ],
+      "result": "The group learns before signing whether the building can hold an assembly use, and what sprinklers or exits it might need. The space plan starts from a tested classification and load."
+    },
+    "commonTrap": "Choosing the occupant load factor by the occupancy name. The table is organized by what people do in each space. One occupancy can contain several functions, each with its own factor and its own gross or net area.",
+    "editionNote": "The exam uses the 2021 International Building Code and supplies its text. A real jurisdiction may enforce another edition with local amendments, so always confirm which edition applies.",
+    "diagram": {
+      "file": "exhibits/lesson-ec-code-sequence.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Flow diagram of a first code analysis in six steps. One, jurisdiction: which codes, editions, and amendments. Two, occupancy: activity, people, hazards. Three, occupant load: area divided by the factor for each function. Four, building fit: construction type, stories, area, sprinklers. Five, egress: exit access, exit, exit discharge. Six, summary and meeting with the code official. A return arrow from step four to step two shows that a use that does not fit sends the team back to reconsider the use or the building."
+    },
+    "checkQuestionIds": [
+      "EC-1301",
+      "EC-1302",
+      "EC-1303"
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "xxiii",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "xxiv",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "15",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "27",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "35",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "63",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "89",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "90",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "92",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "93",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "96",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "102",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "104",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "107",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "115",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "132",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "138",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "144",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "146",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "147",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "493",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim checked against the cited guidebook pages and re-fetched web pages; diagram rendered; no code value used."
+    }
+  }
+]

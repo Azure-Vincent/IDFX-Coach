@@ -1,0 +1,628 @@
+[
+  {
+    "id": "FC-EC.1-01",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "A client loves a building. Which site fact should you test before planning?",
+    "back": "Whether zoning allows the proposed use there, and whether it needs special approval. That can stop the project.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Climate Smart Brownfields Manual (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2021-06/documents/final_climate_smart_brownfields_manual_6-10-21_508_complaint.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-02",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "What does \"allowed by right\" mean in zoning?",
+    "back": "The use can go ahead under the existing zoning rules, without a rezoning or special discretionary approval.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-03",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "Why are east and west windows the hardest to shade?",
+    "back": "Early and late sun is low and hits the glass almost straight on, bringing heat and glare. Horizontal overhangs do little.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-04",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "What kind of light does a north window get in the continental United States?",
+    "back": "Mostly diffuse, indirect daylight, so it normally needs no overhang.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-05",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "Which window direction is easiest to shade with a horizontal overhang?",
+    "back": "South. Summer sun is high, so the overhang blocks it, while low winter sun still gets in.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Consumer Guide to Passive Solar Home Design (US Department of Energy)",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-06",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "A quiet room and a busy highway share a site. What is the first planning move?",
+    "back": "Put the quiet room on the side away from the highway. Add sound control if it cannot be avoided.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Child Care Center Design Guide (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WBDG - Provide Comfortable Environments",
+        "url": "https://www.wbdg.org/article/design-objectives/productive/provide-comfortable-environments",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-07",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "How should a bus stop finding change an interior plan?",
+    "back": "It should help set the main entrance and reception, so people who come by transit have a short, clear route.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 3: Building Siting (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Location and Green Building | US EPA",
+        "url": "https://www.epa.gov/smartgrowth/location-and-green-building",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.1-08",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "front": "Why record winter wind in a site inventory?",
+    "back": "It affects where entrances should go. A protected side is more comfortable and collects less snow at the door.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 3: Building Siting (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-01",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "What is the best starting source for an older building's construction type?",
+    "back": "The original construction drawings. Confirm them on site, because later work may have changed the building.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "123",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-02",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "How does one weak element affect construction type?",
+    "back": "The building is classified by its lowest-rated element, so one failure can lower the type of the whole building.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "122",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "123",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-03",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "Which construction types are essentially noncombustible?",
+    "back": "Types I and II. The main difference between them is the fire-resistance rating of the structure.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "124",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "126",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-04",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "Why check the construction type before adding a dropped ceiling in an old timber mill?",
+    "back": "Mass timber buildings limit concealed spaces or require them to be protected.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "126",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "130",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-05",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "Can you identify asbestos by looking at a material?",
+    "back": "Generally not, unless it is labeled. Treat it as suspect, leave it alone, and have an accredited professional sample it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Information for Owners and Managers of Buildings that Contain Asbestos | US EPA",
+        "url": "https://www.epa.gov/asbestos/information-owners-and-managers-buildings-contain-asbestos",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-06",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "Which interior changes call for a structural engineer because of weight?",
+    "back": "Heavy walls, dense files or library stacks, heavy equipment, and new assembly areas.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-07",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "In a historic interior, what is a primary space?",
+    "back": "A space essential to the building's character, such as a lobby, main stair, or important assembly room. Keep it with little change.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.2-08",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "front": "Which projects raise the question of lead-safe work practices?",
+    "back": "Paid work that disturbs paint in homes, child care facilities, and preschools built before 1978.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Lead Renovation, Repair and Painting Program | US EPA",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-01",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "Who decides which code edition applies to a project?",
+    "back": "The jurisdiction where the building stands. It adopts codes and editions and can amend them.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-02",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "When does a reference standard become enforceable?",
+    "back": "When an adopted code refers to it, or when the jurisdiction adopts the standard itself.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-03",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "Which three facts decide an occupancy classification?",
+    "back": "The activity, the expected number of people, and any unusual hazards.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "63",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-04",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "Net or gross: which one includes corridors and closets?",
+    "back": "Gross. Net counts the occupied area and leaves out corridors, closets, toilets, and similar spaces.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-05",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "A room hosts yoga, dinners, and lectures. Which occupant load applies?",
+    "back": "The one from the use that puts the most people in the room.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-06",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "What happens when mixed occupancies have no rated separation between them?",
+    "back": "They are nonseparated, so the strictest requirements apply to the whole area.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "92",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "93",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-07",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "Name the three parts of a means of egress, in order.",
+    "back": "Exit access, exit, and exit discharge. The path ends at a public way.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "144",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  },
+  {
+    "id": "FC-EC.3-08",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "front": "Two adopted codes conflict on one point. What is the safe starting rule?",
+    "back": "Design to the stricter requirement, and work with the code official if they cannot both be met.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "15",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Front and back checked against the cited page; no code value used."
+    }
+  }
+]
