@@ -216,7 +216,12 @@
       }
     ],
     "usesCodeValue": true,
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. IBC p. 10-8 read from the page image. Diagonal 90 ft, third 30 ft. Near, center and far edges: position 3 gives 30, 33, 36 (passes at each); position 2 gives 23, 26, 29 and position 1 about 23.3, 25.5, 27.6 (fail at each)."
+    }
   },
   {
     "id": "SC-2404",
@@ -1012,7 +1017,12 @@
       }
     ],
     "usesCodeValue": true,
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. IBC p. 11-11 read from the page image; no exception applies to one level reached without steps. 5 percent of 74 is 3.7, so four."
+    }
   },
   {
     "id": "SC-2415",
@@ -1301,7 +1311,12 @@
       }
     ],
     "usesCodeValue": false,
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. NPS p. 50, section 9.3: renderings must accurately depict the architectural space, and the style may be impressionistic. This supports correcting the room and keeping the mood."
+    }
   },
   {
     "id": "SC-2419",
@@ -1312,51 +1327,49 @@
     "difficulty": 2,
     "skill": "judge",
     "pool": "mock",
-    "stem": "A church hall serves breakfast in the morning, holds a sewing class in the afternoon and becomes a judo room at night. Volunteers move the furniture between uses. The designer wants one page that lets them see quickly what moves and what stays. What should the page show?",
+    "stem": "A church hall serves breakfast in the morning, holds a sewing class in the afternoon and becomes a judo room at night. Volunteers move the furniture between uses. The designer will project slides at a volunteer meeting to explain the three layouts. Which set of slides will be EASIEST to follow?",
     "options": [
       {
         "id": "a",
-        "text": "One large plan with all three layouts drawn over each other, each in its own color",
-        "rationale": "Everything is on the page, but the lines cross and hide one another. Readers must pull the three layouts apart by themselves."
+        "text": "One slide with all three layouts drawn over each other, each in its own color",
+        "rationale": "One slide now carries three ideas at once. The lines cross, and viewers must pull the layouts apart by themselves."
       },
       {
         "id": "b",
-        "text": "Three perspective views, each from the spot where that layout looks its best",
-        "rationale": "Each view is attractive, but the viewpoint changes every time. Readers cannot tell whether a table moved or the viewer did."
+        "text": "Three slides: a plan for breakfast, a perspective for sewing and a photo for judo",
+        "rationale": "Each slide has one layout, but the format changes every time. Viewers must learn to read a new kind of picture before they can compare the rooms."
       },
       {
         "id": "c",
-        "text": "One finished color plan of the busiest layout, with a written list of the other two",
-        "rationale": "Only one layout can be seen. Volunteers would have to imagine the other two from words."
+        "text": "One slide with a color plan of the busiest layout and a list describing the others",
+        "rationale": "Only one layout can be seen. Volunteers would have to picture the other two from words on a crowded slide."
       },
       {
         "id": "d",
-        "text": "Three small plans, same scale and direction, with the pieces that move shaded",
-        "rationale": "The room stays constant from plan to plan, so the only thing that changes on the page is the furniture that changes in the hall."
+        "text": "Three slides, one for each layout, all drawn as the same kind of simple plan",
+        "rationale": "Each slide makes one point, and the shared format lets viewers see how the room changes from use to use."
       }
     ],
     "answer": {
       "optionId": "d"
     },
-    "explanation": "To make a change easy to see, keep everything else the same. Three plans at one scale and in one direction let the eye jump between them, and shading leads it to the pieces that move. Change the view, the scale or the style, and readers have to work out what is really different.",
+    "explanation": "Slides are easiest to follow when each one makes a single point and all of them look alike. Here the point of each slide is one layout. Drawing all three as the same kind of plan means that the furniture is what changes from slide to slide, not the way the room is shown.",
     "sources": [
       {
         "id": "PPI",
         "title": "NCIDQ Interior Design Reference Manual",
         "edition": "7th ed.",
-        "page": "ch. 22, Communicating the Program, Presentation Techniques",
-        "openedOn": "2026-12-22"
-      },
-      {
-        "id": "PPI",
-        "title": "NCIDQ Interior Design Reference Manual",
-        "edition": "7th ed.",
-        "page": "ch. 22, Plans",
+        "page": "ch. 22, Communicating the Program: Presentation Techniques (guidelines for electronic presentations)",
         "openedOn": "2026-12-22"
       }
     ],
     "usesCodeValue": false,
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. PPI ch. 22 lists a consistent slide format, one idea per slide and simple graphics as ways to make a presentation easy to follow."
+    }
   },
   {
     "id": "SC-2420",
