@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<rect x="24" y="180" width="86" height="220" fill="#f5f7f6" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="110" y="50" width="560" height="350" fill="#ffffff"/>
+<rect x="110" y="50" width="190" height="350" fill="#e3e8e6"/>
+<g stroke="#c9d1ce" stroke-width="1"><path d="M110 110H300M110 170H300M110 230H300M110 290H300M110 350H300M173 50V110M237 110V170M173 170V230M237 230V290M173 290V350M237 350V400" fill="none"/></g>
+<g stroke="#d5dbd9" stroke-width="1"><path d="M304 205H670M304 215H670M304 225H670M304 235H670M304 245H670M304 255H670M304 265H670" fill="none"/></g>
+<g stroke="#9aa6a2" stroke-width="1.200" fill="none"><path d="M304 122H670M365 54V122M487 54V122M609 54V122M426 122V190M548 122V190"/></g>
+<g stroke="#1d2624" stroke-width="7" fill="none"><path d="M110 50H670V400H110V356M110 308V50M300 50V200M300 270V400M300 194H470M518 194H670M300 276H350M390 276H560M600 276H670M480 276V400"/></g>
+<g stroke="#1d2624" stroke-width="2" fill="none"><path d="M110 308H158M350 276V316M600 276V316"/></g>
+<g stroke="#7b8984" stroke-width="1.200" fill="none"><path d="M158 308A48 48 0 0 1 110 356M350 316A40 40 0 0 0 390 276M600 316A40 40 0 0 1 560 276"/></g>
+<g stroke="#1d2624" stroke-width="2.500"><path d="M470 191H498M490 197H518" fill="none"/></g>
+<g font-size="14" fill="#1d2624" text-anchor="middle"><text x="67" y="300">Porch</text><text x="205" y="84">Lobby</text><text x="205" y="102">(stone floor)</text>
+<rect x="560" y="222" width="90" height="26" fill="#ffffff"/><text x="605" y="240">Wood hall</text><rect x="568" y="72" width="98" height="40" fill="#ffffff"/><text x="616" y="88">Practice room</text><text x="616" y="105">(straw mats)</text>
+<text x="390" y="352">Pantry</text><text x="575" y="352">Office</text><text x="67" y="428">From street</text></g>
+<path d="M67 412V330H100" fill="none" stroke="#1d2624" stroke-width="1.500"/><path d="M94 325L103 330L94 335" fill="none" stroke="#1d2624" stroke-width="1.500"/>
+</svg>

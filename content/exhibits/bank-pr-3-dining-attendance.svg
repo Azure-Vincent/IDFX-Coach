@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="300" fill="#ffffff"/>
+<rect x="40" y="24" width="620" height="252" fill="none" stroke="#1d2624" stroke-width="2"/>
+<rect x="41" y="25" width="618" height="42" fill="#eef1f0"/>
+<g font-size="16" font-weight="600" fill="#1d2624"><text x="60" y="52">Age group</text><text x="400" y="52" text-anchor="end">Residents</text><text x="640" y="52" text-anchor="end">Average diners per evening</text></g>
+<line x1="40" y1="67" x2="660" y2="67" stroke="#1d2624" stroke-width="2"/><g font-size="16" fill="#1d2624"><text x="60" y="94">Under 18</text><text x="400" y="94" text-anchor="end">96</text><text x="640" y="94" text-anchor="end">36</text></g>
+<line x1="40" y1="109" x2="660" y2="109" stroke="#c3cbc8" stroke-width="1"/><g font-size="16" fill="#1d2624"><text x="60" y="136">18 to 39</text><text x="400" y="136" text-anchor="end">140</text><text x="640" y="136" text-anchor="end">49</text></g>
+<line x1="40" y1="151" x2="660" y2="151" stroke="#c3cbc8" stroke-width="1"/><g font-size="16" fill="#1d2624"><text x="60" y="178">40 to 64</text><text x="400" y="178" text-anchor="end">120</text><text x="640" y="178" text-anchor="end">42</text></g>
+<line x1="40" y1="193" x2="660" y2="193" stroke="#c3cbc8" stroke-width="1"/><g font-size="16" fill="#1d2624"><text x="60" y="220">65 and over</text><text x="400" y="220" text-anchor="end">80</text><text x="640" y="220" text-anchor="end">8</text></g>
+<line x1="40" y1="235" x2="660" y2="235" stroke="#1d2624" stroke-width="2"/><g font-size="16" fill="#1d2624" font-weight="600"><text x="60" y="262">Total</text><text x="400" y="262" text-anchor="end">436</text><text x="640" y="262" text-anchor="end">135</text></g>
+
+</svg>

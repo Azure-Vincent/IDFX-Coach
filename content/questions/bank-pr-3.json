@@ -1,0 +1,1569 @@
+[
+ {
+  "id": "PR-2301",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "fill_blank",
+  "vignetteId": "VG-233",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The committee wants the new dining hall to welcome older residents, who seldom come now. For a planning estimate, assume that residents aged 65 and over will come at the same rate as residents aged 40 to 64 do today, and that the other three groups will not change. How many diners should the program allow for at an average dinner?",
+  "answer": {
+   "value": 155,
+   "unit": "diners",
+   "rounding": "Enter a whole number of diners.",
+   "tolerance": 0
+  },
+  "explanation": "Comparing who lives in the cooperative with who comes to dinner shows need that a head count at the table would miss. The 40 to 64 group attends at 35%. Apply that rate to the 80 residents aged 65 and over, then use the result in place of their present 8 diners. Adding 28 to the present total would count those 8 people twice.",
+  "steps": [
+   "Rate for ages 40 to 64: 42 / 120 = 0.35",
+   "Expected diners aged 65 and over: 80 x 0.35 = 28",
+   "Other groups, unchanged: 36 + 49 + 42 = 127",
+   "Total: 127 + 28 = 155 diners"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Psychological and Social Influences",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Programming (collecting facts; User Requirements)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2302",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "vignetteId": "VG-233",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The designer is writing the kitchen section of the program. Which entry BEST meets the food customs described, while keeping the shared cooking nights that the cooperative values?",
+  "options": [
+   {
+    "id": "a",
+    "text": "One set of counters and sinks for all food, with color-coded knives and boards for meat-free dishes",
+    "rationale": "Separate tools do not keep the food apart. The sink, refrigerator and cooktop would still be shared with meat."
+   },
+   {
+    "id": "b",
+    "text": "A meat-free zone with its own storage, cooktop, counter and sink, open to the main cooking area",
+    "rationale": "This keeps food apart from storage through washing, and everyone still cooks in one room on the same night."
+   },
+   {
+    "id": "c",
+    "text": "A second small kitchen at the far end of the site, reserved for the meat-free households",
+    "rationale": "It separates the food fully, but it also takes those households out of the shared cooking nights."
+   },
+   {
+    "id": "d",
+    "text": "One set of counters and sinks for all food, with two evenings a week kept meat-free",
+    "rationale": "On the other evenings these households could not eat, and stored food and pans would still mix."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "A food custom has to be understood as a whole sequence, not only as what is on the plate. These households said that storage, preparation, cooking and washing must all stay apart from meat. A complete zone in the same kitchen meets that need, and the crew still works together. The designer learned this by asking, which is safer than guessing what a group believes.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Social and Cultural Influences",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2303",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "vignetteId": "VG-233",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "Crew members say that their legs and backs ache by the end of a shift. The counters are a comfortable height for most of them, and nothing they lift is heavy. Which change to the preparation area deals MOST directly with the cause?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Lower all the counters and give each cook a chair, so that everyone sits for the whole shift",
+    "rationale": "This trades one fixed posture for another. Sitting still for three hours also tires the body."
+   },
+   {
+    "id": "b",
+    "text": "Raise all the counters to suit the tallest cook, and give the shorter cooks platforms to stand on",
+    "rationale": "The height already suits most of the crew. Platforms add a trip hazard, and everyone still stands."
+   },
+   {
+    "id": "c",
+    "text": "Move the refrigerators and pantry closer to the counters, so that the crew walks less",
+    "rationale": "Walking is a break from standing still. Less of it could make the aching worse."
+   },
+   {
+    "id": "d",
+    "text": "Keep the counter height, but add knee space, high stools and a foot rail along part of each run",
+    "rationale": "Each cook can sit, stand or rest one foot at the same counter, so no posture is held for the whole shift."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "The clue is how long people hold one posture. The height is right and the loads are light, but the crew stands almost still for about three hours. Ergonomic design should let people change position during a task. Stools that work at the present height, knee room, and a rail for resting one foot let each cook shift between sitting, leaning and standing.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Ergonomics",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "GSA, Buildings and Health (Active workstations)",
+    "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2304",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "vignetteId": "VG-233",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "In follow-up interviews, many residents over 65 say that they can follow talk at the table when the hall is half empty but lose it once the hall fills. They like eating with their neighbors and do not want a room of their own. What should the designer add to the program for the new hall?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Sound-absorbing ceiling and wall finishes across the hall",
+    "rationale": "These reduce the reflected sound that builds up as the hall fills, so people can hear others at their own table."
+   },
+   {
+    "id": "b",
+    "text": "Ceiling speakers that carry announcements to every table",
+    "rationale": "The trouble is talk between neighbors at a table. Louder announcements add sound to a loud room."
+   },
+   {
+    "id": "c",
+    "text": "An early dinner hour for residents who prefer a quiet hall",
+    "rationale": "This separates older residents by time, although they said they like eating with their neighbors."
+   },
+   {
+    "id": "d",
+    "text": "Soft background music to cover the noise of other tables",
+    "rationale": "Music would be one more sound competing with the voices that these residents are trying to follow."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "The interviews describe a hall where voices build up as people arrive. Hard surfaces reflect that sound, so it lingers and covers speech close by. Sound-absorbing finishes cut the build-up for every table, which matters a great deal to people with hearing loss and singles out nobody.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.9, pp. 40-41; Appendix A2, pp. 82-83)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2305",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A charity is planning its first shelter for families. It will have 40 private family rooms, shared kitchens where families cook their own meals, and offices for counselors. Families will stay about three months. The designer wants to check the program's total area per family against one existing building. Which building gives the BEST comparison?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A 40-room extended-stay hotel with a kitchenette in every room",
+    "rationale": "The room count matches, but it has no shared kitchens or counseling offices, so its area per family measures another kind of place."
+   },
+   {
+    "id": "b",
+    "text": "A 160-bed shelter for single adults, run by the same charity",
+    "rationale": "The owner is the same, but dormitories and a dining service are sized for individuals, not families who cook."
+   },
+   {
+    "id": "c",
+    "text": "A 28-room family shelter where stays average ten weeks",
+    "rationale": "Users, length of stay and services all match. Area per family adjusts for the smaller number of rooms."
+   },
+   {
+    "id": "d",
+    "text": "A new 40-unit apartment building for families on low incomes",
+    "rationale": "Apartments hold private kitchens and baths, with no staff offices, because tenants live there for years."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Choose a comparison by who uses the place, how long they stay and what services it gives. The 28-room shelter matches on all of these. Its smaller size matters less, because the figure is stated per family and can be scaled. A building that matches in room count or owner can still hold the wrong mix of spaces.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Benchmarking; Case Studies",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2306",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A music camp is replacing its dormitory. The designer collects figures from three similar camps, and all three have one shower for every nine campers. In phone calls, all three directors complain of long lines before breakfast, and two are adding showers. How should the designer use the ratio?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Adopt it, because three similar camps independently arrived at the same figure",
+    "rationale": "Agreement shows that the figure is common. The directors' comments show that it does not work well."
+   },
+   {
+    "id": "b",
+    "text": "Treat it as too low, and set the number from this camp's own morning schedule",
+    "rationale": "The comparison is valuable because it revealed the problem. The schedule shows how many must shower in the time available."
+   },
+   {
+    "id": "c",
+    "text": "Average it with the ratio of a nearby hotel, to correct for the crowded camps",
+    "rationale": "Hotel guests have private bathrooms and wash at different hours. The average would describe neither place."
+   },
+   {
+    "id": "d",
+    "text": "Leave it out, because data from camps with complaints cannot be trusted",
+    "rationale": "The figures are accurate, and the complaints make them more useful. Problems are worth learning from too."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "A benchmark shows what others have, not whether it works. Here three camps agree on a ratio that disappoints all three. The useful lesson is the reason: everyone washes at the same hour. The designer should size the showers from this camp's own morning schedule and count the shared ratio as a known weak point.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Benchmarking; Precedent Studies",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2307",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A parcel depot has money for one improvement this year for its night crew. Staff interviews turn up four wishes. The crew also says that most people skip their meal break, because the only way to the break room is a dark, empty passage where two workers have been followed. Which wish should be met FIRST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A long table in the break room, so that the crew can eat together",
+    "rationale": "This serves the need to belong. The crew would still have to use the passage to reach the table."
+   },
+   {
+    "id": "b",
+    "text": "A wall display that names the crew's best results each month",
+    "rationale": "Recognition matters, but it does nothing for people who are afraid to walk to their break."
+   },
+   {
+    "id": "c",
+    "text": "Lockers that each worker can decorate and keep as their own",
+    "rationale": "A place of one's own supports identity. It leaves the fear about the passage untouched."
+   },
+   {
+    "id": "d",
+    "text": "Bright, even light and a window to the staffed dispatch desk along the passage",
+    "rationale": "It removes the fear that keeps the crew from its break, so the room can be used at all."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "People attend to safety before they look for company, recognition or personal expression. As long as the crew is afraid of the route, the break room will stay empty, whatever is done inside it. The other wishes are real needs and belong in later phases.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Maslow's Hierarchy of Needs",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2308",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A congregation sits on the floor in family groups during worship. Several elders can no longer get down to the floor or up again. The leaders want them to take a full part, and the custom of floor seating will not change. What seating should the program describe?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Movable chairs at the ends of floor rows, from the front to the back of the hall",
+    "rationale": "Elders sit beside their families at the depth they choose, and the floor seating stays as it is."
+   },
+   {
+    "id": "b",
+    "text": "A fixed row of cushioned chairs along the back wall, close to the main doors",
+    "rationale": "The chairs are comfortable, but every elder who needs one is sent away from their family to the back."
+   },
+   {
+    "id": "c",
+    "text": "A side room with armchairs, a glass wall and a sound feed from the main hall",
+    "rationale": "People in a side room watch the service. The leaders asked for them to take a full part."
+   },
+   {
+    "id": "d",
+    "text": "Movable chairs for the whole congregation, stacked when the hall is not in use",
+    "rationale": "This gives everyone a seat by ending the floor seating that the congregation intends to keep."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Respect for a custom and respect for the people who cannot follow it to the letter can go together. Movable chairs at several places among the family groups let elders stay with their relatives and keep a choice of position. Seating that gathers all the elders in one place would solve the physical problem and create a social one.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 7, section 7.10.1, pp. 67-68)",
+    "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "The 7 Principles of Universal Design (Principle 1, Equitable Use)",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2309",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A tea school follows the custom of leaving outdoor shoes behind. Street shoes are worn on the porch and on the stone floor of the lobby. Only socks may touch the wood hall and the straw mats beyond it. Classes of 12 arrive together, and some students need to sit to change. Where should the shoe shelves and a bench go? Select the marker.",
+  "exhibit": {
+   "file": "exhibits/bank-pr-3-tea-school.svg",
+   "alt": "Floor plan of a tea school. On the left is a covered porch. A street door leads from the porch into a lobby with a stone floor. An opening in the lobby's right-hand wall leads to a wood hall that runs to the right. The practice room, with straw mats, is above the hall and has one door to it. A pantry and an office are below the hall. Marker A is on the porch, beside the street door. Marker B is in the lobby, just inside the street door. Marker C is in the lobby, against the right-hand wall beside the opening to the wood hall. Marker D is in the wood hall, outside the practice room door. Marker E is inside the practice room, by its door.",
+   "width": 700,
+   "height": 440,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Marker A, on the covered porch beside the street door",
+     "shape": {
+      "x": 44,
+      "y": 214,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "Students would then cross the stone lobby in their socks, on a floor that other people walk on in street shoes."
+    },
+    {
+     "id": "B",
+     "label": "Marker B, in the lobby just inside the street door",
+     "shape": {
+      "x": 136,
+      "y": 314,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "Furniture here blocks the door just as a class of 12 comes in, and leaves a walk across the stone in socks."
+    },
+    {
+     "id": "C",
+     "label": "Marker C, in the lobby beside the opening to the wood hall",
+     "shape": {
+      "x": 250,
+      "y": 122,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "Shoes come off at the last point on the stone, next to the wood floor and out of the way of people coming in."
+    },
+    {
+     "id": "D",
+     "label": "Marker D, in the wood hall outside the practice room door",
+     "shape": {
+      "x": 404,
+      "y": 212,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "To get here, students must walk down the wood hall in the shoes that are not allowed on it."
+    },
+    {
+     "id": "E",
+     "label": "Marker E, inside the practice room by its door",
+     "shape": {
+      "x": 500,
+      "y": 118,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "This brings street shoes across the wood hall and onto the straw mats, the two floors the custom protects."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "C"
+  },
+  "explanation": "Treat the change of shoes as a line on the plan. Students step off the stone and onto the wood at the opening to the hall, so the shoes must come off right there. A bench and shelves beside the opening put the change on the line and leave the way in clear. Any place short of the line makes people walk on dirty stone in socks, and any place past it brings street shoes onto the clean floor.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Social and Cultural Influences",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.4, sociological determinants)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "EPA, Protect Your Family from Sources of Lead (removing shoes to limit tracked-in soil)",
+    "url": "https://www.epa.gov/lead/protect-your-family-sources-lead",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2310",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A welders' union is opening an evening apprenticeship school in an industrial district where few people live. Apprentices will travel there from all over the region after their day jobs. The designer wants facts about ages, languages, travel and disabilities to guide the program. Which source describes the future users BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Census figures for the residents within a mile of the school",
+    "rationale": "Few people live there, and nothing links those residents to the apprentices."
+   },
+   {
+    "id": "b",
+    "text": "A survey of the daytime workers in the industrial district",
+    "rationale": "These people are nearby, but they go home as the apprentices arrive."
+   },
+   {
+    "id": "c",
+    "text": "The union's enrollment records and this year's applications",
+    "rationale": "These describe the people who will attend, including where they live and what help they ask for."
+   },
+   {
+    "id": "d",
+    "text": "Census figures for all working-age adults in the region",
+    "rationale": "The area is right, but most of these adults will never train as welders, so their profile may differ."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Demographic facts help only when they describe the people who will use the place. The students at this school are chosen by the union and come from across the region, so the union's own records and applications are the closest picture. Data tied to the address describe neighbors who will never attend.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Psychological and Social Influences",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Programming (collecting facts; User Requirements)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2311",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A monorail control booth will be used by operators of very different body sizes. The chair adjusts, but two things will be fixed for good: the distance to an emergency switch in front of the operator, and the clear space for legs under the counter. Which operators should set these two dimensions?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The average operator for both the switch and the leg space",
+    "rationale": "About half the operators could have a shorter reach than average, and about half could need more leg space."
+   },
+   {
+    "id": "b",
+    "text": "The shortest reach for the switch, and the largest legs for the leg space",
+    "rationale": "Each dimension is set by the person who would be the first to fail, so everyone else is covered."
+   },
+   {
+    "id": "c",
+    "text": "The longest reach for the switch, and the largest legs for the leg space",
+    "rationale": "The leg space works, but operators with shorter arms could not reach the emergency switch."
+   },
+   {
+    "id": "d",
+    "text": "The shortest reach for the switch, and the smallest legs for the leg space",
+    "rationale": "The switch works for all, but larger operators could not get their legs under the counter."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "For a fixed dimension, ask who fails first. A person with short arms fails to reach a distant switch, and everyone with longer arms can reach it too. A person with long, thick legs fails to fit under the counter, and everyone smaller fits as well. Reach is set by the small end of the range and clearance by the large end. The average would shut out people on both sides.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "DOE-HDBK-1140-2001, Human Factors/Ergonomics Handbook for the Design for Ease of Maintenance, Part 3 (2001; glossary, Accessible, p. 215; section 3.1.3.5, p. 116)",
+    "url": "https://www.energy.gov/documents/doe-hdbk-1140-2001part3pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Anthropometrics; Ergonomics",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2312",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Crews at an offshore wind base wait for boats in one large, open lounge. Its area is well above what the program asked for. Even so, crews call it crowded. They say that they cannot read, call home or rest without someone sitting down beside them or walking past. The area cannot grow. Which change is MOST likely to help?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Take out a third of the seats, so that the open floor between people is larger",
+    "rationale": "Seats farther apart are still open to anyone who walks past, and some crew may be left without one."
+   },
+   {
+    "id": "b",
+    "text": "Paint the walls and ceiling in pale, cool colors, so that the lounge looks larger",
+    "rationale": "The room is already large. Its look does not change who sits down beside whom."
+   },
+   {
+    "id": "c",
+    "text": "Set the seats in straight rows facing the water, so that nobody has to meet another's eyes",
+    "rationale": "Rows still put strangers side by side, and people still pass in front of everyone."
+   },
+   {
+    "id": "d",
+    "text": "Divide the lounge into a table area, small alcoves and a few single seats, off the main path",
+    "rationale": "Each person can choose how much contact to have, which is what the crews say they lack."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Crowding is a feeling, and square feet alone do not explain it. It appears when people cannot control how much contact they have with others. This lounge offers one setting with contact everywhere. Partly screened places of different sizes, reached without passing through one another, let each person choose company or privacy within the same area.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.2, territoriality and crowding)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Territoriality",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2313",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A university lounge is used by students from more than 60 countries. Staff notice that some students pull chairs close together to talk, while others back away until they have more room. New furniture must suit conversations between two to five people. Which choice BEST fits what the staff observed?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Light armchairs and small tables that students can easily move",
+    "rationale": "Each group sets its own distance, and can widen the circle when a third or fourth person arrives."
+   },
+   {
+    "id": "b",
+    "text": "Pairs of armchairs fixed at the average distance that staff observed",
+    "rationale": "An average distance is too far for some students and too near for others, and nobody can correct it."
+   },
+   {
+    "id": "c",
+    "text": "Deep two-seat sofas that face each other across a low table",
+    "rationale": "The sofa decides how close neighbors sit, and students who want more room will leave half of it empty."
+   },
+   {
+    "id": "d",
+    "text": "Separate seating areas, each spaced to suit students from one region",
+    "rationale": "Region does not tell the designer what a person prefers, and students of different regions could not sit together well."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "The comfortable distance between two people talking varies with culture and with how well they know each other. With students from so many places, no single spacing is right, and guessing by nationality would be a stereotype. Light chairs let each group set its own distance and change it as people join.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Proxemics; Personalization",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.4, sociological determinants)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2314",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A benefits office has an open waiting area beside a row of interview rooms, where people discuss their health and money. For visitors who use hearing aids, the client asks for a loop system, which sends speech to a hearing aid by a magnetic field. The walls between the rooms and the waiting area already block sound well. What should the designer raise with the hearing specialist FIRST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Whether thicker wall insulation is needed, to keep the amplified speech inside each room",
+    "rationale": "The loop does not make the room louder. Insulation deals with sound in the air, which the walls already stop."
+   },
+   {
+    "id": "b",
+    "text": "Whether signs at the desk will tell visitors that a loop system is available",
+    "rationale": "Signs are needed, but they can be settled later. They do not affect whether the system is safe to use here."
+   },
+   {
+    "id": "c",
+    "text": "Whether the signal will reach hearing aids in the waiting area or in the next room",
+    "rationale": "The magnetic signal can pass through walls, so a private talk could be picked up by people outside the room."
+   },
+   {
+    "id": "d",
+    "text": "Whether the rooms need a longer reverberation time, so that the loop has more sound to pick up",
+    "rationale": "Longer reverberation makes speech harder to understand. It does nothing for the signal."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "The interview rooms are private to the ear, but a loop signal is magnetic and does not stop at a wall that stops sound. Someone in the waiting area with a hearing aid could pick up a private interview, or hear two rooms at once. The loop's type, size and position decide how far the signal spreads, and a portable or different system may be safer.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.10.1, pp. 43-46)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2315",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A toy factory employs 90 people and gives weekly public tours. The program must include a lactation room for staff and visitors. Four existing spaces could be used, and all four are free all day. Which is the BEST choice?",
+  "options": [
+   {
+    "id": "a",
+    "text": "The carpeted sitting area inside the women's restroom off the lobby",
+    "rationale": "It is still part of a bathroom, which is neither private nor a clean place to feed a baby or express milk."
+   },
+   {
+    "id": "b",
+    "text": "A glass-fronted meeting room off the lobby, fitted with roller blinds",
+    "rationale": "Blinds may be left up or gap at the edges, and a room built for meetings invites people to walk in."
+   },
+   {
+    "id": "c",
+    "text": "A plain office behind the packing line, with a solid door that locks",
+    "rationale": "It is private, but visitors would have to cross the factory floor, and packing noise is close by."
+   },
+   {
+    "id": "d",
+    "text": "A former storage room by the lobby's family restroom, with a solid door that locks",
+    "rationale": "It is private, easy for staff and visitors to reach, and close to plumbing for a sink."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "The users need privacy, cleanliness and freedom from interruption, and here both staff and visitors must be able to reach the room. A small room with a lock, near a family restroom and on the public side, meets those needs and can take a chair, counter, outlets and a sink. A bathroom is not an acceptable place, even with a comfortable chair in it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "GSA P100 Facilities Standards 2024 (section 3.4.6, Lactation Rooms, pp. 98-99)",
+    "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2316",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A day program serves adults with memory loss, many of whom have come for years. They find their own way by the green door, the fish tank and the piano. The interior is worn out, and the owner wants a fresh, modern look. Which approach to the renovation serves these users BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Renew everything during one summer closing, so that users face a single change and no building work",
+    "rationale": "One change sounds kinder, but users would come back to a place where none of their cues remain."
+   },
+   {
+    "id": "b",
+    "text": "Renew worn finishes in stages, and keep the routes, the room uses and the three landmarks as they are",
+    "rationale": "The place gets better while the cues that people use to find their way stay where they expect them."
+   },
+   {
+    "id": "c",
+    "text": "Rearrange the rooms along one simpler route, and give each room a new color and picture sign",
+    "rationale": "A simple route helps people who are new. These users would have to forget one layout and learn another."
+   },
+   {
+    "id": "d",
+    "text": "Renew the finishes in stages, and move the three landmarks to the lobby, where everyone can enjoy them",
+    "rationale": "The staging is right, but a landmark that moves now points people to the wrong place."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "People who find it hard to learn new information depend on what they already know about a place. The green door, the fish tank and the piano are working landmarks. Finishes, light and furniture can be renewed around them in small steps. A better plan or clearer signs would still have to be learned, and that is the task these users find hardest.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Appendix A2, Mental abilities; Accommodating ageing adults, p. 84)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Research for Dementia and Home Design in Ireland, Key Findings and Recommendations Report (2015; pp. 58-59, 79)",
+    "url": "https://universaldesign.ie/uploads/publications/UD_Guidelines-Dementia_Friendly_Dwellings-2015-Introduction_2023-11-10-092702_qovq.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2317",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A laundromat owner will pay for one change that makes the shop easier to use for the widest range of customers. Most arrive with both arms around a basket. Others push strollers, use wheelchairs or have little strength in their hands. The entrance has a heavy door that swings outward and closes by itself. Which change should the designer recommend?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A push plate beside the door that opens it for customers who press it",
+    "rationale": "It helps some people, but a customer with both arms full must still free a hand or put the basket down."
+   },
+   {
+    "id": "b",
+    "text": "A long lever handle in place of the round knob on the present door",
+    "rationale": "A lever is easier to grip, but the door is just as heavy and still needs a free hand."
+   },
+   {
+    "id": "c",
+    "text": "A sliding door that opens by itself as anyone comes near",
+    "rationale": "Nobody has to pull, grip or put anything down, whatever they carry and however they move."
+   },
+   {
+    "id": "d",
+    "text": "A bell that calls the attendant to open the door for customers who ask",
+    "rationale": "This makes some customers wait for help and depend on staff to do what others do for themselves."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Universal design looks for one feature that helps nearly everyone with little effort. All these customers meet the same barrier at the same moment: a heavy door when their hands are busy or weak. A door that opens by itself removes the barrier for all of them, with no special device for a few.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "The 7 Principles of Universal Design (Principle 6, Low Physical Effort)",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Appendix A2, Strength and endurance, pp. 81-82)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2318",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "An ice rink plans to replace its admission desk with four touchscreen kiosks. In a trial, most visitors were quick. Others gave up: people paying cash, people who read little English, people whose hands shake and a visitor who is blind. The owner asks how the entrance should work. What should the designer recommend?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Three kiosks and one staffed position side by side, open whenever the rink is",
+    "rationale": "Every visitor picks the way that works for them, at the same place and time as everyone else."
+   },
+   {
+    "id": "b",
+    "text": "Four kiosks with spoken instructions and a choice of languages on every screen",
+    "rationale": "This helps some of them. It does not take cash or steady a shaking hand on a touchscreen."
+   },
+   {
+    "id": "c",
+    "text": "Four kiosks, with a phone on the wall that connects to the manager's office",
+    "rationale": "A call for help is slow and public, and it marks out the people who could not use the screens."
+   },
+   {
+    "id": "d",
+    "text": "Four kiosks, with staffed admission on two mornings a week for people who need it",
+    "rationale": "Some visitors would have two mornings to skate, while everyone else could come at any time."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "The people who gave up had different reasons, so no single change to the screens will reach all of them. A person at the same place can take cash, read, explain and press keys, and that choice is open to everyone without a separate entrance or a label. The kiosks still serve the many who prefer them.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "The 7 Principles of Universal Design (Principles 1 and 2)",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 7, retail self-service, p. 38)",
+    "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2319",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A designer checks the study room in a draft program for a tutoring center. The draft gives 1,560 square feet for 48 seats. Five similar centers have these study rooms:\nCenter 1: 1,250 square feet, 50 seats\nCenter 2: 1,960 square feet, 70 seats\nCenter 3: 2,480 square feet, 40 seats, in a former ballroom\nCenter 4: 1,560 square feet, 60 seats\nCenter 5: 1,450 square feet, 50 seats\nUse the median (middle) area per seat of the five centers as the benchmark. By how many square feet is the draft above the benchmark?",
+  "answer": {
+   "value": 216,
+   "unit": "square feet",
+   "rounding": "Enter a whole number of square feet.",
+   "tolerance": 0
+  },
+  "explanation": "Turn each comparison into the same unit, area per seat, before using it. The former ballroom has far more area per seat than the others. An average would be pulled up by that one room, to 34 square feet per seat, and the draft would then look small. The median ignores how far out the odd figure lies. A result above the benchmark is a reason to ask why, not proof of a mistake.",
+  "steps": [
+   "Area per seat: 1,250 / 50 = 25; 1,960 / 70 = 28; 2,480 / 40 = 62; 1,560 / 60 = 26; 1,450 / 50 = 29",
+   "In order: 25, 26, 28, 29, 62, so the median is 28 square feet per seat",
+   "Benchmark for 48 seats: 48 x 28 = 1,344 square feet",
+   "Difference: 1,560 - 1,344 = 216 square feet"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Benchmarking",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2320",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A town of 31,000 is planning an exercise studio for residents aged 65 and over. There are 4,000 of them now, and the number is expected to be 10% higher in the year the studio opens. The town expects 5% of this group to join. Each member will come twice a week, spread evenly over the 5 days the studio is open. At the busiest time, 25% of a day's visitors will be in the building. How many visitors should the designer plan for at the busiest time?",
+  "answer": {
+   "value": 22,
+   "unit": "visitors",
+   "rounding": "Enter a whole number of visitors.",
+   "tolerance": 0
+  },
+  "explanation": "Work from the right population to the busiest moment, one step at a time. Start with the age group the studio serves, not the whole town, and use its size in the opening year. Joining, visits per week and opening days give visitors per day. The busy-time share gives the number who need space at once. Sizing for all 220 members would be far too much, because they never come together.",
+  "steps": [
+   "Residents 65 and over at opening: 4,000 x 1.10 = 4,400",
+   "Members: 4,400 x 0.05 = 220",
+   "Visits per week: 220 x 2 = 440",
+   "Visitors per day: 440 / 5 = 88",
+   "Busiest time: 88 x 0.25 = 22 visitors"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Psychological and Social Influences",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Programming (collecting facts; User Requirements)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2321",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The designer is detailing a timing desk for a cycling track, where one person sits for hours. The drawing shows five dimensions, each marked with an empty box. All body measurements are taken from a seated person. Eye height and elbow height are measured up from the seat. Place the body measurement that should set each dimension.",
+  "exhibit": {
+   "file": "exhibits/bank-pr-3-timing-desk.svg",
+   "alt": "Side view of a person sitting at a desk, facing right, with feet flat on the floor. A screen is mounted on an arm in front of the face, and a sloped panel of switches stands at the back of the desk. Five dimensions are marked. Dimension 1 runs from the top of the seat up to the top of the screen. Dimension 2 runs from the floor up to the top of the seat. Dimension 3 runs from the top of the seat up to the top of the work surface. Dimension 4 runs from the top of the seat up to the underside of the desk. Dimension 5 runs level from the person's back forward to the switch panel.",
+   "width": 700,
+   "height": 460,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Box 1, from the top of the seat to the top of the screen",
+     "shape": {
+      "x": 16,
+      "y": 186,
+      "w": 126,
+      "h": 38
+     },
+     "rationale": "Eye height. With the top of the screen level with the eyes, a person can read it without tipping the head back."
+    },
+    {
+     "id": "2",
+     "label": "Box 2, from the floor to the top of the seat",
+     "shape": {
+      "x": 16,
+      "y": 342,
+      "w": 126,
+      "h": 38
+     },
+     "rationale": "Lower leg length. A seat at this height lets the feet rest flat, without pressure behind the knee."
+    },
+    {
+     "id": "3",
+     "label": "Box 3, from the top of the seat to the top of the work surface",
+     "shape": {
+      "x": 566,
+      "y": 246,
+      "w": 126,
+      "h": 38
+     },
+     "rationale": "Elbow height. With the surface near the elbow, the shoulders stay low and the forearms level."
+    },
+    {
+     "id": "4",
+     "label": "Box 4, from the top of the seat to the underside of the desk",
+     "shape": {
+      "x": 424,
+      "y": 252,
+      "w": 112,
+      "h": 36
+     },
+     "rationale": "Thigh thickness. The legs must slide under the desk and still move."
+    },
+    {
+     "id": "5",
+     "label": "Box 5, from the person's back to the switch panel",
+     "shape": {
+      "x": 320,
+      "y": 20,
+      "w": 126,
+      "h": 38
+     },
+     "rationale": "Forward reach. Switches beyond it would make the person lean out of the chair each time."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "elbow",
+     "label": "Elbow height"
+    },
+    {
+     "id": "reach",
+     "label": "Forward reach"
+    },
+    {
+     "id": "leg",
+     "label": "Lower leg length"
+    },
+    {
+     "id": "eye",
+     "label": "Eye height"
+    },
+    {
+     "id": "thigh",
+     "label": "Thigh thickness"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "eye": "1",
+    "leg": "2",
+    "elbow": "3",
+    "thigh": "4",
+    "reach": "5"
+   }
+  },
+  "explanation": "Each part of a workstation answers to one part of the body. The seat follows the lower leg, so that feet rest on the floor. The work surface follows the elbow, the space below it must clear the thigh, the screen follows the eye, and the controls must fall within the arm's reach. Because people differ, each of these measurements is a range, and adjustable parts cover it best.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Anthropometrics; Ergonomics",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "GSA Ergonomic Seating Adjustment Guide (How do I adjust a chair for my height?)",
+    "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "DOE OE-3 2016-02, Ergonomically Correct Equipment Can Decrease the Risk for Work Station Injuries (2016; screen height)",
+    "url": "https://www.energy.gov/sites/prod/files/2016/03/f30/OE-3-2016-02_0.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "DOE-HDBK-1140-2001, Human Factors/Ergonomics Handbook for the Design for Ease of Maintenance, Part 3 (2001; section 3.1.3.5, control reach, p. 116)",
+    "url": "https://www.energy.gov/documents/doe-hdbk-1140-2001part3pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "needs_review"
+ },
+ {
+  "id": "PR-2322",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A puppet theater is collecting comments from its visitors before a renovation. Each card on the board has a different cause. Place the design change that treats the cause of each complaint.",
+  "exhibit": {
+   "file": "exhibits/bank-pr-3-comment-board.svg",
+   "alt": "A board with five visitor comments, each with an empty box beside it. Comment 1: Once the hall fills up, voices echo and the words run together. Comment 2: Even in a silent, half-empty hall, a steady hum from above hides the soft voices. Comment 3: The host stands in shadow, so I cannot read their lips. Comment 4: By the middle of the show, all the sound and flashing light is too much for my child. We leave and miss the end. Comment 5: The aisle steps are all one gray. I cannot tell where each one stops.",
+   "width": 700,
+   "height": 470,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Box 1, beside the comment about a full hall",
+     "shape": {
+      "x": 540,
+      "y": 34,
+      "w": 140,
+      "h": 44
+     },
+     "rationale": "Absorbing panels. Echoing voices that run together are reflected sound, which soft, absorbing surfaces cut down."
+    },
+    {
+     "id": "2",
+     "label": "Box 2, beside the comment about a hum",
+     "shape": {
+      "x": 540,
+      "y": 122,
+      "w": 140,
+      "h": 44
+     },
+     "rationale": "Quieter fans. The hum is there even when nobody speaks, so its source has to be treated."
+    },
+    {
+     "id": "3",
+     "label": "Box 3, beside the comment about the host",
+     "shape": {
+      "x": 540,
+      "y": 210,
+      "w": 140,
+      "h": 44
+     },
+     "rationale": "Light on the face. A person who reads lips has to see the speaker's mouth clearly."
+    },
+    {
+     "id": "4",
+     "label": "Box 4, beside the comment about leaving early",
+     "shape": {
+      "x": 540,
+      "y": 298,
+      "w": 140,
+      "h": 44
+     },
+     "rationale": "Calm room. A quiet place close by lets the family take a break and come back."
+    },
+    {
+     "id": "5",
+     "label": "Box 5, beside the comment about the aisle steps",
+     "shape": {
+      "x": 540,
+      "y": 386,
+      "w": 140,
+      "h": 44
+     },
+     "rationale": "Contrasting edges. A strip that stands out from the tread shows where each step ends."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "calm",
+     "label": "Calm room nearby"
+    },
+    {
+     "id": "edge",
+     "label": "Contrasting edges"
+    },
+    {
+     "id": "fans",
+     "label": "Quieter fans"
+    },
+    {
+     "id": "absorb",
+     "label": "Absorbing panels"
+    },
+    {
+     "id": "light",
+     "label": "Light on the face"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "absorb": "1",
+    "fans": "2",
+    "light": "3",
+    "calm": "4",
+    "edge": "5"
+   }
+  },
+  "explanation": "Two people can both say that they could not hear and need different cures. Speech that blurs as a room fills points to reflected sound, so the surfaces need to absorb more. A steady hum that covers soft voices is background noise, so its source must be quieter. Seeing a face depends on light, telling one step from the next depends on contrast, and relief from too much sound and light depends on a place to withdraw.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.9, pp. 40-41; Appendix A2, Sensory abilities, pp. 82-83)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "GSA Sound Matters (2011; pp. 11, 31)",
+    "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Customer Communications Toolkit, Face-to-Face Communication (quiet times or spaces)",
+    "url": "https://universaldesign.ie/communications-digital/customer-communications-toolkit-a-universal-design-approach/customer-communications-toolkit-a-universal-design-approach-navigation/spoken-and-signed/face-to-face-communication",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2323",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "hot_spot",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "An apartment building is installing one wall of parcel lockers in its lobby. Residents enter a code on a single touchpad, and any locker door then opens. Residents include children, tall and short adults, and people who use wheelchairs. The planter and the side wall cannot move. Where should the touchpad go? Select the marker on the elevation.",
+  "exhibit": {
+   "file": "exhibits/bank-pr-3-parcel-wall.svg",
+   "alt": "Elevation of a wall of parcel lockers in a lobby, with a standing adult drawn at the right for scale. A side wall projects forward at the left end of the lockers. A deep floor planter stands in front of the right-hand part of the lockers. The floor in front of the middle part is open. Marker A is at the top of the middle part, above the adult's head. Marker B is at the adult's waist to chest height, tight in the corner against the side wall. Marker C is near the floor in the middle part. Marker D is at the adult's waist to chest height in the middle part. Marker E is at the adult's waist to chest height, behind the planter.",
+   "width": 700,
+   "height": 430,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Marker A, middle part, above the adult's head",
+     "shape": {
+      "x": 300,
+      "y": 58,
+      "w": 48,
+      "h": 38
+     },
+     "rationale": "Only tall adults could use it. Children, short adults and seated residents could not reach it."
+    },
+    {
+     "id": "B",
+     "label": "Marker B, waist to chest height, in the corner by the side wall",
+     "shape": {
+      "x": 94,
+      "y": 206,
+      "w": 48,
+      "h": 38
+     },
+     "rationale": "The height is good, but the projecting wall keeps a wheelchair user from getting beside it or square to it."
+    },
+    {
+     "id": "C",
+     "label": "Marker C, middle part, near the floor",
+     "shape": {
+      "x": 300,
+      "y": 316,
+      "w": 48,
+      "h": 38
+     },
+     "rationale": "Most adults would have to stoop or kneel to read and press the keys."
+    },
+    {
+     "id": "D",
+     "label": "Marker D, middle part, waist to chest height",
+     "shape": {
+      "x": 300,
+      "y": 206,
+      "w": 48,
+      "h": 38
+     },
+     "rationale": "Residents of all sizes can reach it, standing or seated, and the floor in front is clear."
+    },
+    {
+     "id": "E",
+     "label": "Marker E, waist to chest height, behind the planter",
+     "shape": {
+      "x": 460,
+      "y": 206,
+      "w": 48,
+      "h": 38
+     },
+     "rationale": "The height is good, but everyone would have to stretch across the planter."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "D"
+  },
+  "explanation": "One touchpad must serve every resident, so both its height and the floor in front of it count. The middle height is within reach of someone seated, small or tall. The open floor lets a person come close from the front or the side. A good height is wasted if a planter or a corner keeps people away.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "The 7 Principles of Universal Design (Principle 7, Size and Space for Approach and Use)",
+    "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.7 checklist, p. 38; Appendix A2, Reaching, p. 82)",
+    "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ },
+ {
+  "id": "PR-2324",
+  "revision": 1,
+  "area": "PR",
+  "task": "PR.3",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A driver license office is replacing the seats in its waiting area. Visitors vary widely in body size, some need armrests to push themselves up, and waits can last an hour. The manager wants larger visitors to be comfortable without being singled out. Which seating plan is BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "One row of extra-wide seats near the counter, marked with a sign",
+    "rationale": "The seats fit, but a marked row singles out everyone who sits in it."
+   },
+   {
+    "id": "b",
+    "text": "Wider seats among the standard ones in every group, some with arms and some without",
+    "rationale": "Everyone finds a seat that fits, in any part of the room, and nothing sets it apart."
+   },
+   {
+    "id": "c",
+    "text": "Armless seats throughout, so that visitors of any size can use any of them",
+    "rationale": "Larger visitors fit, but nobody has armrests to push up from, which some visitors need."
+   },
+   {
+    "id": "d",
+    "text": "Standard seats with arms throughout, and larger chairs brought out by staff on request",
+    "rationale": "Visitors would have to ask for help in public to get a seat that fits."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "The aim has two parts: seats that fit, and no label on the people who use them. Wider seats mixed through the room in the same style do both. Offering seats with and without arms also helps people who need support to rise and people who find arms too tight.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 9, Universal Design: Bariatric Design",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 6, waiting areas and general seating, pp. 14-16)",
+    "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources reopened and support the item."
+  }
+ }
+]

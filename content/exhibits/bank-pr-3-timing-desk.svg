@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="460" fill="#ffffff"/>
+<line x1="60" y1="420" x2="690" y2="420" stroke="#1d2624" stroke-width="3"/>
+<g stroke="#b3bdb9" stroke-width="1.200" stroke-dasharray="5 4" fill="none"><path d="M146 306H560M146 132H262M262 132H492M234 170V34M548 200V34"/></g>
+<g fill="#dfe5e3" stroke="#1d2624" stroke-width="2"><rect x="222" y="306" width="104" height="12" rx="4"/><rect x="206" y="196" width="12" height="104" rx="5"/><path d="M270 318V392M236 402L270 392L304 402" fill="none"/><circle cx="236" cy="411" r="8"/><circle cx="304" cy="411" r="8"/></g>
+<g fill="#f1f4f3" stroke="#1d2624" stroke-width="2"><circle cx="252" cy="130" r="27"/><path d="M234 172Q250 160 266 174L272 306H226Z"/><path d="M228 276H344Q358 276 358 290V396H336V306H228Z"/><path d="M336 396H358Q384 402 386 420H336Z"/><path d="M244 190Q256 180 266 192L276 224L366 222Q376 229 366 236L268 240Q258 240 254 230Z"/></g>
+<circle cx="268" cy="128" r="2.500" fill="#1d2624"/>
+<g fill="#c9d1ce" stroke="#1d2624" stroke-width="2"><rect x="326" y="238" width="226" height="10"/><rect x="540" y="248" width="10" height="172"/><path d="M518 238L548 200V238Z"/><rect x="490" y="132" width="9" height="72"/></g>
+<path d="M499 168H512V238" fill="none" stroke="#1d2624" stroke-width="2.500"/>
+<g stroke="#1d2624" stroke-width="1.500" fill="none"><path d="M156 306V132M156 306V420M560 306V238M552 238H566M410 306V248M234 39H548"/></g>
+<g stroke="#1d2624" stroke-width="2"><path d="M151 311L161 301M151 137L161 127M151 425L161 415M555 311L565 301M555 243L565 233M405 311L415 301M405 253L415 243M229 44L239 34M543 44L553 34"/></g>
+<g stroke="#7b8984" stroke-width="1.200"><path d="M142 205H156M142 361H156M560 265H566M410 270H430"/></g>
+<g font-size="14" fill="#1d2624"><text x="470" y="122">Screen</text><text x="560" y="196">Switches</text><text x="566" y="412">Floor</text></g>
+</svg>

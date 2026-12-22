@@ -1,0 +1,18 @@
+[
+ {
+  "id": "VG-233",
+  "title": "Shared dining house for a housing cooperative",
+  "scenario": [
+   "A housing cooperative of 436 residents is replacing its shared dining house. Dinner is served every evening to whoever wants to come. The committee gave the designer the attendance figures in the exhibit.",
+   "Dinner is cooked by a crew of ten residents. A new crew cooks each night, and the cooperative values these nights because people who seldom meet get to work side by side. The crew spends about three hours, mostly standing still at the counters, cutting and mixing.",
+   "About a quarter of the households eat only food that has been kept apart from meat at every step. They told the designer that this covers the refrigerator, the cooktop, the counter and the sink. At present many of them bring their own meals or stay at home.",
+   "The present hall has a concrete floor, a plaster ceiling and brick walls. The new hall will have long tables, as residents asked."
+  ],
+  "exhibit": {
+   "file": "exhibits/bank-pr-3-dining-attendance.svg",
+   "alt": "Table of dinner attendance by age group, with columns for residents and average diners per evening. Under 18: 96 residents, 36 diners. 18 to 39: 140 residents, 49 diners. 40 to 64: 120 residents, 42 diners. 65 and over: 80 residents, 8 diners. Total: 436 residents, 135 diners.",
+   "width": 700,
+   "height": 300
+  }
+ }
+]
