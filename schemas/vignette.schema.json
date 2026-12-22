@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "idfx-coach/vignette.schema.json",
+  "title": "Vignette",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "scenario"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^VG-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "scenario": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "exhibit": {
+      "$ref": "question.schema.json#/$defs/exhibit"
+    }
+  }
+}

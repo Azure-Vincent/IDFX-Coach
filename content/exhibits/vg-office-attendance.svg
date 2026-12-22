@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="340" fill="#ffffff"/>
+<text x="20" y="34" text-anchor="start" font-size="18" font-weight="600" fill="#1d2624">Attendance by team, 12 weeks of badge data</text>
+<rect x="20" y="55" width="660" height="58" fill="#eef2f0" stroke="none" stroke-width="1.5"/>
+<text x="32" y="89" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">Team</text>
+<text x="165" y="89" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">Headcount</text>
+<text x="275" y="89" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">Desk policy</text>
+<text x="400" y="80" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">In office,</text>
+<text x="400" y="100" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">average day</text>
+<text x="530" y="80" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">In office,</text>
+<text x="530" y="100" text-anchor="start" font-size="15" font-weight="600" fill="#1d2624">Tuesday (busiest)</text>
+<text x="32" y="141" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Sales</text>
+<text x="165" y="141" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">40</text>
+<text x="275" y="141" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Shared</text>
+<text x="400" y="141" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">35%</text>
+<text x="530" y="141" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">50%</text>
+<line x1="20" y1="157" x2="680" y2="157" stroke="#7b8984" stroke-width="1"/>
+<text x="32" y="185" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Engineering</text>
+<text x="165" y="185" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">60</text>
+<text x="275" y="185" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Shared</text>
+<text x="400" y="185" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">45%</text>
+<text x="530" y="185" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">60%</text>
+<line x1="20" y1="201" x2="680" y2="201" stroke="#7b8984" stroke-width="1"/>
+<text x="32" y="229" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Finance</text>
+<text x="165" y="229" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">20</text>
+<text x="275" y="229" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Shared</text>
+<text x="400" y="229" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">50%</text>
+<text x="530" y="229" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">75%</text>
+<line x1="20" y1="245" x2="680" y2="245" stroke="#7b8984" stroke-width="1"/>
+<text x="32" y="273" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Legal</text>
+<text x="165" y="273" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">10</text>
+<text x="275" y="273" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">Assigned</text>
+<text x="400" y="273" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">70%</text>
+<text x="530" y="273" text-anchor="start" font-size="16" font-weight="400" fill="#1d2624">90%</text>
+<line x1="20" y1="289" x2="680" y2="289" stroke="#7b8984" stroke-width="1"/>
+<text x="20" y="318" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Percentages are shares of each team's headcount.</text>
+<rect x="20" y="55" width="660" height="234" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+</svg>

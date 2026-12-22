@@ -41,7 +41,11 @@
     "NEC",
     "NFPA"
   ],
-  "bankTarget": 345,
+  "bank": {
+    "mockReserved": 345,
+    "practiceOnly": 115,
+    "total": 460
+  },
   "areas": [
     {
       "id": "EC",

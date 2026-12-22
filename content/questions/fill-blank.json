@@ -1,0 +1,156 @@
+[
+  {
+    "id": "PR-0102",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A tenant's program lists 8 private offices at 120 square feet each, 30 workstations at 48 square feet each, 2 conference rooms at 300 square feet each, and 400 square feet of support space. Circulation is estimated at 35% of the net area. What total area, including circulation, should the designer plan for?",
+    "answer": {
+      "value": 4590,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "Net area is the sum of the programmed spaces. Because this circulation allowance is a percentage of net area, multiply the net area by 35% and add the result. Dividing by 0.65 would be right only if circulation were stated as 35% of the total.",
+    "steps": [
+      "Private offices: 8 x 120 = 960 square feet",
+      "Workstations: 30 x 48 = 1,440 square feet",
+      "Conference rooms: 2 x 300 = 600 square feet",
+      "Net area: 960 + 1,440 + 600 + 400 = 3,400 square feet",
+      "Circulation: 3,400 x 0.35 = 1,190 square feet",
+      "Total: 3,400 + 1,190 = 4,590 square feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-0102",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is estimating carpet for a training room that measures 32 feet 0 inches by 21 feet 6 inches and a corridor that measures 40 feet by 6 feet. Add 10% of the net floor area for waste. Ignore roll width and seam layout. How much carpet should be ordered?",
+    "answer": {
+      "value": 114,
+      "unit": "square yards",
+      "rounding": "Do not round until the last step, then round up to the next whole square yard.",
+      "tolerance": 0
+    },
+    "explanation": "Change inches to a decimal part of a foot first, so 21 feet 6 inches becomes 21.5 feet. One square yard is 9 square feet because a yard is 3 feet in each direction. Round up at the end, since rounding down would leave the order short.",
+    "steps": [
+      "Training room: 32 x 21.5 = 688 square feet",
+      "Corridor: 40 x 6 = 240 square feet",
+      "Net floor area: 688 + 240 = 928 square feet",
+      "With waste: 928 x 1.10 = 1,020.8 square feet",
+      "Convert: 1,020.8 / 9 = 113.42 square yards",
+      "Round up: 114 square yards"
+    ],
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-0102",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A client is considering a floor for a business office. The gross floor area is 6,400 square feet, which includes 1,150 square feet of corridors, storage, and interior walls. IBC 2021 Table 1004.5 gives an occupant load factor of 150 gross square feet per occupant for business areas. Applying that factor to the whole floor, what is the calculated occupant load?",
+    "answer": {
+      "value": 43,
+      "unit": "occupants",
+      "rounding": "Round up to the next whole occupant.",
+      "tolerance": 0
+    },
+    "explanation": "A gross factor is applied to the gross floor area, so corridors, storage, and interior walls stay in the calculation. Subtracting the 1,150 square feet would treat the factor as net and give an occupant load that is too low.",
+    "steps": [
+      "The factor is gross, so use the full gross floor area: 6,400 square feet",
+      "Divide by the factor: 6,400 / 150 = 42.67",
+      "Round up: 43 occupants"
+    ],
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Business areas use an occupant load factor of 150 gross square feet per occupant."
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "102",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0102",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A floor plan was drawn at a scale of 1/8 inch = 1 foot 0 inches. The set was then printed at half size, so every line on the print is 50% of its original length. On this print, a wall measures 2 3/8 inches. How long is the real wall?",
+    "answer": {
+      "value": 38,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "A half-size print is no longer at the scale written on the sheet. Either double the measured length and use the original scale, or read the print at half the original scale, which is 1/16 inch = 1 foot 0 inches. Both give the same length.",
+    "steps": [
+      "Length on the full-size sheet: 2.375 x 2 = 4.75 inches",
+      "At 1/8 inch per foot, each inch equals 8 feet",
+      "Real length: 4.75 x 8 = 38 feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0101",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A conference room will have a table 48 inches wide with chairs along both long sides. A credenza 20 inches deep will run along one long wall. The client's standard calls for 54 inches clear from the table edge to the nearest wall or furniture face on each long side. What is the minimum clear width of the room between finished wall faces?",
+    "answer": {
+      "value": 176,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "Work across the room from one finished wall to the other and add each item once. The clearance on the credenza side starts at the credenza face, so its depth is added to the clearance. The chairs sit within the clearances and are not added again.",
+    "steps": [
+      "Credenza depth: 20 inches",
+      "Clearance from credenza face to table edge: 54 inches",
+      "Table width: 48 inches",
+      "Clearance from table edge to opposite wall: 54 inches",
+      "Minimum width: 20 + 54 + 48 + 54 = 176 inches (14 feet 8 inches)"
+    ],
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  }
+]

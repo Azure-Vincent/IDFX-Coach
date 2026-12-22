@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="700" height="460" fill="#fff"/>
+<rect x="60" y="60" width="580" height="380" fill="none" stroke="#1d2624" stroke-width="8" />
+<rect x="330" y="60" width="150" height="170" fill="#dde3e1" stroke="#1d2624" stroke-width="8" />
+<text x="405" y="140" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Building core</text>
+<text x="405" y="160" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">full-height walls</text>
+<rect x="496" y="14" width="64" height="42" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<line x1="496" y1="14" x2="560" y2="56" stroke="#7b8984" stroke-width="1" />
+<line x1="560" y1="14" x2="496" y2="56" stroke="#7b8984" stroke-width="1" />
+<rect x="500" y="55" width="56" height="10" fill="#fff" stroke="#1d2624" stroke-width="1.5" />
+<line x1="528" y1="55" x2="528" y2="65" stroke="#1d2624" stroke-width="1.5" />
+<text x="572" y="38" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Elevator</text>
+<rect x="54" y="290" width="12" height="70" fill="#fff" stroke="none" stroke-width="1" />
+<line x1="60" y1="290" x2="25" y2="290" stroke="#1d2624" stroke-width="2" />
+<line x1="60" y1="360" x2="25" y2="360" stroke="#1d2624" stroke-width="2" />
+<path d="M25 290A35 35 0 0 0 60 325A35 35 0 0 0 25 360" fill="none" stroke="#7b8984" stroke-width="1" />
+<text x="74" y="284" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Entrance</text>
+<path d="M72 325H528V80" fill="none" stroke="#7b8984" stroke-width="2.5" stroke-dasharray="9 6"/>
+<path d="M528 68L522 82H534Z" fill="#7b8984" stroke="#7b8984" stroke-width="1" />
+<text x="245" y="315" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Main visitor route</text>
+<rect x="222" y="404" width="28" height="28" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" rx="4"/>
+<rect x="256" y="404" width="28" height="28" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" rx="4"/>
+<rect x="290" y="404" width="28" height="28" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" rx="4"/>
+<rect x="324" y="404" width="28" height="28" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" rx="4"/>
+<rect x="358" y="404" width="28" height="28" fill="#f3f5f4" stroke="#7b8984" stroke-width="1.5" rx="4"/>
+<text x="304" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Waiting seats</text>
+</svg>

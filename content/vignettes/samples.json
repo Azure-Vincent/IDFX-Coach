@@ -1,0 +1,70 @@
+[
+  {
+    "id": "VG-001",
+    "title": "Dental clinic in an existing shell",
+    "scenario": [
+      "A dentist is leasing a 2,400 sq ft ground-floor suite at the end of a one-story retail building put up in 1974. A clothing store was the last tenant. The exhibit shows the empty suite as measured last week.",
+      "The clinic needs four operatories (patient treatment rooms), one sterilization room, imaging, an office, reception and waiting. Each operatory and the sterilization room need water and waste piping under the slab. Pipes serving the neighboring suite run below the west part of the floor, so the landlord allows slab trenching only east of the dashed line. After every patient, an assistant carries used instruments to sterilization and brings back a clean set. The dentist does not want used instruments carried through any space where patients wait.",
+      "Brittle 9 in. square floor tiles set in black adhesive cover most of the suite. The landlord has no record of any material survey. The contractor would like to start lifting the tiles on Monday so the trenches can be laid out.",
+      "The dentist has narrowed the treatment chairs to two models but has not chosen. The two models bring water, waste and air up through the floor at different points. Drawings for the under-slab piping are due in three weeks."
+    ],
+    "exhibit": {
+      "file": "exhibits/vg-dental-shell.svg",
+      "alt": "Plan of an empty suite, 60 ft wide by 40 ft deep, north up. The entry is in the south wall near the west end, with windows along the rest of that wall. Windows line the east wall. The west wall is shared with a neighboring suite. A rear door is near the middle of the north wall. An existing toilet room stands against the north wall just east of the rear door, with water and waste stubs beside it. A dashed line runs north to south near the middle of the suite: slab trenching is allowed east of it and not allowed west of it.",
+      "width": 700,
+      "height": 470
+    }
+  },
+  {
+    "id": "VG-002",
+    "title": "Office moving to hybrid work",
+    "scenario": [
+      "A software company with 130 employees is giving up two floors and moving to one. The project is in schematic design and no finishes have been chosen. The new floor is a long rectangle. The elevator lobby is at the west end, windows run along the north side, and the stairs, restrooms and shafts line the south side.",
+      "Sales staff talk on calls most of the day and host clients several times a week. Engineering splits its time between group sessions and individual work. Finance and Legal do long stretches of concentrated work and complain about noise in the current office.",
+      "The exhibit shows badge data for the last 12 weeks. Tuesday was the busiest day for every team. Sales, Engineering and Finance will share desks. Every Legal employee will keep an assigned desk because of confidential files.",
+      "The room booking system shows the large conference rooms reserved for most of each day. It records who reserved a room and for how long, but not whether anyone came or how many people used it. Leadership has asked for more large rooms. In a staff survey, many employees said they are worried about losing their own desk and cannot picture what a day in the new office would be like."
+    ],
+    "exhibit": {
+      "file": "exhibits/vg-office-attendance.svg",
+      "alt": "Table of attendance by team from 12 weeks of badge data. Sales: headcount 40, shared desks, 35 percent in office on an average day, 50 percent on Tuesday. Engineering: headcount 60, shared desks, 45 percent average, 60 percent Tuesday. Finance: headcount 20, shared desks, 50 percent average, 75 percent Tuesday. Legal: headcount 10, assigned desks, 70 percent average, 90 percent Tuesday. Percentages are shares of each team's headcount. Tuesday is the busiest day.",
+      "width": 700,
+      "height": 340
+    }
+  },
+  {
+    "id": "VG-003",
+    "title": "Branch library renovation",
+    "scenario": [
+      "A city is renovating a one-story branch library built in 1962. The outside walls, lobby, restrooms and service desk will stay where they are. The rooms around them can be given new uses.",
+      "Only two staff members are on duty at a time, and both work at the service desk. They want to see the children's area directly from the desk. Children's use peaks from 3 to 6 p.m., when a nearby school lets out. Adult readers have asked for a quiet room well away from the children's area. Books arrive by van several times a week and are sorted in the staff workroom before they go to the desk.",
+      "Neighborhood groups will use a community room on evenings when the library itself is closed and locked. They will need the lobby and restrooms at those times.",
+      "Large, unshaded windows face west. The city's daylight survey was done on two overcast mornings and reported no glare. Families speak three main languages at home. Staff say visitors often stop in the lobby, and again where the main aisle divides, to ask the way to the restrooms, the computers or the children's area. The present signs are long printed notices in English."
+    ]
+  },
+  {
+    "id": "VG-004",
+    "title": "Senior living lounge",
+    "scenario": [
+      "An assisted living residence is redesigning its main lounge, which lies between the dining room and a glazed door to the garden. Residents are mostly in their eighties. Many use walkers or wheelchairs, and many have reduced vision or hearing.",
+      "The current carpet has large dark shapes on a pale ground. Staff have seen residents stop at the dark shapes or try to step over them. Afternoon sun from the garden door reflects off the polished floor beside it, and residents turn away from the glare.",
+      "All the chairs now form one large ring around a television that stays on all day. The ceiling and walls are hard plaster. In interviews, residents said they come to the lounge hoping to talk with friends, but they give up because they cannot hear the person beside them or see the faces of people across the ring.",
+      "The residence wants room for 30 residents at once: 24 in lounge chairs and 6 who stay in their wheelchairs. Its own planning standard allows 25 sq ft for each lounge chair and 36 sq ft for each wheelchair place, plus circulation equal to 30 percent of the seating subtotal."
+    ]
+  },
+  {
+    "id": "VG-005",
+    "title": "Small cafe at schematic stage",
+    "scenario": [
+      "Two business partners are opening a 900 sq ft cafe in a vacant storefront. They have approved the bubble diagram in the exhibit, and the designer is now working on schematic plans.",
+      "Most sales come between 7 and 9 a.m. Walk-in customers line up to order at one register. About a third of customers order ahead by phone and only need to collect a drink. The partners want those customers to get in and out without crossing the line. The barista must be able to set finished drinks down without leaving the staff side of the counter.",
+      "The landlord has sent the building's approved life safety plan. It marks the cafe's rear door as an exit for people in the cafe, and that door must stay in use as an exit.",
+      "A steel beam that cannot be moved crosses the room just in front of the counter, and its underside is well below the ceiling. The partners want a hanging menu board and a lowered wood ceiling panel over the counter. They are worried that customers in line will not be able to see the menu past the beam."
+    ],
+    "exhibit": {
+      "file": "exhibits/vg-cafe-bubbles.svg",
+      "alt": "Bubble diagram with a legend of three link types. Direct connection: entry to order counter, order counter to drinks bar, drinks bar to prep, and storage to back door. Near, not direct: prep to storage, entry to seating, order counter to seating, seating to restroom, and seating to back door. Keep apart: restroom and prep.",
+      "width": 700,
+      "height": 455
+    }
+  }
+]

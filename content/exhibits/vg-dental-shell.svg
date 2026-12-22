@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" width="700" height="470" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="470" fill="#ffffff"/>
+<rect x="72" y="42" width="556" height="376" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="80" y="50" width="540" height="360" fill="#fff" stroke="none" stroke-width="1.5"/>
+<rect x="107" y="410" width="45" height="8" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="107" y1="414" x2="152" y2="414" stroke="#1d2624" stroke-width="1"/>
+<rect x="224" y="410" width="108" height="8" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="224" y1="414" x2="332" y2="414" stroke="#1d2624" stroke-width="1"/>
+<rect x="372.5" y="410" width="85.5" height="8" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="372.5" y1="414" x2="458" y2="414" stroke="#1d2624" stroke-width="1"/>
+<rect x="521" y="410" width="90" height="8" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="521" y1="414" x2="611" y2="414" stroke="#1d2624" stroke-width="1"/>
+<rect x="620" y="68" width="8" height="54" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="624" y1="68" x2="624" y2="122" stroke="#1d2624" stroke-width="1"/>
+<rect x="620" y="158" width="8" height="54" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="624" y1="158" x2="624" y2="212" stroke="#1d2624" stroke-width="1"/>
+<rect x="620" y="248" width="8" height="54" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="624" y1="248" x2="624" y2="302" stroke="#1d2624" stroke-width="1"/>
+<rect x="620" y="338" width="8" height="54" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<line x1="624" y1="338" x2="624" y2="392" stroke="#1d2624" stroke-width="1"/>
+<rect x="170" y="409" width="36" height="10" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="170" y1="414" x2="170" y2="378" stroke="#1d2624" stroke-width="2"/>
+<path d="M170 378 A36 36 0 0 1 206 414" stroke="#7b8984" stroke-width="1" fill="none"/>
+<rect x="323" y="41" width="30.6" height="10" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="323" y1="46" x2="323" y2="76" stroke="#1d2624" stroke-width="2"/>
+<path d="M323 76 A30 30 0 0 0 353 46" stroke="#7b8984" stroke-width="1" fill="none"/>
+<path d="M655 57 L663 83 L655 77 L647 83 Z" stroke="#1d2624" stroke-width="1.5" fill="#1d2624"/>
+<text x="655" y="100" text-anchor="middle" font-size="14" font-weight="600" fill="#1d2624">N</text>
+<text x="188" y="435" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Entry</text>
+<text x="338.3" y="36" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Rear door</text>
+<text x="480.5" y="435" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">South windows</text>
+<rect x="357" y="138" width="112" height="4" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="357" y="48" width="4" height="94" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="465" y="48" width="4" height="94" fill="#1d2624" stroke="none" stroke-width="1.5"/>
+<rect x="356" y="104" width="6" height="27" fill="#fff" stroke="none" stroke-width="1.5"/>
+<line x1="359" y1="104" x2="386" y2="104" stroke="#1d2624" stroke-width="2"/>
+<path d="M386 104 A27 27 0 0 1 359 131" stroke="#7b8984" stroke-width="1" fill="none"/>
+<text x="413" y="73.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Existing</text>
+<text x="413" y="91.4" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">toilet room</text>
+<circle cx="481.4" cy="64.4" r="6" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<text x="492.2" y="69.8" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Water and</text>
+<text x="492.2" y="86.9" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">waste stubs</text>
+<line x1="359" y1="144.5" x2="359" y2="410" stroke="#7b8984" stroke-width="2.5" stroke-dasharray="10 6"/>
+<text x="219.5" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">No slab trenching</text>
+<text x="219.5" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">west of dashed line</text>
+<text x="489.5" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Slab trenching</text>
+<text x="489.5" y="248" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">allowed</text>
+<text x="219.5" y="104" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Suite: 60 ft wide,</text>
+<text x="219.5" y="122" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">40 ft deep</text>
+<text x="62" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624" transform="rotate(-90 62 230)">Neighboring suite</text>
+<text x="646" y="230" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624" transform="rotate(90 646 230)">East windows</text>
+</svg>

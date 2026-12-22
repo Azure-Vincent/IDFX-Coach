@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 475" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="700" height="475" fill="#fff"/>
+<rect x="100" y="70" width="540" height="330" fill="none" stroke="#1d2624" stroke-width="8" />
+<rect x="100" y="167" width="540" height="6" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="232" y="70" width="6" height="100" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="367" y="70" width="6" height="100" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="502" y="70" width="6" height="100" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="100" y="227" width="138" height="6" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="232" y="230" width="6" height="170" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="427" y="230" width="6" height="110" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="427" y="340" width="6" height="60" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="467" y="233" width="173" height="6" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="467" y="236" width="6" height="164" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="467" y="341" width="173" height="6" fill="#1d2624" stroke="none" stroke-width="1" />
+<rect x="163" y="166.0" width="32" height="8.0" fill="#fff" stroke="none" stroke-width="1" /><line x1="195" y1="170" x2="195" y2="138" stroke="#1d2624" stroke-width="2" /><path d="M195 138A32 32 0 0 0 163 170" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="298" y="166.0" width="32" height="8.0" fill="#fff" stroke="none" stroke-width="1" /><line x1="330" y1="170" x2="330" y2="138" stroke="#1d2624" stroke-width="2" /><path d="M330 138A32 32 0 0 0 298 170" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="433" y="166.0" width="32" height="8.0" fill="#fff" stroke="none" stroke-width="1" /><line x1="465" y1="170" x2="465" y2="138" stroke="#1d2624" stroke-width="2" /><path d="M465 138A32 32 0 0 0 433 170" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="568" y="166.0" width="32" height="8.0" fill="#fff" stroke="none" stroke-width="1" /><line x1="600" y1="170" x2="600" y2="138" stroke="#1d2624" stroke-width="2" /><path d="M600 138A32 32 0 0 0 568 170" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="183" y="226.0" width="32" height="8.0" fill="#fff" stroke="none" stroke-width="1" /><line x1="215" y1="230" x2="215" y2="262" stroke="#1d2624" stroke-width="2" /><path d="M215 262A32 32 0 0 1 183 230" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="466.0" y="304" width="8.0" height="32" fill="#fff" stroke="none" stroke-width="1" /><line x1="470" y1="336" x2="502" y2="336" stroke="#1d2624" stroke-width="2" /><path d="M502 336A32 32 0 0 0 470 304" fill="none" stroke="#7b8984" stroke-width="1" />
+<rect x="466.0" y="360" width="8.0" height="32" fill="#fff" stroke="none" stroke-width="1" /><line x1="470" y1="392" x2="502" y2="392" stroke="#1d2624" stroke-width="2" /><path d="M502 392A32 32 0 0 0 470 360" fill="none" stroke="#7b8984" stroke-width="1" />
+<path d="M241 230L424 397M424 230L241 397" fill="none" stroke="#7b8984" stroke-width="1" stroke-dasharray="7 5"/>
+<path d="M238 230H427" fill="none" stroke="#7b8984" stroke-width="1" stroke-dasharray="7 5"/>
+<rect x="330" y="394" width="70" height="12" fill="#fff" stroke="none" stroke-width="1" />
+<line x1="330" y1="400" x2="330" y2="435" stroke="#1d2624" stroke-width="2" />
+<line x1="400" y1="400" x2="400" y2="435" stroke="#1d2624" stroke-width="2" />
+<path d="M330 435A35 35 0 0 0 365 400A35 35 0 0 0 400 435" fill="none" stroke="#7b8984" stroke-width="1" />
+<line x1="524" y1="263" x2="524" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="534" y1="263" x2="534" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="544" y1="263" x2="544" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="554" y1="263" x2="554" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="564" y1="263" x2="564" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="574" y1="263" x2="574" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="584" y1="263" x2="584" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<line x1="594" y1="263" x2="594" y2="337" stroke="#7b8984" stroke-width="1.2" />
+<rect x="524" y="298" width="70" height="4" fill="#fff" stroke="#1d2624" stroke-width="1" />
+<path d="M522 328H606V282H520" fill="none" stroke="#1d2624" stroke-width="1.2" />
+<text x="511" y="333" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">UP</text>
+<path d="M514 282L524 278V286Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" />
+<line x1="524" y1="263" x2="594" y2="263" stroke="#7b8984" stroke-width="1.2" />
+<text x="480" y="257" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Stair</text>
+<text x="130" y="98" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Office</text>
+<text x="330" y="98" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Office</text>
+<text x="465" y="98" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Office</text>
+<text x="608" y="98" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Office</text>
+<text x="180" y="206" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Corridor</text>
+<text x="168" y="345" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Meeting room</text>
+<text x="600" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Storage</text>
+<rect x="342.75" y="324" width="46.5" height="17" fill="#fff" stroke="none" stroke-width="1" /><text x="366" y="337" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Lobby</text>
+<rect x="311.95" y="341" width="108.10000000000002" height="17" fill="#fff" stroke="none" stroke-width="1" /><text x="366" y="354" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">double height</text>
+<line x1="62" y1="122" x2="668" y2="122" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="22 5 5 5"/><path d="M62 106L53 122L71 122Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" /><path d="M668 106L659 122L677 122Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" />
+<line x1="62" y1="312" x2="668" y2="312" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="22 5 5 5"/><path d="M62 296L53 312L71 312Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" /><path d="M668 296L659 312L677 312Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" />
+<line x1="62" y1="366" x2="668" y2="366" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="22 5 5 5"/><path d="M62 382L71 366L53 366Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" /><path d="M668 382L677 366L659 366Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" />
+<line x1="290" y1="50" x2="290" y2="432" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="22 5 5 5"/><path d="M274 50L290 41L290 59Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" /><path d="M274 432L290 423L290 441Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" />
+<line x1="555" y1="50" x2="555" y2="432" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="22 5 5 5"/><path d="M571 50L555 59L555 41Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" /><path d="M571 432L555 441L555 423Z" fill="#1d2624" stroke="#1d2624" stroke-width="1" />
+<circle cx="40" cy="60" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><path d="M40 47L47 69L40 64L33 69Z" fill="#1d2624" stroke="#1d2624" stroke-width="1.5" /><text x="40" y="40" text-anchor="middle" font-size="14" font-weight="600" fill="#1d2624">N</text>
+<line x1="100" y1="455" x2="160" y2="455" stroke="#1d2624" stroke-width="2.5" stroke-dasharray="22 5 5 5"/>
+<text x="170" y="460" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Section cut; solid arrowheads point the way the view looks</text>
+</svg>

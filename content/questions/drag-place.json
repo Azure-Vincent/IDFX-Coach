@@ -1,0 +1,563 @@
+[
+  {
+    "id": "EC-0201",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A house sits on an open site at about 42 degrees north latitude, with nothing nearby to shade it. Each room on the main floor sits at a corner but has windows on only one of its outside walls, as shown. The client gave these needs:\nBreakfast room: direct sun soon after sunrise, and shade by afternoon.\nLiving room: the most hours of direct sun on a winter day.\nArt studio: even daylight with the least direct sun over the year.\nDining room: direct sun in the late afternoon, with none in the morning.\nCheck the north arrow, then place each room.",
+    "exhibit": {
+      "file": "exhibits/house-solar-rooms.svg",
+      "alt": "Main floor plan of a rectangular house. The north arrow points to the right side of the page, not to the top. A stair and hall fill the center. Four empty corner rooms surround them, each opening to the hall. Zone A has windows only in the top wall of the plan, Zone B only in the right wall, Zone C only in the bottom wall and Zone D only in the left wall.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, room with windows along the top of the plan",
+          "shape": {
+            "x": 150,
+            "y": 65,
+            "w": 140,
+            "h": 50
+          },
+          "rationale": "Dining room. With north to the right, the top wall faces west. It gets no direct sun in the morning and low sun late in the day."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, room with windows along the right side of the plan",
+          "shape": {
+            "x": 394,
+            "y": 120,
+            "w": 112,
+            "h": 50
+          },
+          "rationale": "Art studio. The right wall faces north, which gets the least direct sun of the four sides, so daylight there stays the most even."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, room with windows along the bottom of the plan",
+          "shape": {
+            "x": 290,
+            "y": 350,
+            "w": 140,
+            "h": 50
+          },
+          "rationale": "Breakfast room. The bottom wall faces east, so the sun reaches it just after sunrise and has left it by afternoon."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, room with windows along the left side of the plan",
+          "shape": {
+            "x": 74,
+            "y": 290,
+            "w": 112,
+            "h": 50
+          },
+          "rationale": "Living room. The left wall faces south. The low winter sun stays in the southern sky, so this side gets the most hours of direct winter sun."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "studio",
+          "label": "Art studio"
+        },
+        {
+          "id": "living",
+          "label": "Living room"
+        },
+        {
+          "id": "dining",
+          "label": "Dining room"
+        },
+        {
+          "id": "breakfast",
+          "label": "Breakfast room"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "studio": "B",
+        "living": "D",
+        "dining": "A",
+        "breakfast": "C"
+      }
+    },
+    "explanation": "Orient the plan before placing anything. North points right here, so the top faces west, the bottom faces east and the left side faces south. In the Northern Hemisphere, east windows get early sun, west windows get late sun, south windows get the most winter sun, and north windows get the least direct sun and the most even light.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0201",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "An office tenant is laying out a small suite. Toilets, storage, walls and doors stay as shown. All visitors use the public entry. The exit stair is for emergencies only. The client requires:\nReception: the first space every visitor enters.\nClient meeting: visitors go from reception to its door without passing the door of any other assigned space.\nBreak room: a sink on the existing plumbing wall.\nFocus room: as far as possible from the public entry, and no shared wall with the break room.\nTeam area: windows, and a shared wall with both the client meeting room and the focus room.\nPlace each function.",
+    "exhibit": {
+      "file": "exhibits/office-entry-to-quiet.svg",
+      "alt": "Office suite plan with the public entry on the left. The entry door opens into Zone 1, which fills the left end of the suite. A corridor runs right from Zone 1 to an exit stair at the far right end. Along the top side of the corridor, from left to right, are Zone 2, Zone 3 and Zone 4, each with a window and a corridor door. Along the bottom side, from left to right, are the toilets, Zone 5 and storage. The plumbing wall is between the toilets and Zone 5.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Zone 1, left end of the suite, inside the entry door",
+          "shape": {
+            "x": 117,
+            "y": 310,
+            "w": 116,
+            "h": 50
+          },
+          "rationale": "Reception. The public entry opens straight into this space, so every visitor arrives here first."
+        },
+        {
+          "id": "2",
+          "label": "Zone 2, top side of the corridor, first room from the left",
+          "shape": {
+            "x": 249,
+            "y": 90,
+            "w": 115,
+            "h": 50
+          },
+          "rationale": "Client meeting. Its door is the first one along the corridor, so visitors do not pass the door of another assigned space."
+        },
+        {
+          "id": "3",
+          "label": "Zone 3, top side of the corridor, middle room",
+          "shape": {
+            "x": 382,
+            "y": 90,
+            "w": 115,
+            "h": 50
+          },
+          "rationale": "Team area. It has windows and is the only room that shares walls with both the client meeting room and the focus room."
+        },
+        {
+          "id": "4",
+          "label": "Zone 4, top side of the corridor, last room from the left",
+          "shape": {
+            "x": 515,
+            "y": 90,
+            "w": 115,
+            "h": 50
+          },
+          "rationale": "Focus room. This is the open zone farthest from the public entry, and the corridor separates it from the break room side."
+        },
+        {
+          "id": "5",
+          "label": "Zone 5, bottom side of the corridor, middle room",
+          "shape": {
+            "x": 387,
+            "y": 310,
+            "w": 112,
+            "h": 50
+          },
+          "rationale": "Break room. It is the only open zone on the existing plumbing wall, so the sink can connect there."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "focus",
+          "label": "Focus room"
+        },
+        {
+          "id": "break",
+          "label": "Break room"
+        },
+        {
+          "id": "reception",
+          "label": "Reception"
+        },
+        {
+          "id": "team",
+          "label": "Team area"
+        },
+        {
+          "id": "meeting",
+          "label": "Client meeting"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "focus": "4",
+        "break": "5",
+        "reception": "1",
+        "team": "3",
+        "meeting": "2"
+      }
+    },
+    "explanation": "Start with the requirements that fit only one place: the entry fixes reception and the plumbing wall fixes the break room. Then grade the rest from public to private. Client meeting goes beside reception, focus work goes to the far end, and the team area sits between them. This keeps visitors out of staff areas and noise away from quiet work.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-0201",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is turning the adjacency list for a veterinary clinic into a bubble diagram. Each line is a direct connection, and the diagram shows every direct connection. The entry and the outdoor yard are fixed. The approved list says:\nClients step from the entry directly into reception.\nReception and waiting connect directly to each other, and each connects directly to the exam rooms.\nThe exam rooms connect directly to treatment.\nSurgery connects to treatment and to nothing else.\nThe kennels connect directly to both treatment and the yard.\nPlace the six spaces so every statement is true.",
+    "exhibit": {
+      "file": "exhibits/vet-bubble-diagram.svg",
+      "alt": "Bubble diagram with six empty bubbles and two fixed boxes, Entry and Yard. Lines show direct connections. Yard connects to bubble 1. Bubble 1 connects to bubble 2. Bubble 2 connects to bubbles 1, 3 and 4. Bubble 3 connects to bubbles 2, 5 and 6. Bubble 4 connects only to bubble 2. Bubble 5 connects to bubbles 3 and 6. Bubble 6 connects to bubbles 3 and 5 and to Entry.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Bubble 1, top center",
+          "shape": {
+            "x": 360,
+            "y": 48,
+            "w": 120,
+            "h": 44
+          },
+          "rationale": "Kennels. This is the only bubble linked to the yard, and it also links to the treatment bubble."
+        },
+        {
+          "id": "2",
+          "label": "Bubble 2, upper left",
+          "shape": {
+            "x": 140,
+            "y": 108,
+            "w": 120,
+            "h": 44
+          },
+          "rationale": "Treatment. It must touch the exam rooms, surgery and the kennels, and bubble 2 has exactly those three lines."
+        },
+        {
+          "id": "3",
+          "label": "Bubble 3, center",
+          "shape": {
+            "x": 340,
+            "y": 193,
+            "w": 120,
+            "h": 44
+          },
+          "rationale": "Exam rooms. It has exactly three lines, to reception, waiting and treatment, which are the three connections the list gives the exam rooms."
+        },
+        {
+          "id": "4",
+          "label": "Bubble 4, lower left",
+          "shape": {
+            "x": 70,
+            "y": 288,
+            "w": 120,
+            "h": 44
+          },
+          "rationale": "Surgery. It has a single line, to treatment, so it meets the requirement for no other connection."
+        },
+        {
+          "id": "5",
+          "label": "Bubble 5, bottom center",
+          "shape": {
+            "x": 270,
+            "y": 363,
+            "w": 120,
+            "h": 44
+          },
+          "rationale": "Waiting. It has lines to reception and to the exam rooms, as the list requires."
+        },
+        {
+          "id": "6",
+          "label": "Bubble 6, lower right",
+          "shape": {
+            "x": 500,
+            "y": 303,
+            "w": 120,
+            "h": 44
+          },
+          "rationale": "Reception. This is the only bubble with a line to the entry, and it also has the required lines to waiting and the exam rooms."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "treatment",
+          "label": "Treatment"
+        },
+        {
+          "id": "waiting",
+          "label": "Waiting"
+        },
+        {
+          "id": "kennels",
+          "label": "Kennels"
+        },
+        {
+          "id": "reception",
+          "label": "Reception"
+        },
+        {
+          "id": "surgery",
+          "label": "Surgery"
+        },
+        {
+          "id": "exam",
+          "label": "Exam rooms"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "reception": "6",
+        "waiting": "5",
+        "exam": "3",
+        "treatment": "2",
+        "surgery": "4",
+        "kennels": "1"
+      }
+    },
+    "explanation": "Work inward from the fixed points. The entry fixes reception and the yard fixes the kennels. The kennels must touch treatment, and bubble 1 has only one other line, so treatment is bubble 2. Surgery needs a single line to treatment, which is bubble 4. The exam rooms then take bubble 3 and waiting takes bubble 5. Position on the page means little in a bubble diagram; the lines carry the relationships.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-0201",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is choosing one floor finish for each of five rooms in a community center. Use each finish once so that every room gets the finish that best fits its needs:\nVestibule: scrape grit and hold water from shoes before people reach the lobby.\nKitchen: resist hot grease and dropped pans, and give grip when wet.\nMovement studio: flex underfoot to soften landings from jumps, with a smooth surface for turns.\nTreatment room: a nonabsorbent, continuous surface with sealed seams and no grout joints.\nQuiet room: soften footstep noise, and allow small stained areas to be replaced.\nPlace each finish.",
+    "exhibit": {
+      "file": "exhibits/community-center-floors.svg",
+      "alt": "Floor plan of a community center. Along the top, from left to right, are the Kitchen with Zone A, the Movement studio with Zone B and the Treatment room with Zone C. A lobby runs across the middle. Along the bottom are the Quiet room with Zone D at the left, the Vestibule with Zone E at the center and an office at the right. The vestibule has one pair of doors to the outside and one pair to the lobby. The lobby and office are not in scope.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, floor of the kitchen",
+          "shape": {
+            "x": 50,
+            "y": 100,
+            "w": 160,
+            "h": 46
+          },
+          "rationale": "Quarry tile. Dense fired tile stands up to hot grease and impact, and the textured face gives grip when wet. Sheet vinyl can be damaged by hot grease and dropped pans."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, floor of the movement studio",
+          "shape": {
+            "x": 270,
+            "y": 100,
+            "w": 160,
+            "h": 46
+          },
+          "rationale": "Sprung wood. The layered subfloor flexes to absorb landings, and the smooth wood lets feet turn. The other finishes offered lack that combination."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, floor of the treatment room",
+          "shape": {
+            "x": 490,
+            "y": 100,
+            "w": 160,
+            "h": 46
+          },
+          "rationale": "Welded sheet vinyl. Heat-welded seams make a continuous nonabsorbent surface. Quarry tile is also hard to stain but has grout joints, which this room rules out."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, floor of the quiet room",
+          "shape": {
+            "x": 65,
+            "y": 330,
+            "w": 160,
+            "h": 46
+          },
+          "rationale": "Carpet tile. The pile softens footstep noise, and single tiles can be lifted and replaced when stained."
+        },
+        {
+          "id": "E",
+          "label": "Zone E, floor of the vestibule",
+          "shape": {
+            "x": 270,
+            "y": 376,
+            "w": 160,
+            "h": 40
+          },
+          "rationale": "Walk-off mat. Its coarse surface scrapes shoes and holds water and grit at the door. Carpet tile would trap some soil but is not made to scrape grit or hold this much water."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "carpet",
+          "label": "Carpet tile"
+        },
+        {
+          "id": "quarry",
+          "label": "Textured quarry tile"
+        },
+        {
+          "id": "mat",
+          "label": "Walk-off mat"
+        },
+        {
+          "id": "vinyl",
+          "label": "Welded sheet vinyl"
+        },
+        {
+          "id": "wood",
+          "label": "Sprung wood floor"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "carpet": "D",
+        "quarry": "A",
+        "mat": "E",
+        "vinyl": "C",
+        "wood": "B"
+      }
+    },
+    "explanation": "Match finishes to performance before appearance. The kitchen and treatment room both need cleanable floors, but for different reasons: the kitchen needs heat, impact and slip resistance, while the treatment room needs a surface with no open joints. Flex, sound control and soil removal then settle the studio, quiet room and vestibule.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0201",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The program for a hotel lobby is approved. The team planned six activities to develop the design intent before design development starts. Each depends on work that came before it:\nClient picks direction: the client compares several sketched layouts and chooses one.\nGet written approval: the client signs off on the refined scheme.\nWrite concept: one statement turns the agreed goals into a design idea.\nRefine one scheme: the team develops the chosen layout using the client's comments.\nConfirm goals: the team and client review the approved program and agree on what the lobby must achieve.\nSketch options: the team tests the written concept in several layouts.\nPlace the activities in order.",
+    "exhibit": {
+      "file": "exhibits/schematic-sequence.svg",
+      "alt": "Flow chart of six empty steps joined by arrows. It starts at a box marked Program approved, runs through Steps 1, 2 and 3 on the top row, then Steps 4, 5 and 6 on the bottom row, and ends at a box marked Design development starts.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Step 1 of 6",
+          "shape": {
+            "x": 60,
+            "y": 125,
+            "w": 150,
+            "h": 50
+          },
+          "rationale": "Confirm goals. The concept answers the agreed goals, so the goals have to be settled before anything else."
+        },
+        {
+          "id": "2",
+          "label": "Step 2 of 6",
+          "shape": {
+            "x": 275,
+            "y": 125,
+            "w": 150,
+            "h": 50
+          },
+          "rationale": "Write concept. It needs the agreed goals, and the sketched options need a concept to test."
+        },
+        {
+          "id": "3",
+          "label": "Step 3 of 6",
+          "shape": {
+            "x": 490,
+            "y": 125,
+            "w": 150,
+            "h": 50
+          },
+          "rationale": "Sketch options. The layouts test the written concept, and the client needs several of them in order to choose."
+        },
+        {
+          "id": "4",
+          "label": "Step 4 of 6",
+          "shape": {
+            "x": 60,
+            "y": 295,
+            "w": 150,
+            "h": 50
+          },
+          "rationale": "Client picks direction. The choice needs sketched layouts to compare, and it comes before the team spends time refining one."
+        },
+        {
+          "id": "5",
+          "label": "Step 5 of 6",
+          "shape": {
+            "x": 275,
+            "y": 295,
+            "w": 150,
+            "h": 50
+          },
+          "rationale": "Refine one scheme. The team needs the client's choice and comments before it can develop a single layout."
+        },
+        {
+          "id": "6",
+          "label": "Step 6 of 6",
+          "shape": {
+            "x": 490,
+            "y": 295,
+            "w": 150,
+            "h": 50
+          },
+          "rationale": "Get written approval. The sign-off covers the refined scheme, so it comes last and releases design development."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "pick",
+          "label": "Client picks direction"
+        },
+        {
+          "id": "approve",
+          "label": "Get written approval"
+        },
+        {
+          "id": "concept",
+          "label": "Write concept"
+        },
+        {
+          "id": "refine",
+          "label": "Refine one scheme"
+        },
+        {
+          "id": "goals",
+          "label": "Confirm goals"
+        },
+        {
+          "id": "sketch",
+          "label": "Sketch options"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "goals": "1",
+        "concept": "2",
+        "sketch": "3",
+        "pick": "4",
+        "refine": "5",
+        "approve": "6"
+      }
+    },
+    "explanation": "Each step produces what the next one needs: goals shape the concept, the concept guides the options, and the options give the client a real choice. The team refines only after that choice, and written approval of the refined scheme sets a clear baseline for design development. Refining before the client chooses risks wasted work.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  }
+]

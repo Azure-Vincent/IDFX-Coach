@@ -1,0 +1,385 @@
+[
+  {
+    "id": "EC-0301",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A tenant wants to open up a one-story shop. The plan shows the roof joists above, the beams and columns, and four walls the tenant would like removed. Judging by where the joists end and what is drawn to support them there, which wall should a structural engineer review FIRST? Select its marker.",
+    "exhibit": {
+      "file": "exhibits/joist-and-wall-removal-plan.svg",
+      "alt": "Plan of a one-story shop, north at the top. Column lines 1 to 4 run left to right and lines A, B and C run top to bottom. Exterior walls are on lines A, C, 1 and 4. Roof joists run north to south. One set runs from line A to line B and a second set from line B to line C, and the two sets lap on line B along its whole length. On line B, columns stand at lines 1, 2, 3 and 4. A beam above spans column to column from line 1 to 2 and from line 3 to 4. No beam is drawn between columns 2 and 3. Four walls are proposed for removal. Wall W1 runs east to west across the office, about halfway between lines A and B, and the joists pass over it without a break. Wall W2 runs north to south on line 2, from line B to line C. Wall W3 runs east to west on line B from column 2 to column 3. Wall W4 runs east to west on line B, below the beam, along part of the bay between columns 3 and 4.",
+      "width": 700,
+      "height": 475,
+      "targets": [
+        {
+          "id": "W1",
+          "label": "Marker W1, east to west wall in the office between lines A and B",
+          "shape": {
+            "x": 150,
+            "y": 139,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The joists cross over this wall without a break, continuing to line B. It is a partition placed partway along their span."
+        },
+        {
+          "id": "W2",
+          "label": "Marker W2, north to south wall on line 2 between lines B and C",
+          "shape": {
+            "x": 260,
+            "y": 284,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "This wall sits on a column line, but it runs parallel to the joists and none of them end on it."
+        },
+        {
+          "id": "W3",
+          "label": "Marker W3, east to west wall on line B between columns 2 and 3",
+          "shape": {
+            "x": 350,
+            "y": 209,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "Joists from both sides end and lap here, and no beam is drawn in this bay, so the wall is their support."
+        },
+        {
+          "id": "W4",
+          "label": "Marker W4, east to west wall on line B between columns 3 and 4",
+          "shape": {
+            "x": 560,
+            "y": 209,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "Joists do end on this line, but the beam above spans from column to column and carries them. The wall below is infill."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "W3"
+    },
+    "explanation": "Look for the line where joists end, then ask what holds them up there. All the joists end on line B. Two of the three bays have a beam between columns, but the middle bay has only the wall. A structural engineer should review that wall before the plan relies on removing it. A partition crossed by continuous joists or running parallel to them is less likely to be bearing, though every removal should still be confirmed on site.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0301",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A seated receptionist must be able to see people coming through the entrance and people using the elevator. The desk must not stand in the main visitor route. The plan shows five possible desk positions. Which one is BEST?",
+    "exhibit": {
+      "file": "exhibits/lobby-reception-desk-plan.svg",
+      "alt": "Plan of a rectangular lobby. The entrance is a double door in the left wall, slightly below the middle. A building core with full-height walls projects down from the top wall, just right of center, and reaches almost halfway into the lobby. It leaves an open bay on each side. The elevator door is in the top wall of the right-hand bay. A dashed line marks the main visitor route: it runs straight right from the entrance, passes below the core, then turns up the right-hand bay to the elevator. Waiting seats line the bottom wall near its center. Position 1 is in the upper left bay, left of the core. Position 2 is near the bottom left corner, below the entrance. Position 3 is on the dashed line, just below and right of the core. Position 4 is against the right wall inside the elevator bay. Position 5 is near the bottom wall, to the right of the seats and below the elevator bay.",
+      "width": 700,
+      "height": 460,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Position 1, upper left bay",
+          "shape": {
+            "x": 145,
+            "y": 115,
+            "w": 90,
+            "h": 38
+          },
+          "rationale": "The entrance is in view, but the core blocks the line of sight to the elevator."
+        },
+        {
+          "id": "2",
+          "label": "Position 2, bottom left corner",
+          "shape": {
+            "x": 84,
+            "y": 382,
+            "w": 90,
+            "h": 38
+          },
+          "rationale": "It is close to the entrance and clear of the route, but the core hides the elevator bay."
+        },
+        {
+          "id": "3",
+          "label": "Position 3, below the right end of the core",
+          "shape": {
+            "x": 445,
+            "y": 306,
+            "w": 80,
+            "h": 38
+          },
+          "rationale": "Both doors can be seen from here, but the desk stands in the main visitor route."
+        },
+        {
+          "id": "4",
+          "label": "Position 4, right wall of the elevator bay",
+          "shape": {
+            "x": 585,
+            "y": 110,
+            "w": 40,
+            "h": 70
+          },
+          "rationale": "The elevator is in view, but the core blocks the line of sight to the entrance."
+        },
+        {
+          "id": "5",
+          "label": "Position 5, near the bottom wall on the right",
+          "shape": {
+            "x": 483,
+            "y": 378,
+            "w": 90,
+            "h": 38
+          },
+          "rationale": "Sight lines to the entrance and the elevator are both open, and the route passes in front of the desk."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "5"
+    },
+    "explanation": "Test each position with two straight sight lines, one to each door, then check it against the circulation path. The full-height core separates the two upper bays, so only a desk below it and toward the right can see both doors. Of the positions there, the one beside the route keeps the path open and still faces arriving visitors.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-0301",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Four workstations sit the same distance from a bright window wall. The ceiling lighting is even and the screens are identical. Which workstation is MOST likely to have the window reflected in its screen? Select its number.",
+    "exhibit": {
+      "file": "exhibits/workstation-screen-orientation.svg",
+      "alt": "Plan of an office with one window wall along the top. Shades are open. Four workstations stand in a row, all the same distance from the window. Each has a desk, a screen and a user on the opposite side of the desk. Workstation 1, at the far left: the user looks right and the screen faces left, side-on to the window. Workstation 2: the user looks up toward the window and the screen faces down, away from the window. Workstation 3: the user looks down with their back to the window, and the screen faces up toward the window. Workstation 4, at the far right: the user looks left and the screen faces right, side-on to the window.",
+      "width": 700,
+      "height": 465,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Number 1, first from left workstation",
+          "shape": {
+            "x": 92,
+            "y": 290,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The screen is side-on to the window, so the window is not behind the user where the screen would mirror it directly."
+        },
+        {
+          "id": "2",
+          "label": "Number 2, second from left workstation",
+          "shape": {
+            "x": 252,
+            "y": 290,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The screen faces away from the window. The user may be bothered by the bright view behind the screen, but that is contrast glare and not a reflection."
+        },
+        {
+          "id": "3",
+          "label": "Number 3, third from left workstation",
+          "shape": {
+            "x": 408,
+            "y": 290,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The window is behind the user and the screen faces it, so the screen mirrors the bright window back to the user."
+        },
+        {
+          "id": "4",
+          "label": "Number 4, fourth from left workstation",
+          "shape": {
+            "x": 568,
+            "y": 290,
+            "w": 40,
+            "h": 32
+          },
+          "rationale": "The screen is side-on to the window, which is usually the preferred position for limiting both reflections and a bright background."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "A screen reflects what is in front of it, which is whatever lies behind the user. When the user sits with their back to a window, the window appears in the screen. Facing the window causes a different problem, a bright background behind the screen. Placing the screen at a right angle to the window limits both.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-0301",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer drew a bubble diagram from the clinic adjacency matrix the client approved. One link in the bubble diagram conflicts with the matrix. Which link should be corrected?",
+    "exhibit": {
+      "file": "exhibits/clinic-matrix-and-bubbles.svg",
+      "alt": "An adjacency matrix beside a bubble diagram for five clinic spaces. The matrix reads: reception and waiting, direct access required. Waiting and exam rooms, direct access required. Exam rooms and lab, direct access required. Lab and staff lounge, close but not direct. Waiting and lab, keep apart. Waiting and staff lounge, keep apart. All other pairs are blank, meaning no requirement. The bubble diagram uses a heavy line for direct access and a thin line for close but not direct. It has five links. Link A is a heavy line between reception and waiting. Link B is a thin line between waiting and staff lounge. Link C is a thin line between lab and staff lounge. Link D is a heavy line between waiting and exam rooms. Link E is a heavy line between exam rooms and lab.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Link A, reception to waiting",
+          "shape": {
+            "x": 389,
+            "y": 164,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The matrix requires direct access between these two spaces, and the heavy line shows it."
+        },
+        {
+          "id": "B",
+          "label": "Link B, waiting to staff lounge",
+          "shape": {
+            "x": 506,
+            "y": 167,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The matrix says to keep these two spaces apart, so no link should be drawn between them."
+        },
+        {
+          "id": "C",
+          "label": "Link C, lab to staff lounge",
+          "shape": {
+            "x": 624,
+            "y": 179,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The matrix asks for these spaces to be close but not directly connected, and the thin line shows that."
+        },
+        {
+          "id": "D",
+          "label": "Link D, waiting to exam rooms",
+          "shape": {
+            "x": 441,
+            "y": 321,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The matrix requires direct access between these two spaces, and the heavy line shows it."
+        },
+        {
+          "id": "E",
+          "label": "Link E, exam rooms to lab",
+          "shape": {
+            "x": 559,
+            "y": 334,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The matrix requires direct access between these two spaces, and the heavy line shows it."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "A bubble diagram turns the matrix into spatial relationships, so each link should be checked against its cell in the matrix. Four links match in both presence and line type. The fifth joins two spaces the client asked to keep apart. Correcting it now stops the error from carrying into the block plan.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0301",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The client wants one building section that shows both the stair and the double-height lobby. The plan shows five possible section cuts, with arrowheads pointing the way each view looks. Which cut should the designer draw?",
+    "exhibit": {
+      "file": "exhibits/section-cut-options-plan.svg",
+      "alt": "Floor plan, north at the top. Four offices line the north side, with a corridor running east to west below them. South of the corridor, from west to east, are a meeting room, the double-height lobby, a passage, and an enclosed stair with a storage room south of it. The stair has two parallel flights, one north of the other. The lobby is open to the corridor. Five section cuts cross the whole building. Cut 1 runs north to south through an office and the lobby, west of the stair, and looks west. Cut 2 runs north to south through an office, the stair and the storage room, east of the lobby, and looks east. Cut 3 runs east to west through the four offices and looks north. Cut 4 runs east to west through the meeting room, the lobby and the south flight of the stair, and looks north. Cut 5 runs east to west through the meeting room, the lobby and the storage room, south of the stair, and looks south.",
+      "width": 700,
+      "height": 475,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Cut 1, north to south line, looking west",
+          "shape": {
+            "x": 273,
+            "y": 6,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "It cuts the lobby but looks west. The stair is to the east, behind the viewer."
+        },
+        {
+          "id": "2",
+          "label": "Cut 2, north to south line, looking east",
+          "shape": {
+            "x": 538,
+            "y": 6,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "It cuts the stair but looks east. The lobby is to the west, behind the viewer."
+        },
+        {
+          "id": "3",
+          "label": "Cut 3, northern east to west line, looking north",
+          "shape": {
+            "x": 12,
+            "y": 106,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "It cuts only the offices and looks north, away from both the lobby and the stair."
+        },
+        {
+          "id": "4",
+          "label": "Cut 4, middle east to west line, looking north",
+          "shape": {
+            "x": 12,
+            "y": 296,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "It passes through the lobby and one stair flight and looks toward the other flight, so both spaces appear in one section."
+        },
+        {
+          "id": "5",
+          "label": "Cut 5, southern east to west line, looking south",
+          "shape": {
+            "x": 12,
+            "y": 350,
+            "w": 34,
+            "h": 32
+          },
+          "rationale": "It cuts the lobby but passes south of the stair and looks south, so the stair is behind the viewer."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "A section shows what the cut passes through and what lies ahead in the direction of the arrows. Anything behind the arrows is left out. To show the height of the lobby and the rise of the stair together, the cut should pass through both. Checking the view direction rules out cuts that touch one space and look away from the other.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  }
+]

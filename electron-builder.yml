@@ -1,0 +1,16 @@
+appId: app.idfxcoach.desktop
+productName: IDFX Coach
+publish: null
+directories: { output: release, buildResources: build }
+files:
+  - out/**
+  - package.json
+  - '!**/*.map'
+  - '!**/*.pdf'
+extraResources:
+  - { from: config, to: config }
+  - { from: content, to: content, filter: ['**/*.json', '**/*.svg'] }
+win:
+  target: [{ target: nsis, arch: [x64] }]
+  artifactName: IDFX-Coach-Setup-${version}.${ext}
+nsis: { oneClick: false, perMachine: false, allowToChangeInstallationDirectory: true, deleteAppDataOnUninstall: false }

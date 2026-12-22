@@ -1,0 +1,202 @@
+[
+  {
+    "id": "PR-0101",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The owner of a small insurance agency wants every enclosed office removed so that the staff will work together more. The claims staff say they need enclosed rooms because they discuss private matters by phone all day. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Draw one open plan and one enclosed plan, then have the owner choose between them",
+        "rationale": "Drawing plans before the needs are understood turns the conflict into a contest between layouts. The owner would choose without knowing what the claims work requires."
+      },
+      {
+        "id": "b",
+        "text": "Follow the owner's direction, because the owner signs the contract and pays the fees",
+        "rationale": "The owner makes the final decision, but the designer still has to report a user need that affects how the space will work."
+      },
+      {
+        "id": "c",
+        "text": "Study how the claims staff work and review the findings with the owner",
+        "rationale": "This tests both positions against the actual tasks and gives the owner facts to use in setting the priorities."
+      },
+      {
+        "id": "d",
+        "text": "Keep the enclosed offices for claims staff and open up the rest of the agency",
+        "rationale": "This may turn out to be a good layout, but it settles the conflict by assumption before anyone has confirmed the need or agreed to it."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When a client goal and a user need conflict, find out what work is behind each request before you propose a layout. Observation and interviews show how often private calls happen and how much teamwork is needed. The client can then set priorities from evidence, and the program records the decision.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-0101",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A designer is starting a tenant renovation using the owner's record drawings. On the first site visit, one room measures 14 inches narrower than drawn, and a pipe chase stands where the drawings show open floor. What should the designer do NEXT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Field measure the full project area and document it before planning",
+        "rationale": "Two errors in one visit mean the drawings cannot be trusted elsewhere. A full survey gives the plan a reliable base."
+      },
+      {
+        "id": "b",
+        "text": "Correct those two items on the drawings and begin the space plan",
+        "rationale": "This assumes the rest of the drawings are accurate, although both errors suggest that other changes went unrecorded."
+      },
+      {
+        "id": "c",
+        "text": "Plan from the record drawings and have the contractor verify dimensions later",
+        "rationale": "Checking during construction is still needed, but relying on it now risks a layout that does not fit and costly changes."
+      },
+      {
+        "id": "d",
+        "text": "Ask the owner to have the chase removed so the room matches the drawings",
+        "rationale": "The chase probably holds active building services. Its contents and purpose must be known before removal is even considered."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Record drawings are a starting point, not proof of what is there. When the site disagrees with them, treat all of the information in the work area as unverified, survey it, and use the measured conditions as the base for planning.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-0101",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A client wants to turn a former furniture store into an adult day center where some participants need help leaving the building. The designer has confirmed which codes the jurisdiction uses. What should the designer establish next, BEFORE looking up detailed requirements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of plumbing fixtures the center must provide for participants and staff",
+        "rationale": "Fixture counts depend on the use and the number of occupants, so they cannot be looked up reliably yet."
+      },
+      {
+        "id": "b",
+        "text": "The finish ratings allowed in the corridors, activity rooms, and exits",
+        "rationale": "Finish limits vary with the occupancy classification, so this lookup comes after the classification is known."
+      },
+      {
+        "id": "c",
+        "text": "The widths needed for the doors, corridors, and stairs along the exit path",
+        "rationale": "Egress sizes depend on the occupancy and the occupant load. Looking them up first could mean using the wrong rules."
+      },
+      {
+        "id": "d",
+        "text": "The occupancy classification that fits the center's activities and participants",
+        "rationale": "Classification determines which detailed requirements apply. Here it depends on the care given and on the participants' ability to leave without help."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Detailed code requirements branch from the occupancy classification. In a change of use, the old classification may no longer apply. Describe who will use the space, what they will do, and how much help they need, then classify the use with the code official's input. Fixture counts, finishes, and egress sizes follow.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-0101",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Staff at an outpatient clinic wipe down the waiting room seats with a bleach-based disinfectant several times a day. Four fabrics suit the color scheme and budget, and all meet the flammability requirements. Which one should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A woven fabric with the highest abrasion rating of the four and a solvent-only cleaning code",
+        "rationale": "High abrasion resistance helps with wear, but a solvent-only fabric cannot be wiped with a water-based bleach disinfectant."
+      },
+      {
+        "id": "b",
+        "text": "A coated fabric with a high abrasion rating and directions that allow diluted chlorine disinfectants",
+        "rationale": "It suits both conditions in the stem: heavy daily use and repeated contact with the disinfectant the staff actually use."
+      },
+      {
+        "id": "c",
+        "text": "A coated fabric with a high abrasion rating and directions to use only mild soap and water",
+        "rationale": "The coating resists liquid, but the clinic's disinfectant falls outside the maker's directions and could crack or discolor the surface."
+      },
+      {
+        "id": "d",
+        "text": "A woven fabric with a stain-repellent finish and removable covers that can be machine washed",
+        "rationale": "Covers cannot be removed and washed several times a day, and a stain-repellent finish does not make the fabric suitable for bleach."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "In healthcare seating, durability includes cleaning chemistry as well as abrasion. Find out which products the staff use and how often, then compare that routine with the manufacturer's written cleaning instructions. A fabric that wears well can still fail early if the disinfectant damages it.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0101",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "During schematic design, a client must choose between a low, open reception desk and one with a tall privacy screen. At the last meeting the client said that floor plans make no sense to them. What should the designer bring to the next meeting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enlarged floor plans of both desks with furniture, dimensions, and written notes",
+        "rationale": "More detail does not help a client who cannot read the drawing type, and a plan does not show how the screen affects views."
+      },
+      {
+        "id": "b",
+        "text": "Interior elevations of both desks drawn to scale with materials and heights labeled",
+        "rationale": "Elevations show height, but they are flat technical drawings. The client would still have to imagine the depth and the view on arrival."
+      },
+      {
+        "id": "c",
+        "text": "Simple eye-level views of both desks, drawn from the visitor entrance",
+        "rationale": "These show both choices as a visitor would see them, so the client can compare openness and privacy directly."
+      },
+      {
+        "id": "d",
+        "text": "A photorealistic rendering of the desk the designer prefers, with final finishes",
+        "rationale": "It is easy to understand, but it shows only one choice and draws attention to finishes that have not been decided."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Match the presentation method to the audience and to the decision being made. This choice is about height, openness, and views, so comparable views from a person's eye level communicate it best. Keeping both views simple keeps attention on the choice at hand.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  }
+]

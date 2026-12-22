@@ -60,12 +60,12 @@ Editing a verified question returns it to `needs_review`. Backup writes one file
 - **Readiness** is a range with its basis, for example "62-74% correct on 180 unseen questions". It never becomes a predicted scaled score, because CIDQ's conversion is not published.
 - **Mock weighting**: the 100 scored items follow the weights exactly (14/15/16/19/16/20). The 15 unscored items are then drawn at random from the rest.
 
-| Bank of 345 | EC | PD | PR | SP | FF | SC |
-|---|---|---|---|---|---|---|
-| Questions | 48 | 52 | 55 | 66 | 55 | 69 |
+| Questions | EC | PD | PR | SP | FF | SC | Total |
+|---|---|---|---|---|---|---|---|
+| Reserved for three mocks | 48 | 52 | 55 | 66 | 55 | 69 | 345 |
+| Practice only | 16 | 17 | 19 | 22 | 18 | 23 | 115 |
 
 ## Known risks
 
 - **Windows testing.** I work on Linux. I can test the interface and logic here, but the installer needs a Windows build machine (GitHub Actions can do this) and a final check on your PC.
 - **Unsigned installer.** Windows SmartScreen will warn on first run. Removing the warning needs a paid signing certificate.
-- **345 questions exactly fill three mocks.** See the decision in the stage 1 summary.

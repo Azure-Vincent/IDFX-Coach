@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="460" fill="#ffffff"/>
+<rect x="110" y="60" width="530" height="340" fill="none" stroke="#1d2624" stroke-width="8"/>
+<line x1="240" y1="60" x2="240" y2="205" stroke="#1d2624" stroke-width="5"/>
+<line x1="240" y1="255" x2="240" y2="400" stroke="#1d2624" stroke-width="5"/>
+<line x1="240" y1="205" x2="640" y2="205" stroke="#1d2624" stroke-width="5"/>
+<line x1="240" y1="255" x2="640" y2="255" stroke="#1d2624" stroke-width="5"/>
+<line x1="373" y1="60" x2="373" y2="205" stroke="#1d2624" stroke-width="5"/>
+<line x1="506" y1="60" x2="506" y2="205" stroke="#1d2624" stroke-width="5"/>
+<line x1="506" y1="255" x2="506" y2="400" stroke="#1d2624" stroke-width="5"/>
+<rect x="366" y="255" width="14" height="141" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="366" y1="272" x2="380" y2="262" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="284" x2="380" y2="274" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="296" x2="380" y2="286" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="308" x2="380" y2="298" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="320" x2="380" y2="310" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="332" x2="380" y2="322" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="344" x2="380" y2="334" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="356" x2="380" y2="346" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="368" x2="380" y2="358" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="380" x2="380" y2="370" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="366" y1="392" x2="380" y2="382" stroke="#1d2624" stroke-width="1.1"/>
+<line x1="265" y1="60" x2="350" y2="60" stroke="#ffffff" stroke-width="8"/>
+<rect x="265" y="56" width="85" height="8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<line x1="265" y1="60" x2="350" y2="60" stroke="#1d2624" stroke-width="1"/>
+<line x1="398" y1="60" x2="483" y2="60" stroke="#ffffff" stroke-width="8"/>
+<rect x="398" y="56" width="85" height="8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<line x1="398" y1="60" x2="483" y2="60" stroke="#1d2624" stroke-width="1"/>
+<line x1="531" y1="60" x2="616" y2="60" stroke="#ffffff" stroke-width="8"/>
+<rect x="531" y="56" width="85" height="8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<line x1="531" y1="60" x2="616" y2="60" stroke="#1d2624" stroke-width="1"/>
+<line x1="110" y1="212" x2="110" y2="248" stroke="#ffffff" stroke-width="11"/>
+<line x1="110" y1="212" x2="74" y2="212" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M110 248 A36 36 0 0 1 74 212" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="640" y1="248" x2="640" y2="212" stroke="#ffffff" stroke-width="11"/>
+<line x1="640" y1="248" x2="676" y2="248" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M640 212 A36 36 0 0 1 676 248" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="255" y1="205" x2="289" y2="205" stroke="#ffffff" stroke-width="11"/>
+<line x1="255" y1="205" x2="255" y2="171" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M289 205 A34 34 0 0 0 255 171" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="388" y1="205" x2="422" y2="205" stroke="#ffffff" stroke-width="11"/>
+<line x1="388" y1="205" x2="388" y2="171" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M422 205 A34 34 0 0 0 388 171" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="521" y1="205" x2="555" y2="205" stroke="#ffffff" stroke-width="11"/>
+<line x1="521" y1="205" x2="521" y2="171" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M555 205 A34 34 0 0 0 521 171" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="255" y1="255" x2="289" y2="255" stroke="#ffffff" stroke-width="11"/>
+<line x1="255" y1="255" x2="255" y2="289" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M289 255 A34 34 0 0 1 255 289" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="392" y1="255" x2="426" y2="255" stroke="#ffffff" stroke-width="11"/>
+<line x1="392" y1="255" x2="392" y2="289" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M426 255 A34 34 0 0 1 392 289" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<line x1="521" y1="255" x2="555" y2="255" stroke="#ffffff" stroke-width="11"/>
+<line x1="521" y1="255" x2="521" y2="289" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M555 255 A34 34 0 0 1 521 289" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<text x="303" y="335" text-anchor="middle" font-size="15" fill="#1d2624">Toilets</text>
+<text x="573" y="335" text-anchor="middle" font-size="15" fill="#1d2624">Storage</text>
+<text x="440" y="235" text-anchor="middle" font-size="15" fill="#1d2624">Corridor</text>
+<text x="52" y="185" text-anchor="middle" font-size="15" fill="#1d2624">Public</text>
+<text x="52" y="203" text-anchor="middle" font-size="15" fill="#1d2624">entry</text>
+<line x1="10" y1="230" x2="60" y2="230" stroke="#1d2624" stroke-width="2"/>
+<polygon points="60,230 49,235 49,225" fill="#1d2624"/>
+<text x="672" y="185" text-anchor="middle" font-size="15" fill="#1d2624">Exit</text>
+<text x="672" y="203" text-anchor="middle" font-size="15" fill="#1d2624">stair</text>
+<line x1="373" y1="392" x2="373" y2="425" stroke="#1d2624" stroke-width="1.2"/>
+<text x="373" y="441" text-anchor="middle" font-size="15" fill="#1d2624">Plumbing wall</text>
+<text x="440" y="40" text-anchor="middle" font-size="15" fill="#1d2624">Windows</text>
+</svg>

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "EC-0401",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-001",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The contractor asks the designer to agree to the Monday start on the floor tiles. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the contractor to lift a few tiles and inspect the adhesive below",
+        "rationale": "Lifting tiles disturbs material that may be hazardous, and looking at it cannot show what it contains."
+      },
+      {
+        "id": "b",
+        "text": "Agree to start in the trenching area and test the tile if dust appears",
+        "rationale": "Testing after dust appears is too late, because people may already have been exposed."
+      },
+      {
+        "id": "c",
+        "text": "Walk the suite and agree to start if no tiles are cracked or loose",
+        "rationale": "Sound tiles are lower risk while left alone, but lifting them would break them. A visual check does not identify the material."
+      },
+      {
+        "id": "d",
+        "text": "Advise the client to have a qualified professional sample the floor first",
+        "rationale": "Laboratory results from proper samples show whether special removal is needed before anyone disturbs the floor."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The age of the building, the tile size and the black adhesive all suggest that asbestos could be present, and there is no survey to rule it out. Suspect material stays undisturbed until a qualified professional has sampled it. The designer flags the concern but does not test or remove the material.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-0401",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-001",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The drawings due in three weeks are the design team's next deadline. Which decision do they need MOST urgently from the dentist?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The upholstery color for the treatment chairs",
+        "rationale": "Upholstery can be confirmed with the order. It does not move any pipe."
+      },
+      {
+        "id": "b",
+        "text": "The model of the treatment chairs",
+        "rationale": "The two models bring services up at different points, so the piping cannot be located until one is chosen."
+      },
+      {
+        "id": "c",
+        "text": "The style of the lounge chairs for waiting",
+        "rationale": "Loose seating needs no under-slab service and has no effect on this deadline."
+      },
+      {
+        "id": "d",
+        "text": "The door style of the operatory cabinets",
+        "rationale": "Cabinet fronts affect appearance and cost but not the piping below the slab."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Equipment that connects to building services has to be chosen early, because its connection points fix the rough-in. Here the two chairs need piping in different places, and moving a pipe after the slab is closed means trenching again. Items with no under-floor connection can follow later.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0401",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "vignetteId": "VG-001",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The exhibit shows a proposed layout. Rooms A, B, C and D are still unassigned. Select the BEST room for sterilization.",
+    "exhibit": {
+      "file": "exhibits/vg-dental-layout.svg",
+      "alt": "Proposed clinic plan in the same suite, north up. Four operatories line the east wall, numbered 1 to 4 from north to south, and all open onto a north-south clinical corridor on their west side. West of that corridor, from north to south, are a toilet, room A, a short passage from waiting to the clinical corridor, and room D. Room A has a door to the clinical corridor, across from operatories 2 and 3. Room D has its only door on the waiting side. The dashed trenching limit from the shell plan falls along the west side of the toilet, room A and room D. Farther west, a rear corridor runs south from the rear door to waiting. Room B is on its west side near the rear door, with a door to it, and imaging is south of room B. The office is in the northwest corner. Room C is south of the office, with its only door opening to waiting. Waiting and reception fill the southwest, next to the entry.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Room A, west side of the clinical corridor",
+          "shape": {
+            "x": 372,
+            "y": 152,
+            "w": 54,
+            "h": 50
+          },
+          "rationale": "It opens to the clinical corridor in the middle of the operatory row, in the trenching area, and the route avoids waiting."
+        },
+        {
+          "id": "B",
+          "label": "Room B, beside the rear corridor",
+          "shape": {
+            "x": 206,
+            "y": 112,
+            "w": 54,
+            "h": 50
+          },
+          "rationale": "It is west of the trenching limit, so its piping cannot be installed, and it is a long walk from the operatories."
+        },
+        {
+          "id": "C",
+          "label": "Room C, south of the office",
+          "shape": {
+            "x": 92,
+            "y": 188,
+            "w": 54,
+            "h": 50
+          },
+          "rationale": "It is west of the trenching limit and its only door opens to the waiting area."
+        },
+        {
+          "id": "D",
+          "label": "Room D, south end, near waiting",
+          "shape": {
+            "x": 390,
+            "y": 322,
+            "w": 54,
+            "h": 50
+          },
+          "rationale": "Piping is possible here, but its only door is on the waiting side, so used instruments would pass waiting patients."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "Sterilization is a support room used after every patient, so it belongs close to all the operatories, on the clinical side of the plan and away from waiting. It also needs under-slab piping, so it has to be in the part of the suite where trenching is allowed. Only one room meets all three conditions.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-0401",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-002",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Before responding to leadership's request for more large conference rooms, which research step would BEST fill the gap in the information available?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Export a full year of reservations from the booking system",
+        "rationale": "A longer record has the same gap. It still shows bookings, not actual use."
+      },
+      {
+        "id": "b",
+        "text": "Ask each team leader how many large rooms they would like",
+        "rationale": "This collects preferences from a few people and does not show how the rooms are used."
+      },
+      {
+        "id": "c",
+        "text": "Count the people in each room at set times over several days",
+        "rationale": "Observation shows how often reserved rooms are used and by how many people."
+      },
+      {
+        "id": "d",
+        "text": "Compare the room count with that of a company of similar size",
+        "rationale": "A benchmark can give context, but it does not explain what is happening in these rooms."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Good research starts by asking what the existing data cannot show. The booking system records reservations, not use. Direct observation shows whether rooms sit empty and how many people are in them, which is the evidence needed to decide on the number and size of rooms.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-0401",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "vignetteId": "VG-002",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Using the exhibit, find the total number of desks to plan. Size the shared desks for Tuesday attendance, add a buffer equal to 10 percent of the shared desk count, and then add one assigned desk for each Legal employee. The buffer does not apply to assigned desks.",
+    "answer": {
+      "value": 89,
+      "unit": "desks",
+      "tolerance": 0,
+      "rounding": "Round the shared desks with buffer up to the next whole desk, then add the assigned desks. Enter a whole number."
+    },
+    "explanation": "Shared desks are sized by how many people are present at the busiest time, not by headcount. Assigned desks follow headcount, whatever the attendance. Keeping the two groups separate prevents applying a sharing ratio or a buffer where it does not belong.",
+    "steps": [
+      "Sales: 40 x 0.50 = 20",
+      "Engineering: 60 x 0.60 = 36",
+      "Finance: 20 x 0.75 = 15",
+      "Shared desks on Tuesday: 20 + 36 + 15 = 71",
+      "With 10 percent buffer: 71 x 1.10 = 78.1, rounded up to 79",
+      "Assigned desks for Legal: 10",
+      "Total: 79 + 10 = 89 desks"
+    ],
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0401",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-002",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The designer will present the schematic design at a meeting for all employees. Which presentation would BEST answer the concerns in the staff survey?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Photorealistic renderings with detailed finishes and lighting",
+        "rationale": "No finishes have been chosen, so this would show decisions nobody has made and draw comments on them."
+      },
+      {
+        "id": "b",
+        "text": "Simple eye-level sketches that follow one employee through a day",
+        "rationale": "This shows what daily use would be like at a level of detail that fits schematic design."
+      },
+      {
+        "id": "c",
+        "text": "A dimensioned partition plan with room numbers and door tags",
+        "rationale": "This suits the project team. It does not help most employees picture their day."
+      },
+      {
+        "id": "d",
+        "text": "A sample board of possible carpets, fabrics and wood finishes",
+        "rationale": "Samples do not explain how people will work without an assigned desk."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The presentation should suit the audience, the question and the stage of design. These employees want to picture a working day, and most do not read plans. Simple eye-level views answer that question without suggesting that finishes have been decided.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0402",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-002",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Which arrangement of the new floor BEST fits how the teams work and the features of the building?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finance and Legal by the lobby, Engineering in the middle, Sales at the east end, enclosed rooms along the north windows",
+        "rationale": "The quiet teams would sit beside arrivals, clients visiting Sales would walk past everyone, and the rooms would block daylight."
+      },
+      {
+        "id": "b",
+        "text": "Sales by the lobby, Finance and Legal in the middle, Engineering at the east end, enclosed rooms beside the south core",
+        "rationale": "Visitors arrive in the right place, but the quiet teams would sit between Sales calls and Engineering group sessions, with people walking past."
+      },
+      {
+        "id": "c",
+        "text": "Finance and Legal by the lobby, Sales in the middle, Engineering at the east end, enclosed rooms along the north windows",
+        "rationale": "The quiet teams would sit between arrivals and constant calls, and the rooms would block daylight."
+      },
+      {
+        "id": "d",
+        "text": "Sales by the lobby, Engineering in the middle, Finance and Legal at the east end, enclosed rooms beside the south core",
+        "rationale": "Visitors and noise stay near arrival, quiet work is farthest away, and open desks keep the daylight."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The plan should move from active to quiet as people go farther from the lobby. Sales brings visitors and noise, so it belongs near the arrival point. Finance and Legal need quiet, so they belong farthest from it. Keeping enclosed rooms beside the core, away from the windows, lets daylight reach the open desks.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-0402",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-003",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "What should the designer do about the daylight survey before deciding how to treat the west windows?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept its finding, since two separate visits gave the same result",
+        "rationale": "Both visits had the same limits: morning and overcast sky. Agreement between them proves little."
+      },
+      {
+        "id": "b",
+        "text": "Order blackout shades for all the west windows as a precaution",
+        "rationale": "This treats a problem that has not been measured and may remove useful daylight."
+      },
+      {
+        "id": "c",
+        "text": "Check the windows again on clear days between 3 and 6 p.m.",
+        "rationale": "West glass gets direct sun late in the day, which is also when the children's area is busiest."
+      },
+      {
+        "id": "d",
+        "text": "Repeat the survey on clear mornings, when the sky is brighter",
+        "rationale": "Clear sky helps, but direct sun does not reach west windows in the morning."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Site observations are useful only when they match the conditions that matter. West glass receives low, direct sun in the afternoon, which is also when the children's area is busiest. A survey done on overcast mornings could not have found that problem, so conditions need to be checked at the right time.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0402",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-003",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Which signage strategy would BEST help visitors find their way without asking staff?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One detailed directory at the service desk in all three languages",
+        "rationale": "Visitors would still have to reach the desk first, and they get no help where the aisle divides."
+      },
+      {
+        "id": "b",
+        "text": "Matching symbols and short text in three languages where paths split",
+        "rationale": "It gives brief, consistent help at the points where visitors now stop, whatever language they read."
+      },
+      {
+        "id": "c",
+        "text": "A different wall color for each area, explained on the city website",
+        "rationale": "Color can support wayfinding, but few visitors will know the code when they arrive."
+      },
+      {
+        "id": "d",
+        "text": "Larger printed notices in English, placed on every wall and door",
+        "rationale": "Larger text does not help people who do not read English, and more notices add clutter."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Wayfinding information works best where people have to choose a direction, in a form they can read quickly. Familiar symbols cross language barriers, short text confirms the meaning, and repeating the same design lets people recognize the next sign.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0403",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "drag_place",
+    "vignetteId": "VG-003",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Place each program space in the location that BEST meets the needs in the scenario. One location will stay empty.",
+    "exhibit": {
+      "file": "exhibits/vg-library-plan.svg",
+      "alt": "Library plan, north up, main entry at the center of the south wall leading into the lobby. A lockable gate separates the lobby from the library to the north. Restrooms open off the east side of the lobby, with a mechanical room beyond. Space 5 is on the west side of the lobby, outside the gate, with a door to the lobby. Inside the gate, the service desk is in the center. Space 4 is west of the desk, open to it with no wall between, and has west windows. Along the north side, Space 1 is an enclosed room in the northwest corner, with a door that opens to Space 4. Space 2 is an enclosed room directly behind the desk, with an outside delivery door and a door to the desk area. Space 3 is an enclosed room in the northeast corner, with north and east windows and a door near the desk. Book stacks are south of Space 3, on the east side.",
+      "width": 700,
+      "height": 430,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Space 1, northwest corner",
+          "shape": {
+            "x": 80,
+            "y": 58,
+            "w": 150,
+            "h": 42
+          },
+          "rationale": "This enclosed room opens onto Space 4. It has no delivery door, it is behind the gate, and its walls block the view from the desk. It stays empty."
+        },
+        {
+          "id": "2",
+          "label": "Space 2, north side, center",
+          "shape": {
+            "x": 272,
+            "y": 86,
+            "w": 154,
+            "h": 42
+          },
+          "rationale": "Staff workroom: vans can unload at the outside door and sorted books go straight to the desk."
+        },
+        {
+          "id": "3",
+          "label": "Space 3, northeast corner",
+          "shape": {
+            "x": 476,
+            "y": 96,
+            "w": 154,
+            "h": 42
+          },
+          "rationale": "Quiet reading room: it is enclosed and on the opposite side of the building from the children's area."
+        },
+        {
+          "id": "4",
+          "label": "Space 4, west side, center",
+          "shape": {
+            "x": 82,
+            "y": 203,
+            "w": 154,
+            "h": 42
+          },
+          "rationale": "Children's area: it is open to the service desk, so the two staff members can see it directly."
+        },
+        {
+          "id": "5",
+          "label": "Space 5, southwest, beside the lobby",
+          "shape": {
+            "x": 72,
+            "y": 300,
+            "w": 154,
+            "h": 34
+          },
+          "rationale": "Community room: it opens to the lobby and shares the restrooms while the gate is locked."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "community",
+          "label": "Community room"
+        },
+        {
+          "id": "children",
+          "label": "Children's area"
+        },
+        {
+          "id": "quiet",
+          "label": "Quiet room"
+        },
+        {
+          "id": "workroom",
+          "label": "Staff workroom"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "community": "5",
+        "children": "4",
+        "quiet": "3",
+        "workroom": "2"
+      }
+    },
+    "explanation": "Each space has one need that limits where it can go. Evening use puts the community room outside the gate, next to the lobby. Supervision puts the children's area in open view of the desk. Deliveries put the workroom at the outside door, behind the desk. The quiet room then goes in the enclosed room that does not open onto the children's area.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-0402",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-004",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Which new floor finish would be the BEST choice for the lounge?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plush, high-pile carpet in one mid-tone color",
+        "rationale": "The even color helps, but deep pile drags on wheels and can catch feet and walkers."
+      },
+      {
+        "id": "b",
+        "text": "Dense, low-pile carpet in one mid-tone color",
+        "rationale": "It has no false edges, does not reflect glare, and gives walkers and wheelchairs a firm surface."
+      },
+      {
+        "id": "c",
+        "text": "Polished porcelain tile in one mid-tone color",
+        "rationale": "The even color helps, but a polished surface would reflect the afternoon sun."
+      },
+      {
+        "id": "d",
+        "text": "Dense, low-pile carpet with a dark border strip",
+        "rationale": "The pile suits wheels, but residents may see the dark strip as a step or a gap."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Older eyes can read strong contrast in a floor as a hole or a step, and gloss scatters light as glare. Walkers and wheelchairs need a firm surface that rolls easily. An even tone, a low-sheen surface and a dense low pile answer all three needs, and the carpet also absorbs some sound.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-0402",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-004",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Which statement of design intent BEST responds to what residents said in the interviews?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make the lounge a calm retreat where residents can sit alone",
+        "rationale": "Residents said they come to talk with friends, so this goal does not match."
+      },
+      {
+        "id": "b",
+        "text": "Make the lounge a lively social hub centered on shared media",
+        "rationale": "Keeping media at the center keeps one source of the noise that stops conversation."
+      },
+      {
+        "id": "c",
+        "text": "Make the lounge easy to talk in, with people close and noise low",
+        "rationale": "It names the activity residents want and the two barriers they described: distance and noise."
+      },
+      {
+        "id": "d",
+        "text": "Make the lounge feel familiar, with furniture from earlier decades",
+        "rationale": "Familiar furniture may be welcome, but it does not help people see or hear one another."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Design intent should come from what users are trying to do and what stops them. Residents want conversation, and distance, background noise and hard surfaces prevent it. The strongest statement names that goal and deals with those causes, while leaving the detailed solution open.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-0402",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "vignetteId": "VG-004",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Using the residence's planning standard, find the floor area the lounge needs for 30 residents, including circulation.",
+    "answer": {
+      "value": 1061,
+      "unit": "sq ft",
+      "tolerance": 0,
+      "rounding": "Round the final answer to the nearest whole square foot."
+    },
+    "explanation": "Apply each area allowance to its own group first, because a wheelchair place needs more space than a lounge chair. Circulation is then added to the combined subtotal. The scenario defines it as a percentage of the seating subtotal, so multiply the subtotal by 1.30 to get the full area of the lounge.",
+    "steps": [
+      "Lounge chairs: 24 x 25 = 600 sq ft",
+      "Wheelchair places: 6 x 36 = 216 sq ft",
+      "Seating subtotal: 600 + 216 = 816 sq ft",
+      "Circulation: 816 x 0.30 = 244.8 sq ft",
+      "Lounge floor area: 816 + 244.8 = 1,060.8, rounded to 1,061 sq ft"
+    ],
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0403",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-004",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A schematic furniture plan gives each wheelchair place the area in the residence's planning standard, but it lines up all six in one row beside the garden door. Which revision would BEST support universal design and what residents said they want?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the row together, but move it to a wall away from the garden door",
+        "rationale": "This avoids the glare, but the six residents would still sit apart from their friends."
+      },
+      {
+        "id": "b",
+        "text": "Keep the row where it is, but enlarge each place and add window shades",
+        "rationale": "This helps with movement and glare, but the residents would still be grouped by disability."
+      },
+      {
+        "id": "c",
+        "text": "Remove the row, and let staff shift lounge chairs when a place is needed",
+        "rationale": "Residents would depend on staff to join in, and the space for six wheelchairs would not be assured."
+      },
+      {
+        "id": "d",
+        "text": "Remove the row, and spread the six places among the lounge chairs",
+        "rationale": "Residents who use wheelchairs can then sit beside friends and choose where to be, as others do."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Meeting the area standard is only part of accessibility. Universal design gives people the same choices and lets them take part in the same way. Spreading the places through the room lets residents who use wheelchairs talk with friends and choose a spot out of the glare, as others do.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-0403",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-005",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The designer turns the approved bubble diagram into a first block plan. Which feature of the block plan conflicts with the diagram?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seating starts a few steps from the entry, past a low display shelf",
+        "rationale": "The diagram asks for seating near the entry, not directly connected. This fits."
+      },
+      {
+        "id": "b",
+        "text": "Prep sits behind the drinks bar, with an opening between the two",
+        "rationale": "The diagram asks for a direct connection between the bar and prep. This fits."
+      },
+      {
+        "id": "c",
+        "text": "Storage is beside prep, with the restroom between it and the back door",
+        "rationale": "The diagram asks for a direct connection between storage and the back door. This breaks it."
+      },
+      {
+        "id": "d",
+        "text": "The restroom is off a short hall that begins at the seating area",
+        "rationale": "The diagram asks for the restroom to be near the seating, not directly connected. This fits."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The line types in a bubble diagram record the relationships the client approved, so a block plan should be checked against them one link at a time. A direct connection means one space opens to the other. A space placed in between breaks that link, even if both ends are somewhere in the same part of the plan.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-0404",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-005",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "To gain more storage, one partner sketches a lockable stockroom across the back of the cafe. People in the cafe could reach the rear door only by walking through the stockroom. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the sketch and add a lighted exit sign over the stockroom door",
+        "rationale": "A sign would lead people to a room that may be locked or filled with goods."
+      },
+      {
+        "id": "b",
+        "text": "Rework the plan so an open route to the rear door bypasses storage",
+        "rationale": "The route stays available to everyone at all times, and storage can still fit elsewhere."
+      },
+      {
+        "id": "c",
+        "text": "Keep the sketch and give every employee a key to the stockroom",
+        "rationale": "Customers would depend on an employee to open the door during an emergency."
+      },
+      {
+        "id": "d",
+        "text": "Rework the plan so the front entry serves as the only way out",
+        "rationale": "The approved life safety plan counts on the rear door, so the designer cannot drop it."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "An exit is useful only if people can get to it at any time without passing through a space that may be locked or blocked. The life safety plan relies on this door for people in the cafe, so the route to it is a fixed constraint and storage has to fit around it.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0404",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "vignetteId": "VG-005",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The exhibit shows a schematic plan of the cafe. Select the BEST zone for customers to pick up drinks they ordered ahead.",
+    "exhibit": {
+      "file": "exhibits/vg-cafe-plan.svg",
+      "alt": "Cafe plan, north up. The entry is at the west end of the front, or south, wall, with front windows to its east. A straight counter runs across the room toward the back, from the west wall to the prep room, with the staff side and drinks bar behind it. The order point is at the counter's east end, and the queue runs south from it into the room. Seating is in the middle, between the queue and a clear lane that runs from the entry north to the west end of the counter. Prep is in the northeast corner, with doors to the staff side and to the room. The rear exit is in the east wall just south of prep, with an open route to it from the room. A small storage room is directly south of that exit, and the restroom is south of storage, in the southeast corner. A dashed line marks a steel beam overhead, running east to west just in front of the counter. Zone A is the west end of the counter. Zone B is on the counter directly beside the order point. Zone C is on the front window wall, just east of the entry. Zone D is on the front wall, east of the queue and next to the restroom.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, west end of the counter",
+          "shape": {
+            "x": 70,
+            "y": 152,
+            "w": 74,
+            "h": 34
+          },
+          "rationale": "The barista can reach it, and customers walk straight to it from the entry without meeting the line."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, on the counter beside the order point",
+          "shape": {
+            "x": 306,
+            "y": 152,
+            "w": 70,
+            "h": 34
+          },
+          "rationale": "The barista can reach it, but pickup customers would crowd the head of the line."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, front window wall near the entry",
+          "shape": {
+            "x": 196,
+            "y": 396,
+            "w": 74,
+            "h": 36
+          },
+          "rationale": "It is close to the entry, but the barista would have to leave the counter to deliver each drink."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, front wall near the restroom",
+          "shape": {
+            "x": 432,
+            "y": 398,
+            "w": 74,
+            "h": 36
+          },
+          "rationale": "Customers would have to get past the line, and the barista would have to leave the counter."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "Two customer streams share a small room at the busiest time, so each needs its own path. The pickup point has to be on the counter, where the barista can reach it, and at the end away from the order point, in a clear line from the entry. A spot that meets only one of these conditions slows down staff or customers.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0405",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "vignetteId": "VG-005",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Which drawing should the designer make NEXT to test the partners' worry about seeing the menu?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A reflected ceiling plan showing the beam, panel and lights",
+        "rationale": "It locates items on the ceiling, but it does not draw the sight line from a standing person to the menu."
+      },
+      {
+        "id": "b",
+        "text": "An enlarged floor plan of the counter, queue and menu board",
+        "rationale": "It shows horizontal distances but not the height of the beam, the menu or a customer's eyes."
+      },
+      {
+        "id": "c",
+        "text": "A front elevation of the counter, menu board and wood panel",
+        "rationale": "It shows heights on one flat view but not how far customers stand from the beam and menu."
+      },
+      {
+        "id": "d",
+        "text": "A section cut from the queue through the beam to the counter",
+        "rationale": "It shows eye height, beam, panel and menu together with the distances between them."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Choose the drawing that shows the relationship in question. Whether a person can see past a beam depends on heights and on distance from front to back. A section cut from the queue through the beam to the counter shows both at once, including the sight line.",
+    "usesCodeValue": false,
+    "sources": [],
+    "status": "needs_review"
+  }
+]

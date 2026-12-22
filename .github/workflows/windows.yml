@@ -1,0 +1,27 @@
+name: Windows build
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run check:content
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run dist:win
+      - name: Test the packaged app
+        run: npm run test:app -- "release/win-unpacked/IDFX Coach.exe"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IDFX-Coach-Windows
+          path: release/IDFX-Coach-Setup-*.exe
+          if-no-files-found: error
+          retention-days: 30

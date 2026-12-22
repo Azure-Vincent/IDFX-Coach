@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="470" fill="#ffffff"/>
+<rect x="50" y="20" width="170" height="40" fill="#e9eeec" stroke="#1d2624" stroke-width="2" rx="20"/>
+<text x="135" y="45" text-anchor="middle" font-size="15" fill="#1d2624">Program approved</text>
+<rect x="50" y="110" width="170" height="80" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<rect x="265" y="110" width="170" height="80" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<rect x="480" y="110" width="170" height="80" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<line x1="220" y1="150" x2="264" y2="150" stroke="#1d2624" stroke-width="2"/>
+<polygon points="264,150 253,155 253,145" fill="#1d2624"/>
+<line x1="435" y1="150" x2="479" y2="150" stroke="#1d2624" stroke-width="2"/>
+<polygon points="479,150 468,155 468,145" fill="#1d2624"/>
+<rect x="50" y="280" width="170" height="80" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<rect x="265" y="280" width="170" height="80" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<rect x="480" y="280" width="170" height="80" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<line x1="220" y1="320" x2="264" y2="320" stroke="#1d2624" stroke-width="2"/>
+<polygon points="264,320 253,325 253,315" fill="#1d2624"/>
+<line x1="435" y1="320" x2="479" y2="320" stroke="#1d2624" stroke-width="2"/>
+<polygon points="479,320 468,325 468,315" fill="#1d2624"/>
+<line x1="135" y1="60" x2="135" y2="109" stroke="#1d2624" stroke-width="2"/>
+<polygon points="135,109 130,98 140,98" fill="#1d2624"/>
+<path d="M565 190 V235 H135 V270" fill="none" stroke="#1d2624" stroke-width="2"/>
+<polygon points="135,279 130,268 140,268" fill="#1d2624"/>
+<line x1="565" y1="360" x2="565" y2="409" stroke="#1d2624" stroke-width="2"/>
+<polygon points="565,409 560,398 570,398" fill="#1d2624"/>
+<rect x="455" y="410" width="220" height="40" fill="#e9eeec" stroke="#1d2624" stroke-width="2" rx="20"/>
+<text x="565" y="435" text-anchor="middle" font-size="15" fill="#1d2624">Design development starts</text>
+</svg>
