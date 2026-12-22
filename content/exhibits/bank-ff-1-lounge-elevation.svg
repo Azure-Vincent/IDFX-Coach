@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="440" fill="#ffffff"/>
+<path d="M30 20H670L590 100H110Z" fill="#ffffff" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M30 420H670L590 320H110Z" fill="#ffffff" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M30 20V420M670 20V420" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="110" y="100" width="480" height="220" fill="#ffffff" stroke="#1d2624" stroke-width="1.8"/>
+<g fill="#ffffff" stroke="#1d2624" stroke-width="1.8"><rect x="350" y="120" width="210" height="110"/><path d="M455 120V230M350 175H560" stroke-width="1.2"/></g>
+<text x="402" y="153" text-anchor="middle" font-size="14">Window</text>
+<rect x="110" y="262" width="480" height="8" fill="#ffffff" stroke="#1d2624" stroke-width="1.4"/>
+<g stroke="#1d2624" stroke-width="1.4"><path d="M340 270V280M460 270V280M570 270V280"/></g>
+<text x="140" y="50" font-size="14">Ceiling</text>
+<text x="124" y="122" font-size="14">Window wall</text>
+<text x="380" y="254" font-size="14">Handrail</text>
+<text x="140" y="402" font-size="14">Floor</text>
+</svg>

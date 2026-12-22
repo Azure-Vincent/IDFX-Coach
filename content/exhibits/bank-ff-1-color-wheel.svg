@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="450" fill="#ffffff"/>
+<g fill="#f1f4f3" stroke="#7b8984" stroke-width="1.5">
+<path d="M309.1 82.4A158 158 0 0 1 390.9 82.4L371.2 155.8A82 82 0 0 0 328.8 155.8Z"/>
+<path d="M390.9 82.4A158 158 0 0 1 461.7 123.3L408.0 177.0A82 82 0 0 0 371.2 155.8Z"/>
+<path d="M461.7 123.3A158 158 0 0 1 502.6 194.1L429.2 213.8A82 82 0 0 0 408.0 177.0Z"/>
+<path d="M502.6 194.1A158 158 0 0 1 502.6 275.9L429.2 256.2A82 82 0 0 0 429.2 213.8Z"/>
+<path d="M502.6 275.9A158 158 0 0 1 461.7 346.7L408.0 293.0A82 82 0 0 0 429.2 256.2Z"/>
+<path d="M461.7 346.7A158 158 0 0 1 390.9 387.6L371.2 314.2A82 82 0 0 0 408.0 293.0Z"/>
+<path d="M390.9 387.6A158 158 0 0 1 309.1 387.6L328.8 314.2A82 82 0 0 0 371.2 314.2Z" fill="#d5dcda"/>
+<path d="M309.1 387.6A158 158 0 0 1 238.3 346.7L292.0 293.0A82 82 0 0 0 328.8 314.2Z"/>
+<path d="M238.3 346.7A158 158 0 0 1 197.4 275.9L270.8 256.2A82 82 0 0 0 292.0 293.0Z"/>
+<path d="M197.4 275.9A158 158 0 0 1 197.4 194.1L270.8 213.8A82 82 0 0 0 270.8 256.2Z"/>
+<path d="M197.4 194.1A158 158 0 0 1 238.3 123.3L292.0 177.0A82 82 0 0 0 270.8 213.8Z"/>
+<path d="M238.3 123.3A158 158 0 0 1 309.1 82.4L328.8 155.8A82 82 0 0 0 292.0 177.0Z" fill="#d5dcda"/>
+</g>
+<g text-anchor="middle">
+<text x="350" y="64">Yellow</text>
+<text x="350" y="413">Violet</text>
+<text x="350" y="352" font-size="14" font-weight="600">Main</text>
+<text x="350" y="369" font-size="14" font-weight="600">hue</text>
+<text x="289" y="128" font-size="14" font-weight="600">Accent</text>
+<text x="289" y="145" font-size="14" font-weight="600">1</text>
+</g>
+<g>
+<text x="444" y="82">Yellow-green</text>
+<text x="500" y="148">Green</text>
+<text x="522" y="240">Blue-green</text>
+<text x="500" y="334">Blue</text>
+<text x="444" y="398">Blue-violet</text>
+</g>
+<g text-anchor="end">
+<text x="256" y="82">Yellow-orange</text>
+<text x="200" y="148">Orange</text>
+<text x="180" y="240">Red-orange</text>
+<text x="200" y="334">Red</text>
+<text x="256" y="398">Red-violet</text>
+</g>
+</svg>

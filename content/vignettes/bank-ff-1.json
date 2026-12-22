@@ -1,0 +1,18 @@
+[
+  {
+    "id": "VG-251",
+    "title": "Cross-country ski center",
+    "scenario": [
+      "A mountain town is refitting the main hall of its cross-country ski center, where visitors buy trail passes. The plan shows the hall. Skiers come in winter and hikers in summer. The project team is choosing finishes and has already settled the room layout.",
+      "People come in from the plaza and the trail with wet snow, grit and road salt on their boots. Low afternoon sun shines through the west windows and doors and across the floor. A crew scrubs the floor every night with an alkaline detergent. The town buys this detergent for all its buildings and will not change it.",
+      "The hall is loud on busy days. Three agents work at the ticket counter. Several regular visitors are deaf or hard of hearing, and they follow the agents by reading lips.",
+      "The approved concept is quiet and matte, with large wall areas in muted blue. The seating area will have a low, dense carpet tile. The finish for the rest of the floor has not been chosen."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-ff-1-ski-hall.svg",
+      "alt": "Plan of a rectangular hall with north up. Double doors from the plaza are in the middle of the west wall, with windows on both sides of them. Double doors to the trail are in the middle of the east wall. The main route runs straight across the hall between the two sets of doors. The ticket counter is north of the route. Three agents stand behind it, with wall T at their backs. The seating area is south of the route, against the south wall, and has a dashed outline.",
+      "width": 700,
+      "height": 420
+    }
+  }
+]

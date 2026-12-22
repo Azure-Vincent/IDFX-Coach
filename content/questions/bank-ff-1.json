@@ -1,0 +1,1479 @@
+[
+  {
+    "id": "FF-2101",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A quilt museum has two gray display panels, one on a near-white wall and one on a charcoal wall. They were painted from the same batch. The lamps are identical, and the light measures the same on both panels. The panel on the charcoal wall still looks clearly lighter. The curator wants the two to look alike. Which change deals with the cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repaint both panels from one freshly mixed batch",
+        "rationale": "The panels already share a batch. New paint would look different on the two walls for the same reason."
+      },
+      {
+        "id": "b",
+        "text": "Add light to the panel on the near-white wall until they match",
+        "rationale": "This hides the effect with unequal light and leaves the cause in place. The quilts would then be lit differently."
+      },
+      {
+        "id": "c",
+        "text": "Paint the wall areas around both panels the same color",
+        "rationale": "The surroundings are the only thing that differs. With the same color around them, the two grays are seen in the same way."
+      },
+      {
+        "id": "d",
+        "text": "Repaint the panel on the charcoal wall in a warmer gray",
+        "rationale": "The panels differ in apparent lightness, not in hue. A warmer gray adds a real color difference."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A color looks lighter against a dark surface and darker against a light one. This is simultaneous contrast. Here the paint and the light have been ruled out, so the background is what changes the look. Make the surroundings alike and identical panels will look alike.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2102",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The owner of a jazz club picked four velvets for the booths while standing beside a window at midday. All four are similar in lightness and intensity. At night the club is lit only by dim lamps with a strong yellow-orange color, and the lamps are staying. Which velvet is MOST likely to look grayish and lifeless in the club?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blue",
+        "rationale": "Yellow-orange light holds little blue for the fabric to reflect, so a blue velvet loses the most richness."
+      },
+      {
+        "id": "b",
+        "text": "Red",
+        "rationale": "Red sits on the warm side with the lamp color, so it tends to stay lively."
+      },
+      {
+        "id": "c",
+        "text": "Orange",
+        "rationale": "Orange is close to the hue of the lamps, which strengthen it."
+      },
+      {
+        "id": "d",
+        "text": "Gold",
+        "rationale": "Gold reflects the yellow part of the light well and keeps its warmth."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Strongly colored light favors hues like its own and weakens the opposite hues. Midday light flattered the blue sample, but the club lamps will not. Choose colors under the lighting the finished room will have.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2103",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A ceramics gallery changes its show every month. The glazes run from chalk white to bright turquoise and deep red. The owner wants walls, floor and plinths that stay in the background for every show, with no repainting between shows. Which color scheme fits BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two opposite hues, both softened, with one bright accent",
+        "rationale": "Opposite hues and a bright accent draw the eye away from the pots, and will clash with some glazes."
+      },
+      {
+        "id": "b",
+        "text": "One hue, close to gray, in a narrow range of values",
+        "rationale": "A near-neutral background with little variation leaves the color and contrast to the work on show."
+      },
+      {
+        "id": "c",
+        "text": "One hue at full intensity, in a wide range of values",
+        "rationale": "A single hue is simple, but at full intensity it competes with the glazes and tints how they look."
+      },
+      {
+        "id": "d",
+        "text": "Three neighboring hues at medium intensity, one of them dominant",
+        "rationale": "This makes a pleasant room, but the colors would suit some shows and fight others."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A monotone scheme uses one hue at very low intensity and in only a few values. It can be dull as the main interest of a room. That is an advantage here, because the objects on show are meant to supply the interest.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2104",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A designer tests a paint with the Munsell notation 5YR 7/8 in a guest house bedroom. The owner likes the hue and says that the paint is exactly as light as it should be, but finds the color too strong to sleep beside. Which notation should the designer ask the paint supplier to match?",
+    "options": [
+      {
+        "id": "a",
+        "text": "5YR 4/8",
+        "rationale": "This keeps the strength and lowers the value from 7 to 4, so the wall would be darker and just as strong."
+      },
+      {
+        "id": "b",
+        "text": "5B 7/8",
+        "rationale": "This changes the hue to blue, which the owner did not ask for, and keeps the strength."
+      },
+      {
+        "id": "c",
+        "text": "5YR 8/8",
+        "rationale": "This raises the value, so the wall would be lighter. The chroma that bothers the owner stays at 8."
+      },
+      {
+        "id": "d",
+        "text": "5YR 7/3",
+        "rationale": "The hue and value stay the same, and the chroma drops from 8 to 3, which makes the color quieter."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Munsell notation gives hue first, then value, then chroma after the slash. The owner approves the hue and the value. Only the chroma, or strength, should change, so the last number goes down and the rest stays put.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Systems",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2105",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The concept for a convention center lobby depends on a tall end wall that reads as rough and rocky. Visitors will see the wall from a balcony about 60 feet away. At a table, the client chose a plaster sample with fine combed ridges because it felt strongly textured. What should the designer do BEFORE specifying the plaster?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask for a larger sample of the same plaster and review it at the table",
+        "rationale": "A larger piece shows the pattern better but is still judged at the wrong distance."
+      },
+      {
+        "id": "b",
+        "text": "Specify the same plaster in a darker color to deepen the ridges",
+        "rationale": "A darker color changes the value of the wall. Fine ridges will still blur together from the balcony."
+      },
+      {
+        "id": "c",
+        "text": "View samples of coarser plasters from about 60 feet away",
+        "rationale": "Surfaces look smoother from farther away, so the texture must be judged at the distance people will see it."
+      },
+      {
+        "id": "d",
+        "text": "Add a gloss coat to the chosen plaster so that the ridges stand out",
+        "rationale": "A gloss coat adds shine and reflections and works against a rocky look. It does not make fine ridges easier to see from afar."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The eye cannot pick out small detail from far away, so a texture that seems strong in the hand can look flat across a lobby. When a concept depends on texture, choose the scale of the texture from the real viewing distance.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Texture",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2106",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A hand-troweled plaster wall is the main feature of a hotel bar. The sample showed deep ridges when it stood beside a desk lamp. The installed wall matches the sample, but it looks flat under a ceiling panel that spreads soft, even light through the whole room. Which change would BEST bring out the ridges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raise the output of the ceiling panel",
+        "rationale": "More light from the same soft source still reaches the ridges from many directions, so few shadows form."
+      },
+      {
+        "id": "b",
+        "text": "Add fixtures close to the wall that send light along its surface",
+        "rationale": "Light from the side strikes one face of each ridge and leaves the other in shadow, as the desk lamp did."
+      },
+      {
+        "id": "c",
+        "text": "Add floodlights across the room, aimed straight at the wall",
+        "rationale": "Strong light from the front fills in the shadows and washes the texture out."
+      },
+      {
+        "id": "d",
+        "text": "Seal the plaster with a clear, high-gloss coating",
+        "rationale": "Gloss adds sharp reflections and shows defects. It changes the look of the plaster and does not restore the shadows."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "People see texture through small highlights and shadows. Soft, even light and direct frontal light both reduce the shadows. Light from a low side angle exaggerates them. The plaster is right, so the direction of the light is what needs to change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Texture",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2107",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A concert hall lounge will have 22 walnut veneer panels on three walls. The client wants the grain to change gradually from one panel to the next, and accepts some breaks in the grain where panels are trimmed at two doors. The budget will not cover panels shaped to fit each opening. Which panels should the designer specify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Panels of equal width, made for this job and hung in sequence",
+        "rationale": "The veneers follow in order around the room. Trimming at the doors causes only the breaks the client accepts."
+      },
+      {
+        "id": "b",
+        "text": "Stock panels from three separate flitches, cut to fit on site",
+        "rationale": "This costs less, but the grain jumps wherever one flitch ends and the next begins."
+      },
+      {
+        "id": "c",
+        "text": "Panels made to fit each opening, with matching veneer on the doors",
+        "rationale": "This blueprint match gives the most continuous grain, but it is the shaped work that the budget rules out."
+      },
+      {
+        "id": "d",
+        "text": "Panels of equal width, made for this job with random-matched leaves",
+        "rationale": "Random matching mixes the leaves with no order, so the grain cannot change gradually."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Panel matching runs from unmatched stock panels, through sequence matching, to blueprint matching. Cost and continuity rise together. Sequence matching meets this client's wish for a gradual change of grain without paying for continuity over the doors.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Paneling (veneer and panel matching)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2108",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The owner of a bakery cafe loves a fabric printed with bold fig branches. Each full branch is 26 inches tall. The owner wants the print in one place only, where customers can see whole branches. Every piece below can be upholstered in the fabric. Where should the designer use it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the round seats of the counter stools, 14 inches across",
+        "rationale": "Each seat would show only a scrap of a branch, and no two seats would look related."
+      },
+      {
+        "id": "b",
+        "text": "On the short valances above the windows, 10 inches deep",
+        "rationale": "A 10 inch strip cuts every branch off and makes the print look like an accident."
+      },
+      {
+        "id": "c",
+        "text": "On loose pillows of 12 inches along the window seat",
+        "rationale": "The pillows are smaller than the motif, so no pillow can show a whole branch."
+      },
+      {
+        "id": "d",
+        "text": "On the back of the long banquette, 36 inches high",
+        "rationale": "The back is taller than the motif and long enough to repeat it, so the scale of print and piece agree."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The size of a pattern should suit the size of the piece that carries it and the room around it. A bold motif needs a large, unbroken surface. The small pieces can take a plain fabric in a color from the print.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selecting Fabrics (Scale)",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2109",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A lakeside barn is used for weddings from May to October and has no heating or cooling. The indoor humidity swings widely through the year. The owner wants a real oak surface in wide planks, laid over a dry, ventilated plywood subfloor. The makers of the solid and the engineered planks both accept an unheated building. Wood movement is the main worry. Which floor should the designer specify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solid oak planks, with a gap at the walls hidden by the base",
+        "rationale": "The gap is right, but wide solid planks move the most with humidity and can open up or cup."
+      },
+      {
+        "id": "b",
+        "text": "Engineered oak planks, fitted tightly to the walls on all sides",
+        "rationale": "The layered plank is more stable, but it still moves a little. With no room at the walls it can buckle."
+      },
+      {
+        "id": "c",
+        "text": "Engineered oak planks, with a gap at the walls hidden by the base",
+        "rationale": "The crossed layers limit movement, the surface is real oak, and the gap takes up what movement remains."
+      },
+      {
+        "id": "d",
+        "text": "Solid oak planks, fitted tightly to the walls on all sides",
+        "rationale": "This joins the plank that moves most with an edge that allows no movement at all."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Wood swells and shrinks as the air gets damper and drier. Engineered planks have thin layers glued at right angles, which hold each other in place, so they move less than solid boards. They still need an open edge at the walls, which the base covers. Even so, always check that the maker accepts the conditions in the building, as was done here.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Wood Flooring",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-2110",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A bar above a music venue will have large porcelain tiles on a long-span concrete slab. The structural engineer expects the slab to flex more than the tile maker allows for tile bonded to it. The engineer confirms that the slab can carry any of the systems below, and the slab is recessed deep enough for them. Which installation BEST protects the tile from cracking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thin-set mortar on the slab, with wider grout joints",
+        "rationale": "The tile is still bonded to the slab. Rigid grout in a wider joint does not free it from the movement."
+      },
+      {
+        "id": "b",
+        "text": "A reinforced mortar bed on a cleavage membrane over the slab",
+        "rationale": "The membrane separates the bed from the slab, and the reinforcing holds tile and bed together as one unit."
+      },
+      {
+        "id": "c",
+        "text": "A reinforced mortar bed bonded directly to the slab",
+        "rationale": "The bed is thick and strong, but the bond passes the movement of the slab up into the tile."
+      },
+      {
+        "id": "d",
+        "text": "Thin-set mortar on a leveling coat, with epoxy grout",
+        "rationale": "Leveling corrects the surface and epoxy grout resists stains. Neither one separates the tile from the slab."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "When the structure will move, the finish needs to move separately from it. A cleavage membrane breaks the bond, and a reinforced bed carries the tile as a single layer above it. The usual objections to this system are its weight and depth, and the stem settles both. The floor still needs its expansion joints.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Tile and Stone Installation Methods",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2111",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The bar front in a karaoke lounge will have flat panels in black, high-gloss plastic laminate. The mock-up uses a particleboard core, and a faint grainy unevenness shows in the reflections. The shop has checked the glue, the pressing and the backing sheet, and all are correct. The client wants a mirror-smooth face. What should the designer ask the shop to change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a medium-density fiberboard core",
+        "rationale": "Its fine fibers give a smoother face than particleboard, so less of the core shows through the gloss."
+      },
+      {
+        "id": "b",
+        "text": "Use a veneer-core plywood panel",
+        "rationale": "Veneer cores can warp and are a poor choice for interior laminate work, so this trades one flaw for another."
+      },
+      {
+        "id": "c",
+        "text": "Use a thinner, vertical-grade laminate",
+        "rationale": "A thinner sheet hides less of what is under it, so the unevenness could get worse."
+      },
+      {
+        "id": "d",
+        "text": "Leave the backing sheet off the panels",
+        "rationale": "The backing sheet keeps a large panel balanced. Without it the panel may bow, and the face stays uneven."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Laminate is thin, so the surface of the core can show through it. Gloss and dark colors make this easier to see. Particleboard is a sound general core, but fiberboard is smoother and suits high-gloss work. The rest of the assembly has already been checked.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Laminates",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2112",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A union hall holds bingo nights that draw many people who use wheelchairs and walkers. The members want carpet in the hall because the old tile was noisy. All of the products below meet the fire and budget requirements. Which carpet lets these guests move around MOST easily and safely?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tall, plush cut pile, glued down to the slab",
+        "rationale": "Glue keeps it in place, but wheels sink into tall pile and walker feet can catch in it."
+      },
+      {
+        "id": "b",
+        "text": "Low, dense loop pile, laid loose over a soft pad",
+        "rationale": "The pile is suitable, but loose carpet can ripple under wheels and a soft pad makes rolling harder."
+      },
+      {
+        "id": "c",
+        "text": "Tall, plush cut pile, stretched over a thick, soft pad",
+        "rationale": "Tall pile and a thick pad both give way under load, so pushing a wheelchair takes far more effort."
+      },
+      {
+        "id": "d",
+        "text": "Low, dense loop pile, glued down to the slab",
+        "rationale": "The surface stays firm under wheels, and the glue stops it from shifting or rippling."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "People who roll or use walking aids need a floor that is firm and stays put. Look at the whole assembly: the pile, the pad and the way it is fixed. Low, dense pile fixed to the slab still softens footstep noise better than tile.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Floor and Ground Surfaces (Carpet)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.4.1, pp. 12-15)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2113",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A five-level garage serves a city market. The draft finish plan marks each level only by a band of wall paint: red, orange, purple, blue and blue-violet. In a trial, shoppers mixed up neighboring colors, and some who are color-blind could not use the bands at all. Which revision would help the MOST people find their level?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the five hues but use each one at a stronger intensity",
+        "rationale": "Red and orange, or blue and blue-violet, stay close at any strength, and color is still the only cue."
+      },
+      {
+        "id": "b",
+        "text": "Use widely separated hues, each with a large number and a picture",
+        "rationale": "Hues that are far apart are harder to confuse, and people who cannot use the color have the number or the picture."
+      },
+      {
+        "id": "c",
+        "text": "Keep the five hues and repeat each on the walls, columns and ceiling",
+        "rationale": "People would see the color more often, but the same pairs would still be mixed up."
+      },
+      {
+        "id": "d",
+        "text": "Use one hue in five steps from light to dark, with a key at each stair",
+        "rationale": "Neighboring steps are hard to tell apart from memory, and people must go to the key to read them."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The trial shows two faults: the hues are too close together, and color works alone. Separate the hues and give the same information in other ways. Then each person can use the cue that suits them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.11.6, p. 69)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles of Universal Design (Principle 4, Perceptible Information)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2114",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A full-height glass wall separates a garden center's cafe from a planted court. Guests keep walking into it. In a test, white dots on the glass vanished by day against the bright court. Black dots vanished at night, when the court was dark. The glass must stay clear between the markings. Which finish BEST warns all guests, including those who are seated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Permanent white bands at both standing and seated eye level",
+        "rationale": "The two heights are right, but white alone has already failed against the bright court."
+      },
+      {
+        "id": "b",
+        "text": "One permanent black and white band at standing eye level",
+        "rationale": "The two tones work by day and night, but a guest in a wheelchair may look out below the band."
+      },
+      {
+        "id": "c",
+        "text": "Permanent black and white bands at standing and seated eye level",
+        "rationale": "One tone shows against a bright court and the other against a dark one, at eye levels for both groups."
+      },
+      {
+        "id": "d",
+        "text": "Black decals at both eye levels, put up for the summer season",
+        "rationale": "Black alone failed at night, and the glass has no warning at all when the decals are down."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Markings on glass are seen against whatever is behind it, and that changes with the light. Two contrasting tones give at least one that shows in each condition. Two heights cover guests who stand and guests who are seated. Permanent markings do not depend on staff or season.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.4.2, p. 22)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2115",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A senior center lounge will be finished in four paints and materials with the light reflectance values (LRVs) shown. Many members have low vision. The ceiling should reflect the most light. The wall around the window should soften the contrast with the bright glass. The floor and the handrail should both stand out from the wall, and the smaller item needs the stronger contrast. Use each value once.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-1-lounge-elevation.svg",
+      "alt": "View of a lounge, looking straight at the window wall. Zone A is on the ceiling. Zone B is on the wall to the left of a large window. Zone C is on a narrow handrail that runs the full width of the wall below the window. Zone D is on the floor.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, ceiling",
+          "shape": {
+            "x": 285,
+            "y": 40,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "LRV 88. The highest value reflects the most light back into the room."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, wall beside the window",
+          "shape": {
+            "x": 170,
+            "y": 150,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "LRV 70. This is the next lightest value, so the wall is closer in brightness to the glass."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, handrail on the window wall",
+          "shape": {
+            "x": 170,
+            "y": 246,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "LRV 10. It differs from the wall by 60 points, the strongest contrast, which a small item needs."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, floor",
+          "shape": {
+            "x": 285,
+            "y": 350,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "LRV 35. It differs from the wall by 35 points, enough to show where a large floor meets the wall."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "l10",
+          "label": "LRV 10"
+        },
+        {
+          "id": "l35",
+          "label": "LRV 35"
+        },
+        {
+          "id": "l70",
+          "label": "LRV 70"
+        },
+        {
+          "id": "l88",
+          "label": "LRV 88"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "l88": "A",
+        "l70": "B",
+        "l10": "C",
+        "l35": "D"
+      }
+    },
+    "explanation": "Start with the two surfaces that handle light: the ceiling is lightest and the window wall comes next. Then compare the last two values with the wall. The floor is large and shows up with moderate contrast. The handrail is thin, so it gets the value farthest from the wall.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (sections 4.4.2 and 4.4.3, pp. 22-27)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2116",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A cheese-making school needs one coating for each of four surfaces. Use each coating once:\nBlock wall in the wash room: solid white, hosed down daily with strong cleaning chemicals.\nCeiling in the meeting room: solid white, never touched, with old patches that should not show.\nMeeting room door and frame: solid color, handled all day and wiped with mild soap.\nOak panels: grain must stay visible, and chairs rub against them.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-1-creamery-section.svg",
+      "alt": "Section through two rooms. On the left is the wash room with a concrete block wall, Zone B. On the right is the meeting room. Zone A is at its ceiling. Zone C is on the door and frame. Zone D is on a run of oak panels on the back wall.",
+      "width": 700,
+      "height": 420,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, meeting room ceiling",
+          "shape": {
+            "x": 372,
+            "y": 66,
+            "w": 150,
+            "h": 38
+          },
+          "rationale": "Flat latex paint. A flat finish reflects little light, so patches are less visible, and no one touches or washes the ceiling."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, wash room block wall",
+          "shape": {
+            "x": 70,
+            "y": 222,
+            "w": 150,
+            "h": 38
+          },
+          "rationale": "White two-part epoxy. It bonds well to masonry and stands up to water, scrubbing and strong chemicals."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, meeting room door and frame",
+          "shape": {
+            "x": 265,
+            "y": 246,
+            "w": 150,
+            "h": 38
+          },
+          "rationale": "Semigloss latex paint. It gives solid color and can be wiped clean often. Flat paint would hold hand marks."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, oak panels",
+          "shape": {
+            "x": 470,
+            "y": 262,
+            "w": 150,
+            "h": 38
+          },
+          "rationale": "Clear urethane. It is the only coating here that shows the grain, and it resists rubbing."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "urethane",
+          "label": "Clear urethane"
+        },
+        {
+          "id": "flat",
+          "label": "Flat latex paint"
+        },
+        {
+          "id": "semi",
+          "label": "Semigloss latex paint"
+        },
+        {
+          "id": "epoxy",
+          "label": "White two-part epoxy"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "flat": "A",
+        "epoxy": "B",
+        "semi": "C",
+        "urethane": "D"
+      }
+    },
+    "explanation": "Choose a coating by what the surface goes through and what must be seen. Visible grain calls for the clear coat. Strong chemicals call for epoxy. That leaves two latex paints: the shinier one washes better but shows defects, and the flat one hides patches but does not take repeated cleaning.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Paint",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2117",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A genealogy society is having broadloom carpet installed in its meeting room. The dashed lines show four possible places for a seam. Any of them will work with the roll width, and quantity and cost do not matter. The seam should be hard to see and should last as long as possible. Which location is BEST? Select its number.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-1-seam-plan.svg",
+      "alt": "Plan of a rectangular meeting room, north up. Tall windows fill most of the east wall. A lobby door is near the south end of the west wall, and a terrace door is directly opposite, near the south end of the east wall. The main walking path runs straight between the two doors. A bookcase stands at the middle of the north wall. Line 1 runs west to east across the north part of the room, at right angles to the window wall and away from the path. Line 2 runs west to east along the walking path, from one door opening to the other. Line 3 runs north to south through the middle of the room and crosses the path. Line 4 runs north to south close to the windows, parallel to the glass, and crosses the path near the terrace door.",
+      "width": 700,
+      "height": 440,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Line 1, west to east across the north part of the room",
+          "shape": {
+            "x": 180,
+            "y": 152,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "This seam is away from the walking path and both doors, and runs in the direction of the window light, so it wears slowly and casts little shadow."
+        },
+        {
+          "id": "2",
+          "label": "Line 2, west to east between the two doors",
+          "shape": {
+            "x": 400,
+            "y": 302,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "This seam runs in the direction of the light, but it lies under constant foot traffic and meets both doorways at right angles."
+        },
+        {
+          "id": "3",
+          "label": "Line 3, north to south through the middle of the room",
+          "shape": {
+            "x": 295,
+            "y": 215,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "Everyone walking between the doors steps across this seam, and it lies across the light from the windows."
+        },
+        {
+          "id": "4",
+          "label": "Line 4, north to south near the windows",
+          "shape": {
+            "x": 540,
+            "y": 215,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "Light from the tall windows falls across this seam and makes it visible. It also crosses the path beside the terrace door."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "1"
+    },
+    "explanation": "Check each seam for wear, then for light. Seams last longer away from heavy traffic and doorways, and they show less when they run toward the windows than when light falls across them. Only line 1 passes both checks.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Carpet Calculations (locating seams)",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 09 68 00 Carpeting (November 2024), section 3.4.1, Broadloom Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2068%2000.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2118",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A taqueria is using a split-complementary color scheme. A muted violet is the main hue, and yellow-orange is approved as the first accent. The color wheel shows both. Which numbered hue should be the second accent? Select its number.",
+    "exhibit": {
+      "file": "exhibits/bank-ff-1-color-wheel.svg",
+      "alt": "Color wheel with twelve named hues. Clockwise from the top they are yellow, yellow-green, green, blue-green, blue, blue-violet, violet, red-violet, red, red-orange, orange and yellow-orange. Violet, at the bottom, is marked as the main hue. Yellow-orange is marked as accent 1. Five hues carry numbers: 1 is yellow, 2 is yellow-green, 3 is green, 4 is blue-green and 5 is red-violet.",
+      "width": 700,
+      "height": 450,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Number 1, yellow",
+          "shape": {
+            "x": 332,
+            "y": 100,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "Yellow is the direct complement of violet. A split scheme skips it and uses the hues on both sides of it."
+        },
+        {
+          "id": "2",
+          "label": "Number 2, yellow-green",
+          "shape": {
+            "x": 392,
+            "y": 115,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "Yellow-orange and yellow-green sit on either side of yellow, the complement of violet, so this completes the scheme."
+        },
+        {
+          "id": "3",
+          "label": "Number 3, green",
+          "shape": {
+            "x": 436,
+            "y": 159,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "Green, violet and orange form an evenly spaced triad. With yellow-orange already approved, green fits neither scheme."
+        },
+        {
+          "id": "4",
+          "label": "Number 4, blue-green",
+          "shape": {
+            "x": 452,
+            "y": 219,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "Blue-green forms an even triad with yellow-orange and red-violet. It is not next to the complement of violet."
+        },
+        {
+          "id": "5",
+          "label": "Number 5, red-violet",
+          "shape": {
+            "x": 272,
+            "y": 323,
+            "w": 36,
+            "h": 32
+          },
+          "rationale": "Red-violet is next to violet itself. A split scheme takes its accents from beside the opposite hue."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "Find the hue opposite the main hue, then step to the hue on each side of it. Violet is opposite yellow. The neighbors of yellow are yellow-orange, which is already in use, and yellow-green.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Schemes; Figure 2.9",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2119",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A restaurant wall is 34 feet long and 9 feet high, with no openings. It will be covered with vertical strips of patterned wallcovering 54 inches wide. The pattern repeats every 25 inches in height. Allow 6 inches in total for trimming on each strip, then lengthen each strip to a whole number of repeats so that the pattern lines up. A part-width strip uses a full strip. The material is sold in whole linear yards. How many linear yards should be ordered?",
+    "answer": {
+      "value": 28,
+      "unit": "linear yards",
+      "tolerance": 0,
+      "rounding": "Round up to the next whole linear yard."
+    },
+    "steps": [
+      "Number of strips: 34 ft x 12 = 408 in; 408 / 54 = 7.56, so 8 strips",
+      "Strip height with trim: (9 ft x 12) + 6 = 114 in",
+      "Whole repeats: 114 / 25 = 4.56, so 5 repeats",
+      "Cut length: 5 x 25 = 125 in",
+      "Total length: 8 x 125 = 1,000 in",
+      "Linear yards: 1,000 / 36 = 27.8, so order 28"
+    ],
+    "explanation": "Patterned goods are counted strip by strip. Round the strips up first, because part of a strip still comes from a full width. Then round each strip up to whole repeats. Working from wall area alone would leave the job short.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Wallpaper Calculations; Calculating Wallpaper with Repeats",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2120",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A food hall will have a small-scale mosaic floor. By area, 70% is tile with a light reflectance value (LRV) of 30, 22% is tile with an LRV of 55, and 8% is grout with an LRV of 50. For this exercise, assume that the eye blends the mosaic into one tone, and that the LRV of the floor is the average of these values weighted by area. The project follows Irish guidance that treats a difference of 30 LRV points or more as good visual contrast, and the owner wants that much between floor and wall. The wall will be lighter than the floor. What is the lowest whole-number LRV the wall paint can have?",
+    "answer": {
+      "value": 68,
+      "unit": "LRV points",
+      "tolerance": 0,
+      "rounding": "Round up to the next whole number."
+    },
+    "steps": [
+      "Main tile: 0.70 x 30 = 21.0",
+      "Accent tile: 0.22 x 55 = 12.1",
+      "Grout: 0.08 x 50 = 4.0",
+      "Floor average: 21.0 + 12.1 + 4.0 = 37.1",
+      "Lowest wall LRV: 37.1 + 30 = 67.1, so 68"
+    ],
+    "explanation": "The exercise assumes that the mosaic reads as one tone, so the wall is compared with the weighted average and not with the darkest tile. Using only the main tile would give 60, which is too dark. Round up, because 67 falls just short of the 30-point difference. On a real project, compare published LRVs or actual samples.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.4.3, pp. 25-26)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2121",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The workroom in a tailoring school is 19 feet 2 inches wide. Its ceiling will have rows of acoustical panels 24 inches wide. The designer wants the two border panels in each row to be equal, and neither may be narrower than half a panel. Use as many full panels as this rule allows. Ignore the thickness of the grid. How wide is each border panel?",
+    "answer": {
+      "value": 19,
+      "unit": "inches",
+      "tolerance": 0,
+      "rounding": "Enter a whole number of inches."
+    },
+    "steps": [
+      "Room width: (19 x 12) + 2 = 230 in",
+      "Try 9 full panels: 9 x 24 = 216 in, which leaves 14 in, or 7 in at each side",
+      "7 in is less than half a panel (12 in), so use one full panel fewer",
+      "8 full panels: 8 x 24 = 192 in, which leaves 38 in",
+      "Each border: 38 / 2 = 19 in"
+    ],
+    "explanation": "Narrow slivers at the edge make a ceiling look like an afterthought. When the first layout leaves borders under half a panel, take out one full panel and share its width between the two sides. The ceiling stays centered and the borders look deliberate.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 09 51 00 Acoustical Ceilings (August 2020), section 3.1.3, Acoustical Units",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2009%2051%2000.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2122",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-251",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "Which floor finish is BEST for the main route?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sheet linoleum in a satin finish with a small mottled pattern",
+        "rationale": "It suits the quiet concept, but linoleum has limited resistance to alkalis, and the floor is scrubbed with one every night."
+      },
+      {
+        "id": "b",
+        "text": "Dense porcelain tile with a textured, matte face",
+        "rationale": "It is dense, absorbs almost no water, and wears well under grit and nightly scrubbing. The texture grips when wet, and the matte face does not mirror the low sun."
+      },
+      {
+        "id": "c",
+        "text": "Polished granite tile in a speckled mid-tone gray",
+        "rationale": "Granite is hard enough, but a polished face is slippery with melted snow and reflects the afternoon sun."
+      },
+      {
+        "id": "d",
+        "text": "Solid oak strip flooring with a clear matte finish",
+        "rationale": "The matte look fits, but melted snow makes wood swell, and grit and nightly wet scrubbing wear away its finish."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "List what the floor must survive: meltwater, grit, salt, low sun and an alkaline cleaner that will not change. Each of the other floors fails at least one of these. The cleaning product is a condition to design for, just like the weather.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Stone Flooring; Resilient Flooring; Tile",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.4.1, pp. 14-17)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2123",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-251",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Which finish for wall T would BEST help visitors follow what the agents are saying?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A plain, matte painted surface in one even color",
+        "rationale": "Nothing behind the agents competes with their faces, so lip movements are easier to follow."
+      },
+      {
+        "id": "b",
+        "text": "A matte mural of skiers and trees in full color",
+        "rationale": "The finish does not glare, but busy shapes behind the agents distract people who lip-read."
+      },
+      {
+        "id": "c",
+        "text": "Pale vertical wood slats with dark gaps between them",
+        "rationale": "Strong repeated stripes behind a face pull the eye and make it hard to concentrate on the lips."
+      },
+      {
+        "id": "d",
+        "text": "Frosted glass panels lit from behind",
+        "rationale": "Bright light behind the agents puts their faces in shadow, which hides the lips."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "People who lip-read need to see a face clearly. The wall behind it should be plain, even and free of glare, and light should fall on the face from the front. Save the mural and the slats for walls where no one has to follow speech.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (sections 4.4.2, p. 21, and 4.5.1, p. 28)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2124",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-251",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The front of the ticket counter will be one small area of strong color, seen against the approved wall color. The four samples have equal value and equal chroma. The team wants the hue that looks MOST intense in this setting. Which sample should it choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Green",
+        "rationale": "Green is only a few steps from blue on the color wheel, so the two hues share more and contrast less."
+      },
+      {
+        "id": "b",
+        "text": "Violet",
+        "rationale": "Violet is close to blue and tends to blend with the walls."
+      },
+      {
+        "id": "c",
+        "text": "Orange",
+        "rationale": "Orange is opposite blue on the color wheel, and a small area on a complementary background looks stronger."
+      },
+      {
+        "id": "d",
+        "text": "Red",
+        "rationale": "Red is warm and stands out from blue, but it is not the complement, so the walls strengthen it less."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Complementary hues make each other look stronger when they meet. The effect helps most when a small, intense area sits against a large, muted one, as it does here. Value and chroma are equal, so hue alone decides the answer.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light; Color Schemes",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind solve matched the key; one defensible answer; cited sources opened and support it."
+    }
+  },
+  {
+    "id": "FF-2125",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-251",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The carpet tile grips shoes much more than the finish chosen for the main route. The two will meet flush. The team could extend the carpet past the seating area if that made the hall safer. Where should the two finishes meet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Straight across the main route, halfway between the two sets of doors",
+        "rationale": "Everyone who crosses the hall would hit the change in grip in mid-stride, with no doorway or other cue to expect it."
+      },
+      {
+        "id": "b",
+        "text": "On a diagonal across the main route, leading toward the ticket counter",
+        "rationale": "The line may guide the eye, but it puts the change in grip under people who are walking and looking ahead."
+      },
+      {
+        "id": "c",
+        "text": "Two steps in front of the ticket counter, with carpet over the main route",
+        "rationale": "People would change surfaces just before they reach the counter and again as they leave it, and the carpet would take all the snow and grit."
+      },
+      {
+        "id": "d",
+        "text": "Along the north edge of the seating area, beside the main route",
+        "rationale": "People on the route stay on one surface. The change comes only when someone chooses to turn off and sit down."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A sudden change in grip can cause a trip or a slip even when the floor is level. Keep the change out of the direct line of travel. Along the seating edge it also marks where the route stops and the waiting area starts.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.4.1, pp. 12-14)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

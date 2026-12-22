@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="440" fill="#ffffff"/>
+<rect x="70" y="50" width="540" height="340" fill="#ffffff" stroke="#1d2624" stroke-width="10"/>
+<g stroke="#ffffff" stroke-width="12"><line x1="610" y1="80" x2="610" y2="250"/><line x1="610" y1="292" x2="610" y2="348"/><line x1="70" y1="292" x2="70" y2="348"/></g>
+<rect x="605" y="80" width="10" height="170" fill="#ffffff" stroke="#1d2624" stroke-width="1.2"/>
+<line x1="610" y1="80" x2="610" y2="250" stroke="#1d2624"/>
+<g fill="none" stroke="#1d2624" stroke-width="2.5"><path d="M605 292H549"/><path d="M75 292H131"/></g>
+<g fill="none" stroke="#7b8984" stroke-width="1.2"><path d="M549 292A56 56 0 0 0 605 348"/><path d="M131 292A56 56 0 0 1 75 348"/></g>
+<rect x="250" y="55" width="130" height="24" fill="#e6ebe9" stroke="#1d2624" stroke-width="1.2"/>
+<text x="315" y="72" text-anchor="middle" font-size="14">Bookcase</text>
+<g stroke="#1d2624" stroke-width="2" stroke-dasharray="10 6"><line x1="75" y1="170" x2="605" y2="170"/><line x1="75" y1="320" x2="605" y2="320"/><line x1="315" y1="80" x2="315" y2="385"/><line x1="560" y1="55" x2="560" y2="385"/></g>
+<g fill="none" stroke="#7b8984" stroke-width="1.5"><path d="M90 304H520M512 299L522 304L512 309"/><path d="M520 336H90M98 331L88 336L98 341"/></g>
+<rect x="150" y="345" width="118" height="22" fill="#ffffff"/>
+<text x="209" y="361" text-anchor="middle" font-size="14">Main walking path</text>
+<text x="650" y="160" text-anchor="middle" font-size="14">Tall</text><text x="650" y="178" text-anchor="middle" font-size="14">windows</text>
+<text x="652" y="318" text-anchor="middle" font-size="14">Terrace</text><text x="652" y="335" text-anchor="middle" font-size="14">door</text>
+<text x="34" y="318" text-anchor="middle" font-size="14">Lobby</text><text x="34" y="335" text-anchor="middle" font-size="14">door</text>
+<path d="M650 60V22M643 34L650 20L657 34" fill="none" stroke="#1d2624" stroke-width="1.8"/><text x="668" y="36" font-size="14">N</text>
+<line x1="80" y1="420" x2="116" y2="420" stroke="#1d2624" stroke-width="2" stroke-dasharray="10 6"/><text x="124" y="425" font-size="14">Possible seam</text>
+</svg>

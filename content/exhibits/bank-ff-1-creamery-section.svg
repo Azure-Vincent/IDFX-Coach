@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="420" fill="#ffffff"/>
+<path d="M30 40H670V60H30Z" fill="#d5dcda" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M30 380H670V395H30Z" fill="#d5dcda" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M30 60H40V380H30ZM250 60H260V380H250ZM660 60H670V380H660Z" fill="#1d2624"/>
+<g stroke="#b9c3c0" stroke-width="1.2" fill="none"><path d="M40 150H250M40 180H250M40 210H250M40 240H250M40 270H250M40 300H250M40 330H250M40 360H250"/><path d="M80 150V180M150 150V180M220 150V180M115 180V210M185 180V210M80 210V240M150 210V240M220 210V240M115 240V270M185 240V270M80 270V300M150 270V300M220 270V300M115 300V330M185 300V330M80 330V360M150 330V360M220 330V360M115 360V380M185 360V380"/></g>
+<text x="145" y="92" text-anchor="middle">Wash room</text><text x="145" y="128" text-anchor="middle" font-size="14">Block wall</text>
+<text x="600" y="92" text-anchor="middle">Meeting room</text>
+<path d="M372 82H348V62M343 71L348 61L353 71" fill="none" stroke="#1d2624" stroke-width="1.4"/><text x="336" y="86" text-anchor="end" font-size="14">Ceiling</text>
+<rect x="292" y="180" width="86" height="200" fill="#ffffff" stroke="#1d2624" stroke-width="1.8"/><rect x="301" y="189" width="68" height="191" fill="#ffffff" stroke="#1d2624" stroke-width="1.4"/><circle cx="360" cy="315" r="4" fill="#1d2624"/>
+<text x="335" y="168" text-anchor="middle" font-size="14">Door and frame</text>
+<rect x="430" y="180" width="230" height="200" fill="#ffffff" stroke="#1d2624" stroke-width="1.8"/><g stroke="#1d2624" stroke-width="1.2"><path d="M487 180V380M545 180V380M602 180V380"/></g>
+<g fill="none" stroke="#b9c3c0" stroke-width="1.2"><path d="M445 375Q458 30 472 375M502 375Q516 30 530 375M560 375Q573 30 587 375M618 375Q631 30 645 375"/></g>
+<text x="545" y="168" text-anchor="middle" font-size="14">Oak panels</text>
+</svg>
