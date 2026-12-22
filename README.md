@@ -2,7 +2,7 @@
 
 An offline Windows 10/11 study app for the NCIDQ Interior Design Fundamentals Exam (IDFX). No account, no telemetry, no network access.
 
-**Status: stage 3 of 6.** Lessons, their 3-question checks, flashcards, weak spots, the mistake log, and the Today dashboard and weekly plan work. The lesson checks are the only verified questions so far. The larger question bank comes in stage 4, and mock exams and the code tools in stage 5. The 38 stage 2 sample questions are **not verified**, so they stay out of your progress figures.
+**Status: stage 4 of 6.** Lessons, a 30-question diagnostic, practice, weak spots, flashcards, the mistake log, and the Today dashboard and weekly plan work. Practice uses only questions checked against a named source. The questions for mock exams are written but kept apart until mock exams arrive in stage 5, along with the code tools. The 38 stage 2 samples were never verified, so the app no longer shows them.
 
 Not affiliated with CIDQ. No question here is, or claims to be, a real exam item.
 
@@ -10,11 +10,15 @@ Not affiliated with CIDQ. No question here is, or claims to be, a real exam item
 
 1. On GitHub, open **Actions**, then the latest **Windows build** run.
 2. Under **Artifacts**, download **IDFX-Coach-Windows** and unzip it.
-3. Run `IDFX-Coach-Setup-0.3.0.exe`. It installs for your Windows user only.
+3. Run `IDFX-Coach-Setup-0.4.0.exe`. It installs for your Windows user only.
 
 The installer is not code-signed, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**, only if you downloaded it from this repository.
 
 Your progress is stored in `%APPDATA%\IDFX Coach\progress.db`. Uninstalling the app keeps that file.
+
+## Report or edit a question
+
+After you answer, choose **Report a problem** or **Edit question** below the sources. A reported question stays out of your sessions until you clear the report at the foot of the Practice screen. An edited question returns only if you confirm that you checked it against its source, and you can restore the original at any time. Both stay on your computer. If a new version of the app changes a question, the new text replaces your edit.
 
 ## Develop
 
@@ -26,8 +30,8 @@ Needs Node.js 22 or later.
 | `npm run dev` | Run the app with live reload |
 | `npm run check:content` | Validate questions, scenarios and drawings |
 | `npm test` | Scoring, session and database tests |
-| `npm run build` then `npm run test:app` | Drive the real app: every sample by keyboard, crash and resume, accessibility, offline |
-| `npm run build` then `npm run test:study` | Drive the study features: schedule, lesson and check, mistake log, flashcards, weak spots, restart |
+| `npm run build` then `npm run test:app` | Drive the real app: 40 questions by keyboard, report and edit, crash and resume, accessibility, offline |
+| `npm run build` then `npm run test:study` | Drive the study features: schedule, diagnostic, lesson and check, mistake log, flashcards, weak spots, restart |
 | `npm run build` then `npm run test:faults` | Locked progress file, midnight, stray keys, focus |
 | `npm run dist:win` | Build the Windows installer (run on Windows) |
 
