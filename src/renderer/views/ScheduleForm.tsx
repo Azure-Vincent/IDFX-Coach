@@ -29,13 +29,16 @@ export function ScheduleForm({ settings, onSettings }: { settings: Settings; onS
   return (
     <form className="schedule" onSubmit={save} noValidate>
       <div><label htmlFor="schedule-date">Test date</label>
-        <input ref={date} id="schedule-date" type="date" defaultValue={settings.testDate} {...field('date')} />
-        {error.date && <p className="bad" id="schedule-date-error">{error.date}</p>}</div>
+        <input ref={date} id="schedule-date" type="date" defaultValue={settings.testDate} {...field('date')} /></div>
       <div><label htmlFor="schedule-hours">Study hours per week</label>
-        <input ref={time} id="schedule-hours" type="number" min={0} max={60} step="any" inputMode="decimal" value={hours} onChange={e => setHours(e.target.value)} {...field('hours')} />
-        {error.hours && <p className="bad" id="schedule-hours-error">{error.hours}</p>}</div>
-      <button className="primary">Save schedule</button>
-      <p role="status" className="soft">{saved}</p>
+        <input ref={time} id="schedule-hours" type="number" min={0} max={60} step="any" inputMode="decimal" value={hours} onChange={e => setHours(e.target.value)} {...field('hours')} /></div>
+      <button>Save schedule</button>
+      {/* One line is kept for these, so nothing below the form moves */}
+      <div className="messages">
+        {error.date && <p className="bad" id="schedule-date-error">{error.date}</p>}
+        {error.hours && <p className="bad" id="schedule-hours-error">{error.hours}</p>}
+        <p role="status" className="soft">{saved}</p>
+      </div>
     </form>
   )
 }

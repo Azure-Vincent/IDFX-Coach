@@ -1,2 +1,16 @@
 /* WeakView.tsx */
-.topics{padding-left:1.5rem}.topics li{padding:var(--s2) 0}
+.weak .new{margin-bottom:var(--s6)}
+.weak .actions{margin-bottom:var(--s4)}
+.weak .count{display:inline-flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s2);margin-left:var(--s3)}
+/* One row a topic: its name and share of the exam, then what your own answers say. */
+.topics{max-width:var(--column);padding-left:2rem;margin-bottom:var(--s5)}
+.topics li{margin:0;padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.topics li::marker{color:var(--soft);font-variant-numeric:tabular-nums}
+.topics div,.topics p{display:inline-block;vertical-align:top;margin:0}
+.topics div{width:51%;padding-right:var(--s4)}.topics p{width:49%}
+.topics .link{min-height:1.6rem;font-weight:600;text-align:left}.topics .soft{display:block}
+.weak details{margin-bottom:var(--s4)}.weak summary{width:fit-content;min-height:1.75rem;color:var(--accent)}
+@media(max-width:800px){
+  .weak .count{margin-left:0}
+  .topics div,.topics p{display:block;width:auto;padding:0}
+}

@@ -1,11 +1,58 @@
-/* Practice.tsx: session bar details, layout, stem, confidence, split view. The bar itself is in style.css. */
-.flag{color:var(--bad)}
-.single{padding:var(--s6) var(--gutter) var(--s8)}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.split.wide{grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}
-.scenario{padding:var(--s6) var(--edge-space);border-right:1px solid var(--line);position:sticky;top:var(--bar);align-self:start;height:calc(100vh - var(--bar));overflow:auto}
+/* Practice.tsx: session bar details, layouts, stem, answer bar, session complete. The session bar itself is in style.css. */
+:root{--send:4.5rem;--error:2rem;--say:9.25rem}   /* height of the answer bar and of the error that can open above it, width of the hint */
+.practice{display:flex;flex-direction:column;min-height:100vh}
+
+/* Session bar: the place in the session leads. The clock recedes, and its width does not change as it counts. */
+.practice .count{font-weight:600}.practice .area,.practice .time{color:var(--soft)}
+.practice .flag{color:var(--bad)}
+.practice .time{margin-left:auto;min-width:3.25rem;text-align:right}.practice .top button{margin-left:0}
+
+/* One column, or the scenario beside the question. On very wide windows the two panes stay together in the middle. */
+.single{padding:var(--s6) var(--gutter) var(--s7)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);width:100%;max-width:88rem;margin-inline:auto;flex:1}.split.wide{grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}
+.scenario{padding:var(--s6) var(--s5) var(--s6) var(--edge-space);position:sticky;top:var(--bar);align-self:start;height:calc(100vh - var(--bar));overflow:auto}
+.practice:has(.send) .scenario{height:calc(100vh - var(--bar) - var(--send))}
 .scenario:focus-visible{outline-offset:-3px}
-.split .question{padding:var(--s6) var(--edge-space) var(--s8)}
-.stem{font-size:var(--t-lead);line-height:1.5;max-width:var(--measure);white-space:pre-line;margin-bottom:var(--s5)}
-.confidence{margin-top:var(--s5)}.confidence label{display:inline-flex;align-items:center;gap:.5rem;min-height:var(--control);margin:0 var(--s5) 0 0;cursor:pointer}
-.confidence~[role=status]{margin-top:var(--s3);min-height:1.6em}
-@media(max-width:800px),(max-height:520px){.split{display:block}.scenario{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}.single,.scenario,.split .question{padding-block:var(--s5)}}
+.split .question{padding:var(--s6) var(--edge-space) var(--s7) var(--s6);border-left:1px solid var(--line)}
+
+/* Stem: the question in serif, the facts it lists in sans. */
+.stem{font-size:var(--t-lead);line-height:1.5;max-width:var(--measure);margin-bottom:var(--s5);text-wrap:pretty}
+.stem span{display:block}.stem span+span{margin-top:var(--s3)}
+.stem .given{font:var(--t-body)/1.55 var(--sans);padding-left:var(--s4)}.stem .given+.given{margin-top:var(--s2)}
+
+/* Answer bar: always at the foot of the window. An error opens above the controls, so they do not move. */
+.send{position:sticky;bottom:0;z-index:2;margin-top:auto;display:grid;grid-template:"error error error" auto "sure go say" calc(var(--send) - 2*var(--s3))/1fr auto var(--say);gap:0 var(--s5);align-items:center;min-height:var(--send);padding:var(--s3) var(--gutter);background:var(--bg);border-top:1px solid var(--line)}
+.send p{margin:0;line-height:1.4}.send [role=alert]{grid-area:error;max-width:none;min-height:var(--error)}.send :is([role=status],.hint){grid-area:say}
+.send .primary{grid-area:go}
+.split~.send{padding-inline:max(var(--edge-space),(100% - 88rem)/2 + var(--edge-space))}
+/* Next question comes up where Submit answer was. */
+@media(min-width:801px) and (min-height:521px){.practice .next{justify-content:flex-end;gap:0 var(--s5);min-height:var(--send)}.practice .next .soft{width:var(--say)}}
+.confidence{grid-area:sure;margin:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:var(--s5)}
+.confidence legend{float:left;margin:0}      /* a floated legend can sit in the row */
+.confidence label{display:inline-flex;align-items:center;gap:.5rem;min-height:var(--control);cursor:pointer}
+html:has(.send){scroll-padding-bottom:calc(var(--send) + 1rem)}
+/* The save warning rests on the answer bar instead of covering it. */
+main:has(.send){padding-bottom:0}main:has(.send)>.alert{bottom:var(--send)}main:has(.send [role=alert])>.alert{bottom:calc(var(--send) + var(--error))}
+main:has(>.alert) .practice:has(.send) :is(.single,.question){padding-bottom:9rem}
+html:has(.alert):has(.send){scroll-padding-bottom:calc(var(--send) + 5rem)}
+
+.complete .primary{margin-top:var(--s4)}
+
+@media(max-width:1120px){:root{--send:7rem;--error:2.9rem}
+  /* The session bar keeps its height: place over subject, then clock and exit. */
+  .practice .top{display:grid;grid-template-columns:auto auto 1fr auto auto;gap:0 var(--s3);padding-block:.4rem;line-height:1.35}
+  .practice .count{grid-area:1/1/2/4}.practice :is(.area,.flag){font-size:var(--t-small)}.practice .flag{white-space:nowrap}.practice .time{grid-area:1/4/3/5;min-width:2.75rem}.practice .top button{grid-area:1/5/3/6;padding-inline:.75rem}
+  .send{grid-template:"error error" auto "sure say" calc(var(--send) - 2*var(--s3) - var(--control)) "sure go" var(--control)/minmax(0,1fr) 10rem;align-items:end}.send .primary{justify-self:end}.send :is([role=status],.hint){text-align:right;padding-bottom:var(--s1)}.practice .next{flex-flow:row-reverse nowrap;justify-content:flex-start;min-height:4rem}.practice .next .soft{width:auto}
+  .confidence{column-gap:var(--s4)}.confidence legend{width:100%}}
+@media(max-width:800px),(max-height:520px){
+  .practice{display:block;min-height:0}
+  /* Two rows: place and exit, then subject and clock. */
+  .practice .top{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:var(--s1) var(--s2);padding-block:var(--s2)}
+  .practice .count{grid-area:1/1;font-size:var(--t-small)}.practice .top button{grid-area:1/2/2/4;padding-inline:.4rem;font-size:var(--t-small)}.practice .area{grid-area:2/1/3/3}.practice .time{grid-area:2/3;font-size:var(--t-small)}.practice .flag{grid-area:3/1/4/4}
+  .split{display:block}
+  .scenario,.practice:has(.send) .scenario{position:static;height:auto;padding:var(--s5) var(--edge-space);border-bottom:1px solid var(--line)}
+  .single{padding-block:var(--s5)}.split .question{padding:var(--s5) var(--edge-space);border-left:0}.practice:has(.send) :is(.single,.question),main:has(>.alert) .practice:has(.send) :is(.single,.question){padding-bottom:0}
+  .stem .given{padding-left:var(--s3)}
+  .send{position:static;display:block;min-height:0;padding-bottom:var(--s6)}
+  .send [role=status]{text-align:left;margin-top:var(--s3);min-height:1.6em}.send [role=status]:has(+.hint){min-height:0;margin:0}.send .hint{display:block;text-align:left;margin-top:var(--s3);min-height:1.7em}.practice .next{flex-flow:row wrap;min-height:0}.send .primary{margin-top:var(--s3)}
+  main:has(.send)>.alert,main:has(.send [role=alert])>.alert{bottom:auto}.send [role=alert]{min-height:0;margin-bottom:var(--s3)}html:has(.send),html:has(.alert):has(.send){scroll-padding-bottom:0}}

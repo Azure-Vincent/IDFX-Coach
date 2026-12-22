@@ -1,5 +1,5 @@
-/* ScheduleForm.tsx, used on Today and in Settings */
-.schedule{display:flex;flex-wrap:wrap;gap:var(--s4) var(--s5);align-items:flex-start;margin:var(--s3) 0 var(--s4)}.schedule>div{max-width:11rem}.schedule label{display:block;font-weight:600;line-height:1.5rem;margin-bottom:.25rem}
-.schedule input{width:11rem}
-.schedule button{margin-top:1.75rem}.schedule p{margin:.25rem 0 0}.schedule [role=status]{flex-basis:100%;min-height:1.6em}
-@media(max-width:480px){.schedule button{margin-top:0}}
+/* ScheduleForm.tsx, used on Today and in Settings. Messages have their own line, so the fields and button never move. */
+.schedule{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s4);align-items:flex-end;margin:var(--s3) 0 var(--s4)}
+.schedule label{display:block;font-weight:600;margin-bottom:var(--s1)}
+.schedule input{display:block;width:10rem;height:var(--control)}
+.schedule .messages{flex-basis:100%;min-height:1.6em}.schedule .messages p{margin:0}

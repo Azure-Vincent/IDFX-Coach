@@ -1,9 +1,32 @@
-.today>section{margin-bottom:var(--s7)}.today .next .big{font-size:1.75rem;margin-bottom:.5rem}
-.due{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:1rem 0 0}.due .link,.plan .link{min-height:1.5rem;text-align:left}
-.block{display:block}
-.plan{list-style:none;padding:0;margin:.5rem 0 1rem}.plan li{display:flex;gap:1rem;margin:0;padding:.5rem 0;border-bottom:1px solid var(--line)}
-.plan .minutes{flex:0 0 5.5rem;font-variant-numeric:tabular-nums}
-.today details{margin:.75rem 0}.today summary{cursor:pointer;min-height:1.75rem;color:var(--accent);width:fit-content}
-.mastery th,.mastery td{overflow-wrap:break-word}
-.bar{display:block;max-width:11rem;height:.5rem;margin-top:.35rem;background:var(--line)}.bar i{display:block;height:100%;background:var(--accent)}
-@media(max-width:480px){.plan li{gap:.5rem}.plan .minutes{flex-basis:5.25rem}.mastery{font-size:.875rem;table-layout:fixed}.mastery th:first-child{width:40%}.mastery th,.mastery td{padding-right:.6rem}}
+/* TodayView.tsx: what to do now, then the week beside how things stand, then mastery by area */
+.today>section,.today>.sides{margin-bottom:var(--s7)}.today>:last-child{margin-bottom:0}
+.today .next h2{font:600 var(--t-body)/1.4 var(--sans);color:var(--soft);margin-bottom:var(--s1)}
+.today .next .big{margin-bottom:var(--s2)}
+.today .next p:not(.big){margin-bottom:var(--s3)}
+.today .next .actions{gap:var(--s2) var(--s5);margin-top:var(--s4)}
+.today .link{min-height:1.75rem;text-align:left}
+
+.sides{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:var(--s7)}
+.sides h2+p{margin-bottom:var(--s2)}
+.standing section+section{margin-top:var(--s6)}.standing .big{font:600 var(--t-lead)/1.4 var(--sans)}.standing p{margin-bottom:var(--s2)}
+
+.plan{list-style:none;padding:0;margin:0 0 var(--s2)}
+.plan li{display:grid;grid-template-columns:5.5rem 5.5rem minmax(0,1fr);column-gap:var(--s2);margin:0;padding:var(--s2) 0;border-bottom:1px solid var(--line);line-height:1.75rem}
+.plan .link{line-height:1.5}
+.plan .minutes{font-variant-numeric:tabular-nums}
+.today summary{width:fit-content;padding:var(--s1) 0;line-height:1.75rem;color:var(--accent)}.today summary:hover{color:var(--strong);text-decoration:underline;text-underline-offset:.2em}
+.today details[open]{margin-bottom:var(--s4)}.today details h3{margin-top:var(--s4)}
+.today details dl div{padding:var(--s2) 0}.today dt{font-weight:400}
+.about{margin-top:var(--s4)}.about p{margin-bottom:var(--s2)}
+
+.today .scroll{margin-top:0}
+.mastery{table-layout:fixed}.mastery th,.mastery td{padding-right:var(--s4)}.mastery th:first-child{width:44.5%}.mastery th:last-child,.mastery td:last-child{width:20%;padding-right:0}
+.mastery tbody th .soft{white-space:nowrap;margin-left:var(--s2)}
+.level{display:flex;align-items:center;gap:var(--s3)}.level .bar{flex:1;max-width:11rem;height:.5rem;background:var(--line)}.level i{display:block;height:100%;background:var(--accent)}
+
+@media(max-width:1080px){.sides{display:block}.standing{margin-top:var(--s7)}}
+@media(max-width:560px){
+  .plan li{grid-template-columns:5.5rem minmax(0,1fr)}.plan li>:last-child{grid-column:2}
+  .mastery{font-size:var(--t-small)}.mastery th,.mastery td{padding-right:var(--s2);overflow-wrap:break-word}.mastery th:first-child{width:42%}.mastery th:last-child,.mastery td:last-child{width:25%;padding-right:0}
+  .mastery tbody th .soft{display:block;margin:0;white-space:normal}.level{display:block}.level .bar{display:block;margin-top:var(--s1)}
+}

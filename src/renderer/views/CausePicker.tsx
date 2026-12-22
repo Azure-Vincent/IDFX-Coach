@@ -7,9 +7,10 @@ import '../feedback.css'
 export function CausePicker({ questionId, history, onHistory }: { questionId: string; history: History; onHistory: (h: History) => void }) {
   const [error, setError] = useState(false)
   const pick = (cause: Cause) => window.idfx.setCause(questionId, cause).then(h => { setError(false); onHistory(h) }, () => setError(true))
-  return <fieldset className="chips"><legend>Why did you miss it?</legend>
-    {CAUSES.map(([id, label]) => <label key={id}><input type="radio" name={`cause-${questionId}`} checked={history.causes[questionId] === id} onChange={() => void pick(id)} />{label}</label>)}
+  return <fieldset className="chips cause"><legend>Why did you miss it?</legend>
     <p className="soft">Optional. This question is now in your mistakes log.</p>
-    {error && <p role="alert" className="bad">The cause was not saved. Choose it again in a moment.</p>}
+    {CAUSES.map(([id, label]) => <label key={id}><input type="radio" name={`cause-${questionId}`} checked={history.causes[questionId] === id} onChange={() => void pick(id)} />{label}</label>)}
+    {/* The space is always there, so a failed save moves nothing. */}
+    <div className="cause-error">{error && <p role="alert" className="bad">The cause was not saved. Choose it again in a moment.</p>}</div>
   </fieldset>
 }

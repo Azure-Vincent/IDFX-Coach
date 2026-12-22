@@ -1,5 +1,38 @@
 /* Feedback.tsx and views/CausePicker.tsx */
 .feedback{border-top:1px solid var(--line);margin-top:var(--s6);padding-top:var(--s5);max-width:44rem}
 .feedback>h2{font-size:var(--t-big)}
-.feedback dl{margin:var(--s5) 0}
-.feedback .chips{margin-top:var(--s5)}
+.feedback>h3{margin:var(--s6) 0 var(--s2)}
+.feedback>h2+h3,.feedback>h2+p+h3{margin-top:var(--s4)}
+/* Section labels step back, so that the option's own words lead. */
+.feedback h3{color:var(--soft)}
+
+/* One option or location: its text, then why. Letters hang to the left, as they do in the question. */
+.feedback dl{max-width:var(--measure)}
+.feedback dl div{border:0;padding:0 0 var(--s5)}.feedback dl div:last-child{padding-bottom:0}
+.feedback dt{line-height:1.45;margin-bottom:var(--s1)}
+.feedback .lettered dt{display:grid;grid-template-columns:1.75rem minmax(0,1fr)}
+.feedback .lettered .said{grid-column:2}.feedback .lettered dd{padding-left:1.75rem}
+.feedback .said{display:block;font-size:var(--t-small);font-weight:400}
+.feedback .key{margin-bottom:var(--s4)}
+.feedback .figure{font-size:var(--t-lead);font-weight:600;margin-bottom:var(--s2)}
+.feedback ol{font-variant-numeric:tabular-nums}
+
+.cause{margin:var(--s6) 0 0}.cause legend{margin:0}.cause p{margin:0}
+.cause-error{min-height:1.6em}
+
+/* Where it came from: there when wanted, quiet otherwise. */
+.origin{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);font-size:var(--t-small);color:var(--soft)}
+.origin h3{font-size:inherit;margin:0 0 var(--s1)}
+.origin ul{list-style:none;padding:0}.origin ul,.origin p{margin-bottom:var(--s2)}
+.origin .link{min-height:1.75rem}
+.origin b{color:var(--ink)}
+
+/* The next step keeps one place at the foot of the window, however long the feedback is. */
+.next{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s4);margin-top:var(--s5)}
+@media(min-width:801px) and (min-height:521px){
+  .next{position:sticky;bottom:0;z-index:1;min-height:var(--bar);padding:.55rem 0;background:var(--bg);border-top:1px solid var(--line)}
+  .single:has(.next),.split .question:has(.next){padding-bottom:0}
+  html:has(.next){scroll-padding-bottom:6rem}
+  /* The save warning covers the foot of the window, so the button moves above it. */
+  main:has(>.alert) .next{padding-bottom:max(5.25rem,11rem - 6vw)}html:has(.alert):has(.next){scroll-padding-bottom:10rem}
+}

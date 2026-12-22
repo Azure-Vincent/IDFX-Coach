@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { Fragment, useEffect, useRef, useState } from 'react'
 import { grade, isAnswered } from '../core/grade'
 import type { Bootstrap, Confidence, History, PracticeSession, Response } from '../core/types'
 import { Feedback } from './Feedback'
@@ -8,6 +8,21 @@ import './practice.css'
 
 const LEVELS: [Confidence, string][] = [['guess', 'Guess'], ['fairly', 'Fairly sure'], ['certain', 'Certain']]
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+
+const LABEL = /^([^.:]{1,60}:)( .+)$/
+/** Stems are plain text with line breaks. Lines between the first and the last, or lines set apart by a blank line, are a list. The text itself is never changed. */
+function Stem({ text }: { text: string }) {
+  const lines = text.split('\n'), spaced = lines.includes('')
+  const listed = lines.map((l, i) => {
+    if (!l || l.endsWith(':')) return false
+    if (spaced) return !!(lines[i - 1] || lines[i + 1])
+    return i > 0 && (i < lines.length - 1 || LABEL.test(l))
+  })
+  return <>{lines.map((l, i) => {
+    const [, label, rest] = (listed[i] && LABEL.exec(l)) || []
+    return <Fragment key={i}>{i > 0 && '\n'}{l && <span className={listed[i] ? 'given' : 'ask'}>{label ? <><b>{label}</b>{rest}</> : l}</span>}</Fragment>
+  })}</>
+}
 
 interface Props { data: Bootstrap; session: PracticeSession; onSave: (s: PracticeSession) => void; onHistory: (h: History) => void; onLeave: () => void; onFinish: () => void }
 
@@ -19,6 +34,16 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
   const [busy, setBusy] = useState(false)
   const send = useRef<HTMLButtonElement>(null)
   useEffect(() => { if (error) send.current?.focus() }, [error])
+  // Ctrl+Enter submits from anywhere on the page. A held key is ignored, and so is a press that Feedback has already used to move on.
+  useEffect(() => {
+    const press = (e: KeyboardEvent) => {
+      if (e.key !== 'Enter' || !e.ctrlKey || e.defaultPrevented || !send.current || document.querySelector('dialog[open]')) return
+      e.preventDefault()
+      if (!e.repeat) send.current.click()
+    }
+    window.addEventListener('keydown', press)
+    return () => window.removeEventListener('keydown', press)
+  }, [])
   const top = useRef<HTMLHeadingElement>(null)
   const latest = useRef({ session, onSave })
   latest.current = { session, onSave }
@@ -39,7 +64,7 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
   if (!item || !question) {
     const right = session.items.filter(i => i.correct).length
     const sure = session.items.filter(i => i.correct === false && i.confidence === 'certain').length
-    return <div className="page"><h1 ref={top} tabIndex={-1}>Session complete</h1>
+    return <div className="page complete"><h1 ref={top} tabIndex={-1}>Session complete</h1>
       <p className="big">{right} of {session.items.length} correct</p>
       <p>{sure ? `You were certain on ${sure} that you missed. Review those first.` : 'You had no confident mistakes.'}</p>
       {session.mode === 'samples' && <p className="soft">These were samples, so they do not count toward your progress.</p>}
@@ -63,10 +88,10 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
   return (
     <div className="practice">
       <header className="top">
-        <span>Question {session.index + 1} of {session.items.length}</span>
-        <span>{area?.name}</span>
+        <span className="count">Question {session.index + 1} of {session.items.length}</span>
+        <span className="area">{area?.name}</span>
         {question.status !== 'verified' && <span className="flag">Sample, not verified</span>}
-        <span aria-label={`Time on this question ${clock(item.seconds)}`}>{clock(item.seconds)}</span>
+        <span className="time" role="timer" aria-label={`Time on this question ${clock(item.seconds)}`}>{clock(item.seconds)}</span>
         <button onClick={onLeave}>Save and leave</button>
       </header>
       <div className={vignette ? (question.exhibit ? 'split wide' : 'split') : 'single'}>
@@ -77,23 +102,25 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
         </section>}
         <section className="question">
           {vignette && <p className="soft">Scenario question {linked.indexOf(item) + 1} of {linked.length}</p>}
-          <h1 className="stem" ref={top} tabIndex={-1}>{question.stem}</h1>
+          <h1 className="stem" ref={top} tabIndex={-1}><Stem text={question.stem} /></h1>
           <QuestionInput key={question.id} question={question} item={item} src={question.exhibit && data.exhibits[question.exhibit.file]} locked={answered || busy}
             onChange={(response: Response) => update({ response })} />
-          {!answered && <>
-            <fieldset className="confidence" disabled={busy}><legend>How sure are you?</legend>
-              {LEVELS.map(([v, label]) => <label key={v}><input type="radio" name="confidence" checked={item.confidence === v} onChange={() => update({ confidence: v })} />{label}</label>)}
-            </fieldset>
-            <button ref={send} className="primary" disabled={!ready || !item.confidence || busy} onClick={submit}>Submit answer</button>
-            <p className="soft" role="status">{!ready ? (question.type === 'drag_place' ? 'Place every item to continue.' : question.type === 'fill_blank' ? 'Enter a number to continue.' : 'Choose an answer to continue.') : !item.confidence ? 'Choose how sure you are.' : ''}</p>
-            {error && <p role="alert" className="bad">{error}</p>}
-          </>}
           {answered && <Feedback question={question} item={item}
             last={session.index + 1 === session.items.length} onNext={() => onSave({ ...session, index: session.index + 1 })}>
             {!item.correct && session.mode !== 'samples' && <CausePicker questionId={question.id} history={data.history} onHistory={onHistory} />}
           </Feedback>}
         </section>
       </div>
+      {/* Outside the question, so that confidence and Submit stay in one place whatever its length. */}
+      {!answered && <footer className="send">
+        {error && <p role="alert" className="bad">{error}</p>}
+        <fieldset className="confidence" disabled={busy}><legend>How sure are you?</legend>
+          {LEVELS.map(([v, label]) => <label key={v}><input type="radio" name="confidence" checked={item.confidence === v} onChange={() => update({ confidence: v })} />{label}</label>)}
+        </fieldset>
+        <button ref={send} className="primary" aria-keyshortcuts="Control+Enter" disabled={!ready || !item.confidence || busy} onClick={submit}>Submit answer</button>
+        <p className="soft" role="status">{!ready ? (question.type === 'drag_place' ? 'Place every item to continue.' : question.type === 'fill_blank' ? 'Enter a number to continue.' : 'Choose an answer to continue.') : !item.confidence ? 'Choose how sure you are.' : ''}</p>
+        {ready && item.confidence && <span className="soft small hint">or press Ctrl+Enter</span>}
+      </footer>}
     </div>
   )
 }

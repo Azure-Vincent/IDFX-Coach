@@ -1,8 +1,22 @@
-.mistakes select{max-width:100%}
+/* MistakesView.tsx */
 .mistakes b{font-variant-numeric:tabular-nums}
-.log{margin-top:2.5rem}.log ul,.cleared ul{list-style:none;padding:0;margin:0;max-width:none;border-top:1px solid var(--line)}
-.log li{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 2.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
-.log li p,.cleared li p{margin:0}.log li label{display:block;font-weight:600}
-.mistakes li .missed{white-space:pre-line;overflow-wrap:break-word;margin-bottom:.35rem}
-.cleared{margin-top:2rem}.cleared summary{min-height:2.5rem;padding:.5rem 0;cursor:pointer;font:var(--t-lead) var(--serif)}.cleared li{margin:0;padding:.9rem 0;border-bottom:1px solid var(--line)}
-@media(max-width:800px){.log li{grid-template-columns:minmax(0,1fr)}}
+/* What to do now. Two lines are kept for the sentence, so filtering does not move the button. */
+.mistakes .now .big{margin:0 0 var(--s1);font-variant-numeric:tabular-nums}.mistakes .now p+p{min-height:3.2em}.mistakes .now span{display:block}
+.mistakes .saved{margin-bottom:var(--s5);padding-bottom:var(--s5);border-bottom:1px solid var(--line)}
+.mistakes .log{margin-top:var(--s7)}.mistakes .chips{margin-bottom:var(--s3)}
+.mistakes .log h3{margin:var(--s6) 0 var(--s2)}.mistakes h3 .soft{font-weight:400}
+.mistakes .log ul,.mistakes .cleared ul{list-style:none;padding:0;margin:0;max-width:none;border-top:1px solid var(--line)}
+.mistakes .log li{margin:0;display:grid;grid-template-columns:minmax(0,1fr) 14.5rem;gap:var(--s2) var(--s6);padding:var(--s4) 0;border-bottom:1px solid var(--line)}
+.mistakes li p{margin:0}
+.mistakes li .missed{white-space:pre-line;overflow-wrap:break-word;margin-bottom:var(--s1)}
+.mistakes .cut{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+.mistakes li .link{min-height:1.75rem;margin-bottom:var(--s1)}
+.mistakes li [role=alert]{grid-column:1/-1}
+/* Days and cause keep to one edge, so a long list can be read down that side. */
+.mistakes .side{display:grid;gap:var(--s3);align-content:start}
+.mistakes .days{display:flex;align-items:center;gap:var(--s3);font-variant-numeric:tabular-nums}
+.mistakes .steps{display:flex;gap:3px;flex:none}.mistakes .steps i{width:.85rem;height:.5rem;border:1px solid var(--edge);border-radius:1px}.mistakes .steps .on{background:var(--accent);border-color:var(--accent)}
+.mistakes .cause{display:flex;align-items:center;gap:var(--s3)}.mistakes .cause select{flex:1;min-width:0}
+.mistakes .cleared{margin-top:var(--s6)}.mistakes .cleared summary{min-height:var(--control);padding:var(--s2) 0;font:var(--t-h2)/1.25 var(--serif)}
+.mistakes .cleared li{margin:0;padding:var(--s4) 0;border-bottom:1px solid var(--line)}
+@media(max-width:800px){.mistakes .log li{grid-template-columns:minmax(0,1fr)}.mistakes .side{max-width:20rem}}
