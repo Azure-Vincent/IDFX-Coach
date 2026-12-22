@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="470" fill="#fff"/>
+<g fill="#1d2624"><rect x="50" y="40" width="410" height="10"/><rect x="540" y="40" width="110" height="10"/><rect x="50" y="40" width="10" height="370"/><rect x="640" y="40" width="10" height="370"/>
+<rect x="50" y="400" width="40" height="10"/><rect x="140" y="400" width="430" height="10"/><rect x="620" y="400" width="30" height="10"/>
+<rect x="270" y="50" width="8" height="35"/><rect x="270" y="120" width="8" height="32"/>
+<rect x="60" y="152" width="132" height="8"/><rect x="222" y="152" width="178" height="8"/><rect x="450" y="152" width="190" height="8"/>
+<rect x="222" y="160" width="8" height="130"/><rect x="222" y="350" width="8" height="50"/></g>
+<text x="165" y="96" text-anchor="middle" font-weight="600">Volunteer room</text>
+<text x="450" y="106" text-anchor="middle" font-weight="600">Receiving and sorting</text>
+<text x="435" y="272" text-anchor="middle" font-weight="600" font-size="17">Shopping floor</text>
+<text x="140" y="250" text-anchor="middle" font-weight="600" font-size="17">Waiting</text><text x="140" y="270" text-anchor="middle" font-weight="600" font-size="17">and check-in</text>
+<path d="M500 14V34M494 27L500 37L506 27" fill="none" stroke="#1d2624" stroke-width="2"/><text x="516" y="28">Loading door</text>
+<path d="M115 446V418M109 426L115 416L121 426" fill="none" stroke="#1d2624" stroke-width="2"/><text x="130" y="444">Client entry</text>
+<path d="M595 416V444M589 436L595 446L601 436" fill="none" stroke="#1d2624" stroke-width="2"/><text x="582" y="440" text-anchor="end">Client exit</text>
+<path d="M150 405H222M240 405H560" stroke="#fff" stroke-width="3"/>
+<path d="M672 78V46M666 56L672 44L678 56" fill="none" stroke="#1d2624" stroke-width="2"/><text x="672" y="94" text-anchor="middle">N</text>
+</svg>

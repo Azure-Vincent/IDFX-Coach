@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="470" fill="#fff"/>
+<rect x="328" y="40" width="322" height="370" fill="#f0f4f3"/>
+<rect x="390" y="100" width="200" height="250" fill="#d9e4e2" stroke="#1d2624" stroke-width="1.5"/>
+<text x="490" y="232" text-anchor="middle" font-size="17" font-weight="600">Pool</text><text x="490" y="78" text-anchor="middle">Pool deck (wet)</text>
+<g fill="#1d2624">
+<rect x="50" y="30" width="610" height="10"/><rect x="650" y="30" width="10" height="390"/>
+<rect x="50" y="30" width="10" height="25"/><rect x="50" y="110" width="10" height="55"/><rect x="50" y="205" width="10" height="215"/>
+<rect x="50" y="410" width="45" height="10"/><rect x="145" y="410" width="515" height="10"/>
+<rect x="60" y="126" width="260" height="8"/><rect x="60" y="226" width="260" height="8"/>
+<rect x="60" y="316" width="70" height="8"/><rect x="165" y="316" width="65" height="8"/><rect x="265" y="316" width="55" height="8"/>
+<rect x="184" y="234" width="8" height="82"/>
+<rect x="320" y="40" width="8" height="112"/><rect x="320" y="187" width="8" height="70"/><rect x="320" y="292" width="8" height="118"/>
+</g>
+<!-- doors -->
+<g stroke="#1d2624" stroke-width="2.5" fill="none"><path d="M50 55H23M50 110H23M50 205H15M320 152H355M320 257H355M130 316V282M230 316V282M95 420V445M145 420V445"/></g>
+<g stroke="#7b8984" stroke-width="1.3" fill="none"><path d="M23 55A27 27 0 0 1 50 82M23 110A27 27 0 0 0 50 82M15 205A35 35 0 0 1 50 170M355 152A35 35 0 0 1 320 187M355 257A35 35 0 0 1 320 292M130 282A35 35 0 0 1 165 316M230 282A35 35 0 0 1 265 316M95 445A25 25 0 0 0 120 420M145 445A25 25 0 0 1 120 420"/></g>
+<rect x="321" y="194" width="6" height="28" fill="#fff" stroke="#1d2624"/>
+<text x="75" y="400" font-weight="600" font-size="17">Lobby (dry)</text>
+<text x="156" y="444">Public entry</text>
+<text transform="translate(14 280) rotate(-90)" text-anchor="middle">Service drive</text>
+<path d="M22 340V385M17 377L22 387L27 377" fill="none" stroke="#7b8984"/>
+<text x="332" y="215" font-size="14">Window</text>
+</svg>

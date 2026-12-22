@@ -1,0 +1,18 @@
+[
+ {
+  "id": "VG-241",
+  "title": "Household goods center",
+  "scenario": [
+   "A charity gives donated household goods to families who are setting up a home after a crisis. It is moving into a one-story former carpet store. The exhibit shows the plan agreed so far. Families arrive at the client entry, check in, talk with a staff member, choose goods with a cart, and leave through checkout.",
+   "Staff described three problems in the old building. Carts met head on in the aisles. Families who picked up lamps and rugs early had no room left in the cart, so they put them back and returned for them at the end. Volunteers with stock carts blocked the aisles, because goods are put out all day while families shop.",
+   "The volunteers are adults of all ages. Boxes of dishes weigh about 30 pounds and are moved many times a day. Spare bedding is light and moves about once a week. Holiday decorations are light and come out once a year.",
+   "Many families feel exposed when they ask for help. The line for the busy Saturday opening used to reach the sidewalk, and the director wants everyone to wait indoors."
+  ],
+  "exhibit": {
+   "file": "exhibits/bank-sp-1-goods-shell.svg",
+   "alt": "Plan of a one-story building, north at the top. The client entry is at the west end of the south wall, which is glass along the street. It leads into waiting and check-in at the southwest. An opening leads east from waiting to the shopping floor, which fills the center and southeast. The client exit is at the east end of the south wall. Receiving and sorting is along the north side, with a loading door to the outside and an opening south to the shopping floor. The volunteer room is in the northwest corner, with doors to receiving and to the waiting area.",
+   "width": 700,
+   "height": 470
+  }
+ }
+]

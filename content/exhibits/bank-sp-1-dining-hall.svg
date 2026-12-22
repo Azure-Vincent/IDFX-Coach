@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="460" fill="#fff"/>
+<!-- dish room, food area -->
+<rect x="230" y="40" width="400" height="70" fill="#e6eae8"/>
+<rect x="60" y="40" width="160" height="370" fill="#f4f6f5"/>
+<!-- exterior walls -->
+<g fill="#1d2624"><rect x="50" y="30" width="590" height="10"/><rect x="50" y="30" width="10" height="390"/><rect x="50" y="410" width="45" height="10"/><rect x="155" y="410" width="485" height="10"/><rect x="630" y="30" width="10" height="165"/><rect x="630" y="255" width="10" height="165"/>
+<rect x="220" y="40" width="8" height="100"/><rect x="220" y="210" width="8" height="200"/><rect x="228" y="110" width="402" height="8"/></g>
+<text x="430" y="82" text-anchor="middle" font-size="17" font-weight="600">Dish room</text>
+<text x="156" y="190" text-anchor="middle" font-size="16" font-weight="600">Food service</text>
+<g fill="#dfe4e2" stroke="#7b8984"><rect x="68" y="60" width="24" height="290"/><rect x="110" y="60" width="90" height="24"/></g>
+<rect x="190" y="222" width="24" height="42" fill="#dfe4e2" stroke="#1d2624"/><text x="184" y="248" text-anchor="end">Cashier</text>
+<!-- tables -->
+<g fill="#eef1f0" stroke="#1d2624" stroke-width="1.3"><rect x="300" y="205" width="70" height="32"/><rect x="400" y="205" width="70" height="32"/><rect x="500" y="205" width="70" height="32"/><rect x="300" y="315" width="70" height="32"/><rect x="400" y="315" width="70" height="32"/><rect x="500" y="315" width="70" height="32"/></g>
+<g fill="#fff" stroke="#7b8984"><circle cx="318" cy="195" r="7"/><circle cx="352" cy="195" r="7"/><circle cx="418" cy="195" r="7"/><circle cx="452" cy="195" r="7"/><circle cx="518" cy="195" r="7"/><circle cx="552" cy="195" r="7"/><circle cx="318" cy="247" r="7"/><circle cx="352" cy="247" r="7"/><circle cx="418" cy="247" r="7"/><circle cx="452" cy="247" r="7"/><circle cx="518" cy="247" r="7"/><circle cx="552" cy="247" r="7"/><circle cx="318" cy="305" r="7"/><circle cx="352" cy="305" r="7"/><circle cx="418" cy="305" r="7"/><circle cx="452" cy="305" r="7"/><circle cx="518" cy="305" r="7"/><circle cx="552" cy="305" r="7"/><circle cx="318" cy="357" r="7"/><circle cx="352" cy="357" r="7"/><circle cx="418" cy="357" r="7"/><circle cx="452" cy="357" r="7"/><circle cx="518" cy="357" r="7"/><circle cx="552" cy="357" r="7"/></g>
+<text x="435" y="282" text-anchor="middle" font-size="17" font-weight="600">Seating</text>
+<path d="M125 448V424M119 432L125 422L131 432" fill="none" stroke="#1d2624" stroke-width="2"/><text x="142" y="444">Entry only</text>
+<path d="M644 225H676M668 219L678 225L668 231" fill="none" stroke="#1d2624" stroke-width="2"/><text x="646" y="212">Exit</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="450" fill="#fff"/>
+<!-- walls -->
+<g fill="#1d2624"><rect x="80" y="60" width="540" height="10"/><rect x="80" y="60" width="10" height="330"/><rect x="610" y="60" width="10" height="230"/><rect x="610" y="350" width="10" height="40"/></g>
+<rect x="80" y="380" width="540" height="10" fill="#fff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<!-- patio door -->
+<path d="M610 350H550" stroke="#1d2624" stroke-width="3"/><path d="M550 350A60 60 0 0 1 610 290" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<!-- fireplace -->
+<rect x="90" y="180" width="22" height="90" fill="#dfe4e2" stroke="#1d2624" stroke-width="1.5"/><rect x="90" y="200" width="12" height="50" fill="#7b8984"/>
+<text x="98" y="98">Fireplace</text><path d="M104 104V176" stroke="#7b8984"/>
+<!-- seating -->
+<g fill="#eef1f0" stroke="#1d2624" stroke-width="1.5"><rect x="300" y="165" width="44" height="120" rx="6"/><path d="M332 165V285" /><rect x="198" y="108" width="52" height="46" rx="6"/><path d="M198 120H250"/><rect x="198" y="296" width="52" height="46" rx="6"/><path d="M198 330H250"/><rect x="194" y="195" width="60" height="60"/></g>
+<text x="356" y="230">Sofa</text><text x="262" y="137">Chair</text><text x="262" y="325">Chair</text><text x="224" y="230" text-anchor="middle">Table</text>
+<text x="490" y="140" text-anchor="middle" font-size="17" font-weight="600">Family room</text>
+<text x="632" y="316">Patio</text><text x="632" y="334">door</text>
+<text x="350" y="440" text-anchor="middle" font-size="17" font-weight="600">Hall</text>
+<text x="280" y="408" font-size="14">New partition</text>
+<path d="M90 40H610M90 34V46M610 34V46" stroke="#7b8984"/><rect x="315" y="30" width="70" height="20" fill="#fff"/><text x="350" y="45" text-anchor="middle">26 ft</text>
+</svg>

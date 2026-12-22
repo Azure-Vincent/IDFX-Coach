@@ -1,0 +1,1450 @@
+[
+ {
+  "id": "SP-2101",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "A massage clinic is leasing a ground-floor unit 30 feet wide and 95 feet deep. It needs reception at the street and eight treatment rooms, each 11 feet by 10 feet. The side walls have no windows, and staff need a route from reception to the rear door. Which arrangement reaches all the rooms with the LEAST floor area spent on circulation?",
+  "options": [
+   {
+    "id": "a",
+    "text": "One corridor along a side wall, with all eight rooms in a row",
+    "rationale": "A corridor with rooms on only one side needs about twice the length to serve the same eight doors, and it leaves a strip of the 30-foot width poorly used."
+   },
+   {
+    "id": "b",
+    "text": "One central corridor, with four rooms along each side",
+    "rationale": "Every foot of corridor serves a room on both sides. Two 11-foot rooms and a corridor between them also fit the 30-foot width."
+   },
+   {
+    "id": "c",
+    "text": "A loop corridor around a middle block of rooms, with more rooms outside it",
+    "rationale": "A loop suits a large, deep floor. Here two corridors side by side would take much of the 30-foot width."
+   },
+   {
+    "id": "d",
+    "text": "A round lobby in the middle, with short branches to pairs of rooms",
+    "rationale": "A radial plan spends area on the central space and leaves awkward corners in a narrow rectangle."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Compare circulation patterns by how much room frontage each foot of path serves. A corridor with rooms on both sides shares its area between two rows, so it is efficient in a long, narrow space. Loops and radial plans can work well, but they need a wider floor or a central space that earns its area.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Circulation Patterns",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2102",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "An antique mall has 140 equal booths on a uniform grid, and every aisle is the same width. Shoppers say they lose track of where they have been, and some never find the back half. The number of booths must stay the same. Which change to the plan will do the MOST to help shoppers stay oriented?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Shift every other row of booths so that long, straight aisles are broken up",
+    "rationale": "Broken sight lines make it harder to see where an aisle goes. The paths would still all look alike."
+   },
+   {
+    "id": "b",
+    "text": "Trim every booth slightly so that all of the aisles become equally wider",
+    "rationale": "Wider aisles ease crowding, but a grid of equal paths still gives no clue about which one leads through the mall."
+   },
+   {
+    "id": "c",
+    "text": "Trim booths along one loop to make it wider, with the other aisles branching off it",
+    "rationale": "A main loop reaches the whole floor and reads as the route to follow. Narrower aisles then read as side trips from it."
+   },
+   {
+    "id": "d",
+    "text": "Set a one-way direction for each aisle so that shoppers pass every booth once",
+    "rationale": "A long forced route through identical aisles does not tell people where they are, and it makes going back to a booth harder."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "People orient themselves by the paths they walk. When all paths are equal, none of them helps. A hierarchy, with one clear main route and smaller paths branching from it, shows how the space is organized and leads people to its far parts. It costs little area because only the main route grows.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Circulation Patterns",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "page": "p. B.9 (PDF p. 151)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2103",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "At a wedding venue, servers carry food from the kitchen to the ballroom through the lobby where guests gather before dinner. Trays and guests collide at every event. The kitchen shares its long wall with a storage strip that runs behind the ballroom. Storage can move elsewhere. What should the designer propose?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A wider lobby, with a floor pattern that marks a lane for servers",
+    "rationale": "The two flows would still share one room and cross at the ballroom doors, which is where the collisions happen."
+   },
+   {
+    "id": "b",
+    "text": "A service passage in the storage strip, with its own doors into the ballroom",
+    "rationale": "Food and staff reach the ballroom without entering the lobby, so guests and trays no longer share a path."
+   },
+   {
+    "id": "c",
+    "text": "A larger pair of doors between the lobby and the ballroom, held open during dinner",
+    "rationale": "Bigger doors ease one pinch point, but servers would still walk through the crowd to reach them."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Guests and service staff move at the same time, at different speeds and with different needs. Where the plan allows it, give each its own route and its own door. Widening a shared route or marking lanes only helps when the flows cannot be separated.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "UFC 4-722-01 Design: Dining Facilities (US Department of Defense, March 2023)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_4_722_01_2023.pdf",
+    "page": "pp. 17-18, section 2-7, Building Layout (PDF pp. 29-30)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "UFC 4-510-01 Design: Military Medical Facilities, 2019 with Change 1 (archived, superseded edition)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+    "page": "p. 237, section 16-3.4 (PDF p. 265)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. Dining facilities criteria added as the main source."
+  }
+ },
+ {
+  "id": "SP-2104",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "hot_spot",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A new partition will close off a family room from the hall. The furniture and the patio door stay where the plan shows them. The new door will be used mostly by people walking from the hall to the patio. Conversation around the fireplace should not be interrupted, and both doors must open freely. Select the BEST position for the new door.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-1-family-room.svg",
+   "alt": "Plan of a family room 26 feet wide. A fireplace is in the middle of the left wall. A sofa faces it from about 10 feet away, with one armchair above and one below, and a table in the center. The group fills the left half of the room. The right half is open. A patio door near the bottom of the right wall swings into the room, and its swing covers the bottom right corner. The bottom wall is the new partition, with the hall beyond it. Four possible door positions are marked along the partition. Position 1 is near the left end, beside the fireplace. Position 2 is behind the lower armchair. Position 3 is right of the sofa, in the open half of the room. Position 4 is at the right end, next to the patio door.",
+   "width": 700,
+   "height": 450,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Position 1, left end of the partition",
+     "shape": {
+      "x": 118,
+      "y": 364,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "People would enter beside the fireplace and walk through or around the whole seating group to reach the patio."
+    },
+    {
+     "id": "2",
+     "label": "Position 2, behind the lower armchair",
+     "shape": {
+      "x": 202,
+      "y": 364,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "The door would open against the back of an armchair, and the path would run past the end of the sofa group."
+    },
+    {
+     "id": "3",
+     "label": "Position 3, right of the sofa",
+     "shape": {
+      "x": 458,
+      "y": 364,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "The walk to the patio stays in the open half of the room, clear of the seating, and the door is clear of the patio door swing."
+    },
+    {
+     "id": "4",
+     "label": "Position 4, right end of the partition",
+     "shape": {
+      "x": 556,
+      "y": 364,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "This is the shortest walk, but the patio door swings across this corner, so the two doors would block each other."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "3"
+  },
+  "explanation": "Treat a furniture group as if it were a room, and keep through traffic outside it. A door creates a path, so before placing it, draw the line people will walk from it to their usual destination. Then check that the new door does not collide with the swing of another.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Furnishings Layout",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2105",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A town is planning a public swimming pool. The plan shows the lobby, the pool deck and five spaces to assign:\nCheck-in desk: the first thing visitors meet, before any other space.\nChanging rooms: visitors enter in street clothes and leave in swimwear, or the reverse.\nParty room: rented by groups who stay in street clothes and do not swim.\nFirst-aid room: lifeguards watch and reach the pool, and ambulance crews reach a patient without crossing the lobby.\nPump and chemical store: trucks deliver to it, and the public never passes its door.\nPlace each space.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-1-pool.svg",
+   "alt": "Plan of a pool building. The pool and its wet deck fill the right side. The dry lobby is at the bottom left, with the public entry in the bottom wall. A service drive runs along the left side of the building. Zone 1, at the top left, has double doors to the service drive and no other door. Zone 2, below it, has a door to the service drive on the left and a door and window to the pool deck on the right. Below Zone 2 are two rooms side by side. Zone 3, on the left, has one door, to the lobby. Zone 4, on the right, has a door to the lobby and a door to the pool deck. Zone 5 is an open spot in the lobby, just inside the public entry.",
+   "width": 700,
+   "height": 470,
+   "targets": [
+    {
+     "id": "1",
+     "label": "Zone 1, top left, double doors to the service drive only",
+     "shape": {
+      "x": 120,
+      "y": 62,
+      "w": 140,
+      "h": 42
+     },
+     "rationale": "Pump and chemical store. Trucks can deliver from the drive, and no door leads to the lobby or the deck."
+    },
+    {
+     "id": "2",
+     "label": "Zone 2, doors to the service drive and the pool deck, window to the deck",
+     "shape": {
+      "x": 120,
+      "y": 160,
+      "w": 140,
+      "h": 42
+     },
+     "rationale": "First-aid room. Lifeguards can see and reach the pool, and an ambulance crew enters from the drive."
+    },
+    {
+     "id": "3",
+     "label": "Zone 3, one door to the lobby",
+     "shape": {
+      "x": 64,
+      "y": 240,
+      "w": 114,
+      "h": 38
+     },
+     "rationale": "Party room. Groups in street clothes come and go through the lobby and never enter the wet area."
+    },
+    {
+     "id": "4",
+     "label": "Zone 4, doors to the lobby and the pool deck",
+     "shape": {
+      "x": 197,
+      "y": 240,
+      "w": 118,
+      "h": 38
+     },
+     "rationale": "Changing rooms. This is the only room that opens to both the dry lobby and the wet deck."
+    },
+    {
+     "id": "5",
+     "label": "Zone 5, open spot in the lobby just inside the entry",
+     "shape": {
+      "x": 186,
+      "y": 366,
+      "w": 128,
+      "h": 38
+     },
+     "rationale": "Check-in desk. Visitors meet it on entering, before they reach the doors to the other rooms."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "party",
+     "label": "Party room"
+    },
+    {
+     "id": "pump",
+     "label": "Pump/chemical store"
+    },
+    {
+     "id": "change",
+     "label": "Changing rooms"
+    },
+    {
+     "id": "check",
+     "label": "Check-in desk"
+    },
+    {
+     "id": "aid",
+     "label": "First-aid room"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "party": "3",
+    "pump": "1",
+    "change": "4",
+    "check": "5",
+    "aid": "2"
+   }
+  },
+  "explanation": "List what each room must connect to, then look for the location with doors on exactly those sides. The changing rooms are the link between dry and wet areas, so they need a door on each side. The first-aid room links the deck to the outside. The other rooms need only one connection each, and giving them more would let people or deliveries into the wrong area.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Information Gathering: Adjacencies; ch. 6, Space Planning: Maintaining Adjacencies",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "UFC 4-510-01 Design: Military Medical Facilities, 2019 with Change 1 (archived, superseded edition)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+    "page": "p. 236, section 16-3.1 (PDF p. 264)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2106",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "drag_place",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "Four activity areas must be placed in one preschool room. Children walk between the corridor door and the yard door all day.\nCoat cubbies: used on the way in and out, without families standing in the walking route.\nMessy art: wet work, with spills and cleanup.\nQuiet reading: two or three children, sheltered on several sides and away from noise.\nBlock play: noisy, on the floor, and in need of the most carpeted area.\nOne zone will stay empty. Place each activity.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-1-preschool.svg",
+   "alt": "Plan of a preschool room. The corridor door is at the left end of the bottom wall. The yard door is at the lower end of the right wall. A clear route runs along the bottom of the room between them. The upper left part of the floor is carpet. The upper right part and the bottom strip are washable hard floor. Two sinks are on the top wall at the right. Zone A is a small carpeted corner at the top left, partly enclosed by low shelves. Zone B is the large open carpeted area to the right of the shelves. Zone C is on hard floor in front of the sinks. Zone D is a recess in the bottom wall, beside the corridor door. Zone E is on hard floor in the middle of the bottom strip, between the two doors.",
+   "width": 700,
+   "height": 470,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Zone A, carpeted corner partly enclosed by low shelves",
+     "shape": {
+      "x": 70,
+      "y": 85,
+      "w": 124,
+      "h": 46
+     },
+     "rationale": "Quiet reading. Walls and low shelves shelter a small group, far from both doors and the sinks."
+    },
+    {
+     "id": "B",
+     "label": "Zone B, large open carpeted area",
+     "shape": {
+      "x": 250,
+      "y": 150,
+      "w": 160,
+      "h": 60
+     },
+     "rationale": "Block play. This is the largest carpeted area, and the walking route does not cross it."
+    },
+    {
+     "id": "C",
+     "label": "Zone C, hard floor in front of the sinks",
+     "shape": {
+      "x": 470,
+      "y": 140,
+      "w": 150,
+      "h": 54
+     },
+     "rationale": "Messy art. Water is close by, and the floor can be washed."
+    },
+    {
+     "id": "D",
+     "label": "Zone D, recess beside the corridor door",
+     "shape": {
+      "x": 166,
+      "y": 392,
+      "w": 124,
+      "h": 36
+     },
+     "rationale": "Coat cubbies. Families stop here as they arrive, and the recess keeps them out of the walking route."
+    },
+    {
+     "id": "E",
+     "label": "Zone E, middle of the bottom strip between the doors",
+     "shape": {
+      "x": 340,
+      "y": 324,
+      "w": 140,
+      "h": 40
+     },
+     "rationale": "This zone stays empty. Anything placed here would block the route between the two doors."
+    }
+   ],
+   "tokens": [
+    {
+     "id": "block",
+     "label": "Block play"
+    },
+    {
+     "id": "cubby",
+     "label": "Coat cubbies"
+    },
+    {
+     "id": "read",
+     "label": "Quiet reading"
+    },
+    {
+     "id": "art",
+     "label": "Messy art"
+    }
+   ]
+  },
+  "answer": {
+   "placements": {
+    "block": "B",
+    "cubby": "D",
+    "read": "A",
+    "art": "C"
+   }
+  },
+  "explanation": "Three checks settle a room with several activities: which need water or a washable floor, which are loud or quiet, and where the walking route runs. Keep activities out of the route, put wet work by the sinks, and give quiet work a corner with natural boundaries.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Child Care Center Design Guide, PBS-140 (GSA, July 2003)",
+    "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+    "page": "pp. 7-7, 7-10, 7-11, 7-14 (PDF pp. 69, 72, 73, 76)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2107",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "hot_spot",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "In a college dining hall, students collect food, pay the cashier, sit down to eat, and leave by the exit. They must drop off used trays on the way out. Used dishes should pass directly into the dish room, and people leaving should not cross those who are carrying full trays. Select the BEST position for the tray return.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-1-dining-hall.svg",
+   "alt": "Plan of a dining hall. Food service fills the left side, with an entry-only door at the bottom left. Students leave food service through an opening near the top of its right wall, beside the cashier, and enter the seating area. Seating fills the center and right. The dish room runs along the whole top side of the seating area. The exit is in the right wall, a little below the dish room. Position A is on the bottom wall of the seating area, near the middle. Position B is on the dish room wall at its right end, next to the exit. Position C is on the dish room wall at its left end, next to the opening by the cashier. Position D is on the right wall, below the exit.",
+   "width": 700,
+   "height": 460,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Position A, bottom wall of the seating area",
+     "shape": {
+      "x": 410,
+      "y": 372,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "It is far from the exit and on the opposite side of the room from the dish room, so students and dishes both travel back."
+    },
+    {
+     "id": "B",
+     "label": "Position B, right end of the dish room wall",
+     "shape": {
+      "x": 578,
+      "y": 122,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "Students pass it on the way out, it is well away from the cashier, and dishes go straight through the wall."
+    },
+    {
+     "id": "C",
+     "label": "Position C, left end of the dish room wall",
+     "shape": {
+      "x": 240,
+      "y": 122,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "It touches the dish room, but everyone with a full tray enters the seating area at this same spot."
+    },
+    {
+     "id": "D",
+     "label": "Position D, right wall below the exit",
+     "shape": {
+      "x": 582,
+      "y": 264,
+      "w": 44,
+      "h": 34
+     },
+     "rationale": "It is close to the exit, but it has no wall in common with the dish room. Carts of used dishes would cross the exit route."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "B"
+  },
+  "explanation": "Trace each stream of people and goods in order: food service, cashier, seating, exit. The tray return belongs late in that sequence, where people already pass on their way out. It also has to share a wall with the dish room, or used dishes get carted back through the room.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "UFC 4-722-01 Design: Dining Facilities (US Department of Defense, March 2023)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_4_722_01_2023.pdf",
+    "page": "p. 18, section 2-7 (PDF p. 30); p. 44, section A-6.11, Dishwashing Area (PDF p. 56)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. Source changed to current dining facilities criteria."
+  }
+ },
+ {
+  "id": "SP-2108",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "fill_blank",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "A call center floor measures 68 feet from the core wall to the window wall. Double rows of workstations, each 12 feet deep, will run parallel to the windows. The client's planning standard calls for a 5-foot main aisle along the core, a 3-foot aisle along the windows, and a 4-foot aisle between one double row and the next. How many double rows fit?",
+  "answer": {
+   "value": 4,
+   "unit": "double rows",
+   "rounding": "Enter a whole number.",
+   "tolerance": 0
+  },
+  "explanation": "Take the fixed edge aisles off first. Then remember that aisles fall between rows, so there is always one fewer aisle than there are rows. Dividing 60 by 16, which gives every row its own aisle, suggests only three rows and wastes space the client is paying for.",
+  "steps": [
+   "Depth left after the two edge aisles: 68 - 5 - 3 = 60 feet",
+   "Four double rows: 4 x 12 = 48 feet",
+   "Four rows have three aisles between them: 3 x 4 = 12 feet",
+   "Total: 48 + 12 = 60 feet, so four double rows fit exactly",
+   "A fifth would need 5 x 12 + 4 x 4 = 76 feet, which is too much"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA, July 2004)",
+    "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+    "page": "p. 40, section 5.5 (PDF p. 46)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Circulation Patterns",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2109",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "fill_blank",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "Workers of different heights share a standing bench where they decorate boxed cakes. The top of the box should be level with the worker's elbow. Elbow heights in work shoes range from 37 to 46 inches. Boxes range from 2 to 6 inches high. The bench must suit any worker with any box. How many inches of height adjustment, from lowest to highest setting, does the bench need?",
+  "answer": {
+   "value": 13,
+   "unit": "inches",
+   "rounding": "Enter a whole number of inches.",
+   "tolerance": 0
+  },
+  "explanation": "Work is most comfortable at about elbow height, and the work here happens on top of the box, not on the bench. The two extremes pair opposite conditions: the shortest worker with the tallest box, and the tallest worker with the lowest box. Using elbow heights alone gives 9 inches, which leaves some pairs of worker and box out.",
+  "steps": [
+   "Bench height = elbow height - box height",
+   "Lowest setting, shortest worker with the tallest box: 37 - 6 = 31 inches",
+   "Highest setting, tallest worker with the lowest box: 46 - 2 = 44 inches",
+   "Adjustment needed: 44 - 31 = 13 inches"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Reference Manual 50B, Chapter 45: Office Safety (National Park Service)",
+    "url": "https://www.nps.gov/subjects/policy/upload/RM-50B_Chp45_Office_Safety-508.pdf",
+    "page": "p. 129, Working Height (PDF p. 5)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. The pairing follows from the stem arithmetic; sources support elbow height and adjustability."
+  }
+ },
+ {
+  "id": "SP-2110",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "At a lakeside inn, guests who read beside a large single-pane window feel chilly on winter evenings. The air at the chairs measures the same comfortable temperature as the rest of the lounge, and there is no draft. Guests elsewhere in the room are comfortable. Which change addresses the cause?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Add a slow ceiling fan above the chairs",
+    "rationale": "Moving air carries more heat away from the body, so the readers would feel colder."
+   },
+   {
+    "id": "b",
+    "text": "Turn the lounge thermostat up a few degrees",
+    "rationale": "The air is already comfortable. This would overheat everyone else while the cold glass stayed in place."
+   },
+   {
+    "id": "c",
+    "text": "Hang lined drapery and close it at dusk",
+    "rationale": "Seated guests lose heat by radiation to the cold glass. A warmer surface between them and the glass reduces that loss."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Comfort depends on the temperature of nearby surfaces as well as the air. A person close to cold glass radiates heat toward it and feels cool even when the thermostat reads well. Covering or warming the surface, or moving the seat, treats the cause.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Human Factors: Human Comfort",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Home Energy Checklist (US Department of Energy, FEMP)",
+    "url": "https://www.energy.gov/cmei/femp/home-energy-checklist",
+    "page": "Checklist, window coverings closed at night",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2111",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "practice",
+  "stem": "In the lounge of a senior residence, twenty chairs stand side by side along the four walls of a large room. Staff want residents to chat in twos and threes, but most sit in silence. The chairs are light and in good condition. People cross the room to reach the garden door. Which layout BEST supports conversation?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Groups of three or four chairs facing in around small tables, with the garden route beside them",
+    "rationale": "Small groups put faces and voices within easy range, and the route passes outside each group."
+   },
+   {
+    "id": "b",
+    "text": "One large circle of all twenty chairs in the middle of the room, with the garden route around it",
+    "rationale": "The people opposite are too far away for a quiet chat. A circle this size suits a meeting, not talk in twos and threes."
+   },
+   {
+    "id": "c",
+    "text": "Two long rows of chairs facing each other across the room, with the garden route between them",
+    "rationale": "The rows are far apart, and everyone walking to the garden passes through any conversation."
+   },
+   {
+    "id": "d",
+    "text": "Pairs of chairs set side by side and angled toward the garden, with the route in front of them",
+    "rationale": "Neighbors look the same way instead of at each other, and people pass across their view."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "People talk most easily when they can sit across from one another at a short distance. Seats along the walls put neighbors side by side and everyone else too far away. Groups sized for the conversation you want, with the walking route outside them, support talk without forcing it.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "page": "p. 2.5 (PDF p. 20)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Furnishings Layout",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2112",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A map archive will have two banks of cabinets with deep, flat drawers. The banks face each other across an aisle. The plan shows closed cabinets, and staff will often work at both banks at once while others walk past. The designer must now set the distance between the banks. What should they do FIRST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Compare the cabinet footprints with the storage area in the program",
+    "rationale": "This checks the area of the cabinets. It says nothing about the space people need in order to use them."
+   },
+   {
+    "id": "b",
+    "text": "Match the aisle to the width of the main corridor outside the archive",
+    "rationale": "A corridor is sized for walking. It does not account for open drawers or for people standing at them."
+   },
+   {
+    "id": "c",
+    "text": "Measure the shoulder width of two staff members and add a small margin",
+    "rationale": "Two people passing is only part of the use. Open drawers and people working at them take most of the space."
+   },
+   {
+    "id": "d",
+    "text": "Draw the drawers fully open, with people working at them and one person passing",
+    "rationale": "The drawing shows every space that is in use at the same time, and the clear distance follows from it."
+   }
+  ],
+  "answer": {
+   "optionId": "d"
+  },
+  "explanation": "Size a clearance from the activity, not from the object at rest. Storage in use includes the open drawer, the person bending or reaching at it, and any person going by. Only after drawing that busiest normal condition can the designer judge whether an aisle dimension works.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Human Factors: Anthropometrics (including the filing clearances figure)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Furnishings Layout",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2113",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A shelter for teenagers has bedrooms for four. The beds stand in an open row, and all clothing goes in one shared wardrobe. Residents quarrel over belongings and push beds into corners. Walls cannot be added, and staff must be able to see the whole room from the door. Which change responds BEST to the cause of the conflict?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Give each bed its own bay, marked by a low storage unit, a shelf and a reading light",
+    "rationale": "Each resident gets a clear place to own and personalize. Low units mark the boundary and keep the view from the door."
+   },
+   {
+    "id": "b",
+    "text": "Bolt the beds down in evenly spaced positions, with a larger wardrobe for everyone to share",
+    "rationale": "This stops the beds from moving, but nobody has a place of their own, which is what the pushing expresses."
+   },
+   {
+    "id": "c",
+    "text": "Hang a full-height curtain around each bed, with a personal locker in the staff corridor",
+    "rationale": "Curtains block the view staff need, and belongings end up away from the person who owns them."
+   },
+   {
+    "id": "d",
+    "text": "Replace the wardrobe with a large table and sofa, so residents spend more time together",
+    "rationale": "Shared time does not settle who controls which space, and storage gets worse."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "People need to claim some space and possessions as theirs, even in a temporary home. Moving a bed into a corner is one way of doing it. A designer can support that need without walls, since furniture, light and level changes can all mark a boundary.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 1, Territoriality",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2114",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "At a bistro, the tables along the walls fill first. Guests led to the identical tables in the middle of the room often ask to move, although light, noise and service are the same everywhere. The owner cannot lose any seats. Which change is MOST likely to make the middle tables more attractive?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Turn the middle tables at an angle so that they look different from the others",
+    "rationale": "The pattern changes, but guests there would still sit with people moving behind them on all sides."
+   },
+   {
+    "id": "b",
+    "text": "Set the middle tables back to back along a low planter, with aisles on the outer sides",
+    "rationale": "The planter protects one side of each table, much as the wall does, and staff can still see across the room."
+   },
+   {
+    "id": "c",
+    "text": "Push the middle tables together into one long table that several parties share",
+    "rationale": "Guests who want a sheltered table would get less control over who sits near them."
+   },
+   {
+    "id": "d",
+    "text": "Swap the middle tables for higher ones so that seated guests can see over the room",
+    "rationale": "Height makes seated guests more exposed, and it leaves their backs unprotected."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "People tend to choose seats with something solid behind them and a view of what is ahead. Wall tables offer that, and tables in the open do not. A low divider, planter or banquette can create the same shelter in the middle of a room without closing it off.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+    "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+    "page": "p. 2.5, visual privacy (PDF p. 20)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. Source states the preference for a protected back and for wall seats in restaurants."
+  }
+ },
+ {
+  "id": "SP-2115",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 3,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "Three teams at a seed company will share one drying room and must carry every tray to it by hand. Daily one-way trips are 28 for Planting, 60 for Testing and 30 for Packing. Distances in feet from the Planting, Testing and Packing areas, in that order, are listed with each possible location. Which location gives the LEAST total walking?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Beside Planting, the largest team: 20, 90, 70",
+    "rationale": "560 + 5,400 + 2,100 = 8,060 feet. The number of people on a team does not matter if they make few trips."
+   },
+   {
+    "id": "b",
+    "text": "At the midpoint of the three areas: 60, 60, 60",
+    "rationale": "118 trips x 60 = 7,080 feet. Equal distances feel fair, but the trips are not equal."
+   },
+   {
+    "id": "c",
+    "text": "Beside Testing, near the lab entry: 90, 20, 50",
+    "rationale": "2,520 + 1,200 + 1,500 = 5,220 feet, the lowest total, because the team with the most trips walks least."
+   },
+   {
+    "id": "d",
+    "text": "Beside Packing, near the loading door: 70, 50, 20",
+    "rationale": "1,960 + 3,000 + 600 = 5,560 feet. This is close, but Testing's 60 trips are longer."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "When several groups share a room, weigh each distance by how often it is walked. Multiply trips by distance for every group, add the results, and compare locations. Team size, equal distances and what looks central on the plan are weak guides on their own.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "UFC 4-510-01 Design: Military Medical Facilities, 2019 with Change 1 (archived, superseded edition)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+    "page": "pp. 232-233, section 16-2.1 (PDF pp. 260-261)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 4, Information Gathering: Activity Requirements; Adjacencies",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2116",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "practice",
+  "stem": "A gymnastics school wants a lounge for parents. Parents want to watch the classes. Coaches say that parents who call out or wander onto the floor distract the children. The lounge will share one wall with the gym and one with the lobby. Which arrangement meets BOTH needs?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A door and sliding panels to the gym, with a sign asking for quiet",
+    "rationale": "Parents can see, but sound and people still pass through the panels and the door."
+   },
+   {
+    "id": "b",
+    "text": "Fixed glazing to the gym, with the only door on the lobby side",
+    "rationale": "The glass gives parents a view and keeps back their voices. With no door to the gym, nobody can step onto the floor."
+   },
+   {
+    "id": "c",
+    "text": "A solid wall to the gym, with a door on each side of the lounge",
+    "rationale": "The solid wall stops the view parents asked for, and the gym door lets them walk onto the floor."
+   },
+   {
+    "id": "d",
+    "text": "A low railing toward the gym, with the only door on the lobby side",
+    "rationale": "The railing holds people back and keeps the view open, but voices carry straight into the class."
+   }
+  ],
+  "answer": {
+   "optionId": "b"
+  },
+  "explanation": "Being close can mean several things: people move between two spaces, see between them, or hear between them. Work out which links the users need and which they need to avoid. Then choose the wall, opening or glazing that allows only the wanted ones.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Child Care Center Design Guide, PBS-140 (GSA, July 2003)",
+    "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+    "page": "p. 7-10, views from circulation into classrooms (PDF p. 72)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2117",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 1,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "Five unrelated adults will share a house. They want to receive friends without guests passing bedrooms or the shared bath, and without residents in robes crossing the living room to wash. Which sequence of spaces from the front door works BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Entry, then a bedroom hall with the bath, then the living room and kitchen",
+    "rationale": "Every guest would walk past the bedrooms and the bath to reach the living room."
+   },
+   {
+    "id": "b",
+    "text": "Entry, then the living room and kitchen, then the bath, then a bedroom hall",
+    "rationale": "The bath opens to the shared rooms, so residents would leave the private hall to use it."
+   },
+   {
+    "id": "c",
+    "text": "Entry, then the living room and kitchen, then a bedroom hall with the bath",
+    "rationale": "Guests stay in the shared rooms at the front, and bedrooms and bath share a private hall beyond them."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Arrange rooms from public to private, so that nobody passes through a more private space to reach a more public one. Then check the private group as a set. Rooms used together, such as bedrooms and a bath, should connect without going back through the public part.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Public Versus Private",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2118",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "difficulty": 2,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "A planetarium seats 120 people, and shows start every 45 minutes. One pair of doors opens to the lobby, where the next audience waits. Between shows, people leaving and people entering jam at the doors. The far side of the theater adjoins an unused corridor that leads back to the gift shop. Which change will clear the jam BEST?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Admit people from the lobby and let them out on the far side",
+    "rationale": "The two crowds never meet. One can leave while the other gathers, and visitors finish at the gift shop."
+   },
+   {
+    "id": "b",
+    "text": "Double the width of the lobby doors and keep all movement there",
+    "rationale": "More people fit through, but two crowds still move against each other in one opening."
+   },
+   {
+    "id": "c",
+    "text": "Add seats in the lobby so that the next audience can sit down",
+    "rationale": "Waiting is more comfortable, yet both groups still need the same doors at the same time."
+   },
+   {
+    "id": "d",
+    "text": "Use the unused corridor as a second place to wait for the show",
+    "rationale": "This splits the people waiting. Those leaving would then meet a crowd on both sides."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "When one crowd replaces another, the problem is opposing flow more than door size. If the room can be entered on one side and left on the other, movement goes in one direction, and the waiting crowd never blocks the way out.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklets 1 to 10 (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+    "page": "Booklet 2, section 2.6.6, p. 62, crowd size and cross-flow at doors (PDF p. 175)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "UFC 4-722-01 Design: Dining Facilities (US Department of Defense, March 2023)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_4_722_01_2023.pdf",
+    "page": "p. 18, section 2-7, separating arriving and departing patrons (PDF p. 30)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. Sources changed to ones on cross-flow at doors and on separating arrivals from departures."
+  }
+ },
+ {
+  "id": "SP-2119",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "hot_spot",
+  "vignetteId": "VG-241",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "Before shopping, each family has a talk with a staff member about health, income and safety at home. The dashed outlines show five possible places for a small enclosed interview room. All have the same area and could be built. Select the location that BEST fits the visit and the clients' need for privacy.",
+  "exhibit": {
+   "file": "exhibits/bank-sp-1-goods-zones.svg",
+   "alt": "Plan of the proposed center, north at the top. The client entry is at the west end of the south wall, which is glass along the street. It leads into waiting and check-in at the southwest. An opening leads east from waiting to the shopping floor. Checkout and the client exit are at the southeast. Receiving and sorting is along the north side, with a loading door to the outside and an opening to the shopping floor. The volunteer room is in the northwest corner. Five dashed outlines show possible interview rooms. Location A is in the waiting area, against the street window. Location B is on the shopping floor, against the wall of receiving and sorting. Location C is at the north end of the waiting area, against solid walls on the north and west. Location D is inside the volunteer room, in the northwest corner. Location E is on the shopping floor, against the east wall, just north of checkout.",
+   "width": 700,
+   "height": 470,
+   "targets": [
+    {
+     "id": "A",
+     "label": "Location A, waiting area, against the street window",
+     "shape": {
+      "x": 162,
+      "y": 358,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "It is off the waiting area, but it sits against the street window beside the entry, where people outside and in line can look in."
+    },
+    {
+     "id": "B",
+     "label": "Location B, shopping floor, against the sorting room wall",
+     "shape": {
+      "x": 320,
+      "y": 172,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "Clients would cross the shopping floor before they are ready to shop, and talk next to the noise of sorting."
+    },
+    {
+     "id": "C",
+     "label": "Location C, north end of the waiting area",
+     "shape": {
+      "x": 102,
+      "y": 180,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "Clients go straight from check-in to a quiet end of the same area, with no street window and no public route past the door."
+    },
+    {
+     "id": "D",
+     "label": "Location D, inside the volunteer room",
+     "shape": {
+      "x": 82,
+      "y": 64,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "It is hidden from the public, but clients would have to walk through the volunteers' own room to reach it, in view of whoever is there."
+    },
+    {
+     "id": "E",
+     "label": "Location E, east wall, north of checkout",
+     "shape": {
+      "x": 583,
+      "y": 278,
+      "w": 44,
+      "h": 36
+     },
+     "rationale": "It is at the end of the visit instead of the start, and families lined up at checkout would stand outside the door."
+    }
+   ]
+  },
+  "answer": {
+   "targetId": "C"
+  },
+  "explanation": "Privacy comes from sequence and position as well as from walls. The interview follows check-in, so its room should open off the waiting area. It should also be out of the public's view, away from the noise of sorting, and reachable without crossing staff space or the shopping floor.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Public Versus Private",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Sound Matters: How to Achieve Acoustic Comfort in the Contemporary Office (GSA)",
+    "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+    "page": "p. 18, Zoning (PDF p. 18)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched. Location D fails because its only access is through the volunteer room."
+  }
+ },
+ {
+  "id": "SP-2120",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "vignetteId": "VG-241",
+  "difficulty": 3,
+  "skill": "judge",
+  "pool": "mock",
+  "stem": "The designer is now laying out the shopping floor. Which arrangement BEST answers the problems the staff described in the old building?",
+  "options": [
+   {
+    "id": "a",
+    "text": "A one-way loop from check-in to checkout, with bulky items near the end and shelves filled from the sorting side",
+    "rationale": "Carts all move the same way, bulky items go on last, and stock reaches the shelves without entering the loop."
+   },
+   {
+    "id": "b",
+    "text": "A grid of two-way aisles from check-in to checkout, with bulky items in the middle and shelves filled from the aisles",
+    "rationale": "Carts would still meet head on, families would double back for bulky items, and stock carts would share the aisles."
+   },
+   {
+    "id": "c",
+    "text": "A one-way loop from check-in to checkout, with bulky items near the start and shelves filled from the sorting side",
+    "rationale": "The flow is good, but bulky items would fill the cart first. Families would then skip them and turn back later."
+   },
+   {
+    "id": "d",
+    "text": "A one-way loop from check-in to checkout, with bulky items near the end and shelves filled by carts moving along the loop",
+    "rationale": "The order is right for families, but stock carts would again block them during opening hours."
+   }
+  ],
+  "answer": {
+   "optionId": "a"
+  },
+  "explanation": "Match each part of the layout to a problem in the evidence. Carts meeting head on calls for one direction. Turning back calls for a sequence that suits how people load a cart. Blocked aisles call for a separate route for stock. An arrangement that solves two of the three leaves the staff with a familiar problem.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "PPI",
+    "title": "NCIDQ Interior Design Reference Manual",
+    "edition": "7th ed.",
+    "page": "ch. 6, Space Planning: Circulation Patterns",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "Smithsonian Design Standards, Volume 3, Appendix J (October 2021)",
+    "url": "https://www.wbdg.org/FFC/SI/si_sds_vol3.pdf",
+    "page": "p. J-2, Stockrooms and Storage Spaces (PDF p. 112)",
+    "openedOn": "2026-12-22"
+   },
+   {
+    "id": "WEB",
+    "title": "UFC 4-510-01 Design: Military Medical Facilities, 2019 with Change 1 (archived, superseded edition)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+    "page": "p. 237, section 16-3.4 (PDF p. 265)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2121",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "multiple_choice",
+  "vignetteId": "VG-241",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "The storage racks in the sorting room are bolted to the wall and have shelves from just above the floor to above head height. Which arrangement of stock BEST protects the volunteers who load and unload them?",
+  "options": [
+   {
+    "id": "a",
+    "text": "Dish boxes on the lowest shelves, spare bedding between knee and shoulder height, holiday decorations on top",
+    "rationale": "Low weight feels stable, but the racks are already fixed. Volunteers would bend to the floor with 30 pounds many times a day."
+   },
+   {
+    "id": "b",
+    "text": "Dish boxes spread evenly from bottom to top, with spare bedding and holiday decorations in the gaps",
+    "rationale": "An even load does nothing for the people lifting. Some of the heaviest boxes would be handled at the floor or overhead."
+   },
+   {
+    "id": "c",
+    "text": "Dish boxes between knee and shoulder height, spare bedding on the lowest shelves, holiday decorations on top",
+    "rationale": "The heavy boxes that move all day stay where the body is strongest. Light or rarely used stock takes the harder reaches."
+   },
+   {
+    "id": "d",
+    "text": "Dish boxes on the top shelves, holiday decorations between knee and shoulder height, spare bedding on the lowest shelves",
+    "rationale": "Lifting 30 pounds overhead is the most awkward option, and the easiest shelves go to stock that moves once a year."
+   }
+  ],
+  "answer": {
+   "optionId": "c"
+  },
+  "explanation": "Place stock by weight and by how often it is handled. People lift with the most strength and the least strain between knee and shoulder height, with the load held near the body. Give that zone to heavy, frequent items, and send light or seldom used ones high and low.",
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Ergonomic Guidelines for Manual Material Handling, publication 2007-131 (NIOSH)",
+    "url": "https://www.cdc.gov/niosh/docs/2007-131/pdfs/2007-131.pdf",
+    "page": "pp. 18, 24 and 51, power zone (PDF pages the same)",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ },
+ {
+  "id": "SP-2122",
+  "revision": 1,
+  "area": "SP",
+  "task": "SP.1",
+  "type": "fill_blank",
+  "vignetteId": "VG-241",
+  "difficulty": 2,
+  "skill": "apply",
+  "pool": "mock",
+  "stem": "On Saturdays, 12 families are already waiting when the doors open at 9:00. Another 26 join the line by 9:30, and staff call 20 families out of the line in that time. After 9:30 the line only gets shorter. Allow 4 feet of line for each family. The line folds back and forth in lanes that each hold 18 feet of line. How many lanes are needed at 9:30?",
+  "answer": {
+   "value": 4,
+   "unit": "lanes",
+   "rounding": "Enter a whole number of lanes.",
+   "tolerance": 0
+  },
+  "explanation": "Size a waiting line for its longest moment, and count only the people still in it. Add those already waiting to those who arrive, take away those who have been called, and turn the result into length. Planning for all 38 families would take space the waiting area needs for seats, and planning for the 12 at opening would send the line outside.",
+  "steps": [
+   "Families in line at 9:30: 12 + 26 - 20 = 18",
+   "Length of line: 18 x 4 = 72 feet",
+   "Lanes: 72 / 18 = 4"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {
+    "id": "WEB",
+    "title": "Building for Everyone: A Universal Design Approach, Booklets 1 to 10 (Centre for Excellence in Universal Design)",
+    "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+    "page": "Booklet 2, section 2.4.3, Queuing areas, pp. 27-28",
+    "openedOn": "2026-12-22"
+   }
+  ],
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; sources opened and support the principle."
+  }
+ }
+]
