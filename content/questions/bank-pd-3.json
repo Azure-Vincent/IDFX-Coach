@@ -181,7 +181,12 @@
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Revised wording solved blind with the same answer; rationales and sources checked."
+  }
  },
  {
   "id": "PD-2303",
@@ -252,33 +257,33 @@
   "difficulty": 2,
   "skill": "judge",
   "pool": "mock",
-  "stem": "A designer is leading a visioning session for a county road department. It must end with a shared picture of how the department works now and how it wants to work in the future. Twenty minutes in, the road crews and the engineers are arguing about which team will sit by the windows. What is the BEST move?",
+  "stem": "A puppet theater is planning a new home. The designer is leading an early session whose purpose is to agree on what the theater is like now and what it wants to become. The puppet makers and the performers soon start to argue over which of them will get the larger workroom. What is the BEST move?",
   "options": [
    {
     "id": "a",
-    "text": "Take a quick vote on the windows so that the group can put the question behind it.",
-    "rationale": "A vote decides a layout detail before anyone knows what the layout is for, and it leaves one team as the losers for the rest of the session."
+    "text": "Take a quick vote on the workroom so that the group can put the question behind it.",
+    "rationale": "A vote settles a room before anyone has said what the theater is trying to become, and it leaves one team as the losers for the rest of the session."
    },
    {
     "id": "b",
-    "text": "Write each team's window request on the board as a goal, then have the group rank them.",
-    "rationale": "This treats positions as goals. The board fills with claims to space and still says nothing about how the department wants to work."
+    "text": "Write each team's claim to the workroom on the board as a goal, then have the group rank them.",
+    "rationale": "This treats a claim to a room as a goal. The ranking would show which team is stronger and still say nothing about the theater as a whole."
    },
    {
     "id": "c",
-    "text": "Show three floor plans that share the windows in different ways, and ask for reactions.",
-    "rationale": "Plans pull the group further into who sits where. Floor plans belong after the goals that would be used to judge them."
+    "text": "Show three floor plans that place the workrooms in different ways, and ask for reactions.",
+    "rationale": "Plans pull the group further into who gets which room. They belong after the goals that would be used to judge them."
    },
    {
     "id": "d",
-    "text": "Have mixed groups pick images of vehicles that show the department now and later.",
-    "rationale": "The pictures move people from claims to space toward what the organization is like and what it should become, which is the purpose of the session."
+    "text": "Have mixed groups tell the story of making one show, as it goes today and as it should go.",
+    "rationale": "Both teams have to describe how the theater works and how they want it to work, which is the purpose of the session. No one has to defend a claim to a room."
    }
   ],
   "answer": {
    "optionId": "d"
   },
-  "explanation": "Visioning is about the organization, so the leader has to steer away from who gets which space. Describing today and tomorrow through familiar images lets people with rival interests agree on direction first. The windows can be handled later, against goals that everyone helped set.",
+  "explanation": "An early session like this is about the organization, so the leader has to steer away from who gets which space. Describing shared work, now and in the future, gives rival teams a direction to agree on first. The workrooms can be assigned later, against goals that everyone helped set.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -291,17 +296,12 @@
    {
     "id": "WEB",
     "title": "WorkPlace Matters (US General Services Administration)",
-    "page": "22 (Culture Cards)",
+    "page": "16 (Deep Dive, visioning session)",
     "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "verified",
-  "verification": {
-   "checkedOn": "2026-12-22",
-   "resolvedIndependently": true,
-   "note": "Blind answer matched; cited sources reopened and support the answer."
-  }
+  "status": "needs_review"
  },
  {
   "id": "PD-2305",
@@ -1051,7 +1051,12 @@
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Revised wording solved blind with the same answer; rationales and sources checked."
+  }
  },
  {
   "id": "PD-2317",
@@ -1275,7 +1280,12 @@
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Revised wording solved blind with the same answer; rationales and sources checked."
+  }
  },
  {
   "id": "PD-2321",
