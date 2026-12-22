@@ -1,0 +1,1526 @@
+[
+  {
+    "id": "SC-2101",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The two owners of a plant nursery approved the intent for its tea room: \"a slow stop, with few tables and plants within reach of every seat.\" At the schematic review, a new operations manager who reports to the owners asks for twice as many seats. The room cannot hold them without losing the plants. What should the designer do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fit in the extra seats by using smaller tables, and move the plants to the walls",
+        "rationale": "This quietly gives up the approved intent. Plants at the walls are no longer within reach of every seat."
+      },
+      {
+        "id": "b",
+        "text": "Show the owners how this would change the approved intent, and ask them to decide",
+        "rationale": "The request changes a goal that the owners set. They need to see the effect on that goal before they keep it or change it."
+      },
+      {
+        "id": "c",
+        "text": "Tell the manager that the intent has been approved, and go on with the scheme as drawn",
+        "rationale": "The manager may have a sound business reason. The owners should hear it, because the goals are theirs to keep or change."
+      },
+      {
+        "id": "d",
+        "text": "Add half of the extra seats as a compromise, and record the change in the meeting notes",
+        "rationale": "Splitting the difference weakens the intent without a decision by the people who approved it."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Refining a scheme means improving how it meets the agreed goals. A request that changes a goal is a different matter. Show its effect in plain terms and take it to the people who approved the intent, so that any change is made openly.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008; archived)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-41 to 1-42"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 21, Design Intent",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2102",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A food pantry ranked its goals:\n1. A visitor can talk to the intake worker without being overheard.\n2. Visitors choose their own food at an easy pace.\n3. Staff at intake can watch the delivery door.\nThe schematic plan puts the intake desk in the open, beside the waiting line, with a clear view of the delivery door. The budget allows one revision. Which revision BEST follows the client's ranking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turn the intake desk so that the worker faces the delivery door more directly",
+        "rationale": "This improves the goal ranked third, which the plan already meets. People in line can still overhear."
+      },
+      {
+        "id": "b",
+        "text": "Widen the food aisles so that people can pass each other while they choose",
+        "rationale": "This helps the second goal, but the first goal is still not met."
+      },
+      {
+        "id": "c",
+        "text": "Move intake into the closed room by the entry, where the delivery door is out of view",
+        "rationale": "It gives up the third goal to meet the first. That is the trade the client's ranking calls for."
+      },
+      {
+        "id": "d",
+        "text": "Hang artwork and warmer lights around the intake desk to make it feel more personal",
+        "rationale": "The desk would look friendlier, but the waiting line could still hear the conversation."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When goals compete, use the client's ranking to decide which one gives way. Private intake comes first here and the open desk fails it. Losing the view of the delivery door is acceptable because that goal ranks last.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration, 2006), older report",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22",
+        "page": "23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2103",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A community theater board set weights for judging three schematic layouts of its lobby bar: fast service at intermission 40%, room to mingle 35%, reuse of the old bar 25%. The committee scored each layout from 1 to 5, in that order:\nLayout X: 3, 4, 5\nLayout Y: 5, 4, 2\nLayout Z: 4, 4, 3\nWhat is the weighted score of the layout that ranks first?",
+    "answer": {
+      "value": 3.9,
+      "unit": "points",
+      "rounding": "Enter the score to two decimal places.",
+      "tolerance": 0
+    },
+    "explanation": "Multiply each score by its weight, add the products for each layout, then compare. Layout X has the highest plain total (12), but Layout Y ranks first because it does best on the goal that the board weighted most. Weights set before the scoring keep the choice tied to the client's goals.",
+    "steps": [
+      "Layout X: 3 x 0.40 + 4 x 0.35 + 5 x 0.25 = 1.20 + 1.40 + 1.25 = 3.85",
+      "Layout Y: 5 x 0.40 + 4 x 0.35 + 2 x 0.25 = 2.00 + 1.40 + 0.50 = 3.90",
+      "Layout Z: 4 x 0.40 + 4 x 0.35 + 3 x 0.25 = 1.60 + 1.40 + 0.75 = 3.75",
+      "Highest weighted score: Layout Y, 3.90 points"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration, 2006), older report",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22",
+        "page": "23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008; archived)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-42"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched and arithmetic recomputed; sources reopened."
+    }
+  },
+  {
+    "id": "SC-2104",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The owners of a bowling center approved this intent: leagues play undisturbed on weeknights, and parents at the snack bar can see their children in the toddler corner and the arcade. The schematic plan shows the arcade open and directly across from the snack bar. It shows furniture layout and general material types only. The center's manager sends four comments:\nColumn hides toddlers: a column blocks the view from the snack bar to the toddler corner.\nDrop league nights: rent the lanes for private parties on weeknights instead.\nPick booth fabric: choose the exact fabric and stitching for the booths.\nArcade in view: let parents at the snack bar see the arcade.\nPlace each comment where it belongs.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-1-comment-board.svg",
+      "alt": "A board with four boxes in two rows. Top left, Zone A: Refine the schematic now. Top right, Zone B: Ask the owners to decide. Bottom left, Zone C: Hold for design development. Bottom right, Zone D: No change, already in the scheme.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, refine the schematic now",
+          "shape": {
+            "x": 81,
+            "y": 96,
+            "w": 200,
+            "h": 48
+          },
+          "rationale": "Column hides toddlers. The plan fails an approved goal, and the layout is what this phase settles, so fix it now."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, ask the owners to decide",
+          "shape": {
+            "x": 419,
+            "y": 96,
+            "w": 200,
+            "h": 48
+          },
+          "rationale": "Drop league nights. This would replace a goal that the owners approved, so the manager and designer cannot settle it alone."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, hold for design development",
+          "shape": {
+            "x": 81,
+            "y": 219,
+            "w": 200,
+            "h": 48
+          },
+          "rationale": "Pick booth fabric. The scheme shows only general material types. Exact fabric is chosen after the scheme is approved."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, no change because the scheme already does this",
+          "shape": {
+            "x": 419,
+            "y": 219,
+            "w": 200,
+            "h": 48
+          },
+          "rationale": "Arcade in view. The plan already places the open arcade directly across from the snack bar."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "league",
+          "label": "Drop league nights"
+        },
+        {
+          "id": "arcade",
+          "label": "Arcade in view"
+        },
+        {
+          "id": "column",
+          "label": "Column hides toddlers"
+        },
+        {
+          "id": "fabric",
+          "label": "Pick booth fabric"
+        }
+      ],
+      "width": 700,
+      "height": 300
+    },
+    "answer": {
+      "placements": {
+        "column": "A",
+        "league": "B",
+        "fabric": "C",
+        "arcade": "D"
+      }
+    },
+    "explanation": "Test each comment against the approved intent and the current phase. A flaw in how the plan meets a goal is schematic work. A new goal goes back to the owners. Exact product choices follow approval of the schematic scheme. A comment that is already satisfied needs a clear reply, not a redesign.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "12"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 21, Design Intent",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Lighting and Color; Materials",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2105",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The approved concept for a pizzeria is \"the hand-tiled oven is the one thing you remember, and everything around it stays plain.\" The schematic estimate is over budget. Each change below would save enough money. Which change BEST protects the concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trim a little from every item in the shop, including the tile on the oven",
+        "rationale": "Equal cuts treat the oven and its background alike, so the one feature that carries the concept gets weaker."
+      },
+      {
+        "id": "b",
+        "text": "Cover the oven in a plain factory finish, and keep the patterned wall tile",
+        "rationale": "This removes the feature people are meant to remember and leaves pattern on the walls."
+      },
+      {
+        "id": "c",
+        "text": "Move the oven to the back kitchen, so that no finish is needed around it",
+        "rationale": "Guests could no longer see the oven, and the concept depends on it."
+      },
+      {
+        "id": "d",
+        "text": "Use painted walls instead of patterned tile, and keep the oven as designed",
+        "rationale": "The saving comes from the background. Plain walls also fit the concept better than patterned tile does."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Before cutting cost, ask what the concept cannot lose. Here the oven leads and the rest is background, so take the money from the background. A clear difference between the main feature and its surroundings is what creates emphasis.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2106",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A meditation center has approved this concept: \"The pond leads you in. You see it from the front door, and it stays ahead of you until you sit down.\" The new building shell is long and narrow, with the pond at the far end. Which schematic plan BEST expresses the concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Entry, foyer and hall in one line toward a pond window, with small rooms off the sides",
+        "rationale": "People see the pond at the door and move straight toward it. The end of the line holds their attention."
+      },
+      {
+        "id": "b",
+        "text": "A central foyer with rooms of equal size around it, one of them facing the pond",
+        "rationale": "A central plan draws attention to the foyer in the middle. The pond becomes one side of one room."
+      },
+      {
+        "id": "c",
+        "text": "Three clusters of related rooms, each cluster with its own small view of the pond",
+        "rationale": "The clusters split the view. Nothing keeps the pond ahead of a person walking in."
+      },
+      {
+        "id": "d",
+        "text": "A hallway with two turns that hides the pond until people reach the door of the hall",
+        "rationale": "A late reveal can be dramatic, but the concept asks for the pond to be seen from the front door."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A concept should decide how the plan is organized, not just how it is decorated. An axial plan lines up spaces on an important feature and directs attention to the end of the line, which matches \"it stays ahead of you.\"",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Axial; Centralized; Clustered",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2107",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A sailing club reviews two schematic options for its lounge. \"Long Table\" seats everyone at one shared table in the middle. \"Harbor Nooks\" lines the walls with small booths. The room cannot hold both at a useful size. The club president says, \"We want Long Table, but with the nooks.\" What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce the size of the table and booths until both of them fit in the room",
+        "rationale": "The stem says that both cannot fit at a useful size. The result would do neither job well."
+      },
+      {
+        "id": "b",
+        "text": "Ask what the nooks would give members, and compare that with the approved goals",
+        "rationale": "The reason behind the request may be quiet, warmth or a place for pairs. Once it is known, Long Table may be able to provide it in another way."
+      },
+      {
+        "id": "c",
+        "text": "Tell the president that the options cannot be mixed, and refine Long Table as drawn",
+        "rationale": "This drops the request before anyone knows what it was for. Long Table could go ahead without something that members need."
+      },
+      {
+        "id": "d",
+        "text": "Draw a third option that gives half of the room to each idea for the next meeting",
+        "rationale": "It spends time on a layout that is known not to work, and the need behind the request is still unknown."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Clients often ask for a part of an option when they mean the benefit it gives. Find that benefit first and test it against the approved goals. Then one organizing idea can be refined to supply it, and the scheme stays clear.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Determining Needs; Programmatic Concepts",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008; archived)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-41 to 1-42"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2108",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A fabric shop's approved concept is \"one unbroken curve carries you from the door to the cutting table.\" The schematic scheme shows the curve as a dropped wood ceiling. A site check then finds a low main duct across the middle of the shop. It cannot move, and a ceiling below it would be too low. Which refinement BEST keeps the approved concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Build the curved ceiling in two pieces, one on each side of the duct",
+        "rationale": "The curve would stop at the duct. The concept depends on the curve being unbroken."
+      },
+      {
+        "id": "b",
+        "text": "Leave the duct exposed, and develop a new concept about how the shop is run",
+        "rationale": "The duct blocks one way of building the curve. It does not make the approved idea impossible, so a new concept is not needed."
+      },
+      {
+        "id": "c",
+        "text": "Draw the curve in the floor finish and low displays, door to table",
+        "rationale": "The idea survives because the line still runs without a break from the door to the table. Only the parts that form it have changed."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Separate the idea from the first way of drawing it. The concept is a continuous line that leads people through the shop, and a floor or a row of fixtures can guide movement as well as a ceiling can. When a condition blocks one method, look for another that keeps the idea whole.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Components of Interior Design",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 21, Design Intent",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2109",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The concept for a skate shop calls for a steady rhythm along one wall. The wall is 28 feet long. The designer wants 7 identical panels, each 3 feet 4 inches wide. All gaps must be equal, including a gap at each end of the wall. How wide should each gap be?",
+    "answer": {
+      "value": 7,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "A simple rhythm repeats the same element at the same spacing. Find the wall length that is left after the panels, then divide by the number of gaps. With a gap at each end, there is one more gap than there are panels. Dividing by 7 or 6 is the usual mistake.",
+    "steps": [
+      "Wall: 28 x 12 = 336 inches",
+      "One panel: 3 x 12 + 4 = 40 inches",
+      "All panels: 7 x 40 = 280 inches",
+      "Length left for gaps: 336 - 280 = 56 inches",
+      "Number of gaps: 7 + 1 = 8",
+      "Each gap: 56 / 8 = 7 inches"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Rhythm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched and arithmetic recomputed; sources reopened."
+    }
+  },
+  {
+    "id": "SC-2110",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The approved intent for a recording studio lounge is \"balanced but informal,\" so a mirror-image layout has been ruled out. The large felt panel on the wall is fixed. A small panel in the same color and texture, with the same width and half the height, will also hang at the level shown. Treat visual weight like weights on a seesaw that pivots at the wall's centerline. Which position for the small panel gives the BEST balance?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-1-lounge-elevation.svg",
+      "alt": "Elevation of a blank wall 32 feet wide with a dashed centerline and a scale in feet from the centerline. A large dark panel, 4 feet wide and 6 feet high, is centered 6 feet left of the centerline. Four possible positions for a small panel, 4 feet wide and 3 feet high, are marked: Position 1 is centered 12 feet left, Position 2 on the centerline, Position 3 at 6 feet right and Position 4 at 12 feet right.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Position 1, 12 feet left of the centerline",
+          "shape": {
+            "x": 70,
+            "y": 120,
+            "w": 80,
+            "h": 60
+          },
+          "rationale": "This adds weight to the side that is already heavier."
+        },
+        {
+          "id": "2",
+          "label": "Position 2, on the centerline",
+          "shape": {
+            "x": 310,
+            "y": 120,
+            "w": 80,
+            "h": 60
+          },
+          "rationale": "A panel at the pivot has no effect on either side, so the wall still looks heavy on the left."
+        },
+        {
+          "id": "3",
+          "label": "Position 3, 6 feet right of the centerline",
+          "shape": {
+            "x": 430,
+            "y": 120,
+            "w": 80,
+            "h": 60
+          },
+          "rationale": "Equal distances balance equal weights. This panel has half the area, so the left side still wins."
+        },
+        {
+          "id": "4",
+          "label": "Position 4, 12 feet right of the centerline",
+          "shape": {
+            "x": 550,
+            "y": 120,
+            "w": 80,
+            "h": 60
+          },
+          "rationale": "Half the weight at twice the distance offsets the large panel without a mirror image."
+        }
+      ],
+      "width": 700,
+      "height": 340
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "Visual balance depends on weight and position. With color and texture the same, half the area reads as about half the weight, so it needs about twice the distance on the opposite side. The large panel is 6 feet left of center, so the small one belongs about 12 feet to the right. The result is asymmetrical, which suits an informal room. In practice the designer then adjusts by eye.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Balance; Asymmetrical Balance",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997), older guide",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.4 to 4.5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched and arithmetic recomputed; sources reopened."
+    }
+  },
+  {
+    "id": "SC-2111",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A barber shop is moving into a basement with a flat, low ceiling that cannot be raised. The approved intent is that the shop should \"feel taller and lighter than it is.\" Which wall and ceiling scheme BEST supports the intent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Narrow vertical wood strips from floor to ceiling, with a pale ceiling",
+        "rationale": "Vertical lines lead the eye upward, and a pale ceiling seems higher."
+      },
+      {
+        "id": "b",
+        "text": "Vertical wood strips to shoulder height, with a deep blue ceiling above",
+        "rationale": "The strips stop well short of the ceiling, and the dark ceiling seems to come down."
+      },
+      {
+        "id": "c",
+        "text": "A wide dark band around the walls at chair height, with a pale ceiling",
+        "rationale": "The pale ceiling helps, but the strong horizontal band makes the room look lower and wider."
+      },
+      {
+        "id": "d",
+        "text": "Long dark shelves in stacked rows, with a charcoal ceiling to hide its edges",
+        "rationale": "Horizontal rows and a dark ceiling both make the room look lower. The dark surfaces also work against \"lighter.\""
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Line and value change how high a room seems. Vertical lines tend to make a space look taller, and horizontal lines tend to make it look lower. A light ceiling seems higher than a dark one. Here both choices need to work in the same direction.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Line",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997), older guide",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.8 to 4.9"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2112",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "Residents of a co-housing building gave 60 dining chairs in many shapes and colors to their shared dining room. The approved intent is \"every household can spot its own chair, but the room looks like one family.\" In the schematic sketch, the chairs, five table finishes and three rug patterns look chaotic. Which revision BEST meets the intent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace the donated chairs with one simple wood chair, stained to match the tables",
+        "rationale": "The room would look unified, but every chair would be the same, so no household could spot its own."
+      },
+      {
+        "id": "b",
+        "text": "Add a striped wall covering that includes every color found on the chairs",
+        "rationale": "A busy pattern adds one more competing element. It does not give the pieces a trait in common."
+      },
+      {
+        "id": "c",
+        "text": "Group the chairs by household, each on its own rug with a matching table",
+        "rationale": "This breaks the room into separate sets. Each household would stand out, but the whole would not read as one."
+      },
+      {
+        "id": "d",
+        "text": "Keep the chair shapes, and paint all the chair legs and tables one color",
+        "rationale": "A repeated color ties the pieces together, while the different shapes and seats still set each chair apart."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Harmony comes from something shared, such as a color, shape or material. It does not require identical pieces. Repeating one trait unifies the room, and the remaining differences give the variety that the residents asked for.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Harmony and Unity",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997), older guide",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.5 to 4.6"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-2113",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The approved intent for a winery tasting room is that guests who stop at point P, just inside the entry, can see the whole front of the tasting bar. Full-height items block the view. The dashed display is only 30 inches high. The plan shows five possible places for the bar. Which place meets the intent?",
+    "exhibit": {
+      "file": "exhibits/bank-sc-1-tasting-room.svg",
+      "alt": "Plan of a room 62 feet wide and 40 feet deep. Distances are measured from the left wall and from the bottom wall. The entry is in the bottom wall, 17 feet from the left. Point P is 17 feet from the left and 3 feet up. Full-height items: a wall from the left wall to 11 feet, about 23 feet up; a chimney from 21 to 28 feet across and 13 to 19 feet up; a stair enclosure from 38 to 52 feet across and 21.5 to 30 feet up; and shelving at 41 feet across, from the bottom wall to 7 feet up. A display 30 inches high stands from 32.5 to 40 feet across and 11 to 15 feet up. Possible bar places are each 10 feet wide and 4 feet deep. Place 1: 52 to 62 feet across, 2 to 6 feet up. Place 2: 52 to 62 feet across, 15 to 19 feet up. Place 3: 52 to 62 feet across, 34 to 38 feet up. Place 4: 21 to 31 feet across, 34 to 38 feet up. Place 5: 2 to 12 feet across, 34 to 38 feet up.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Place 1, lower right corner",
+          "shape": {
+            "x": 560,
+            "y": 380,
+            "w": 100,
+            "h": 40
+          },
+          "rationale": "The full-height shelving stands directly between point P and this bar."
+        },
+        {
+          "id": "2",
+          "label": "Place 2, middle of the right wall",
+          "shape": {
+            "x": 560,
+            "y": 250,
+            "w": 100,
+            "h": 40
+          },
+          "rationale": "Sight lines from point P to every part of this bar pass below the chimney and stair on the plan and above the shelving. Only the low display is in the way, and guests see over it."
+        },
+        {
+          "id": "3",
+          "label": "Place 3, upper right corner",
+          "shape": {
+            "x": 560,
+            "y": 60,
+            "w": 100,
+            "h": 40
+          },
+          "rationale": "The chimney and the stair enclosure stand between point P and this corner."
+        },
+        {
+          "id": "4",
+          "label": "Place 4, top wall left of center",
+          "shape": {
+            "x": 250,
+            "y": 60,
+            "w": 100,
+            "h": 40
+          },
+          "rationale": "The left end is in view, but the chimney hides the rest of the bar."
+        },
+        {
+          "id": "5",
+          "label": "Place 5, upper left corner",
+          "shape": {
+            "x": 60,
+            "y": 60,
+            "w": 100,
+            "h": 40
+          },
+          "rationale": "The full-height wall on the left side hides most of this bar from point P."
+        }
+      ],
+      "width": 700,
+      "height": 480
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "Draw straight lines from the viewing point to both ends of each bar. If a full-height item crosses the area between the lines, part of the bar is hidden. Low items on the plan do not block a standing person's view, so check heights as well as outlines. This test puts the plan into the terms of what people will see.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Depth Perception",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Components of Interior Design",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22",
+        "page": "Principle 7, guideline 7a"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; sight lines to every edge of each bar computed; sources reopened."
+    }
+  },
+  {
+    "id": "SC-2114",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A board game cafe occupies one large room. The approved intent says the teaching area must \"read as its own place.\" Staff at the counter must be able to see every table, and the floor must stay level so that any guest can sit anywhere. Which refinement BEST meets the intent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A row of tall bookcases between the teaching area and the other tables",
+        "rationale": "The area would feel separate, but the bookcases would hide tables from the counter."
+      },
+      {
+        "id": "b",
+        "text": "A lower ceiling panel with its own lighting, over a different floor finish",
+        "rationale": "The ceiling, light and floor mark out the area, and nothing blocks the view or changes the floor level."
+      },
+      {
+        "id": "c",
+        "text": "A platform two steps up, with an open railing along its front edge",
+        "rationale": "A level change marks the area clearly, but the intent calls for a level floor that any guest can use."
+      },
+      {
+        "id": "d",
+        "text": "The same tables and lighting, with a small sign on the wall that names the area",
+        "rationale": "A sign gives the area a name, but the space itself would look like the rest of the room."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Walls are only one way to define space. A change in ceiling height, light or floor finish can mark a zone while the room stays open. The best choice here also satisfies the two limits, a clear view and a level floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Components of Interior Design",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Lighting and Color",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2115",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The approved intent for a bridal salon's meeting room is \"a snug, private talk.\" The test room is small, with warm colors and low lighting. It has plaster walls, a stone floor and a glass-topped table. The client sits down, talks for a while and says, \"It looks snug, but it feels like a big empty hall.\" Voices ring after each sentence. Which revision is MOST likely to fix the problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A darker wall color and lights hung lower over the table",
+        "rationale": "These make a room look closer, but the client already says that the room looks snug."
+      },
+      {
+        "id": "b",
+        "text": "Larger chairs and a longer table, to leave less open floor",
+        "rationale": "Fuller furnishing changes the look. Plaster, glass and stone would still reflect the voices."
+      },
+      {
+        "id": "c",
+        "text": "Thick carpet and fabric wall panels in the same colors",
+        "rationale": "Soft surfaces absorb sound, so voices stop ringing and the sound agrees with the snug look."
+      },
+      {
+        "id": "d",
+        "text": "Dimmer lamps with a warmer color, on a separate wall switch",
+        "rationale": "The light already supports the intent. The conflict comes from what people hear."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "People judge a space with all their senses. Echo suggests a large, formal space, so it contradicts a room that looks small and private. Find the cue that does not match the intent, and change that one.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "40"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2116",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A butterfly house board loves the schematic plan, in which planting beds form a spiral. The approved intent is that visitors \"feel drawn inward, step by step.\" The beds are 6 feet high. A board member asks the designer to perfect the spiral on the plan. What should the designer do FIRST to refine the scheme?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adjust the curve until the beds form an exact spiral on the plan",
+        "rationale": "Visitors never see the plan from above. A more exact shape may not change what they feel at all."
+      },
+      {
+        "id": "b",
+        "text": "Add a paving pattern on the path that repeats the spiral shape",
+        "rationale": "A walker sees only a short stretch of paving at a time, and it is not yet known what the route lacks."
+      },
+      {
+        "id": "c",
+        "text": "Color the plan so that the board can follow the spiral more easily",
+        "rationale": "This helps the board admire the drawing. It does not show whether visitors would feel drawn inward."
+      },
+      {
+        "id": "d",
+        "text": "Sketch what a visitor would see at several points along the path",
+        "rationale": "The intent is about what people sense as they walk, so eye-level views in sequence are the first real test of it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A shape that is strong on paper can be invisible to people inside the space. Check an intent about experience from where the visitor stands, one point after another. Then change the beds, openings and views that fail the test.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Plan Arrangement",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Balance",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2117",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is laying out one directional sign for a hallway junction in a swim and gym center. The sign has one arrow for each direction and holds four names. In each arrow group, the most visited place goes first. The place with the fewest visitors is left off, because it has its own sign farther along. Visitors each day:\nPool, to the left: 540\nParty rooms, to the left: 95\nGym, to the right: 610\nLockers, to the right: 330\nBoard office, to the right: 6\nPlace each name.",
+    "exhibit": {
+      "file": "exhibits/bank-sc-1-direction-sign.svg",
+      "alt": "A blank directional sign with two halves. The top half has an arrow pointing left and two empty lines, Zone A above Zone B. The bottom half has an arrow pointing right and two empty lines, Zone C above Zone D. Beside the sign is a separate box headed Not on this sign, Zone E.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, left arrow, first line",
+          "shape": {
+            "x": 155,
+            "y": 70,
+            "w": 260,
+            "h": 44
+          },
+          "rationale": "Pool. It is the busiest place to the left."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, left arrow, second line",
+          "shape": {
+            "x": 155,
+            "y": 138,
+            "w": 260,
+            "h": 44
+          },
+          "rationale": "Party rooms. They are to the left and have fewer visitors than the pool."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, right arrow, first line",
+          "shape": {
+            "x": 155,
+            "y": 226,
+            "w": 260,
+            "h": 44
+          },
+          "rationale": "Gym. It is the busiest place to the right."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, right arrow, second line",
+          "shape": {
+            "x": 155,
+            "y": 294,
+            "w": 260,
+            "h": 44
+          },
+          "rationale": "Lockers. They are to the right and come second to the gym."
+        },
+        {
+          "id": "E",
+          "label": "Zone E, box beside the sign, not on this sign",
+          "shape": {
+            "x": 475,
+            "y": 162,
+            "w": 190,
+            "h": 48
+          },
+          "rationale": "Board office. It has only 6 visitors a day and a sign of its own farther along."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "gym",
+          "label": "Gym"
+        },
+        {
+          "id": "board",
+          "label": "Board office"
+        },
+        {
+          "id": "party",
+          "label": "Party rooms"
+        },
+        {
+          "id": "lockers",
+          "label": "Lockers"
+        },
+        {
+          "id": "pool",
+          "label": "Pool"
+        }
+      ],
+      "width": 700,
+      "height": 380
+    },
+    "answer": {
+      "placements": {
+        "pool": "A",
+        "party": "B",
+        "gym": "C",
+        "lockers": "D",
+        "board": "E"
+      }
+    },
+    "explanation": "Group places that lie in the same direction under one arrow, then rank each group by how many people need it. Party rooms stay on the sign even though Lockers and Gym are busier, because they are the second destination on the left. Leaving out a place that few people seek keeps the sign quick to read.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9: Interior Signs (pages dated December 2012)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-2-4 to 9-2-5, 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "63"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2118",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Overhead signs in a sports arena concourse must be readable from the stair where fans first choose a direction. On a plan drawn at 1/8 inch = 1 foot 0 inches, the stair is 10 1/2 inches from the sign. For this exercise, the project's sign rule calls for 1 inch of letter height for every 24 feet of viewing distance. What letter height does the rule call for?",
+    "answer": {
+      "value": 3.5,
+      "unit": "inches",
+      "rounding": "Enter the answer to one decimal place.",
+      "tolerance": 0
+    },
+    "explanation": "Letter size depends on the distance from which the sign must be read, so start at the point where people decide. Convert the plan measurement to real feet, then apply the project's rule. The distance that counts is from the stair to the sign, not from directly below the sign.",
+    "steps": [
+      "Plan scale: 1/8 inch = 1 foot, so 1 inch = 8 feet",
+      "Viewing distance: 10.5 x 8 = 84 feet",
+      "Letter height: 84 / 24 = 3.5 inches"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9: Interior Signs (pages dated December 2012)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-2-7"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched and arithmetic recomputed; sources reopened."
+    }
+  },
+  {
+    "id": "SC-2119",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A ballroom sits above a parking garage. The schematic sign plan leads guests from the garage elevator to the ballroom, with one sign at each of two hallway junctions. In a walk-through, testers reach the ballroom easily. On the way back to the garage, they take wrong turns at both junctions. Which refinement BEST solves the problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make the two existing signs larger and brighter, in the same places",
+        "rationale": "The signs work for arriving guests. People who are leaving come from the other side and need a different message."
+      },
+      {
+        "id": "b",
+        "text": "Post a map of both levels beside the elevator in the garage",
+        "rationale": "Guests would see it as they arrive, hours before they have to find the way back."
+      },
+      {
+        "id": "c",
+        "text": "Add a garage sign at each junction that faces guests as they leave",
+        "rationale": "Testers go wrong at the junctions while leaving, so direction is needed there, facing the way they walk."
+      },
+      {
+        "id": "d",
+        "text": "Print the route to the ballroom on the back of each event ticket",
+        "rationale": "This repeats the route that already works and gives no help with the way out."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "People use a route in both directions, and a junction can be clear one way and confusing the other. Check every decision point as if arriving and then as if leaving, and place signs so that they face the person who must choose.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9: Interior Signs (pages dated December 2012)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-2-6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2120",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-261",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The operator now wants a coffee kiosk, 8 feet high, in the hall. The dashed boxes on the plan show four possible places. Each has power and enough room for a line of customers. Which place BEST fits the approved goals and concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "K1, in the middle of the hall",
+        "rationale": "It stands straight ahead of the entry, so the first thing people see is the kiosk and not the mountain."
+      },
+      {
+        "id": "b",
+        "text": "K2, against the window wall",
+        "rationale": "It covers part of the mountain view and stands in line with the entry."
+      },
+      {
+        "id": "c",
+        "text": "K3, in front of the Summit Tram gate",
+        "rationale": "It crowds the gate that newcomers are looking for and narrows the way to it."
+      },
+      {
+        "id": "d",
+        "text": "K4, against the entry wall",
+        "rationale": "It leaves the view from the entry, the walking routes and both gates clear."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "New requests are tested against the approved concept. The mountain must be the first thing people see, and the two gates must be easy to reach. Only the place on the entry wall keeps the view and the routes open while still giving the operator a kiosk.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 21, Design Intent",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2121",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-261",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The draft scheme has one sign over each gate. The letters cannot be read from the entry, and newcomers would stop inside the door, unsure which way to go. The budget allows ONE more overhead sign. It would hang above the view to the mountain. Where would it help newcomers MOST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Where the two routes split, facing people who come from the entry",
+        "rationale": "This is where newcomers must choose left or right, so the information arrives when they need it."
+      },
+      {
+        "id": "b",
+        "text": "On the wall above the entry doors, facing into the hall",
+        "rationale": "People coming in have their backs to this wall. They would not see the sign."
+      },
+      {
+        "id": "c",
+        "text": "Halfway along the route to the Summit Tram, facing the ticket counter",
+        "rationale": "Only people who have already turned right would pass it. Riders for the Ridge Tram would get no help."
+      },
+      {
+        "id": "d",
+        "text": "Over the seating nearest the Ridge Tram, facing the windows",
+        "rationale": "It faces away from the entry and is off the route, so newcomers would miss it at the moment of choice."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Directional signs belong at decision points, facing the people who must decide. The signs at the gates confirm arrival. They cannot do the work of a sign at the place where the routes divide.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9: Interior Signs (pages dated December 2012)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-2-1, 9-2-5 to 9-2-6"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Directional Signage",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2122",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-261",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The draft scheme uses the same bright orange on the columns, the seats, the ticket counter and both gate frames. In a sketch from the entry, the gates do not stand out. Which revision of the orange BEST supports the approved goals?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use orange, red, yellow and blue, one color for each kind of element",
+        "rationale": "Four strong colors compete with each other, so the gates are still not the clear leader. The hall also becomes less calm."
+      },
+      {
+        "id": "b",
+        "text": "Use orange for the gate frames only, and quiet neutral colors elsewhere",
+        "rationale": "The one strong color now marks the two places people must find. The quiet background also helps the hall feel calm."
+      },
+      {
+        "id": "c",
+        "text": "Use neutral colors everywhere, so that the mountain gives the only color",
+        "rationale": "The view gains, but the gates lose the contrast that would help newcomers find them."
+      },
+      {
+        "id": "d",
+        "text": "Use orange for the columns only, so that they mark the corners of the hall",
+        "rationale": "The color would draw attention to the columns, which nobody needs to find."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Emphasis comes from contrast with the surroundings. A color that appears everywhere marks nothing. Keep the strongest contrast for the elements that serve the main goal, and let the rest act as background.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997), older guide",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  },
+  {
+    "id": "SC-2123",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-261",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The operator asks, \"How will we know that the first goal is met before we build anything?\" The project is still in schematic design, and a simple walk-through model of the hall is available. Which test gives the BEST evidence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask regular commuters to try the model and rate how clear the route feels",
+        "rationale": "Commuters already know the way. Their ratings say little about someone who has never been there."
+      },
+      {
+        "id": "b",
+        "text": "Ask the operator's board to compare the plan with airport halls that it likes",
+        "rationale": "Opinions about other buildings do not show whether newcomers can find a gate in this one."
+      },
+      {
+        "id": "c",
+        "text": "Ask people who have never used the station to find a gate, and watch where they hesitate",
+        "rationale": "It uses the right people and the real task. It also shows which spots need work while changes are still easy."
+      },
+      {
+        "id": "d",
+        "text": "Ask ticket staff to count requests for directions during the first month after opening",
+        "rationale": "This is useful feedback later, but it comes after the hall is built."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A goal is tested by watching the intended users do the task it describes. The first goal is about newcomers finding the right gate without asking, so newcomers must do the finding. A rough model is enough in schematic design, when problems cost little to fix.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service, 2019)",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22",
+        "page": "8 and 42"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited sources reopened and support the answer."
+    }
+  }
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect width="700" height="300" fill="#ffffff"/>
+<text x="350" y="32" text-anchor="middle" font-size="18" font-weight="600">Schematic review: what happens to each comment</text>
+<g fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5">
+<rect x="20" y="55" width="322" height="105"/><rect x="358" y="55" width="322" height="105"/>
+<rect x="20" y="178" width="322" height="105"/><rect x="358" y="178" width="322" height="105"/>
+</g>
+<g text-anchor="middle">
+<text x="181" y="80">Refine the schematic now</text>
+<text x="519" y="80">Ask the owners to decide</text>
+<text x="181" y="203">Hold for design development</text>
+<text x="519" y="203">No change: already in the scheme</text>
+</g>
+</svg>

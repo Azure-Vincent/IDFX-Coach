@@ -1,0 +1,18 @@
+[
+  {
+    "id": "VG-261",
+    "title": "Aerial tram base station",
+    "scenario": [
+      "An aerial tram company is renovating the base station where riders buy tickets and wait. Two trams leave from the same hall. The Ridge Tram serves people who live and work on the ridge. The Summit Tram serves mostly visitors.",
+      "The operator has approved three goals, in this order. First, a newcomer finds the right gate without asking. Second, the hall feels calm even when it is full. Third, regular commuters can walk straight through.",
+      "The operator has also approved the concept: \"The mountain is the landmark. It is the first thing you see when you come in.\" Large windows fill most of the north wall.",
+      "The project is in schematic design. The exhibit shows the draft plan. The gates, windows, entry and columns cannot move. Seats, signs, colors and any new kiosk are still open."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-sc-1-tram-station.svg",
+      "alt": "Plan of a rectangular waiting hall with north at the top. Windows with a mountain view fill most of the north wall. The entry is in the middle of the south wall. The gate for the Ridge Tram is in the middle of the west wall, and the gate for the Summit Tram is in the middle of the east wall. A dotted walking route runs north from the entry, splits in two before the center of the hall, and runs west to one gate and east to the other. The ticket counter is on the south wall, west of the entry. Seating stands in rows between the center and each gate, north of the routes. Four columns stand near the corners. Dashed boxes mark four possible kiosk places: K1 in the middle of the hall, straight ahead of the entry; K2 at the middle of the window wall; K3 directly in front of the Summit Tram gate; K4 against the south wall, east of the entry.",
+      "width": 700,
+      "height": 480
+    }
+  }
+]

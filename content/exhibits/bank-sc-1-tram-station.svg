@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="480" fill="#ffffff"/>
+<text x="350" y="24" text-anchor="middle">Mountain view</text>
+<rect x="30" y="40" width="640" height="390" fill="#1d2624"/>
+<rect x="40" y="50" width="620" height="370" fill="#ffffff"/>
+<rect x="110" y="38" width="480" height="14" fill="#ffffff"/>
+<path d="M110 40V50M590 40V50M110 42H590M110 48H590M230 40V50M350 40V50M470 40V50" stroke="#1d2624" stroke-width="1.5" fill="none"/>
+<rect x="28" y="190" width="14" height="60" fill="#ffffff"/><rect x="658" y="190" width="14" height="60" fill="#ffffff"/>
+<path d="M30 190H40M30 250H40M660 190H670M660 250H670" stroke="#1d2624" stroke-width="2"/>
+<rect x="315" y="418" width="70" height="14" fill="#ffffff"/>
+<path d="M315 420V430M385 420V430" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="450" text-anchor="middle">Entry</text>
+<text x="48" y="182">Gate: Ridge Tram</text><text x="652" y="182" text-anchor="end">Gate: Summit Tram</text>
+<rect x="110" y="386" width="140" height="26" fill="#dfe5e3" stroke="#1d2624" stroke-width="1.5"/><text x="180" y="404" text-anchor="middle">Ticket counter</text>
+<g fill="#1d2624"><rect x="160" y="100" width="12" height="12"/><rect x="528" y="100" width="12" height="12"/><rect x="160" y="350" width="12" height="12"/><rect x="528" y="350" width="12" height="12"/></g>
+<g fill="#dfe5e3" stroke="#7b8984"><rect x="180" y="205" width="80" height="16"/><rect x="180" y="240" width="80" height="16"/><rect x="180" y="275" width="80" height="16"/><rect x="430" y="205" width="80" height="16"/><rect x="430" y="240" width="80" height="16"/><rect x="430" y="275" width="80" height="16"/></g>
+<text x="220" y="197" text-anchor="middle">Seating</text><text x="470" y="197" text-anchor="middle">Seating</text>
+<path d="M350 412V325M350 325H75V220H45M350 325H625V220H655" fill="none" stroke="#1d2624" stroke-width="2" stroke-dasharray="3 6"/>
+<path d="M68 243L48 222M48 222" stroke="none"/>
+<g fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 4"><rect x="310" y="215" width="80" height="50"/><rect x="310" y="58" width="80" height="40"/><rect x="575" y="200" width="78" height="50"/><rect x="430" y="366" width="80" height="48"/></g>
+<g text-anchor="middle" font-weight="600" font-size="16"><text x="350" y="246">K1</text><text x="350" y="84">K2</text><text x="614" y="231">K3</text><text x="470" y="396">K4</text></g>
+<g><path d="M40 466H80" stroke="#1d2624" stroke-width="2" stroke-dasharray="3 6"/><text x="88" y="471">Walking routes</text><rect x="210" y="457" width="28" height="16" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 4"/><text x="246" y="471">Possible kiosk places</text></g>
+<g transform="translate(640 462)"><path d="M0 12V-10M-6 -2L0 -12L6 -2" fill="none" stroke="#1d2624" stroke-width="2"/><text x="12" y="6">N</text></g>
+</svg>

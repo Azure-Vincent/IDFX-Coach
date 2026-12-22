@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="480" fill="#ffffff"/>
+<rect x="30" y="30" width="640" height="420" fill="#1d2624"/>
+<rect x="40" y="40" width="620" height="400" fill="#ffffff"/>
+<rect x="185" y="438" width="50" height="14" fill="#ffffff"/>
+<path d="M185 440v-0M185 452V440M235 452V440" stroke="#1d2624" stroke-width="2"/>
+<path d="M235 445V495" stroke="none"/>
+<text x="210" y="468" text-anchor="middle">Entry</text>
+<g fill="#7b8984" stroke="#1d2624" stroke-width="1.5">
+<rect x="40" y="205" width="110" height="12"/>
+<rect x="250" y="250" width="70" height="60"/>
+<rect x="420" y="140" width="140" height="85"/>
+<rect x="450" y="370" width="12" height="70"/>
+</g>
+<text x="95" y="198" text-anchor="middle">Wall</text>
+<text x="285" y="285" text-anchor="middle" fill="#ffffff">Chimney</text>
+<text x="490" y="188" text-anchor="middle" fill="#ffffff">Stair enclosure</text>
+<text x="442" y="430" text-anchor="end">Shelving</text>
+<rect x="365" y="290" width="75" height="42" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="402" y="316" text-anchor="middle">Display</text>
+<circle cx="210" cy="410" r="6" fill="#1d2624"/><text x="222" y="415" font-weight="600">P</text>
+<g font-size="14">
+<rect x="180" y="118" width="22" height="13" fill="#7b8984" stroke="#1d2624"/><text x="210" y="130">Full height</text>
+<rect x="180" y="146" width="22" height="13" fill="#ffffff" stroke="#1d2624" stroke-dasharray="4 3"/><text x="210" y="158">30 in high</text>
+</g>
+</svg>

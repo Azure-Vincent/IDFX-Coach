@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="340" fill="#ffffff"/>
+<text x="350" y="26" text-anchor="middle" font-size="16" font-weight="600">Wall elevation</text>
+<rect x="30" y="60" width="640" height="190" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5"/>
+<line x1="350" y1="44" x2="350" y2="270" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="14 4 3 4"/>
+<rect x="190" y="90" width="80" height="120" fill="#4a5552" stroke="#1d2624" stroke-width="1.5"/>
+<text x="230" y="146" text-anchor="middle" fill="#ffffff">Large</text><text x="230" y="164" text-anchor="middle" fill="#ffffff">panel</text>
+<line x1="30" y1="270" x2="670" y2="270" stroke="#1d2624" stroke-width="1.5"/>
+<g stroke="#1d2624" stroke-width="1.5">
+<path d="M30 264v12M70 264v12M110 264v12M150 264v12M190 264v12M230 264v12M270 264v12M310 264v12M350 264v12M390 264v12M430 264v12M470 264v12M510 264v12M550 264v12M590 264v12M630 264v12M670 264v12"/>
+</g>
+<g text-anchor="middle">
+<text x="30" y="292">16</text><text x="110" y="292">12</text><text x="150" y="292">10</text><text x="190" y="292">8</text><text x="230" y="292">6</text><text x="270" y="292">4</text><text x="310" y="292">2</text><text x="350" y="292">0</text><text x="390" y="292">2</text><text x="430" y="292">4</text><text x="470" y="292">6</text><text x="510" y="292">8</text><text x="550" y="292">10</text><text x="590" y="292">12</text><text x="630" y="292">14</text><text x="670" y="292">16</text><text x="70" y="292">14</text>
+<text x="350" y="320">Feet from the centerline of the wall</text>
+</g>
+</svg>

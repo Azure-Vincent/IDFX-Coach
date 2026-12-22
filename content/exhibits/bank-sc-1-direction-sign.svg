@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect width="700" height="380" fill="#ffffff"/>
+<text x="235" y="32" text-anchor="middle" font-weight="600">Directional sign</text>
+<rect x="30" y="48" width="410" height="312" rx="6" fill="#eef1f0" stroke="#1d2624" stroke-width="2.5"/>
+<line x1="30" y1="204" x2="440" y2="204" stroke="#1d2624" stroke-width="1.5"/>
+<g stroke="#1d2624" stroke-width="7" fill="none" stroke-linecap="square">
+<path d="M110 126H60M80 104L58 126L80 148"/>
+<path d="M60 282H110M90 260L112 282L90 304"/>
+</g>
+<g fill="#ffffff" stroke="#7b8984" stroke-width="1.5">
+<rect x="150" y="66" width="270" height="52"/><rect x="150" y="134" width="270" height="52"/>
+<rect x="150" y="222" width="270" height="52"/><rect x="150" y="290" width="270" height="52"/>
+</g>
+<text x="570" y="130" text-anchor="middle" font-weight="600">Not on this sign</text>
+<rect x="470" y="146" width="200" height="80" fill="#ffffff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>
