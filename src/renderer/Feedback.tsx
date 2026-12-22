@@ -1,3 +1,4 @@
+import { pageLabel } from './view'
 import { useEffect, useRef, type ReactNode } from 'react'
 import type { Question, SessionItem } from '../core/types'
 import { letter } from './QuestionInput'
@@ -27,7 +28,7 @@ export function Feedback({ question: q, item, last, onNext, children }: { questi
     {q.steps && <ol>{q.steps.map(s => <li key={s}>{s}</li>)}</ol>}
     {rows.length > 0 && <dl>{rows.map(x => <div key={x.key}><dt>{x.name}{q.type !== 'drag_place' && x.right && <span className="good"> Right answer</span>}{x.chosen && <span className={x.right ? 'good' : 'bad'}>{q.type !== 'drag_place' && x.right ? ', ' : ' '}{q.type === 'drag_place' ? 'You placed this correctly' : x.right ? 'your choice' : 'Your choice'}</span>}{x.yours && <span className="bad"> You placed {x.yours} here</span>}</dt><dd>{x.text}</dd></div>)}</dl>}
     <h3>Source</h3>
-    {q.sources.length ? <ul>{q.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, p. ${s.page}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul> : <p>No source has been checked for this sample yet.</p>}
+    {q.sources.length ? <ul>{q.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, ${pageLabel(s.page)}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul> : <p>No source has been checked for this sample yet.</p>}
     {q.codeRefs?.map(c => <p key={c.section}>{c.code} {c.edition}, {c.section}: {c.statement}{!c.confirmedOn && ' Not yet confirmed in the exam edition.'}</p>)}
     <p className="soft">Question {q.id}, {q.status === 'verified' ? 'verified' : 'not verified'}</p>
     {children}

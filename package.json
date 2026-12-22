@@ -13,6 +13,7 @@
     "test": "vitest run",
     "test:app": "node scripts/app-test.mjs",
     "test:study": "node scripts/app-test-study.mjs",
+    "test:faults": "node scripts/app-test-faults.mjs",
     "dist:win": "npm run build && electron-builder --win --publish never && node scripts/check-package.mjs"
   },
   "devDependencies": {

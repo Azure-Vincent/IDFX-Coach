@@ -54,15 +54,21 @@ export function previews(state: CardState | undefined, cardId: string, now: Date
 }
 
 /** The cards for now, by kind. `queue` puts them in order. */
-function sort(cards: Flashcard[], history: History, now: Date, newPerDay: number, area?: AreaId) {
+function sort(cards: Flashcard[], history: History, now: Date, newPerDay: number, area?: AreaId, testDate?: string) {
   const ready = cards.filter(c => c.status === 'verified')
-  const seen = ready.filter(c => history.cards[c.id] && (!area || c.area === area))
-    .sort((a, b) => Date.parse(history.cards[a.id]!.due) - Date.parse(history.cards[b.id]!.due))
+  const today = localDay(now)
+  // A card rated before the test date was set can be due after it. It comes up by the test date instead, once.
+  const dueAt = (c: Flashcard) => {
+    const s = history.cards[c.id]!, at = Date.parse(s.due)
+    if (!testDate || testDate < today || (testDate === today && String(parse(s).last_review).slice(0, 10) >= today)) return at
+    return Math.min(at, midnight(testDate).getTime())
+  }
+  const seen = ready.filter(c => history.cards[c.id] && (!area || c.area === area)).sort((a, b) => dueAt(a) - dueAt(b))
   const learning = seen.filter(c => isLearning(history.cards[c.id]!))
-  const isDue = (c: Flashcard) => Date.parse(history.cards[c.id]!.due) <= now.getTime()
+  const isDue = (c: Flashcard) => dueAt(c) <= now.getTime()
 
   // New cards: the daily limit covers all areas, and the least introduced area goes first.
-  const today = localDay(now), firstDay = new Map<string, string>()
+  const firstDay = new Map<string, string>()
   for (const r of history.cardReviews) if (!firstDay.has(r.cardId)) firstDay.set(r.cardId, r.day)
   const areas = [...new Set(ready.map(c => c.area))].map(id => {
     const mine = ready.filter(c => c.area === id)
@@ -76,28 +82,28 @@ function sort(cards: Flashcard[], history: History, now: Date, newPerDay: number
     if (!next) break
     fresh.push(next.unseen.shift()!); next.today++; next.total++
   }
-  return { due: seen.filter(c => !isLearning(history.cards[c.id]!) && isDue(c)), later: seen.filter(c => !isLearning(history.cards[c.id]!) && !isDue(c)), steps: learning.filter(isDue), waiting: learning.filter(c => !isDue(c)), fresh, unseen }
+  return { due: seen.filter(c => !isLearning(history.cards[c.id]!) && isDue(c)), later: seen.filter(c => !isLearning(history.cards[c.id]!) && !isDue(c)), steps: learning.filter(isDue), waiting: learning.filter(c => !isDue(c)), fresh, unseen, dueAt }
 }
 
 /**
  * What to study now: learning steps whose minutes are up, due cards (most overdue first), new cards mixed across areas,
  * then learning cards still waiting on their minutes, so a sitting never stalls on a timer.
  */
-export function queue(cards: Flashcard[], history: History, now: Date, newPerDay = 10, area?: AreaId): Flashcard[] {
-  const s = sort(cards, history, now, newPerDay, area)
+export function queue(cards: Flashcard[], history: History, now: Date, newPerDay = 10, area?: AreaId, testDate?: string): Flashcard[] {
+  const s = sort(cards, history, now, newPerDay, area, testDate)
   return [...s.steps, ...s.due, ...s.fresh, ...s.waiting]
 }
 
 /** How many cards of each kind are in the queue now. */
-export function counts(cards: Flashcard[], history: History, now: Date, newPerDay = 10, area?: AreaId): { due: number; new: number; learning: number } {
-  const s = sort(cards, history, now, newPerDay, area)
+export function counts(cards: Flashcard[], history: History, now: Date, newPerDay = 10, area?: AreaId, testDate?: string): { due: number; new: number; learning: number } {
+  const s = sort(cards, history, now, newPerDay, area, testDate)
   return { due: s.due.length, new: s.fresh.length, learning: s.steps.length + s.waiting.length }
 }
 
 /** The next local day with cards once the queue is empty, and what it brings. Null when nothing is left to schedule. */
-export function nextDue(cards: Flashcard[], history: History, now: Date, newPerDay = 10, area?: AreaId): { day: string; due: number; new: number } | null {
-  const s = sort(cards, history, now, newPerDay, area), tomorrow = addDays(localDay(now), 1)
-  const days = s.later.map(c => localDay(new Date(history.cards[c.id]!.due)))
+export function nextDue(cards: Flashcard[], history: History, now: Date, newPerDay = 10, area?: AreaId, testDate?: string): { day: string; due: number; new: number } | null {
+  const s = sort(cards, history, now, newPerDay, area, testDate), tomorrow = addDays(localDay(now), 1)
+  const days = s.later.map(c => localDay(new Date(s.dueAt(c))))
   const fresh = Math.min(newPerDay, s.unseen - s.fresh.length)
   const day = fresh > 0 ? tomorrow : days[0]
   return day ? { day, due: days.filter(d => d === day).length, new: Math.max(0, fresh) } : null

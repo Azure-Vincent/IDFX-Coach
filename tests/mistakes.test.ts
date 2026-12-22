@@ -17,6 +17,8 @@ describe('mistakes log', () => {
     const log = h([a('x', D1, false), a('x', D2, true), a('x', D2, true)])
     expect(openMistakes([q('x')], log, D2)[0]).toMatchObject({ rightDays: 1, due: false }); expect(openMistakes([q('x')], log, D3)[0]!.due).toBe(true)
   })
+  it('does not count a right answer on the day of the miss', () =>
+    expect(openMistakes([q('x')], h([a('x', D1, false), a('x', D1, true)]), D1)[0]).toMatchObject({ rightDays: 0, dueOn: D2 }))
   it('clears on the third day, across a new year', () => {
     const log = h([a('x', D1, false), a('x', D3, true), a('x', D4, true), a('x', D5, true)])
     expect(openMistakes([q('x')], log, D5)).toEqual([]); expect(clearedMistakes([q('x')], log, D5)).toMatchObject([{ wrongOn: D1, clearedOn: D5 }])

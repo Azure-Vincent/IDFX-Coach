@@ -10,7 +10,7 @@ export interface Mistake {
   /** Local day of the most recent wrong answer, and whether the learner was certain of it */
   wrongOn: string; confident: boolean
   cause?: Cause
-  /** Different local days answered right since then, 0 to 3 */
+  /** Different later days answered right, 0 to 3. The day of the miss does not count, because the answer was just shown */
   rightDays: number
   /** First local day a re-test counts, which is the day after the last answer */
   dueOn: string; due: boolean
@@ -23,7 +23,7 @@ function log(questions: Question[], history: History, today: string) {
   return questions.filter(q => q.status === 'verified' && q.pool !== 'mock').flatMap(question => {
     const all = byQuestion.get(question.id) ?? [], at = all.findLastIndex(a => !a.correct)
     if (at < 0) return []
-    const wrong = all[at]!, right = [...new Set(all.slice(at + 1).map(a => a.day))]
+    const wrong = all[at]!, right = [...new Set(all.slice(at + 1).map(a => a.day).filter(d => d > wrong.day))]
     const dueOn = addDays(all.at(-1)!.day, 1)
     return [{ question, wrongOn: wrong.day, confident: wrong.confidence === 'certain', cause: history.causes[question.id], right, dueOn, due: dueOn <= today }]
   })

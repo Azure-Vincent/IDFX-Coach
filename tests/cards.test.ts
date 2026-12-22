@@ -112,3 +112,16 @@ describe('queue', () => {
     expect(nextDue(cards, h, now)).toEqual({ day: '2026-12-26', due: 2, new: 0 }); expect(nextDue([], h, now)).toBeNull()
   })
 })
+
+describe('a test date set after cards were rated', () => {
+  const card = [{ id: 'a', area: 'EC', status: 'verified' }] as unknown as Flashcard[]
+  const day = (d: string) => new Date(`${d}T12:00:00`)
+  const h = { ...none(), cards: { a: review(undefined, 'a', 'easy', day('2026-12-01')) } }
+  it('brings a later card forward to the test date, once', () => {
+    expect(nextDue(card, h, day('2026-12-01'))!.day > '2026-12-05').toBe(true)
+    expect(nextDue(card, h, day('2026-12-01'), 10, undefined, '2026-12-05')!.day).toBe('2026-12-05')
+    expect(queue(card, h, day('2026-12-05'), 10, undefined, '2026-12-05')).toHaveLength(1)
+    const after = { ...h, cards: { a: review(h.cards.a, 'a', 'good', day('2026-12-05'), '2026-12-05') } }
+    expect(queue(card, after, day('2026-12-05'), 10, undefined, '2026-12-05')).toHaveLength(0)
+  })
+})

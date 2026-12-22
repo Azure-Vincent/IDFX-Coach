@@ -23,6 +23,9 @@ export function sessionOf(questions: Question[], mode: PracticeSession['mode'], 
   return { id: crypto.randomUUID(), mode, ...extra, startedAt: new Date().toISOString(), index: 0, items: questions.map(q => fresh(q, random)) }
 }
 
+/** The session if it has questions left to finish. A finished one can still be saved if the learner left its results by the menu. */
+export const unfinished = (s: PracticeSession | undefined) => s && s.index < s.items.length ? s : undefined
+
 /** Fits a saved session to the current bank. A changed question is asked afresh, or keeps its result if already answered. */
 export function reconcile(s: PracticeSession, all: Map<string, Question>): PracticeSession | null {
   if (!s.items.every(i => all.has(i.questionId))) return null

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { counts, nextDue, previews, queue, RATINGS, review, showDay } from '../../core/cards'
 import { localDay } from '../../core/dates'
 import type { AreaId, Flashcard, Rating } from '../../core/types'
-import type { ViewProps } from '../view'
+import { pageLabel, type ViewProps } from '../view'
 import './cards.css'
 
 const NEW_PER_DAY = 10
@@ -14,7 +14,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
   const [area, setArea] = useState<AreaId | ''>('')
   const [now, setNow] = useState(() => new Date())
   // The card on screen stays put until it is rated, even if the queue changes behind it.
-  const [current, setCurrent] = useState<string | undefined>(() => queue(flashcards, history, now, NEW_PER_DAY)[0]?.id)
+  const [current, setCurrent] = useState<string | undefined>(() => queue(flashcards, history, now, NEW_PER_DAY, undefined, settings.testDate)[0]?.id)
   const [shown, setShown] = useState(false)
   const [seen, setSeen] = useState<string[]>([])
   const [error, setError] = useState('')
@@ -25,14 +25,14 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
   const ready = useMemo(() => flashcards.filter(c => c.status === 'verified'), [flashcards])
   const scope = area || undefined
   const card = ready.find(c => c.id === current)
-  const left = queue(flashcards, history, now, NEW_PER_DAY, scope)
-  const count = counts(flashcards, history, now, NEW_PER_DAY, scope)
+  const left = queue(flashcards, history, now, NEW_PER_DAY, scope, settings.testDate)
+  const count = counts(flashcards, history, now, NEW_PER_DAY, scope, settings.testDate)
   const finished = seen.filter(id => !left.some(c => c.id === id) && (!area || ready.find(c => c.id === id)?.area === area)).length
 
   const choose = (next: AreaId | '') => {
     const at = new Date()
     setArea(next); setNow(at); setShown(false); setError('')
-    setCurrent(queue(flashcards, history, at, NEW_PER_DAY, next || undefined)[0]?.id)
+    setCurrent(queue(flashcards, history, at, NEW_PER_DAY, next || undefined, settings.testDate)[0]?.id)
   }
   const show = () => { focus.current = 'back'; setNow(new Date()); setShown(true) }
   const rate = async (c: Flashcard, rating: Rating) => {
@@ -41,7 +41,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
     const at = new Date()
     try {
       const h = await window.idfx.reviewCard(review(history.cards[c.id], c.id, rating, at, settings.testDate), rating)
-      const rest = queue(flashcards, h, at, NEW_PER_DAY, scope)
+      const rest = queue(flashcards, h, at, NEW_PER_DAY, scope, settings.testDate)
       onHistory(h); setNow(at); setSeen(s => s.includes(c.id) ? s : [...s, c.id])
       // Avoid the same card twice in a row while another is left.
       setCurrent((rest.find(x => x.id !== c.id) ?? rest[0])?.id); setShown(false); focus.current = 'front'
@@ -64,7 +64,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
     if (!shown && (e.key === ' ' || e.key === 'Enter')) {
       if (on?.closest('button, a, summary')) return
       e.preventDefault(); show()
-    } else if (shown && RATINGS[Number(e.key) - 1]) { e.preventDefault(); void rate(card, RATINGS[Number(e.key) - 1]!) }
+    } else if (shown && on?.closest('.flash, .rate') && RATINGS[Number(e.key) - 1]) { e.preventDefault(); void rate(card, RATINGS[Number(e.key) - 1]!) }
   }
   useEffect(() => {
     const press = (e: KeyboardEvent) => keys.current(e)
@@ -75,7 +75,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
   // Left open at the end of the queue, the screen catches up when the learner comes back to it.
   useEffect(() => {
     if (current) return
-    const wake = () => { const at = new Date(); setNow(at); setCurrent(queue(flashcards, history, at, NEW_PER_DAY, scope)[0]?.id) }
+    const wake = () => { const at = new Date(); setNow(at); setCurrent(queue(flashcards, history, at, NEW_PER_DAY, scope, settings.testDate)[0]?.id) }
     window.addEventListener('focus', wake)
     return () => window.removeEventListener('focus', wake)
   }, [current, flashcards, history, scope])
@@ -85,7 +85,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
     <button className="primary" onClick={() => go('lessons')}>Go to lessons</button></div>
 
   const today = localDay(now), areaName = data.exam.areas.find(a => a.id === area)?.name
-  const next = card ? null : nextDue(flashcards, history, now, NEW_PER_DAY, scope)
+  const next = card ? null : nextDue(flashcards, history, now, NEW_PER_DAY, scope, settings.testDate)
   const when = card && shown ? previews(history.cards[card.id], card.id, now, settings.testDate) : null
   const inArea = ready.some(c => !area || c.area === area)
 
@@ -108,7 +108,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
             <h3 ref={back} tabIndex={-1} className="soft">Answer</h3>
             <p className="answer">{card.back}</p>
             <h3>Source</h3>
-            <ul>{card.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, p. ${s.page}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul>
+            <ul>{card.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, ${pageLabel(s.page)}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul>
           </div>}
       </article>
       {when && <fieldset className="rate"><legend>How well did you recall it?</legend>

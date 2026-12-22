@@ -28,6 +28,7 @@ Needs Node.js 22 or later.
 | `npm test` | Scoring, session and database tests |
 | `npm run build` then `npm run test:app` | Drive the real app: every sample by keyboard, crash and resume, accessibility, offline |
 | `npm run build` then `npm run test:study` | Drive the study features: schedule, lesson and check, mistake log, flashcards, weak spots, restart |
+| `npm run build` then `npm run test:faults` | Locked progress file, midnight, stray keys, focus |
 | `npm run dist:win` | Build the Windows installer (run on Windows) |
 
 ## Where things are

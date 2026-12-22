@@ -3,7 +3,7 @@ import { checkQuestions, checkResult, guidebookPages, lessonGroups, openCheck, r
 import { sessionOf } from '../../core/session'
 import type { Lesson } from '../../core/types'
 import { ExhibitImage } from '../QuestionInput'
-import type { ViewProps } from '../view'
+import { pageLabel, type ViewProps } from '../view'
 import { Markdown } from './Markdown'
 import './lessons.css'
 
@@ -100,7 +100,7 @@ function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, aft
 
     <section><h2>Sources</h2><ul className="rows">{l.sources.map((s, i) => {
       const pages = s.id === 'CG' ? guidebookPages(s.page) : []
-      return <li key={i}>{s.title}{s.edition && `, ${s.edition} edition`.replace(/edition edition$/, 'edition')}{s.page && !pages.length && `, p. ${s.page}`}
+      return <li key={i}>{s.title}{s.edition && `, ${s.edition} edition`.replace(/edition edition$/, 'edition')}{s.page && !pages.length && `, ${pageLabel(s.page)}`}
         {pages.length > 0 && <span className="pages">{pages.map(p =>
           <button key={p.label} onClick={() => void openPages(i, p.first)}>Open my PDF at p. {p.label}</button>)}</span>}
         {s.url?.startsWith('https://') && <> <button className="link" aria-label={`Open in browser: ${s.title}`} onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}

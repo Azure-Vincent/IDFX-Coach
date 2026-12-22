@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { buildSession, eligible } from '../core/session'
+import { buildSession, eligible, unfinished } from '../core/session'
 import type { Filters, Mode } from '../core/types'
 import type { ViewProps } from './view'
 
@@ -9,7 +9,7 @@ const LEVELS: [number, string][] = [[1, 'Easier'], [2, 'Medium'], [3, 'Harder']]
 
 export function Home({ data, start, resume }: ViewProps) {
   const [mode, setMode] = useState<Extract<Mode, 'practice' | 'samples'>>('practice')
-  const session = data.sessions[mode]
+  const session = unfinished(data.sessions[mode])
   const [f, setF] = useState<Filters>({ areas: [], types: [], difficulty: [], count: 10 })
   const available = useMemo(() => eligible(data.questions, mode, f).length, [data, mode, f])
   const verified = useMemo(() => eligible(data.questions, 'practice').length, [data])

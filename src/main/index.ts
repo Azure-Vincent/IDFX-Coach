@@ -36,9 +36,10 @@ function start() {
   const links = new Set([...questions, ...lessons, ...flashcards].flatMap(x => [...x.sources.map(s => s.url), ...('codeRefs' in x ? x.codeRefs ?? [] : []).map(c => c.confirmedIn)]))
   store = new Store(join(app.getPath('userData'), 'progress.db'))
 
-  for (const saved of Object.values(store.sessions())) store.saveSession(saved.mode, reconcile(saved, byId))
+  // Fitted to the current questions when read. Nothing is written at start, so a locked file cannot stop the app from opening.
+  const sessions = () => Object.fromEntries(Object.values(store.sessions()).flatMap(s => { const fit = reconcile(s, byId); return fit ? [[s.mode, fit]] : [] }))
 
-  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions, vignettes, lessons, flashcards, exhibits, settings: store.settings(), sessions: store.sessions(), history: store.history(), version: app.getVersion() }))
+  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions, vignettes, lessons, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), version: app.getVersion() }))
   ipcMain.handle('saveSession', (_e, mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
   ipcMain.handle('submit', (_e, s: PracticeSession) => {
     const q = byId.get(s.items[s.index]?.questionId ?? '')
@@ -83,7 +84,12 @@ async function openPdf(s: Settings, page: number): Promise<string | null> {
   main?.once('closed', close)
   w.on('closed', () => { main?.removeListener('closed', close); if (pdf === w) pdf = null })
   try { await w.loadURL(`${pathToFileURL(s.guidebookPath).href}#page=${at}`); return null }
-  catch { if (!w.isDestroyed()) w.destroy(); return 'The PDF could not be opened.' }
+  catch {
+    // A second click replaced this window before it finished loading.
+    if (pdf !== w) return null
+    if (!w.isDestroyed()) w.destroy()
+    return 'The PDF could not be opened.'
+  }
 }
 
 function open() {

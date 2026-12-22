@@ -34,8 +34,8 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
   }, [data.exam, data.questions, data.lessons, data.history, settings.testDate, settings.weeklyHours, today])
   const { next, plan } = v
   const heading = useRef<HTMLHeadingElement>(null), planned = plan.status === 'ok', was = useRef(planned)
-  // Saving the first schedule replaces the form with the plan, so move focus there.
-  useEffect(() => { if (planned && !was.current) heading.current?.focus(); was.current = planned }, [planned])
+  // Setting or clearing the schedule swaps the form for the plan or back, so move focus to the section's heading.
+  useEffect(() => { if (planned !== was.current) heading.current?.focus(); was.current = planned }, [planned])
 
   const item = (x: PlanItem, i: number) => <li key={i}><span className="minutes">{time(x.minutes)}</span><span>{
     x.kind === 'lesson' ? <>Lesson: <button className="link" onClick={() => go('lessons', x.lessonId)}>{x.title}</button>{x.pages && <span className="soft block">Guidebook {/[-,\u2013]/.test(x.pages) ? 'pp.' : 'p.'} {x.pages}</span>}</>

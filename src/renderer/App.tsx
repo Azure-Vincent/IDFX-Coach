@@ -17,7 +17,7 @@ const NAV: [ViewId, string, (p: ViewProps) => React.ReactNode][] = [
   ['today', 'Today', p => <Today {...p} />], ['lessons', 'Lessons', p => <LessonsView {...p} />], ['practice', 'Practice', p => <Home {...p} />],
   ['weak', 'Weak spots', p => <WeakView {...p} />], ['cards', 'Flashcards', p => <CardsView {...p} />], ['mistakes', 'Mistakes', p => <MistakesView {...p} />], ['settings', 'Settings', p => <SettingsView {...p} />]]
 function Today(p: ViewProps) {
-  const now = new Date(), cards = counts(p.data.flashcards.filter(f => f.status === 'verified'), p.data.history, now)
+  const now = new Date(), cards = counts(p.data.flashcards.filter(f => f.status === 'verified'), p.data.history, now, undefined, undefined, p.data.settings.testDate)
   return <TodayView {...p} dueCards={cards.due + cards.learning + cards.new} dueMistakes={retest(openMistakes(p.data.questions, p.data.history, localDay(now))).length} />
 }
 /** The screen a session belongs to, and returns to. */
@@ -29,10 +29,14 @@ export function App() {
   const [unsaved, setUnsaved] = useState(false)
   const [{ view, param }, setView] = useState<{ view: ViewId; param?: string }>({ view: 'today' })
   const [running, setRunning] = useState<Mode | null>(null)
-  const track = (p: Promise<unknown>) => { p.then(() => setUnsaved(false), () => setUnsaved(true)) }
+  // The newest state, kept outside React so that a retry never writes an older one.
+  const latest = useRef<Bootstrap | null>(null)
+  const change = (part: (d: Bootstrap) => Partial<Bootstrap>) => { if (latest.current) setData(latest.current = { ...latest.current, ...part(latest.current) }) }
+  // One write that succeeds says nothing about an earlier one that failed, so only the retry below clears the warning.
+  const track = (p: Promise<unknown>) => { p.catch(() => setUnsaved(true)) }
   const main = useRef<HTMLElement>(null)
 
-  useEffect(() => { window.idfx.bootstrap().then(setData, e => setError(String(e))) }, [])
+  useEffect(() => { window.idfx.bootstrap().then(d => setData(latest.current = d), e => setError(String(e))) }, [])
   useEffect(() => {
     if (!data) return
     const r = document.documentElement
@@ -40,20 +44,33 @@ export function App() {
     else r.dataset.theme = data.settings.theme
   }, [data?.settings])
 
-  // After a failed save, keep trying until the latest state is stored.
+  // After a failed save, keep trying until everything is stored. It stops at the first failure, because each one makes the app wait.
   useEffect(() => {
-    if (!unsaved || !data) return
-    const t = setInterval(() => track(Promise.all([
-      ...(['practice', 'weak', 'mistakes', 'lesson', 'samples'] as Mode[]).map(m => window.idfx.saveSession(m, data.sessions[m] ?? null)),
-      window.idfx.saveSettings(data.settings)])), 1000)
-    return () => clearInterval(t)
-  }, [unsaved, data?.sessions, data?.settings])
+    if (!unsaved) return
+    let t = setTimeout(retry, 1000), over = false
+    async function retry() {
+      try {
+        await window.idfx.saveSettings(latest.current!.settings)
+        for (const m of Object.keys(HOME) as Mode[]) await window.idfx.saveSession(m, latest.current!.sessions[m] ?? null)
+        if (!over) setUnsaved(false)
+      } catch { if (!over) t = setTimeout(retry, 1000) }
+    }
+    return () => { over = true; clearTimeout(t) }
+  }, [unsaved])
+
+  // Left open past midnight, the screens move on to the new day.
+  const [, setDay] = useState('')
+  useEffect(() => {
+    const check = () => setDay(localDay(new Date())), t = setInterval(check, 60_000)
+    window.addEventListener('focus', check)
+    return () => { clearInterval(t); window.removeEventListener('focus', check) }
+  }, [])
 
   if (error) return <main className="page"><h1>Progress could not be loaded</h1><p>{error}</p></main>
   if (!data) return <main className="page" aria-busy="true"><p>Loading</p></main>
 
   const save = (mode: Mode, s: PracticeSession | null) => {
-    setData(d => d && { ...d, sessions: { ...d.sessions, [mode]: s ?? undefined } })
+    change(d => ({ sessions: { ...d.sessions, [mode]: s ?? undefined } }))
     track(window.idfx.saveSession(mode, s))
   }
   const go = (v: ViewId, p?: string) => { setView({ view: v, param: p }); setRunning(null); window.scrollTo(0, 0); requestAnimationFrame(() => main.current?.focus({ preventScroll: true })) }
@@ -62,8 +79,8 @@ export function App() {
     data, param, go,
     start: s => { save(s.mode, s); open(s.mode) },
     resume: open,
-    onHistory: (history: History) => setData(d => d && { ...d, history }),
-    onSettings: (settings: Settings) => { setData(d => d && { ...d, settings }); track(window.idfx.saveSettings(settings)) }
+    onHistory: (history: History) => change(() => ({ history })),
+    onSettings: (settings: Settings) => { change(() => ({ settings })); track(window.idfx.saveSettings(settings)) }
   }
   const session = running && data.sessions[running]
   const leave = () => go(HOME[running!], session?.lessonId ?? param)

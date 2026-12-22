@@ -1,3 +1,4 @@
+import { pageLabel } from '../src/renderer/view'
 import { describe, expect, it } from 'vitest'
 import { grade, isAnswered, parseNumber, place } from '../src/core/grade'
 import { buildSession, eligible, reconcile } from '../src/core/session'
@@ -51,4 +52,9 @@ describe('sessions', () => {
   it('keeps a vignette together and in order', () => {
     for (let i = 0; i < 30; i++) expect(buildSession(bank, 'practice', { count: 10 }).items.map(x => x.questionId).join()).toContain('v1,v2,v3')
   })
+})
+
+describe('page labels', () => {
+  it('adds p. or pp. only to numbers', () =>
+    expect(['34', '34-36', 'xxiii', 'p. 34', 'section 3.5', 'Glossary G.11'].map(pageLabel)).toEqual(['p. 34', 'pp. 34-36', 'p. xxiii', 'p. 34', 'section 3.5', 'Glossary G.11']))
 })

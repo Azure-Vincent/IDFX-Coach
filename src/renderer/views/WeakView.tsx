@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { pickWeak, reasons, taskPriorities, weakPool } from '../../core/mastery'
 import { localDay } from '../../core/dates'
-import { sessionOf } from '../../core/session'
+import { sessionOf, unfinished } from '../../core/session'
 import type { ViewProps } from '../view'
 import './today.css'
 
@@ -15,7 +15,7 @@ export function WeakView({ data, param, go, start, resume }: ViewProps) {
     const ready = new Set(pool.map(q => q.task)), tasks = only ? [only] : all.filter(t => ready.has(t.task))
     return { tasks, only, available: pool.length, waiting: all.length - tasks.length }
   }, [data.questions, data.history, data.exam, param, today])
-  const session = data.sessions.weak
+  const session = unfinished(data.sessions.weak)
   const done = session?.items.filter(i => i.correct !== undefined).length ?? 0
   const begin = () => start(sessionOf(pickWeak(data, localDay(new Date()), { count, task: only?.task }), 'weak'))
 
