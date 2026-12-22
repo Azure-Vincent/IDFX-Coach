@@ -1,0 +1,608 @@
+[
+  {
+    "id": "FC-SC.1-01",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "A client describes the goal as \"welcoming.\" What should you do with that word?",
+    "back": "Turn it into criteria you can test, such as \"visitors see a staffed desk on entering.\" Get the criteria approved, then judge every option against them.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-41 to 1-42"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.1-02",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "What is the difference between the elements and the principles of design?",
+    "back": "Elements are what you work with, such as line, shape, texture and color. Principles, such as balance, rhythm and scale, guide how you put them together.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.1 to 4.6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.1-03",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "How does asymmetrical balance usually feel, compared with symmetrical balance?",
+    "back": "Asymmetrical balance feels informal and active. Symmetrical balance feels formal, stable and secure.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.4 to 4.5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.1-04",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "A lobby has five focal points and none of them works. Which principle is missing?",
+    "back": "Emphasis. One feature should dominate through position, light, shape or contrast, while the others become subordinate.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.1-05",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "A long, narrow room feels like a tunnel. How might color on the end wall help?",
+    "back": "A strong, warm color makes the end wall seem closer, so the room looks shorter. Test it, because people respond differently.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.8 to 4.9"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source. General guideline from a single 1997 source, worded as a possibility."
+    }
+  },
+  {
+    "id": "FC-SC.1-06",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "What comes before signs in a wayfinding strategy?",
+    "back": "A logical layout. Related functions grouped together, landmarks, light and distinct finishes let people predict where to go.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-10, 14"
+      },
+      {
+        "id": "WEB",
+        "title": "Designing Accessible Courthouses (US Access Board), Appendix B",
+        "url": "https://www.access-board.gov/ada/additional-resources/designing-accessible-courthouses.html",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.1-07",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "Which signs need raised characters and braille: signs that name a room or signs that give directions?",
+    "back": "Signs that name permanent rooms and spaces. Directional signs have to meet visual requirements only.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Chapter 7: Signs (US Access Board guide to the ADA Standards)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.1-08",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "front": "Why should a clinic use the same name for a department on letters, maps and signs?",
+    "back": "Visitors may not realize that \"Radiology,\" \"Imaging\" and \"X-Ray\" are one place. Consistent names prevent confusion.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Innovations for VA Facilities (2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-22",
+        "page": "10, 23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-01",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "Why classify the occupancy before researching other code requirements?",
+    "back": "Most requirements and many exceptions depend on it. A wrong classification sends the rest of the research in the wrong direction.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-02",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "Name two parts of a plan that depend directly on occupant load.",
+    "back": "The means of egress, including the number and width of exits, and the number of plumbing fixtures.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-03",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "When does a reference standard become legally enforceable?",
+    "back": "When a jurisdiction adopts a code that cites it, or adopts the standard itself. Alone, a standard has no legal force.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-04",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "A code and the standard it cites give different requirements. Which one governs?",
+    "back": "The code. Its requirement takes precedence over the referenced standard.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "27",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-05",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "Does a building permit show that a project complies with the ADA?",
+    "back": "No. Local code officials do not review projects for federal ADA compliance. The designer still has to design for it.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "498",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "504",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-06",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "How does universal design differ from accessible design?",
+    "back": "Accessible design meets legal requirements for people with disabilities. Universal design is voluntary and aims to work for everyone, regardless of age or ability.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-07",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "What should a designer bring to a preliminary code review?",
+    "back": "A measurable plan, completed research, open questions and a proposed solution. Afterward, get the official's agreement in writing.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "502-503",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.2-08",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "You need the size of clear space at an accessible sink. Which document do you open: the building code or ICC A117.1?",
+    "back": "ICC A117.1. The building code says where accessibility is required. A117.1 gives the technical dimensions.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "27",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes: contents of the supplied code document (CIDQ, September 2025)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4-8"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.3-01",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "What should you settle before choosing a presentation method?",
+    "back": "Who the audience is, what they must decide, and which parts of the design are settled enough to show.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-44 to 1-45"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "329"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.3-02",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "Why can't you scale a dimension from a perspective drawing?",
+    "back": "Lines converge toward a vanishing point, so equal lengths appear shorter as they get farther away.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Drawing Guidelines (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.9"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.10 to 3.3.12"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.3-03",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "What does an axonometric drawing offer that a perspective does not?",
+    "back": "Measurement along three axes. Parallel lines stay parallel, so real proportions are kept.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Drawing Guidelines (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.8"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.11 to 3.3.12"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.3-04",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "Why approve a perspective sketch before ordering the full color rendering?",
+    "back": "The viewpoint and content are easier to change in the sketch. The approved sketch then becomes the basis for the rendering.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "Table B4-1"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+    }
+  },
+  {
+    "id": "FC-SC.3-05",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "What makes a BIM different from a 3D picture?",
+    "back": "Its elements carry information about materials and space, so drawings and schedules can come from the same model.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "25-26"
+      },
+      {
+        "id": "WEB",
+        "title": "NASA Building Information Modeling Scope of Services and Requirements for Architects and Engineers (2017)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-22",
+        "page": "2.2.6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.3-06",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "What problem does clash detection find?",
+    "back": "Building parts that occupy the same space or invade a clearance needed for code or maintenance.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "NASA Building Information Modeling Scope of Services and Requirements for Architects and Engineers (2017)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-22",
+        "page": "2.2.2"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SC.3-07",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "Why show a real finish sample when you already have a good rendering?",
+    "back": "Only a real sample shows true color, texture and pattern. Apparent color also changes with the light source.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "4-7"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.2"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+    }
+  },
+  {
+    "id": "FC-SC.3-08",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "front": "What gives a viewer a sense of size in an interior perspective?",
+    "back": "People or familiar objects. We judge scale by comparison, often with the human body.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited source."
+    }
+  }
+]

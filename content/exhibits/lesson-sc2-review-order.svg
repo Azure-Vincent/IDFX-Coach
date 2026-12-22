@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="430" fill="#ffffff"/>
+<rect x="210" y="15" width="280" height="56" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="350.0" y="38.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Jurisdiction</text>
+<text x="350.0" y="59.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">codes, editions, amendments</text>
+<line x1="350.0" y1="71.0" x2="350.0" y2="87.0" stroke="#1d2624" stroke-width="2"/><polygon points="350,95 345,84 355,84" fill="#1d2624"/>
+<rect x="210" y="96" width="280" height="56" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="350.0" y="119.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Occupancy</text>
+<text x="350.0" y="140.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">how each space is used</text>
+<line x1="350.0" y1="152.0" x2="350.0" y2="170.0" stroke="#1d2624" stroke-width="2"/>
+<line x1="120.0" y1="170.0" x2="580.0" y2="170.0" stroke="#1d2624" stroke-width="2"/>
+<line x1="120.0" y1="170.0" x2="120.0" y2="182.0" stroke="#1d2624" stroke-width="2"/><polygon points="120,190 115,179 125,179" fill="#1d2624"/>
+<line x1="350.0" y1="170.0" x2="350.0" y2="182.0" stroke="#1d2624" stroke-width="2"/><polygon points="350,190 345,179 355,179" fill="#1d2624"/>
+<line x1="580.0" y1="170.0" x2="580.0" y2="182.0" stroke="#1d2624" stroke-width="2"/><polygon points="580,190 575,179 585,179" fill="#1d2624"/>
+<rect x="20" y="191" width="200" height="60" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="120.0" y="216.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Building limits</text>
+<text x="120.0" y="237.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">size, type, sprinklers</text>
+<rect x="250" y="191" width="200" height="60" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="350.0" y="216.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Occupant load</text>
+<text x="350.0" y="237.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">people in each space</text>
+<rect x="480" y="191" width="200" height="60" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="580.0" y="216.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Fire and finish</text>
+<text x="580.0" y="237.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">separations, finish ratings</text>
+<line x1="350.0" y1="251.0" x2="350.0" y2="270.0" stroke="#1d2624" stroke-width="2"/>
+<line x1="235.0" y1="270.0" x2="465.0" y2="270.0" stroke="#1d2624" stroke-width="2"/>
+<line x1="235.0" y1="270.0" x2="235.0" y2="282.0" stroke="#1d2624" stroke-width="2"/><polygon points="235,290 230,279 240,279" fill="#1d2624"/>
+<line x1="465.0" y1="270.0" x2="465.0" y2="282.0" stroke="#1d2624" stroke-width="2"/><polygon points="465,290 460,279 470,279" fill="#1d2624"/>
+<rect x="130" y="291" width="210" height="60" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<text x="235.0" y="316.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Means of egress</text>
+<text x="235.0" y="337.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">number, size, arrangement</text>
+<rect x="360" y="291" width="210" height="60" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="465.0" y="316.0" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2624">Plumbing</text>
+<text x="465.0" y="337.0" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">number of fixtures</text>
+<rect x="20" y="375" width="660" height="38" fill="#e9eeec" stroke="#1d2624" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="350" y="399" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Accessibility is checked beside every step, not after them</text>
+</svg>

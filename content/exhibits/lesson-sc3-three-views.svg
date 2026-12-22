@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="330" fill="#ffffff"/>
+<path d="M24 85 h184.0 v128.79999999999998 h-184.0 z" fill="none" stroke="#1d2624" stroke-width="7"/>
+<rect x="19" y="131.0" width="10" height="27.599999999999998" fill="#ffffff"/>
+<line x1="24.0" y1="131.0" x2="51.6" y2="131.0" stroke="#1d2624" stroke-width="2"/>
+<path d="M51.6 131.0 A27.6 27.6 0 0 1 24 158.6" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="79.19999999999999" y="88" width="73.6" height="20.0" fill="#e9eeec" stroke="#1d2624" stroke-width="2"/>
+<polygon points="333.0,124.0 452.5,193.0 368.9,241.3 249.3,172.3" fill="none" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="333.0,124.0 452.5,193.0 452.5,130.9 333.0,61.9" fill="none" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="333.0,124.0 249.3,172.3 249.3,110.2 333.0,61.9" fill="none" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="303.1,141.2 285.2,151.6 285.2,103.3 303.1,92.9" fill="#e9eeec" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="368.9,120.5 416.7,148.2 401.7,156.8 353.9,129.2" fill="#ffffff" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="353.9,153.3 401.7,180.9 401.7,156.8 353.9,129.2" fill="#e9eeec" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="401.7,180.9 416.7,172.3 416.7,148.2 401.7,156.8" fill="#d5dcd9" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="487.0,204.0 679.0,204.0 679.0,117.6 487.0,117.6" fill="none" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="540.8,174.4 625.2,174.4 625.2,136.4 540.8,136.4" fill="none" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<line x1="487.0" y1="204.0" x2="540.8" y2="174.4" stroke="#1d2624" stroke-width="2"/>
+<line x1="679.0" y1="204.0" x2="625.2" y2="174.4" stroke="#1d2624" stroke-width="2"/>
+<line x1="679.0" y1="117.6" x2="625.2" y2="136.4" stroke="#1d2624" stroke-width="2"/>
+<line x1="487.0" y1="117.6" x2="540.8" y2="136.4" stroke="#1d2624" stroke-width="2"/>
+<polygon points="530.2,180.2 520.9,185.4 520.9,141.9 530.2,143.3" fill="#e9eeec" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="566.1,159.6 599.9,159.6 601.8,160.6 564.2,160.6" fill="#ffffff" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="564.2,177.0 601.8,177.0 601.8,160.6 564.2,160.6" fill="#e9eeec" stroke="#1d2624" stroke-width="2" stroke-linejoin="round"/>
+<text x="116" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1d2624">Plan</text>
+<text x="350" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1d2624">Axonometric</text>
+<text x="583" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#1d2624">Perspective</text>
+<text x="116" y="290" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Scaled along</text>
+<text x="116" y="310" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">two directions</text>
+<text x="350" y="290" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Scaled along</text>
+<text x="350" y="310" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">three axes</text>
+<text x="583" y="290" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">Shows the view,</text>
+<text x="583" y="310" text-anchor="middle" font-size="15" font-weight="400" fill="#1d2624">cannot be scaled</text>
+<line x1="232.0" y1="50.0" x2="232.0" y2="310.0" stroke="#7b8984" stroke-width="1"/>
+<line x1="470.0" y1="50.0" x2="470.0" y2="310.0" stroke="#7b8984" stroke-width="1"/>
+</svg>

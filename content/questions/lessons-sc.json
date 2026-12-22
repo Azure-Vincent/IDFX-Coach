@@ -1,0 +1,542 @@
+[
+  {
+    "id": "SC-1101",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A youth arts center approved four written goals, including easy supervision and a flexible main room. The designer shows two concept options. The director says, \"I like the second one. It just feels nicer.\" On the drawings, the second option hides half the main room from staff. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Refine the second option, because the client has now stated a choice",
+        "rationale": "The choice was made on feeling, and the option misses an approved goal that nobody has discussed."
+      },
+      {
+        "id": "b",
+        "text": "Combine the best features of both options into a third scheme",
+        "rationale": "A blend made before the conflict is understood may carry the same supervision problem forward."
+      },
+      {
+        "id": "c",
+        "text": "Compare both options with the approved goals and discuss the supervision conflict",
+        "rationale": "This brings the reaction back to agreed criteria and lets the director make an informed choice."
+      },
+      {
+        "id": "d",
+        "text": "Ask staff to vote on which of the two options they like better",
+        "rationale": "A vote collects more preferences and still does not test either option against the goals."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Approved goals and criteria exist so that options are judged on the same terms. The director may still prefer the second option, but should know that it conflicts with supervision so that it can be revised or the goal reconsidered.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-41 to 1-42"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1102",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "In a gallery lobby, the ticket desk, a hanging sculpture and a video wall are all large, brightly lit and strongly colored. Visitors stop inside the door and do not know where to go. The concept says that the ticket desk should be noticed first. Which revision would BEST support the concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep accent light and strong color at the desk, and tone down the other two",
+        "rationale": "One feature becomes dominant and the others subordinate, which is how emphasis works."
+      },
+      {
+        "id": "b",
+        "text": "Repeat the color of the desk on the sculpture mount and the video wall frame",
+        "rationale": "Repetition ties the three features together, so the desk stands out even less."
+      },
+      {
+        "id": "c",
+        "text": "Raise the brightness and contrast of all three features by an equal amount",
+        "rationale": "The features would still compete at the same level, only more strongly."
+      },
+      {
+        "id": "d",
+        "text": "Center the sculpture in the lobby, with the desk and video wall balanced beside it",
+        "rationale": "This gives the sculpture the strongest position and makes the desk secondary."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A focal point works only when its neighbors are quieter. When everything is strong, nothing leads. Position, light, shape and contrast should favor the feature people need first.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1103",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "On a large hotel conference floor, an overhead sign where two corridors meet lists 15 rooms in small text. Guests stop, read, and often take the wrong corridor. The corridor layout cannot change. Which revision would BEST help guests at that point?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the full list of rooms to a printed map at the registration desk",
+        "rationale": "A map can help earlier, but it leaves guests without direction at the point where they must choose."
+      },
+      {
+        "id": "b",
+        "text": "Add a short description of each room so that guests can confirm their destination",
+        "rationale": "More text at the same spot adds to the overload that is causing the problem."
+      },
+      {
+        "id": "c",
+        "text": "Keep all 15 names, and give each room its own color and symbol",
+        "rationale": "Guests would still have to search 15 entries and would also have to learn a code."
+      },
+      {
+        "id": "d",
+        "text": "Show only what guests need for that turn, with the busiest destinations first",
+        "rationale": "The sign then answers the single question guests have there, and later signs can give the next step."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A directional sign should answer only the choice in front of the reader, with the most wanted destinations listed first. Finer details belong at the next decision point or at the room itself.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9: Interior Signs",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-2-4 to 9-2-5, 9-3-1"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Innovations for VA Facilities (2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-22",
+        "page": "20"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1201",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A former bank branch will become an indoor play center with party rooms. The owner has asked whether the existing exit doors are wide enough. Which fact should the designer establish FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The fire test ratings of the wall finishes that the owner prefers",
+        "rationale": "Finish requirements depend on occupancy and location, and they do not decide the exit width."
+      },
+      {
+        "id": "b",
+        "text": "The occupancy classification that applies to the new use",
+        "rationale": "The classification sets which requirements apply. The occupant load and exit width follow from it."
+      },
+      {
+        "id": "c",
+        "text": "The width of the exit doors in the owner's other play centers",
+        "rationale": "Those buildings may have different loads, codes and sprinkler conditions."
+      },
+      {
+        "id": "d",
+        "text": "The type of door hardware that is easiest for children to use",
+        "rationale": "Hardware matters later, but it does not show how many people the doors must serve."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A new use can change the occupancy, and most requirements depend on that classification. Once it is known, the designer can find the occupant load and then compare the exits with it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1202",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A designer has already found the occupant load for a small music venue. The next question is how many toilets and lavatories the venue needs. Where in the supplied code text should the designer look?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The minimum facilities section of the International Plumbing Code",
+        "rationale": "This section gives fixture counts, which are based on occupancy and occupant load."
+      },
+      {
+        "id": "b",
+        "text": "The toilet and bathing rooms section of ICC A117.1",
+        "rationale": "This gives clearances and other technical details for accessible rooms. It does not give the count."
+      },
+      {
+        "id": "c",
+        "text": "The interior environment chapter of the International Building Code",
+        "rationale": "That chapter has a section on toilet rooms, but it covers conditions such as finishes, not the count."
+      },
+      {
+        "id": "d",
+        "text": "The means of egress chapter of the International Building Code",
+        "rationale": "That chapter uses occupant load to size exits. It does not set the number of fixtures."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Decide what kind of question you have before you search. \"How many fixtures?\" belongs to the plumbing code. \"How much clear space around each one?\" belongs to the accessibility standard.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "361",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "486",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes: contents of the supplied code document (CIDQ, September 2025)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3-8"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1203",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A schematic plan for a restaurant in an old mill depends on an unusual exit route. The designer has researched it and believes that it meets the intent of the code, but the wording is unclear. The client is ready to approve the plan. What should the designer do NEXT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Develop the drawings, and let the permit review settle the unclear wording",
+        "rationale": "If the official disagrees at that stage, the layout and a finished drawing set would both have to change."
+      },
+      {
+        "id": "b",
+        "text": "Ask the code official to design an exit route that is certain to pass",
+        "rationale": "Officials judge compliance. A route that they devise may not suit the design."
+      },
+      {
+        "id": "c",
+        "text": "File a formal appeal so that the unclear wording can be waived",
+        "rationale": "An appeal follows a disagreement and cannot waive a requirement. No official has ruled yet."
+      },
+      {
+        "id": "d",
+        "text": "Present the plan, research and proposed solution at a preliminary review",
+        "rationale": "The interpretation can be confirmed and recorded while the layout is still easy to change."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The schematic phase is the time to confirm an uncertain interpretation. The designer brings the research and a solution, then gets the official's agreement in writing before the design is developed.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "502-505",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1301",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A furniture builder needs to understand how a raised reading platform, its steps and the storage drawers beneath fit together. The builder wants ONE drawing that shows the piece in three dimensions and can be measured along its length, width and height. Which drawing should the designer prepare?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A two-point perspective of the platform from eye level",
+        "rationale": "It looks natural, but lines converge and lengths shrink with distance, so it cannot be scaled."
+      },
+      {
+        "id": "b",
+        "text": "A furniture plan showing the platform outline and the steps",
+        "rationale": "A plan can be scaled in two directions but does not show heights or the drawers below."
+      },
+      {
+        "id": "c",
+        "text": "An axonometric drawing of the platform with a drawer pulled out",
+        "rationale": "Parallel edges stay parallel, so the drawing can be measured along three axes and still shows how the parts fit."
+      },
+      {
+        "id": "d",
+        "text": "A color rendering of the platform with people sitting on it",
+        "rationale": "This shows character and use. It does not give the builder reliable dimensions."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An axonometric keeps measurements consistent along three axes while showing the whole object. A perspective trades that accuracy for a realistic view.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Drawing Guidelines (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.8 to 4.9"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.10 to 3.3.12"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked."
+    }
+  },
+  {
+    "id": "SC-1302",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A hotel owner has seen a photorealistic rendering of the lounge on a laptop and says, \"That green carpet is perfect. Order it.\" The carpet has a large pattern, and the lounge will have warm evening lighting. What should the designer do before accepting this as approval of the carpet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Print the rendering in high quality on a rigid presentation board for the owner to keep",
+        "rationale": "A print is still an image. Its color and texture may differ from the real carpet."
+      },
+      {
+        "id": "b",
+        "text": "Show a large sample of the real carpet under lighting like that planned for the lounge",
+        "rationale": "The owner can judge true color, texture and pattern in conditions close to the finished room."
+      },
+      {
+        "id": "c",
+        "text": "Send the manufacturer's color name and product number for the owner to sign",
+        "rationale": "This identifies the product but does not let the owner see what it looks like."
+      },
+      {
+        "id": "d",
+        "text": "Rerun the rendering at a higher resolution with the carpet pattern enlarged",
+        "rationale": "More detail in the image does not make its color or texture a reliable match."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Apparent color depends on the light source, and an image is not the material. Approval of a finish needs a real sample that is large enough to show the pattern.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.2"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "4-7"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+    }
+  },
+  {
+    "id": "SC-1303",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A museum shop has three schematic layouts. The board must choose one tonight. No finishes have been selected, and only one layout is the designer's favorite. Which set of drawings would BEST support a fair decision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A photorealistic rendering of the favorite layout, with floor plans of the other two",
+        "rationale": "The unequal level of finish would favor one layout and could suggest that its finishes are decided."
+      },
+      {
+        "id": "b",
+        "text": "A finish board for each layout, showing three different color palettes",
+        "rationale": "The board is choosing a layout. Undecided palettes would shift attention to color."
+      },
+      {
+        "id": "c",
+        "text": "Detailed interior elevations of every wall in all three layouts",
+        "rationale": "This is too much detail for the stage and would make the overall layouts harder to compare."
+      },
+      {
+        "id": "d",
+        "text": "Plain sketch perspectives of all three from the same point, each beside its plan",
+        "rationale": "Equal views at the same level of detail let the board compare the layouts themselves."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Visuals should match the decision and the stage. Presenting every option in the same way keeps the comparison on layout, which is what the board must decide.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "329"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA CBS Submittal Matrix (2025), Version 1.0",
+        "url": "https://www.gsa.gov/system/files/CBS%20Submittal%20Matrix%202025%20with%20hyperlinks%20(1)_0.pdf",
+        "openedOn": "2026-12-22",
+        "page": "8"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-42 to 1-45"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; all rationales and sources checked. Equal finish for every option is design judgment, supported by the cited like-for-like concept submittals."
+    }
+  }
+]

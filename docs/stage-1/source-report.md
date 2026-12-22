@@ -87,6 +87,8 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 23 | CG p. 471 and p. 472 | STC is expanded as "Coefficient" on one page and "class" on the next; NRC is said to rate a room, then each finish | Teach Sound Transmission Class; NRC rates a material |
 | 24 | CG p. 488 and p. 45 | One page says ADA Titles I or II govern a project; the other says II and III | Use II and III; Title I is employment |
 | 25 | CG p. 432 and p. 474 | Wall base rules differ, and p. 474 does not say which code it means | Hold; read the 2021 IBC |
+| 26 | CG p. 23 and pp. 39, 43 | Fair Housing Act dated 1967 on one page, 1968 on the others | Use 1968 |
+| 27 | CG p. 23 and pp. 39, 45 | ADA dated 1991 on one page, 1990 on the others | Use 1990 |
 
 Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
 

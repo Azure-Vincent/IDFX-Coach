@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<rect x="40" y="30" width="620" height="290" fill="#ffffff" stroke="#1d2624" stroke-width="6"/>
+<path d="M40 130 H310 V205 H240 V320 H40 Z" fill="#e9eeec" stroke="#1d2624" stroke-width="4"/>
+<path d="M660 130 H390 V205 H460 V320 H660 Z" fill="#e9eeec" stroke="#1d2624" stroke-width="4"/>
+<rect x="300" y="33" width="100" height="14" fill="#7b8984"/>
+<text x="420" y="50" text-anchor="start" font-size="14" font-weight="400" fill="#1d2624">Colored art wall</text>
+<rect x="315" y="314" width="70" height="12" fill="#ffffff"/>
+<line x1="315.0" y1="312.0" x2="315.0" y2="328.0" stroke="#1d2624" stroke-width="4"/>
+<line x1="385.0" y1="312.0" x2="385.0" y2="328.0" stroke="#1d2624" stroke-width="4"/>
+<text x="350" y="345" text-anchor="middle" font-size="14" font-weight="400" fill="#1d2624">Entrance</text>
+<rect x="560" y="126" width="40" height="8" fill="#ffffff"/>
+<line x1="560.0" y1="130.0" x2="560.0" y2="168.0" stroke="#1d2624" stroke-width="2"/>
+<path d="M560 168 A38 38 0 0 0 598 132" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="100" y="126" width="40" height="8" fill="#ffffff"/>
+<line x1="140.0" y1="130.0" x2="140.0" y2="168.0" stroke="#1d2624" stroke-width="2"/>
+<path d="M140 168 A38 38 0 0 1 102 132" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<text x="560" y="230" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2624">Testing room</text>
+<text x="140" y="230" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2624">Classrooms</text>
+<text x="265" y="265" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Lobby</text>
+<path d="M350 312 V98 H580 V122" fill="none" stroke="#1d2624" stroke-width="3" stroke-dasharray="9 7"/>
+<circle cx="425" cy="280" r="14" fill="#1d2624"/><text x="425" y="285" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+<circle cx="350" cy="68" r="14" fill="#1d2624"/><text x="350" y="73" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+<circle cx="318" cy="98" r="14" fill="#1d2624"/><text x="318" y="103" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+<circle cx="624" cy="108" r="14" fill="#1d2624"/><text x="624" y="113" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+<circle cx="56" cy="378" r="14" fill="#1d2624"/><text x="56" y="383" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
+<text x="80" y="383" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Directory, seen on entering</text>
+<circle cx="56" cy="414" r="14" fill="#1d2624"/><text x="56" y="419" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">2</text>
+<text x="80" y="419" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Landmark at the choice</text>
+<circle cx="370" cy="378" r="14" fill="#1d2624"/><text x="370" y="383" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">3</text>
+<text x="394" y="383" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Directional sign at the choice</text>
+<circle cx="370" cy="414" r="14" fill="#1d2624"/><text x="370" y="419" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">4</text>
+<text x="394" y="419" text-anchor="start" font-size="15" font-weight="400" fill="#1d2624">Room sign beside the door</text>
+</svg>

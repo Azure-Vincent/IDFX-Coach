@@ -1,0 +1,573 @@
+[
+  {
+    "id": "FC-PD.1-01",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "What does evidence-based design mean?",
+    "back": "Basing design choices on the strongest findings available, checked for fit with the people being served.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 4-510-01 Design: Military Medical Facilities, with Change 1 (archived edition), glossary",
+        "page": "PDF page 422",
+        "edition": "2019",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-02",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "When should you choose the measure of success for a design?",
+    "back": "At the beginning of the project. It keeps decisions tied to goals and lets you judge the result after move-in.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "23",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-03",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "How does universal design differ from accessible design?",
+    "back": "Accessible design meets legal requirements for people with disabilities. Universal design aims to work for everyone and is not required by code.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-04",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "Which universal design principle does a separate accessible entrance work against?",
+    "back": "Equitable use. Give everyone the same means of use where possible, and avoid separating or stigmatizing anyone.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-05",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "When should wayfinding planning begin?",
+    "back": "At the start of design. Routes, landmarks, finishes, art and signs have to work as one system.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities",
+        "page": "5 to 7, 10",
+        "edition": "17 November 2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-06",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "Name the three basic purposes of interior signs.",
+    "back": "Informational signs name or explain. Directional signs guide people. Regulatory signs control behavior.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "7.8 to 7.9",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-07",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "Why is a product with one green feature not automatically sustainable?",
+    "back": "Sustainability needs environmental, economic and social responsibility together. One feature can hide harm elsewhere in the product's life.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "526",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "536",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.1-08",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "front": "How do contract and institutional furnishings differ?",
+    "back": "Contract pieces are made for long hours in places like offices, not mistreatment. Institutional pieces must survive rough treatment, so they are heavier, tougher and simple to clean.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "7.1",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-01",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "Quantitative or qualitative: what does each type of research tell you?",
+    "back": "Quantitative data counts or measures, such as room use. Qualitative data explains goals, values and opinions. Most projects need both.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "12, 19",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-02",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "Survey answers and observed use disagree. What should you do?",
+    "back": "Look for the cause of the gap. People often misjudge how they use time and space, so the conflict can reveal the real problem.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "12, 26, 58 to 60",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-03",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "Why send a questionnaire before an interview?",
+    "back": "It collects the basic facts first. The interview and a walk through the space can then check and complete them.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Appendix B.2 to B.3",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-04",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "What should happen to interview data before design starts?",
+    "back": "Summarize it and send it back to the people interviewed so that they can verify it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Appendix B.4",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-05",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "What does a market analysis study?",
+    "back": "Likely customers, their numbers, location, age, income and preferences, along with competitors and gaps in what is offered.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "7 to 8, 11",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-06",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "What is a market segment?",
+    "back": "A smaller group within a larger market whose members share needs, habits or characteristics.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "8",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-07",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "What does life-cycle cost include?",
+    "back": "Everything spent to buy, install, run and maintain a product for as long as it is used.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Glossary G.11",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.2-08",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "front": "Name three contextual influences to record before setting a design direction.",
+    "back": "Any three: furniture or finishes to be reused, neighboring areas, regulations, regional preferences, or the organization's culture.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Appendix A.6; Appendix B.6, B.9",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-01",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "What is a design concept?",
+    "back": "The central idea that answers the client's problem. Elements and principles are organized to express it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Glossary G.5; 4.4 to 4.5",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-02",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "What is a visioning session for?",
+    "back": "To understand where an organization is now and where it wants to go, before design solutions are chosen.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "16",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-03",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "What do hue, value and chroma describe?",
+    "back": "Hue is the color family. Value is lightness or darkness. Chroma is purity or saturation.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "3.6 to 3.7",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-04",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "Analogous or complementary: how do the hues sit on the color wheel?",
+    "back": "Analogous hues are neighbors and tend to unify. Complementary hues are opposite and give contrast.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "3.8, 4.3 to 4.4",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-05",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "How does symmetrical balance feel compared with asymmetrical balance?",
+    "back": "Symmetry tends to feel formal and stable. Asymmetry balances different things that carry equal visual weight, and it tends to feel informal and active.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "4.4 to 4.5",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-06",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "What is the difference between proportion and scale?",
+    "back": "Proportion relates the parts to the whole. Scale compares an object's size with something known, such as the human body.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "4.6",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-07",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "How can color make a long room seem shorter?",
+    "back": "Put a strong, warm color on the end wall. It tends to look closer.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "4.9",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  },
+  {
+    "id": "FC-PD.3-08",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "front": "What is a clear order of content on an informational sign?",
+    "back": "A headline first, then a brief message about the subject, then the details.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Harpers Ferry Center accessibility guidelines (National Park Service): signs, content and layout",
+        "url": "https://www.nps.gov/features/hfc/guidelines/",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Back checked against the reopened source page; no code value."
+    }
+  }
+]

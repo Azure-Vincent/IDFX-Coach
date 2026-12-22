@@ -1,0 +1,522 @@
+[
+  {
+    "id": "L-SC.1",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "title": "From approved goals to a design that people can read",
+    "minutes": 18,
+    "body": [
+      {
+        "heading": "Start from what the client agreed to",
+        "markdown": "Schematic design turns the approved program into a design direction. It has to work for the client, fit the space and look right all at once, so a handsome plan that misses a required adjacency is not finished.\n\nClient expectations often arrive as adjectives: *welcoming*, *modern*, *calm*. Turn each one into something you can test. \"Welcoming\" might become \"a first-time visitor sees a staffed desk on entering.\" Write a short vision statement and about five criteria, and have the client approve them before anyone reacts to a drawing. Later debates can then be settled against the goals, with less weight on personal taste."
+      },
+      {
+        "heading": "Use the concept as a filter",
+        "markdown": "A **design concept** is the central idea behind a scheme. It guides choices, so it needs to be specific enough to rule some things out. \"Timeless and elegant\" excludes nothing. \"Every room opens off one shared worktable\" tells you what to do with walls, light and furniture.\n\nWork in this order:\n\n1. Develop two or three options that differ in organization. Changing only the colors does not make a new option.\n2. Give each a short descriptive title, so people can remember and discuss it.\n3. Check every option against the same criteria, and against the program for area and adjacency.\n4. Record the client's choice, then refine that one.\n\nWhen a later request arrives, ask whether it serves the approved concept. If it does not, either decline it or reopen the concept openly."
+      },
+      {
+        "heading": "Elements are the parts, principles arrange them",
+        "markdown": "The **elements** of design include line, shape, volume, space, texture and color. The **principles** (balance, rhythm, emphasis, harmony, proportion and scale) organize those parts. Use them to diagnose a scheme that feels wrong:\n\n- **Too stiff?** Symmetry reads as formal and stable. Asymmetrical balance is more informal and active.\n- **Nothing stands out?** The space needs emphasis. Give one feature priority through position, light, shape or contrast, and quiet the rest.\n- **Dull or chaotic?** A room with too little variety goes flat, so add a contrast. A room with too much falls apart, so repeat one color or shape through it.\n- **Uncomfortable size?** Scale compares an object with something known, usually the human body.\n\nName the principle first and choose the change second. That gives the client a reason, not just a preference."
+      },
+      {
+        "heading": "Test the space people will perceive",
+        "markdown": "A plan shows actual size. People respond to apparent size, which depends on color, light and distance. As general guides, a light, cool room tends to look larger, and a dark, warm one smaller. A strong warm color on an end wall makes a long room seem shorter. A dark ceiling seems lower. Reactions vary from person to person, so test these effects in the actual room and light before you rely on them.\n\nBuild spatial awareness by walking the route in your head. At each stop ask what the person sees first, how high the space feels, and where they would go next."
+      },
+      {
+        "heading": "Solve wayfinding in the plan, then add signs",
+        "markdown": "**Wayfinding** covers orientation (where am I?) and navigation (how do I get there?). Signs help, but they cannot repair a confusing layout. Work from the building outward to the sign:\n\n1. **Arrange rooms logically**, so visitors can predict where things are. Group related functions.\n2. **Give places identity** with landmarks, views outside, lighting, and distinct finishes for each zone.\n3. **Mark decision points.** Every junction where someone must choose needs direction, with the most sought destinations first.\n4. **Limit each message** to what is needed for that decision. Extra destinations hide the useful one.\n5. **Use one name** for each place on letters, maps and signs.\n\nDesign for the first-time visitor, not the staff. Include people who do not read signs by sight: signs that name permanent rooms must be tactile as well as visual, while directional signs have visual requirements only. Give the same information in more than one way. Finally, keep other signs and lights from competing with exit signs, which must stand out from their surroundings."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Design concept",
+        "meaning": "The central idea behind a scheme, used to judge later choices."
+      },
+      {
+        "term": "Decision criteria",
+        "meaning": "A short list of approved points that every design option is judged against."
+      },
+      {
+        "term": "Emphasis",
+        "meaning": "Making one feature dominant and others subordinate, through position, light, shape or contrast."
+      },
+      {
+        "term": "Scale",
+        "meaning": "The size of something compared with a known reference, often the human body."
+      },
+      {
+        "term": "Decision point",
+        "meaning": "A place on a route, such as a corridor junction, where a person must choose a direction."
+      },
+      {
+        "term": "Landmark",
+        "meaning": "A memorable feature that people use to orient themselves and give directions."
+      },
+      {
+        "term": "Tactile sign",
+        "meaning": "A sign with raised characters repeated in braille, used to identify permanent rooms."
+      }
+    ],
+    "workedExample": {
+      "situation": "A job training center has approved three goals: first-time visitors find the testing room without asking, the place feels active rather than institutional, and staff can see the entrance. Two schemes exist. Scheme 1, \"The Corridor,\" is symmetrical, with identical gray doors along both sides. Scheme 2, \"The Workshop Street,\" bends the corridor around a glazed workshop, with the testing room just past it. The manager prefers Scheme 1 because it looks tidy.",
+      "steps": [
+        "Set aside \"tidy\" for a moment, since it is a reaction to appearance. Put the three approved goals beside each scheme.",
+        "Check the feeling. The strict symmetry in Scheme 1 reads as formal and stable. The asymmetry in Scheme 2 supports an active character.",
+        "Check wayfinding as a newcomer. In Scheme 1 every door looks alike, so visitors depend on signs. In Scheme 2 the workshop is a landmark at the point where visitors turn.",
+        "Check the entrance view. Scheme 2 blocks the view from the staff desk, so it fails one goal as drawn.",
+        "Ask what \"tidy\" protects. The manager does not want clutter to show. That can be met with storage and a limited set of finishes."
+      ],
+      "result": "Recommend Scheme 2 with the desk moved to face the entrance, closed storage along the workshop, and one directional sign at the bend. Show the manager how each goal is met, then record the approval."
+    },
+    "commonTrap": "Adding more signs to fix a confusing plan. Signs cannot solve a layout problem, and people stop reading a crowded sign. Simplify the route and give the junction a landmark first.",
+    "diagram": {
+      "file": "exhibits/lesson-sc1-visitor-route.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "Floor plan of a small training center. Visitors enter at the bottom into a lobby with a directory. A short corridor leads up to a wide cross corridor, where a colored art wall faces them. Classrooms are to the left and the testing room to the right. A dashed route turns right at the junction and ends at the testing room door. Numbered markers show four aids in order: directory on entering, landmark at the choice, directional sign at the choice, and room sign beside the door."
+    },
+    "checkQuestionIds": [
+      "SC-1101",
+      "SC-1102",
+      "SC-1103"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "3-5.1"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "167 and 329"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-22, 1-41 to 1-45"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.2, 4.1 to 4.9, G.5"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9: Interior Signs",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-2-1 to 9-2-6, 9-3-1"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Innovations for VA Facilities (2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-10, 20-26"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "9-10, 14, 24"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Designing Accessible Courthouses (US Access Board), Appendix B",
+        "url": "https://www.access-board.gov/ada/additional-resources/designing-accessible-courthouses.html",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Chapter 7: Signs (US Access Board guide to the ADA Standards)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "209-213, 475-477",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+    }
+  },
+  {
+    "id": "L-SC.2",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "A code review while the plan can still change",
+    "minutes": 22,
+    "body": [
+      {
+        "heading": "Why review during schematic design",
+        "markdown": "Code research should begin while the program is being gathered. By schematic design, most of it should be complete, and the review tests a real plan. Moving a stair door or adding a toilet room is cheap on a sketch and expensive in a finished set, so look first for anything that could change the layout. A finish rating can wait a little. A missing exit cannot."
+      },
+      {
+        "heading": "Work in the order the answers depend on each other",
+        "markdown": "1. **Jurisdiction.** Find out which codes, editions and local amendments apply, and whether an update may take effect during the project.\n2. **Occupancy.** Classify each use. Most requirements and exceptions depend on it. If a use fits no category clearly, ask the code official before going further.\n3. **Building limits.** For a change of use, check that the construction type, floor area and sprinkler protection suit the new occupancy.\n4. **Occupant load.** Find the load for each space and floor. It can loop back and change the occupancy of a small gathering space.\n5. **Means of egress.** Use the load to find the number, size and arrangement of exits.\n6. **Plumbing, fire separations and finishes.** Fixture counts need the occupant load. Finish classes need the occupancy and the location in the egress system.\n\nCheck **accessibility** beside every step, because it affects doors, routes, toilet rooms and exits."
+      },
+      {
+        "heading": "Know which document is speaking",
+        "markdown": "- **Codes** become law when a jurisdiction adopts them. A code usually says *when* something is required.\n- **Reference standards** usually say *how* it is made, tested or installed. They have no legal force alone, but gain it when an adopted code cites them. ASTM and NFPA standards cover tests and fire protection, ASHRAE covers building systems and energy, and BIFMA covers commercial furniture. A UL mark shows that a product was tested. ANSI oversees the consensus process and does not write standards.\n- **Federal accessibility law** applies whatever the local code says. A local code official does not review a project for ADA compliance, so a permit is not proof of it.\n\nIf two required codes conflict, the stricter requirement usually applies, but the code official makes the final decision. If a code differs from a standard it cites, the code takes precedence."
+      },
+      {
+        "heading": "Read life safety from the plan",
+        "markdown": "Trace a line from the farthest point in each room to the public way. Ask:\n\n- Does the path stay continuous, without a locked door or a room that could be closed off?\n- Does it keep its width all the way?\n- Are the required exits far enough apart that one event would not block both?\n- Can a person who cannot use stairs get out, or reach a protected place to wait?\n- Will exit signs be seen wherever the way out is not obvious?\n\nLife safety also reaches surfaces. Floors on accessible routes must be slip resistant, and wet or greasy areas need particular care."
+      },
+      {
+        "heading": "Go beyond the minimum with universal design",
+        "markdown": "Accessibility rules set a minimum that must be met. **Universal design** is a wider, voluntary approach that aims to serve everyone, whatever their age or ability. Both can shape one decision. A code might accept a ramp beside the entrance steps, while a single gentle route used by everybody treats people equally and avoids the separation. Meet the requirement first, then ask who would still find the space hard to use."
+      },
+      {
+        "heading": "Find the rule, then record it",
+        "markdown": "The exam supplies text from four documents, without images. Train the search:\n\n- **International Building Code:** use, building size, fire protection, finishes, egress and interior environment. It also says where accessibility is required.\n- **International Plumbing Code:** minimum fixture counts.\n- **ICC A117.1:** technical dimensions for accessible elements.\n- **International Residential Code:** rooms and exits in houses.\n\nState the question in a few words, pick the document, go to the chapter, then read the exceptions and table notes before answering. Record the code, edition and section.\n\nTake the plan, your research and any conflict to a **preliminary review** with the code official. Bring your own proposed solution. An official can judge whether it meets the code, but an official's solution may not suit the design. Send a written summary and ask for agreement."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Jurisdiction",
+        "meaning": "The city, county, state or other authority whose adopted codes control the project."
+      },
+      {
+        "term": "Occupancy classification",
+        "meaning": "The code category for how a space is used. Most other requirements depend on it."
+      },
+      {
+        "term": "Occupant load",
+        "meaning": "The number of people a space must be designed to let out safely."
+      },
+      {
+        "term": "Means of egress",
+        "meaning": "The continuous, unobstructed path from any point in a building to a public way."
+      },
+      {
+        "term": "Reference standard",
+        "meaning": "A test, method or specification that becomes enforceable when an adopted code cites it."
+      },
+      {
+        "term": "Preliminary review",
+        "meaning": "An early meeting or exchange with code officials to confirm how the code applies before the design is developed."
+      },
+      {
+        "term": "Universal design",
+        "meaning": "A voluntary approach to designing for all people, wider than legal accessibility requirements."
+      }
+    ],
+    "workedExample": {
+      "situation": "A client wants to turn a vacant furniture store into a climbing gym with a small cafe and a party room. The first sketch puts the party room at the back, reached only through a retail stockroom. The client asks for finish samples at the next meeting.",
+      "steps": [
+        "Put finishes aside. Finish classes depend on occupancy and location, and neither is settled.",
+        "Confirm the jurisdiction, the code editions and any amendments. Ask whether the fire marshal reviews gathering spaces separately, because the fire marshal may use the Life Safety Code.",
+        "Classify the uses. Selling furniture and gathering for recreation and food are different uses, so this is a change of occupancy. Check whether the existing construction, area and sprinklers suit it.",
+        "Find the occupant load for each space. The gym and party room may bring in more people than the furniture showroom did, so the existing exits and toilet rooms may not be enough.",
+        "Trace the exit path from the party room. It passes through a stockroom that staff could lock or fill, so the path may not stay open.",
+        "Revise the sketch so the party room opens to a corridor with a direct route to the exits, and hold space for the extra toilet room the count may require."
+      ],
+      "result": "Bring the revised plan, the occupancy proposal and the open question about sprinklers to a preliminary review. Show finishes after the layout is confirmed."
+    },
+    "commonTrap": "Starting with the numbers you remember. A corridor width or travel distance is only right for one occupancy, one edition and one sprinkler condition. Settle those three facts, then read the table.",
+    "editionNote": "The exam uses the 2021 International codes and the 2017 edition of ICC A117.1. The federal ADA Standards are updated rarely, while A117.1 is revised regularly, so the two can differ. In practice, check the edition your jurisdiction has adopted.",
+    "diagram": {
+      "file": "exhibits/lesson-sc2-review-order.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Flow chart of a schematic code review. Jurisdiction, with its codes, editions and amendments, leads to occupancy, meaning how each space is used. Occupancy leads to three branches: building limits (size, type and sprinklers), occupant load (people in each space), and fire and finish (separations and finish ratings). Occupant load leads to means of egress (number, size and arrangement) and to plumbing (number of fixtures). A bar across the bottom says accessibility is checked beside every step, not after them."
+    },
+    "checkQuestionIds": [
+      "SC-1201",
+      "SC-1202",
+      "SC-1203"
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25-31",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "35",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "58-59",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "143-147",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "196",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "209-214",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "463-464",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "498-507",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "512-515",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes: contents of the supplied code document (CIDQ, September 2025)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-9"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used."
+    }
+  },
+  {
+    "id": "L-SC.3",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "title": "Choosing the view that gets a decision",
+    "minutes": 18,
+    "body": [
+      {
+        "heading": "Begin with the decision, not the software",
+        "markdown": "A presentation succeeds when the audience can make the right decision. Before drawing, answer three questions:\n\n1. **Who is looking?** A facilities team may read plans easily. A client who finds plans hard to follow may need a sketch or rendering.\n2. **What must they decide?** Choosing a layout, approving a color and checking a clearance need different views.\n3. **What is settled?** Show only what has been designed, and label the rest as undecided.\n\nThen choose the simplest view that answers the question honestly."
+      },
+      {
+        "heading": "Match the view to the question",
+        "markdown": "- **Plan:** how rooms relate and how people move. It says little about height.\n- **Elevation and section:** the height and placement of things on a wall, or how levels fit together.\n- **Axonometric:** the whole space in three dimensions, with parallel lines kept parallel. It can be measured along three axes, so it suits explaining how parts fit. No one ever sees the room this way.\n- **Perspective:** what a person would see from one position. Parallel lines meet at a vanishing point, so it feels real, but it cannot be scaled for dimensions.\n- **Rendering:** a finished image of something not yet built, most often a color perspective. It communicates light, material and mood.\n- **Physical model:** the form as a real object that a group can look at together.\n- **Virtual reality:** the qualities of the space, as if the viewer were inside it.\n\nA plan and a perspective work well as a pair: one shows where, and the other shows what it is like."
+      },
+      {
+        "heading": "Increase the detail as decisions are made",
+        "markdown": "Early concepts need quick drawings that generate and compare ideas: diagrams, simple massing and sketches from eye level. A good working method is to give every option the same viewpoint and the same level of finish. If one option is rendered and the others are not, the client is comparing drawings and not designs.\n\nOnce a direction is chosen, refine it. Approve a perspective sketch before paying for the full color rendering, because the viewpoint and content are easier to change in the sketch. By the final concept, major materials should be defined well enough to show. Be careful with a polished image early on, because the client may take undecided finishes as decided."
+      },
+      {
+        "heading": "Choose software by what must happen next",
+        "markdown": "A **building information model (BIM)** is a digital building whose elements carry information about materials and space. Plans, sections and schedules can all come from the same model, which helps them agree. The model can also support lighting or acoustic studies, and **clash detection** finds places where parts occupy the same space or invade a needed clearance.\n\nA rendering tool answers a different need: how the design looks. A convincing image is not evidence that the ducts fit. For a small early choice, a hand sketch may be the faster tool. Ask what the file must do next. If the design will move into coordinated drawings, build the model. If the question will be settled today, sketch."
+      },
+      {
+        "heading": "Keep the presentation honest",
+        "markdown": "**Color.** An object's apparent color depends on the light falling on it. Use real samples for approval, large enough to show true color, texture and any pattern repeat, and view them under light like that planned for the room.\n\n**Scale.** Include people or familiar furniture, since we judge size against the body. Set the viewpoint where a user would actually stand or sit.\n\n**Clarity.** Label boards with the project, stage and date, and arrange samples in an orderly way.\n\n**Access.** Present key points in more than one form, such as spoken, pictured and touched, with strong contrast.\n\nIn the meeting, restate the goals, show the options against them, ask for a specific decision, and record the answer."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Axonometric drawing",
+        "meaning": "A three-dimensional view with parallel lines kept parallel, so it can be measured along its axes."
+      },
+      {
+        "term": "Perspective drawing",
+        "meaning": "A view from one position, with parallel lines meeting at a vanishing point. It looks real but cannot be scaled."
+      },
+      {
+        "term": "Rendering",
+        "meaning": "A finished image of something not yet built, most often a color perspective."
+      },
+      {
+        "term": "Building information model (BIM)",
+        "meaning": "A digital building whose elements carry data as well as shape."
+      },
+      {
+        "term": "Clash detection",
+        "meaning": "Using a coordinated model to find building parts that overlap or invade a needed clearance."
+      },
+      {
+        "term": "Presentation board",
+        "meaning": "A labeled board that arranges finish samples and images to explain a design direction."
+      },
+      {
+        "term": "Massing model",
+        "meaning": "A simple model that shows overall form without detailed materials."
+      }
+    ],
+    "workedExample": {
+      "situation": "A dance studio owner must choose between two schematic layouts on Tuesday. In Layout A the waiting area looks into the studio. In Layout B it is separate and quieter. The owner says plans are hard to read. The designer has one day, no approved finishes, and an offer from a colleague to make one photorealistic image of Layout A.",
+      "steps": [
+        "Name the decision: a view into the studio or a quieter waiting area. It is about what people see and feel, not about dimensions.",
+        "Consider the audience. Plans alone will not work, because the owner finds them hard to read.",
+        "Turn down the single photorealistic image. It would favor Layout A and show finishes that nobody has approved.",
+        "Draw two quick perspectives, one for each layout, from the same seat in the waiting area, both in plain gray with people included for scale.",
+        "Add a small plan beside each perspective with the viewpoint marked, so the owner can connect the view with the layout.",
+        "Plan the talk: restate the owner's goals, compare the layouts on each one, then ask for a choice."
+      ],
+      "result": "The owner can compare the experience of both layouts fairly and choose. After the approval, the designer builds the chosen layout in BIM and presents finishes as real samples at a later meeting."
+    },
+    "commonTrap": "Using the most realistic image available because it impresses. Realism answers questions about light and material. If the client must choose a layout, it draws attention to finishes and hides the real choice.",
+    "diagram": {
+      "file": "exhibits/lesson-sc3-three-views.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "The same room drawn three ways, with one door in the left wall and a counter against the back wall. The plan is a rectangle seen from above, labeled scaled along two directions. The axonometric shows the floor and two walls from above at an angle with parallel edges, labeled scaled along three axes. The perspective looks straight at the back wall with side edges converging, labeled shows the view, cannot be scaled."
+    },
+    "checkQuestionIds": [
+      "SC-1301",
+      "SC-1302",
+      "SC-1303"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-22",
+        "page": "1-44 to 1-45"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "25-27 and 329"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA CBS Submittal Matrix (2025), Version 1.0",
+        "url": "https://www.gsa.gov/system/files/CBS%20Submittal%20Matrix%202025%20with%20hyperlinks%20(1)_0.pdf",
+        "openedOn": "2026-12-22",
+        "page": "8 and 39"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design (Department of Defense, 2018; superseded July 2026)",
+        "url": "https://www.wbdg.org/api/documents/media/7163c504-7099-4194-9300-0e67ec63cf63/file",
+        "openedOn": "2026-12-22",
+        "page": "3-5.1; 4-4; 4-7; 4-8; Table B4-1"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.2, 4.6, 4.10, glossary"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "3.3.10 to 3.3.13"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Drawing Guidelines (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "4.8 to 4.9"
+      },
+      {
+        "id": "WEB",
+        "title": "NASA Building Information Modeling Scope of Services and Requirements for Architects and Engineers (2017)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-22",
+        "page": "2.2.2, 2.2.5, 2.2.6"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used. UFC 3-120-10 (2018) is superseded and is used only for general practice."
+    }
+  }
+]

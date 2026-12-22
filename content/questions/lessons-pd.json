@@ -1,0 +1,522 @@
+[
+  {
+    "id": "PD-1101",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A memory care residence wants to cut the number of residents who become agitated in its main corridor. Four ideas are on the table. Which one best follows an evidence-based approach?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Install the corridor lighting that won a recent national design award, then photograph the result for the client's records.",
+        "rationale": "An award shows that a jury admired the project. It says nothing about agitation in residents like these, and photographs do not measure it."
+      },
+      {
+        "id": "b",
+        "text": "Survey families about their favorite corridor colors and use the most popular choice throughout.",
+        "rationale": "Family preference is useful input, but it is not evidence that a color reduces agitation."
+      },
+      {
+        "id": "c",
+        "text": "Use findings from similar care settings to pick a change, and count incidents before and after.",
+        "rationale": "This names an outcome, uses evidence that fits the residents, and checks whether the prediction held."
+      },
+      {
+        "id": "d",
+        "text": "Specify the product whose manufacturer promises the calmest residents, with a written warranty.",
+        "rationale": "A sales claim is a lead at best, and a warranty on the product does not cover how residents behave."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Evidence-based design rests on the strongest findings available, judged for fit with the people being served. It treats the design as something to test, so the measure is chosen before the change is made.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 4-510-01 Design: Military Medical Facilities, with Change 1 (archived edition), glossary",
+        "page": "PDF page 422",
+        "edition": "2019",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "23, 26",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1102",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A public library is planning its new service desk. All four schemes below meet the accessibility rules that apply. Which one best reflects universal design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One desk with connected high and low surfaces, where any visitor can be served at either height by the same staff.",
+        "rationale": "Everyone uses the same place in the same way and can choose the height that suits them, which gives equitable and flexible use."
+      },
+      {
+        "id": "b",
+        "text": "A tall main desk, plus a separate low desk around the corner with a bell that visitors ring to call staff.",
+        "rationale": "It provides access, but it sends some visitors to a different place and makes them wait to be noticed."
+      },
+      {
+        "id": "c",
+        "text": "A tall main desk with a small low shelf, and staff trained to come around whenever a visitor appears to need help.",
+        "rationale": "This depends on staff noticing and singles people out. The design itself still favors some visitors."
+      },
+      {
+        "id": "d",
+        "text": "Self-service kiosks for most visitors, with the staffed desk kept for people who cannot use them.",
+        "rationale": "It splits visitors by ability instead of giving everyone the same choice of ways to be served."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Meeting accessibility rules is the floor. Universal design asks for the same means of use for everyone where possible, without separating or stigmatizing anyone, and with a choice in how to use it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1103",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A hotel chain's brand manual requires pale gold directional lettering on cream walls. At a full-size mock-up, several guests cannot read the signs from the elevator lobby. What should the designer do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow the manual as written, because the owner has already approved those colors for every property.",
+        "rationale": "Approval of the palette does not make the signs work. The designer now knows that guests cannot read them."
+      },
+      {
+        "id": "b",
+        "text": "Switch to black letters on white and tell the brand team about it when the project is complete.",
+        "rationale": "It may fix legibility, but it bypasses the people who control the standard and drops the brand palette without need."
+      },
+      {
+        "id": "c",
+        "text": "Keep the colors and add more signs along the corridor so that guests pass one more often.",
+        "rationale": "More signs with the same weak contrast repeat the problem and add clutter."
+      },
+      {
+        "id": "d",
+        "text": "Propose a darker brand color for the lettering, show it at full size, and ask the brand approver to accept it.",
+        "rationale": "It fixes the contrast, keeps the brand recognizable and leaves the decision with the person who has authority."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Brand standards are real constraints, but signs still have to communicate. Readable signs need clear light-on-dark or dark-on-light contrast. When a standard gets in the way, offer a version that keeps the identity and get it approved.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "U.S. Access Board: Guide to the ADA Accessibility Standards, Chapter 7: Signs",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Harpers Ferry Center accessibility guidelines (National Park Service): signs, content and layout",
+        "url": "https://www.nps.gov/features/hfc/guidelines/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities",
+        "page": "15",
+        "edition": "17 November 2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1201",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A nonprofit is renovating its office. In a survey, 85 percent of staff said the kitchen is too small and asked for one twice the size. The program is due in three weeks. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Double the kitchen area in the program, because such a clear majority should settle the question.",
+        "rationale": "The survey shows strong frustration. It does not show that floor area is the cause."
+      },
+      {
+        "id": "b",
+        "text": "Record how the kitchen is used at different times of day, then ask staff about what the record shows.",
+        "rationale": "Observation tests the reported problem, and the follow-up explains it, all within the time available."
+      },
+      {
+        "id": "c",
+        "text": "Keep the kitchen at its present size, because people tend to overstate problems in surveys.",
+        "rationale": "Dismissing the answers is as careless as accepting them unchecked. The frustration has some cause."
+      },
+      {
+        "id": "d",
+        "text": "Find the average kitchen size in several similar offices and set the program area to match that figure.",
+        "rationale": "Comparison can help later as a check, but it does not reveal what goes wrong in this kitchen."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "What people report and what they do often differ. The crowding might come from one busy half hour, one shared microwave or people waiting for a table. Each cause needs a different design response, so check the use before fixing the size.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "12, 26, 58 to 60",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1202",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A school is choosing flooring for a 2,400 sq ft corridor. Both options last 8 years.\nOption A: $6.50 per sq ft installed, plus $1.80 per sq ft each year for maintenance.\nOption B: $11.00 per sq ft installed, plus $0.90 per sq ft each year for maintenance.\nIgnore inflation, discounting and disposal. Over the 8 years, how much less does Option B cost in total than Option A?",
+    "answer": {
+      "value": 6480,
+      "unit": "dollars",
+      "rounding": "Enter a whole number of dollars.",
+      "tolerance": 0
+    },
+    "explanation": "Life-cycle cost looks past the installed price and counts what a material costs to look after for as long as it is used. Option A is cheaper to install, but its higher yearly care makes it more expensive by the end of the 8 years. Comparing installed prices alone would point to the wrong floor.",
+    "steps": [
+      "Option A per sq ft: 6.50 + (1.80 x 8) = 6.50 + 14.40 = $20.90",
+      "Option B per sq ft: 11.00 + (0.90 x 8) = 11.00 + 7.20 = $18.20",
+      "Difference per sq ft: 20.90 - 18.20 = $2.70",
+      "Whole corridor: 2.70 x 2,400 = $6,480"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Glossary G.11",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Life-Cycle Cost Analysis (LCCA) (WBDG)",
+        "url": "https://www.wbdg.org/article/resources/life-cycle-cost-analysis-lcca",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value. Stem clarified to ignore discounting; answer unchanged."
+    }
+  },
+  {
+    "id": "PD-1203",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A client plans to open a pottery studio with classes in a neighborhood new to them. They ask the designer to help with a market analysis that will shape the program. Which information is most useful to gather FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The finishes and lighting styles used in this year's most admired craft studios across the country.",
+        "rationale": "Style trends may inspire later choices. They do not show who would come to this studio or why."
+      },
+      {
+        "id": "b",
+        "text": "The kiln sizes, power supply and ventilation that the studio's equipment would need.",
+        "rationale": "This is necessary technical research, but it does not describe the market."
+      },
+      {
+        "id": "c",
+        "text": "The ages, incomes and interests of nearby residents, and what other local classes offer them.",
+        "rationale": "It covers likely customers and competitors, which shape class size, hours, seating and price level."
+      },
+      {
+        "id": "d",
+        "text": "The client's own preferred studio layout, based on the places where they have taught before.",
+        "rationale": "The client's experience matters, but it reflects past customers and not the people in this neighborhood."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A market analysis starts with likely customers and the competition for them. Those findings then lead to design decisions, such as whether to plan for evening adult classes, weekend family sessions or both.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "7 to 8, 11",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1301",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The waiting area in a veterinary clinic is 12 ft wide and 44 ft long, with a white ceiling. Clients say it feels like a tunnel. Walls and furniture must stay where they are. Which paint scheme is most likely to make the room seem less long?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A deep rust color on the far end wall, with light, cool gray on the two long walls.",
+        "rationale": "A strong warm color seems to come forward, which shortens the view. Light, cool side walls seem to move apart."
+      },
+      {
+        "id": "b",
+        "text": "A pale, cool blue on the far end wall, with deep rust on the two long walls.",
+        "rationale": "This does the reverse. The end wall seems farther away and the side walls close in."
+      },
+      {
+        "id": "c",
+        "text": "Light, cool gray on every wall, with the ceiling repainted in dark charcoal.",
+        "rationale": "A dark ceiling tends to look lower, and nothing brings the end wall forward."
+      },
+      {
+        "id": "d",
+        "text": "Light, cool gray on every wall and the ceiling, so that the surfaces blend together.",
+        "rationale": "Blended light, cool surfaces tend to make a space seem larger, so the far wall does not come forward."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Warm, strong colors tend to advance and cooler colors tend to recede. To make a long room seem shorter, bring the end wall forward and let the side walls fall back.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "4.8 to 4.9",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1302",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A hospital is replacing the sign that people see first inside the emergency entrance. Many arrive hurried or upset. Which layout gives the best informational hierarchy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The hospital's name and logo largest, with 'Check in' and visiting hours in equal type below.",
+        "rationale": "It ranks identity above the thing people need most, and it gives check-in and visiting hours the same weight."
+      },
+      {
+        "id": "b",
+        "text": "'Check in' and an arrow largest, a one-line instruction below, then visiting hours in small type.",
+        "rationale": "The most urgent message leads, a short explanation follows, and the details come last."
+      },
+      {
+        "id": "c",
+        "text": "All of the information in one large, bold size, so that no visitor misses any part of it.",
+        "rationale": "When everything has the same weight nothing leads, so a hurried reader has to search."
+      },
+      {
+        "id": "d",
+        "text": "A numbered list of six steps in medium type, with 'Check in' shown as the first step.",
+        "rationale": "The order is logical, but nothing stands out at a glance and the reader has to work through a list."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Rank the content by what the reader needs, then make the ranking visible. Signs work well when a headline leads, a brief message follows and details come last.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Harpers Ferry Center accessibility guidelines (National Park Service): signs, content and layout",
+        "url": "https://www.nps.gov/features/hfc/guidelines/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "National Park Service Exhibit Planning, Design, and Fabrication Specifications",
+        "page": "61",
+        "edition": "2019",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  },
+  {
+    "id": "PD-1303",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "The two owners of a small law firm meet the designer. One wants 'a sleek gallery look' and the other wants 'something traditional.' Both want to approve finishes this month. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prepare one finish board in each style and let the owners vote for the one they prefer.",
+        "rationale": "It turns the disagreement into a contest of taste before anyone knows what the office has to achieve."
+      },
+      {
+        "id": "b",
+        "text": "Blend the two styles into a transitional scheme that gives each owner some of what they asked for.",
+        "rationale": "A compromise on style may satisfy no one, and it still rests on no shared goal."
+      },
+      {
+        "id": "c",
+        "text": "Follow the owner who holds the larger share of the firm, since that person can approve the budget.",
+        "rationale": "Authority matters for final approval, but choosing a side now leaves the purpose unclear and the other owner unheard."
+      },
+      {
+        "id": "d",
+        "text": "Lead a session on what clients and staff should experience, and agree on goals for judging options.",
+        "rationale": "Shared goals give both owners the same basis for judging any style, and they often show common ground."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Style words usually stand for a goal, such as trust, confidence or ease. A visioning session brings out that goal. The concept and finishes can then be judged against it, not against each owner's taste.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "16, 22 to 23, 26",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Appendix B.9 to B.10",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind before seeing the key and matched; stem, rationales and sources checked; no code value."
+    }
+  }
+]

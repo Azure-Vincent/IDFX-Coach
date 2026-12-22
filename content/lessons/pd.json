@@ -1,0 +1,467 @@
+[
+  {
+    "id": "L-PD.1",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "title": "Choosing best practices before you design",
+    "minutes": 20,
+    "body": [
+      {
+        "heading": "Start with the kind of client you have",
+        "markdown": "Best practice is not one list. It depends on the **market sector**. In this lesson that means the kind of organization and use the interior serves. A clinic, a law office and a house each wear differently, serve different people and define success differently.\n\nFurniture shows this clearly. Pieces made for homes are often lighter and smaller. **Institutional** pieces, for places like schools and hospitals, must survive rough treatment, so they are heavily built and simple to clean. **Contract** pieces, for places like offices and reception areas, sit between the two. They are made for long hours, not mistreatment.\n\nSo ask three questions first. Who uses the space? How hard and how long do they use it? What would failure cost them? The answers tell you which guidance to look for. A school corridor and a boardroom may share a look, but they should not share a specification."
+      },
+      {
+        "heading": "Read the client's standards, then test them",
+        "markdown": "Many clients arrive with **brand standards**: rules for logos, colors, type, signs and sometimes finishes. Get them before you sketch, along with the name of the person who can approve a change.\n\nThis order works well:\n\n1. Separate the fixed rules from preferences.\n2. Check each fixed rule against codes, accessibility requirements and the way people will use the space.\n3. Where a rule causes a problem, propose a version that keeps the brand recognizable, and ask the approver for a decision in writing.\n\nDo not break a standard quietly, and do not follow one that leaves people unable to read a sign. Where the ADA Standards apply to a sign, characters must be light on dark or dark on light. Look for a pair of brand colors that does this."
+      },
+      {
+        "heading": "Use evidence, and be honest about its strength",
+        "markdown": "**Evidence-based design** means basing design choices on the strongest findings available, and being open about how strong they are. The term is common in healthcare, but the habit helps in any sector.\n\nA useful routine is to name the outcome, find the best evidence, judge how well that evidence fits your users, decide, and then measure. Treat the design as a hypothesis. Set the measure at the start, while you can still record how the old space performs. A **post-occupancy evaluation** then shows whether the new space did what you predicted.\n\nA manufacturer's claim or a photo of an admired project may be a good lead. Neither is proof that the idea will work for your client."
+      },
+      {
+        "heading": "Treat sustainability and wellness as goals, not products",
+        "markdown": "A product with one good feature is not automatically sustainable. **Sustainability** asks for environmental, economic and social responsibility together. A **life cycle assessment** helps because it follows a product from raw material to the end of its life. It can reveal a problem that a single label hides, such as a well-sourced material shipped a very long way.\n\n**Wellness** is easier to plan in parts. The US General Services Administration (GSA) looks at building health in three:\n\n- Physical: ergonomic support, ventilation, and control of light, sound and temperature.\n- Psychological: daylight, a link to nature, and places to focus or recover.\n- Social: varied spaces for private talk, casual contact and meetings, with amenities shared fairly.\n\nAgree on which outcomes matter to this client before you discuss products or a rating system. Then each choice can be checked against a goal."
+      },
+      {
+        "heading": "Go beyond access with universal design",
+        "markdown": "Accessibility rules set a legal minimum for people with disabilities. **Universal design** goes further, and no code requires it. The goal is a design that serves every person who uses it.\n\nIts seven principles are equitable use, flexibility in use, simple and intuitive use, perceptible information, tolerance for error, low physical effort, and size and space for approach and use.\n\nUse them as a test: can people do the same thing, in the same place, with the same dignity? A separate side door with a ramp may give access, yet it still sets some visitors apart. One entrance that everybody uses is the stronger answer. Decide this early, because an entry or a counter is hard to rethink later."
+      },
+      {
+        "heading": "Plan wayfinding before signs",
+        "markdown": "**Wayfinding** is the whole system that helps people know where they are and where to go. Signs are only one tool in it. Clear routes, daylight, landmarks, lighting, floor patterns, art and color all help.\n\nBegin at the start of design and move from large to small. First make the building easy to understand: zones, floors and main routes. Next give each zone a memorable cue. Then place directories and directional signs where people must choose a way. Room signs come last.\n\nSort signs by purpose. **Informational** signs name or explain, **directional** signs guide, and **regulatory** signs control behavior. If a plan needs a sign at every turn, look at the plan again before adding more signs."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Market sector",
+        "meaning": "The kind of organization and use an interior serves, such as healthcare, office or residential. It shapes durability, users and measures of success."
+      },
+      {
+        "term": "Brand standards",
+        "meaning": "A client's rules for how its identity appears, including logos, colors, type and signs."
+      },
+      {
+        "term": "Evidence-based design",
+        "meaning": "Basing design choices on the strongest findings available, checked for fit with the people being served."
+      },
+      {
+        "term": "Post-occupancy evaluation",
+        "meaning": "A study after move-in that checks how well a space performs against its goals."
+      },
+      {
+        "term": "Life cycle assessment",
+        "meaning": "A study of a product's environmental effects from raw material through disposal or reuse."
+      },
+      {
+        "term": "Universal design",
+        "meaning": "Design meant to work for all people, whatever their age or ability. It is broader than legal accessibility."
+      },
+      {
+        "term": "Wayfinding",
+        "meaning": "The full set of cues, including layout, landmarks, finishes and signs, that helps people move through a place."
+      }
+    ],
+    "workedExample": {
+      "situation": "A regional physical therapy group is opening a new clinic. Its brand manual calls for pale silver lettering on white walls and one bright accent color. The owner says patients at the current clinic often get lost and arrive at treatment flustered.",
+      "steps": [
+        "Name the sector and its users. This is healthcare. Patients may have pain, limited mobility or low vision, so clear routes and easy check-in matter more than visual drama.",
+        "Turn the complaint into an outcome: patients reach the right treatment area without asking for help. Record how often they ask at the current clinic, so there is something to compare with later.",
+        "Fix the large moves first. Put check-in in view of the entry and run one main route past every treatment zone. Give each zone its own landmark and accent.",
+        "Test the brand rule. Pale silver on white gives little contrast, so patients could struggle to read it. Keep the brand typeface and accent, and propose dark lettering on the pale wall.",
+        "Take the change to the person who controls the brand, with a sample at full size and the reason for it.",
+        "After opening, count the requests for directions again and compare."
+      ],
+      "result": "The clinic still looks like the brand, its signs can be read, and the layout does most of the guiding. The team can also show whether the change worked."
+    },
+    "commonTrap": "Reaching for products first: a green label, a wellness feature or a sign package. Best practice starts with the users and the outcome. When a question asks what to do first, check whether the goal is known before you pick an option that selects an item.",
+    "checkQuestionIds": [
+      "PD-1101",
+      "PD-1102",
+      "PD-1103"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "7.1, 7.8 to 7.10",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities",
+        "page": "5 to 10, 13, 15",
+        "edition": "17 November 2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Access Board: Guide to the ADA Accessibility Standards, Chapter 7: Signs",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-510-01 Design: Military Medical Facilities, with Change 1 (archived edition), glossary",
+        "page": "PDF page 422",
+        "edition": "2019",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "12, 19, 23, 26",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Workplace engagement services | GSA",
+        "url": "https://www.gsa.gov/real-estate/workplace-optimization/offerings/workplace-engagement-services",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "526",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "536",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health | GSA",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Nursing Home (WBDG)",
+        "url": "https://www.wbdg.org/article/building-types/health-care-facilities/nursing-home",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every cited page reopened and each claim checked; close wording and working definitions reworded; no code values. Diagrams, if any, rendered and viewed."
+    }
+  },
+  {
+    "id": "L-PD.2",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "title": "Research that leads to decisions",
+    "minutes": 20,
+    "body": [
+      {
+        "heading": "Write the question before choosing a method",
+        "markdown": "**Programming** is the work of finding out what a project must achieve and provide before anyone designs it. Good research starts with a decision you need to make. \"Learn about the staff\" is too vague. \"How many people meet at once, and for how long?\" leads to a room count and size.\n\nFor each question, note what you would do differently if the answer changed. If nothing would change, skip the question. This keeps the work short and makes the findings easy to defend.\n\nDo this early. While a design is still flexible, a surprise costs little to absorb. The same surprise during construction is expensive."
+      },
+      {
+        "heading": "Match the method to the question",
+        "markdown": "**Quantitative** methods count or measure: space use, staff numbers, equipment and costs. **Qualitative** methods explain meaning: goals, values, culture and frustrations. Most projects need both.\n\n- **Questionnaire:** collects consistent facts. Send it before interviews.\n- **Interview:** explores reasons and exceptions. Hold it on site, and walk the space together so that you can check the answers.\n- **Focus group:** brings out shared values and perceptions.\n- **Observation:** records what people really do, by time and place.\n- **Physical measurement:** captures light, sound, temperature and air conditions.\n\nSelf-reports about time are unreliable. In one study by the GSA, 96 percent of those surveyed said there were too few conference rooms, yet observers found the rooms empty 70 percent of the time. Among the real problems were rooms too large for small meetings, control by separate groups and no shared booking system. More of the same rooms would not have fixed those.\n\nWhen two methods disagree, do not average them. The gap is often the most useful finding. Go and find its cause."
+      },
+      {
+        "heading": "Study the market when the client depends on it",
+        "markdown": "A **market analysis** asks whether enough people want what the client offers, and what would make them choose it. It matters most for shops, restaurants, hotels, clinics and other places that must attract people.\n\nLook at four things in turn:\n\n1. **Demographics:** the number, location, age and income of likely customers.\n2. **Values and habits:** what they prefer, and what drives their decision to buy.\n3. **Segments:** smaller groups with different needs. A daytime worker and an evening family may want different seating.\n4. **Competitors:** what others offer, at what price, and what they leave out.\n\nThen turn each finding into a design consequence. If nearby cafes serve quick takeout and local residents want somewhere to stay, seating comfort and acoustics move up the list. A fact with no design consequence belongs in an appendix."
+      },
+      {
+        "heading": "Read the context around the project",
+        "markdown": "**Contextual influences**, as this lesson uses the term, are conditions the project did not create but has to answer. They include existing furniture to be kept, neighboring spaces, regional preferences, regulations, the local culture and the culture of the organization itself.\n\nIn an existing building these set real limits, so record them before you propose a direction. Culture needs care too. Reactions to color and arrangement vary between groups, so check your own assumptions with the people who will use the space.\n\nOrganizational culture can make or break a plan. An open plan that fights the way a group is managed can only succeed if the group changes too. Find that out before the layout, not after it."
+      },
+      {
+        "heading": "Choose materials by use, then by looks",
+        "markdown": "Ask what a surface must survive before you ask how it should look. This order is a working method, not an official rule:\n\n1. **Conditions:** water, grease, chemicals, impact and foot traffic.\n2. **Health and safety:** slipping when wet, flammability and fumes. Look up the actual rule for the location.\n3. **Upkeep:** what the client's own staff can and will do.\n4. **Life-cycle cost:** what the material costs to buy, install and look after for as long as it is used.\n5. **Appearance and availability,** among the options that remain.\n\nEach material has a weak point. Vinyl composition tile wears well underfoot, but water left standing on it does harm. Rubber handles impact but can be a poor match for grease. A cheaper floor can cost more by the end if it needs constant care, so compare options over the same number of years."
+      },
+      {
+        "heading": "Close the loop",
+        "markdown": "Send the summarized data back to the people who supplied it and ask them to correct it. Then write each finding as a **criterion** the design can be tested against. \"Staff want quiet\" is a finding. \"Focus rooms sit away from the main route and the break area\" is a criterion. If you cannot tell whether a layout meets it, rewrite it."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Programming",
+        "meaning": "The work of finding out what a project must achieve and provide, done before design."
+      },
+      {
+        "term": "Quantitative data",
+        "meaning": "Information that is counted or measured, such as staff numbers or room use."
+      },
+      {
+        "term": "Qualitative data",
+        "meaning": "Information about meaning, such as goals, values and opinions."
+      },
+      {
+        "term": "Market analysis",
+        "meaning": "A study of likely customers, their needs, and the competition for them."
+      },
+      {
+        "term": "Market segment",
+        "meaning": "A smaller group within the market that shares needs or habits."
+      },
+      {
+        "term": "Contextual influences",
+        "meaning": "Outside conditions a design must respond to, such as existing elements, region, regulations and culture."
+      },
+      {
+        "term": "Life-cycle cost",
+        "meaning": "What something costs to buy, install, run and maintain for as long as it is used."
+      }
+    ],
+    "workedExample": {
+      "situation": "A community college wants to renovate its student services office. In a survey, most staff ask for private offices because the open area is too noisy. The dean expects the design to provide them.",
+      "steps": [
+        "Restate the request as a question: which tasks suffer from noise, when, and for how long? Private offices are one possible answer, not the finding.",
+        "Observe for two typical weeks and note tasks, noise sources and desk use by hour.",
+        "Compare the sources. Here the record shows that most desk work is routine. Noise peaks come from a student line beside the desks.",
+        "Interview a few staff to explain the pattern. They say the real worry is phone calls about private student matters.",
+        "Write criteria: the student line is separated from desks, and enclosed rooms for confidential calls are close to every team.",
+        "Send the summary to staff and the dean for correction before any layout begins."
+      ],
+      "result": "The team designs for separation and confidential calls instead of assuming an office for each person. The dean can see the evidence behind the change."
+    },
+    "commonTrap": "Treating what people ask for as the requirement. A request is a clue to a need. When a question gives you only survey answers or one person's opinion, look for the option that checks actual use before it fixes a size, count or finish.",
+    "diagram": {
+      "file": "exhibits/lesson-pd2-evidence-chain.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Flow diagram. Three boxes at the left, Ask, Observe and Measure, share one frame, and each leads to a Compare box. When the sources agree, the path goes to Finding. When they conflict, a dashed path loops back to the frame around the three methods with the note: find the cause, then look again. Finding leads to Criterion, which leads to Check with the users."
+    },
+    "checkQuestionIds": [
+      "PD-1201",
+      "PD-1202",
+      "PD-1203"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Glossary G.11, G.17",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Appendix A.6; Appendix B.1 to B.4, B.6, B.9",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "2.8, 4.7, 6.30 to 6.33",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "12, 16 to 17, 19, 22 to 23, 26, 58 to 60",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (US EPA)",
+        "page": "7 to 8, 11",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Life-Cycle Cost Analysis (LCCA) (WBDG)",
+        "url": "https://www.wbdg.org/article/resources/life-cycle-cost-analysis-lcca",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every cited page reopened and each claim checked; close wording and working definitions reworded; no code values. Diagrams, if any, rendered and viewed."
+    }
+  },
+  {
+    "id": "L-PD.3",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "title": "From client goals to a clear design intent",
+    "minutes": 22,
+    "body": [
+      {
+        "heading": "Find the goal behind the request",
+        "markdown": "Clients often describe an answer: \"We want it to look like that hotel.\" Your first job is to learn what the answer is for. Treat the first complaint as a clue, because the real problem often sits somewhere else.\n\n**Visioning** is a guided session about where the organization is now and where it wants to be. Include the leaders who will decide, and gather staff views through interviews or focus groups. Images, metaphors and quick sketches help people say what they mean.\n\nLeave with three things: a short statement of the goal, a way to tell whether it was met, and agreement on who decides. Talk about limits such as budget and items to be kept at the same time, so that expectations stay realistic."
+      },
+      {
+        "heading": "Turn intent into a concept",
+        "markdown": "**Design intent** says what the space must do for its users, how it should express the client, and how it will hold up over time. A **design concept** is the central idea that answers the client's problem. A concept is not a style name or a list of finishes.\n\nTest a concept with two questions. Does it come from the client's goals? Does it help you choose between two reasonable options? \"Modern and fresh\" fails the second test. \"A calm harbor for anxious families\" passes. It favors soft light, protected seating and few competing signs. Get the direction approved before you detail layouts and finishes."
+      },
+      {
+        "heading": "Compose with elements and principles",
+        "markdown": "**Elements** are the parts you work with: form (line, shape, volume and space), texture and color. **Principles** are how you arrange them:\n\n- **Balance:** symmetrical tends to feel formal and stable, asymmetrical tends to feel informal and active, and radial turns around a center.\n- **Rhythm:** repetition unifies, while progression changes in steps and creates movement.\n- **Emphasis:** some things lead and others support. Contrast, lighting, shape or placement can do this.\n- **Harmony:** unity holds the space together, and variety keeps it from becoming dull.\n- **Proportion:** how parts relate to each other and to the whole.\n- **Scale:** size compared with something known, such as the human body.\n\nWhen a scheme feels wrong, name the principle that failed before you change anything. A room full of accents has an emphasis problem. Another accent will not help."
+      },
+      {
+        "heading": "Control color with three dials",
+        "markdown": "Every color has a **hue** (its family), a **value** (how light or dark it is) and a **chroma** (how pure it is). Two hues that clash at full strength can often sit together once you change how light or how pure each one is. Adding some of a color's complement lowers its chroma.\n\nRelated schemes, such as **monochromatic** (one hue) and **analogous** (neighbors on the wheel), bring unity. Contrasting schemes, such as **complementary** (opposites) and **triad** (three equally spaced hues), bring variety.\n\nStart from use, room size, orientation, occupants, time of day and what must stay. Judge samples in both the daylight and the electric light of the space. Links between color and mood are tendencies, and they vary with culture and experience, so confirm them with the client."
+      },
+      {
+        "heading": "Shape how the space is perceived",
+        "markdown": "In this lesson, **spatial awareness** covers both how large a space seems and how people use distance within it.\n\nThese effects are general tendencies, and people vary. Light, cool surfaces usually make a room feel larger, and dark, warm ones make it feel smaller. A strong warm color on the end wall tends to make a long room look shorter. Dark ceilings tend to look lower and light ones higher. Surfaces that blend together usually feel larger than surfaces broken into patches.\n\nPeople also protect distance. Edward Hall described intimate, personal, social and public zones. Many people like a wall at their back and a view of the door. Crowding starts when they cannot control contact, so a waiting room with enough seats may still feel crowded."
+      },
+      {
+        "heading": "Rank the information",
+        "markdown": "**Informational hierarchy**, as used here, means putting what people need in order of importance and making that order visible. Decide the ranking first. Then express it through size, weight, contrast and position.\n\nOn a sign, lead with a headline, follow with a brief message, and put details last. The same thinking applies to a room: what should a visitor notice first, second and third? If everything is loud, nothing leads. Keep the levels consistent so that people learn them once."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Visioning",
+        "meaning": "A guided session that defines an organization's current state and the future it wants."
+      },
+      {
+        "term": "Design concept",
+        "meaning": "The central idea that answers the client's problem and guides later choices."
+      },
+      {
+        "term": "Design intent",
+        "meaning": "What the design must achieve for its users, its expression and its upkeep over time."
+      },
+      {
+        "term": "Hue, value and chroma",
+        "meaning": "A color's family, its lightness or darkness, and its purity."
+      },
+      {
+        "term": "Analogous scheme",
+        "meaning": "A related color scheme built from neighboring hues on the color wheel."
+      },
+      {
+        "term": "Complementary scheme",
+        "meaning": "A contrasting color scheme built from two hues opposite each other on the color wheel."
+      },
+      {
+        "term": "Emphasis",
+        "meaning": "Making some parts lead and others support, through position, light, shape or contrast."
+      },
+      {
+        "term": "Informational hierarchy",
+        "meaning": "Ranking content by importance and showing that rank through size, weight, contrast and position."
+      }
+    ],
+    "workedExample": {
+      "situation": "A credit union asks for a branch that looks 'exciting, like a sports arena.' In interviews, staff say members often seem nervous when they come to discuss loans. The long, narrow lobby has a dark ceiling, and posters cover every wall.",
+      "steps": [
+        "Ask what 'exciting' is for. In the visioning session, leaders explain that they want members to feel welcome and to ask for help sooner.",
+        "Write the intent: members feel at ease and can see within moments where to get help. The measure is how many ask for directions, before and after.",
+        "Choose a concept that can decide things, such as 'a friendly front porch.' It suggests human scale, warm texture and one obvious greeting point.",
+        "Correct the space. Lighten the ceiling so it seems higher, and use a stronger warm color on the far wall so the lobby seems shorter.",
+        "Create emphasis. Light the greeting desk and keep the nearby surfaces quiet. Repeat one wood tone to unify the room.",
+        "Rank the information. Remove most of the posters. Lead with one large 'Start here' message, then services, then rates and hours in smaller type."
+      ],
+      "result": "The scheme answers the real goal. Each choice can be traced to the intent, so the client can discuss it without falling back on personal taste."
+    },
+    "commonTrap": "Jumping to a style or palette because the client named one. If the goal is still unclear, the best next step is to clarify it. A second trap is trying to fix weak emphasis by adding contrast everywhere, which removes the focal point.",
+    "diagram": {
+      "file": "exhibits/lesson-pd3-color-schemes.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Three color wheels, each with twelve segments in the order red, red-orange, orange, yellow-orange, yellow, yellow-green, green, blue-green, blue, blue-violet, violet and red-violet. The analogous wheel highlights three neighbors: blue-green, blue and blue-violet. The complementary wheel highlights two opposites: blue and orange. The triad wheel highlights three equally spaced hues: red, yellow and blue."
+    },
+    "checkQuestionIds": [
+      "PD-1301",
+      "PD-1302",
+      "PD-1303"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US General Services Administration)",
+        "page": "16, 19, 22 to 23, 26, 60",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "2.2 to 2.6",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "3.6 to 3.8",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "4.1 to 4.10",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)",
+        "page": "Appendix B.9 to B.10; Glossary G.5",
+        "edition": "September 1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Harpers Ferry Center accessibility guidelines (National Park Service): signs, content and layout",
+        "url": "https://www.nps.gov/features/hfc/guidelines/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "National Park Service Exhibit Planning, Design, and Fabrication Specifications",
+        "page": "61",
+        "edition": "2019",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every cited page reopened and each claim checked; close wording and working definitions reworded; no code values. Diagrams, if any, rendered and viewed."
+    }
+  }
+]
