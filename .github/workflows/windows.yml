@@ -1,5 +1,7 @@
 name: Windows build
-concurrency: { group: windows-${{ github.ref }}, cancel-in-progress: true }
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
 on:
   push:
   workflow_dispatch:
