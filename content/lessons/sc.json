@@ -21,11 +21,11 @@
       },
       {
         "heading": "Test the space people will perceive",
-        "markdown": "A plan shows actual size. People respond to apparent size, which depends on color, light and distance. As general guides, a light, cool room tends to look larger, and a dark, warm one smaller. A strong warm color on an end wall makes a long room seem shorter. A dark ceiling seems lower. Reactions vary from person to person, so test these effects in the actual room and light before you rely on them.\n\nBuild spatial awareness by walking the route in your head. At each stop ask what the person sees first, how high the space feels, and where they would go next."
+        "markdown": "A plan shows actual size. People respond to apparent size, which depends on color, light and distance. As general guides, a light, cool room tends to look larger, and a dark, warm one smaller. Painting the far wall of a long room in a strong, warm color can make the room seem shorter. A dark ceiling seems lower. Reactions vary from person to person, so test these effects in the actual room and light before you rely on them.\n\nBuild spatial awareness by walking the route in your head. At each stop ask what the person sees first, how high the space feels, and where they would go next."
       },
       {
         "heading": "Solve wayfinding in the plan, then add signs",
-        "markdown": "**Wayfinding** covers orientation (where am I?) and navigation (how do I get there?). Signs help, but they cannot repair a confusing layout. Work from the building outward to the sign:\n\n1. **Arrange rooms logically**, so visitors can predict where things are. Group related functions.\n2. **Give places identity** with landmarks, views outside, lighting, and distinct finishes for each zone.\n3. **Mark decision points.** Every junction where someone must choose needs direction, with the most sought destinations first.\n4. **Limit each message** to what is needed for that decision. Extra destinations hide the useful one.\n5. **Use one name** for each place on letters, maps and signs.\n\nDesign for the first-time visitor, not the staff. Include people who do not read signs by sight: signs that name permanent rooms must be tactile as well as visual, while directional signs have visual requirements only. Give the same information in more than one way. Finally, keep other signs and lights from competing with exit signs, which must stand out from their surroundings."
+        "markdown": "**Wayfinding** covers orientation (knowing your location) and navigation (choosing a route to your destination). Signs help, but they cannot repair a confusing layout. Work from the building outward to the sign:\n\n1. **Arrange rooms logically**, so visitors can predict where things are. Group related functions.\n2. **Give places identity** with landmarks, views outside, lighting, and distinct finishes for each zone.\n3. **Mark decision points.** Every junction where someone must choose needs direction, with the most sought destinations first.\n4. **Limit each message** to what is needed for that decision. Extra destinations hide the useful one.\n5. **Use one name** for each place on letters, maps and signs.\n\nDesign for the first-time visitor, not the staff. Include people who do not read signs by sight: signs that name permanent rooms must be tactile as well as visual, while directional signs have visual requirements only. Give the same information in more than one way. Finally, keep other signs and lights from competing with exit signs, which must stand out from their surroundings."
       }
     ],
     "keyTerms": [
@@ -166,7 +166,7 @@
   },
   {
     "id": "L-SC.2",
-    "revision": 1,
+    "revision": 2,
     "area": "SC",
     "task": "SC.2",
     "title": "A code review while the plan can still change",
@@ -191,6 +191,10 @@
       {
         "heading": "Go beyond the minimum with universal design",
         "markdown": "Accessibility rules set a minimum that must be met. **Universal design** is a wider, voluntary approach that aims to serve everyone, whatever their age or ability. Both can shape one decision. A code might accept a ramp beside the entrance steps, while a single gentle route used by everybody treats people equally and avoids the separation. Meet the requirement first, then ask who would still find the space hard to use."
+      },
+      {
+        "heading": "Check for needs and hazards a sketch can hide",
+        "markdown": "Test the plan against four needs:\n\n- **Neurodiversity.** Noise can overload some neurodivergent people, and busy patterns can make it hard to concentrate. Keep loud rooms together, use a lobby or another room to shield quiet areas from them, and offer a calm place to retreat to.\n- **Bariatric needs.** In health care, space standards allow for larger seats, larger exam and toilet rooms, and lifts with a higher weight capacity. Ask early on any project whether users need the same, because room size is hard to add later.\n- **Aging in place.** People can stay in their homes longer when the home can change with them. Strengthen bathroom walls now so rails can be added later.\n- **Gender neutrality.** A lockable single-user restroom can serve anyone. Where the plumbing code allows it, another option is a group of fully enclosed toilet stalls with shared sinks.\n\nThen ask two separate questions about **toxicity**:\n\n- **In a fire:** how poisonous is the smoke? A toxicity test burns a sample and reports an LC-50 value. When you compare products, look for the higher value, because its smoke is less poisonous. The model codes may not ask for this test, but a local jurisdiction can, so check.\n- **In daily use:** what does the product release into the air? Paints, adhesives and furnishings can give off **volatile organic compounds (VOCs)**. Choose low-emitting products and plan for ventilation."
       },
       {
         "heading": "Find the rule, then record it",
@@ -225,6 +229,18 @@
       {
         "term": "Universal design",
         "meaning": "A voluntary approach to designing for all people, wider than legal accessibility requirements."
+      },
+      {
+        "term": "Aging in place",
+        "meaning": "Continuing to live in your own home as you get older and your needs change."
+      },
+      {
+        "term": "LC-50",
+        "meaning": "A rating of how poisonous a material's smoke is when it burns. The higher the value, the less poisonous the smoke."
+      },
+      {
+        "term": "Off-gassing",
+        "meaning": "The release of chemicals, such as VOCs, from a product into the air during normal use."
       }
     ],
     "workedExample": {
@@ -356,13 +372,87 @@
         "title": "The 7 Principles (Centre for Excellence in Universal Design)",
         "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "443",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Draft Universal Design Guidance on Sound Quality in Buildings and Services used by the Public, sections 2.3 and 4 (National Disability Authority, public consultation draft, November 2026)",
+        "url": "https://universaldesign.ie/uploads/news/Draft_UD_Guidance_Sound_Quality_in_Buildings_and_Services_Used_by_the_Public.docx",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "40-41"
+      },
+      {
+        "id": "WEB",
+        "title": "PG-18-9 Space Planning Criteria, Chapter 256: Emergency Department (Department of Veterans Affairs, March 2022)",
+        "url": "https://www.wbdg.org/FFC/VA/VASPACE/spChapter256.pdf",
+        "openedOn": "2026-12-22",
+        "page": "14, 24-25"
+      },
+      {
+        "id": "WEB",
+        "title": "PG-18-9 Space Planning Criteria, Chapter 263: Community Based Outpatient Clinic, interim (Department of Veterans Affairs, revised July 2023)",
+        "url": "https://www.wbdg.org/FFC/VA/VASPACE/spChapter263.pdf",
+        "openedOn": "2026-12-22",
+        "page": "2, 5"
+      },
+      {
+        "id": "WEB",
+        "title": "Universal Design Guidelines for Homes in Ireland, introductory guidelines (Centre for Excellence in Universal Design, 2015)",
+        "url": "https://universaldesign.ie/uploads/publications/Introduction_2023-08-25-112718_bgwf_2024-10-01-121135_lsqh.pdf",
+        "openedOn": "2026-12-22",
+        "page": "6-7"
+      },
+      {
+        "id": "WEB",
+        "title": "Universal Design Guidelines for Homes in Ireland, Section 4: Elements and Systems (Centre for Excellence in Universal Design, 2015)",
+        "url": "https://universaldesign.ie/uploads/publications/Section-4-Elements-and-Systems_2024-09-24-122859_xnua.pdf",
+        "openedOn": "2026-12-22",
+        "page": "152-153"
+      },
+      {
+        "id": "WEB",
+        "title": "PBS-P100 Facilities Standards for the Public Buildings Service, 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-22",
+        "page": "98"
+      },
+      {
+        "id": "WEB",
+        "title": "Saving Water and Costs in Restrooms with WaterSense, webinar slides, slides 36-37 (EPA, May 2025)",
+        "url": "https://www.epa.gov/system/files/documents/2025-07/watersense_webinar_saving_water_and_costs_in_restrooms_may_28_-2025.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Volatile Organic Compounds' Impact on Indoor Air Quality (EPA)",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. No code value used."
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs, including the section on needs and hazards. No code value used. The overload claim rests on a November 2026 public consultation draft, labeled as such; the layout advice is also in a final booklet."
     }
   },
   {

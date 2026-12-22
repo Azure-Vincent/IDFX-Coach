@@ -1,0 +1,564 @@
+[
+  {
+    "id": "FC-PR.1-01",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "A room list gives net area. What must you add to reach gross area, measured to the outside of the building?",
+    "back": "Circulation and partitions inside the suite, then the rest of the building: stairs, elevators, shared toilets, equipment rooms and exterior walls.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (sections 2, 6 and 7)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Building Level Categories: Gross Area)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-02",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "Building efficiency is given as usable area divided by gross area. How do you find gross area from usable area?",
+    "back": "Divide the usable area by the efficiency. At 80 percent, divide by 0.80. The percentage is a share of gross, so adding 20 percent to usable area gives too little.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "2024 P100, Facilities Standards for the Public Buildings Service (section 1.8.2, pp. 24-25)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-03",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "How do you apply a circulation factor that is given as a percentage of net area?",
+    "back": "Add it to net. For 30 percent, multiply net area by 1.30. Do not divide by 0.70.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-04",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "Which three things must you know before you can classify an occupancy?",
+    "back": "What people will do there, how many of them there will be, and whether anything creates extra danger.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "63",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-05",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "One room hosts classes, dinners and lectures at different times. Which occupant load do you design for?",
+    "back": "The highest. Calculate the load for each use and design for the one that brings the most people.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-06",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "An inner room empties through an outer office. How does this affect the outer office's occupant load?",
+    "back": "Add the inner room's occupants to it, because they must pass through the outer office to get out.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "107",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-07",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "Primary or secondary circulation: which one reaches individual workstations?",
+    "back": "Secondary. Primary circulation is the shared main route to exits and lobbies. Secondary aisles take people from it to each desk or room.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 40)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.1-08",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "front": "The program is too large for the budget. What are the honest ways to close the gap?",
+    "back": "Reduce the scope, accept a lower level of quality or raise the budget. Let the owner's priorities decide.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Utilize Cost and Value Engineering Throughout the Project Life Cycle",
+        "url": "https://www.wbdg.org/article/design-objectives/cost-effective/utilize-cost-value-engineering",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-01",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "Which diagram rates the relationships between spaces in a grid?",
+    "back": "The adjacency matrix. Adding a reason to each rating shows what kind of closeness is needed.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (sections 2, 6 and 7)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 15-16)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-02",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "What does a bubble diagram show, and what does it not show?",
+    "back": "It shows which spaces are linked. Its shapes are not rooms, and their positions are not a layout.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-03",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "What does a block diagram test that a bubble diagram cannot?",
+    "back": "Whether the program areas fit inside the actual floor outline while keeping the needed adjacencies.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-04",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "Which question does a stacking diagram answer?",
+    "back": "Which functions or groups belong on which floor, given their areas, relationships and access.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-05",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "Where do functions that serve the public usually go in a stacking diagram?",
+    "back": "On the entrance level. Spaces that few people visit can go on upper floors.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-06",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "What do designers usually mean by the parti of a building?",
+    "back": "The basic arrangement behind the design. Small later changes can leave it intact.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA",
+        "url": "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-07",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "Is being adjacent the only useful rating in a matrix?",
+    "back": "No. Some pairs need only a view of each other, and others only need to be near.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 15-16)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.2-08",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "front": "Why do stairs and elevators matter in a stacking diagram?",
+    "back": "They connect the floors. Their position affects how well groups on different floors can work together.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-01",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "Why combine observation with interviews?",
+    "back": "People often misjudge how they spend their time. Observation shows what they actually do, and a mismatch is worth investigating.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (pp. 12, 26)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-02",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "A new client has no facility to measure. How can a benchmark help you check the program area?",
+    "back": "Find a similar facility and scale its area for differences in the number of people and equipment. Then investigate any mismatch.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-03",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "How might a program change if many users are older adults?",
+    "back": "Plan for easy reach, regular places to rest, clear wayfinding and good conditions for hearing and seeing.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal environment and services (Appendix A2, pp. 80-85)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-04",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "Why is designing for the average body a mistake?",
+    "back": "No real person is average. Adjustable furniture suits a range of people, especially at shared stations.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-05",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "How does universal design differ from accessibility rules?",
+    "back": "The rules set a legal minimum for people with disabilities. Universal design is not required by law, is broader and is meant for everyone.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-06",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "What is the basic rule of acoustic zoning?",
+    "back": "Separate loud from quiet. Keep break areas, printers and meeting spaces at a distance from people who must concentrate.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to Achieve Acoustic Comfort in the Contemporary Office (pp. 14, 18)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-07",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "Users differ in their sensitivity to noise. What should you provide instead of one middle setting?",
+    "back": "Choice and control: active and quiet zones, freedom to move between them, and a calm place to retreat.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to Achieve Acoustic Comfort in the Contemporary Office (pp. 14, 18)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  },
+  {
+    "id": "FC-PR.3-08",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "front": "How do you find out about an organization's culture?",
+    "back": "Look at how it works, communicates and is structured. Ask and observe instead of assuming.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.6)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (pp. 12, 26)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Answer checked against the reopened source."
+    }
+  }
+]

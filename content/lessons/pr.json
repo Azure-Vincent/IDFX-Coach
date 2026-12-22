@@ -1,0 +1,427 @@
+[
+  {
+    "id": "L-PR.1",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "title": "Testing the program before you draw",
+    "minutes": 22,
+    "body": [
+      {
+        "heading": "What validation has to prove",
+        "markdown": "A program is a set of claims: these people, doing these things, need these rooms, this much area and these connections. Validating it means testing the claims before anyone draws a plan. Changing a number in a list costs little. Changing it after a layout is approved means designing twice.\n\nA practical working order follows. Each answer feeds the next:\n\n1. **Use:** What happens in each space, who takes part and how many at once?\n2. **Code picture:** What occupancy types and occupant loads follow from that use?\n3. **Area:** Do the rooms, plus everything between them, add up to a realistic total?\n4. **Relationships:** Can the required adjacencies and routes work in this building?\n5. **Agreement:** Do the budget and the decision makers accept the result?"
+      },
+      {
+        "heading": "Let the use set the occupancy and the load",
+        "markdown": "The **occupancy classification** comes from the activity, the number of people and any special risk. A design office that starts to host public lectures may need a different classification. So ask about evening events, future uses and rentals, not only the normal day.\n\nThe **occupant load** is the number of people the exits must serve. You usually find it by dividing floor area by a load factor, and you choose that factor by the function of the space, not by the occupancy classification. In the building code, look in the means of egress chapter for the table of floor area per occupant. Then read whether the factor is **net** or **gross**, because that tells you which area to divide.\n\nTwo checks catch many errors. If one room has several uses, plan for the use that brings the most people. If one room empties through another, add its people to the second room.\n\nA load factor gives a code minimum, not a finished room size. Other program needs, such as equipment, are added to it."
+      },
+      {
+        "heading": "Build up from net to gross",
+        "markdown": "Room lists normally give **net area**, the space inside each room or workstation. Work outward in two steps:\n\n1. Add a **circulation factor** for the aisles and interior partitions of the suite. At 30 percent of net, multiply by 1.30. The result is close to the **usable area** the client must occupy.\n2. Allow for the rest of the building: stairs, elevators, shared toilets, equipment rooms and exterior walls. **Building efficiency** is usable area divided by **gross area**. At 80 percent efficiency, divide the usable area by 0.80.\n\nNotice that one step multiplies and the other divides. Always ask what a percentage is a percentage *of*, and what it already includes. Definitions differ between owners and measurement standards, so write yours into the program.\n\nNo single factor suits every project. Small groups, irregular floors and tight column spacing often need more circulation than a large, simple floor."
+      },
+      {
+        "heading": "Compare the numbers with real places",
+        "markdown": "Next, ask whether each allocation is typical. Compare the area per person or per room with the owner's standards and with published guidance for that space type. If the client already has a facility, measure it and adjust for growth or change. If the client is new, use a similar facility.\n\nA difference is a question, not an error. Extra equipment, privacy or storage may explain it. If nobody can explain it, the number may be a guess."
+      },
+      {
+        "heading": "Check connections and real space",
+        "markdown": "Area alone does not prove fit. Mark the few adjacencies that the work depends on, then trace the main routes for visitors, staff and deliveries. **Primary circulation** is the main route that everyone shares, to exits, elevators and lobbies. **Secondary circulation** is the smaller aisles that take people from it to one room or desk.\n\nNow picture the space in three dimensions. A room can have the right area but the wrong shape for its furniture. Column spacing, window spacing and the depth from core to window all limit where rooms can go. Color and light change how large a room feels, but they do not add usable area."
+      },
+      {
+        "heading": "Close the gap openly",
+        "markdown": "Scope, quality and budget have to match. If the program is too large, do not shrink circulation on paper. Ask the client which functions matter most and which are optional. The honest choices are to reduce the scope, accept a lower level of quality or raise the budget. Record the decision and get it approved before design starts, while changes are still easy."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Program validation",
+        "meaning": "Testing a program's uses, areas, relationships and budget before design relies on them."
+      },
+      {
+        "term": "Net area",
+        "meaning": "The space inside the listed rooms and workstations, without the circulation that links them."
+      },
+      {
+        "term": "Gross area",
+        "meaning": "The total area of a building, measured to the outside of its exterior walls."
+      },
+      {
+        "term": "Building efficiency",
+        "meaning": "Usable area divided by gross area, shown as a percentage."
+      },
+      {
+        "term": "Occupant load",
+        "meaning": "The number of people for whom the exits from a space or building must be designed."
+      },
+      {
+        "term": "Occupancy classification",
+        "meaning": "The code category given to a building or space because of its use, its occupants and its risks."
+      }
+    ],
+    "workedExample": {
+      "situation": "A nonprofit wants to lease a suite with 7,600 usable square feet. Its program lists 12 offices at 120 square feet, 40 workstations at 64, one training room at 900 and 1,100 of support space. The planner allows 35 percent of net area for circulation and interior partitions. The director says it fits, because the rooms total only 6,000.",
+      "steps": [
+        "Check the use. Staff mention that the training room will also host evening talks for the public. That may change its classification and will probably raise its occupant load, so the exits need an early check with the code official.",
+        "Check the net total: 1,440 + 2,560 + 900 + 1,100 = 6,000 square feet. The director's sum is right, but it is only the net area.",
+        "Add circulation and partitions: 6,000 x 1.35 = 8,100 square feet. The program is 500 square feet too large for the suite.",
+        "Find the net area that would fit: 7,600 / 1.35 is about 5,630 square feet. A little more than 370 net square feet must go.",
+        "Look for a cut that evidence supports. Counts over several weeks show no more than 32 of the 40 workstations in use at once. Sharing 34 workstations saves 6 x 64 = 384 net square feet and leaves two spare at the peak.",
+        "Test again: 5,616 x 1.35 is about 7,582 square feet. It fits, but with almost no room for growth."
+      ],
+      "result": "The designer recommends 34 shared workstations, keeps the 35 percent allowance and asks the director to confirm the change in writing. The exits for public talks and the lack of growth space go on the list of risks to settle before the lease is signed."
+    },
+    "commonTrap": "Treating the sum of the room list as the area to lease or build. The list is net. Always ask what is missing: circulation, partitions, shared building spaces and room for the furniture to work.",
+    "editionNote": "Occupant load factors can change between code editions, and a worked example in a book may still use an older factor. Use the table supplied with the exam, not a remembered number.",
+    "diagram": {
+      "file": "exhibits/lesson-pr1-net-to-gross.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Three bars, each longer than the last. The first bar is net area, the rooms on the program list. The second bar adds aisles and partitions inside the suite to give the usable area. The third bar adds shared building parts: stairs, elevators, toilets, equipment rooms and walls. The third bar is the gross area."
+    },
+    "checkQuestionIds": [
+      "PR-1101",
+      "PR-1102",
+      "PR-1103"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 11, 33-34, 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "2024 P100, Facilities Standards for the Public Buildings Service (section 1.8.2, pp. 24-25)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Building Level Categories: Gross Area)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 4.8-4.9, B.2-B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (sections 2, 6 and 7)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Utilize Cost and Value Engineering Throughout the Project Life Cycle",
+        "url": "https://www.wbdg.org/article/design-objectives/cost-effective/utilize-cost-value-engineering",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 8, 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61-64",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99-107",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim checked against the reopened sources; worked example recalculated; diagrams and check questions reviewed."
+    }
+  },
+  {
+    "id": "L-PR.2",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "title": "Choosing and using program diagrams",
+    "minutes": 22,
+    "body": [
+      {
+        "heading": "Match the diagram to the question",
+        "markdown": "Program diagrams are thinking tools. Each one answers a different question, so choose by asking what you need to decide next:\n\n- **Adjacency matrix:** How strongly is each pair of spaces related, and why?\n- **Bubble diagram:** What does the whole pattern of relationships look like?\n- **Block diagram:** Do the pieces fit on this floor at their real sizes?\n- **Stacking diagram:** Which functions belong on which floor?\n- **Parti diagram:** What basic arrangement holds the design together?\n\nThe usual path runs from relationships to area to position. If a diagram exposes a problem, go back a step. That is the diagram doing its job."
+      },
+      {
+        "heading": "Start with a matrix you can defend",
+        "markdown": "A matrix lists the spaces and rates how they relate. Use a small scale, such as direct access, visual contact, near and no relationship. Published scales may have no rating for spaces that must be separated. If your project has such pairs, add one of your own, such as \"keep apart,\" and explain it in the key. Then record the **reason**: frequent contact, shared resources, security, noise or a visitor's convenience.\n\nReasons matter because they show what kind of closeness is needed. A desk that must watch a door needs a clear view, not a shared wall. Two teams that only exchange files may need no physical connection.\n\nAsk people who understand how the whole organization operates, then test their answers. If nearly every pair is rated essential, the matrix cannot guide any choice. Keep the top rating for pairs whose work would suffer if they were apart."
+      },
+      {
+        "heading": "Turn ratings into bubbles",
+        "markdown": "Give each space a bubble and draw the strongest links first. Mark public entry and deliveries, because they fix how people and goods arrive. Then add the weaker links in a lighter line.\n\nMove the bubbles until the strong links are short and few lines cross. Then check every line against the matrix. A missing line, or a line that no rating supports, is an error.\n\nRemember what the drawing does not say. Bubbles are not rooms, and their positions are not a floor plan. Tell the client this before they start to discuss where the walls go."
+      },
+      {
+        "heading": "Give the pattern a size and a place",
+        "markdown": "A **block diagram** turns each bubble into a simple shape, drawn to scale inside the real floor outline. Size each block from its program area, with circulation included. Now the building pushes back: entries, core, windows, columns and exits are fixed.\n\nPlace the blocks with the strongest needs first. Compare options by how many essential relationships each one keeps, not by how neat it looks. Do not solve a poor fit by shrinking a block unless the program changes too."
+      },
+      {
+        "heading": "Stack by access, relationship and capacity",
+        "markdown": "For more than one floor, sort the blocks vertically. Functions that serve the public usually suit the entrance level. Spaces that few people visit can go higher. Keep strongly related groups on one floor if they fit. If they must split, place them close to a stair or elevator.\n\nAdd up each floor before you admire the result. A stack fails if the program fits the building as a whole but one floor is over its limit. Heavy storage also needs a structural check, and it often belongs near the core, where daylight is not needed."
+      },
+      {
+        "heading": "Use the parti as a test",
+        "markdown": "Designers use the word **parti** for the basic arrangement behind a design. The federal government's history of one former inn uses it this way. The inn combined a traditional hotel in the center with motel-style wings on both sides. Some details have changed since, but that arrangement can still be recognized.\n\nAs a working method, draw the parti with as few marks as you can and leave out room names and areas. It becomes useful later: when a change is proposed, ask whether the idea survives. If the parti conflicts with an essential adjacency, discuss it openly. The client's work should not be sacrificed to a strong shape."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Adjacency matrix",
+        "meaning": "A grid that rates how spaces relate to one another, often with a reason for each rating."
+      },
+      {
+        "term": "Bubble diagram",
+        "meaning": "A drawing of spaces as loose shapes with lines for their relationships. It is not a floor plan."
+      },
+      {
+        "term": "Block diagram",
+        "meaning": "Program areas drawn to scale as simple blocks inside the real floor outline to test fit and adjacency."
+      },
+      {
+        "term": "Stacking diagram",
+        "meaning": "A diagram that assigns groups or functions to floors and shows how they relate vertically."
+      },
+      {
+        "term": "Parti",
+        "meaning": "A word designers use for the basic arrangement behind a design."
+      },
+      {
+        "term": "Vertical circulation",
+        "meaning": "Stairs, elevators and escalators that link floors and affect where functions are stacked."
+      }
+    ],
+    "workedExample": {
+      "situation": "A job center will use two floors of 4,000 square feet each. The areas, with circulation included, are reception 700, training 1,500, client meeting rooms 1,000, casework 2,200, administration 900 and files 400. In the matrix, reception needs direct access to training and to the meeting rooms. Casework needs direct access to files. The meeting rooms should be near casework, and administration should be near casework. Files must stay apart from reception because the records are confidential.",
+      "steps": [
+        "Check the total: 6,700 square feet for 8,000 available. The building is big enough, but each floor must also work.",
+        "Place the public group first. Reception, training and meeting rooms belong at the entrance level: 700 + 1,500 + 1,000 = 3,200 square feet. That leaves 800.",
+        "Try to keep casework near the meeting rooms. It needs 2,200 square feet, so it cannot join them on the first floor.",
+        "Compare the possible splits. Moving training upstairs would make room for casework, but it would break a direct link and send large public groups upstairs.",
+        "Put casework, administration and files on the second floor: 2,200 + 900 + 400 = 3,500 square feet. Files touch casework and are away from reception.",
+        "Repair the weaker link. Set the meeting rooms beside the stair and elevator, with casework close to the same point above. Ask for a structural check if the files will be dense."
+      ],
+      "result": "The stack keeps every direct link and the separation. The only relationship that crosses floors is rated near, not direct, and vertical circulation serves it. A simple parti follows: a shared public base with a quieter work level above."
+    },
+    "commonTrap": "Reading a bubble diagram as a floor plan. The size, shape and position of a bubble are not design decisions. The links are. Move to a block diagram before you talk about fit.",
+    "diagram": {
+      "file": "exhibits/lesson-pr2-five-diagrams.svg",
+      "width": 700,
+      "height": 480,
+      "alt": "The job center from the worked example in five small diagrams. Matrix: reception with training and with meeting rooms is rated direct, casework with files is direct, meeting rooms with casework and casework with administration are near, and reception with files is keep apart. Bubble diagram: the same links drawn as lines between circles, with an arrow for the public entry at reception. Parti: one wide public base with a quieter level above. Block diagram of floor 1: training on the left, reception in the center, meeting rooms and the stair on the right. Stacking diagram: training, reception and meeting rooms on floor 1, with administration, files and casework on floor 2 and a stair on the right linking both."
+    },
+    "checkQuestionIds": [
+      "PR-1201",
+      "PR-1202",
+      "PR-1203"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 33-39)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.4-B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (sections 2, 6 and 7)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 13-16)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA",
+        "url": "https://www.gsa.gov/real-estate/explore-historic-buildings/find-a-historic-federal-building/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim checked against the reopened sources; worked example recalculated; diagrams and check questions reviewed."
+    }
+  },
+  {
+    "id": "L-PR.3",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "title": "Finding out what users really need",
+    "minutes": 22,
+    "body": [
+      {
+        "heading": "Draw the user picture first",
+        "markdown": "Do not start with \"the user.\" List the groups: staff on each shift, visitors, clients, children, cleaners, delivery and maintenance people. For each group, record what they do, how many are present, when, and with what equipment. Allow for reasonable growth or change too.\n\n**Demographics** make the list specific. If many users are children, controls, shelves and seats must suit small bodies. If many are older adults, plan for easy reach, places to rest, clear signs and routes that stay familiar.\n\nTreat demographics as a source of questions, not answers. Age or background never tells you what one person wants."
+      },
+      {
+        "heading": "Compare what people say with what they do",
+        "markdown": "Interviews, questionnaires and focus groups reveal goals, frustrations and values. They are weaker at measuring behavior, because people often misjudge how they spend their time. So add **observation**: walk through the space, count use at different hours and watch where people wait, detour or improvise.\n\nWhen the two disagree, investigate. A meeting room may be booked all day and empty half the time. The need might be a better booking rule, not another room. Send your summary back to the people you interviewed, so that they can correct it before it shapes the design."
+      },
+      {
+        "heading": "Benchmark with care",
+        "markdown": "**Benchmarking** compares the project with similar places: area per person, seats, room types or ratios. It is most useful when a new organization has no facility to measure.\n\nPick places with a similar purpose. Take out functions your client does not need, then scale for the number of people. Finally, ask why any difference remains. A benchmark can warn you that a number is odd. It cannot tell you that the client is wrong."
+      },
+      {
+        "heading": "Fit the body and the mind",
+        "markdown": "**Ergonomics** fits the task, furniture and surroundings to the person. It uses body measurements, physiology and psychology. Because no real person is average, provide a range of adjustment, especially where several people share a station. Chair, work surface and floor must work together. Fixing one of them does not fix the others.\n\n**Human factors** also include behavior. People keep different distances from friends, coworkers and strangers. Many choose a seat with a wall behind them and the door in view. Too little control over contact with others can feel like crowding, even when the area meets the program."
+      },
+      {
+        "heading": "Plan for different senses",
+        "markdown": "Sensitivity to noise varies from person to person, and so do hearing and sight. Do not design one middle setting and expect it to suit everyone. Offer **choice and control**:\n\n- Put noise sources, such as break areas and printers, away from quiet work.\n- Set aside a calm, simply furnished room for anyone who needs a break from noise and activity.\n- Let people adjust or move away from noise and glare.\n- Keep background noise low where people must hear speech, and light faces well for lip reading and signing.\n- Give important information in more than one way, such as sound and sight."
+      },
+      {
+        "heading": "Go beyond the minimum, and respect culture",
+        "markdown": "Accessibility rules set a legal minimum. **Universal design** is broader and aims to work for everyone without separate or stigmatizing solutions. One entrance that all visitors use is better than a special door around the side. Some groups also have **specific needs** that are easy to miss, such as a private room for nursing parents. Ask about these early.\n\n**Culture** affects how people respond to distance, privacy and the arrangement of space. An organization has a culture too, seen in how it works, communicates and manages. Ask and observe. Do not rely on stereotypes.\n\nWhen needs conflict, here is one working method, not an official rule. Name the conflict. Try to separate the uses by zone or time. If that fails, look for something people can adjust, or offer a choice of settings. Leave a compromise in the middle until last, because it may serve nobody well."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Demographics",
+        "meaning": "Facts about a population, such as age and number, that help identify who a project will serve."
+      },
+      {
+        "term": "Benchmarking",
+        "meaning": "Comparing a project with similar places to test its areas, ratios or features."
+      },
+      {
+        "term": "Ergonomics",
+        "meaning": "Fitting tasks, furniture and surroundings to the people who use them."
+      },
+      {
+        "term": "Anthropometrics",
+        "meaning": "Measurements of the human body used to size furniture and spaces."
+      },
+      {
+        "term": "Human factors",
+        "meaning": "The physical, mental and social characteristics of people that affect how they use a space."
+      },
+      {
+        "term": "Universal design",
+        "meaning": "Design meant to be usable by everyone, whatever their age or ability, without separate versions."
+      }
+    ],
+    "workedExample": {
+      "situation": "A town will renovate the main room of its library. The director wants one large, lively, open space. Population figures show many families with young children and a growing number of older adults. In interviews, staff say, \"Older people don't use the library much.\"",
+      "steps": [
+        "Test the staff's statement. Counts over two weeks show many older visitors in the morning. Most leave soon after school ends.",
+        "Find out why. Short interviews at the door point to noise, glare on the reading tables and nowhere to rest on the way to them. The visitors like the library. The afternoon conditions drive them out.",
+        "Benchmark. Two libraries that serve similar towns have about the same number of seats, but both have a separate reading room. The difference is the kind of space, not the amount.",
+        "Name the conflict. Children need freedom to make noise at the same hours when other visitors need quiet.",
+        "Choose separation over compromise. Put children's activities by the entrance, use the staff desk and a lobby as a buffer, and enclose a quiet reading room at the far side.",
+        "Add range and control: seats along the route, shelves at several heights, adjustable task lights and signs that pair words with symbols. Then review the plan with both groups."
+      ],
+      "result": "The program changes from one open room to an active zone and an enclosed quiet zone, with resting places, reachable shelves and light that readers can control. The director's goal of a lively library is kept, but only where it helps."
+    },
+    "commonTrap": "Designing for the average person or for the loudest voice in the meeting. The average fits few people well, and strong opinions may not match what happens in the space. Look for the range of users, then check behavior.",
+    "checkQuestionIds": [
+      "PR-1301",
+      "PR-1302",
+      "PR-1303"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 11)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (pp. 12, 16, 26, 58)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.1-2.7, B.1-B.6)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to Achieve Acoustic Comfort in the Contemporary Office (pp. 14, 18)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal environment and services (Appendix A2, pp. 80-85)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 6, Facilities in buildings, p. 17)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim checked against the reopened sources; worked example recalculated; diagrams and check questions reviewed."
+    }
+  }
+]

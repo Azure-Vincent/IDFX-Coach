@@ -1,0 +1,522 @@
+[
+  {
+    "id": "PR-1101",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A company's program lists a multipurpose room for 24 people, based on weekly staff training. During an interview, the manager adds that the room will hold a seated product launch for customers twice a year and a buffet dinner once a year. How should the designer establish the occupant load for this room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the staff training number, because training is by far the most frequent use of the room.",
+        "rationale": "How often a use occurs does not matter here. The exits must still serve the crowd on the days of the larger events."
+      },
+      {
+        "id": "b",
+        "text": "Average the loads for the three uses, because no single one describes the room.",
+        "rationale": "An average would leave the exits too small for the most crowded event."
+      },
+      {
+        "id": "c",
+        "text": "Calculate the load for each use and plan for the one that brings the most people.",
+        "rationale": "Right. A room with several uses is designed for the use with the greatest number of people."
+      },
+      {
+        "id": "d",
+        "text": "Add the loads for the three uses together, because all of them happen in the room.",
+        "rationale": "The uses happen at different times, so their occupants are never in the room together."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When a room's use changes from day to day, work out the load for each use and take the highest result. A rare event still needs safe exits. The new uses may also affect the occupancy classification, so confirm them with the code official early.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1102",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A museum's existing archive building has 9,000 gross square feet, of which 6,300 square feet is usable. The program for its new building needs 9,100 usable square feet. The team will plan for the same building efficiency (usable area divided by gross area) as the existing building. What gross area should the program show?",
+    "answer": {
+      "value": 13000,
+      "unit": "sq ft",
+      "tolerance": 0,
+      "rounding": "Enter a whole number of square feet."
+    },
+    "steps": [
+      "Existing efficiency = 6,300 / 9,000 = 0.70, or 70 percent",
+      "New gross area = usable area / efficiency",
+      "9,100 / 0.70 = 13,000 sq ft",
+      "Check: 13,000 x 0.70 = 9,100 sq ft usable"
+    ],
+    "explanation": "Efficiency is a share of the gross area, so divide the usable area by it. Adding 30 percent to the usable area gives 11,830 square feet, which is too small. The 30 percent that is not usable is 30 percent of gross, not of usable area.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "2024 P100, Facilities Standards for the Public Buildings Service (section 1.8.2, pp. 24-25)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Building Level Categories: Gross Area)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1103",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A validated program for a community arts center is 15 percent larger than the owner's budget can support. The board chair suggests cutting every room by 15 percent so that no group feels singled out. What is the BEST response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept the equal cut, because it is fair and it keeps every function in the program.",
+        "rationale": "An equal cut ignores what each room must hold. Some rooms would stop working, such as a studio sized around its equipment."
+      },
+      {
+        "id": "b",
+        "text": "Ask the board to rank the functions, then decide what to reduce, simplify or leave out.",
+        "rationale": "Right. Setting priorities lets the owner bring scope, quality and budget into line on purpose."
+      },
+      {
+        "id": "c",
+        "text": "Keep the rooms as they are, and cut the circulation allowance until the total meets the budget.",
+        "rationale": "The people and routes would still need that space. The shortage would simply reappear during design."
+      },
+      {
+        "id": "d",
+        "text": "Proceed with the full program, and look for savings once the layout has been designed.",
+        "rationale": "This postpones a known problem to a stage when changes cost more and may mean redesign."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Scope, quality and budget must match before design begins. When they do not, the owner has to decide which functions are essential and which are optional. Program changes have little effect on time or design cost at this stage.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Utilize Cost and Value Engineering Throughout the Project Life Cycle",
+        "url": "https://www.wbdg.org/article/design-objectives/cost-effective/utilize-cost-value-engineering",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 8, 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1201",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A firm will occupy three floors of 6,000 square feet each, with the public entrance on floor 1. The program areas in square feet, with circulation included, are: client center 3,500, training 2,000, sales 2,500, engineering 4,000, testing lab 1,500 and administration 3,500. The client center and training receive the public. Engineering must be on the same floor as the testing lab. Which stack should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Floor 1: client center, sales. Floor 2: engineering, training. Floor 3: testing lab, administration.",
+        "rationale": "This separates engineering from the testing lab and sends public visitors to floor 2 for training."
+      },
+      {
+        "id": "b",
+        "text": "Floor 1: client center, training. Floor 2: engineering, sales. Floor 3: testing lab, administration.",
+        "rationale": "Floor 2 needs 6,500 square feet, which is over its limit, and engineering is separated from the lab."
+      },
+      {
+        "id": "c",
+        "text": "Floor 1: training, administration. Floor 2: engineering, testing lab. Floor 3: client center, sales.",
+        "rationale": "The areas fit, but the client center is on the top floor, far from the public entrance."
+      },
+      {
+        "id": "d",
+        "text": "Floor 1: client center, training. Floor 2: engineering, testing lab. Floor 3: sales, administration.",
+        "rationale": "Right. The floors need 5,500, 5,500 and 6,000 square feet, both public functions are at the entrance level, and engineering is with the lab."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Test a stack in three ways: public access, required relationships and the capacity of each floor. A total that fits the building is not enough. Here only one option passes all three tests.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1202",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A designer is placing the last block, a 500 square foot records room, in this block diagram. The approved matrix says that records must share an edge with the case offices and must not share an edge with waiting. The open zones measure: A, 1,010 square feet; B, 680; C, 570; D, 170. Select the zone where the records room should go.",
+    "exhibit": {
+      "file": "exhibits/lesson-pr-records-block.svg",
+      "width": 700,
+      "height": 420,
+      "alt": "Block diagram of one floor. Training fills the upper left. Waiting is at the lower left, with the public entry on its bottom edge. Case offices are in the lower center. Administration is on the right at mid height, with the stair in the lower right corner. Zone A is at the top center, above the case offices and to the right of training. Zone B is at the lower left center, between waiting and the case offices. Zone C is in the upper right corner, to the right of zone A and above administration. Zone D is at the bottom, between the case offices and the stair.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, top center",
+          "shape": {
+            "x": 300,
+            "y": 40,
+            "w": 230,
+            "h": 110
+          },
+          "rationale": "Right. Zone A is large enough, shares an edge with the case offices and does not touch waiting."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, lower left center",
+          "shape": {
+            "x": 200,
+            "y": 210,
+            "w": 100,
+            "h": 170
+          },
+          "rationale": "Zone B is large enough and touches the case offices, but it also shares an edge with waiting."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, upper right corner",
+          "shape": {
+            "x": 530,
+            "y": 40,
+            "w": 130,
+            "h": 110
+          },
+          "rationale": "Zone C is large enough and away from waiting, but it does not touch the case offices."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, bottom right of center",
+          "shape": {
+            "x": 500,
+            "y": 310,
+            "w": 60,
+            "h": 70
+          },
+          "rationale": "Zone D touches the case offices and avoids waiting, but it is far too small for 500 square feet."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "A block diagram tests the program area and the relationships together. Check each open zone against all the requirements: size, the required shared edge and the required separation. One failure is enough to rule a zone out.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1203",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "Department heads at a publishing company fill in an adjacency matrix. Almost every pair of departments comes back with the highest rating, \"must be adjacent.\" The designer needs a matrix that can guide the block diagram. What should the designer do NEXT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask for the reason behind each high rating, and keep it only where the work needs physical closeness.",
+        "rationale": "Right. Reasons separate true direct links from contact that a short walk, a clear view or electronic exchange can handle."
+      },
+      {
+        "id": "b",
+        "text": "Draw the bubble diagram from the ratings as given, and let the strongest pattern show itself.",
+        "rationale": "With nearly equal ratings there is no strongest pattern. The bubble diagram would be a web of equal lines."
+      },
+      {
+        "id": "c",
+        "text": "Lower the ratings at random until about a third are high, so that the matrix can be used.",
+        "rationale": "This makes the matrix look useful, but the ratings would no longer describe how the company works."
+      },
+      {
+        "id": "d",
+        "text": "Follow the organization chart, placing departments with the same manager next to each other.",
+        "rationale": "Reporting lines do not show which groups work together closely from day to day."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A matrix helps only when it separates essential links from convenient ones. Asking why a pair needs to be close shows whether the answer is direct access, a view, a place nearby or no physical link at all.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; p. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (sections 2, 6 and 7)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 15-16)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1301",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "Every manager interviewed at an engineering firm says the eight meeting rooms are \"always full\" and asks for four more. The booking calendar shows the rooms reserved for most of each day. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add four rooms to the program, because the interviews and the calendar support each other.",
+        "rationale": "Both sources record intentions. Neither shows whether people are actually in the rooms."
+      },
+      {
+        "id": "b",
+        "text": "Observe how often the rooms are occupied, and by how many people, over a typical period.",
+        "rationale": "Right. Observation shows whether the problem is the number of rooms, their size or the way they are booked."
+      },
+      {
+        "id": "c",
+        "text": "Match the number of rooms at a similar firm, because a benchmark is more objective than opinions.",
+        "rationale": "A benchmark can raise questions, but another firm's count does not explain how these rooms are used."
+      },
+      {
+        "id": "d",
+        "text": "Keep eight rooms, and tell the managers that people usually overstate their needs.",
+        "rationale": "This replaces one untested claim with another. The need may be real."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "What people report often differs from what they do. Before adding area, compare the interviews and bookings with observed use. Rooms that are reserved but empty, or large rooms used by two people, call for a different solution.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (pp. 12, 26, 58)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1302",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A new agency with 40 staff has no existing office to measure, so the designer uses a similar agency as a benchmark. That agency has 60 staff in 12,000 square feet, including a 3,000 square foot public training center that the new agency does not need. Leave out the training center and scale the remaining area by number of staff. What area does the benchmark suggest for the new agency?",
+    "answer": {
+      "value": 6000,
+      "unit": "sq ft",
+      "tolerance": 0,
+      "rounding": "Enter a whole number of square feet."
+    },
+    "steps": [
+      "Comparable area = 12,000 - 3,000 = 9,000 sq ft",
+      "Area per person = 9,000 / 60 = 150 sq ft",
+      "New agency = 150 x 40 = 6,000 sq ft"
+    ],
+    "explanation": "Compare like with like before you scale. Remove functions that the client does not need, then adjust for the number of people. If you leave the training center in, the result is 8,000 square feet, which is far too high. The answer is still a check to discuss, not a final program.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  },
+  {
+    "id": "PR-1303",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A dispatch center runs three shifts, and each workstation is used by a different person on every shift. The staff vary widely in height, and one employee uses a wheelchair. Any employee may be given any station. Which approach BEST meets the users' needs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fixed desks at a standard height throughout, with footrests and seat cushions on request.",
+        "rationale": "A fixed height built around an average fits many people poorly. Accessories cannot give a wheelchair user more knee space or a taller user a higher desk."
+      },
+      {
+        "id": "b",
+        "text": "Fixed desks throughout, plus one adjustable station reserved for the employee who uses a wheelchair.",
+        "rationale": "This separates one employee, and nobody else gets a desk that fits. It also breaks the rule that any person may use any station."
+      },
+      {
+        "id": "c",
+        "text": "Fixed desks in three heights, so that employees can look for the closest match.",
+        "rationale": "Staff cannot choose freely when stations are assigned by shift, and three sizes still leave poor fits."
+      },
+      {
+        "id": "d",
+        "text": "Desks that adjust in height and fully adjustable chairs at every station, with training in their use.",
+        "rationale": "Right. Each person can fit the station to their body at the start of a shift, and all stations work for everyone."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Shared stations must fit a range of people, one after another. Adjustment at every station serves that range, avoids singling anyone out and keeps scheduling simple. Training matters because people benefit only if they know how to adjust the furniture.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Ergonomic Seating Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "usesCodeValue": false,
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, arithmetic and sources checked."
+    }
+  }
+]

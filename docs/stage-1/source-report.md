@@ -91,6 +91,7 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 27 | CG p. 23 and pp. 39, 45 | ADA dated 1991 on one page, 1990 on the others | Use 1990 |
 | 28 | CG pp. 394-395 and p. 396 | Lighting power tables are numbered C405.3.2(1) and (2), then C405.4.2(1) and (2) | Hold; cite no table number |
 | 29 | CG pp. 154, 155, 206 | Metric conversions misprinted: 48 in. as 129 mm, 78 in. as 980 mm, 300 ft as 60,960 mm | Correct values are about 1219, 1980 and 91,440 mm |
+| 30 | CG p. 110 and p. 111 | Movie theater plan is called Figure 3.12 in the text, but the figure is numbered 3.11 | Cite Figure 3.11 |
 
 Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
 

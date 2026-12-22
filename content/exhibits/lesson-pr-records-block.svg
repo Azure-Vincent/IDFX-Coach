@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="420" fill="#ffffff"/>
+<rect x="300" y="40" width="230" height="110" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="200" y="210" width="100" height="170" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="530" y="40" width="130" height="110" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="500" y="310" width="60" height="70" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="40" y="40" width="260" height="170" fill="#e9eeec" stroke="#1d2624" stroke-width="2" />
+<text x="170" y="130" text-anchor="middle" font-size="17" font-weight="normal" fill="#1d2624">Training</text>
+<rect x="40" y="210" width="160" height="170" fill="#e9eeec" stroke="#1d2624" stroke-width="2" />
+<text x="120" y="300" text-anchor="middle" font-size="17" font-weight="normal" fill="#1d2624">Waiting</text>
+<rect x="300" y="150" width="200" height="230" fill="#e9eeec" stroke="#1d2624" stroke-width="2" />
+<text x="400" y="270" text-anchor="middle" font-size="17" font-weight="normal" fill="#1d2624">Case offices</text>
+<rect x="500" y="150" width="160" height="160" fill="#e9eeec" stroke="#1d2624" stroke-width="2" />
+<text x="580" y="235" text-anchor="middle" font-size="17" font-weight="normal" fill="#1d2624">Administration</text>
+<rect x="560" y="310" width="100" height="70" fill="#e9eeec" stroke="#1d2624" stroke-width="2" />
+<text x="610" y="350" text-anchor="middle" font-size="17" font-weight="normal" fill="#1d2624">Stair</text>
+<rect x="40" y="40" width="620" height="340" fill="none" stroke="#1d2624" stroke-width="4" />
+<line x1="120" y1="410" x2="120" y2="396" stroke="#1d2624" stroke-width="2" />
+<polygon points="120,384 113,398 127,398" fill="#1d2624"/>
+<text x="136" y="408" text-anchor="start" font-size="15" font-weight="normal" fill="#1d2624">Public entry</text>
+<text x="660" y="408" text-anchor="end" font-size="15" font-weight="normal" fill="#1d2624">Dashed outline: open zone</text>
+<text x="350" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#1d2624">Block diagram, one floor</text>
+</svg>

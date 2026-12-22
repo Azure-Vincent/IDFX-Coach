@@ -387,6 +387,154 @@
     }
   },
   {
+    "id": "FC-SC.2-09",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "A waiting room opens straight off a noisy play area. What plan change could help neurodivergent visitors?",
+    "back": "Put a lobby, corridor or another room between the noisy and quiet areas, and offer a calm place to retreat to. Loud or unexpected noise can cause sensory overload.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Draft Universal Design Guidance on Sound Quality in Buildings and Services used by the Public, sections 2.3 and 4 (National Disability Authority, public consultation draft, November 2026)",
+        "url": "https://universaldesign.ie/uploads/news/Draft_UD_Guidance_Sound_Quality_in_Buildings_and_Services_Used_by_the_Public.docx",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-22",
+        "page": "40-41"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited sources. The overload claim rests on a November 2026 public consultation draft, labeled as such; the layout advice is also in a final booklet."
+    }
+  },
+  {
+    "id": "FC-SC.2-10",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "What should you check in a clinic plan for bariatric patients, besides room size?",
+    "back": "The weight capacity of equipment such as patient lifts, and whether waiting areas include larger seating.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "PG-18-9 Space Planning Criteria, Chapter 256: Emergency Department (Department of Veterans Affairs, March 2022)",
+        "url": "https://www.wbdg.org/FFC/VA/VASPACE/spChapter256.pdf",
+        "openedOn": "2026-12-22",
+        "page": "14, 24-25"
+      },
+      {
+        "id": "WEB",
+        "title": "PG-18-9 Space Planning Criteria, Chapter 263: Community Based Outpatient Clinic, interim (Department of Veterans Affairs, revised July 2023)",
+        "url": "https://www.wbdg.org/FFC/VA/VASPACE/spChapter263.pdf",
+        "openedOn": "2026-12-22",
+        "page": "2, 5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-SC.2-11",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "Why strengthen bathroom walls in a home when nobody needs grab rails yet?",
+    "back": "It supports aging in place. Rails and fittings can be added later without rebuilding the wall.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Universal Design Guidelines for Homes in Ireland, introductory guidelines (Centre for Excellence in Universal Design, 2015)",
+        "url": "https://universaldesign.ie/uploads/publications/Introduction_2023-08-25-112718_bgwf_2024-10-01-121135_lsqh.pdf",
+        "openedOn": "2026-12-22",
+        "page": "6-7"
+      },
+      {
+        "id": "WEB",
+        "title": "Universal Design Guidelines for Homes in Ireland, Section 4: Elements and Systems (Centre for Excellence in Universal Design, 2015)",
+        "url": "https://universaldesign.ie/uploads/publications/Section-4-Elements-and-Systems_2024-09-24-122859_xnua.pdf",
+        "openedOn": "2026-12-22",
+        "page": "152-153"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-SC.2-12",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "Two wall finishes have LC-50 values from the same smoke toxicity test. Which one is less toxic when it burns?",
+    "back": "The one with the higher value. LC-50 rates how poisonous a material's smoke is, so use it to compare products.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "443",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited sources."
+    }
+  },
+  {
+    "id": "FC-SC.2-13",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "front": "A finish has a good smoke toxicity result. Does that tell you it is low in VOCs?",
+    "back": "No. The smoke test burns the material. VOC tests measure what a product gives off in normal use, which affects indoor air quality.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "443",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Volatile Organic Compounds' Impact on Indoor Air Quality (EPA)",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Both sides checked against the cited sources."
+    }
+  },
+  {
     "id": "FC-SC.3-01",
     "revision": 1,
     "area": "SC",

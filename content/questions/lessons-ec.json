@@ -626,7 +626,7 @@
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Solved blind with the same answer; stem, options and rationales checked against cited sources; no code value used."
+      "note": "Solved blind with the same answer; checked against cited sources; no code value used. The setting was changed afterwards, with the same numbers and method, and the answer recalculated."
     }
   }
 ]
