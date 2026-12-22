@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { grade, isAnswered } from '../core/grade'
-import type { Bootstrap, Confidence, PracticeSession, Progress, Response } from '../core/types'
+import type { Bootstrap, Confidence, History, PracticeSession, Response } from '../core/types'
 import { Feedback } from './Feedback'
 import { ExhibitImage, QuestionInput } from './QuestionInput'
 
 const LEVELS: [Confidence, string][] = [['guess', 'Guess'], ['fairly', 'Fairly sure'], ['certain', 'Certain']]
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
 
-interface Props { data: Bootstrap; session: PracticeSession; onSave: (s: PracticeSession) => void; onProgress: (p: Progress) => void; onLeave: () => void; onFinish: () => void }
+interface Props { data: Bootstrap; session: PracticeSession; onSave: (s: PracticeSession) => void; onHistory: (h: History) => void; onLeave: () => void; onFinish: () => void }
 
-export function Practice({ data, session, onSave, onProgress, onLeave, onFinish }: Props) {
+export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }: Props) {
   const item = session.items[session.index]
   const question = data.questions.find(q => q.id === item?.questionId)
   const vignette = data.vignettes.find(v => v.id === question?.vignetteId)
@@ -41,7 +41,7 @@ export function Practice({ data, session, onSave, onProgress, onLeave, onFinish 
       <p className="big">{right} of {session.items.length} correct</p>
       <p>{sure ? `You were certain on ${sure} that you missed. Review those first.` : 'You had no confident mistakes.'}</p>
       {session.mode === 'samples' && <p className="soft">These were samples, so they do not count toward your progress.</p>}
-      <button className="primary" onClick={onFinish}>Back to practice</button></div>
+      <button className="primary" onClick={onFinish}>{session.mode === 'lesson' ? 'Back to lesson' : 'Done'}</button></div>
   }
 
   const update = (change: Partial<typeof item>) => onSave({ ...session, items: session.items.map((it, i) => i === session.index ? { ...it, ...change } : it) })
@@ -50,7 +50,7 @@ export function Practice({ data, session, onSave, onProgress, onLeave, onFinish 
   const submit = async () => {
     setBusy(true); setError('')
     try {
-      onProgress(await window.idfx.submit(session))
+      onHistory(await window.idfx.submit(session))
       onSave({ ...latest.current.session, items: latest.current.session.items.map((it, i) => i === session.index ? { ...it, correct: grade(question, it.response) } : it) })
     } catch { setError(`Your answer was not saved. Another program may be using the progress file. Submit again in a moment.`) }
     setBusy(false)

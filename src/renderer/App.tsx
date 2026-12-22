@@ -1,24 +1,31 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Bootstrap, PracticeSession, Progress, Settings } from '../core/types'
+import type { Bootstrap, History, Mode, PracticeSession, Settings } from '../core/types'
 import { Home } from './Home'
 import { Practice } from './Practice'
-import { ProgressView } from './ProgressView'
-import { SettingsView } from './SettingsView'
+import type { ViewId, ViewProps } from './view'
+import { CardsView } from './views/CardsView'
+import { LessonsView } from './views/LessonsView'
+import { MistakesView } from './views/MistakesView'
+import { SettingsView } from './views/SettingsView'
+import { TodayView } from './views/TodayView'
+import { WeakView } from './views/WeakView'
 
-type View = 'practice' | 'progress' | 'settings'
-const NAV: [View, string][] = [['practice', 'Practice'], ['progress', 'Progress'], ['settings', 'Settings']]
+const NAV: [ViewId, string, (p: ViewProps) => React.ReactNode][] = [
+  ['today', 'Today', p => <TodayView {...p} />], ['lessons', 'Lessons', p => <LessonsView {...p} />], ['practice', 'Practice', p => <Home {...p} />],
+  ['weak', 'Weak spots', p => <WeakView {...p} />], ['cards', 'Flashcards', p => <CardsView {...p} />], ['mistakes', 'Mistakes', p => <MistakesView {...p} />], ['settings', 'Settings', p => <SettingsView {...p} />]]
+/** The screen a session belongs to, and returns to. */
+const HOME: Record<Mode, ViewId> = { practice: 'practice', samples: 'practice', weak: 'weak', mistakes: 'mistakes', lesson: 'lessons' }
 
 export function App() {
   const [data, setData] = useState<Bootstrap | null>(null)
   const [error, setError] = useState('')
   const [unsaved, setUnsaved] = useState(false)
-  const [view, setView] = useState<View>('practice')
-  const [session, setSession] = useState<PracticeSession | null>(null)
-  const [running, setRunning] = useState(false)
+  const [{ view, param }, setView] = useState<{ view: ViewId; param?: string }>({ view: 'today' })
+  const [running, setRunning] = useState<Mode | null>(null)
   const track = (p: Promise<unknown>) => { p.then(() => setUnsaved(false), () => setUnsaved(true)) }
   const main = useRef<HTMLElement>(null)
 
-  useEffect(() => { window.idfx.bootstrap().then(b => { setData(b); setSession(b.session) }, e => setError(String(e))) }, [])
+  useEffect(() => { window.idfx.bootstrap().then(setData, e => setError(String(e))) }, [])
   useEffect(() => {
     if (!data) return
     const r = document.documentElement
@@ -29,18 +36,30 @@ export function App() {
   // After a failed save, keep trying until the latest state is stored.
   useEffect(() => {
     if (!unsaved || !data) return
-    const t = setInterval(() => track(Promise.all([window.idfx.saveSession(session), window.idfx.saveSettings(data.settings)])), 1000)
+    const t = setInterval(() => track(Promise.all([
+      ...(['practice', 'weak', 'mistakes', 'lesson', 'samples'] as Mode[]).map(m => window.idfx.saveSession(m, data.sessions[m] ?? null)),
+      window.idfx.saveSettings(data.settings)])), 1000)
     return () => clearInterval(t)
-  }, [unsaved, session, data?.settings])
+  }, [unsaved, data?.sessions, data?.settings])
 
   if (error) return <main className="page"><h1>Progress could not be loaded</h1><p>{error}</p></main>
   if (!data) return <main className="page" aria-busy="true"><p>Loading</p></main>
 
-  const save = (s: PracticeSession | null) => {
-    setSession(s)
-    track(window.idfx.saveSession(s))
+  const save = (mode: Mode, s: PracticeSession | null) => {
+    setData(d => d && { ...d, sessions: { ...d.sessions, [mode]: s ?? undefined } })
+    track(window.idfx.saveSession(mode, s))
   }
-  const go = (v: View) => { setView(v); setRunning(false); requestAnimationFrame(() => main.current?.focus()) }
+  const go = (v: ViewId, p?: string) => { setView({ view: v, param: p }); setRunning(null); window.scrollTo(0, 0); requestAnimationFrame(() => main.current?.focus({ preventScroll: true })) }
+  const open = (mode: Mode) => { setView(v => ({ view: HOME[mode], param: v.view === HOME[mode] ? v.param : undefined })); setRunning(mode) }
+  const props: ViewProps = {
+    data, param, go,
+    start: s => { save(s.mode, s); open(s.mode) },
+    resume: open,
+    onHistory: (history: History) => setData(d => d && { ...d, history }),
+    onSettings: (settings: Settings) => { setData(d => d && { ...d, settings }); track(window.idfx.saveSettings(settings)) }
+  }
+  const session = running && data.sessions[running]
+  const leave = () => go(HOME[running!], session?.lessonId ?? param)
 
   return (
     <div className="app">
@@ -50,14 +69,9 @@ export function App() {
       </nav>
       <main ref={main} tabIndex={-1}>
         {unsaved && <p role="alert" className="alert">Your latest change is not saved yet. IDFX Coach will keep trying. Close any backup or sync tool that may be using its files.</p>}
-        {view === 'practice' && (running && session
-          ? <Practice data={data} session={session} onSave={save}
-              onProgress={(progress: Progress) => setData(d => d && { ...d, progress })}
-              onLeave={() => go('practice')} onFinish={() => { save(null); go('practice') }} />
-          : <Home data={data} session={session} onResume={() => setRunning(true)} onStart={s => { save(s); setRunning(true) }} />)}
-        {view === 'progress' && <ProgressView data={data} />}
-        {view === 'settings' && <SettingsView settings={data.settings} version={data.version}
-          onChange={(settings: Settings) => { setData({ ...data, settings }); track(window.idfx.saveSettings(settings)) }} />}
+        {session
+          ? <Practice key={session.id} data={data} session={session} onSave={s => save(s.mode, s)} onHistory={props.onHistory} onLeave={leave} onFinish={() => { save(session.mode, null); leave() }} />
+          : NAV.find(n => n[0] === view)![2](props)}
       </main>
     </div>
   )

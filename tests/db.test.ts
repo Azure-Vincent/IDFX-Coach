@@ -1,5 +1,6 @@
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
+import { DatabaseSync } from 'node:sqlite'
 import { join } from 'node:path'
 import { afterEach, beforeEach, expect, it } from 'vitest'
 import type { PracticeSession, Question } from '../src/core/types'
@@ -13,16 +14,36 @@ const question = { id: 'PR-0001', revision: 1, area: 'PR', type: 'multiple_choic
 const session = (over: Partial<PracticeSession> = {}): PracticeSession => ({ id: 's1', mode: 'practice', startedAt: '', index: 0, items: [{ questionId: 'PR-0001', revision: 1, response: { optionId: 'a' }, confidence: 'certain', seconds: 4 }], ...over })
 
 it('keeps an open session, answers and settings after a restart', () => {
-  store.saveSession(session()); store.submit(session(), question); store.saveSettings({ theme: 'dark', textScale: 1.4 })
+  store.saveSession('practice', session()); store.submit(session(), question); store.saveSettings({ theme: 'dark', textScale: 1.4, guidebookOffset: 34, testDate: '2027-04-10', weeklyHours: 6 })
   store.close(); store = new Store(file())
-  expect(store.session()?.items[0]).toMatchObject({ correct: true, response: { optionId: 'a' } })
-  expect(store.progress()).toMatchObject({ total: 1, correct: 1, areas: [{ area: 'PR', answered: 1, correct: 1 }] })
-  expect(store.settings()).toEqual({ theme: 'dark', textScale: 1.4 })
+  expect(store.sessions().practice?.items[0]).toMatchObject({ correct: true, response: { optionId: 'a' } })
+  expect(store.history().attempts).toMatchObject([{ questionId: 'PR-0001', area: 'PR', correct: true }])
+  expect(store.settings()).toEqual({ theme: 'dark', textScale: 1.4, guidebookOffset: 34, testDate: '2027-04-10', weeklyHours: 6 })
 })
-it('records a repeated submit once', () => { store.submit(session(), question); store.submit(session(), question); expect(store.progress().total).toBe(1) })
-it('keeps samples out of the totals', () => expect(store.submit(session({ mode: 'samples' }), question)).toMatchObject({ total: 0, sampleTotal: 1, areas: [] }))
+it('records a repeated submit once', () => { store.submit(session(), question); store.submit(session(), question); expect(store.history().attempts.length).toBe(1) })
+it('keeps samples out of the totals', () => expect(store.submit(session({ mode: 'samples' }), question)).toMatchObject({ attempts: [], sampleAnswers: 1 }))
 it('refuses an answer without a confidence level', () => {
   const s = session(); delete s.items[0]!.confidence
-  expect(() => store.submit(s, question)).toThrow(); expect(store.progress().total).toBe(0)
+  expect(() => store.submit(s, question)).toThrow(); expect(store.history().attempts.length).toBe(0)
 })
-it('limits text size to the supported range', () => { store.saveSettings({ theme: 'light', textScale: 99 }); expect(store.settings().textScale).toBe(1.6) })
+it('limits text size to the supported range', () => { store.saveSettings({ theme: 'light', textScale: 99, guidebookOffset: 34 }); expect(store.settings().textScale).toBe(1.6) })
+it('keeps one open session per mode', () => {
+  store.saveSession('practice', session()); store.saveSession('weak', session({ id: 's2', mode: 'weak' })); store.saveSession('practice', null)
+  expect(Object.keys(store.sessions())).toEqual(['weak'])
+})
+it('saves causes, card reviews and lessons', () => {
+  store.setCause('PR-0001', 'misread'); store.markLessonRead('L-PR.1', 1, true)
+  const h = store.reviewCard({ cardId: 'FC-PR.1-01', due: '2027-01-01T00:00:00.000Z', state: '{}', reviews: 1, lapses: 0 }, 'good')
+  expect(h).toMatchObject({ causes: { 'PR-0001': 'misread' }, cards: { 'FC-PR.1-01': { reviews: 1 } }, cardReviews: [{ rating: 'good' }] })
+  expect(h.lessons['L-PR.1']?.readAt).toBeTruthy(); expect(store.setCause('PR-0001', null).causes).toEqual({}); expect(store.markLessonRead('L-PR.1', 1, false).lessons['L-PR.1']?.readAt).toBeUndefined()
+})
+it('upgrades a stage 2 file without losing answers or the open session', () => {
+  const old = new DatabaseSync(join(dir, 'old.db'))
+  old.exec(`CREATE TABLE settings (key TEXT PRIMARY KEY, value TEXT NOT NULL) STRICT;
+    CREATE TABLE open_session (one INTEGER PRIMARY KEY CHECK (one = 1), data TEXT NOT NULL, saved_at TEXT NOT NULL) STRICT;
+    CREATE TABLE attempts (id INTEGER PRIMARY KEY, session_id TEXT NOT NULL, question_id TEXT NOT NULL, revision INTEGER NOT NULL, area TEXT NOT NULL, mode TEXT NOT NULL, response TEXT NOT NULL, correct INTEGER NOT NULL, confidence TEXT NOT NULL, seconds INTEGER NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL, UNIQUE (session_id, question_id)) STRICT;
+    INSERT INTO attempts VALUES (1,'s','PR-0001',1,'PR','practice','{}',0,'guess',3,'2026-12-22T00:00:00Z','2026-12-22'); PRAGMA user_version = 1`)
+  old.prepare('INSERT INTO open_session VALUES (1, ?, ?)').run(JSON.stringify(session({ mode: 'samples' })), 'x'); old.close()
+  const s = new Store(join(dir, 'old.db'))
+  expect(s.history().attempts).toHaveLength(1); expect(s.sessions().samples?.id).toBe('s1'); s.close()
+})

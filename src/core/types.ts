@@ -24,19 +24,57 @@ export interface Vignette { id: string; title: string; scenario: string[]; exhib
 export interface Response { optionId?: string; targetId?: string; text?: string; placements?: Record<string, string> }
 
 export interface SessionItem { questionId: string; revision: number; optionOrder?: string[]; response: Response; confidence?: Confidence; seconds: number; correct?: boolean }
-export interface PracticeSession { id: string; mode: 'practice' | 'samples'; startedAt: string; index: number; items: SessionItem[] }
+/** practice: filtered. weak: adaptive. mistakes: due re-tests. lesson: a lesson's three checks. samples: never counted. */
+export type Mode = 'practice' | 'weak' | 'mistakes' | 'lesson' | 'samples'
+export interface PracticeSession { id: string; mode: Mode; lessonId?: string; startedAt: string; index: number; items: SessionItem[] }
 
 export interface ExamConfig { items: { total: number }; minutes: number; areas: { id: AreaId; name: string; weight: number; tasks: { id: string; name: string }[] }[] }
-export interface Settings { theme: 'system' | 'light' | 'dark'; textScale: number }
-export interface AreaProgress { area: AreaId; answered: number; correct: number }
-export interface Progress { total: number; correct: number; sampleTotal: number; days: number; areas: AreaProgress[]; recent: { questionId: string; correct: boolean; confidence: Confidence; at: string; mode: string }[] }
-export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; exhibits: Record<string, string>; settings: Settings; session: PracticeSession | null; progress: Progress; version: string }
+export interface Settings {
+  theme: 'system' | 'light' | 'dark'; textScale: number
+  /** Local date, YYYY-MM-DD */
+  testDate?: string; weeklyHours?: number
+  /** Path to the learner's own guidebook PDF, and how many PDF pages come before printed page 1 */
+  guidebookPath?: string; guidebookOffset: number
+}
+
+export interface Lesson {
+  id: string; revision: number; area: AreaId; task: string; title: string; minutes: number
+  body: { heading: string; markdown: string }[]; keyTerms: { term: string; meaning: string }[]
+  workedExample: { situation: string; steps: string[]; result: string }
+  commonTrap: string; editionNote?: string; diagram?: Exhibit; checkQuestionIds: string[]
+  codeRefs?: CodeRef[]; sources: Source[]; status: Question['status']
+}
+export interface Flashcard { id: string; revision: number; area: AreaId; task: string; front: string; back: string; sources: Source[]; status: Question['status'] }
+
+export type Cause = 'concept' | 'misread' | 'calculation' | 'lookup' | 'time'
+/** One graded answer. Samples are never included. `day` is the learner's local date. */
+export interface Attempt { questionId: string; area: AreaId; mode: Exclude<Mode, 'samples'>; correct: boolean; confidence: Confidence; seconds: number; at: string; day: string }
+export type Rating = 'again' | 'hard' | 'good' | 'easy'
+/** The FSRS state of one card, with dates as ISO strings. `state` is opaque to everything except core/cards.ts. */
+export interface CardState { cardId: string; due: string; state: string; reviews: number; lapses: number }
+export interface LessonProgress { lessonId: string; revision: number; readAt?: string }
+/** Everything the learner has done. The renderer derives all figures from this with pure functions in src/core. */
+export interface History {
+  attempts: Attempt[]; sampleAnswers: number
+  /** The learner's own reason for a miss, by question */
+  causes: Record<string, Cause>
+  cards: Record<string, CardState>; cardReviews: { cardId: string; rating: Rating; at: string; day: string }[]
+  lessons: Record<string, LessonProgress>
+}
+export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; version: string }
 export interface Filters { areas: AreaId[]; types: (QuestionType | 'vignette')[]; difficulty: number[]; count: number }
 
 export interface Api {
   bootstrap(): Promise<Bootstrap>
-  saveSession(s: PracticeSession | null): Promise<void>
-  submit(s: PracticeSession): Promise<Progress>
+  saveSession(mode: Mode, s: PracticeSession | null): Promise<void>
+  submit(s: PracticeSession): Promise<History>
+  setCause(questionId: string, cause: Cause | null): Promise<History>
+  reviewCard(card: CardState, rating: Rating): Promise<History>
+  markLessonRead(lessonId: string, revision: number, read: boolean): Promise<History>
+  /** Asks for the learner's own PDF. Resolves to its path, or null if cancelled. */
+  choosePdf(): Promise<string | null>
+  /** Opens the learner's guidebook PDF at a printed page. Resolves to an error message, or null when opened. */
+  openGuidebook(printedPage: number): Promise<string | null>
   saveSettings(s: Settings): Promise<void>
   openSource(url: string): Promise<void>
 }

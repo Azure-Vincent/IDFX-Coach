@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-import type { AreaId, PracticeSession, Progress, Question, Settings } from '../core/types'
+import type { Attempt, CardState, Cause, History, LessonProgress, Mode, PracticeSession, Question, Rating, Settings } from '../core/types'
 import { grade } from '../core/grade'
 
 const MIGRATIONS = [`
@@ -11,9 +11,18 @@ const MIGRATIONS = [`
     confidence TEXT NOT NULL, seconds INTEGER NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL,
     UNIQUE (session_id, question_id)
   ) STRICT;
-  CREATE INDEX attempts_question ON attempts (question_id, at);`]
+  CREATE INDEX attempts_question ON attempts (question_id, at);`,
+  `CREATE TABLE sessions (mode TEXT PRIMARY KEY, data TEXT NOT NULL, saved_at TEXT NOT NULL) STRICT;
+  INSERT INTO sessions SELECT json_extract(data, '$.mode'), data, saved_at FROM open_session;
+  DROP TABLE open_session;
+  CREATE TABLE causes (question_id TEXT PRIMARY KEY, cause TEXT NOT NULL) STRICT;
+  CREATE TABLE cards (card_id TEXT PRIMARY KEY, due TEXT NOT NULL, state TEXT NOT NULL, reviews INTEGER NOT NULL, lapses INTEGER NOT NULL) STRICT;
+  CREATE TABLE card_reviews (id INTEGER PRIMARY KEY, card_id TEXT NOT NULL, rating TEXT NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL) STRICT;
+  CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, revision INTEGER NOT NULL, read_at TEXT) STRICT;`]
 
-const DEFAULTS: Settings = { theme: 'system', textScale: 1 }
+const localDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+
+const DEFAULTS: Settings = { theme: 'system', textScale: 1, guidebookOffset: 34 }
 
 export class Store {
   private db: DatabaseSync
@@ -34,41 +43,73 @@ export class Store {
   saveSettings(s: Settings) {
     const theme = ['system', 'light', 'dark'].includes(s.theme) ? s.theme : 'system'
     const textScale = Math.min(1.6, Math.max(0.9, Number(s.textScale) || 1))
-    this.db.prepare("INSERT OR REPLACE INTO settings VALUES ('app', ?)").run(JSON.stringify({ theme, textScale }))
+    this.db.prepare("INSERT OR REPLACE INTO settings VALUES ('app', ?)").run(JSON.stringify({
+      theme, textScale,
+      testDate: /^\d{4}-\d{2}-\d{2}$/.test(s.testDate ?? '') ? s.testDate : undefined,
+      weeklyHours: s.weeklyHours && s.weeklyHours > 0 ? Math.min(60, s.weeklyHours) : undefined,
+      guidebookPath: s.guidebookPath || undefined,
+      guidebookOffset: Number.isInteger(s.guidebookOffset) ? s.guidebookOffset : DEFAULTS.guidebookOffset
+    }))
   }
 
-  session(): PracticeSession | null {
-    const row = this.db.prepare('SELECT data FROM open_session').get() as { data: string } | undefined
-    return row ? JSON.parse(row.data) : null
+  sessions(): Partial<Record<Mode, PracticeSession>> {
+    const rows = this.db.prepare('SELECT mode, data FROM sessions').all() as { mode: Mode; data: string }[]
+    return Object.fromEntries(rows.map(r => [r.mode, JSON.parse(r.data)]))
   }
-  saveSession(s: PracticeSession | null) {
-    if (s) this.db.prepare('INSERT OR REPLACE INTO open_session VALUES (1, ?, ?)').run(JSON.stringify(s), new Date().toISOString())
-    else this.db.exec('DELETE FROM open_session')
+  saveSession(mode: Mode, s: PracticeSession | null) {
+    if (s) this.db.prepare('INSERT OR REPLACE INTO sessions VALUES (?, ?, ?)').run(mode, JSON.stringify(s), new Date().toISOString())
+    else this.db.prepare('DELETE FROM sessions WHERE mode = ?').run(mode)
   }
 
   /** Grades and records the current item, and saves the session, as one unit. Submitting twice records once. */
-  submit(s: PracticeSession, question: Question): Progress {
+  submit(s: PracticeSession, question: Question): History {
     const item = s.items[s.index]!
     if (!item.confidence) throw new Error('Confidence is required')
     item.correct = grade(question, item.response)
     const now = new Date()
-    const day = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
     this.db.exec('BEGIN')
     try {
       this.db.prepare(`INSERT OR IGNORE INTO attempts (session_id, question_id, revision, area, mode, response, correct, confidence, seconds, at, day)
         VALUES (?,?,?,?,?,?,?,?,?,?,?)`).run(s.id, question.id, question.revision, question.area, s.mode, JSON.stringify(item.response),
-        item.correct ? 1 : 0, item.confidence, Math.round(item.seconds), now.toISOString(), day)
-      this.saveSession(s)
+        item.correct ? 1 : 0, item.confidence, Math.round(item.seconds), now.toISOString(), localDay(now))
+      this.saveSession(s.mode, s)
       this.db.exec('COMMIT')
     } catch (e) { this.db.exec('ROLLBACK'); throw e }
-    return this.progress()
+    return this.history()
   }
 
-  progress(): Progress {
-    const t = this.db.prepare(`SELECT COALESCE(SUM(mode='practice'),0) total, COALESCE(SUM(mode='practice' AND correct),0) correct,
-      COALESCE(SUM(mode='samples'),0) sampleTotal, COUNT(DISTINCT day) days FROM attempts`).get() as unknown as Omit<Progress, 'areas' | 'recent'>
-    const areas = this.db.prepare(`SELECT area, COUNT(*) answered, SUM(correct) correct FROM attempts WHERE mode='practice' GROUP BY area`).all() as unknown as { area: AreaId; answered: number; correct: number }[]
-    const recent = this.db.prepare('SELECT question_id questionId, correct, confidence, at, mode FROM attempts ORDER BY id DESC LIMIT 12').all() as unknown as (Omit<Progress['recent'][0], 'correct'> & { correct: number })[]
-    return { ...t, areas: areas.map(a => ({ ...a })), recent: recent.map(r => ({ ...r, correct: !!r.correct })) }
+  setCause(questionId: string, cause: Cause | null): History {
+    if (cause) this.db.prepare('INSERT OR REPLACE INTO causes VALUES (?, ?)').run(questionId, cause)
+    else this.db.prepare('DELETE FROM causes WHERE question_id = ?').run(questionId)
+    return this.history()
+  }
+  reviewCard(c: CardState, rating: Rating): History {
+    const now = new Date()
+    this.db.exec('BEGIN')
+    try {
+      this.db.prepare('INSERT OR REPLACE INTO cards VALUES (?, ?, ?, ?, ?)').run(c.cardId, c.due, c.state, c.reviews, c.lapses)
+      this.db.prepare('INSERT INTO card_reviews (card_id, rating, at, day) VALUES (?, ?, ?, ?)').run(c.cardId, rating, now.toISOString(), localDay(now))
+      this.db.exec('COMMIT')
+    } catch (e) { this.db.exec('ROLLBACK'); throw e }
+    return this.history()
+  }
+  markLessonRead(lessonId: string, revision: number, read: boolean): History {
+    this.db.prepare('INSERT OR REPLACE INTO lesson_progress VALUES (?, ?, ?)').run(lessonId, revision, read ? new Date().toISOString() : null)
+    return this.history()
+  }
+
+  history(): History {
+    const all = <T>(sql: string) => this.db.prepare(sql).all().map(r => ({ ...r })) as T[]
+    const attempts = all<Omit<Attempt, 'correct'> & { correct: number }>(
+      "SELECT question_id questionId, area, mode, correct, confidence, seconds, at, day FROM attempts WHERE mode <> 'samples' ORDER BY id")
+    return {
+      attempts: attempts.map(a => ({ ...a, correct: !!a.correct })),
+      sampleAnswers: all<{ n: number }>("SELECT COUNT(*) n FROM attempts WHERE mode = 'samples'")[0]!.n,
+      causes: Object.fromEntries(all<{ q: string; cause: Cause }>('SELECT question_id q, cause FROM causes').map(r => [r.q, r.cause])),
+      cards: Object.fromEntries(all<CardState>('SELECT card_id cardId, due, state, reviews, lapses FROM cards').map(c => [c.cardId, c])),
+      cardReviews: all('SELECT card_id cardId, rating, at, day FROM card_reviews ORDER BY id'),
+      lessons: Object.fromEntries(all<{ lessonId: string; revision: number; readAt: string | null }>('SELECT lesson_id lessonId, revision, read_at readAt FROM lesson_progress')
+        .map(l => [l.lessonId, { lessonId: l.lessonId, revision: l.revision, ...(l.readAt && { readAt: l.readAt }) } satisfies LessonProgress]))
+    }
   }
 }

@@ -3,9 +3,14 @@ import type { Api } from '../core/types'
 
 const api: Api = {
   bootstrap: () => ipcRenderer.invoke('bootstrap'),
-  saveSession: s => ipcRenderer.invoke('saveSession', s),
+  saveSession: (mode, s) => ipcRenderer.invoke('saveSession', mode, s),
   submit: s => ipcRenderer.invoke('submit', s),
   saveSettings: s => ipcRenderer.invoke('saveSettings', s),
+  setCause: (id, cause) => ipcRenderer.invoke('setCause', id, cause),
+  reviewCard: (c, r) => ipcRenderer.invoke('reviewCard', c, r),
+  markLessonRead: (id, rev, read) => ipcRenderer.invoke('markLessonRead', id, rev, read),
+  choosePdf: () => ipcRenderer.invoke('choosePdf'),
+  openGuidebook: p => ipcRenderer.invoke('openGuidebook', p),
   openSource: url => ipcRenderer.invoke('openSource', url)
 }
 contextBridge.exposeInMainWorld('idfx', api)

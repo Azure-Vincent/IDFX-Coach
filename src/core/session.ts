@@ -6,11 +6,10 @@ export function shuffle<T>(list: readonly T[], random = Math.random): T[] {
   return a
 }
 
-/** Practice sees verified practice questions only. Samples are the unverified stage 2 set, kept apart from progress. */
+/** Only verified questions count. Lesson checks join practice once verified. Samples are the unverified stage 2 set. Mock questions never appear here. */
 export function eligible(all: Question[], mode: PracticeSession['mode'], f?: Partial<Filters>): Question[] {
   return all.filter(q =>
-    q.pool === 'practice' &&
-    (mode === 'samples' ? q.status !== 'retired' : q.status === 'verified') &&
+    (mode === 'samples' ? q.pool === 'practice' && q.status === 'needs_review' : (q.pool === 'practice' || q.pool === 'lesson_check') && q.status === 'verified') &&
     (!f?.areas?.length || f.areas.includes(q.area)) &&
     (!f?.types?.length || f.types.includes(q.vignetteId ? 'vignette' : q.type)) &&
     (!f?.difficulty?.length || f.difficulty.includes(q.difficulty)))
@@ -18,6 +17,11 @@ export function eligible(all: Question[], mode: PracticeSession['mode'], f?: Par
 
 const fresh = (q: Question, random = Math.random) =>
   ({ questionId: q.id, revision: q.revision, response: {}, seconds: 0, ...(q.options && { optionOrder: shuffle(q.options.map(o => o.id), random) }) })
+
+/** Starts a session with exactly these questions in this order. Vignette questions should already be together. */
+export function sessionOf(questions: Question[], mode: PracticeSession['mode'], extra: { lessonId?: string } = {}, random = Math.random): PracticeSession {
+  return { id: crypto.randomUUID(), mode, ...extra, startedAt: new Date().toISOString(), index: 0, items: questions.map(q => fresh(q, random)) }
+}
 
 /** Fits a saved session to the current bank. A changed question is asked afresh, or keeps its result if already answered. */
 export function reconcile(s: PracticeSession, all: Map<string, Question>): PracticeSession | null {
@@ -38,8 +42,5 @@ export function buildSession(all: Question[], mode: PracticeSession['mode'], f: 
     if (picked.length >= (f.count ?? Infinity)) break
     picked.push(...g.sort((a, b) => a.id.localeCompare(b.id)))
   }
-  return {
-    id: crypto.randomUUID(), mode, startedAt: new Date().toISOString(), index: 0,
-    items: picked.map(q => ({ ...fresh(q, random) }))
-  }
+  return sessionOf(picked, mode, {}, random)
 }

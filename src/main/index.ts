@@ -1,8 +1,8 @@
 import { app, BrowserWindow, dialog, ipcMain, Menu, session, shell } from 'electron'
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import type { Bootstrap, ExamConfig, PracticeSession, Question, Settings, Vignette } from '../core/types'
+import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, Lesson, Mode, PracticeSession, Question, Rating, Settings, Vignette } from '../core/types'
 import { reconcile } from '../core/session'
 import { Store } from './db'
 
@@ -28,24 +28,47 @@ function start() {
   const exam = json<ExamConfig>(join(root, 'config', 'exam.json'))
   const questions = all<Question>('questions')
   const vignettes = all<Vignette>('vignettes')
+  const lessons = all<Lesson>('lessons')
+  const flashcards = all<Flashcard>('flashcards')
   const exhibits = Object.fromEntries(readdirSync(join(root, 'content', 'exhibits')).filter(f => f.endsWith('.svg')).map(f =>
     [`exhibits/${f}`, `data:image/svg+xml;base64,${readFileSync(join(root, 'content', 'exhibits', f)).toString('base64')}`]))
   const byId = new Map(questions.map(q => [q.id, q]))
-  const links = new Set(questions.flatMap(q => [...q.sources.map(s => s.url), ...(q.codeRefs ?? []).map(c => c.confirmedIn)]))
+  const links = new Set([...questions, ...lessons, ...flashcards].flatMap(x => [...x.sources.map(s => s.url), ...('codeRefs' in x ? x.codeRefs ?? [] : []).map(c => c.confirmedIn)]))
   store = new Store(join(app.getPath('userData'), 'progress.db'))
 
-  const saved = store.session()
-  if (saved) store.saveSession(reconcile(saved, byId))
+  for (const saved of Object.values(store.sessions())) store.saveSession(saved.mode, reconcile(saved, byId))
 
-  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions, vignettes, exhibits, settings: store.settings(), session: store.session(), progress: store.progress(), version: app.getVersion() }))
-  ipcMain.handle('saveSession', (_e, s: PracticeSession | null) => store.saveSession(s))
+  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions, vignettes, lessons, flashcards, exhibits, settings: store.settings(), sessions: store.sessions(), history: store.history(), version: app.getVersion() }))
+  ipcMain.handle('saveSession', (_e, mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
   ipcMain.handle('submit', (_e, s: PracticeSession) => {
     const q = byId.get(s.items[s.index]?.questionId ?? '')
     if (!q) throw new Error('Unknown question')
     return store.submit(s, q)
   })
   ipcMain.handle('saveSettings', (_e, s: Settings) => { store.saveSettings(s); win?.webContents.setZoomFactor(store.settings().textScale) })
+  ipcMain.handle('setCause', (_e, id: string, cause: Cause | null) => store.setCause(id, cause))
+  ipcMain.handle('reviewCard', (_e, c: CardState, r: Rating) => store.reviewCard(c, r))
+  ipcMain.handle('markLessonRead', (_e, id: string, rev: number, read: boolean) => store.markLessonRead(id, rev, read))
+  ipcMain.handle('choosePdf', async () => {
+    const r = await dialog.showOpenDialog(win!, { title: 'Choose your guidebook PDF', properties: ['openFile'], filters: [{ name: 'PDF', extensions: ['pdf'] }] })
+    return r.filePaths[0] ?? null
+  })
+  ipcMain.handle('openGuidebook', (_e, page: number) => openPdf(store.settings(), page))
   ipcMain.handle('openSource', (_e, url: string) => { if (links.has(url) && url.startsWith('https://')) return shell.openExternal(url) })
+}
+
+/** Shows the learner's own PDF in a plain window. It has no access to the app, and nothing is copied. */
+let pdf: BrowserWindow | null = null
+async function openPdf(s: Settings, page: number): Promise<string | null> {
+  if (!s.guidebookPath) return 'Link your guidebook PDF in Settings first.'
+  if (!/\.pdf$/i.test(s.guidebookPath) || !existsSync(s.guidebookPath)) return 'The linked PDF was moved or deleted. Link it again in Settings.'
+  if (!Number.isInteger(page)) return 'That page number is not valid.'
+  // A new window each time, because the viewer ignores a changed page number in the same file.
+  pdf?.destroy()
+  pdf = new BrowserWindow({ width: 900, height: 1000, title: 'Guidebook', autoHideMenuBar: true, webPreferences: { sandbox: true, contextIsolation: true, nodeIntegration: false, plugins: true, spellcheck: false } })
+  pdf.webContents.setWindowOpenHandler(() => ({ action: 'deny' }))
+  pdf.on('closed', () => { pdf = null })
+  try { await pdf.loadURL(`${pathToFileURL(s.guidebookPath).href}#page=${page + s.guidebookOffset}`); return null } catch { return 'The PDF could not be opened.' }
 }
 
 function open() {
@@ -59,7 +82,7 @@ function open() {
   // The app is offline: refuse every network request, new window and navigation.
   const page = dev || pathToFileURL(join(__dirname, '../renderer/index.html')).href
   session.defaultSession.webRequest.onBeforeRequest((d, done) =>
-    done({ cancel: !/^(file|data|devtools|blob):/.test(d.url) && !(dev && new URL(d.url).host === new URL(dev).host) }))
+    done({ cancel: !/^(file|data|devtools|blob|chrome-extension|chrome):/.test(d.url) && !(dev && new URL(d.url).host === new URL(dev).host) }))
   session.defaultSession.setPermissionRequestHandler((_w, _p, done) => done(false))
   win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }))
   win.webContents.on('will-navigate', e => e.preventDefault())

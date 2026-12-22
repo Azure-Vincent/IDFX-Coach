@@ -1,6 +1,6 @@
-import type { Settings } from '../core/types'
+import type { ViewProps } from '../view'
 
-export function SettingsView({ settings, version, onChange }: { settings: Settings; version: string; onChange: (s: Settings) => void }) {
+export function SettingsView({ data: { settings, version }, onSettings: onChange }: ViewProps) {
   return <div className="page"><h1>Settings</h1>
     <fieldset className="chips"><legend>Theme</legend>{([['system', 'Match Windows'], ['light', 'Light'], ['dark', 'Dark']] as const).map(([v, l]) =>
       <label key={v}><input type="radio" name="theme" checked={settings.theme === v} onChange={() => onChange({ ...settings, theme: v })} />{l}</label>)}</fieldset>
