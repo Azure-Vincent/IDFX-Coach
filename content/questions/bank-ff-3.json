@@ -346,7 +346,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. 214 is the only defensible total: the stem now excludes sharing the 5 inches with the walkway (209). All dimensions are given; PPI supports planning the pieces, the space around them and the access."
+    }
   },
   {
     "id": "FF-2306",
@@ -1006,24 +1011,29 @@
     "sources": [
       {
         "id": "WEB",
-        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 2.2 (casters and glides to suit the floor material)",
+        "title": "UFGS 12 50 00.13 10 Furniture and Furniture Installation (August 2026), section 2.2.2.1 (casters and glides to suit the floor material)",
         "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
         "openedOn": "2026-12-22"
       },
       {
         "id": "WEB",
-        "title": "GSA Ergonomic Seating brochure (March 2022), seating pages: hard wheels for carpeted floors; task stool with seat height adjustment and adjustable foot ring",
+        "title": "GSA Ergonomic Seating brochure (March 2022), seating pages: hard wheels for carpeted floors",
         "url": "https://www.gsa.gov/system/files/ErgoSeatingBrochure_March_2022.pdf",
         "openedOn": "2026-12-22"
       },
       {
         "id": "WEB",
-        "title": "DHA Performance Criteria 12 52 00 Seating (September 2021), section 2.1: casters chosen for the installed floor finish; adjustable foot ring on task stools",
+        "title": "DHA Performance Criteria 12 52 00 Seating (September 2021), section 2.1: casters chosen for the installed floor finish",
         "url": "https://www.wbdg.org/FFC/DHA/DHA%2012%2052%2000.pdf",
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. UFGS asks for casters suited to the floor, naming carpet and resilient flooring; GSA lists hard wheels for carpeted floors; DHA asks for casters designed for the installed finish."
+    }
   },
   {
     "id": "FF-2317",

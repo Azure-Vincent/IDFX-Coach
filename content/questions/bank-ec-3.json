@@ -628,7 +628,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. IBC 508.2.3 (p. 5-12) sets the 10 percent limit on the accessory uses together, by story: 2,150 against 2,000 sq ft. The demonstration room is over 750 sq ft and holds more than 49, so it cannot be reclassified as Group B."
+    }
   },
   {
     "id": "EC-2307",
@@ -1868,6 +1873,13 @@
         "id": "IBC",
         "title": "International Building Code",
         "edition": "2021",
+        "page": "section 503.1, printed page 5-1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
         "page": "section 506.2.1, printed page 5-6",
         "openedOn": "2026-12-22"
       },
@@ -1879,7 +1891,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. Table 506.2 read from the page image (p. 5-8): Type VB, M 9,000 NS and 36,000 S1, S-2 13,500 NS. The stem rules out frontage, fire walls (503.1) and a change of construction type; the notes on p. 5-9 change nothing here."
+    }
   },
   {
     "id": "EC-2321",
