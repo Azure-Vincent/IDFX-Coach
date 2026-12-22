@@ -1,0 +1,13 @@
+/* QuestionTools.tsx: report and edit dialogs, and the list of changed questions on the Practice screen */
+.tools{display:flex;flex-wrap:wrap;gap:0 var(--s4);align-items:center}
+.tools .link{min-height:1.75rem}.tools>p{width:100%}
+dialog.tool{width:min(44rem,calc(100vw - 2rem));max-height:calc(100vh - 2rem);overflow:auto;padding:var(--s5);background:var(--bg);color:var(--ink);border:1px solid var(--edge);border-radius:var(--radius);font-size:var(--t-body)}
+.tool .field{display:block;margin-bottom:var(--s4)}
+.tool textarea,.tool .field input{display:block;width:100%;margin-top:var(--s1);font:inherit;color:inherit}
+.tool textarea{padding:var(--s2) var(--s3);background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);resize:vertical;line-height:1.5}
+.tool fieldset{margin-bottom:var(--s4)}
+.tool .reasons label,.tool .pick{display:flex;gap:var(--s2);align-items:center;min-height:var(--control);cursor:pointer}
+.tool .option-edit{border-top:1px solid var(--line);padding-top:var(--s3)}
+.tool [role=alert]{min-height:1.6em;margin-bottom:var(--s2)}
+.changed ul{list-style:none;padding:0;max-width:var(--column)}
+.changed li{margin:0;padding:var(--s3) 0;border-top:1px solid var(--line)}.changed li p{margin-bottom:var(--s1)}

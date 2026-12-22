@@ -118,6 +118,8 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 50 | CG p. 338 and IBC 2021 section 1110.2.5 (p. 11-13) | Guidebook says more than six. | Exam edition wins: An accessible lavatory with enhanced reach is required when a room has six or more lavatories. |
 | 51 | CG p. 332 and IBC 2021 section 1210.2.3 (p. 12-6) | Guidebook says 70 in. | Exam edition wins: Shower walls and tub walls with a shower head are nonabsorbent to at least 72 in. above the drain. |
 | 52 | CG p. 328 and IBC 2021 section 2902.6 (p. 29-6) | Guidebook says fewer than 15. | Exam edition wins: Drinking fountains are not required for 15 or fewer people. |
+| 53 | CG p. 90 and IBC 2021 section 508.2.3 (p. 5-12) | Guidebook says accessory uses must be less than 10 percent of the floor. Later on the same page it says not more than. | Exam edition wins: Accessory uses together may take up to and including 10 percent of the story. |
+| 54 | CG p. 111 and IBC 2021 section 1004.6 (p. 10-3) | Guidebook measures booth seating along the front edge. | Exam edition wins: Booth seating is measured along the backrest. |
 
 Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
 

@@ -2,7 +2,9 @@ import { pageLabel } from '../src/renderer/view'
 import { describe, expect, it } from 'vitest'
 import { grade, isAnswered, parseNumber, place } from '../src/core/grade'
 import { buildSession, eligible, reconcile } from '../src/core/session'
-import type { Question } from '../src/core/types'
+import { applyOverride, editError, editOf } from '../src/core/edits'
+import { pickDiagnostic, quotas } from '../src/core/diagnostic'
+import type { ExamConfig, Question } from '../src/core/types'
 
 const q = (x: Partial<Question>): Question => ({ id: 'PR-1', revision: 1, area: 'PR', task: 'PR.1', type: 'multiple_choice', difficulty: 1, skill: 'apply', pool: 'practice', stem: '', answer: {}, explanation: '', usesCodeValue: false, sources: [], status: 'verified', ...x })
 
@@ -46,9 +48,8 @@ describe('saved sessions after a content update', () => {
 
 describe('sessions', () => {
   const bank = [q({ id: 'a' }), q({ id: 'b', status: 'needs_review' }), q({ id: 'c', pool: 'mock' }), q({ id: 'd', status: 'retired' }), q({ id: 'v2', vignetteId: 'VG-001' }), q({ id: 'v1', vignetteId: 'VG-001', area: 'SP' }), q({ id: 'v3', vignetteId: 'VG-001' })]
-  it('keeps unverified, retired and mock questions out of practice', () => expect(eligible(bank, 'practice').map(x => x.id)).toEqual(['a', 'v2', 'v1', 'v3']))
-  it('never offers mock or retired questions as samples', () => expect(eligible(bank, 'samples').map(x => x.id)).not.toEqual(expect.arrayContaining(['c'])))
-  it('filters a vignette by its own type', () => expect(eligible(bank, 'practice', { types: ['multiple_choice'] }).map(x => x.id)).toEqual(['a']))
+  it('keeps unverified, retired and mock questions out of practice', () => expect(eligible(bank).map(x => x.id)).toEqual(['a', 'v2', 'v1', 'v3']))
+  it('filters a vignette by its own type', () => expect(eligible(bank, { types: ['multiple_choice'] }).map(x => x.id)).toEqual(['a']))
   it('keeps a vignette together and in order', () => {
     for (let i = 0; i < 30; i++) expect(buildSession(bank, 'practice', { count: 10 }).items.map(x => x.questionId).join()).toContain('v1,v2,v3')
   })
@@ -57,4 +58,39 @@ describe('sessions', () => {
 describe('page labels', () => {
   it('adds p. or pp. only to numbers', () =>
     expect(['34', '34-36', 'xxiii', 'p. 34', 'section 3.5', 'Glossary G.11'].map(pageLabel)).toEqual(['p. 34', 'pp. 34-36', 'p. xxiii', 'p. 34', 'section 3.5', 'Glossary G.11']))
+})
+
+describe('diagnostic', () => {
+  const exam = { areas: [['EC', 14], ['PD', 15], ['PR', 16], ['SP', 19], ['FF', 16], ['SC', 20]].map(([id, weight]) => ({ id, name: '', weight, tasks: [{ id: `${id}.1`, name: '' }, { id: `${id}.2`, name: '' }] })) } as unknown as ExamConfig
+  const bank = exam.areas.flatMap(a => Array.from({ length: 12 }, (_, i) => q({ id: `${a.id}-${i}`, area: a.id, task: `${a.id}.${i < 9 ? 1 : 2}`, ...(i === 0 && { vignetteId: 'V' }), ...(i === 1 && { pool: 'mock' }), ...(i === 2 && { status: 'needs_review' }) })))
+  it('splits 30 by exam weight', () => expect(quotas(exam.areas.map(a => a.weight), 30)).toEqual([4, 4, 5, 6, 5, 6]))
+  it('covers every task with verified single practice questions, unseen first', () => {
+    const attempts = [{ questionId: 'EC-3' }] as never
+    for (let i = 0; i < 20; i++) {
+      const got = pickDiagnostic(exam, bank, { attempts })
+      expect(got).toHaveLength(30); expect(new Set(got).size).toBe(30)
+      expect(got.some(x => x.vignetteId || x.pool === 'mock' || x.status !== 'verified' || x.id === 'EC-3')).toBe(false)
+      expect(exam.areas.every(a => a.tasks.every(t => got.some(x => x.task === t.id)))).toBe(true)
+    }
+  })
+})
+
+describe('reports and edits', () => {
+  const x = q({ revision: 2, stem: 'old', explanation: 'why', options: ['a', 'b'].map(id => ({ id, text: id, rationale: id })), answer: { optionId: 'a' } })
+  const edit = { ...editOf(x), stem: 'new', optionId: 'b' }
+  it('keeps a reported question out of sessions until cleared', () => {
+    const r = applyOverride(x, { report: { kind: 'answer', note: '', at: '' } })
+    expect(eligible([r])).toEqual([]); expect(eligible([applyOverride(x)])).toHaveLength(1)
+  })
+  it('uses an edit only once it was checked, and gives it its own revision', () => {
+    expect(applyOverride(x, { edit: { base: 2, n: 1, data: edit } })).toMatchObject({ status: 'needs_review', stem: 'new' })
+    const ok = applyOverride(x, { edit: { base: 2, n: 3, data: { ...edit, checked: true } } })
+    expect(ok).toMatchObject({ status: 'verified', edited: true, revision: 2003, answer: { optionId: 'b' } }); expect(grade(ok, { optionId: 'b' })).toBe(true)
+  })
+  it('ignores an edit of an older version', () => expect(applyOverride(x, { edit: { base: 1, n: 1, data: edit } })).toEqual(x))
+  it('refuses an edit that cannot be answered', () => {
+    expect(editError(x, edit)).toBeNull(); expect(editError(x, { ...edit, optionId: 'z' })).toBeTruthy(); expect(editError(x, { ...edit, stem: ' ' })).toBeTruthy()
+    expect(editError(x, { ...edit, options: edit.options!.map(o => ({ ...o, text: 'same' })) })).toBeTruthy()
+    expect(editError(q({ type: 'fill_blank', answer: { value: 4 } }), { stem: 's', explanation: 'e', value: NaN, checked: true })).toBeTruthy()
+  })
 })

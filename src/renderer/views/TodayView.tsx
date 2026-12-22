@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef } from 'react'
 import { areaMastery, pace, readiness, reasons, studyNext, taskPriorities, unreadLessons, type AreaMastery } from '../../core/mastery'
 import { daysBetween, localDay } from '../../core/dates'
 import { FINAL_DAYS, MAX_WEEKS, buildPlan, isDate, type PlanItem, type PlanWeek } from '../../core/plan'
-import { eligible } from '../../core/session'
+import { DIAGNOSTIC, pickDiagnostic } from '../../core/diagnostic'
+import { eligible, sessionOf, unfinished } from '../../core/session'
 import { pageLabel, type ViewProps } from '../view'
 import { ScheduleForm } from './ScheduleForm'
 import './today.css'
@@ -23,14 +24,14 @@ function trend({ trend: t }: AreaMastery) {
 }
 
 /** dueCards and dueMistakes are optional: each link appears only when its count is passed. */
-export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewProps & { dueCards?: number; dueMistakes?: number }) {
+export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMistakes }: ViewProps & { dueCards?: number; dueMistakes?: number }) {
   const today = localDay(new Date()), { settings } = data
   const v = useMemo(() => {
     const tasks = taskPriorities(data, today)
     const left = isDate(settings.testDate) ? daysBetween(today, settings.testDate) : Infinity
     return {
       next: studyNext(data, today, left >= 0 && left <= FINAL_DAYS), areas: areaMastery(data, today), ready: readiness(data), pace: pace(data),
-      verified: eligible(data.questions, 'practice').length,
+      verified: eligible(data.questions).length,
       plan: buildPlan({ today, testDate: settings.testDate, weeklyHours: settings.weeklyHours, lessons: unreadLessons(data.lessons, data.history, tasks), tasks })
     }
   }, [data.exam, data.questions, data.lessons, data.history, settings.testDate, settings.weeklyHours, today])
@@ -52,6 +53,8 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
   const range = (w: PlanWeek) => w.start === w.end ? short(w.start) : `${short(w.start)} to ${short(w.end)}`
   const form = <ScheduleForm settings={settings} onSettings={onSettings} />
   const { ready } = v
+  const diagnostic = unfinished(data.sessions.diagnostic), taken = data.history.attempts.some(a => a.mode === 'diagnostic')
+  const begin = () => start(sessionOf(pickDiagnostic(data.exam, data.questions, data.history), 'diagnostic'))
   const needs = [ready.missing.answers && `${ready.missing.answers} more first answers in total`, ...ready.missing.areas.map(a => `${a.needed} more in ${a.name}`)].filter(Boolean)
 
   return (
@@ -66,7 +69,7 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
           <p className="big">{next.kind === 'lesson' ? next.lesson.title : next.task.name}</p>
           <p>{next.kind === 'lesson' && next.lesson.title !== next.task.name && `Topic: ${next.task.name}. `}{reasons(next.task).join(' ')}</p>
           {next.kind === 'lesson' && next.lesson.status !== 'verified' && <p><b className="bad">Unverified lesson.</b> Check its facts against the sources before you rely on them.</p>}
-        </> : <p>There are no unread lessons or verified questions left to suggest. You can try the sample questions to see how practice works.</p>}
+        </> : <p>There are no unread lessons or verified questions left to suggest.</p>}
         <div className="actions">
           {!next ? <button className="primary" onClick={() => go('practice')}>Go to practice</button>
             : next.kind === 'lesson' ? <button className="primary" onClick={() => go('lessons', next.lesson.id)}>Open lesson, {next.lesson.minutes} min</button>
@@ -75,6 +78,14 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
           {dueMistakes !== undefined && <button className="link" onClick={() => go('mistakes')}>{dueMistakes} {dueMistakes === 1 ? 'mistake' : 'mistakes'} to retest</button>}
         </div>
       </section>
+
+      {(diagnostic || !taken) && <section className="diagnostic">
+        <h2>Find your starting point</h2>
+        {diagnostic ? <><p>{diagnostic.items.filter(i => i.correct !== undefined).length} of {diagnostic.items.length} diagnostic questions answered. Your place is saved.</p>
+          <button onClick={() => resume('diagnostic')}>Resume diagnostic</button></>
+          : <><p>The diagnostic has {DIAGNOSTIC} questions in the same proportions as the exam and takes about {Math.round(DIAGNOSTIC * v.pace.target / 300) * 5} minutes. Your results put the topics you need most at the front of your plan. You can stop and resume.</p>
+            <button onClick={begin}>Start diagnostic</button></>}
+      </section>}
 
       <div className="sides">
         <section>
@@ -95,7 +106,6 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
                 : `${plan.unplaced} unread ${plan.unplaced === 1 ? 'lesson does' : 'lessons do'} not fit before the last two weeks. Add hours, or read the most useful in your review time.`}</p>}
               {!plan.mocks && !plan.truncated && <p>Your hours in the last two weeks are too few for a 3 hour mock exam.</p>}
               {plan.truncated && <p>Your test is more than {MAX_WEEKS} weeks away. The plan covers the first {MAX_WEEKS} weeks.</p>}
-              {!v.verified && <p className="soft">Verified practice questions arrive in a later version.</p>}
               <p className="soft">{!plan.short && 'Lessons come first, then practice, by priority. The last 14 days are for mock exams and review. '}The plan updates as you study. Guidebook reading is not included in the times.</p>
             </div>
           </> : <>
@@ -116,7 +126,6 @@ export function TodayView({ data, go, onSettings, dueCards, dueMistakes }: ViewP
               <p>Not enough data. You have {ready.firstAnswers} of 60 first answers.</p>
               <p className="soft">A range needs your first answers to 60 verified questions, with at least 5 in every area.</p>
               <details><summary>What is missing</summary><ul>{needs.map(n => <li key={String(n)}>{n}</li>)}</ul></details>
-              {v.verified < 60 && <p className="soft">Only {v.verified} verified {v.verified === 1 ? 'question is' : 'questions are'} in this version. More arrive later.</p>}
             </>}
           </section>
           <section>

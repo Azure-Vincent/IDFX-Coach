@@ -1,4 +1,4 @@
-// Question types: every sample by keyboard, a crash and resume, a mouse drag, a locked file, accessibility, offline.
+// Question types: a 40-question practice session by keyboard, reports and edits, a crash and resume, a mouse drag, a locked file, accessibility, offline.
 // Usage: node scripts/app-test.mjs [path to packaged app]
 import assert from 'node:assert/strict'
 import { readdirSync } from 'node:fs'
@@ -7,9 +7,8 @@ import { DatabaseSync } from 'node:sqlite'
 import { app, audit, content, crash, data, launch, nav, page, problems, run, shot, shots, tabTo } from './app-driver.mjs'
 
 const bank = new Map(content('questions').map(q => [q.stem, q]))
-const samples = [...bank.values()].filter(q => q.pool === 'practice' && q.status === 'needs_review')
-async function toSamples() { await nav('Practice'); await page.getByRole('radio', { name: /Stage 2 samples/ }).check() }
-async function resume() { await toSamples(); await page.getByRole('button', { name: 'Resume session' }).click() }
+const COUNT = 40
+async function resume() { await nav('Practice'); await page.getByRole('button', { name: 'Resume session' }).click() }
 const current = async () => bank.get(await page.locator('.stem').textContent())
 
 async function answer(q, right) {
@@ -37,16 +36,18 @@ async function answer(q, right) {
 async function confident() { await tabTo(page.locator('.confidence input').first()); await page.keyboard.press('Space'); await page.keyboard.press('ArrowDown') }
 
 await run('Question test', async () => {
-  await toSamples()
+  await nav('Practice')
   await audit('practice')
   await shot('home')
-  await page.locator('#count').selectOption('40')
+  await page.locator('#count').selectOption(String(COUNT))
   await page.getByRole('button', { name: 'Start practice' }).click()
 
-  const seen = new Set(); let right = 0, crashed = false
-  for (let n = 0; n < samples.length; n++) {
+  const total = Number((await page.locator('.top .count').textContent()).match(/of (\d+)/)[1])
+  assert.ok(total >= COUNT, 'the bank fills a session')
+  const seen = new Set(), types = new Set(); let right = 0, crashed = false
+  for (let n = 0; n < total; n++) {
     const q = await current()
-    assert.ok(q, 'question on screen is in the bank'); seen.add(q.id)
+    assert.ok(q, 'question on screen is in the bank'); seen.add(q.id); types.add(q.type); assert.ok(q.status === 'verified' && q.pool !== 'mock', `${q.id} may be shown`)
     const good = n % 3 !== 2
     await answer(q, good)
     const submit = () => page.getByRole('button', { name: 'Submit answer' })
@@ -72,14 +73,14 @@ await run('Question test', async () => {
     if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}-feedback`)
     if (n === 1) { await crash(); await launch(); await resume(); await page.locator('.feedback').waitFor() }
     await tabTo(page.getByRole('button', { name: /Next question|Finish session/ })); await page.keyboard.press('Enter')
-    if (n + 1 < samples.length) await page.waitForFunction(s => document.querySelector('.stem') && document.querySelector('.stem').textContent !== s, q.stem)
+    if (n + 1 < total) await page.waitForFunction(s => document.querySelector('.stem') && document.querySelector('.stem').textContent !== s, q.stem)
   }
-  assert.equal(seen.size, samples.length, 'every sample was shown once'); assert.ok(crashed)
-  await page.getByText(`${right} of ${samples.length} correct`).waitFor()
+  assert.equal(seen.size, total, 'every question was shown once'); assert.ok(crashed); assert.equal(types.size, 4, 'all question types came up')
+  await page.getByText(`${right} of ${total} correct`).waitFor()
   await page.getByRole('button', { name: 'Done' }).click()
 
   // Mouse drag
-  await toSamples()
+  await nav('Practice')
   await page.getByRole('checkbox', { name: 'Drag and place' }).check()
   await page.getByRole('button', { name: 'Start practice' }).click()
   await page.locator('.pan').evaluate(e => e.scrollIntoView({ block: 'end' }))
@@ -96,6 +97,32 @@ await run('Question test', async () => {
   await page.getByRole('button', { name: 'Save and leave' }).press('Enter')
   await page.waitForFunction(() => document.activeElement?.tagName === 'MAIN')
   await resume()
+
+  // Report and edit: the question leaves the sessions, and comes back when undone
+  await nav('Practice'); await page.getByRole('button', { name: 'Clear filters' }).or(page.getByRole('heading', { name: 'Filters' })).first().click()
+  const ready = async () => Number((await page.locator('[role=status]').first().textContent()).match(/^\d+/)[0]), before = await ready()
+  await page.getByRole('checkbox', { name: 'Multiple choice' }).check()
+  await page.getByRole('button', { name: /Start new|Start practice/ }).click()
+  const m = await current()
+  await answer(m, true); await confident(); await page.getByRole('button', { name: 'Submit answer' }).click(); await page.locator('.feedback').waitFor()
+  await page.getByRole('button', { name: 'Report a problem' }).click(); await audit('report'); await shot('report')
+  await page.getByRole('button', { name: 'Save report' }).click(); await page.getByText('Choose what is wrong.').waitFor()
+  await page.getByRole('radio', { name: 'The wording is unclear' }).check(); await page.getByRole('button', { name: 'Save report' }).click()
+  await page.getByText('reported by you').waitFor()
+  assert.match(await page.evaluate(() => document.activeElement?.textContent), /report/i, 'focus returns to the button')
+  await page.getByRole('button', { name: 'Edit question' }).click(); await audit('edit'); await shot('edit')
+  await page.locator('.tool textarea').first().fill('A changed question?'); await page.getByRole('button', { name: 'Save changes' }).click()
+  await page.getByText('A changed question?').first().waitFor()
+  await page.getByRole('button', { name: 'Save and leave' }).click()
+  await app.close(); await launch(); await nav('Practice')
+  await page.getByText('A changed question?').waitFor(); await audit('changed questions'); await shot('changed')
+  assert.equal(await ready(), before - 1, 'a reported question stays out')
+  await page.getByRole('button', { name: /Clear report/ }).click(); await page.getByRole('button', { name: /Clear report/ }).waitFor({ state: 'detached' })
+  assert.equal(await ready(), before - 1, 'an unchecked edit stays out')
+  await page.getByRole('button', { name: /Restore original/ }).click(); await page.getByText('There are none now.').waitFor()
+  assert.equal(await ready(), before, 'the original is back')
+  await resume(); assert.equal((await current())?.id, m.id, 'the original text is back')
+  await page.getByRole('button', { name: 'Next question' }).click()
 
   // Another program locks the progress file: warn, keep the question, then recover
   const lock = new DatabaseSync(join(data, 'progress.db')); lock.exec('BEGIN IMMEDIATE')
@@ -117,5 +144,5 @@ await run('Question test', async () => {
   assert.match(net, /BLOCKED_BY_CLIENT/, 'network requests are refused')
   await app.close(); await launch()
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'dark', 'settings survive a restart')
-  return `${samples.length} samples answered by keyboard, 2 crashes resumed`
+  return `${total} questions answered by keyboard, report and edit undone, 2 crashes resumed`
 })

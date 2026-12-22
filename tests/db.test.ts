@@ -21,7 +21,12 @@ it('keeps an open session, answers and settings after a restart', () => {
   expect(store.settings()).toEqual({ theme: 'dark', textScale: 1.4, guidebookOffset: 34, testDate: '2027-04-10', weeklyHours: 6 })
 })
 it('records a repeated submit once', () => { store.submit(session(), question); store.submit(session(), question); expect(store.history().attempts.length).toBe(1) })
-it('keeps samples out of the totals', () => expect(store.submit(session({ mode: 'samples' }), question)).toMatchObject({ attempts: [], sampleAnswers: 1 }))
+it('saves reports and edits, and undoes them', () => {
+  store.setReport('PR-0001', { kind: 'answer', note: 'why' }); store.setEdit('PR-0001', 1, { stem: 'a', explanation: 'b', checked: true }); store.setEdit('PR-0001', 1, { stem: 'c', explanation: 'b', checked: true })
+  store.close(); store = new Store(file())
+  expect(store.overrides().get('PR-0001')).toMatchObject({ report: { kind: 'answer', note: 'why' }, edit: { base: 1, n: 2, data: { stem: 'c' } } })
+  store.setReport('PR-0001', null); store.setEdit('PR-0001', 1, null); expect(store.overrides().size).toBe(0)
+})
 it('refuses an answer without a confidence level', () => {
   const s = session(); delete s.items[0]!.confidence
   expect(() => store.submit(s, question)).toThrow(); expect(store.history().attempts.length).toBe(0)
@@ -42,8 +47,8 @@ it('upgrades a stage 2 file without losing answers or the open session', () => {
   old.exec(`CREATE TABLE settings (key TEXT PRIMARY KEY, value TEXT NOT NULL) STRICT;
     CREATE TABLE open_session (one INTEGER PRIMARY KEY CHECK (one = 1), data TEXT NOT NULL, saved_at TEXT NOT NULL) STRICT;
     CREATE TABLE attempts (id INTEGER PRIMARY KEY, session_id TEXT NOT NULL, question_id TEXT NOT NULL, revision INTEGER NOT NULL, area TEXT NOT NULL, mode TEXT NOT NULL, response TEXT NOT NULL, correct INTEGER NOT NULL, confidence TEXT NOT NULL, seconds INTEGER NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL, UNIQUE (session_id, question_id)) STRICT;
-    INSERT INTO attempts VALUES (1,'s','PR-0001',1,'PR','practice','{}',0,'guess',3,'2026-12-22T00:00:00Z','2026-12-22'); PRAGMA user_version = 1`)
-  old.prepare('INSERT INTO open_session VALUES (1, ?, ?)').run(JSON.stringify(session({ mode: 'samples' })), 'x'); old.close()
+    INSERT INTO attempts VALUES (1,'s','PR-0001',1,'PR','practice','{}',0,'guess',3,'2026-12-22T00:00:00Z','2026-12-22'), (2,'t','PR-0002',1,'PR','samples','{}',0,'guess',3,'2026-12-22T00:00:00Z','2026-12-22'); PRAGMA user_version = 1`)
+  old.prepare('INSERT INTO open_session VALUES (1, ?, ?)').run(JSON.stringify(session()), 'x'); old.close()
   const s = new Store(join(dir, 'old.db'))
-  expect(s.history().attempts).toHaveLength(1); expect(s.sessions().samples?.id).toBe('s1'); s.close()
+  expect(s.history().attempts).toHaveLength(1); expect(s.sessions().practice?.id).toBe('s1'); s.close()
 })

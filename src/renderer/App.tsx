@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Bootstrap, History, Mode, PracticeSession, Settings } from '../core/types'
+import type { Bootstrap, History, Mode, PracticeSession, Question, Settings } from '../core/types'
 import { counts } from '../core/cards'
 import { localDay } from '../core/dates'
 import { openMistakes, retest } from '../core/mistakes'
@@ -21,7 +21,7 @@ function Today(p: ViewProps) {
   return <TodayView {...p} dueCards={cards.due + cards.learning + cards.new} dueMistakes={retest(openMistakes(p.data.questions, p.data.history, localDay(now))).length} />
 }
 /** The screen a session belongs to, and returns to. */
-const HOME: Record<Mode, ViewId> = { practice: 'practice', samples: 'practice', weak: 'weak', mistakes: 'mistakes', lesson: 'lessons' }
+const HOME: Record<Mode, ViewId> = { practice: 'practice', diagnostic: 'today', weak: 'weak', mistakes: 'mistakes', lesson: 'lessons' }
 
 export function App() {
   const [data, setData] = useState<Bootstrap | null>(null)
@@ -80,6 +80,7 @@ export function App() {
     start: s => { save(s.mode, s); open(s.mode) },
     resume: open,
     onHistory: (history: History) => change(() => ({ history })),
+    onQuestion: (q: Question) => change(d => ({ questions: d.questions.map(x => x.id === q.id ? q : x) })),
     onSettings: (settings: Settings) => { change(() => ({ settings })); track(window.idfx.saveSettings(settings)) }
   }
   const session = running && data.sessions[running]
@@ -94,7 +95,7 @@ export function App() {
       <main ref={main} tabIndex={-1}>
         {unsaved && <p role="alert" className="alert">Your latest change is not saved yet. IDFX Coach will keep trying. Close any backup or sync tool that may be using its files.</p>}
         {session
-          ? <Practice key={session.id} data={data} session={session} onSave={s => save(s.mode, s)} onHistory={props.onHistory} onLeave={leave} onFinish={() => { save(session.mode, null); leave() }} />
+          ? <Practice key={session.id} data={data} session={session} onSave={s => save(s.mode, s)} onHistory={props.onHistory} onQuestion={props.onQuestion} onLeave={leave} onFinish={() => { save(session.mode, null); leave() }} />
           : NAV.find(n => n[0] === view)![2](props)}
       </main>
     </div>

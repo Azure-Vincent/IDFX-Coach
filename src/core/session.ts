@@ -6,10 +6,10 @@ export function shuffle<T>(list: readonly T[], random = Math.random): T[] {
   return a
 }
 
-/** Only verified questions count. Lesson checks join practice once verified. Samples are the unverified stage 2 set. Mock questions never appear here. */
-export function eligible(all: Question[], mode: PracticeSession['mode'], f?: Partial<Filters>): Question[] {
+/** Only verified questions count. Lesson checks join practice once verified. Mock questions never appear here. */
+export function eligible(all: Question[], f?: Partial<Filters>): Question[] {
   return all.filter(q =>
-    (mode === 'samples' ? q.pool === 'practice' && q.status === 'needs_review' : (q.pool === 'practice' || q.pool === 'lesson_check') && q.status === 'verified') &&
+    (q.pool === 'practice' || q.pool === 'lesson_check') && q.status === 'verified' &&
     (!f?.areas?.length || f.areas.includes(q.area)) &&
     (!f?.types?.length || f.types.includes(q.vignetteId ? 'vignette' : q.type)) &&
     (!f?.difficulty?.length || f.difficulty.includes(q.difficulty)))
@@ -39,7 +39,7 @@ export function reconcile(s: PracticeSession, all: Map<string, Question>): Pract
 /** Questions from one vignette stay together and in their written order, even if that passes the count slightly. */
 export function buildSession(all: Question[], mode: PracticeSession['mode'], f: Partial<Filters>, random = Math.random): PracticeSession {
   const groups = new Map<string, Question[]>()
-  for (const q of eligible(all, mode, f)) groups.set(q.vignetteId ?? q.id, [...(groups.get(q.vignetteId ?? q.id) ?? []), q])
+  for (const q of eligible(all, f)) groups.set(q.vignetteId ?? q.id, [...(groups.get(q.vignetteId ?? q.id) ?? []), q])
   const picked: Question[] = []
   for (const g of shuffle([...groups.values()], random)) {
     if (picked.length >= (f.count ?? Infinity)) break

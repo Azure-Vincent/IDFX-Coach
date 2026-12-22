@@ -1,8 +1,9 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { grade, isAnswered } from '../core/grade'
-import type { Bootstrap, Confidence, History, PracticeSession, Response } from '../core/types'
+import type { Bootstrap, Confidence, History, PracticeSession, Question, Response } from '../core/types'
 import { Feedback } from './Feedback'
 import { ExhibitImage, QuestionInput } from './QuestionInput'
+import { QuestionTools } from './QuestionTools'
 import { CausePicker } from './views/CausePicker'
 import './practice.css'
 
@@ -24,9 +25,9 @@ function Stem({ text }: { text: string }) {
   })}</>
 }
 
-interface Props { data: Bootstrap; session: PracticeSession; onSave: (s: PracticeSession) => void; onHistory: (h: History) => void; onLeave: () => void; onFinish: () => void }
+interface Props { data: Bootstrap; session: PracticeSession; onSave: (s: PracticeSession) => void; onHistory: (h: History) => void; onQuestion: (q: Question) => void; onLeave: () => void; onFinish: () => void }
 
-export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }: Props) {
+export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave, onFinish }: Props) {
   const item = session.items[session.index]
   const question = data.questions.find(q => q.id === item?.questionId)
   const vignette = data.vignettes.find(v => v.id === question?.vignetteId)
@@ -67,7 +68,14 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
     return <div className="page complete"><h1 ref={top} tabIndex={-1}>Session complete</h1>
       <p className="big">{right} of {session.items.length} correct</p>
       <p>{sure ? `You were certain on ${sure} that you missed. Review those first.` : 'You had no confident mistakes.'}</p>
-      {session.mode === 'samples' && <p className="soft">These were samples, so they do not count toward your progress.</p>}
+      {session.mode === 'diagnostic' && <>
+        <h2>Your starting point</h2>
+        <table><thead><tr><th scope="col">Area</th><th scope="col">Right</th></tr></thead>
+          <tbody>{data.exam.areas.map(a => {
+            const mine = session.items.filter(i => data.questions.find(q => q.id === i.questionId)?.area === a.id)
+            return <tr key={a.id}><th scope="row">{a.name}</th><td>{mine.filter(i => i.correct).length} of {mine.length}</td></tr>
+          })}</tbody></table>
+        <p className="soft">With 4 to 6 questions in each area, this is a rough first look. Today now ranks your topics by these results, and gets surer as you practice.</p></>}
       <button className="primary" onClick={onFinish}>{session.mode === 'lesson' ? 'Back to lesson' : 'Done'}</button></div>
   }
 
@@ -90,7 +98,7 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
       <header className="top">
         <span className="count">Question {session.index + 1} of {session.items.length}</span>
         <span className="area">{area?.name}</span>
-        {question.status !== 'verified' && <span className="flag">Sample, not verified</span>}
+        {question.status !== 'verified' && <span className="flag">Not verified</span>}
         <span className="time" role="timer" aria-label={`Time on this question ${clock(item.seconds)}`}>{clock(item.seconds)}</span>
         <button onClick={onLeave}>Save and leave</button>
       </header>
@@ -105,9 +113,9 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
           <h1 className="stem" ref={top} tabIndex={-1}><Stem text={question.stem} /></h1>
           <QuestionInput key={question.id} question={question} item={item} src={question.exhibit && data.exhibits[question.exhibit.file]} locked={answered || busy}
             onChange={(response: Response) => update({ response })} />
-          {answered && <Feedback question={question} item={item}
+          {answered && <Feedback question={question} item={item} tools={<QuestionTools question={question} onQuestion={onQuestion} />}
             last={session.index + 1 === session.items.length} onNext={() => onSave({ ...session, index: session.index + 1 })}>
-            {!item.correct && session.mode !== 'samples' && <CausePicker questionId={question.id} history={data.history} onHistory={onHistory} />}
+            {!item.correct && <CausePicker questionId={question.id} history={data.history} onHistory={onHistory} />}
           </Feedback>}
         </section>
       </div>

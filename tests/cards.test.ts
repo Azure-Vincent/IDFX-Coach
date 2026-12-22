@@ -6,7 +6,7 @@ import { addDays, daysBetween, localDay } from '../src/core/dates'
 import type { AreaId, CardState, Flashcard, History, Rating } from '../src/core/types'
 
 const card = (id: string, area: AreaId = 'EC', x: Partial<Flashcard> = {}): Flashcard => ({ id, revision: 1, area, task: `${area}.1`, front: id, back: id, sources: [], status: 'verified', ...x })
-const none = (): History => ({ attempts: [], sampleAnswers: 0, causes: {}, cards: {}, cardReviews: [], lessons: {} })
+const none = (): History => ({ attempts: [], causes: {}, cards: {}, cardReviews: [], lessons: {} })
 const at = (day: string, time = '10:00') => new Date(`${day}T${time}:00`)
 function rate(h: History, id: string, rating: Rating, now: Date): History {
   return { ...h, cards: { ...h.cards, [id]: review(h.cards[id], id, rating, now) }, cardReviews: [...h.cardReviews, { cardId: id, rating, at: now.toISOString(), day: localDay(now) }] }

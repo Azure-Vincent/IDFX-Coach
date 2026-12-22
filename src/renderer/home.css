@@ -1,7 +1,4 @@
 /* Home.tsx, the Practice screen. Start comes before the filters, so it stays in view and in one place. */
-.modes label{display:flex;gap:var(--s3);align-items:start;padding:var(--s2) 0;max-width:var(--column);cursor:pointer}
-.modes input{margin-top:.225rem}.modes b{display:block}
-.modes label>span{color:var(--soft)}.modes b{color:var(--ink)}
 .practice-setup .new{margin-bottom:var(--s6)}
 .practice-setup .count{display:inline-flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s2);margin-left:var(--s3)}
 .practice-setup .head{display:flex;flex-wrap:wrap;gap:0 var(--s4);align-items:center;min-height:var(--control)}.practice-setup .head h2{margin:0}

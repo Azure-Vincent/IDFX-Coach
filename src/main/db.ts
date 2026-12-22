@@ -1,6 +1,7 @@
 import { DatabaseSync } from 'node:sqlite'
-import type { Attempt, CardState, Cause, History, LessonProgress, Mode, PracticeSession, Question, Rating, Settings } from '../core/types'
+import type { Attempt, CardState, Cause, History, LessonProgress, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
 import { localDay } from '../core/dates'
+import type { Override } from '../core/edits'
 import { grade } from '../core/grade'
 
 const MIGRATIONS = [`
@@ -19,7 +20,11 @@ const MIGRATIONS = [`
   CREATE TABLE causes (question_id TEXT PRIMARY KEY, cause TEXT NOT NULL) STRICT;
   CREATE TABLE cards (card_id TEXT PRIMARY KEY, due TEXT NOT NULL, state TEXT NOT NULL, reviews INTEGER NOT NULL, lapses INTEGER NOT NULL) STRICT;
   CREATE TABLE card_reviews (id INTEGER PRIMARY KEY, card_id TEXT NOT NULL, rating TEXT NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL) STRICT;
-  CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, revision INTEGER NOT NULL, read_at TEXT) STRICT;`]
+  CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, revision INTEGER NOT NULL, read_at TEXT) STRICT;`,
+  // The stage 2 samples are gone, so an open sample session has nowhere to return to.
+  `DELETE FROM sessions WHERE mode = 'samples';
+  CREATE TABLE reports (question_id TEXT PRIMARY KEY, kind TEXT NOT NULL, note TEXT NOT NULL, at TEXT NOT NULL) STRICT;
+  CREATE TABLE edits (question_id TEXT PRIMARY KEY, base INTEGER NOT NULL, n INTEGER NOT NULL, data TEXT NOT NULL) STRICT;`]
 
 
 const DEFAULTS: Settings = { theme: 'system', textScale: 1, guidebookOffset: 34 }
@@ -83,6 +88,22 @@ export class Store {
     else this.db.prepare('DELETE FROM causes WHERE question_id = ?').run(questionId)
     return this.history()
   }
+  /** The learner's reports and edits, by question */
+  overrides(): Map<string, Override> {
+    const out = new Map<string, Override>()
+    for (const r of this.db.prepare('SELECT * FROM reports').all() as unknown as (QuestionReport & { question_id: string })[]) out.set(r.question_id, { report: { kind: r.kind, note: r.note, at: r.at } })
+    for (const e of this.db.prepare('SELECT * FROM edits').all() as { question_id: string; base: number; n: number; data: string }[]) out.set(e.question_id, { ...out.get(e.question_id), edit: { base: e.base, n: e.n, data: JSON.parse(e.data) } })
+    return out
+  }
+  setReport(questionId: string, r: Pick<QuestionReport, 'kind' | 'note'> | null) {
+    if (r) this.db.prepare('INSERT OR REPLACE INTO reports VALUES (?, ?, ?, ?)').run(questionId, r.kind, r.note, new Date().toISOString())
+    else this.db.prepare('DELETE FROM reports WHERE question_id = ?').run(questionId)
+  }
+  /** `base` is the revision in the content files. `n` counts the edits, so an open session notices each one. */
+  setEdit(questionId: string, base: number, e: QuestionEdit | null) {
+    if (e) this.db.prepare('INSERT INTO edits VALUES (?, ?, 1, ?) ON CONFLICT (question_id) DO UPDATE SET base = excluded.base, n = n + 1, data = excluded.data').run(questionId, base, JSON.stringify(e))
+    else this.db.prepare('DELETE FROM edits WHERE question_id = ?').run(questionId)
+  }
   reviewCard(c: CardState, rating: Rating): History {
     const now = new Date()
     this.db.exec('BEGIN')
@@ -104,7 +125,6 @@ export class Store {
       "SELECT question_id questionId, area, mode, correct, confidence, seconds, at, day FROM attempts WHERE mode <> 'samples' ORDER BY id")
     return {
       attempts: attempts.map(a => ({ ...a, correct: !!a.correct })),
-      sampleAnswers: all<{ n: number }>("SELECT COUNT(*) n FROM attempts WHERE mode = 'samples'")[0]!.n,
       causes: Object.fromEntries(all<{ q: string; cause: Cause }>('SELECT question_id q, cause FROM causes').map(r => [r.q, r.cause])),
       cards: Object.fromEntries(all<CardState>('SELECT card_id cardId, due, state, reviews, lapses FROM cards').map(c => [c.cardId, c])),
       cardReviews: all('SELECT card_id cardId, rating, at, day FROM card_reviews ORDER BY id'),

@@ -14,7 +14,15 @@ async function answer(right) {
     const o = right ? q.options.find(o => o.id === q.answer.optionId) : q.options.find(o => o.id !== q.answer.optionId)
     await page.locator('.option', { hasText: o.text }).click()
   } else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + (right ? 0 : 7)))
-  else throw new Error(`no answer step for ${q.type}`)
+  else if (q.type === 'hot_spot') await page.getByRole('button', { name: q.exhibit.targets.find(t => (t.id === q.answer.targetId) === right).label, exact: true }).click()
+  else {
+    const at = Object.entries(q.answer.placements)
+    if (!right) [at[0][1], at[1][1]] = [at[1][1], at[0][1]]
+    for (const [token, target] of at) {
+      await page.locator('.token').nth(q.exhibit.tokens.findIndex(t => t.id === token)).click()
+      await page.locator('.pan .zone').nth(q.exhibit.targets.findIndex(t => t.id === target)).click()
+    }
+  }
   await page.getByRole('radio', { name: 'Certain', exact: true }).check()
   await button('Submit answer').click()
   await page.getByRole('heading', { name: right ? 'Correct' : 'Not correct', exact: true }).waitFor()
@@ -71,11 +79,25 @@ await run('Study test', async () => {
   assert.equal(byStem.get(await page.locator('.stem').textContent()).status, 'verified', 'weak spots uses verified questions')
   await button('Save and leave').click(); await button('Resume session').waitFor()
 
+  // The diagnostic: 30 questions in exam proportion, stopped and resumed, then a result for each area
+  await nav('Today'); await button('Start diagnostic').click()
+  const asked = []
+  for (let n = 0; n < 30; n++) {
+    asked.push(await answer(n % 2 === 0))
+    if (n === 4) { await button('Save and leave').click(); await page.getByText('5 of 30 diagnostic questions answered').waitFor(); await button('Resume diagnostic').click() }
+    await button(n < 29 ? 'Next question' : 'Finish session').click()
+  }
+  assert.deepEqual(Object.entries(Object.groupBy(asked, q => q.area)).map(([a, l]) => `${a}${l.length}`).sort(), ['EC4', 'FF5', 'PD4', 'PR5', 'SC6', 'SP6'], 'the diagnostic follows the exam weights')
+  assert.equal(new Set(asked.map(q => q.id)).size, 30); assert.ok(asked.every(q => q.status === 'verified' && q.pool !== 'mock'))
+  await page.getByText('15 of 30 correct').waitFor(); await audit('diagnostic result'); await shot('diagnostic')
+  await button('Done').click(); await page.getByRole('heading', { name: 'Today', level: 1 }).waitFor()
+  assert.equal(await button('Start diagnostic').count(), 0, 'a finished diagnostic is not offered again')
+
   await app.close(); await launch()
   await page.getByText(/days until your test/).waitFor()
   await audit('today with history'); await shot('today-history')
   await nav('Mistakes'); assert.equal(await page.locator(`#cause-${missed.id}`).inputValue(), 'misread', 'the cause survives a restart')
   await nav('Weak spots'); await button('Resume session').waitFor()
   await nav('Lessons'); await button(lesson.title).click(); await button('Mark as unread').waitFor()
-  return `lesson, check, mistake, ${cards.length} cards and weak spots, kept after a restart`
+  return `diagnostic, lesson, check, mistake, ${cards.length} cards and weak spots, kept after a restart`
 })

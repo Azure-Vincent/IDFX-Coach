@@ -1,4 +1,4 @@
-import type { Bootstrap, History, Mode, PracticeSession, Settings } from '../core/types'
+import type { Bootstrap, History, Mode, PracticeSession, Question, Settings } from '../core/types'
 
 export type ViewId = 'today' | 'lessons' | 'practice' | 'weak' | 'cards' | 'mistakes' | 'settings'
 /** Every screen gets these. Screens derive what they show from `data` with functions in src/core. */
@@ -12,6 +12,8 @@ export interface ViewProps {
   resume: (mode: Mode) => void
   /** Pass the History that every window.idfx write returns. */
   onHistory: (h: History) => void
+  /** Pass the Question that a report or an edit returns. */
+  onQuestion: (q: Question) => void
   onSettings: (s: Settings) => void
 }
 export const AREA_ORDER = ['EC', 'PD', 'PR', 'SP', 'FF', 'SC'] as const

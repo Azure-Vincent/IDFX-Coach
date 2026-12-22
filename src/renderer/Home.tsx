@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { buildSession, eligible, unfinished } from '../core/session'
-import type { Filters, Mode } from '../core/types'
+import type { Filters } from '../core/types'
+import { ChangedQuestions } from './QuestionTools'
 import type { ViewProps } from './view'
 import './home.css'
 
@@ -10,13 +11,12 @@ const LEVELS: [number, string][] = [[1, 'Easier'], [2, 'Medium'], [3, 'Harder']]
 
 const NO_FILTERS = { areas: [], types: [], difficulty: [] }
 
-export function Home({ data, start, resume }: ViewProps) {
-  const [mode, setMode] = useState<Extract<Mode, 'practice' | 'samples'>>('practice')
-  const session = unfinished(data.sessions[mode])
+export function Home({ data, start, resume, onQuestion }: ViewProps) {
+  const session = unfinished(data.sessions.practice)
   const [f, setF] = useState<Filters>({ ...NO_FILTERS, count: 10 })
   const filters = useRef<HTMLHeadingElement>(null), filtered = f.areas.length + f.types.length + f.difficulty.length > 0
-  const available = useMemo(() => eligible(data.questions, mode, f).length, [data, mode, f])
-  const verified = useMemo(() => eligible(data.questions, 'practice').length, [data])
+  const available = useMemo(() => eligible(data.questions, f).length, [data.questions, f])
+  const verified = useMemo(() => eligible(data.questions).length, [data.questions])
   const toggle = <K extends 'areas' | 'types' | 'difficulty'>(key: K, value: Filters[K][number]) =>
     setF(o => ({ ...o, [key]: (o[key] as unknown[]).includes(value) ? (o[key] as unknown[]).filter(x => x !== value) : [...o[key], value] }))
   const group = <K extends 'areas' | 'types' | 'difficulty'>(legend: string, key: K, items: [Filters[K][number], string][]) => (
@@ -24,23 +24,19 @@ export function Home({ data, start, resume }: ViewProps) {
       <div>{items.map(([v, label]) => <label key={String(v)}><input type="checkbox" checked={(f[key] as unknown[]).includes(v)} onChange={() => toggle(key, v)} />{label}</label>)}</div>
     </fieldset>)
   const done = session?.items.filter(i => i.correct !== undefined).length ?? 0
-  const saved = (m: typeof mode) => m !== mode && unfinished(data.sessions[m]) && ' Session in progress.'
 
   return (
     <div className="page practice-setup">
       <h1>Practice</h1>
-      <fieldset className="modes"><legend>Question set</legend>
-        <label><input type="radio" name="mode" checked={mode === 'practice'} onChange={() => setMode('practice')} /><span><b>Verified practice</b>{verified} questions checked against a source. The full bank comes in stage 4.{saved('practice')}</span></label>
-        <label><input type="radio" name="mode" checked={mode === 'samples'} onChange={() => setMode('samples')} /><span><b>Stage 2 samples</b>Shows every question type. None are verified yet, so results stay out of your progress.{saved('samples')}</span></label>
-      </fieldset>
+      <p>{verified} practice questions, each checked against a named source. The questions for mock exams are kept apart, so they stay new to you.</p>
       {session && <section className="resume"><h2>Session in progress</h2>
         <p>{done} of {session.items.length} answered. Your place and any unsent answer are saved.</p>
-        <button className="primary" onClick={() => resume(mode)}>Resume session</button></section>}
+        <button className="primary" onClick={() => resume('practice')}>Resume session</button></section>}
       <section className={session ? 'new' : 'resume'}><h2>New session</h2>
         <p role="status">{!available ? 'No questions match. Clear a filter to continue.'
           : `${available} ${available === 1 ? 'question matches' : 'questions match'}${available < f.count ? ', so the session will be shorter' : ''}.`}</p>
         <div className="actions">
-          <button className={session ? '' : 'primary'} disabled={!available} onClick={() => start(buildSession(data.questions, mode, f))}>{session ? 'Start new and discard saved session' : 'Start practice'}</button>
+          <button className={session ? '' : 'primary'} disabled={!available} onClick={() => start(buildSession(data.questions, 'practice', f))}>{session ? 'Start new and discard saved session' : 'Start practice'}</button>
           <span className="count"><label htmlFor="count">Number of questions</label>
             <select id="count" value={f.count} onChange={e => setF({ ...f, count: Number(e.target.value) })}>{[5, 10, 20, 40].map(n => <option key={n}>{n}</option>)}</select></span>
         </div></section>
@@ -52,6 +48,7 @@ export function Home({ data, start, resume }: ViewProps) {
         {group('Question type', 'types', TYPES)}
         {group('Difficulty', 'difficulty', LEVELS)}
       </section>
+      <ChangedQuestions questions={data.questions} onQuestion={onQuestion} />
     </div>
   )
 }

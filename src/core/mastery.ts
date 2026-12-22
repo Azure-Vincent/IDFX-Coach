@@ -137,7 +137,7 @@ export function pace(data: Data): Pace {
 
 /** Verified practice questions for weak spots. A scenario counts as a whole if any of its questions is on the task. */
 export function weakPool(questions: Question[], task?: string): Question[] {
-  const all = eligible(questions, 'weak')
+  const all = eligible(questions)
   if (!task) return all
   const scenarios = new Set(all.filter(q => q.task === task).map(q => q.vignetteId))
   return all.filter(q => q.task === task || (q.vignetteId && scenarios.has(q.vignetteId)))
@@ -185,7 +185,7 @@ export function unreadLessons(lessons: Lesson[], history: Pick<History, 'lessons
 export type Next = { kind: 'lesson'; task: TaskPriority; lesson: Lesson } | { kind: 'weak'; task: TaskPriority }
 /** The one thing to do now: the unread lesson for the top task, or else weak spots for it. With `practiceFirst`, the other way round. Null when the content has neither for any task. */
 export function studyNext(data: Data & { lessons: Lesson[]; history: Pick<History, 'attempts' | 'lessons'> }, today: string, practiceFirst = false): Next | null {
-  const tasks = taskPriorities(data, today), lessons = unreadLessons(data.lessons, data.history, tasks), pool = eligible(data.questions, 'weak')
+  const tasks = taskPriorities(data, today), lessons = unreadLessons(data.lessons, data.history, tasks), pool = eligible(data.questions)
   for (const task of tasks) {
     const lesson = lessons.find(l => l.task === task.task), practice = pool.some(q => q.task === task.task)
     if (lesson && !(practiceFirst && practice)) return { kind: 'lesson', task, lesson }

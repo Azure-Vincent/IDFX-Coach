@@ -4,7 +4,7 @@ import type { Attempt, Confidence, History, Question } from '../src/core/types'
 
 const q = (id: string, x: Partial<Question> = {}): Question => ({ id, revision: 1, area: 'PR', task: 'PR.1', type: 'multiple_choice', difficulty: 1, skill: 'apply', pool: 'practice', stem: id, answer: {}, explanation: '', usesCodeValue: false, sources: [], status: 'verified', ...x })
 const a = (questionId: string, day: string, correct: boolean, confidence: Confidence = 'fairly'): Attempt => ({ questionId, area: 'PR', mode: 'practice', correct, confidence, seconds: 5, at: `${day}T12:00:00Z`, day })
-const h = (attempts: Attempt[], causes: History['causes'] = {}): History => ({ attempts, sampleAnswers: 0, causes, cards: {}, cardReviews: [], lessons: {} })
+const h = (attempts: Attempt[], causes: History['causes'] = {}): History => ({ attempts, causes, cards: {}, cardReviews: [], lessons: {} })
 const [D1, D2, D3, D4, D5] = ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01'] as const
 
 describe('mistakes log', () => {

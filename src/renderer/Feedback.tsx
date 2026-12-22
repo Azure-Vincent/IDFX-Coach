@@ -10,7 +10,7 @@ interface Row { key: string; mark?: string; text: string; why: string; note?: st
 const Item = ({ row: { mark, text, why, note, bad } }: { row: Row }) => <div className={mark && 'lettered'}>
   <dt>{mark && <span>{mark}<span className="sr">. </span></span>}<span>{text}</span>{note && <span className={`said ${bad ? 'bad' : 'good'}`}><span className="sr">. </span>{note}</span>}</dt><dd>{why}</dd></div>
 
-export function Feedback({ question: q, item, last, onNext, children }: { question: Question; item: SessionItem; last: boolean; onNext: () => void; children?: ReactNode }) {
+export function Feedback({ question: q, item, last, onNext, tools, children }: { question: Question; item: SessionItem; last: boolean; onNext: () => void; tools?: ReactNode; children?: ReactNode }) {
   const heading = useRef<HTMLHeadingElement>(null)
   // Runs when an answer is graded. On resume, the question heading takes focus afterwards.
   useEffect(() => { heading.current?.focus() }, [])
@@ -61,9 +61,10 @@ export function Feedback({ question: q, item, last, onNext, children }: { questi
       {children}
       <div className="origin">
         <h3>Source</h3>
-        {q.sources.length ? <ul>{q.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, ${pageLabel(s.page)}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul> : <p>No source has been checked for this sample yet.</p>}
+        {q.sources.length ? <ul>{q.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, ${pageLabel(s.page)}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul> : <p>No source has been checked for this question yet.</p>}
         {q.codeRefs?.map(c => <p key={c.section}>{c.code} {c.edition}, {c.section}: {c.statement}{!c.confirmedOn && <b> Not yet confirmed in the exam edition.</b>}</p>)}
-        <p>Question {q.id}, {q.status === 'verified' ? 'verified' : 'not verified'}</p>
+        <p>Question {q.id}, {q.report ? 'reported by you' : q.edited ? (q.status === 'verified' ? 'edited and checked by you' : 'edited by you, not checked') : q.status === 'verified' ? 'verified' : 'not verified'}</p>
+        {tools}
       </div>
     </section>
     {/* Outside the section, so that it stays at the foot of the window while the question above is read again. */}

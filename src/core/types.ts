@@ -17,15 +17,20 @@ export interface Question {
   explanation: string; steps?: string[]
   usesCodeValue: boolean; codeRefs?: CodeRef[]; sources: Source[]
   status: 'needs_review' | 'verified' | 'retired'
+  /** Set by the app, never in the content files: the learner's own open report, and whether their edit is in place */
+  report?: QuestionReport; edited?: boolean
 }
+export interface QuestionReport { kind: 'answer' | 'source' | 'unclear' | 'other'; note: string; at: string }
+/** The learner's own version of a question. `checked`: they confirmed it against its source. */
+export interface QuestionEdit { stem: string; explanation: string; options?: { id: string; text: string; rationale: string }[]; optionId?: string; value?: number; checked: boolean }
 export interface Vignette { id: string; title: string; scenario: string[]; exhibit?: Exhibit }
 
 /** What the learner entered. Only the field for the question's type is used. */
 export interface Response { optionId?: string; targetId?: string; text?: string; placements?: Record<string, string> }
 
 export interface SessionItem { questionId: string; revision: number; optionOrder?: string[]; response: Response; confidence?: Confidence; seconds: number; correct?: boolean }
-/** practice: filtered. weak: adaptive. mistakes: due re-tests. lesson: a lesson's three checks. samples: never counted. */
-export type Mode = 'practice' | 'weak' | 'mistakes' | 'lesson' | 'samples'
+/** practice: filtered. weak: adaptive. mistakes: due re-tests. lesson: a lesson's three checks. diagnostic: 30 questions in exam proportion. */
+export type Mode = 'practice' | 'weak' | 'mistakes' | 'lesson' | 'diagnostic'
 export interface PracticeSession { id: string; mode: Mode; lessonId?: string; startedAt: string; index: number; items: SessionItem[] }
 
 export interface ExamConfig { items: { total: number }; minutes: number; areas: { id: AreaId; name: string; weight: number; tasks: { id: string; name: string }[] }[] }
@@ -47,15 +52,15 @@ export interface Lesson {
 export interface Flashcard { id: string; revision: number; area: AreaId; task: string; front: string; back: string; sources: Source[]; status: Question['status'] }
 
 export type Cause = 'concept' | 'misread' | 'calculation' | 'lookup' | 'time'
-/** One graded answer. Samples are never included. `day` is the learner's local date. */
-export interface Attempt { questionId: string; area: AreaId; mode: Exclude<Mode, 'samples'>; correct: boolean; confidence: Confidence; seconds: number; at: string; day: string }
+/** One graded answer. `day` is the learner's local date. */
+export interface Attempt { questionId: string; area: AreaId; mode: Mode; correct: boolean; confidence: Confidence; seconds: number; at: string; day: string }
 export type Rating = 'again' | 'hard' | 'good' | 'easy'
 /** The FSRS state of one card, with dates as ISO strings. `state` is opaque to everything except core/cards.ts. */
 export interface CardState { cardId: string; due: string; state: string; reviews: number; lapses: number }
 export interface LessonProgress { lessonId: string; revision: number; readAt?: string }
 /** Everything the learner has done. The renderer derives all figures from this with pure functions in src/core. */
 export interface History {
-  attempts: Attempt[]; sampleAnswers: number
+  attempts: Attempt[]
   /** The learner's own reason for a miss, by question */
   causes: Record<string, Cause>
   cards: Record<string, CardState>; cardReviews: { cardId: string; rating: Rating; at: string; day: string }[]
@@ -71,6 +76,10 @@ export interface Api {
   setCause(questionId: string, cause: Cause | null): Promise<History>
   reviewCard(card: CardState, rating: Rating): Promise<History>
   markLessonRead(lessonId: string, revision: number, read: boolean): Promise<History>
+  /** Records or clears (null) a problem report, and returns the question as it now stands. */
+  reportQuestion(questionId: string, report: Pick<QuestionReport, 'kind' | 'note'> | null): Promise<Question>
+  /** Saves the learner's own version, or restores the original (null), and returns the question as it now stands. */
+  editQuestion(questionId: string, edit: QuestionEdit | null): Promise<Question>
   /** Asks for the learner's own PDF. Resolves to its path, or null if cancelled. */
   choosePdf(): Promise<string | null>
   /** Opens the learner's guidebook PDF at a printed page. Resolves to an error message, or null when opened. */
