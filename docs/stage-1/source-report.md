@@ -89,6 +89,8 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 25 | CG p. 432 and p. 474 | Wall base rules differ, and p. 474 does not say which code it means | Hold; read the 2021 IBC |
 | 26 | CG p. 23 and pp. 39, 43 | Fair Housing Act dated 1967 on one page, 1968 on the others | Use 1968 |
 | 27 | CG p. 23 and pp. 39, 45 | ADA dated 1991 on one page, 1990 on the others | Use 1990 |
+| 28 | CG pp. 394-395 and p. 396 | Lighting power tables are numbered C405.3.2(1) and (2), then C405.4.2(1) and (2) | Hold; cite no table number |
+| 29 | CG pp. 154, 155, 206 | Metric conversions misprinted: 48 in. as 129 mm, 78 in. as 980 mm, 300 ft as 60,960 mm | Correct values are about 1219, 1980 and 91,440 mm |
 
 Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
 

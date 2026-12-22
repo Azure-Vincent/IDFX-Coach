@@ -1,0 +1,417 @@
+[
+  {
+    "id": "FC-SP.1-01",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "Primary and secondary circulation: what is the difference?",
+    "back": "Primary is the main path everyone shares to reach elevators and exits. Secondary is the smaller aisles from that path to one desk or room.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 40"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.1-02",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "Where do enclosed rooms usually go so that daylight reaches more people?",
+    "back": "Toward the core. Open work sits at the windows with low or glazed panels, so light and views carry deeper into the floor.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 34"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.1-03",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "Dense file shelving is added to an office plan. What must be confirmed, and by whom?",
+    "back": "Whether the floor can carry the load. A structural engineer confirms it. A spot near the core is often suitable, since storage needs no window.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 34"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.1-04",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "What makes a dead-end corridor dangerous?",
+    "back": "It has only one way out. In smoke, people may walk to the end, find no exit, and lose time turning back.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "206-207",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.1-05",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "Why should an exit route not pass through a private office or storeroom?",
+    "back": "Those rooms may be locked. An exit route must stay available without depending on someone else's key.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "169",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.1-06",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "Two accessibility standards give different turning space sizes. Which one do you plan for?",
+    "back": "The stricter one that applies. Check the edition and whether the work counts as new construction or existing.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "337",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source. States no turning space value."
+    }
+  },
+  {
+    "id": "FC-SP.1-07",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "How is universal design different from accessible design?",
+    "back": "Accessible design meets legal requirements for people with disabilities. Universal design aims to work for everyone and goes beyond what codes require.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.1-08",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "front": "You want to remove a wall. How do you find out if it is load-bearing?",
+    "back": "Start with the original construction drawings. They may be missing or may not match what was built, so have a structural engineer confirm before you plan to remove it.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Tech Notes, Masonry Number 4: Non-destructive Evaluation Techniques for Masonry Construction (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-04-non-destructive-evaluation.pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF p. 3"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-01",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "Which drawing best explains ceiling heights and one level above another?",
+    "back": "A section. Place the cut through the spot in question, such as a stair, a balcony, or a change in ceiling height.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "section 3.5"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Submittal Matrix (2024) - Version 2.0",
+        "url": "https://www.gsa.gov/system/files/2024%20P100%20Submittal%20Matrix.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 38"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-02",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "What does a reflected ceiling plan tell the reader?",
+    "back": "What is overhead and where: the ceiling layout, lights, emergency lights, exit signs, smoke detectors, and air outlets.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "517",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 19"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-03",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "In a plan, which elements get the heaviest line weight?",
+    "back": "The ones the drawing cuts through, such as walls. Edges get lighter lines, and surface patterns get the lightest.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "section 4.3"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-04",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "Why not use a perspective to prove that a clearance works?",
+    "back": "A perspective is not drawn to scale. Use it to show experience, and use a plan, section, or elevation for dimensions.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "section 4.9"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-05",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "What does each lighting layer do: ambient, task, accent?",
+    "back": "Ambient helps people move and see faces. Task gives the higher level needed at the work. Accent draws attention and adds variety.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF p. 224"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-06",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "Why put lights near windows on their own control?",
+    "back": "When daylight is strong, they can dim or switch off while lights deeper in the room stay on. This saves energy.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "394, 397",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-07",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "How does lighting the walls improve a room?",
+    "back": "It balances brightness across what people see, which reduces harsh contrast and eye discomfort.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF p. 224"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  },
+  {
+    "id": "FC-SP.2-08",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "front": "Tall storage is added after sensors are placed. What should you recheck on the ceiling plan?",
+    "back": "Whether the storage blocks an occupancy sensor's view. Coordinate sensor positions with the furniture layout.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 50"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Card checked against the cited source."
+    }
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "L-SP.1",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Turn a program into a plan that works",
+    "minutes": 25,
+    "body": [
+      {
+        "heading": "Work from fixed to flexible",
+        "markdown": "Start with a program that lists every space, its size, and who must be near whom. Then place things in order of how hard they are to move:\n\n1. **What the building has decided:** structure, core, windows, exits.\n2. **Circulation**, tested as an escape route while you draw it.\n3. **Rooms with special needs:** weight, plumbing, quiet, privacy.\n4. **Everything else**, arranged by adjacency and daylight.\n5. **Furniture and clearances**, which prove the plan or break it.\n\nThe steps loop. If furniture blocks a route in step 5, go back to step 2 rather than shaving the route."
+      },
+      {
+        "heading": "Respect the structure",
+        "markdown": "Column spacing sets a **structural bay**, and the bay shapes where workstations and aisles fit. Small bays allow fewer good layouts, so let columns fall in partitions or beside furniture, not in an aisle.\n\nTreat a wall as movable only after you know it is not **load-bearing**. Start with the original construction drawings. They can be missing, short on detail, or different from what was built, so have a structural engineer confirm. Even stripping the covering from a column matters, because that layer may provide its fire rating.\n\nFloors have limits too. **Live load** covers people, furniture, and partitions. Dense files and book stacks can exceed what an office floor is built to carry. Place them where the floor is strong enough, and have a structural engineer confirm it. Near the core is often a good choice, since storage does not need a window."
+      },
+      {
+        "heading": "Circulation is also the way out",
+        "markdown": "**Primary circulation** is the main path everyone shares to reach the elevators and exits. **Secondary circulation** is the set of smaller aisles that take a person from that path to one desk or room. Keep the pattern simple enough for a first-time visitor to follow.\n\nThen walk it as an occupant leaving in an emergency:\n\n- Is there a choice of two directions? How far must a person go before that choice appears? That stretch is the **common path of travel**.\n- Does any corridor end with no way out? Smoke hides signs, so a **dead end** can trap people.\n- Does the route pass through a room that could be locked, such as a private office or storeroom? A route cannot depend on one.\n- Does it stay clear with the furniture in place, without moving a chair?\n- Does it keep its width all the way to the exit?\n\nThe limits depend on occupancy, occupant load, and often sprinklers. Find those facts first, then go to the egress chapter (Chapter 10 in the IBC). Its tables answer separate questions: how many exits, how wide a corridor, how far to travel. Each table is sorted by its own fact, such as occupancy, occupant load, or sprinklers, so check which one it asks for. For a doubtful layout, ask the code official early."
+      },
+      {
+        "heading": "Balance adjacency, daylight, and views",
+        "markdown": "A bubble diagram records which groups should be close. When needs conflict, ask what each one is really for. Some teams must see each other all day. Others only send files. On more than one floor, put public functions at entry level and rarely visited ones higher up.\n\nZone by activity next. Keep focused work away from busy routes and social areas. Group shared support, such as printing and coffee, at a point each team can reach.\n\nDaylight and views belong to the people who stay longest. Put enclosed rooms toward the core and open work at the windows. Keep panels low, or use glass, so light and views pass deeper. If an enclosed room must sit on the window wall, glaze its inner wall. More daylight can also bring more **glare**, so plan shades and let people turn their screens."
+      },
+      {
+        "heading": "Plan for real bodies",
+        "markdown": "**Human factors** means fitting the space to how people see, reach, sit, and move. Check sight lines for seated and standing users, comfortable reach, and room for assistive devices or a helper.\n\n**Accessibility** is a legal minimum. **Universal design** is broader, is not required by code, and aims to serve everyone. Prefer one entrance and one route that all people use, instead of a separate accessible path at the back.\n\nClearances work as a set. A bookcase in the space beside a door latch can defeat a door that is wide enough. A tempting way to gain space is to count a chair as movable, but the required path must be clear with everything in its normal place."
+      },
+      {
+        "heading": "Turning space: one term, two sizes",
+        "markdown": "A wheelchair **turning space** may be a circle or a T. Its size depends on the standard. In the ADA Standards the circle is at least 60 inches across. In A117.1-2017, the exam's accessibility standard, it is at least 67 inches for new construction, with 60 inches allowed for existing buildings.\n\nDecide in this order:\n\n1. Which standards apply? Often both the ADA and the adopted A117.1 do.\n2. Is the work new construction or existing, as the standard defines it? An old building does not settle this. A completely new tenant space can count as new construction.\n3. Which requirement is stricter? Meet that one.\n4. Draw the shape on the plan and test it against fixtures and doors.\n\nOlder drawings and book figures may still show 60 inches. Never take a clearance from a figure alone. Read the turning space section in the supplied text. Not every room needs a turning space, so check that as well before you give up floor area."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Primary circulation",
+        "meaning": "The main path on a floor, shared by everyone going to the elevators and exits."
+      },
+      {
+        "term": "Secondary circulation",
+        "meaning": "The smaller aisles that take a person from the main path to one desk or room."
+      },
+      {
+        "term": "Structural bay",
+        "meaning": "The area between columns. Its size influences where workstations and aisles can go."
+      },
+      {
+        "term": "Live load",
+        "meaning": "The weight a floor carries from people, furniture, and partitions."
+      },
+      {
+        "term": "Common path of travel",
+        "meaning": "The part of an exit route where a person can go only one way before reaching a choice of two."
+      },
+      {
+        "term": "Dead-end corridor",
+        "meaning": "A corridor with only one way out, where people may have to turn back."
+      },
+      {
+        "term": "Turning space",
+        "meaning": "Clear floor area, shaped as a circle or a T, that lets a wheelchair user turn around."
+      },
+      {
+        "term": "Universal design",
+        "meaning": "Design meant to serve all people, whatever their age or ability. It goes beyond the legal minimum."
+      }
+    ],
+    "workedExample": {
+      "situation": "A tutoring center will take a whole upper floor. Windows run along the north side. The core on the south side holds the elevator, toilets, and a stair at each end. The program asks for an open study hall used all day, three quiet testing rooms used now and then, a dense paper archive, and a reception desk. The owner sketches the testing rooms along the windows and the archive in a far corner by the glass. A narrow aisle to one stair runs through the staff office, which is locked at night.",
+      "steps": [
+        "Start with what is fixed. The core, both stairs, and the windows stay, so the main route should run along the core and link the elevator to both stairs.",
+        "Test the route as a way out. One stair is reached only through an office that gets locked, so people could lose their second way out. Move the staff office off the route and keep the corridor open from stair to stair.",
+        "Place the heavy use. The archive needs no window. Move it beside the core, and ask an engineer to confirm the floor can carry it before the layout is final.",
+        "Give away the daylight. Students sit in the study hall for hours, while testing rooms are used for short periods. Put the hall at the windows with low furniture. Set the testing rooms toward the core, with glass high in their walls for borrowed light.",
+        "Check noise. Reception goes by the elevator, where visitors can see it. The archive and staff office sit between reception and the testing rooms as a buffer.",
+        "Prove it with furniture. Draw desks, door clearances, and turning space at the size the governing standard requires, then walk both exit routes again."
+      ],
+      "result": "The plan has a clear route to both stairs, daylight for the people who stay longest, quiet testing rooms, and one item to confirm: the floor capacity under the archive. Every program space stayed. Only the order of decisions changed."
+    },
+    "commonTrap": "Planning the attractive rooms first and treating circulation as whatever space is left. That is how routes end up through lockable rooms, around columns, or into dead ends. Draw the route to the exits early, then defend it each time a room or a piece of furniture moves.",
+    "editionNote": "Turning space changed between editions. A117.1-2017 uses a 67 inch circle for new construction and allows 60 inches for existing buildings, while the ADA Standards use 60 inches. Clear floor space also grew longer for new construction. Figures drawn for older editions may show the smaller sizes, so read the size in the supplied A117.1-2017 text. The ADA value was read in section 304.3.1 of the 2010 Standards. The A117.1 values come from a guidebook and have not yet been checked against A117.1-2017 itself.",
+    "diagram": {
+      "file": "exhibits/lesson-sp1-floor-zoning.svg",
+      "width": 700,
+      "height": 450,
+      "alt": "Plan diagram of a rectangular office floor with windows on all four sides. A building core with an elevator and toilets sits in the center, with an exit stair at each end. A primary circulation loop runs around the core and passes both stairs. Enclosed rooms sit against the left and right sides of the loop, away from the windows. Open work areas with low panels fill the space along the windows. Dashed secondary aisles branch from the loop into the open work areas. Columns fall inside the partitions of the enclosed rooms, so none stands in a circulation route. The enclosed rooms and both stairs open onto the loop."
+    },
+    "checkQuestionIds": [
+      "SP-1101",
+      "SP-1102",
+      "SP-1103"
+    ],
+    "codeRefs": [
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304 Turning Space",
+        "statement": "Circular turning space is at least 67 inches in diameter for new construction, with 60 inches allowed for existing buildings."
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "304.3.1 Circular Space",
+        "statement": "Circular turning space is at least 60 inches in diameter.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99, 118, 129",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "147",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "163-164, 169",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "183, 201-207, 214-215",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "323, 334, 337",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "466-467",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "pp. 28, 33-35, 38, 40"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF p. 226"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Clear Floor or Ground Space and Turning Space (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-clear-floor-or-ground-space-and-turning-space/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Entrances, Doors, and Gates (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles - Centre for Excellence in Universal Design",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "CIDQ list of building codes used in the exam",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "openedOn": "2026-12-22",
+        "page": "section 304.3.1"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Tech Notes, Masonry Number 4: Non-destructive Evaluation Techniques for Masonry Construction (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/tech-note-masonry-04-non-destructive-evaluation.pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF p. 3"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "L-SP.2",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "title": "Draw the idea so others can judge it",
+    "minutes": 24,
+    "body": [
+      {
+        "heading": "Start from the question, not the sheet",
+        "markdown": "Early drawings exist so that someone can decide. **Design intent** is what the space should do and feel like, and why. Before drawing, ask:\n\n1. Who will look at this, and what must they decide?\n2. Which question would stop them from deciding?\n3. Which drawing answers it with the least effort?\n\nAn owner deciding between two layouts needs plans that show the program fits. A client unsure about the mood of a lobby needs a perspective or a rendering. An engineer needs heights. The same drawing rarely serves all three.\n\nAt this stage, leave out details nobody has decided. A precise joint suggests a firm decision and draws comments to the wrong subject. What a concept set must prove is simpler: the program fits, the required adjacencies work, and the idea can meet access and exit rules."
+      },
+      {
+        "heading": "Choose the drawings that carry the intent",
+        "markdown": "Match each question to a view:\n\n- **Floor plan:** layout, sizes, doors, routes, and adjacencies. Label the rooms.\n- **Furniture plan:** whether people and equipment fit, with the clearances that matter for access and exits.\n- **Finish plan:** which materials go where, and the lines where one meets another. Notes on key materials may be enough at first.\n- **Reflected ceiling plan:** what happens overhead, such as the ceiling layout, lights, air outlets, exit signs, and detectors.\n- **Section:** heights and vertical relationships. Place the cut through the spot people are asking about, such as a stair, a double-height space, or a lowered ceiling.\n- **Interior elevation:** one wall seen straight on, with its finishes, millwork, and key dimensions.\n- **Perspective or rendering:** the experience from a person's viewpoint. It is not to scale, so never use it to prove a dimension.\n\nPick the few that answer the open questions. A permit set needs more, such as partition, power, and life safety plans, but that comes later. A useful order is to draw the plan first, since every other view is taken from it. Add the furniture, then cut sections and develop the ceiling where the plan raises questions. If a view repeats what another already says, leave it out."
+      },
+      {
+        "heading": "Use graphic standards so nobody has to guess",
+        "markdown": "Conventions let a stranger read your drawing. Check these on every sheet:\n\n- **Line weight:** heaviest for what the drawing cuts through, lighter for edges beyond, lightest for surface patterns such as floor joints.\n- **Line type:** give hidden items and overhead items their own broken lines, and explain them in a legend. One national guide for recording historic buildings uses dashes for hidden items and dot-dash for overhead ones, but offices vary.\n- **Scale:** large enough to show the information and noted with each title. Add a **graphic scale**. A written scale is wrong once a sheet is printed at half size, but the bar shrinks with the drawing. Avoid many different scales in one set.\n- **Orientation:** a north arrow on every plan.\n- **Section lines:** mark on the plan where each section is cut, so a reader can match the two views.\n- **Text:** one simple font, still legible if the sheet is printed small.\n\nOffices differ in their exact symbols, so follow the project standard and be consistent. If a plan looks confusing, check line weight first. When walls, furniture, and floor pattern share one weight, the eye cannot find the room."
+      },
+      {
+        "heading": "Sketch the lighting with the furniture",
+        "markdown": "Lay lighting out over the furniture plan, not over an empty room. Work in layers:\n\n1. **Daylight.** Mark the windows, who sits near them, and where glare may come from.\n2. **Ambient light.** Give a low, soft level for moving around and seeing faces. Light walls and ceiling as well as the floor, since bright vertical surfaces help balance what people see.\n3. **Task light.** Put the higher level at the work, not across the whole room. That can let the ambient layer drop and save energy.\n4. **Accent light.** Use a little, on what should be noticed.\n\nThen check aim. A light should reach the work, wall, or ceiling without shining into people's eyes. Think about seated users too.\n\nGroup the **controls** as you draw. Lights near windows should switch or dim apart from lights deep in the room. Keep tall furniture from blocking an occupancy sensor. Energy codes limit lighting power for the building or space, so a layer that uses many fixtures has a cost. Exit routes also need lighting that works when normal power fails, so mark them now."
+      },
+      {
+        "heading": "Make the drawings agree",
+        "markdown": "Before the meeting, read across the set. Does every door match on the plan and the elevation? Does the lowered ceiling in the section appear on the ceiling plan? Does a pendant hang over the table, or over the aisle where the table used to be? Does the section leave room for ducts, sprinklers, and lights above the ceiling?\n\nA conflict between two drawings is a question you have not answered yet. Fix the decision first, then every view that shows it."
+      }
+    ],
+    "keyTerms": [
+      {
+        "term": "Design intent",
+        "meaning": "As used here, what a space is meant to do and feel like, and the reasons behind it."
+      },
+      {
+        "term": "Reflected ceiling plan",
+        "meaning": "A plan of the ceiling that shows its layout, lights, exit signs, and similar items overhead."
+      },
+      {
+        "term": "Section",
+        "meaning": "A view made by cutting through a space vertically to show heights and vertical relationships."
+      },
+      {
+        "term": "Interior elevation",
+        "meaning": "A straight-on, scaled view of one wall and what is on it."
+      },
+      {
+        "term": "Line weight",
+        "meaning": "The thickness of a line. Heavier lines show what is cut. Lighter lines show edges and patterns."
+      },
+      {
+        "term": "Graphic scale",
+        "meaning": "A drawn scale bar that stays accurate when the sheet is enlarged or reduced."
+      },
+      {
+        "term": "Ambient light",
+        "meaning": "Soft, general light for moving around, seeing faces, and reading the shape of a room."
+      },
+      {
+        "term": "Task light",
+        "meaning": "Light placed at the work itself, so the whole room does not need the higher level."
+      }
+    ],
+    "workedExample": {
+      "situation": "A designer is preparing for a first review of a small neighborhood library branch. The trustees must approve the overall direction. In the last call they agreed on the room layout but had three worries: whether the new low ceiling over the children's corner will feel cramped, whether readers will get enough light, and whether a person using a wheelchair can move between the shelves and tables. The draft package has a dimensioned plan, six cabinet details, and a uniform grid of ceiling lights.",
+      "steps": [
+        "List the open questions: ceiling height, light for reading, and access around furniture. The layout itself is settled, and nobody asked about cabinets.",
+        "Drop the cabinet details. They describe decisions no one has made and would pull the discussion away from the direction.",
+        "For the ceiling worry, cut a section through the children's corner and the taller room beside it. Add figures of a standing adult and a child. A plan cannot show this height. A small perspective can add the feeling, but the section carries the dimension.",
+        "For the access worry, add shelves, tables, and chairs to the plan and mark the critical clear widths.",
+        "For the light worry, replace the even grid with layers over the furniture plan: soft ambient light, light on the shelf faces, and lamps at the reading tables. Put the row by the windows on its own control. Show it on a reflected ceiling plan.",
+        "Read across the set. The low ceiling must have the same outline on the ceiling plan and in the section, and each table light must sit over a table."
+      ],
+      "result": "The package is a furniture plan, one section, a reflected ceiling plan, and one perspective. Each drawing answers a worry the trustees raised, and the set is smaller than the draft."
+    },
+    "commonTrap": "Adding more drawings, or more detail, when a client says they do not understand. The usual cause is the wrong view or weak line weights. Find the question first, then change the drawing. Another version of this trap is spacing lights evenly before the furniture is placed, which can leave tables dim and aisles bright.",
+    "diagram": {
+      "file": "exhibits/lesson-sp2-three-views.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "The same small room drawn three ways at the same width. The floor plan shows walls in heavy line, a door, a counter on the left, a table with four chairs in the center, and a section mark labeled A across the room. The reflected ceiling plan shows the same room outline with a lowered ceiling area on the left above the counter, a row of three small lights in it, one pendant over the table position, and an exit sign by the door. Section A shows the floor, walls, and ceiling cut in heavy line, with the ceiling lower on the left over the counter and the pendant hanging over the table and chairs."
+    },
+    "checkQuestionIds": [
+      "SP-1201",
+      "SP-1202",
+      "SP-1203"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA P100 Submittal Matrix (2024) - Version 2.0",
+        "url": "https://www.gsa.gov/system/files/2024%20P100%20Submittal%20Matrix.pdf",
+        "openedOn": "2026-12-22",
+        "page": "pp. 37-38, 212, 222"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF pp. 224-226, 330"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "213, 391-392",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "394-397",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "501, 517",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "sections 3.3, 3.5, 4.3, 4.5, 4.9, 5.2, 5.6, 5.7"
+      },
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 50"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 35"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 19"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF p. 326"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Every claim, the worked example and the diagram checked against the cited pages and URLs. HABS covers historic documentation and is used only for general drafting principles; UFC 3-120-10 (2018) is superseded and is used only for general practice. No code value used."
+    }
+  }
+]

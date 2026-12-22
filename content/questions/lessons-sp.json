@@ -1,0 +1,360 @@
+[
+  {
+    "id": "SP-1101",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A dance school suite must have two separate exit routes from its large studio. The first leads through the open lobby to the building corridor. Four layouts are proposed for the second. Which one is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through the costume storeroom, which has its own corridor door",
+        "rationale": "A storeroom tends to be locked, and its contents can block the way. An exit route should not depend on passing through it."
+      },
+      {
+        "id": "b",
+        "text": "Along an open passage beside the studio to a separate corridor door",
+        "rationale": "This route is direct, obvious, and does not rely on any room that could be locked. It also reaches the corridor at a different place."
+      },
+      {
+        "id": "c",
+        "text": "Through the director's office, with a sign on both office doors",
+        "rationale": "A sign does not help if the office is locked. Private offices are a poor link in a required exit route."
+      },
+      {
+        "id": "d",
+        "text": "Through a second studio door that also opens into the lobby",
+        "rationale": "Two doors into the same lobby still give one way out. A fire in the lobby would block both."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A second way out only helps if it stays available and is truly separate from the first. Routes should be direct, clear, and free of rooms that may be locked. Test every proposed route by asking what happens if any one room is locked or filled with smoke.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "169",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "183-184",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Answer and rationales checked against p. 169 (rooms subject to locking) and p. 183 (distinct exit locations)."
+    }
+  },
+  {
+    "id": "SP-1102",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A designer is fitting out a completely new medical suite inside a 1980s building. To save time, they plan to reuse a toilet room layout from a project approved under an older accessibility standard. Its turning circle just fits. The jurisdiction has since adopted a newer edition, and the ADA also applies. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the layout, because the ADA size for a turning circle has not changed since that project",
+        "rationale": "The ADA is only one of the standards that apply. The adopted edition may ask for more."
+      },
+      {
+        "id": "b",
+        "text": "Treat the room as existing work, because the building itself is several decades old",
+        "rationale": "The age of the building does not decide this. A completely new tenant space can be treated as new construction."
+      },
+      {
+        "id": "c",
+        "text": "Compare the size with the figures in a current reference book and adjust the room if they differ",
+        "rationale": "Figures can lag behind the text or show an earlier edition. A clearance needs to be read in the standard."
+      },
+      {
+        "id": "d",
+        "text": "Read the new-construction size in the adopted edition, compare it with the ADA, and plan for the stricter one",
+        "rationale": "This checks the right edition and the right type of work, and it respects both standards."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The same term can have a different size in each standard and edition, and for new or existing work. Settle which standards apply, then the type of work, then use the stricter requirement. A layout that only just met an older rule is the first thing to recheck.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "334, 337",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Clear Floor or Ground Space and Turning Space (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-clear-floor-or-ground-space-and-turning-space/",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Answer and rationales checked against pp. 51, 334 and 337 and the Access Board guide. States no turning space value, and the answer is to read the standard."
+    }
+  },
+  {
+    "id": "SP-1103",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A county records office has windows only on its south side and a building core on its north side. The program has twenty staff who sit at open desks all day, two enclosed interview rooms used about an hour a day, and dense movable shelving full of paper files. Which arrangement is BEST to develop, pending an engineer's check of the floor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desks at the windows behind low panels, with interview rooms and shelving near the core",
+        "rationale": "Staff who stay all day get the light and views. Rooms with short use and storage give up nothing by sitting deeper in the plan."
+      },
+      {
+        "id": "b",
+        "text": "Interview rooms at the windows, with desks in the middle and shelving near the core",
+        "rationale": "The rooms are used briefly, yet they would block light and views from the people who sit there all day."
+      },
+      {
+        "id": "c",
+        "text": "Shelving at the windows to shade the desks, with interview rooms near the core",
+        "rationale": "Shelving blocks the light and views and wastes window space. Glare is better handled with shades and desk orientation."
+      },
+      {
+        "id": "d",
+        "text": "Desks at the windows behind tall solid panels, with interview rooms and shelving near the core",
+        "rationale": "The placement is good, but tall solid panels stop light and views from reaching anyone past the first row."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Daylight and views should go to the people who occupy a space longest. Enclosed rooms fit well toward the core, and low panels let light travel. Heavy storage does not need a window, so the core side suits it, once an engineer confirms the floor can carry the load.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 34"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Answer and rationales checked against the GSA page and EPA p. 34."
+    }
+  },
+  {
+    "id": "SP-1201",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A hotel client has approved the plan of a two-story lounge. They still cannot tell how the new balcony relates to the bar below it, or whether guests under the balcony will have a comfortable ceiling height. Which drawing should the designer add FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A larger floor plan with the balcony edge dashed above the bar",
+        "rationale": "It shows where the balcony falls, but a plan view does not draw how high it is above the bar."
+      },
+      {
+        "id": "b",
+        "text": "A reflected ceiling plan of the area below the balcony",
+        "rationale": "It shows what is on the ceiling and its outline. The vertical relationship between the levels is still missing."
+      },
+      {
+        "id": "c",
+        "text": "A section cut through the balcony, the bar, and the open space",
+        "rationale": "A section shows floor levels, ceiling heights, and what lies above what, which is exactly what the client asked."
+      },
+      {
+        "id": "d",
+        "text": "An interior elevation of the wall behind the bar",
+        "rationale": "It shows one wall and its finishes. It does not explain the space between the balcony and the bar."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Choose the view that answers the open question. Questions about height and about one level over another are answered by a section, cut through the spot in question. Adding detail to a plan does not help, because a plan looks straight down and does not draw height.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "section 3.5"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Submittal Matrix (2024) - Version 2.0",
+        "url": "https://www.gsa.gov/system/files/2024%20P100%20Submittal%20Matrix.pdf",
+        "openedOn": "2026-12-22",
+        "page": "p. 38"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Answer and rationales checked against HABS section 3.5 and the GSA matrix."
+    }
+  },
+  {
+    "id": "SP-1202",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A law library has an even grid of bright ceiling lights. Readers at the long tables say the room feels harsh, their screens show reflections, and energy use is high. Furniture will stay in place. Which preliminary lighting concept is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the grid and add bright accent lights aimed at the table tops",
+        "rationale": "This adds energy use and another possible source of glare without fixing the harsh general light."
+      },
+      {
+        "id": "b",
+        "text": "Use softer general light, light the walls, and add lamps at the tables",
+        "rationale": "The higher level goes only where people read, the room looks balanced, and the overhead brightness drops."
+      },
+      {
+        "id": "c",
+        "text": "Dim the whole grid evenly until the reflections are gone",
+        "rationale": "Glare may ease, but the reading surfaces would lose the light that the task needs."
+      },
+      {
+        "id": "d",
+        "text": "Move the grid so that each row sits above an aisle between tables",
+        "rationale": "The aisles get the light and the tables get less. The even, bright overhead approach has not changed."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Layering separates jobs that one grid tries to do at once. A soft ambient layer serves movement and faces, light on walls balances brightness, and task light puts the higher level at the work. The ambient level can then drop, which cuts energy use and glare.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "openedOn": "2026-12-22",
+        "page": "PDF pp. 224-226"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "397",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Answer and rationales checked against P100 PDF pp. 224-226 and guidebook p. 397."
+    }
+  },
+  {
+    "id": "SP-1203",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "At a design review, visitors struggle to read a floor plan of a clinic. Every line is drawn at the same medium weight, including walls, furniture, and a tile pattern that covers the floor. All the information is correct. Which change will help the MOST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a label with the size and finish of every item",
+        "rationale": "More text makes a crowded drawing harder to read and does not separate walls from furniture."
+      },
+      {
+        "id": "b",
+        "text": "Enlarge the plan and keep the line weights as they are",
+        "rationale": "The drawing gets bigger, but walls, furniture, and pattern still compete equally."
+      },
+      {
+        "id": "c",
+        "text": "Remove the furniture so that only walls and tile remain",
+        "rationale": "This hides information the reviewers need, and the tile would still compete with the walls."
+      },
+      {
+        "id": "d",
+        "text": "Draw cut walls heaviest, furniture lighter, and tile lightest",
+        "rationale": "The eye finds the rooms first, then what is in them, and the pattern falls into the background."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Line weight tells a reader what matters first. Give the walls that the plan slices through the most weight, objects below the cut less, and floor patterns the least. Fix that order before adding notes, changing scale, or removing content.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-22",
+        "page": "section 4.3"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Answer and rationales checked against HABS section 4.3, used for the general drafting principle."
+    }
+  }
+]
