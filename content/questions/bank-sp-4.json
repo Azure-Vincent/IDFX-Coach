@@ -41,11 +41,16 @@
     "id": "PPI",
     "title": "NCIDQ Interior Design Reference Manual",
     "edition": "7th ed.",
-    "page": "ch. 15, Lighting Types: Lighting Systems; Lighting Calculations (surface reflectances)",
+    "page": "ch. 15, Lighting Types: Lighting Systems; Lighting Calculations (surface reflectances); Light Quality (direct glare)",
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; one answer defensible; sources opened again. Doubling a third gives two thirds, still short."
+  }
  },
  {
   "id": "SP-2402",
@@ -851,6 +856,13 @@
    },
    {
     "id": "WEB",
+    "title": "UFC 3-530-01 Design: Interior and Exterior Lighting and Controls (US Department of Defense, 2006, superseded)",
+    "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_530_01_2006.pdf",
+    "openedOn": "2026-12-22",
+    "page": "p. 6-47 (Indoor Tennis Courts: place and shield fixtures to avoid direct glare)"
+   },
+   {
+    "id": "WEB",
     "title": "National Best Practices Manual for Building High Performance Schools (US Department of Energy, older guide)",
     "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
     "openedOn": "2026-12-22",
@@ -864,7 +876,12 @@
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; one answer defensible; sources opened again. Side rows parallel to play come from the outdoor tennis page; the reason given (players looking up into lights) is the same indoors, and the indoor tennis and gym pages support shielding and keeping bright sources out of view. Indirect light, the indoor page's preference, is ruled out by the dark ceiling and is not an option."
+  }
  },
  {
   "id": "SP-2413",
@@ -912,7 +929,12 @@
     "page": "pp. 7.11-7.12 (lighting of artwork and three-dimensional objects)"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; one answer defensible; sources opened again. The guide states both the side and above beam and the lit surface behind."
+  }
  },
  {
   "id": "SP-2414",
@@ -1260,7 +1282,12 @@
     "page": "p. 2-1 (Task visibility)"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; one answer defensible; sources opened again. PPI's design sequence starts with function and tasks."
+  }
  },
  {
   "id": "SP-2419",

@@ -301,7 +301,12 @@
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review"
+  "status": "verified",
+  "verification": {
+   "checkedOn": "2026-12-22",
+   "resolvedIndependently": true,
+   "note": "Blind answer matched; one answer defensible; sources opened again. GSA p. 67 describes the same move; the voting and plan rationales follow from it."
+  }
  },
  {
   "id": "PD-2305",

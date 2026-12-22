@@ -52,7 +52,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; one answer defensible; sources opened again. All placements tested: two plans at 1/4 inch do not fit side by side, stacked, turned or tilted; the 1/8 inch pair does. Same-scale rule read in ch. 24."
+    }
   },
   {
     "id": "SP-2302",

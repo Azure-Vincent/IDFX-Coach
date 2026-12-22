@@ -1,0 +1,1944 @@
+[
+  {
+    "id": "EC-2301",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-213",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The society's director says the talk hall is \"just the back room of the shop\" and should share its occupancy classification. Under the 2021 IBC, how should the first code summary list the talk hall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mercantile, because visitors reach it from the shop side and buy kites after the talks",
+        "rationale": "Shopping nearby does not change what happens in the hall. People gather there to watch and listen."
+      },
+      {
+        "id": "b",
+        "text": "Business, because adults are taught there and the society is not a school",
+        "rationale": "Adult skill classes can be a business use, but not where the size and crowd make the room an assembly use."
+      },
+      {
+        "id": "c",
+        "text": "Assembly, because its size and its crowd are both past the limits for a small room",
+        "rationale": "It passes both the 750 square foot limit and the 50-person limit, so it needs its own assembly classification."
+      },
+      {
+        "id": "d",
+        "text": "Educational, because classes are held there every week through the year",
+        "rationale": "Group E covers teaching through 12th grade. These are adult classes, talks and exhibitions."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The hall is a place where a crowd gathers, so it starts as an assembly use. The code lets a small assembly room take the class of the use it serves only if the room holds fewer than 50 people or is smaller than 750 square feet. This hall is 1,050 square feet, and loose chairs alone put far more than 50 people in it. It also takes up more than 10 percent of the story, so it cannot count as an accessory part of the shop's floor either.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.2",
+        "statement": "An assembly room accessory to another use can take Group B or the main use's group if it holds fewer than 50 people or is under 750 sq ft.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "508.2.3",
+        "statement": "Accessory occupancies together may take up not more than 10 percent of the floor area of their story.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-12",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "68",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "69",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "90",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 303.1.2, printed page 3-1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 303.4, printed page 3-2",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 508.2.3, printed page 5-12",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Classification checked against IBC 303.1.2 and 508.2.3 page images."
+    }
+  },
+  {
+    "id": "EC-2302",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "fill_blank",
+    "vignetteId": "VG-213",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "Work out the occupant load that the exits from the talk hall must be planned for, under the 2021 IBC. The code official has not approved any other number. Count only the people in the hall itself.",
+    "answer": {
+      "value": 140,
+      "unit": "people",
+      "rounding": "Enter a whole number of people.",
+      "tolerance": 0
+    },
+    "explanation": "When a room is used in different ways at different times, plan for the use that puts the most people in it. That is the talk, with loose chairs and no tables. The factor is net, so the chair closet comes out of the area first.",
+    "steps": [
+      "Net area: 1,050 - 70 = 980 square feet",
+      "Talks, loose chairs: 980 / 7 = 140 people",
+      "Classes at tables: 980 / 15 = 65.3, or 66 people",
+      "Exhibitions: 980 / 30 = 32.7, or 33 people",
+      "The largest result governs: 140 people"
+    ],
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Net area per person: 7 sq ft with loose chairs only, 15 with tables and chairs, 30 in exhibit galleries.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "302.1",
+        "statement": "A room used for different purposes at different times must meet the rules for each of those uses.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "102",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 302.1, printed page 3-1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Load recomputed; factors read on the IBC table page image."
+    }
+  },
+  {
+    "id": "EC-2303",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "hot_spot",
+    "vignetteId": "VG-213",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The plan marks four rooms that now have only one door. Under the 2021 IBC, the classroom, workshop and office may each keep a single way out only if the occupant load is 49 or less. The limit for the stock room is 29. The path of travel is short enough in every room. Which room needs a second way out? Select its marker.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-3-kite-plan.svg",
+      "alt": "Plan of a one-story building with a corridor running left to right through the middle and a door to the outside at each end of the corridor. Above the corridor, from left to right: the kite shop, 1,900 square feet gross, with one door to the outside and one to the corridor; the classroom, 1,080 square feet net, with one door to the corridor; and the office, 900 square feet gross, with one door to the corridor. Below the corridor, from left to right: the kite workshop, 1,500 square feet net, with one door to the corridor; the stock room, 1,200 square feet gross, with one door to the corridor; the toilets; and the talk hall, with one door to the corridor and one to the outside.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Marker 1, classroom",
+          "shape": {
+            "x": 392,
+            "y": 115,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "At 20 net square feet per person, 1,080 square feet gives 54 people. That is past the limit of 49 for one way out."
+        },
+        {
+          "id": "2",
+          "label": "Marker 2, office",
+          "shape": {
+            "x": 533,
+            "y": 115,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "At 150 gross square feet per person, 900 square feet gives 6 people, well below 49."
+        },
+        {
+          "id": "3",
+          "label": "Marker 3, kite workshop",
+          "shape": {
+            "x": 142,
+            "y": 350,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "This is the largest of the four rooms, but at 50 net square feet per person it holds 30 people, below 49."
+        },
+        {
+          "id": "4",
+          "label": "Marker 4, stock room",
+          "shape": {
+            "x": 319,
+            "y": 350,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "At 300 gross square feet per person, 1,200 square feet gives 4 people, below the storage limit of 29."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "1"
+    },
+    "explanation": "Find each load with the factor for that room's use, then compare it with the limit. The classroom has 1,080 / 20 = 54 people, which is more than 49. The workshop is larger, but its factor gives only 30 people. Floor area alone does not decide how many ways out a room needs.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Area per person: classrooms 20 net, vocational rooms 50 net, business areas 150 gross, stock areas 300 gross.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "One way out is allowed from an A, B, E, F, M or U space with up to 49 people, or an S space with up to 29, if the common path limit is also met.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "102",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "184",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "185",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Loads recomputed; both IBC tables read as page images."
+    }
+  },
+  {
+    "id": "EC-2304",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "vignetteId": "VG-213",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The corridor will serve well over 30 people from the shop, classroom and talk hall. The landlord offers to install a full NFPA 13 sprinkler system if it will save the society money elsewhere. No fire-rated walls are needed between the different uses. Which 2021 IBC requirement would the sprinklers remove?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The second way out of the talk hall",
+        "rationale": "The 49-person limit for one way out of an assembly space is the same with or without sprinklers."
+      },
+      {
+        "id": "b",
+        "text": "The outward swing of the talk hall doors",
+        "rationale": "Doors that serve 50 or more people swing toward the exit whether or not the building has sprinklers."
+      },
+      {
+        "id": "c",
+        "text": "The minimum width of the corridor",
+        "rationale": "The table of corridor widths gives no reduction for sprinklers."
+      },
+      {
+        "id": "d",
+        "text": "The 1-hour rating of the corridor walls",
+        "rationale": "For assembly, business and mercantile uses, the rating drops from 1 hour to none with a full sprinkler system."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "In these occupancies, a corridor that serves more than 30 people needs a 1-hour rating in a building without sprinklers and no rating in one with a full system. Sprinklers do not reduce the occupant load, so requirements that follow from the number of people stay in place.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1020.2",
+        "statement": "Corridors serving more than 30 people in Groups A, B, E, F, M, S and U: 1 hour without sprinklers, no rating with them.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "A Group A space may have one way out with up to 49 people, with or without sprinklers.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1010.1.2.1",
+        "statement": "Doors swing in the direction of egress when they serve 50 or more people.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-13",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "151",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "164",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "185",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "242",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1020.2, printed page 10-34",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1020.3, printed page 10-34",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1010.1.2.1, printed page 10-13",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Corridor, width, single-exit and door swing rules checked with all exceptions and footnotes."
+    }
+  },
+  {
+    "id": "EC-2305",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A cook is leasing a small, separate tenant space for a noodle bar with stools and four tables. The calculated occupant load of the whole space, with staff, is 44. The leasing agent says that every restaurant is Group A-2. How should the designer classify the space under the 2021 IBC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Group A-2, because people gather there to eat and drink",
+        "rationale": "This is the usual class for a restaurant, but not for a tenant space with fewer than 50 people."
+      },
+      {
+        "id": "b",
+        "text": "Group B, because the whole space holds fewer than 50 people",
+        "rationale": "The code treats a small assembly tenant space like this as a business occupancy."
+      },
+      {
+        "id": "c",
+        "text": "Group M, because the customers buy food at a counter",
+        "rationale": "Group M is for displaying and selling goods. Customers here stay to eat."
+      },
+      {
+        "id": "d",
+        "text": "Group A-3, because the crowd is too small for Group A-2",
+        "rationale": "The subgroups of Group A depend on the activity. A small crowd does not move food service into A-3."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Eating and drinking normally points to Group A-2. But the 2021 IBC puts a whole building or tenant space used for assembly in Group B when its occupant load is below 50. If the owner later expands to 50 or more people, the class changes to A-2 and the code review has to be done again.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.1",
+        "statement": "A building or tenant space used for assembly with fewer than 50 people is Group B.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "68",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "69",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 303.1.1, printed page 3-1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 303.3, printed page 3-2",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2306",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A broom factory (Group F-1) will fill a one-story building with a floor area of 20,000 square feet. Within that area, the plan includes a 1,250 square foot shop (Group M) and a 900 square foot demonstration room for 90 visitors (Group A-3). The owner wants both treated as accessory occupancies under the 2021 IBC, which limits accessory uses to 10 percent of the story. Both meet the other limits for accessory uses. What should the designer advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce the two by at least 150 square feet in total, or plan a mixed occupancy",
+        "rationale": "Together they take 2,150 square feet, and 10 percent of the story is 2,000."
+      },
+      {
+        "id": "b",
+        "text": "Keep both as drawn, because each one alone takes less than a tenth of the story",
+        "rationale": "The shop is about 6 percent and the demonstration room under 5, but the code adds them together."
+      },
+      {
+        "id": "c",
+        "text": "Count only the demonstration room, because the shop sells what the factory makes",
+        "rationale": "Selling the factory's goods still makes the shop a mercantile space, so it counts toward the limit."
+      },
+      {
+        "id": "d",
+        "text": "Keep both as accessory uses, provided that each has its own door to the outside",
+        "rationale": "Extra doors may help people leave, but they do not change the area limit for accessory uses."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The limit applies to all the accessory occupancies on a story added together. Here that is 1,250 + 900 = 2,150 square feet against a limit of 2,000. The owner can shrink them by 150 square feet or accept the rules for a separated or nonseparated mix of occupancies.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "508.2.3",
+        "statement": "All accessory occupancies on a story, added together, may take up not more than 10 percent of its floor area.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-12",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "90",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "91",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "92",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 508.2.3, printed page 5-12",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2307",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A livestock auction ring has fixed benches without dividing arms: eight are 15 feet long and four are 9 feet long. There are also 3 wheelchair spaces, each with 1 companion seat, and a standing area of 120 net square feet. The 2021 IBC allows 18 inches of bench per person and 5 net square feet per standing person. What is the occupant load of the ring's viewing area?",
+    "answer": {
+      "value": 134,
+      "unit": "people",
+      "rounding": "Enter a whole number of people.",
+      "tolerance": 0
+    },
+    "explanation": "Fixed benches are counted by length, not by floor area. Wheelchair spaces and companion seats each add a person. Areas without fixed seats use the area factor, and that result is added to the seat count.",
+    "steps": [
+      "15-foot benches: 180 / 18 = 10 people each; 8 x 10 = 80",
+      "9-foot benches: 108 / 18 = 6 people each; 4 x 6 = 24",
+      "Wheelchair spaces and companion seats: 3 + 3 = 6",
+      "Standing area: 120 / 5 = 24",
+      "Total: 80 + 24 + 6 + 24 = 134 people"
+    ],
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.6",
+        "statement": "Fixed seating without arms counts one person per 18 in. Wheelchair spaces and companion seats count one person each, and areas without fixed seats are added.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Standing space: 5 net sq ft per person.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "102",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "111",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.6, printed page 10-3",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2308",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A mapping firm wants to repeat last year's office plan in another building. The plan has 46 people, one way out and a common path of egress travel of 88 feet. The first building had sprinklers throughout; the new one has none. For one way out, the 2021 IBC allows a business space up to 49 people. The common path limit is 100 feet with sprinklers. Without them, it is 75 feet above 30 people and 100 feet for 30 or fewer. What should the designer conclude?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The plan still works, because 46 people is under the limit of 49",
+        "rationale": "The load is only one of two tests. The common path is too long in a building without sprinklers."
+      },
+      {
+        "id": "b",
+        "text": "The plan still works, because 88 feet is under the limit of 100 feet",
+        "rationale": "Without sprinklers, the 100-foot limit applies only to 30 people or fewer. This office has 46."
+      },
+      {
+        "id": "c",
+        "text": "The plan fails as drawn, because 88 feet is over the limit for this building",
+        "rationale": "Without sprinklers and with more than 30 people, the common path may not exceed 75 feet."
+      },
+      {
+        "id": "d",
+        "text": "The plan fails as drawn, because an office for over 30 people needs two ways out",
+        "rationale": "The 30-person line only changes the path limit. One way out is possible up to 49 people if the path is short enough."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A space with one way out must pass two tests, the number of people and the common path. The load of 46 passes in both buildings. The path of 88 feet passed under the 100-foot limit with sprinklers, but without them a space for 46 people is held to 75 feet. The plan needs a second way out or a shorter common path, or the building needs a full sprinkler system.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "Group B with one way out: up to 49 people; common path 100 ft with sprinklers, and without them 100 ft for up to 30 people or 75 ft above 30.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "184",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "185",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1006.2.1, printed page 10-5",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Limits and footnotes read on the IBC table page image."
+    }
+  },
+  {
+    "id": "EC-2309",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A seed bank will occupy one floor of a small building. Using the code's factors, the designer finds an occupant load of 34. The director says that only nine people will ever work there and wants the exits planned for nine. The designer is preparing the first code summary. Which occupant load should it use?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nine, with a signed letter from the director in the project file",
+        "rationale": "A client's letter does not reduce the calculated load. Only the code official can approve a lower one."
+      },
+      {
+        "id": "b",
+        "text": "34, unless the code official approves a lower number",
+        "rationale": "The calculated load stands until the person who enforces the code agrees to something else."
+      },
+      {
+        "id": "c",
+        "text": "Nine, with a sign at the door that states the maximum number of people",
+        "rationale": "Posting a number does not authorize it. The exits would be planned for a load that nobody has approved."
+      },
+      {
+        "id": "d",
+        "text": "22, as a fair midpoint between the two numbers",
+        "rationale": "An average has no basis in the code. The load is either the calculated number or one that has been approved."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The occupant load comes from the area and use of the space, because staff numbers and tenants change over time. A lower number can be used only if the code official approves it, and the approval may limit how the space is used. Until then, plan with the calculated load.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "106",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "107",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.5, printed page 10-3",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2310",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is starting the code research for an archery shop in a city new to the firm. The code official has already confirmed the occupancy classification. Four tasks remain. Each task needs the result of the task before it. Place them in working order.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-3-research-steps.svg",
+      "alt": "Four empty boxes in a row, labeled first, second, third and fourth, joined by arrows from left to right. A note says that each step needs the result of the step before it.",
+      "width": 700,
+      "height": 200,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, first step",
+          "shape": {
+            "x": 20,
+            "y": 73,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Confirm the codes first. The edition and local amendments decide which factors and limits apply."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, second step",
+          "shape": {
+            "x": 193,
+            "y": 73,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Find the occupant load next, using the factors in the code just confirmed."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, third step",
+          "shape": {
+            "x": 366,
+            "y": 73,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Count the exits once the load is known, because the number of people decides how many are needed."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, fourth step",
+          "shape": {
+            "x": 539,
+            "y": 73,
+            "w": 140,
+            "h": 44
+          },
+          "rationale": "Size each exit last. The load has to be shared among a known number of exits."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "width",
+          "label": "Size each exit"
+        },
+        {
+          "id": "load",
+          "label": "Find occupant load"
+        },
+        {
+          "id": "codes",
+          "label": "Confirm the codes"
+        },
+        {
+          "id": "number",
+          "label": "Count the exits"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "codes": "1",
+        "load": "2",
+        "number": "3",
+        "width": "4"
+      }
+    },
+    "explanation": "The adopted codes and editions tell the designer which factors to use. Those factors give the occupant load. The load decides how many exits are needed, and only then can the load be divided among the exits to size each one.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "xxiii",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "183",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "184",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "189",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "493",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2311",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A training center for adult sailors will have four spaces, each classified on its own. They are a classroom for 28 adults, a dining hall for 150, a gallery of ship models for 90 visitors, and a store that sells rope and tools to the public. Place each space in its 2021 IBC occupancy group. One group will stay empty.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-3-sailor-groups.svg",
+      "alt": "Chart with two columns, occupancy group and space. The five rows are Group A-2, assembly; Group A-3, assembly; Group B, business; Group E, educational; and Group M, mercantile. The space column is empty.",
+      "width": 700,
+      "height": 350,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Row 1, Group A-2",
+          "shape": {
+            "x": 430,
+            "y": 67,
+            "w": 220,
+            "h": 42
+          },
+          "rationale": "The dining hall. Group A-2 covers assembly for food and drink."
+        },
+        {
+          "id": "2",
+          "label": "Row 2, Group A-3",
+          "shape": {
+            "x": 430,
+            "y": 122,
+            "w": 220,
+            "h": 42
+          },
+          "rationale": "The gallery. Museums and exhibition spaces for a crowd this size are in Group A-3."
+        },
+        {
+          "id": "3",
+          "label": "Row 3, Group B",
+          "shape": {
+            "x": 430,
+            "y": 177,
+            "w": 220,
+            "h": 42
+          },
+          "rationale": "The classroom. Teaching adults past 12th grade is a business use in a room for 28."
+        },
+        {
+          "id": "4",
+          "label": "Row 4, Group E",
+          "shape": {
+            "x": 430,
+            "y": 232,
+            "w": 220,
+            "h": 42
+          },
+          "rationale": "This row stays empty. Group E is for teaching through 12th grade, and these students are adults."
+        },
+        {
+          "id": "5",
+          "label": "Row 5, Group M",
+          "shape": {
+            "x": 430,
+            "y": 287,
+            "w": 220,
+            "h": 42
+          },
+          "rationale": "The store. Group M covers the display and sale of goods to the public."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "class",
+          "label": "Adult classroom, 28"
+        },
+        {
+          "id": "store",
+          "label": "Rope and tool store"
+        },
+        {
+          "id": "gallery",
+          "label": "Model gallery, 90"
+        },
+        {
+          "id": "dining",
+          "label": "Dining hall, 150"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "dining": "1",
+        "gallery": "2",
+        "class": "3",
+        "store": "5"
+      }
+    },
+    "explanation": "Classify by the activity and the people, not by the room name. Assembly for eating is A-2, and an exhibition crowd is A-3. The classroom is the trap. Group E stops at 12th grade, so a room this size for teaching adults is a business use. Selling goods to the public is Group M.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.3, 303.4 and 304.1",
+        "statement": "Dining is A-2; museums and exhibition halls are A-3; education above 12th grade is Group B.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-2",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "305.1",
+        "statement": "Group E covers education through 12th grade.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-3",
+        "confirmedOn": "2026-12-22"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "309.1",
+        "statement": "Group M covers the display and sale of goods.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-9",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "66",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "67",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "69",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "70",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "78",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 303.3, 303.4 and 304.1, printed page 3-2",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 305.1, printed page 3-3",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 309.1, printed page 3-9",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Groups checked in IBC chapter 3."
+    }
+  },
+  {
+    "id": "EC-2312",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A bridge club wants the second floor of a building with no sprinklers. Many members use wheelchairs or walkers. The floor has two enclosed exit stairs and one ordinary passenger elevator with no backup power. The club's manager says the elevator solves the problem of getting everyone out. How should the first life safety review treat the elevator?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Count it as one of the exits, because it is the only step-free route",
+        "rationale": "It is step-free on a normal day, but an ordinary elevator cannot be relied on during a fire."
+      },
+      {
+        "id": "b",
+        "text": "Count it for wheelchair users only, if staff are trained to run it",
+        "rationale": "Training does not protect the car, the shaft or the power supply. It does not make the elevator a way out."
+      },
+      {
+        "id": "c",
+        "text": "Leave it out, and plan for wheelchair users to use the first floor",
+        "rationale": "This gives some members less than others and avoids the question of how they could leave the second floor."
+      },
+      {
+        "id": "d",
+        "text": "Leave it out, and look for a protected way out for people who cannot use stairs",
+        "rationale": "The floor still needs an accessible way out that works in a fire, such as a stair with a protected waiting space."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "An ordinary elevator serves daily access, but it may stop or be unsafe in a fire, so it is not counted as a way out. The review must show how a person who cannot use stairs will leave, for example from a protected waiting space at an exit stair. The answer can affect the plan and even the choice of floor, so it belongs in the first review.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "146",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "177",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "178",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "180",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1003.7, printed page 10-2",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1009.2 and 1009.3.3, printed page 10-10",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2313",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A client plans an axe-throwing venue with lanes, a bar and room for about 130 people. The adopted building code does not name this use anywhere. The designer has to propose an occupancy classification before the lease is signed. What should the proposal be based on?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The listed use closest to it in hazard and crowd, confirmed by the code official",
+        "rationale": "Comparing hazards follows the code's own method, and the official has the authority to decide."
+      },
+      {
+        "id": "b",
+        "text": "The land use category that the zoning ordinance gives the site",
+        "rationale": "Zoning controls where a use may go. It does not measure the risk to the people inside."
+      },
+      {
+        "id": "c",
+        "text": "The classification of the last tenant, kept until the lease is signed",
+        "rationale": "The old class reflects the old use. If it is wrong for this crowd, the client learns too late."
+      },
+      {
+        "id": "d",
+        "text": "The risk category that the client's insurer uses for similar venues",
+        "rationale": "An insurer rates its own losses. Its categories have no standing under the building code."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "When a use is not named, the code places it in the group whose fire and life safety hazards it most resembles. The designer compares activity, crowd and hazards with listed uses, proposes the closest match, and asks the code official to confirm it early. Every later step in the research depends on this answer.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "63",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 302.1, printed page 3-1",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 104.1, printed page 1-2",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2314",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A grange hall is adding a platform lift. The city's building code, based on the 2021 IBC, refers to a national standard for lifts. On one detail of the upper landing, the code and the standard ask for different things, and the project cannot do both. The installer says that the standard should win. Which requirement should the design follow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The standard's, because it was written by specialists in lifts",
+        "rationale": "Specialist knowledge does not rank a standard above the code that refers to it."
+      },
+      {
+        "id": "b",
+        "text": "The stricter of the two, because the stricter rule always governs",
+        "rationale": "This is a common habit when two adopted codes overlap. Here the code itself says which document applies."
+      },
+      {
+        "id": "c",
+        "text": "The building code's, because the standard takes its force from the code",
+        "rationale": "The code calls up the standard, so the code's own requirement applies where they conflict."
+      },
+      {
+        "id": "d",
+        "text": "The newer of the two, because it reflects more recent research",
+        "rationale": "The date of a document does not settle the conflict. The adopted code does."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A referenced standard has force because the code calls for it. Where the two conflict, the 2021 IBC says that its own provisions apply. The rest of the standard still has to be met, and the conflict should be noted in the code summary.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "27",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 102.4 and 102.4.1, printed page 1-2",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2315",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A client is opening a sauna studio. The client hands the designer a new guide from a trade association and asks for the project to follow it. The city has not adopted the guide, and none of the city's codes refers to it. How should the designer list the guide in the first code summary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As a code requirement, because it is published and covers this use",
+        "rationale": "Publication does not make a guide law. No adopted code calls for it."
+      },
+      {
+        "id": "b",
+        "text": "As a goal chosen by the client, listed apart from the code requirements",
+        "rationale": "The client wants it, so it matters, but only the client and not the code official can require it."
+      },
+      {
+        "id": "c",
+        "text": "As a replacement for any building code rules that it covers in more detail",
+        "rationale": "The adopted codes still apply in full. A trade guide cannot replace them."
+      },
+      {
+        "id": "d",
+        "text": "Not at all, because a project should follow only the adopted codes",
+        "rationale": "The client asked for it. Leaving it out loses a real project requirement."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A standard or guide has no legal force by itself. It becomes law when a jurisdiction adopts it or an adopted code refers to it. The client may still choose to follow it. Listing it separately shows everyone which items the code official will enforce and which ones the client can change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2316",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A federal agency owns a dam and is building its own visitor center beside it. The site lies inside a city that enforces a building code with local amendments. The designer has worked only on private projects. What is the BEST way to find out which building requirements apply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the city's code and amendments, because the site is inside the city",
+        "rationale": "Location settles the jurisdiction for a private project. A federal agency sets the rules for its own buildings."
+      },
+      {
+        "id": "b",
+        "text": "Use the state's code, because a state outranks a city on public buildings",
+        "rationale": "The owner is a federal agency, so neither the state nor the city sets the requirements by default."
+      },
+      {
+        "id": "c",
+        "text": "Use only federal accessibility rules, because no building code will apply",
+        "rationale": "Agencies also set fire safety and construction requirements, often by using model codes."
+      },
+      {
+        "id": "d",
+        "text": "Ask the agency which codes and criteria it uses and who reviews the design",
+        "rationale": "The agency that owns the building sets and enforces its requirements, so it is the right source."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A federal agency regulates the construction of its own buildings, which are not strictly subject to state and local codes. Many agencies use the same model codes with their own additions, so the designer has to ask which editions and criteria apply and who will review the drawings.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "22",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2317",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A listening bar wants a glass wall where the adopted code requires a fire-rated one. The product is new, and nothing in the code describes this kind of assembly. The maker has test reports from an independent laboratory. The design depends on the wall. What should the designer do before developing the plan around it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Send the test reports to the code official and ask for approval as an alternative",
+        "rationale": "The code allows alternatives that are shown to be equal, and approval is the official's decision."
+      },
+      {
+        "id": "b",
+        "text": "Drop the product, because a code does not allow what it does not describe",
+        "rationale": "The code does not bar new products. It asks for proof and approval."
+      },
+      {
+        "id": "c",
+        "text": "Use the product, because laboratory reports already show that it complies",
+        "rationale": "The reports are evidence. The code official still decides whether they show equal performance."
+      },
+      {
+        "id": "d",
+        "text": "Have the client accept the risk in writing, then use the product",
+        "rationale": "The client cannot waive a requirement that protects the public."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Building codes leave room for new materials and methods, but the code official must approve them. The official looks for evidence that the alternative performs at least as well as what the code describes, and test reports are the usual evidence. Asking early protects a plan that depends on the answer.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "10",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "11",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 104.11, printed page 1-3",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 104.11.1 and 104.11.2, printed page 1-4",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2318",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A stamp dealers' club is looking at a one-story hall. The site plan shows four doors to the outside. Assume that the doors themselves meet the code and that nothing on the site will change. Which door should NOT be counted as part of a complete way out of the building? Select its marker.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-3-stamp-hall.svg",
+      "alt": "Site plan of a one-story hall with a street and sidewalk along the bottom. Door 1 is in the left wall and opens to a side passage that runs down to the sidewalk. Door 2 is in the top wall and opens to a yard 20 feet deep, enclosed on its three other sides by a solid 8-foot wall with no gate. Door 3 is in the right wall and opens to a parking lot that is open to the street. Door 4 is in the bottom wall and opens toward the sidewalk.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Marker 1, door in the left wall",
+          "shape": {
+            "x": 203,
+            "y": 198,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The side passage leads to the sidewalk, so people can reach the street."
+        },
+        {
+          "id": "2",
+          "label": "Marker 2, door in the top wall",
+          "shape": {
+            "x": 243,
+            "y": 161,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The yard has a solid wall on three sides and no gate, so this route never reaches the street."
+        },
+        {
+          "id": "3",
+          "label": "Marker 3, door in the right wall",
+          "shape": {
+            "x": 424,
+            "y": 268,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The parking lot is open to the street, so people can walk clear of the building."
+        },
+        {
+          "id": "4",
+          "label": "Marker 4, door in the bottom wall",
+          "shape": {
+            "x": 313,
+            "y": 330,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "This door opens toward the public sidewalk."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "A means of egress does not end at the outside of the building. It must continue, without obstruction, to a public way such as a street. The yard is closed on three sides and is too small to move well away from the building, so people who use that door are trapped beside the fire.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "143",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "144",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "146",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "170",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1028.5, printed page 10-43",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2319",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A whale-watching company is renting an office floor. It includes a lunchroom with tables and a training room with rows of loose chairs. For the occupant load, a junior designer divided the whole floor by the code's factor for business areas, because the floor is classified as Group B. No reduction has been approved. What correction does the calculation need?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None, because one occupancy class takes one load factor",
+        "rationale": "The table of factors is arranged by function. A single class can contain several functions."
+      },
+      {
+        "id": "b",
+        "text": "Use the assembly factor for the whole floor, because it is the most cautious",
+        "rationale": "This would greatly overstate the number of people in the desk areas and call for exits that are not needed."
+      },
+      {
+        "id": "c",
+        "text": "Work out the lunchroom and training room with factors for their own uses",
+        "rationale": "Each function has its own factor. The results are added to the load of the desk areas."
+      },
+      {
+        "id": "d",
+        "text": "Leave out the lunchroom, because its users are already counted at their desks",
+        "rationale": "The overlap may be real, but leaving people out is a reduction, and nobody has approved one."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Load factors follow what people do in each space, not the occupancy class of the floor. Rooms with tables or rows of chairs hold many more people for their size than desk areas do. One business factor would understate the load, and with it the exits and toilets.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "107",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.3 and 1004.5, printed page 10-3",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Blind answer matched; cited pages opened and confirmed."
+    }
+  },
+  {
+    "id": "EC-2320",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A craft store wants to fill an 11,000 square foot, one-story building of Type VB construction. It was a tile warehouse (Group S-2) and has no sprinklers. In the 2021 IBC, the allowable area for this type is 13,500 square feet for S-2 without sprinklers. For a store, it is 9,000 without sprinklers and 36,000 with them. The site earns no extra area. The structure will stay as it is, and no fire walls will be added. What should the designer tell the client?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The store fits, because the building is already legal at this size",
+        "rationale": "It was legal for low-hazard storage. A store has a smaller limit in the same building."
+      },
+      {
+        "id": "b",
+        "text": "The store fits only if sprinklers are installed throughout the building",
+        "rationale": "At 11,000 square feet, it is over the 9,000 limit without sprinklers and well under the 36,000 limit with them."
+      },
+      {
+        "id": "c",
+        "text": "The store fits if the plan adds another exit and wider aisles",
+        "rationale": "Better exits help people leave, but they do not raise the allowable area."
+      },
+      {
+        "id": "d",
+        "text": "The store does not fit, because Type VB construction cannot hold a store",
+        "rationale": "Type VB can hold a store. The limit is on the area."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Allowable area depends on the occupancy, the construction type and sprinklers. The building was within the limit as a tile warehouse. As a store, it is 2,000 square feet over the limit unless it has sprinklers throughout. Fire walls can also split a large building into smaller ones, but this project will not add any. The cost of the system belongs in the lease decision, before any planning starts.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 506.2",
+        "statement": "One-story Type VB: S-2 without sprinklers 13,500 sq ft; Group M 9,000 sq ft without sprinklers and 36,000 with them.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-8",
+        "confirmedOn": "2026-12-22"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "131",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "132",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 506.2.1, printed page 5-6",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 506.2, printed page 5-8",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2321",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A map dealer and a violin school lease two suites of about equal size on one floor. The dealer's suite needs two ways out. It has one door to the corridor. The only other door leads into the violin school, which has its own door to the stairs. The school locks up at 5 p.m., and the dealer stays open until 9. The dealer asks how to use that door as the second way out. What should the designer say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It can be used if the school signs an agreement to leave its doors unlocked",
+        "rationale": "A promise can be broken or end with the lease, and the route would still run through a neighbor of equal size."
+      },
+      {
+        "id": "b",
+        "text": "It can be used if lighted exit signs mark the route through the school",
+        "rationale": "Signs show a route. They do not keep it open or make it part of the dealer's own way out."
+      },
+      {
+        "id": "c",
+        "text": "It can be used until 5 p.m., with fewer customers allowed after that",
+        "rationale": "The suite needs two dependable ways out whenever it is open, and this route is not allowed at any hour."
+      },
+      {
+        "id": "d",
+        "text": "It cannot be used, so the suite needs another route that avoids the school",
+        "rationale": "A required way out may not depend on passing through a neighboring tenant of similar size."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Each tenant needs access to its required exits without passing through a neighbor's space. The neighbor controls its own locks, furniture and hours, and may move out. The dealer needs a second route that stays under the building's control, such as another door to the shared corridor, if the two doors can be placed far enough apart.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "169",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1016.2 and 1016.2.1, printed page 10-31",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "IBC 1016.2.1 and its size exception opened; equal suites rule the exception out."
+    }
+  }
+]

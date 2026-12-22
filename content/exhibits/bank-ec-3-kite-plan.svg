@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect x="0" y="0" width="700" height="470" fill="#fff"/>
+<rect x="75" y="35" width="550" height="400" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<g stroke="#1d2624" stroke-width="4" fill="none">
+<path d="M75 210H625M75 245H625M345 35V210M500 35V210M270 245V435M428 245V435M485 245V435"/></g>
+<g stroke="#f4f6f5" stroke-width="9">
+<path d="M190 35H220M280 210H300M440 210H460M515 210H535M230 245H250M290 245H310M446 245H466M505 245H525M75 218V238M625 218V238M625 380V400"/></g>
+<g stroke="#1d2624" stroke-width="1.5" fill="none">
+<path d="M190 35V5A30 30 0 0 1 220 35"/>
+<path d="M280 210V190A20 20 0 0 1 300 210"/>
+<path d="M440 210V190A20 20 0 0 1 460 210"/>
+<path d="M515 210V190A20 20 0 0 1 535 210"/>
+<path d="M250 245V265A20 20 0 0 1 230 245"/>
+<path d="M290 245V265A20 20 0 0 0 310 245"/>
+<path d="M446 245V265A20 20 0 0 0 466 245"/>
+<path d="M505 245V225A20 20 0 0 1 525 245"/>
+<path d="M75 238H55A20 20 0 0 1 75 218"/>
+<path d="M625 238H645A20 20 0 0 0 625 218"/>
+<path d="M625 400H645A20 20 0 0 0 625 380"/></g>
+<g text-anchor="middle">
+<text x="210" y="95" font-weight="600">Kite shop</text><text x="210" y="116">1,900 gross</text>
+<text x="422" y="62" font-weight="600">Classroom</text><text x="422" y="82">1,080 net</text>
+<text x="563" y="62" font-weight="600">Office</text><text x="563" y="82">900 gross</text>
+<text x="350" y="233" font-size="14">Corridor</text>
+<text x="172" y="300" font-weight="600">Kite workshop</text><text x="172" y="320">1,500 net</text>
+<text x="349" y="300" font-weight="600">Stock room</text><text x="349" y="320">1,200 gross</text>
+<text x="456" y="340" font-size="14">Toilets</text>
+<text x="555" y="300" font-weight="600">Talk hall</text>
+<text x="350" y="461" font-size="14">Room areas in square feet</text></g>
+</svg>

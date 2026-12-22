@@ -1,0 +1,18 @@
+[
+  {
+    "id": "VG-213",
+    "title": "A kite society moves indoors",
+    "scenario": [
+      "A kite flyers' society for adults is leasing a one-story building with a floor area of 8,800 square feet. The building has no sprinklers. The city has adopted the 2021 International Building Code without amendments. Everyone who comes to the building is an adult.",
+      "The program includes a kite shop, a classroom, a kite workshop, an office, a stock room and a talk hall. A corridor links the rooms.",
+      "The talk hall measures 1,050 square feet inside its walls. That includes a 70 square foot closet for storing chairs. The hall will be used in three ways at different times: evening talks with rows of loose chairs, craft classes at tables and chairs, and kite exhibitions with the chairs put away. No food or drink will be served.",
+      "The chart gives the floor area per person that the code sets for uses in this building."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-ec-3-kite-factors.svg",
+      "alt": "Chart of floor area per person in square feet, 2021 IBC. Crowd on loose chairs with no tables, 7 net. Crowd at tables and chairs, 15 net. Classroom, 20 net. Exhibit gallery, 30 net. Vocational workshop, 50 net. Office, 150 gross. Stock room, 300 gross.",
+      "width": 700,
+      "height": 350
+    }
+  }
+]

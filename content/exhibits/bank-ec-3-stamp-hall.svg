@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect x="0" y="0" width="700" height="470" fill="#fff"/>
+<rect x="0" y="405" width="700" height="65" fill="#e3e7e5"/><path d="M0 405H700" stroke="#7b8984" stroke-width="2"/>
+<text x="350" y="444" text-anchor="middle" font-weight="600">Street and sidewalk (public)</text>
+<rect x="15" y="40" width="95" height="365" fill="#d5dad8"/><text x="62" y="225" text-anchor="middle" font-size="14">Neighbor</text>
+<rect x="190" y="150" width="290" height="225" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<text x="335" y="255" text-anchor="middle" font-weight="600">Stamp hall</text>
+<path d="M190 150V44H480V150" fill="none" stroke="#1d2624" stroke-width="7"/>
+<text x="335" y="72" text-anchor="middle">Yard, 20 feet deep</text><text x="335" y="93" text-anchor="middle" font-size="14">Solid 8-foot walls, no gate</text>
+<text x="150" y="70" text-anchor="middle">Side</text><text x="150" y="88" text-anchor="middle">passage</text>
+<path d="M150 395V345M142 356L150 345L158 356M142 384L150 395L158 384" fill="none" stroke="#7b8984" stroke-width="2"/>
+<rect x="500" y="40" width="185" height="365" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="600" y="75" text-anchor="middle">Parking lot</text>
+<text x="600" y="95" text-anchor="middle" font-size="14">open to the street</text>
+<g stroke="#7b8984" stroke-width="1.5"><path d="M620 130H685M620 170H685M620 210H685M620 250H685M620 290H685"/></g>
+<path d="M592 395V345M584 356L592 345L600 356M584 384L592 395L600 384" fill="none" stroke="#7b8984" stroke-width="2"/>
+<g stroke="#f4f6f5" stroke-width="9"><path d="M250 150H280M190 200V230M480 270V300M320 375H350"/></g>
+<g stroke="#1d2624" stroke-width="1.5" fill="none">
+<path d="M250 150V120A30 30 0 0 1 280 150"/><path d="M190 200H160A30 30 0 0 0 190 230"/>
+<path d="M480 270H510A30 30 0 0 1 480 300"/><path d="M320 375V405A30 30 0 0 0 350 375"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 200" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect x="0" y="0" width="700" height="200" fill="#fff"/>
+<g fill="#f4f6f5" stroke="#1d2624" stroke-width="2"><rect x="15" y="60" width="150" height="70"/><rect x="188" y="60" width="150" height="70"/><rect x="361" y="60" width="150" height="70"/><rect x="534" y="60" width="150" height="70"/></g>
+<g fill="none" stroke="#1d2624" stroke-width="2"><path d="M166 95H186M179 89L186 95L179 101M339 95H359M352 89L359 95L352 101M512 95H532M525 89L532 95L525 101"/></g>
+<g text-anchor="middle" font-weight="600"><text x="90" y="44">First</text><text x="263" y="44">Second</text><text x="436" y="44">Third</text><text x="609" y="44">Fourth</text></g>
+<text x="350" y="172" text-anchor="middle">Each step needs the result of the step before it.</text>
+</svg>

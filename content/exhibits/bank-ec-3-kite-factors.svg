@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect x="0" y="0" width="700" height="350" fill="#fff"/>
+<text x="20" y="32" font-size="18" font-weight="600">Floor area per person, 2021 IBC (uses in this building)</text>
+<rect x="20" y="48" width="660" height="36" fill="#e8ecea"/>
+<g fill="none" stroke="#7b8984" stroke-width="1.5"><rect x="20" y="48" width="660" height="288"/>
+<path d="M20 84H680M20 120H680M20 156H680M20 192H680M20 228H680M20 264H680M20 300H680M430 48V336"/></g>
+<g font-weight="600"><text x="36" y="72">How the space is used</text><text x="446" y="72">Square feet per person</text></g>
+<text x="36" y="108">Crowd on loose chairs, no tables</text><text x="446" y="108">7 net</text>
+<text x="36" y="144">Crowd at tables and chairs</text><text x="446" y="144">15 net</text>
+<text x="36" y="180">Classroom</text><text x="446" y="180">20 net</text>
+<text x="36" y="216">Exhibit gallery</text><text x="446" y="216">30 net</text>
+<text x="36" y="252">Vocational workshop</text><text x="446" y="252">50 net</text>
+<text x="36" y="288">Office</text><text x="446" y="288">150 gross</text>
+<text x="36" y="324">Stock room</text><text x="446" y="324">300 gross</text>
+</svg>

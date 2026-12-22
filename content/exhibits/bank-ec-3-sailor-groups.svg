@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#1d2624">
+<rect x="0" y="0" width="700" height="350" fill="#fff"/>
+<rect x="20" y="20" width="660" height="40" fill="#e8ecea"/>
+<g fill="none" stroke="#7b8984" stroke-width="1.5"><rect x="20" y="20" width="660" height="315"/><path d="M20 60H680M20 115H680M20 170H680M20 225H680M20 280H680M400 20V335"/></g>
+<g font-weight="600"><text x="36" y="46">Occupancy group, 2021 IBC</text><text x="416" y="46">Space</text></g>
+<text x="36" y="93">Group A-2, assembly</text><text x="36" y="148">Group A-3, assembly</text><text x="36" y="203">Group B, business</text><text x="36" y="258">Group E, educational</text><text x="36" y="313">Group M, mercantile</text>
+</svg>
