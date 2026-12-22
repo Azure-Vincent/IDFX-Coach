@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="460" fill="#ffffff"/>
+<text x="350" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2624">County records building, public floor</text>
+<g fill="none" stroke="#1d2624" stroke-width="6">
+<path d="M310 420H30V44H670V420H390"/>
+</g>
+<g fill="none" stroke="#1d2624" stroke-width="4">
+<path d="M30 140H100M132 140H240M272 140H430M462 140H620M652 140H670"/>
+<path d="M30 200H300V310H230V420"/>
+<path d="M670 200H400V310H470V420"/>
+<path d="M225 44V140M285 44V140M415 44V140M480 44V140"/>
+</g>
+<g fill="none" stroke="#1d2624" stroke-width="1.5">
+<path d="M100 140V108A32 32 0 0 1 132 140"/><path d="M272 140V108A32 32 0 0 0 240 140"/><path d="M430 140V108A32 32 0 0 1 462 140"/><path d="M652 140V108A32 32 0 0 0 620 140"/>
+<path d="M310 420V380A40 40 0 0 1 350 420M390 420V380A40 40 0 0 0 350 420"/>
+</g>
+<g font-size="14" fill="#1d2624" text-anchor="middle">
+<text x="190" y="90">Vault</text><text x="255" y="72">WC</text><text x="447" y="72">WC</text><text x="575" y="72">Map Room</text>
+<text x="150" y="176">West hall</text><text x="545" y="176">East hall</text>
+<text x="350" y="338">Lobby</text>
+<text x="350" y="444">Public entrance</text>
+<text x="130" y="260">Offices</text><text x="600" y="380">Offices</text>
+</g>
+<g stroke="#1d2624" stroke-width="1.5"><path d="M88 140V98M350 140V118M596 140V120M400 255H425M230 365H205"/></g>
+<g fill="#1d2624"><circle cx="88" cy="140" r="5"/><circle cx="350" cy="140" r="5"/><circle cx="596" cy="140" r="5"/><circle cx="400" cy="255" r="5"/><circle cx="230" cy="365" r="5"/></g>
+</svg>

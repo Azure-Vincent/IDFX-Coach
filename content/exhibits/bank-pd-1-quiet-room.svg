@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="460" fill="#ffffff"/>
+<text x="350" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2624">Mail sorting plant, part plan</text>
+<rect x="14" y="40" width="82" height="350" fill="#e6eae9"/>
+<text x="54" y="255" text-anchor="middle" font-size="14" fill="#1d2624">Truck</text><text x="54" y="273" text-anchor="middle" font-size="14" fill="#1d2624">court</text>
+<rect x="100" y="396" width="560" height="50" fill="#f4f6f5" stroke="#7b8984" stroke-dasharray="4 3"/>
+<text x="380" y="426" text-anchor="middle" font-size="14" fill="#1d2624">Planted garden, no vehicles</text>
+<path d="M100 40H660V390H100Z" fill="#ffffff" stroke="#1d2624" stroke-width="7"/>
+<g stroke="#1d2624" stroke-width="4" fill="none">
+<path d="M100 200H150M182 200H330M362 200H580M612 200H660"/>
+<path d="M100 240H128M160 240H280M312 240H408M440 240H660"/>
+<path d="M230 240V390M370 240V390M530 240V296M530 328V390"/>
+<path d="M230 100V200M100 100H230M530 100V200M530 100H660"/>
+</g>
+<g stroke="#1d2624" stroke-width="1.5" fill="none">
+<path d="M150 200V168A32 32 0 0 1 182 200"/><path d="M330 200V168A32 32 0 0 1 362 200"/><path d="M580 200V168A32 32 0 0 1 612 200"/>
+<path d="M128 240V272A32 32 0 0 0 160 240"/><path d="M280 240V272A32 32 0 0 0 312 240"/><path d="M408 240V272A32 32 0 0 0 440 240"/>
+<path d="M530 296H562A32 32 0 0 1 530 328"/>
+</g>
+<g fill="#ffffff" stroke="#1d2624" stroke-width="1.2"><rect x="255" y="386.500" width="90" height="7"/><rect x="395" y="386.500" width="110" height="7"/><rect x="555" y="386.500" width="85" height="7"/><rect x="96.500" y="118" width="7" height="64"/></g>
+<g font-size="14" fill="#1d2624" text-anchor="middle">
+<text x="380" y="100">Sorting hall</text><text x="380" y="120">(loud, conveyors running)</text>
+<text x="450" y="226">Staff corridor</text>
+<text x="165" y="330">Lockers</text>
+<text x="450" y="330">Training room</text>
+</g>
+</svg>

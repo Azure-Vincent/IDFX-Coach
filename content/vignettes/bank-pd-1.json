@@ -1,0 +1,18 @@
+[
+ {
+  "id": "VG-221",
+  "title": "Canyon shuttle hall",
+  "scenario": [
+   "A park operator is renovating a one-room shuttle hall where visitors board buses to two canyons. Buses leave from a west bay and an east bay at opposite ends of the building, and neither bay can be seen from the other. Most riders are visiting for the first time. The operator also runs three similar halls and will renovate them over the next three years.",
+   "In July, staff asked 120 riders why they had missed a bus. The exhibit shows their answers and the names now in use for the two bays. Boarding is announced only by loudspeaker. The hall is noisy when it is full.",
+   "The hall is open all night, with no staff from 10 p.m. to 5 a.m. Riders drop wet packs, boots and climbing gear on the benches, and the last set of cushioned seats was torn and stained within two years.",
+   "The operator's brand guide fixes the logo, the typeface and two park colors. It does not mention furniture, but the marketing director admires the leather lounge chairs in a nearby lodge."
+  ],
+  "exhibit": {
+   "file": "exhibits/bank-pd-1-shuttle-records.svg",
+   "alt": "Two records. The first is a bar chart titled Why riders missed a bus, July, 120 riders asked: waited at the wrong bay 68, did not notice the call 29, arrived after departure 15, other 8. The second is a table of names in use for the two bays. Website: Rim Line for the west bay, River Line for the east bay. Ticket: Route 1 and Route 2. Sign over the bay door: Sunset Canyon and Falls Canyon. Loudspeaker call: Orange bus and Green bus.",
+   "width": 700,
+   "height": 430
+  }
+ }
+]

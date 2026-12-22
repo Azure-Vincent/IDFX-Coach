@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="440" fill="#ffffff"/>
+<rect x="12" y="14" width="216" height="412" fill="#f4f6f5" stroke="#7b8984"/>
+<text x="24" y="40" font-size="16" font-weight="600" fill="#1d2624">Brand sheet</text>
+<text x="24" y="68" font-size="14" font-weight="600" fill="#1d2624">Fixed rules</text>
+<g font-size="14" fill="#1d2624">
+<text x="24" y="90">Logo: clear space on all</text>
+<text x="24" y="108">sides at least as deep as</text>
+<text x="24" y="126">the logo is tall</text>
+<text x="24" y="238">Menu board: dark letters</text>
+<text x="24" y="256">on a white field</text>
+</g>
+<rect x="72" y="138" width="96" height="66" fill="none" stroke="#7b8984" stroke-dasharray="4 3"/>
+<rect x="94" y="160" width="52" height="22" fill="#1d2624"/>
+<text x="120" y="176" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">LOAF</text>
+<line x1="24" y1="278" x2="216" y2="278" stroke="#7b8984"/>
+<text x="24" y="308" font-size="14" font-weight="600" fill="#1d2624">Each store chooses</text>
+<g font-size="14" fill="#1d2624">
+<text x="24" y="330">Tile size and pattern</text>
+<text x="24" y="350">Pendant light style</text>
+<text x="24" y="370">Counter front finish</text>
+<text x="24" y="390">Shelf length and finish</text>
+</g>
+<text x="465" y="32" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2624">Service wall, proposed elevation</text>
+<rect x="246" y="46" width="440" height="350" fill="#ffffff" stroke="#1d2624" stroke-width="3"/>
+<!-- tile, herringbone area -->
+<defs><pattern id="t" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 10L10 0L20 10M0 20L10 10L20 20" fill="none" stroke="#7b8984" stroke-width="1"/></pattern></defs>
+<rect x="248" y="250" width="436" height="50" fill="url(#t)"/>
+<line x1="248" y1="250" x2="684" y2="250" stroke="#1d2624"/>
+<!-- counter -->
+<rect x="266" y="300" width="400" height="94" fill="#e6eae9" stroke="#1d2624" stroke-width="2"/>
+<rect x="258" y="292" width="416" height="10" fill="#1d2624"/>
+<!-- logo -->
+<rect x="300" y="146" width="110" height="46" fill="#1d2624"/>
+<text x="355" y="180" text-anchor="middle" font-size="32" font-weight="600" fill="#ffffff">LOAF</text>
+<!-- shelf -->
+<rect x="266" y="206" width="158" height="8" fill="#7b8984" stroke="#1d2624"/>
+<path d="M282 214v12M408 214v12" stroke="#1d2624" stroke-width="2"/>
+<!-- menu -->
+<rect x="480" y="136" width="160" height="96" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="494" y="160" font-size="14" fill="#1d2624">Rye</text><text x="494" y="184" font-size="14" fill="#1d2624">Seeded</text><text x="494" y="208" font-size="14" fill="#1d2624">Milk bread</text>
+<text x="626" y="160" text-anchor="end" font-size="14" fill="#1d2624">7</text><text x="626" y="184" text-anchor="end" font-size="14" fill="#1d2624">8</text><text x="626" y="208" text-anchor="end" font-size="14" fill="#1d2624">6</text>
+<!-- pendants -->
+<g stroke="#1d2624" fill="#e6eae9"><path d="M450 47v26" fill="none"/><circle cx="450" cy="84" r="11"/><path d="M560 47v20" fill="none"/><path d="M546 84L554 67H566L574 84Z"/><path d="M640 47v26" fill="none"/><circle cx="640" cy="84" r="11"/></g>
+<g stroke="#1d2624"><path d="M410 169H432M640 184H648M546 79H519"/></g>
+<text x="465" y="420" text-anchor="middle" font-size="14" fill="#1d2624">Drawn in proportion. Letters mark items.</text>
+</svg>

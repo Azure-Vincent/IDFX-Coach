@@ -1,0 +1,403 @@
+[
+ {
+  "id": "PD-2101", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 1, "skill": "judge", "pool": "mock",
+  "stem": "A company that makes rain jackets is opening its first store. Its founders say, \"We mend things so people can buy less. Customers should sense that within a minute of walking in, without having to read about it.\" All four ideas below fit the budget and the logo rules. Which one BEST carries out the brief?",
+  "options": [
+   {"id": "a", "text": "The company logo, repeated as a large pattern behind the registers", "rationale": "Repeating the logo tells customers whose store it is. It does not show them that the company mends things."},
+   {"id": "b", "text": "An open repair bench near the entrance where staff mend jackets", "rationale": "Customers see the company's main value in action as soon as they enter, and nothing has to be read."},
+   {"id": "c", "text": "A printed history of the company along the way to the fitting rooms", "rationale": "The founders asked for a message that needs no reading, and this one is also placed deep in the store."},
+   {"id": "d", "text": "Walls, shelves and counters all finished in the company's orange", "rationale": "Color helps people recognize the brand, but it says nothing about mending or buying less."}
+  ],
+  "answer": {"optionId": "b"},
+  "explanation": "A brand is more than its logo and colors. Find out what the client wants people to understand, then look for a layout or activity that shows it. Here the value is repair, so putting repair where everyone sees it does more than any graphic.",
+  "usesCodeValue": false,
+  "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 4, Establishing goals (preferred culture and branding)", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2102", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "judge", "pool": "mock",
+  "stem": "A pickle maker is taking a stall in a food hall. The designer is working from a brand manual that is four years old. On a call, the client mentions that a new logo and new colors will launch two months after the stall opens. Drawings for the counter, which carries the logo, go to the millworker in three weeks. What should the designer do FIRST?",
+  "options": [
+   {"id": "a", "text": "Finish the counter from the manual in hand, since it is the only approved one", "rationale": "The manual may be out of date two months after opening. The designer knows this and should raise it before money is spent."},
+   {"id": "b", "text": "Leave all branding off the counter so the client can add it after the launch", "rationale": "This may turn out to be the plan, but it decides for the client that the stall will open with no identity on its counter."},
+   {"id": "c", "text": "Ask the person who controls the brand which identity the stall must open with", "rationale": "Every later choice depends on this answer, and there is still time to get it before the drawings are due."},
+   {"id": "d", "text": "Sketch the counter in the new colors described on the call and price it", "rationale": "A spoken description is not an approved standard. The colors and logo could change before launch."}
+  ],
+  "answer": {"optionId": "c"},
+  "explanation": "Before applying a brand standard, find out whether it is current and who can approve a departure from it. When a change is on the way, get a decision on which version applies. Until then, the branded parts can be drawn as placeholders while work on the rest of the stall continues.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities", "edition": "17 November 2022", "page": "14 to 15", "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2103", "revision": 1, "area": "PD", "task": "PD.1", "type": "hot_spot", "difficulty": 2, "skill": "apply", "pool": "practice",
+  "stem": "A bakery chain's brand sheet separates fixed rules from items that each store may choose. The drawing shows the service wall proposed for a new store. A departure from a fixed rule needs written approval from the brand manager. Which marked item needs that approval if it is built as drawn? Select its marker.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-1-brand-wall.svg",
+   "alt": "Left, a brand sheet. Fixed rules: the logo needs clear space on all sides at least as deep as the logo is tall; the menu board uses dark letters on a white field. Each store chooses: tile size and pattern, pendant light style, counter front finish, shelf length and finish. Right, an elevation of a service wall drawn in proportion. Marker A is the logo, light letters on a dark block 46 units tall. A shelf runs below the logo, 14 units under its lower edge, and the space on its other three sides is more than 46 units. Marker B is a menu board with dark letters on white. Marker C is the row of pendant lights, two round and one cone shaped. Marker D is a band of herringbone tile above the counter.",
+   "width": 700, "height": 440,
+   "targets": [
+    {"id": "A", "label": "Marker A, logo on the wall", "shape": {"x": 432, "y": 152, "w": 34, "h": 34}, "rationale": "The shelf sits much closer to the logo than the height of the logo itself, so the fixed clear space rule is not met."},
+    {"id": "B", "label": "Marker B, menu board", "shape": {"x": 648, "y": 167, "w": 34, "h": 34}, "rationale": "The board has dark letters on a white field, as the fixed rule asks."},
+    {"id": "C", "label": "Marker C, pendant lights", "shape": {"x": 485, "y": 62, "w": 34, "h": 34}, "rationale": "The pendants do not match one another, but pendant style is on the list that each store may choose."},
+    {"id": "D", "label": "Marker D, wall tile", "shape": {"x": 448, "y": 255, "w": 34, "h": 34}, "rationale": "A herringbone pattern is allowed, because tile size and pattern are left to each store."}
+   ]
+  },
+  "answer": {"targetId": "A"},
+  "explanation": "Sort a brand standard into fixed rules and free choices, then check the drawing against the fixed rules only. The shelf crowds the logo. The designer can lower the shelf to restore the clear space or ask the brand manager to approve the departure in writing. The pendants and tile may look unusual, but they are the store's own choices.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities", "edition": "17 November 2022", "page": "15", "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2104", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 3, "skill": "judge", "pool": "mock",
+  "stem": "A fire department is renovating the sleeping rooms at one station. It wants crews to fall back asleep sooner after a night call. The designer has found four sources on lighting for these rooms. Which one deserves the MOST weight in predicting what will happen at this station?",
+  "options": [
+   {"id": "a", "text": "A study in a sleep lab that followed 24 college students over two quiet nights", "rationale": "A lab controls conditions well, but these sleepers were not woken for calls. The result may not carry over to a working station."},
+   {"id": "b", "text": "A study of crews at five working stations, with sleep logged before and after", "rationale": "The people, the setting and the outcome all match this project, and the before record shows what changed."},
+   {"id": "c", "text": "A survey in which 600 designers ranked the sleeping room lighting they prefer", "rationale": "The sample is large, but it measures what designers like, not how anyone slept."},
+   {"id": "d", "text": "A lighting maker's collection of comments from nine stations that bought its lamps", "rationale": "The setting fits, but the maker chose the comments and has a product to sell. Nobody measured sleep."}
+  ],
+  "answer": {"optionId": "b"},
+  "explanation": "Evidence is strongest for a project when it measures the outcome the client cares about, among similar people, in a similar place. A large sample or tight lab control does not make up for a poor match. The lab study can still help explain the field result.",
+  "usesCodeValue": false,
+  "sources": [
+   {"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 1, Environmental Design Research and Evidence-Based Design", "openedOn": "2026-12-22"},
+   {"id": "WEB", "title": "UFC 4-510-01 Design: Military Medical Facilities, with Change 1 (archived edition), glossary", "edition": "2019", "page": "PDF page 422", "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2105", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 3, "skill": "judge", "pool": "mock",
+  "stem": "Over one summer a middle school replaced its classroom lighting, bought quieter furniture, and moved the start of the day 40 minutes later. Reading scores rose the next year. The principal wants the designer's case study to say that the new lighting raised the scores. Which statement does the evidence support?",
+  "options": [
+   {"id": "a", "text": "The new lighting raised the scores and is worth repeating at similar schools.", "rationale": "Two other changes happened at the same time, so the rise cannot be credited to the lighting."},
+   {"id": "b", "text": "The lighting produced about a third of the rise, being one of three changes.", "rationale": "Nothing shows that the three changes had equal effects, or that lighting had any effect."},
+   {"id": "c", "text": "The three changes had no effect, since the school did not test them separately.", "rationale": "Failing to separate the causes leaves the question open. It does not prove that nothing worked."},
+   {"id": "d", "text": "Scores rose after the three changes, and the effect of each one is unknown.", "rationale": "This reports what was seen and claims nothing about which change, if any, was the cause."}
+  ],
+  "answer": {"optionId": "d"},
+  "explanation": "When several things change at once, a before and after comparison cannot show which one mattered. To learn about lighting alone, the school would need to change only the lighting, or compare rooms that differ only in lighting. A designer's case study should not claim more than the data can show.",
+  "usesCodeValue": false,
+  "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 1, Environmental Design Research and Evidence-Based Design", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2106", "revision": 1, "area": "PD", "task": "PD.1", "type": "fill_blank", "difficulty": 2, "skill": "apply", "pool": "practice",
+  "stem": "An indoor water park replaced the flooring around its pools. In the year before the change, staff recorded 75 slips during 150,000 visits. In the year after, they recorded 63 slips during 210,000 visits. The owner wants to report the change fairly, given that attendance grew. By what percentage did the number of slips per 10,000 visits fall?",
+  "answer": {"value": 40, "unit": "percent", "rounding": "Enter a whole number.", "tolerance": 0},
+  "explanation": "Raw counts mislead when the number of visits changes. Turn each count into a rate first, then compare the rates. The raw counts fall by only 16%, which hides most of the improvement. The result is a measured outcome, though it still cannot rule out other causes.",
+  "steps": [
+   "Rate before: 75 / 150,000 x 10,000 = 5.0 slips per 10,000 visits",
+   "Rate after: 63 / 210,000 x 10,000 = 3.0 slips per 10,000 visits",
+   "Drop in the rate: 5.0 - 3.0 = 2.0",
+   "Percentage drop: 2.0 / 5.0 = 0.40, or 40%"
+  ],
+  "usesCodeValue": false,
+  "sources": [
+   {"id": "WEB", "title": "WorkPlace Matters (US General Services Administration)", "page": "23, 26", "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf", "openedOn": "2026-12-22"},
+   {"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 1, Environmental Design Research and Evidence-Based Design", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind calculation matched; cited sources reopened."}
+ },
+ {
+  "id": "PD-2107", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 1, "skill": "judge", "pool": "mock",
+  "stem": "A designer who has worked only on hotels is planning the main sitting room of a nursing home. Many residents have low vision and walk with canes. The first concept borrows four ideas from a hotel lobby. Which idea MOST needs to change for this group of users?",
+  "options": [
+   {"id": "a", "text": "A polished stone floor that reflects the lamps and windows", "rationale": "Glare and reflections can confuse people with low vision, and a slick surface raises the risk of falls."},
+   {"id": "b", "text": "Several small seating groups instead of one large group", "rationale": "Small groups give residents a choice of company and keep the room at the scale of a home."},
+   {"id": "c", "text": "Table lamps and framed art like those found in a house", "rationale": "Familiar, homelike pieces suit a place where people live for a long time."},
+   {"id": "d", "text": "Large shaded windows that look out on a planted garden", "rationale": "Daylight and a view of the outdoors are good for residents, and the shades let staff control glare."}
+  ],
+  "answer": {"optionId": "a"},
+  "explanation": "Two market sectors can share a warm, residential look and still need different finishes. In a nursing home, aging eyes and unsteady walking come first, so floors should be slip resistant and low in reflection. The seating groups, lamps and garden view carry over well.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Nursing Home (WBDG)", "url": "https://www.wbdg.org/article/building-types/health-care-facilities/nursing-home", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2108", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "apply", "pool": "mock",
+  "stem": "An electric utility is refitting its control room, which has six desks. Three shifts keep the room staffed at all hours, so 22 operators of very different builds share the six chairs. The purchasing office suggests the task chair used at headquarters, where each chair has one user for one shift. Which chair should the designer recommend?",
+  "options": [
+   {"id": "a", "text": "The headquarters chair, so the utility stocks one set of spare parts", "rationale": "Shared parts are handy, but the chair was chosen for one person and one shift a day."},
+   {"id": "b", "text": "The headquarters chair, ordered with a thicker cushion for long shifts", "rationale": "A thicker cushion does not make the frame, casters and controls suitable for nonstop use."},
+   {"id": "c", "text": "An executive chair with a heavy frame, a high back and fixed arms", "rationale": "It may look sturdy, but fixed parts will not fit 22 people of different builds."},
+   {"id": "d", "text": "A chair warranted for multiple shifts, with a wide range of adjustment", "rationale": "The warranty matches use at all hours, and the adjustment lets each operator set the chair to fit."}
+  ],
+  "answer": {"optionId": "d"},
+  "explanation": "Both rooms have desks, but the hours of use and the number of users are very different. Many office chairs are warranted for a single shift. Chairs made for multiple-shift use are a separate class. Ask how long a piece is used each day, and by how many people, before copying a standard from another site.",
+  "usesCodeValue": false,
+  "sources": [
+   {"id": "WEB", "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation (guide specification)", "edition": "August 2026", "page": "13 to 14", "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf", "openedOn": "2026-12-22"},
+   {"id": "WEB", "title": "GSA Ergonomic Seat Adjustment Guide", "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2109", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "judge", "pool": "mock",
+  "stem": "A children's hearing center treats patients from 2 to 17 years old. Parents stay with them, and waits often reach 45 minutes. The center wants everyone in the waiting room to have something suitable to do and somewhere suitable to sit. Which plan BEST meets that goal?",
+  "options": [
+   {"id": "a", "text": "A large play structure in the center, with adult chairs along the four walls", "rationale": "This works for young children, but teenagers get neither an activity nor a place of their own."},
+   {"id": "b", "text": "Rows of comfortable adult chairs, with toys and tablets kept at the front desk", "rationale": "Small children get no seats that fit them, and play depends on asking the staff."},
+   {"id": "c", "text": "A play corner, a quieter nook with outlets for teens, and adult seats near both", "rationale": "Each age group has a suitable activity and seat, and parents can stay close to either area."},
+   {"id": "d", "text": "Child-height seats and cartoon murals throughout, plus folding chairs for parents", "rationale": "The whole room is aimed at the youngest patients. Teens and parents have nowhere comfortable to wait."}
+  ],
+  "answer": {"optionId": "c"},
+  "explanation": "In pediatric healthcare the users range from toddlers to near adults, and each patient brings a parent. A theme for small children serves only part of that group. Plan for the full age range and for the adults who wait with them.",
+  "usesCodeValue": false,
+  "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 9, Pediatric Design", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2110", "revision": 1, "area": "PD", "task": "PD.1", "type": "drag_place", "difficulty": 1, "skill": "apply", "pool": "practice",
+  "stem": "A chapel is considering a wool carpet tile. The designer has four findings about its environmental effects and wants to see where in the tile's life each one arises. Place each finding in the stage it belongs to.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-1-life-cycle.svg",
+   "alt": "A row of four boxes joined by arrows, titled Life of a wool carpet tile. From left to right the boxes read: Raw material acquisition, Manufacturing, Use and maintenance, Disposal or reuse. Each box has an empty space for one finding.",
+   "width": 700, "height": 300,
+   "targets": [
+    {"id": "1", "label": "Box 1, first stage in the row", "shape": {"x": 18, "y": 140, "w": 146, "h": 40}, "rationale": "Land for grazing sheep. The wool has to be raised before anything can be made from it."},
+    {"id": "2", "label": "Box 2, second stage in the row", "shape": {"x": 191, "y": 140, "w": 146, "h": 40}, "rationale": "Dye wastewater. Coloring the yarn is part of turning raw wool into a finished tile."},
+    {"id": "3", "label": "Box 3, third stage in the row", "shape": {"x": 364, "y": 140, "w": 146, "h": 40}, "rationale": "Hot-water cleaning. The chapel will clean the installed tile again and again over the years."},
+    {"id": "4", "label": "Box 4, fourth stage in the row", "shape": {"x": 537, "y": 140, "w": 146, "h": 40}, "rationale": "Worn tiles in landfill. This effect comes after the tile has been taken up."}
+   ],
+   "tokens": [
+    {"id": "landfill", "label": "Worn tiles in landfill"},
+    {"id": "dye", "label": "Dye wastewater"},
+    {"id": "graze", "label": "Land for sheep"},
+    {"id": "clean", "label": "Hot-water cleaning"}
+   ]
+  },
+  "answer": {"placements": {"graze": "1", "dye": "2", "clean": "3", "landfill": "4"}},
+  "explanation": "A life cycle assessment follows a product from its raw materials to its disposal or reuse. Laying the findings out by stage shows where the effects build up and what the project can influence. The chapel can change its cleaning method and ask about take-back, but it cannot change how the yarn was dyed.",
+  "usesCodeValue": false,
+  "sources": [
+   {"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 10, Life-Cycle Assessment", "openedOn": "2026-12-22"},
+   {"id": "CG", "title": "The Codes Guidebook for Interiors", "edition": "8th", "page": "536", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2111", "revision": 1, "area": "PD", "task": "PD.1", "type": "fill_blank", "difficulty": 3, "skill": "apply", "pool": "mock",
+  "stem": "A former bowling alley is being gutted for a dance company. The owner's goal is to keep at least 70% of the demolition waste, by weight, out of landfill. The contractor expects 48 tons of waste in all. Three loads have confirmed outlets: 9.5 tons of metal for recycling, 6.2 tons of carpet tile for take-back, and 3.4 tons of doors for reuse. A recycler has turned down another 5 tons of painted ceiling tile. How many MORE tons must find an outlet to meet the goal?",
+  "answer": {"value": 14.5, "unit": "tons", "rounding": "Enter the answer to one decimal place.", "tolerance": 0},
+  "explanation": "Work from the goal back to the gap. Only loads with a confirmed outlet count as kept out of landfill, so the rejected ceiling tile is left out. It is still part of the 48 tons. Setting the target early gives the team time to find outlets before demolition starts.",
+  "steps": [
+   "Goal: 48 x 0.70 = 33.6 tons",
+   "Confirmed: 9.5 + 6.2 + 3.4 = 19.1 tons",
+   "Still needed: 33.6 - 19.1 = 14.5 tons"
+  ],
+  "usesCodeValue": false,
+  "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 10, Building Disposal", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind calculation matched; cited sources reopened."}
+ },
+ {
+  "id": "PD-2112", "revision": 1, "area": "PD", "task": "PD.1", "type": "fill_blank", "difficulty": 3, "skill": "apply", "pool": "mock",
+  "stem": "A radio station set its own goal for recycled content. Its scorecard, made up for this exercise, counts a product's full post-consumer share plus half of its pre-consumer share, by cost. The materials are:\nCeiling panels: $24,000, 40% post-consumer and 20% pre-consumer.\nCarpet: $30,000, 10% post-consumer and 50% pre-consumer.\nMetal studs: $15,000, 30% post-consumer and 24% pre-consumer.\nAll other materials: $51,000, no recycled content.\nWhat percentage of the total material cost counts as recycled content?",
+  "answer": {"value": 24, "unit": "percent", "rounding": "Enter a whole number.", "tolerance": 0},
+  "explanation": "Weight each product by its cost, because a small item with a high recycled share adds little overall. Give the pre-consumer share half credit, as the scorecard says. Then divide by the cost of all materials, including those with no recycled content.",
+  "steps": [
+   "Ceiling panels: 40% + (20% / 2) = 50%; $24,000 x 0.50 = $12,000",
+   "Carpet: 10% + (50% / 2) = 35%; $30,000 x 0.35 = $10,500",
+   "Metal studs: 30% + (24% / 2) = 42%; $15,000 x 0.42 = $6,300",
+   "Counted value: 12,000 + 10,500 + 6,300 = $28,800",
+   "Total cost: 24,000 + 30,000 + 15,000 + 51,000 = $120,000",
+   "Share: 28,800 / 120,000 = 0.24, or 24%"
+  ],
+  "usesCodeValue": false,
+  "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 10, Recycled Materials", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind calculation matched; cited sources reopened."}
+ },
+ {
+  "id": "PD-2113", "revision": 1, "area": "PD", "task": "PD.1", "type": "hot_spot", "difficulty": 2, "skill": "apply", "pool": "mock",
+  "stem": "Workers at a mail sorting plant asked for a room where they can recover from the noise and pace of the sorting hall. The room should be quiet, get daylight, and look out on something natural. Workers must be able to reach it at any time during a shift. The plan shows four empty rooms of similar size. Which room suits the request BEST?",
+  "exhibit": {
+   "file": "exhibits/bank-pd-1-quiet-room.svg",
+   "alt": "Part plan of a mail sorting plant. The loud sorting hall fills the top and middle of the plan. A staff corridor runs left to right below it. A truck court lies outside the left wall. A planted garden with no vehicles lies along the bottom wall. Room A is at the left, between the sorting hall and the corridor, with a door to the corridor and a window to the truck court. Room B is below the corridor, between the lockers and the training room, with a door to the corridor and a window to the garden. Room C is at the right, between the sorting hall and the corridor, with a door to the corridor and no window. Room D is at the lower right, with a window to the garden and one door, which opens from the training room.",
+   "width": 700, "height": 460,
+   "targets": [
+    {"id": "A", "label": "Room A, upper left, beside the truck court", "shape": {"x": 112, "y": 112, "w": 36, "h": 36}, "rationale": "It has daylight, but it looks out on trucks and shares a wall with the loud sorting hall."},
+    {"id": "B", "label": "Room B, below the corridor, between the lockers and training room", "shape": {"x": 282, "y": 310, "w": 36, "h": 36}, "rationale": "It has daylight and a garden view, the corridor separates it from the sorting hall, and its door opens from the corridor."},
+    {"id": "C", "label": "Room C, upper right, between the sorting hall and the corridor", "shape": {"x": 540, "y": 112, "w": 36, "h": 36}, "rationale": "It is easy to reach, but it has no window and shares walls with the sorting hall."},
+    {"id": "D", "label": "Room D, lower right, beyond the training room", "shape": {"x": 590, "y": 325, "w": 36, "h": 36}, "rationale": "The view and the quiet are good, but workers would have to walk through the training room, so it is out of reach during a class."}
+   ]
+  },
+  "answer": {"targetId": "B"},
+  "explanation": "A respite space works when it is calm, linked to nature and easy to use without asking anyone. Check each room against every part of the request. Rooms B and D share the best outlook, but only B can be reached straight from the corridor at any time.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Buildings and health | GSA", "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2114", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 1, "skill": "judge", "pool": "mock",
+  "stem": "A community center is building a kitchen for beginner cooking classes. The instructor often works at the far end of the room and cannot see every cooktop. The center's main worry is a cooktop that is left on after class without anyone noticing. Which choice does the MOST to keep that mistake from causing harm?",
+  "options": [
+   {"id": "a", "text": "Cooktops on a timer that cuts the power when class time ends", "rationale": "The power goes off at the end of class even if every person in the room has missed the mistake."},
+   {"id": "b", "text": "Bright signs over each cooktop with a reminder to turn it off", "rationale": "Signs may prevent some mistakes, but one that is ignored leaves the cooktop on."},
+   {"id": "c", "text": "A closing checklist that the instructor signs after each class", "rationale": "A checklist helps, but it still depends on a person remembering and looking."},
+   {"id": "d", "text": "Cooktops with large, clearly marked knobs at the front edge", "rationale": "Clear knobs are easier to use, but they do nothing once a cooktop has been left on."}
+  ],
+  "answer": {"optionId": "a"},
+  "explanation": "Tolerance for error is one of the principles of universal design. People will make mistakes, so plan for the result. A warning helps only if someone acts on it. A feature that fails safely protects beginners and experts alike, even when nobody is watching.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "The 7 Principles - Centre for Excellence in Universal Design", "page": "Principle 5", "url": "https://universaldesign.ie/about-universal-design/the-7-principles", "openedOn": "2026-12-22"}],
+  "status": "needs_review"
+ },
+ {
+  "id": "PD-2115", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "judge", "pool": "practice",
+  "stem": "A community woodshop is buying eight workbenches. Members range from teenagers to retirees. Some work seated, some are left-handed, and any member may use any bench. All four proposals meet the accessibility rules that apply and cost about the same. Which one BEST reflects universal design?",
+  "options": [
+   {"id": "a", "text": "Benches at one fixed height, set to the average from a survey of members", "rationale": "An average suits people near the middle. Very tall, short or seated members are left with a poor fit at every bench."},
+   {"id": "b", "text": "Benches that crank up and down, are open below, and take a vise on either side", "rationale": "Each member can set any bench to suit, whether standing or seated, left-handed or right-handed."},
+   {"id": "c", "text": "Seven benches at standard height and one lower bench marked for seated members", "rationale": "Seated members get one labeled bench while everyone else has seven. That limits their choice and sets them apart."},
+   {"id": "d", "text": "Benches at two fixed heights, with staff assigning one to each member at sign-in", "rationale": "Two heights fit more people than one, but members lose the choice and still have to take the nearer of two sizes."}
+  ],
+  "answer": {"optionId": "b"},
+  "explanation": "People vary too much for one size, and an average fits fewer of them than it seems to. Flexibility in use means that the same bench can adapt to each person's height, posture and preferred hand. Everyone uses the same equipment and nobody is sent to a special one.",
+  "usesCodeValue": false,
+  "sources": [
+   {"id": "WEB", "title": "The 7 Principles - Centre for Excellence in Universal Design", "page": "Principles 1, 2 and 7", "url": "https://universaldesign.ie/about-universal-design/the-7-principles", "openedOn": "2026-12-22"},
+   {"id": "CG", "title": "The Codes Guidebook for Interiors", "edition": "8th", "page": "51", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2116", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "judge", "pool": "mock",
+  "stem": "A travelers' hostel needs luggage lockers. Guests come from many countries, speak different languages, and often arrive tired after midnight, when no staff are on duty. The owner wants each guest to be able to use a locker on the first try with no instructions. Which locker BEST meets that aim?",
+  "options": [
+   {"id": "a", "text": "Lockers opened by a phone app that guests set up with an email account", "rationale": "Guests need a charged phone, a connection and an account, and must work out an unfamiliar app."},
+   {"id": "b", "text": "Lockers released from one shared touch screen with menus in eight languages", "rationale": "Eight languages will not cover everyone, and guests still have to find the screen and work through its menus."},
+   {"id": "c", "text": "Lockers with keypad codes, explained on a card in English and Spanish", "rationale": "Setting a code takes instructions, and many guests will not read either language."},
+   {"id": "d", "text": "Lockers with a numbered key waiting in the lock of each open door", "rationale": "An open door shows that the locker is free, and most people already know how a key works."}
+  ],
+  "answer": {"optionId": "d"},
+  "explanation": "Simple and intuitive use means that people can work something out whatever their language, experience or state of mind. The best choice needs no translation because it follows what people already expect. Added technology or more languages can still leave a tired guest with steps to learn.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "The 7 Principles - Centre for Excellence in Universal Design", "page": "Principle 3", "url": "https://universaldesign.ie/about-universal-design/the-7-principles", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2117", "revision": 1, "area": "PD", "task": "PD.1", "type": "drag_place", "difficulty": 2, "skill": "apply", "pool": "mock",
+  "stem": "A county records building gets many first-time visitors, and most of them want the Map Room. The plan shows five places where a sign could go. The team has four signs to install:\nA directory that lists every public room.\nAn arrow sign that points to the Map Room.\nA name sign that confirms the Map Room.\nA sign that keeps the public out of the vault.\nPlace each sign where visitors will need its message. One place stays empty.",
+  "exhibit": {
+   "file": "exhibits/bank-pd-1-sign-plan.svg",
+   "alt": "Plan of a public floor. The public entrance is at the bottom center and opens into a lobby. A short, straight hall leads up from the lobby and ends at a cross hall that runs left and right. The Vault is off the left end of the cross hall and the Map Room is off the right end. Two restrooms open off the cross hall between them. Dots mark five wall positions. Position 1 is on the left wall of the lobby, just inside the entrance. Position 2 is on the right wall of the straight hall, partway along it. Position 3 is on the far wall of the cross hall, facing people who come up the straight hall. Position 4 is on the wall beside the Vault door. Position 5 is on the wall beside the Map Room door.",
+   "width": 700, "height": 460,
+   "targets": [
+    {"id": "1", "label": "Position 1, left wall of the lobby", "shape": {"x": 85, "y": 346, "w": 120, "h": 38}, "rationale": "Directory. Visitors need an overview of the building as they arrive, before they set off."},
+    {"id": "2", "label": "Position 2, right wall of the straight hall", "shape": {"x": 425, "y": 236, "w": 120, "h": 38}, "rationale": "This place stays empty. The hall leads only one way here, so a visitor has nothing to decide."},
+    {"id": "3", "label": "Position 3, far wall of the cross hall", "shape": {"x": 290, "y": 80, "w": 120, "h": 38}, "rationale": "Arrow sign. This is where visitors must turn left or right, and they see this wall as they walk up the hall."},
+    {"id": "4", "label": "Position 4, wall beside the left end door", "shape": {"x": 36, "y": 60, "w": 120, "h": 38}, "rationale": "Staff only. A sign that keeps people out belongs at the door it protects."},
+    {"id": "5", "label": "Position 5, wall beside the right end door", "shape": {"x": 495, "y": 82, "w": 120, "h": 38}, "rationale": "Room name. Visitors look beside the door to confirm that they have reached the right room."}
+   ],
+   "tokens": [
+    {"id": "arrow", "label": "Arrow to Map Room"},
+    {"id": "staff", "label": "Staff only"},
+    {"id": "name", "label": "Map Room name"},
+    {"id": "directory", "label": "Directory"}
+   ]
+  },
+  "answer": {"placements": {"directory": "1", "arrow": "3", "staff": "4", "name": "5"}},
+  "explanation": "Match each kind of sign to a moment in the visit. A directory orients people on arrival, a directional sign helps where the path splits, a room sign confirms the destination, and a regulatory sign stands at the limit it sets. A sign partway along a hall with no choices adds clutter without helping.",
+  "usesCodeValue": false,
+  "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 11, Signage and Wayfinding", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2118", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 2, "skill": "apply", "pool": "mock",
+  "stem": "A city hall is replacing the sign beside a permanent office door. The new sign will show the room number, the name of the current city clerk, the opening hours, and an arrow to the elevators. The 2010 ADA Standards apply. Which part of the sign must be provided in raised characters and braille?",
+  "options": [
+   {"id": "a", "text": "The room number", "rationale": "The number identifies a permanent room, so people must be able to read it by touch."},
+   {"id": "b", "text": "The clerk's name", "rationale": "Names of occupants are exempt from the ADA sign requirements."},
+   {"id": "c", "text": "The opening hours", "rationale": "Hours are information about the space. They must meet the visual requirements but need not be tactile."},
+   {"id": "d", "text": "The elevator arrow", "rationale": "Directional content must meet the visual requirements but need not be tactile."}
+  ],
+  "answer": {"optionId": "a"},
+  "explanation": "One sign can carry several kinds of content, and the ADA Standards treat each kind separately. A label for a permanent room must be both visual and tactile. Directions and information must be easy to read by eye. An occupant's name is exempt. Settle the content of a sign before choosing how it is made.",
+  "usesCodeValue": true,
+  "codeRefs": [{"code": "2010 ADA Standards for Accessible Design", "edition": "2010", "section": "216.1, 216.2, 216.3, 703.2", "statement": "Signs that label permanent rooms need raised characters and braille; directional and informational signs need only meet the visual criteria; occupant names are exempt.", "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/", "confirmedOn": "2026-12-22"}],
+  "sources": [
+   {"id": "WEB", "title": "2010 ADA Standards for Accessible Design", "edition": "2010", "page": "216.1 to 216.3", "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/", "openedOn": "2026-12-22"},
+   {"id": "WEB", "title": "U.S. Access Board: Guide to the ADA Accessibility Standards, Chapter 7: Signs", "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; ADA 216.1 to 216.3 and 703.2 read at ada.gov."}
+ },
+ {
+  "id": "PD-2119", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "difficulty": 1, "skill": "judge", "pool": "practice",
+  "stem": "An apartment tower has 14 floors with the same plan and the same finishes. Visitors often step out on the wrong floor and notice only when they reach someone else's door. The owner wants people to know which floor they have reached as soon as the elevator doors open. Which change would help MOST?",
+  "options": [
+   {"id": "a", "text": "A directory in each elevator that lists the apartments on every floor", "rationale": "It helps people choose a button, but it does not tell them where they are when the doors open."},
+   {"id": "b", "text": "A different carpet color on each floor, starting past the lobby doors", "rationale": "The colors differ, but people have already left the elevator and its lobby before they see them."},
+   {"id": "c", "text": "A bold image and color for each floor, facing the elevator doors", "rationale": "Each floor looks different at the moment people need to know, and an image is easy to remember."},
+   {"id": "d", "text": "A large framed landscape with accent lighting in every elevator lobby", "rationale": "If every lobby has the same kind of picture, the floors still look alike."}
+  ],
+  "answer": {"optionId": "c"},
+  "explanation": "Repeated floors give people nothing to recognize. A landmark works when it is unique to its place and visible at the point of decision. Pairing the color with an image helps people who do not see color well. The same theme can then carry through to that floor's signs.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities", "edition": "17 November 2022", "page": "7, 9, 12 to 13", "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2120", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "vignetteId": "VG-221", "difficulty": 2, "skill": "judge", "pool": "mock",
+  "stem": "Only one change can be made before the summer season. The operator wants the one that deals with the largest cause of missed buses at its source. Which change do the July records BEST support?",
+  "options": [
+   {"id": "a", "text": "Make the sign over each bay door larger and light it from both sides", "rationale": "Riders can already see a name at the bay. It does not match the name on their ticket, and a larger sign repeats the mismatch."},
+   {"id": "b", "text": "Give each bay one name, used on the website, tickets, signs and calls", "rationale": "Most riders who missed a bus were at the wrong bay, and each bay goes by four different names. One name removes the cause."},
+   {"id": "c", "text": "Put a color map of the hall at the entrance, with both bays marked", "rationale": "The map would have to label each bay with one of its four names, so riders who hold another name would still be lost."},
+   {"id": "d", "text": "Print an earlier arrival time on the tickets and on the website", "rationale": "Late arrival accounts for 15 of the 120 answers. More than four times as many riders waited at the wrong bay."}
+  ],
+  "answer": {"optionId": "b"},
+  "explanation": "Read the two records together. The largest group waited at the wrong bay, and no two places in the system call a bay by the same name. A first-time rider with a ticket for Route 1 has no way to connect it with Sunset Canyon. Consistent names come before better signs and maps, because those can only repeat the names they are given.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Wayfinding Innovations for VA Facilities (US Department of Veterans Affairs report)", "edition": "Revised October 2014", "page": "10, 23", "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2121", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "vignetteId": "VG-221", "difficulty": 3, "skill": "judge", "pool": "mock",
+  "stem": "The operator wants all four halls to benefit from what this project teaches. It is thinking of ordering the same signs and furniture for the other three halls as soon as the drawings for this one are finished. What should the designer recommend?",
+  "options": [
+   {"id": "a", "text": "Order for all four halls now to get one price and one consistent look", "rationale": "A single order may cost less, but any flaw found here after opening would already have been bought four times."},
+   {"id": "b", "text": "Show renderings to riders at the other halls and order the favorites", "rationale": "This records what people like in a picture. It does not show whether they find the right bay or whether the seats last."},
+   {"id": "c", "text": "Mock up one sign and one bench for staff to approve, then order for all", "rationale": "A mock-up is a useful early check, but staff know the hall well and one sample bench is not a season of use."},
+   {"id": "d", "text": "Open this hall, compare it with the July records, adjust, then order", "rationale": "The first hall becomes a real test with a starting point to compare against, and the three-year schedule leaves time for it."}
+  ],
+  "answer": {"optionId": "d"},
+  "explanation": "An evaluation after opening is worth the most when more projects of the same kind will follow. The July records give a baseline, so the team can ask riders the same questions later and see what changed. What works then goes into the next three halls, and what fails is fixed only once.",
+  "usesCodeValue": false,
+  "sources": [
+   {"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 31, Post-Occupancy Evaluation", "openedOn": "2026-12-22"},
+   {"id": "WEB", "title": "WorkPlace Matters (US General Services Administration)", "page": "127", "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf", "openedOn": "2026-12-22"}
+  ],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2122", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "vignetteId": "VG-221", "difficulty": 2, "skill": "judge", "pool": "mock",
+  "stem": "The operator also wants to deal with riders who did not notice the boarding call. Every rider in the hall should get the call without help, whether or not they hear well or carry a phone. Which proposal BEST does this?",
+  "options": [
+   {"id": "a", "text": "Screens visible from every seat that show each call as a voice reads it", "rationale": "The same message reaches people by eye and by ear, so noise or hearing loss does not cut anyone off."},
+   {"id": "b", "text": "More loudspeakers, spread across the ceiling, with every call read twice", "rationale": "Clearer sound helps some riders, but people who are deaf or hard of hearing may still miss every call."},
+   {"id": "c", "text": "Text alerts that riders sign up for by scanning a code on their ticket", "rationale": "This leaves out riders with no phone or signal, and those who never sign up."},
+   {"id": "d", "text": "A desk by the entrance where riders can ask staff when to go to the bay", "rationale": "Riders would have to keep asking for help, and there is nobody at the desk overnight."}
+  ],
+  "answer": {"optionId": "a"},
+  "explanation": "Perceptible information is a principle of universal design. Give an important message in more than one form at the same time, so that it does not depend on one sense or one device. Screens with a spoken call also help riders with good hearing when the hall is loud.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "The 7 Principles - Centre for Excellence in Universal Design", "page": "Principle 4", "url": "https://universaldesign.ie/about-universal-design/the-7-principles", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ },
+ {
+  "id": "PD-2123", "revision": 1, "area": "PD", "task": "PD.1", "type": "multiple_choice", "vignetteId": "VG-221", "difficulty": 3, "skill": "judge", "pool": "mock",
+  "stem": "Four seating proposals have come in. Each one seats the same number of riders and fits the budget. Which one BEST suits the way this hall is used while following the operator's brand guide?",
+  "options": [
+   {"id": "a", "text": "Leather lounge chairs like the lodge's, treated with a stain protector", "rationale": "The director's admiration is a preference, not a brand rule. Lounge chairs with soft covers are a poor match for wet gear and unwatched nights."},
+   {"id": "b", "text": "Office reception chairs built for long hours, covered in the park colors", "rationale": "The colors fit the guide, but reception furniture is made for long use, not for rough treatment."},
+   {"id": "c", "text": "Heavy-duty public seating with wipe-clean surfaces and park color accents", "rationale": "It can take rough use, dirt and hours without staff, and the accents keep it within the brand guide."},
+   {"id": "d", "text": "Low-cost folding chairs in the park colors, with spares held in storage", "rationale": "Light chairs can be damaged or moved into the way, and planning on replacements repeats the problem with the last seats."}
+  ],
+  "answer": {"optionId": "c"},
+  "explanation": "Choose the grade of furniture by the kind of use, then apply the brand to it. This hall gets abuse as well as long hours, so it needs the sort of heavy, easily cleaned pieces used in schools and sports facilities. The brand guide controls only the logo, typeface and colors, so it leaves plenty of room for that choice.",
+  "usesCodeValue": false,
+  "sources": [{"id": "WEB", "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers)", "edition": "September 1997", "page": "7.1", "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf", "openedOn": "2026-12-22"}],
+  "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
+ }
+]

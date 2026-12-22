@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="700" height="300" fill="#ffffff"/>
+<text x="350" y="34" text-anchor="middle" font-size="18" font-weight="600" fill="#1d2624">Life of a wool carpet tile</text>
+<g fill="#f4f6f5" stroke="#1d2624" stroke-width="2">
+<rect x="14" y="70" width="154" height="170"/><rect x="187" y="70" width="154" height="170"/><rect x="360" y="70" width="154" height="170"/><rect x="533" y="70" width="154" height="170"/></g>
+<g fill="none" stroke="#1d2624" stroke-width="2"><path d="M168 200H184M178 194l7 6l-7 6"/><path d="M341 200H357M351 194l7 6l-7 6"/><path d="M514 200H530M524 194l7 6l-7 6"/></g>
+<g font-size="15" font-weight="600" fill="#1d2624" text-anchor="middle">
+<text x="91" y="98">Raw material</text><text x="91" y="117">acquisition</text>
+<text x="264" y="98">Manufacturing</text>
+<text x="437" y="98">Use and</text><text x="437" y="117">maintenance</text>
+<text x="610" y="98">Disposal or</text><text x="610" y="117">reuse</text></g>
+<text x="350" y="276" text-anchor="middle" font-size="14" fill="#1d2624">Place one finding in each stage.</text>
+</svg>
