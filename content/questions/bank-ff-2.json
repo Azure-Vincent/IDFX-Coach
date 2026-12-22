@@ -788,12 +788,12 @@
       {
         "id": "a",
         "text": "Agree, because both numbers count rubbing cycles on a fabric sample",
-        "rationale": "Both tests rub a sample, but on different machines and with separate methods, so 60,000 on one is not known to beat 50,000 on the other."
+        "rationale": "Both tests rub a sample, but on different machines and in different ways. No result on one can be worked out from the other, so 60,000 is not known to beat 50,000."
       },
       {
         "id": "b",
         "text": "Ask for results on both fabrics from one test method, then compare",
-        "rationale": "With a single method, the difference between the numbers reflects the fabrics and not the machines."
+        "rationale": "With a single method, the two numbers at least measure the same thing. Only a wide gap would then mean much, because results vary from one test run to the next."
       },
       {
         "id": "c",
@@ -803,13 +803,13 @@
       {
         "id": "d",
         "text": "Set the numbers aside and judge the fabrics by thickness and feel",
-        "rationale": "Test data is useful here once it is comparable. Thickness and feel are weaker evidence of wear."
+        "rationale": "Results from one shared test would allow a fair comparison. Thickness and feel give no tested evidence of wear."
       }
     ],
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The two numbers come from different test methods, each with its own machine and procedure, so a bigger number on one is not proof of better wear. Ask each maker for a result from one method, then weigh abrasion along with cleaning, seams and color. Industry standards allow a valid comparison because everyone is measured the same way.",
+    "explanation": "The two numbers come from different tests that do not correlate, so a bigger number on one is not proof of better wear. Ask each maker for a result from the same test. Even then, results for one fabric can vary widely and do not predict how long it will last, so weigh them with the care, use and upholstering that the bench will get.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -825,9 +825,21 @@
         "edition": "8th",
         "page": "425, 429",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "The abrasion debate: a Camira technical paper (a fabric maker's paper)",
+        "url": "https://cdn.camirafabrics.com/fbcgjiz4/the-abrasion-debate.pdf",
+        "page": "printed pages 2-3 (PDF page 2)",
+        "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Second blind solve matched; test paper, PPI and guidebook pages opened and confirmed."
+    }
   },
   {
     "id": "FF-2213",

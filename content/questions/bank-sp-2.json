@@ -375,7 +375,7 @@
    "file": "exhibits/bank-sp-2-framing.svg",
    "width": 700,
    "height": 445,
-   "alt": "Structural framing plan, three bays wide and two bays deep, with north up. Columns stand where the grid lines cross and beams run along every grid line. In each bay, closely spaced joists run north to south between the beams. Outline 1 is in the northwest bay, away from the beams, with its long side running north to south. Outline 2 is in the north middle bay, away from the beams, with its long side running east to west. Outline 3 has its long side running north to south and crosses the beam between the two eastern bays. Outline 4 has its long side running north to south and is centered on an interior column.",
+   "alt": "Structural framing plan, three bays wide and two bays deep, with north up. Columns stand where the grid lines cross and beams run along every grid line. In each bay, closely spaced joists run north to south between the beams. Outline 1 is in the northwest bay, away from the beams, with its long side running north to south. Outline 2 has its long side running east to west and crosses the beam between the northwest and north middle bays. Outline 3 has its long side running north to south and crosses the beam between the two eastern bays. Outline 4 has its long side running north to south and is centered on an interior column.",
    "targets": [
     {
      "id": "1",
@@ -386,18 +386,18 @@
       "w": 40,
       "h": 100
      },
-     "rationale": "The outline sits inside one bay and runs with the joists, so it cuts two joists and no beam."
+     "rationale": "The outline sits inside one bay. It cuts two joists and no beam or column."
     },
     {
      "id": "2",
-     "label": "Outline 2, north middle bay",
+     "label": "Outline 2, across the two northern bays to the west",
      "shape": {
-      "x": 290,
+      "x": 200,
       "y": 120,
       "w": 100,
       "h": 40
      },
-     "rationale": "The outline misses the beams, but it lies across the joists and cuts at least twice as many as an outline that runs with them."
+     "rationale": "This outline cuts through the beam between two bays, along with the joists on both sides of it."
     },
     {
      "id": "3",
@@ -426,7 +426,7 @@
   "answer": {
    "targetId": "1"
   },
-  "explanation": "Beams and columns carry the joists, so an opening should stay clear of them. Inside a bay, a long opening that runs the same way as the joists slips between most of them. Turn the same outline across the joists and it cuts many more. The engineer still has to design support around the edges.",
+  "explanation": "Beams and columns carry the joists, so a large opening should stay clear of them. Only outline 1 fits inside one bay, where it cuts just two joists. The other three each cut a beam, and one also takes in a column. The engineer still has to design support around the edges.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -444,11 +444,11 @@
     "openedOn": "2026-12-22"
    }
   ],
-  "status": "needs_review",
+  "status": "verified",
   "verification": {
    "checkedOn": "2026-12-22",
    "resolvedIndependently": true,
-   "note": "Blind answer matched. PPI supports keeping large openings off beams and columns and framing their edges; the joist count (2 against at least 4) is read from the drawing."
+   "note": "Second blind solve matched; revised drawing viewed and coordinates checked, PPI headings opened."
   }
  },
  {
