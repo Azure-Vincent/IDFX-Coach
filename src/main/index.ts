@@ -1,5 +1,5 @@
 import { app, BrowserWindow, dialog, ipcMain, Menu, session, shell } from 'electron'
-import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { closeSync, existsSync, openSync, readdirSync, readFileSync, readSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, Lesson, Mode, PracticeSession, Question, Rating, Settings, Vignette } from '../core/types'
@@ -62,13 +62,28 @@ let pdf: BrowserWindow | null = null
 async function openPdf(s: Settings, page: number): Promise<string | null> {
   if (!s.guidebookPath) return 'Link your guidebook PDF in Settings first.'
   if (!/\.pdf$/i.test(s.guidebookPath) || !existsSync(s.guidebookPath)) return 'The linked PDF was moved or deleted. Link it again in Settings.'
-  if (!Number.isInteger(page)) return 'That page number is not valid.'
+  // The viewer shows only a blank error for other files. A PDF names itself in its first 1024 bytes.
+  try {
+    const head = Buffer.alloc(1024), file = openSync(s.guidebookPath, 'r')
+    try { readSync(file, head) } finally { closeSync(file) }
+    if (!head.includes('%PDF-')) return 'The linked file is not a readable PDF. Choose another in Settings.'
+  } catch { return 'The linked PDF could not be read. Check that you can open it in another program.' }
+  const at = page + s.guidebookOffset
+  if (!Number.isInteger(at) || at < 1) return 'That page number is not valid.'
   // A new window each time, because the viewer ignores a changed page number in the same file.
-  pdf?.destroy()
-  pdf = new BrowserWindow({ width: 900, height: 1000, title: 'Guidebook', autoHideMenuBar: true, webPreferences: { sandbox: true, contextIsolation: true, nodeIntegration: false, plugins: true, spellcheck: false } })
-  pdf.webContents.setWindowOpenHandler(() => ({ action: 'deny' }))
-  pdf.on('closed', () => { pdf = null })
-  try { await pdf.loadURL(`${pathToFileURL(s.guidebookPath).href}#page=${page + s.guidebookOffset}`); return null } catch { return 'The PDF could not be opened.' }
+  const old = pdf, place = old?.getNormalBounds()
+  const w = pdf = new BrowserWindow({ width: 900, height: 1000, ...place, title: 'Guidebook', autoHideMenuBar: true, webPreferences: { sandbox: true, contextIsolation: true, nodeIntegration: false, plugins: true, spellcheck: false } })
+  old?.destroy()
+  // A link inside the PDF must not open anything else, on the network or on this computer.
+  w.webContents.setWindowOpenHandler(() => ({ action: 'deny' }))
+  w.webContents.on('will-navigate', e => e.preventDefault())
+  w.on('page-title-updated', e => e.preventDefault())
+  // Closing the app closes the PDF too. Otherwise its window would keep the app running unseen.
+  const main = win, close = () => w.destroy()
+  main?.once('closed', close)
+  w.on('closed', () => { main?.removeListener('closed', close); if (pdf === w) pdf = null })
+  try { await w.loadURL(`${pathToFileURL(s.guidebookPath).href}#page=${at}`); return null }
+  catch { if (!w.isDestroyed()) w.destroy(); return 'The PDF could not be opened.' }
 }
 
 function open() {

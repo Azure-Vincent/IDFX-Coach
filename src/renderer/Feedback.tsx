@@ -1,8 +1,8 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import type { Question, SessionItem } from '../core/types'
 import { letter } from './QuestionInput'
 
-export function Feedback({ question: q, item, last, onNext }: { question: Question; item: SessionItem; last: boolean; onNext: () => void }) {
+export function Feedback({ question: q, item, last, onNext, children }: { question: Question; item: SessionItem; last: boolean; onNext: () => void; children?: ReactNode }) {
   const heading = useRef<HTMLHeadingElement>(null)
   // Runs when an answer is graded. On resume, the question heading takes focus afterwards.
   useEffect(() => { heading.current?.focus() }, [])
@@ -30,6 +30,7 @@ export function Feedback({ question: q, item, last, onNext }: { question: Questi
     {q.sources.length ? <ul>{q.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, p. ${s.page}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul> : <p>No source has been checked for this sample yet.</p>}
     {q.codeRefs?.map(c => <p key={c.section}>{c.code} {c.edition}, {c.section}: {c.statement}{!c.confirmedOn && ' Not yet confirmed in the exam edition.'}</p>)}
     <p className="soft">Question {q.id}, {q.status === 'verified' ? 'verified' : 'not verified'}</p>
+    {children}
     <button className="primary" onClick={onNext}>{last ? 'Finish session' : 'Next question'}</button>
   </section>
 }

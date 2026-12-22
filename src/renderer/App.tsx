@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Bootstrap, History, Mode, PracticeSession, Settings } from '../core/types'
+import { counts } from '../core/cards'
+import { localDay } from '../core/dates'
+import { openMistakes, retest } from '../core/mistakes'
 import { Home } from './Home'
 import { Practice } from './Practice'
 import type { ViewId, ViewProps } from './view'
@@ -11,8 +14,12 @@ import { TodayView } from './views/TodayView'
 import { WeakView } from './views/WeakView'
 
 const NAV: [ViewId, string, (p: ViewProps) => React.ReactNode][] = [
-  ['today', 'Today', p => <TodayView {...p} />], ['lessons', 'Lessons', p => <LessonsView {...p} />], ['practice', 'Practice', p => <Home {...p} />],
+  ['today', 'Today', p => <Today {...p} />], ['lessons', 'Lessons', p => <LessonsView {...p} />], ['practice', 'Practice', p => <Home {...p} />],
   ['weak', 'Weak spots', p => <WeakView {...p} />], ['cards', 'Flashcards', p => <CardsView {...p} />], ['mistakes', 'Mistakes', p => <MistakesView {...p} />], ['settings', 'Settings', p => <SettingsView {...p} />]]
+function Today(p: ViewProps) {
+  const now = new Date(), due = counts(p.data.flashcards.filter(f => f.status === 'verified'), p.data.history, now)
+  return <TodayView {...p} dueCards={due.due + due.learning} dueMistakes={retest(openMistakes(p.data.questions, p.data.history, localDay(now))).length} />
+}
 /** The screen a session belongs to, and returns to. */
 const HOME: Record<Mode, ViewId> = { practice: 'practice', samples: 'practice', weak: 'weak', mistakes: 'mistakes', lesson: 'lessons' }
 

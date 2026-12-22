@@ -1,0 +1,13 @@
+.today>section{margin-bottom:2.25rem}.today .next{padding:1.5rem 0}.today .next .big{font-size:1.75rem;line-height:1.25;margin-bottom:.5rem}
+.due{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:1rem 0 0}.due .link,.plan .link{min-height:1.5rem;text-align:left}
+.block{display:block}
+.plan{list-style:none;padding:0;margin:.5rem 0 1rem}.plan li{display:flex;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}
+.plan .minutes{flex:0 0 5.5rem;font-variant-numeric:tabular-nums}
+.today details{margin:.75rem 0}.today summary{cursor:pointer;min-height:1.75rem;color:var(--accent);width:fit-content}
+.mastery th,.mastery td{overflow-wrap:break-word}
+.bar{display:block;max-width:11rem;height:.5rem;margin-top:.35rem;background:var(--line)}.bar i{display:block;height:100%;background:var(--accent)}
+.topics{padding-left:1.5rem}.topics li{padding:.5rem 0}
+.schedule{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:flex-start;margin:.75rem 0 1rem}.schedule>div{max-width:11rem}.schedule label{display:block;font-weight:600;margin-bottom:.25rem}
+.schedule input{min-height:2.5rem;padding:.4rem .6rem;border:1px solid var(--edge);background:var(--panel);width:11rem;max-width:100%}.schedule input[aria-invalid=true]{border-color:var(--bad)}
+.schedule button{margin-top:1.8rem}.schedule p{margin:.25rem 0 0}.schedule [role=status]{flex-basis:100%}
+@media(max-width:480px){.plan li{gap:.5rem}.plan .minutes{flex-basis:5.25rem}.mastery{font-size:.875rem;table-layout:fixed}.mastery th:first-child{width:40%}.mastery th,.mastery td{padding-right:.6rem}.schedule button{margin-top:0}}

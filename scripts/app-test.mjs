@@ -12,7 +12,7 @@ const exe = process.argv[2], shots = process.env.SHOTS
 if (shots) mkdirSync(shots, { recursive: true })
 const axe = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8')
 const bank = new Map(readdirSync('content/questions').flatMap(f => JSON.parse(readFileSync(`content/questions/${f}`, 'utf8'))).map(q => [q.stem, q]))
-const samples = [...bank.values()].filter(q => q.pool === 'practice' && q.status !== 'retired')
+const samples = [...bank.values()].filter(q => q.pool === 'practice' && q.status === 'needs_review')
 const data = mkdtempSync(join(tmpdir(), 'idfx-app-'))
 const problems = []
 let app, page, launches = 0
@@ -24,7 +24,7 @@ async function launch() {
   page.setDefaultTimeout(8000)
   page.on('pageerror', e => problems.push(`page error: ${e.message}`))
   page.on('console', m => m.type() === 'error' && problems.push(`console: ${m.text()}`))
-  await page.getByRole('heading', { name: 'Practice', level: 1 }).waitFor()
+  await page.getByRole('heading', { name: 'Today', level: 1 }).waitFor()
 }
 async function crash() {
   // On Windows, Playwright starts the app through a shell, so app.process() is the shell. Kill the app itself.
@@ -33,6 +33,9 @@ async function crash() {
   process.kill(pid, 'SIGKILL'); await gone
   await new Promise(r => setTimeout(r, 500))
 }
+const nav = name => page.getByRole('navigation').getByRole('button', { name, exact: true }).click()
+async function toSamples() { await nav('Practice'); await page.getByRole('radio', { name: /Stage 2 samples/ }).check() }
+async function resume() { await toSamples(); await page.getByRole('button', { name: 'Resume session' }).click() }
 const shot = async name => { if (shots) await page.screenshot({ path: join(shots, `${name}.png`) }) }
 async function tabTo(locator, back = false) {
   for (let i = 0; i < 70; i++) {
@@ -75,7 +78,8 @@ async function confident() { await tabTo(page.locator('.confidence input').first
 
 try {
   await launch()
-  await audit('home')
+  await toSamples()
+  await audit('practice')
   await shot('home')
   await page.locator('#count').selectOption('40')
   await page.getByRole('button', { name: 'Start practice' }).click()
@@ -90,7 +94,7 @@ try {
     if (!crashed && q.type === 'drag_place' && n > 1) {
       // Kill the process with an answer entered but not sent, then resume.
       await page.waitForTimeout(300); await crash(); await launch(); crashed = true
-      await page.getByRole('button', { name: 'Resume session' }).click()
+      await resume()
       assert.equal((await current()).id, q.id, 'resumes on the same question')
       assert.equal(await page.locator('.zone.filled').count(), q.exhibit.tokens.length, 'placed items survive a crash')
     }
@@ -107,19 +111,16 @@ try {
     await page.waitForFunction(() => document.activeElement?.tagName === 'H2')
     if (n < 12) await audit(`${q.id} feedback`)
     if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}-feedback`)
-    if (n === 1) { await crash(); await launch(); await page.getByRole('button', { name: 'Resume session' }).click(); await page.locator('.feedback').waitFor() }
+    if (n === 1) { await crash(); await launch(); await resume(); await page.locator('.feedback').waitFor() }
     await tabTo(page.getByRole('button', { name: /Next question|Finish session/ })); await page.keyboard.press('Enter')
     if (n + 1 < samples.length) await page.waitForFunction(s => document.querySelector('.stem') && document.querySelector('.stem').textContent !== s, q.stem)
   }
   assert.equal(seen.size, samples.length, 'every sample was shown once'); assert.ok(crashed)
   await page.getByText(`${right} of ${samples.length} correct`).waitFor()
-  await page.getByRole('button', { name: 'Back to practice' }).click()
-  await page.getByRole('button', { name: 'Progress' }).click()
-  await page.getByText(`${samples.length} sample answers are saved but not counted.`).waitFor()
-  await audit('progress'); await shot('progress')
+  await page.getByRole('button', { name: 'Done' }).click()
 
   // Mouse drag
-  await page.getByRole('button', { name: 'Practice', exact: true }).click()
+  await toSamples()
   await page.getByRole('checkbox', { name: 'Drag and place' }).check()
   await page.getByRole('button', { name: 'Start practice' }).click()
   await page.locator('.pan').evaluate(e => e.scrollIntoView({ block: 'end' }))
@@ -135,7 +136,7 @@ try {
   // Leaving keeps keyboard focus in the page
   await page.getByRole('button', { name: 'Save and leave' }).press('Enter')
   await page.waitForFunction(() => document.activeElement?.tagName === 'MAIN')
-  await page.getByRole('button', { name: 'Resume session' }).click()
+  await resume()
 
   // Another program locks the progress file: warn, keep the question, then recover
   const lock = new DatabaseSync(join(data, 'progress.db')); lock.exec('BEGIN IMMEDIATE')
@@ -145,12 +146,12 @@ try {
   await page.getByText('not saved yet').waitFor({ state: 'detached', timeout: 20000 })
 
   // Dark theme, largest text, smallest window
-  await page.getByRole('button', { name: 'Settings' }).click()
+  await nav('Settings')
   await page.getByRole('radio', { name: 'Dark' }).check(); await page.locator('#size').selectOption('1.6'); await audit('settings dark')
   await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].setSize(480, 640))
   await page.waitForTimeout(300)
-  for (const view of ['Progress', 'Settings', 'Practice']) { await page.getByRole('button', { name: view, exact: true }).click(); await audit(`${view} dark, small, large text`) }
-  await page.getByRole('button', { name: 'Resume session' }).click(); await audit('question dark, small, large text'); await shot('small-dark')
+  for (const view of ['Today', 'Lessons', 'Weak spots', 'Flashcards', 'Mistakes', 'Settings', 'Practice']) { await nav(view); await audit(`${view} dark, small, large text`) }
+  await resume(); await audit('question dark, small, large text'); await shot('small-dark')
 
   // Offline
   const net = await app.evaluate(({ net }) => new Promise(done => { const r = net.request({ url: 'https://example.com', useSessionCookies: false }); r.on('response', () => done('reached')); r.on('error', e => done(e.message)); r.end() }))

@@ -1,5 +1,6 @@
 import { DatabaseSync } from 'node:sqlite'
 import type { Attempt, CardState, Cause, History, LessonProgress, Mode, PracticeSession, Question, Rating, Settings } from '../core/types'
+import { localDay } from '../core/dates'
 import { grade } from '../core/grade'
 
 const MIGRATIONS = [`
@@ -20,7 +21,6 @@ const MIGRATIONS = [`
   CREATE TABLE card_reviews (id INTEGER PRIMARY KEY, card_id TEXT NOT NULL, rating TEXT NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL) STRICT;
   CREATE TABLE lesson_progress (lesson_id TEXT PRIMARY KEY, revision INTEGER NOT NULL, read_at TEXT) STRICT;`]
 
-const localDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 
 const DEFAULTS: Settings = { theme: 'system', textScale: 1, guidebookOffset: 34 }
 

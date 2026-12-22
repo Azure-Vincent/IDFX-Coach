@@ -3,6 +3,7 @@ import { grade, isAnswered } from '../core/grade'
 import type { Bootstrap, Confidence, History, PracticeSession, Response } from '../core/types'
 import { Feedback } from './Feedback'
 import { ExhibitImage, QuestionInput } from './QuestionInput'
+import { CausePicker } from './views/CausePicker'
 
 const LEVELS: [Confidence, string][] = [['guess', 'Guess'], ['fairly', 'Fairly sure'], ['certain', 'Certain']]
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`
@@ -87,7 +88,9 @@ export function Practice({ data, session, onSave, onHistory, onLeave, onFinish }
             {error && <p role="alert" className="bad">{error}</p>}
           </>}
           {answered && <Feedback question={question} item={item}
-            last={session.index + 1 === session.items.length} onNext={() => onSave({ ...session, index: session.index + 1 })} />}
+            last={session.index + 1 === session.items.length} onNext={() => onSave({ ...session, index: session.index + 1 })}>
+            {!item.correct && session.mode !== 'samples' && <CausePicker questionId={question.id} history={data.history} onHistory={onHistory} />}
+          </Feedback>}
         </section>
       </div>
     </div>
