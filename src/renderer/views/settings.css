@@ -1,0 +1,3 @@
+/* SettingsView.tsx */
+.settings h2{margin-top:var(--s7)}.settings h1+h2{margin-top:0}
+.path{overflow-wrap:anywhere}.offset{width:6rem}

@@ -1,0 +1,5 @@
+/* Feedback.tsx and views/CausePicker.tsx */
+.feedback{border-top:1px solid var(--line);margin-top:var(--s6);padding-top:var(--s5);max-width:44rem}
+.feedback>h2{font-size:var(--t-big)}
+.feedback dl{margin:var(--s5) 0}
+.feedback .chips{margin-top:var(--s5)}

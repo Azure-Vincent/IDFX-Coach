@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import { localDay } from '../../core/dates'
 import { isDate } from '../../core/plan'
 import type { Settings } from '../../core/types'
-import './today.css'
+import './schedule.css'
 
 /** Asks for the test date and weekly hours. Either can be left empty. Used on Today and in Settings. */
 export function ScheduleForm({ settings, onSettings }: { settings: Settings; onSettings: (s: Settings) => void }) {

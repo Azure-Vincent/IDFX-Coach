@@ -1,0 +1,11 @@
+/* Practice.tsx: session bar details, layout, stem, confidence, split view. The bar itself is in style.css. */
+.flag{color:var(--bad)}
+.single{padding:var(--s6) var(--gutter) var(--s8)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.split.wide{grid-template-columns:minmax(0,.62fr) minmax(0,1fr)}
+.scenario{padding:var(--s6) var(--edge-space);border-right:1px solid var(--line);position:sticky;top:var(--bar);align-self:start;height:calc(100vh - var(--bar));overflow:auto}
+.scenario:focus-visible{outline-offset:-3px}
+.split .question{padding:var(--s6) var(--edge-space) var(--s8)}
+.stem{font-size:var(--t-lead);line-height:1.5;max-width:var(--measure);white-space:pre-line;margin-bottom:var(--s5)}
+.confidence{margin-top:var(--s5)}.confidence label{display:inline-flex;align-items:center;gap:.5rem;min-height:var(--control);margin:0 var(--s5) 0 0;cursor:pointer}
+.confidence~[role=status]{margin-top:var(--s3);min-height:1.6em}
+@media(max-width:800px),(max-height:520px){.split{display:block}.scenario{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}.single,.scenario,.split .question{padding-block:var(--s5)}}

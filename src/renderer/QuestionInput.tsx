@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { parseNumber, place } from '../core/grade'
 import type { Exhibit, Question, Response, SessionItem, Target } from '../core/types'
+import './question-input.css'
 
 export const letter = (i: number) => String.fromCharCode(65 + i)
 

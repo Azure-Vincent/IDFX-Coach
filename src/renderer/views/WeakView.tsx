@@ -3,7 +3,7 @@ import { pickWeak, reasons, taskPriorities, weakPool } from '../../core/mastery'
 import { localDay } from '../../core/dates'
 import { sessionOf, unfinished } from '../../core/session'
 import type { ViewProps } from '../view'
-import './today.css'
+import './weak.css'
 
 const SHOWN = 5
 

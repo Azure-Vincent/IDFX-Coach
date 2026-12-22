@@ -2,6 +2,7 @@ import { pageLabel } from './view'
 import { useEffect, useRef, type ReactNode } from 'react'
 import type { Question, SessionItem } from '../core/types'
 import { letter } from './QuestionInput'
+import './feedback.css'
 
 export function Feedback({ question: q, item, last, onNext, children }: { question: Question; item: SessionItem; last: boolean; onNext: () => void; children?: ReactNode }) {
   const heading = useRef<HTMLHeadingElement>(null)

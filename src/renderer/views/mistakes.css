@@ -1,8 +1,8 @@
 .mistakes select{max-width:100%}
 .mistakes b{font-variant-numeric:tabular-nums}
 .log{margin-top:2.5rem}.log ul,.cleared ul{list-style:none;padding:0;margin:0;max-width:none;border-top:1px solid var(--line)}
-.log li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 2.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.log li{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 2.5rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
 .log li p,.cleared li p{margin:0}.log li label{display:block;font-weight:600}
 .mistakes li .missed{white-space:pre-line;overflow-wrap:break-word;margin-bottom:.35rem}
-.cleared{margin-top:2rem}.cleared summary{min-height:2.5rem;padding:.5rem 0;cursor:pointer;font:1.2rem Georgia,serif}.cleared li{padding:.9rem 0;border-bottom:1px solid var(--line)}
+.cleared{margin-top:2rem}.cleared summary{min-height:2.5rem;padding:.5rem 0;cursor:pointer;font:var(--t-lead) var(--serif)}.cleared li{margin:0;padding:.9rem 0;border-bottom:1px solid var(--line)}
 @media(max-width:800px){.log li{grid-template-columns:minmax(0,1fr)}}

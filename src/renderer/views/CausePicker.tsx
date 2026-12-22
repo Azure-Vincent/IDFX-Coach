@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { CAUSES } from '../../core/mistakes'
 import type { Cause, History } from '../../core/types'
+import '../feedback.css'
 
 /** Asks why a question was missed. The answer can be changed later on the Mistakes screen. */
 export function CausePicker({ questionId, history, onHistory }: { questionId: string; history: History; onHistory: (h: History) => void }) {

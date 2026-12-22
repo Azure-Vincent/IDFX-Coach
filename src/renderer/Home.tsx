@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { buildSession, eligible, unfinished } from '../core/session'
 import type { Filters, Mode } from '../core/types'
 import type { ViewProps } from './view'
+import './home.css'
 
 export const TYPES: [Filters['types'][number], string][] = [
   ['multiple_choice', 'Multiple choice'], ['drag_place', 'Drag and place'], ['hot_spot', 'Hot spot'], ['fill_blank', 'Fill in the blank'], ['vignette', 'Vignette']]

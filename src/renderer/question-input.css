@@ -1,0 +1,28 @@
+/* QuestionInput.tsx: options, fill in the blank, drawings, zones, tray. ExhibitImage is also used by lessons. */
+.options{max-width:44rem}
+.option{display:grid;grid-template-columns:auto auto 1fr;gap:var(--s3);align-items:start;padding:var(--s3) var(--s4);margin:var(--s2) 0;border:1px solid var(--edge);border-radius:var(--radius);background:var(--panel);cursor:pointer}
+.option input{margin-top:.225rem}
+.option:has(:checked){border-color:var(--accent);background:var(--tint);box-shadow:inset 0 0 0 1px var(--accent)}
+.option:has(:focus-visible){outline:3px solid var(--focus);outline-offset:2px}.option :focus-visible{outline:none}
+.option.wrong,.option.wrong:has(:checked){border-color:var(--bad);background:var(--badtint);box-shadow:inset 0 0 0 1px var(--bad)}
+.option.right{border-color:var(--accent);background:var(--tint)}
+:disabled .option{cursor:default}
+.fill label{font-weight:600}
+#fill{width:10rem;font-size:var(--t-lead);margin:var(--s1) var(--s1) var(--s2) 0}
+
+.pan{overflow-x:auto;max-width:46rem;margin:var(--s4) 0}
+.exhibit{position:relative;width:100%;min-width:34rem;background:var(--paper);container-type:inline-size}
+/* Multiply lets the paper colour show through a drawing's white ground, so it does not glare in dark. */
+.exhibit img{display:block;width:100%;height:100%;mix-blend-mode:multiply}
+dialog .exhibit{max-width:calc(80vh*1.4)}dialog form{margin-bottom:var(--s3)}
+/* Drawings are always dark lines on light paper, so zone colours are fixed in both themes. */
+.zone,.zone:disabled{position:absolute;min-height:0;padding:0;border:2px dashed #0f5c56;border-radius:0;background:rgb(223 235 232/.8);color:#12201d;font-weight:600;display:grid;place-items:center;line-height:1.15;overflow:hidden}
+.zone:hover:enabled{border-color:#0f5c56;background:#cfe3de}
+.zone{scroll-margin-top:10rem}.zone:focus-visible{outline-color:#1d2624}
+.zone[aria-pressed=true],.zone.filled{border:3px solid #0f5c56;background:#c3ddd7}
+.zone.right{border:4px solid #0f5c56;background:#c3ddd7}.zone.wrong{border:4px dotted #96320f;background:#f7e4dc}
+.zone.drop{font-size:clamp(.69rem,1.95cqw,.9rem);letter-spacing:-.01em;border-width:2px}.zone.drop.right,.zone.drop.wrong{border-width:3px}
+.tray{display:flex;flex-wrap:wrap;gap:var(--s2);padding:var(--s3) 0;background:var(--bg);border-bottom:1px solid var(--line);max-width:46rem;position:sticky;top:var(--bar);z-index:1}
+.token:enabled{cursor:grab}.token[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
+.token.used{border-style:dashed;color:var(--soft)}.token.used[aria-pressed=true]{color:var(--on)}
+@media(max-width:800px),(max-height:520px){.tray{position:static}.zone{scroll-margin-top:0}}

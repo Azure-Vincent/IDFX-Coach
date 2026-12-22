@@ -4,6 +4,7 @@ import type { Bootstrap, Confidence, History, PracticeSession, Response } from '
 import { Feedback } from './Feedback'
 import { ExhibitImage, QuestionInput } from './QuestionInput'
 import { CausePicker } from './views/CausePicker'
+import './practice.css'
 
 const LEVELS: [Confidence, string][] = [['guess', 'Guess'], ['fairly', 'Fairly sure'], ['certain', 'Certain']]
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`

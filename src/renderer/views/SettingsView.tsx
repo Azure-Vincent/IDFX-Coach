@@ -2,7 +2,7 @@ import { useRef, useState } from 'react'
 import type { Settings } from '../../core/types'
 import type { ViewProps } from '../view'
 import { ScheduleForm } from './ScheduleForm'
-import './lessons.css'
+import './settings.css'
 
 export function SettingsView({ data: { settings, version }, onSettings: onChange }: ViewProps) {
   return <div className="page settings"><h1>Settings</h1>
