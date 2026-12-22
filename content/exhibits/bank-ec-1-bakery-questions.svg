@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" fill="#1d2624" font-size="15">
+<rect width="700" height="400" fill="#ffffff"/>
+<rect x="16" y="14" width="668" height="372" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<rect x="16" y="14" width="668" height="44" fill="#f1f3f2" stroke="#1d2624" stroke-width="2"/>
+<text x="32" y="42" font-weight="600">Open question before the lease</text><text x="470" y="42" font-weight="600">Who answers it</text>
+<line x1="452" y1="14" x2="452" y2="386" stroke="#1d2624"/>
+<g stroke="#7b8984"><line x1="16" y1="140" x2="684" y2="140"/><line x1="16" y1="222" x2="684" y2="222"/><line x1="16" y1="304" x2="684" y2="304"/></g>
+<text x="32" y="94">1. Do the exits and the construction of this old</text><text x="50" y="116">shop suit 70 seated customers?</text>
+<text x="32" y="176">2. How must the sinks, food storage and prep</text><text x="50" y="198">surfaces be arranged to keep food safe?</text>
+<text x="32" y="258">3. May a food business operate on this block,</text><text x="50" y="280">and how many parking spaces must it have?</text>
+<text x="32" y="340">4. May the 1915 shopfront be replaced, since</text><text x="50" y="362">the block is a locally protected district?</text>
+</svg>

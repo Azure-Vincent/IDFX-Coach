@@ -226,7 +226,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised wording solved blind by a second solver; answer matched, one defensible answer; both PPI passages on allowances opened and support it."
+    }
   },
   {
     "id": "FF-2204",
@@ -398,9 +403,21 @@
         "edition": "7th ed.",
         "page": "ch. 30, Bidding Procedures: Substitutions",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Tile and Stone Installation Methods: Full Mortar Bed Method (level with adjacent flooring)",
+        "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised wording solved blind by a second solver; answer matched, one defensible answer; PPI passages opened. Tile installation passage added as a source for the level finish."
+    }
   },
   {
     "id": "FF-2207",
@@ -1125,7 +1142,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised wording and drawing solved blind by a second solver; answer matched, one defensible answer; PPI and UFC opened. The UFC edition is superseded and used for general practice only."
+    }
   },
   {
     "id": "FF-2218",

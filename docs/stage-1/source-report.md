@@ -94,6 +94,10 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 28 | CG pp. 394-395 and p. 396 | Lighting power tables are numbered C405.3.2(1) and (2), then C405.4.2(1) and (2) | Hold; cite no table number |
 | 29 | CG pp. 154, 155, 206 | Metric conversions misprinted: 48 in. as 129 mm, 78 in. as 980 mm, 300 ft as 60,960 mm | Correct values are about 1219, 1980 and 91,440 mm |
 | 30 | CG p. 110 and p. 111 | Movie theater plan is called Figure 3.12 in the text, but the figure is numbered 3.11 | Cite Figure 3.11 |
+| 31 | CG p. 87 and p. 78 | Hotel shops are classed as Business on one page, retail stores as Mercantile on the other | Use Mercantile for retail; confirmed on both page images |
+| 32 | CG p. 126 | Text refers to "Figure 41, IBC Table 601" | The table is Figure 4.1 on p. 121 |
+| 33 | CG p. 47 | A sentence on places exempt from the ADA has words missing | Use the ADA.gov text for that rule |
+| 34 | CG pp. 92-93 and IBC 2021 508.3 (p. 5-12) | Guidebook applies the strictest rules of a nonseparated mix to the whole area, exits included. The code keeps each space under its own rules and applies the strictest to building height and area and Chapter 9 fire protection, with extra rules for high-rise and Group I-2 | Exam edition wins; lesson L-EC.3 and one flashcard corrected |
 
 Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
 

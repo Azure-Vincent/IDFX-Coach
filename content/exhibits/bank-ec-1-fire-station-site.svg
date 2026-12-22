@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" fill="#1d2624" font-size="14">
+<rect width="700" height="470" fill="#ffffff"/>
+<rect x="0" y="0" width="84" height="470" fill="#dfe3e1"/>
+<line x1="42" y1="0" x2="42" y2="470" stroke="#7b8984" stroke-width="2" stroke-dasharray="14 12"/>
+<g transform="translate(26 235) rotate(-90)" text-anchor="middle"><text font-weight="600" font-size="15">Route 9, about 22,000 vehicles a day</text></g>
+<g transform="translate(67 235) rotate(-90)" text-anchor="middle"><text>45 mph, guardrail, no stopping, no sidewalk</text></g>
+<line x1="94" y1="0" x2="94" y2="470" stroke="#1d2624" stroke-width="3" stroke-dasharray="3 5"/>
+<rect x="566" y="0" width="34" height="470" fill="#f1f3f2" stroke="#7b8984"/>
+<rect x="600" y="0" width="100" height="470" fill="#dfe3e1"/>
+<g transform="translate(588 235) rotate(-90)" text-anchor="middle"><text>Sidewalk, about 700 people a day</text></g>
+<g transform="translate(655 235) rotate(-90)" text-anchor="middle"><text font-weight="600" font-size="15">Mill Street, 1,500 vehicles a day</text></g>
+<text x="612" y="24">To rail</text><text x="612" y="42">stop &#8593;</text>
+<text x="612" y="440">To market</text><text x="612" y="458">hall &#8595;</text>
+<rect x="104" y="0" width="452" height="50" fill="#f1f3f2" stroke="#7b8984"/>
+<text x="330" y="31" text-anchor="middle">City storage yard (fenced)</text>
+<rect x="104" y="56" width="452" height="54" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="9 6"/>
+<text x="330" y="79" text-anchor="middle">Sewer easement, 24 ft wide</text>
+<text x="330" y="98" text-anchor="middle">open grass, sewer main below</text>
+<rect x="160" y="124" width="360" height="200" fill="#ffffff" stroke="#1d2624" stroke-width="7"/>
+<text x="340" y="214" text-anchor="middle" font-weight="600" font-size="16">Former fire station</text>
+<text x="340" y="236" text-anchor="middle">One story, 1962</text>
+<g stroke="#ffffff" stroke-width="7"><line x1="236" y1="324" x2="282" y2="324"/><line x1="314" y1="324" x2="360" y2="324"/><line x1="392" y1="324" x2="438" y2="324"/></g>
+<g stroke="#1d2624" stroke-width="1.5"><line x1="236" y1="324" x2="282" y2="324"/><line x1="314" y1="324" x2="360" y2="324"/><line x1="392" y1="324" x2="438" y2="324"/></g>
+<rect x="104" y="334" width="452" height="126" fill="#f1f3f2" stroke="#7b8984"/>
+<text x="340" y="352" text-anchor="middle">Three former truck bay doors</text>
+<text x="340" y="388" text-anchor="middle">Paved yard, to be the parking lot</text>
+<rect x="126" y="410" width="66" height="30" fill="#ffffff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="202" y="423">Fuel tank, 1962 record,</text><text x="202" y="441">no record of removal</text>
+<g transform="translate(515 410)"><line x1="0" y1="34" x2="0" y2="-6" stroke="#1d2624" stroke-width="2"/><path d="M0-14 L-7 2 L7 2Z" fill="#1d2624"/><text x="0" y="-20" text-anchor="middle" font-weight="600">N</text></g>
+</svg>

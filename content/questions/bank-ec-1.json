@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "EC-2101",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-211",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "The co-op's treasurer sees the note about the fuel tank and asks what to do about it. What should the designer advise the co-op to do before the purchase option runs out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seal the floor slab and add fresh air as part of the renovation",
+        "rationale": "This picks a fix before anyone knows whether there is a problem, how large it is, or whether it lies under the building."
+      },
+      {
+        "id": "b",
+        "text": "Commission an environmental site assessment of the property",
+        "rationale": "It investigates the tank and other past uses while the co-op can still walk away at no cost."
+      },
+      {
+        "id": "c",
+        "text": "Walk the yard and studio with members to check for fuel odors",
+        "rationale": "The lack of a smell proves nothing. The members have already noticed none, and the tank remains unexplained."
+      },
+      {
+        "id": "d",
+        "text": "Ask the seller to state in the contract that the tank is empty",
+        "rationale": "An empty tank may still have leaked in the past, and the seller's statement does not show the condition of the soil."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Past uses can leave contamination that nobody sees or smells. Vapors from fuel in the soil can enter a building above it. An environmental site assessment looks at records, past uses and the property itself, and it points to any sampling that is needed. The timing matters here because the co-op can still walk away or renegotiate only while the option is open.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Brownfields All Appropriate Inquiries (US EPA)",
+        "url": "https://www.epa.gov/brownfields/brownfields-all-appropriate-inquiries",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "What is Vapor Intrusion? (US EPA)",
+        "url": "https://www.epa.gov/vaporintrusion/what-vapor-intrusion",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2102",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "fill_blank",
+    "vignetteId": "VG-211",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The town's zoning rules, made up for this exercise, set these parking needs: studio, 1 space per 500 square feet; shop, 1 per 250 square feet; classes, 1 per 4 students. The co-op plans 5,000 square feet of studio, 1,500 square feet of shop, and classes for 48 students.\nUses that peak at different times may share spaces. The rules count these shares of each need:\nWeekday afternoon: studio 100%, shop 50%, classes 25%.\nWeekday evening: studio 60%, shop 50%, classes 100%.\nSaturday: studio 80%, shop 100%, classes 50%.\nHow many spaces must the shared lot have?",
+    "answer": {
+      "value": 21,
+      "unit": "spaces",
+      "rounding": "Enter a whole number of spaces.",
+      "tolerance": 0
+    },
+    "explanation": "Shared parking is sized for the busiest single period, not for the sum of each use's own peak. Work out each use's full need, apply the shares for each period, add across the uses, and take the largest total. Adding the full needs would give 28 spaces, a peak that never happens because the three uses are busiest at different times.",
+    "steps": [
+      "Full needs: studio 5,000 / 500 = 10; shop 1,500 / 250 = 6; classes 48 / 4 = 12",
+      "Weekday afternoon: 10 x 1.00 + 6 x 0.50 + 12 x 0.25 = 10 + 3 + 3 = 16",
+      "Weekday evening: 10 x 0.60 + 6 x 0.50 + 12 x 1.00 = 6 + 3 + 12 = 21",
+      "Saturday: 10 x 0.80 + 6 x 1.00 + 12 x 0.50 = 8 + 6 + 6 = 20",
+      "The largest total is the weekday evening: 21 spaces"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, 2009 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22",
+        "page": "15-16"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2103",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "hot_spot",
+    "vignetteId": "VG-211",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "The co-op's shop will sell cups and bowls that people buy on impulse after seeing them in a window. It will have one outside wall, and the co-op can add a door and window in any wall. Based only on who passes the building and how, which zone suits the shop best?",
+    "exhibit": {
+      "file": "exhibits/bank-ec-1-fire-station-site.svg",
+      "alt": "Site plan, north up. A one-story former fire station stands in the middle. To the west is Route 9, with about 22,000 vehicles a day at 45 mph, a guardrail, no stopping and no sidewalk. To the east is a public sidewalk used by about 700 people a day and then Mill Street, with 1,500 vehicles a day. The sidewalk leads north to a rail stop and south to a market hall. To the north, between the station and a fenced city storage yard, a dashed line marks a sewer easement 24 ft wide, an open grass strip with a sewer main below. To the south, three former truck bay doors face a paved yard that will be the parking lot. A dashed box in the southwest corner of the yard marks a fuel tank from a 1962 record, with no record of removal.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, west side of the building",
+          "shape": {
+            "x": 172,
+            "y": 190,
+            "w": 60,
+            "h": 60
+          },
+          "rationale": "Many people pass, but at 45 mph behind a guardrail, with nowhere to stop and no sidewalk. They cannot look closely or walk in."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, north side of the building",
+          "shape": {
+            "x": 310,
+            "y": 136,
+            "w": 60,
+            "h": 50
+          },
+          "rationale": "This side faces a grass strip and a fenced storage yard. Nobody passes it."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, east side of the building",
+          "shape": {
+            "x": 448,
+            "y": 190,
+            "w": 60,
+            "h": 60
+          },
+          "rationale": "About 700 people a day walk past this wall between the rail stop and the market hall, close enough to see the work and step inside."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, south side of the building",
+          "shape": {
+            "x": 310,
+            "y": 256,
+            "w": 60,
+            "h": 50
+          },
+          "rationale": "Only people who have already decided to visit park here. It is handy for members but does not reach people passing by."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Judge a location by the people who can see it, stop, and walk in. The sidewalk on the east carries fewer people than the highway carries vehicles, but they pass slowly, close to the glass, and can enter at once. A traffic count alone says little when nobody can stop.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Context",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Location and Green Building (US EPA)",
+        "url": "https://www.epa.gov/smartgrowth/location-and-green-building",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2104",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "vignetteId": "VG-211",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "Members want to pour a concrete slab on the grass strip north of the building and set two brick kilns there under a permanent canopy. The city's planning office has no objection to kilns as a use. What does the site plan tell the designer about this idea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The strip will belong to the co-op, so it may build there once it holds the title",
+        "rationale": "Buying the land does not end the easement. Recorded rights of this kind normally bind each new owner."
+      },
+      {
+        "id": "b",
+        "text": "The strip is public land, so the co-op may not use it for any purpose",
+        "rationale": "An easement is a right over land that someone else owns. Uses that do not interfere with the sewer might still be allowed."
+      },
+      {
+        "id": "c",
+        "text": "The strip is approved for the kilns, since the planning office accepts the use",
+        "rationale": "The planning office answered whether kilns are an allowed use. It did not release the sewer easement."
+      },
+      {
+        "id": "d",
+        "text": "The strip may bar fixed structures, so read the easement terms first or move the kilns",
+        "rationale": "A sewer main must stay reachable, so a slab, kilns and canopy are doubtful until the terms are read."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "An easement gives another party rights over part of a property, even though the owner keeps the land. Here the sewer main lies below, and the city may need to dig. Heavy fixed structures on top are the kind of thing an easement often forbids, so its terms decide the matter. Zoning approval of a use does not remove an easement.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 3: Building Siting, 2002 (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-22",
+        "page": "39"
+      },
+      {
+        "id": "WEB",
+        "title": "Guidance for Institutional Controls for Long Term Surveillance and Maintenance at DOE Legacy Management Sites (US Department of Energy)",
+        "page": "39 and 42 (glossary: easement, run with the land)",
+        "url": "https://www.energy.gov/lm/articles/guidance-institutional-controls-long-term-surveillance-and-maintenance-doe-legacy",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Optimizing Operation, Maintenance, and Rehabilitation of Sanitary Sewer Collection Systems, 2003 (New England Interstate Water Pollution Control Commission, hosted by US EPA)",
+        "page": "D-21 to D-22 (sample town rules, Sewer Easements)",
+        "url": "https://www.epa.gov/sites/default/files/2015-10/documents/sso_optimizing_enitre_doc.pdf",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Added sources for the legal effect of an easement and for typical sewer easement limits on structures."
+    }
+  },
+  {
+    "id": "EC-2105",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A plant shop at about 40 degrees north latitude raises seedlings on benches by its windows. It needs direct sun on them at noon in late December, when the sun is due south and only about 26 degrees above the horizon. Each empty unit has one window, as drawn. Which unit should the shop lease?",
+    "exhibit": {
+      "file": "exhibits/bank-ec-1-seedling-units.svg",
+      "alt": "Plan of a one-story building divided into four units, north up. Unit A is at the west end, with a window only in its west wall, facing an open park with low planting. Unit B runs along the north side, with a window only in its north wall, facing an open lawn. Unit C is on the south side toward the west, with a window only in its south wall. Unit D is on the south side toward the east, with a window only in its south wall. South of units C and D is a paved court 50 ft wide. Across the court, a 95 ft tall apartment building stands directly south of unit C, and an 11 ft tall bicycle shed stands directly south of unit D.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Unit A, west end of the building",
+          "shape": {
+            "x": 188,
+            "y": 140,
+            "w": 46,
+            "h": 50
+          },
+          "rationale": "The view west is open, but at noon the sun is due south, so no direct sun enters a west window."
+        },
+        {
+          "id": "B",
+          "label": "Unit B, north side of the building",
+          "shape": {
+            "x": 400,
+            "y": 100,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "The sun never reaches a north window at noon at this latitude, however open the lawn is."
+        },
+        {
+          "id": "C",
+          "label": "Unit C, south side, toward the west",
+          "shape": {
+            "x": 310,
+            "y": 182,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "The window faces south, but the 95 ft building across the court throws a shadow of about 190 ft at this sun angle."
+        },
+        {
+          "id": "D",
+          "label": "Unit D, south side, toward the east",
+          "shape": {
+            "x": 490,
+            "y": 182,
+            "w": 60,
+            "h": 44
+          },
+          "rationale": "The window faces south, and the low shed's shadow ends well short of it. Noon sun reaches the benches."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Facing south is not enough. Check what stands between the window and the low winter sun. At 26 degrees, an object casts a shadow about twice as long as its height. The 95 ft building shades far more than the 50 ft court, while the 11 ft shed shades only about 22 ft of it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design, 2002 (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22",
+        "page": "51"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Context",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2106",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A gallery for watercolors is planned from old drawings that use a \"plan north\" to keep the building square on the sheet. A new survey shows that plan north points to a true bearing of 50 degrees. Bearings run clockwise from true north: 90 is east, 180 is south and 270 is west. What true bearing does the wall labeled \"south elevation\" face?",
+    "answer": {
+      "value": 230,
+      "unit": "degrees",
+      "rounding": "Enter a whole number of degrees.",
+      "tolerance": 0
+    },
+    "explanation": "Elevation names on drawings follow plan north, so they can mislead anyone studying the sun. Turning the building 50 degrees clockwise turns every wall by the same amount. The wall called south really faces 230 degrees, which is southwest. It takes low afternoon sun, a finding that matters for artwork that fades.",
+    "steps": [
+      "On the drawings, the south elevation faces 180 degrees clockwise from plan north",
+      "Plan north itself points to a true bearing of 50 degrees",
+      "True bearing of the wall: 180 + 50 = 230 degrees",
+      "230 degrees lies between south (180) and west (270), so the wall faces southwest"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Field Survey",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design, 2002 (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22",
+        "page": "57"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2107",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "An after-school program is moving into the building shown. Vehicles use the family drive one way, as the arrows show, and passengers get out on the right side. The program's needs are:\nFamily drop-off: children go from the car to the front door without crossing any traffic.\nStaff parking: apart from the family drive and close to the staff door.\nDeliveries: straight to the kitchen, away from the children's route.\nBicycle racks: under cover and in view of reception.\nPlace each item. One zone stays empty.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-1-after-school-site.svg",
+      "alt": "Site plan, north up. The program building has a front door on its south side, with reception windows just east of the door, a kitchen door on its north side and a staff door on its west side. A front walk runs along the south side of the building. A canopy covers the part of the walk outside the reception windows. South of the walk is a one-way family drive that enters from Church Street at the southeast, runs west past the front door and leaves at the southwest. Zone 1 is in the drive at the curb by the front door, on the building side. Zone 2 is a row of angled spaces on the far side of the drive from the building. Zone 3 is a paved pad between Alder Lane on the north and the kitchen door. Zone 4 is the covered part of the front walk outside the reception windows. Zone 5 is a side lot on the west with its own driveway from Alder Lane, next to the staff door.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Zone 1, in the drive at the curb by the front door",
+          "shape": {
+            "x": 262,
+            "y": 308,
+            "w": 128,
+            "h": 38
+          },
+          "rationale": "Family drop-off. Vehicles run west here, so the right side faces the building and children step straight onto the walk."
+        },
+        {
+          "id": "2",
+          "label": "Zone 2, angled spaces on the far side of the drive",
+          "shape": {
+            "x": 330,
+            "y": 361,
+            "w": 130,
+            "h": 36
+          },
+          "rationale": "Leave empty. Anyone who parks here crosses the drive on foot, and the spaces are part of the family traffic."
+        },
+        {
+          "id": "3",
+          "label": "Zone 3, paved pad on the north side",
+          "shape": {
+            "x": 203,
+            "y": 54,
+            "w": 114,
+            "h": 40
+          },
+          "rationale": "Deliveries. Trucks come from the other street and unload at the kitchen door, away from the children."
+        },
+        {
+          "id": "4",
+          "label": "Zone 4, on the front walk east of the front door",
+          "shape": {
+            "x": 407,
+            "y": 258,
+            "w": 116,
+            "h": 38
+          },
+          "rationale": "Bicycle racks. The canopy keeps them dry and reception looks straight at them."
+        },
+        {
+          "id": "5",
+          "label": "Zone 5, side lot on the west",
+          "shape": {
+            "x": 24,
+            "y": 100,
+            "w": 112,
+            "h": 40
+          },
+          "rationale": "Staff parking. The lot has its own driveway and leads to the staff door, so staff stay out of the family drive."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "bikes",
+          "label": "Bicycle racks"
+        },
+        {
+          "id": "delivery",
+          "label": "Deliveries"
+        },
+        {
+          "id": "dropoff",
+          "label": "Family drop-off"
+        },
+        {
+          "id": "staff",
+          "label": "Staff parking"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "dropoff": "1",
+        "staff": "5",
+        "delivery": "3",
+        "bikes": "4"
+      }
+    },
+    "explanation": "Trace each arrival from the vehicle to the door. The best site plan keeps the routes apart: children step out on the building side, staff and trucks have their own entries, and bicycles are sheltered where someone can watch them. The angled spaces look convenient, but everyone who parks there has to cross the drive.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Child Care Center Design Guide, 2003 (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22",
+        "page": "6-1 to 6-2"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2108",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A client wants to turn a former shoe shop into a bakery-cafe and has two weeks to decide on the lease. The designer lists four open questions, as shown. In this city, each question belongs to a different office. Place the office that should answer each one.",
+    "exhibit": {
+      "file": "exhibits/bank-ec-1-bakery-questions.svg",
+      "alt": "A two-column table. The left column lists four open questions before the lease. The right column, headed Who answers it, is empty. Question 1: Do the exits and the construction of this old shop suit 70 seated customers? Question 2: How must the sinks, food storage and prep surfaces be arranged to keep food safe? Question 3: May a food business operate on this block, and how many parking spaces must it have? Question 4: May the 1915 shopfront be replaced, since the block is a locally protected district?",
+      "width": 700,
+      "height": 400,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Row 1, question about exits and construction",
+          "shape": {
+            "x": 470,
+            "y": 76,
+            "w": 196,
+            "h": 46
+          },
+          "rationale": "Building department. More people in the space can change the occupancy, and that affects exits and construction."
+        },
+        {
+          "id": "2",
+          "label": "Row 2, question about sinks and food storage",
+          "shape": {
+            "x": 470,
+            "y": 158,
+            "w": 196,
+            "h": 46
+          },
+          "rationale": "Health department. It sets and inspects sanitation rules for places that prepare food."
+        },
+        {
+          "id": "3",
+          "label": "Row 3, question about the use and parking",
+          "shape": {
+            "x": 470,
+            "y": 240,
+            "w": 196,
+            "h": 46
+          },
+          "rationale": "Planning office. It applies the zoning rules, which control the uses allowed in a district and can set parking."
+        },
+        {
+          "id": "4",
+          "label": "Row 4, question about the 1915 shopfront",
+          "shape": {
+            "x": 470,
+            "y": 322,
+            "w": 196,
+            "h": 46
+          },
+          "rationale": "Preservation office. A locally protected district usually has its own review for changes that show from the street."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "planning",
+          "label": "Planning office"
+        },
+        {
+          "id": "historic",
+          "label": "Preservation office"
+        },
+        {
+          "id": "building",
+          "label": "Building department"
+        },
+        {
+          "id": "health",
+          "label": "Health department"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "building": "1",
+        "health": "2",
+        "planning": "3",
+        "historic": "4"
+      }
+    },
+    "explanation": "A change of use raises several separate questions, and one approval does not stand in for another. Zoning covers whether the use is allowed on the site, and often parking. The building department covers occupancy, exits and construction. The health department covers food safety, and the preservation office covers protected features.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2109",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A seafood company is moving its sales staff to a floor with one outstanding feature, a harbor view along the east wall. Forty sales agents will sit at their desks all day. Four managers travel three days a week, and the board meets there once a month. The client wants the view to benefit as many working hours as possible. What should go along the east wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The managers' private offices, with glass fronts",
+        "rationale": "Glass fronts would share some light, but the best seats would be empty three days a week."
+      },
+      {
+        "id": "b",
+        "text": "The boardroom, with the lounge beside it",
+        "rationale": "A room used once a month would hold much of the view while the agents sit without it."
+      },
+      {
+        "id": "c",
+        "text": "The sales agents' open work area",
+        "rationale": "Forty people would have the view all day, which gives the most hours of benefit."
+      },
+      {
+        "id": "d",
+        "text": "The main corridor, with desks inside it",
+        "rationale": "People would pass the view for a few seconds at a time, and the corridor would separate the desks from the windows."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Give a good view to the people who will spend the most time with it. Forty agents at their desks all day add up to far more hours than four managers who are often away or a room used monthly. The other rooms can sit against the inner walls.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2110",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A restaurant owner loves a site for its wide skyline view to the west, across an empty lot. A smaller window wall on the south looks into a protected public garden. City records show that a nine-story building has been approved for the empty lot, with construction starting this spring. The restaurant opens in the fall. How should this finding shape the concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aim the main dining room at the garden and expect to lose the skyline",
+        "rationale": "The garden view is smaller but protected, so the main room keeps its appeal after the tower is built."
+      },
+      {
+        "id": "b",
+        "text": "Aim the main dining room at the skyline until the new tower is finished",
+        "rationale": "The skyline would start to disappear around opening day, and the room would then face a building site."
+      },
+      {
+        "id": "c",
+        "text": "Aim the main dining room at both views and give each the same weight",
+        "rationale": "This still ties half of the dining room to a view that will be gone."
+      },
+      {
+        "id": "d",
+        "text": "Aim the main dining room inward and cover the windows on both sides",
+        "rationale": "This gives up a lasting garden view because of a problem that affects only the west side."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Site analysis looks at what a site will become, not only what it is today. The skyline view has a known end date, and a building site will come first. The garden is protected, so a concept built around it will still work years from now.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 3: Building Siting, 2002 (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-22",
+        "page": "39"
+      },
+      {
+        "id": "WEB",
+        "title": "Child Care Center Design Guide, 2003 (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/designguidesmall.pdf",
+        "openedOn": "2026-12-22",
+        "page": "5-3"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2111",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A karate school in a one-story building wants fresh air from open windows on mild days. The west windows face an alley where delivery trucks idle during most class hours, and the wind usually blows from the west. The east windows face a planted courtyard with no traffic. The building already has mechanical ventilation. Which window plan should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Open both sides, so that the wind can cross the whole room",
+        "rationale": "Cross-ventilation is a sound idea in clean surroundings, but this wind would carry truck exhaust across the class."
+      },
+      {
+        "id": "b",
+        "text": "Open the west side only, to catch the usual wind",
+        "rationale": "These windows face the trucks, so the strongest flow would bring in the dirtiest air."
+      },
+      {
+        "id": "c",
+        "text": "Open the west side only, and add insect screens",
+        "rationale": "Screens stop insects. Exhaust gases and fine particles pass through them."
+      },
+      {
+        "id": "d",
+        "text": "Open the east side only, and shut the west side",
+        "rationale": "The courtyard has the cleaner air, and closed west windows keep out the exhaust from the alley."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Openings on opposite sides usually move the most air, but more air is a benefit only if it is clean. Here the wind would push exhaust from the alley straight through the room. Opening only the courtyard side moves less air, and the mechanical system supplies the rest.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Heating, Ventilation and Air-Conditioning Systems, Part of Indoor Air Quality Design Tools for Schools (US EPA)",
+        "url": "https://www.epa.gov/iaq-schools/heating-ventilation-and-air-conditioning-systems-part-indoor-air-quality-design-tools",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2112",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A maritime museum is planning a home for its paper charts and logbooks. The program puts them in the basement because it is dark and cool. Building records show that the nearby river has flooded the basement twice in ten years. A windowless room is free on the second floor, and its structure can carry the shelving. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the charts in the basement and coat the walls and floor",
+        "rationale": "A coating may slow seepage, but it does not stop river water that comes in through doors, windows or drains."
+      },
+      {
+        "id": "b",
+        "text": "Move the charts to the second floor and keep nothing valuable in the basement",
+        "rationale": "It takes the collection out of reach of a flood that has already happened twice."
+      },
+      {
+        "id": "c",
+        "text": "Keep the charts in the basement on shelves raised well above the last flood level",
+        "rationale": "The next flood may be higher, and damp air after a flood would still harm the paper."
+      },
+      {
+        "id": "d",
+        "text": "Keep the charts in the basement and add a pump with a high-water alarm",
+        "rationale": "A pump can fail or be overwhelmed, and an alarm at night does not move the charts."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The records show a repeated hazard, so the basement should hold only things that can get wet. The charts cannot be replaced, and the second-floor room is just as dark. Barriers and pumps can fail. Federal flood guidance for historic buildings suggests higher floors, upper shelves or off-site storage for valuable collections. With a dry room free upstairs, a basement shelf is the weaker choice.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guidelines on Flood Adaptation for Rehabilitating Historic Buildings, 2021 (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/flood-adaptation-guidelines-2021.pdf",
+        "openedOn": "2026-12-22",
+        "page": "30"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2113",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A hotel built in 1891 is getting a new lobby. The present lobby, with curved walls and patterned terrazzo, dates from 1954. The building's National Register nomination sets its period of significance as 1891 to 1960 and names the 1954 lobby as part of the hotel's importance. The owner is seeking historic tax credits and wants to \"go back to the real 1891 lobby.\" No image of that room survives. What should the designer advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the 1954 lobby as a historic feature and design the new work around it",
+        "rationale": "The nomination recognizes this lobby, and the standards for the tax credits call for keeping changes that have become significant."
+      },
+      {
+        "id": "b",
+        "text": "Rebuild the 1891 lobby from pictures of other hotels of the same date",
+        "rationale": "Borrowing from other buildings creates a false history, and it would destroy a recognized room."
+      },
+      {
+        "id": "c",
+        "text": "Remove the 1954 lobby but save a sample of its terrazzo for display",
+        "rationale": "A sample does not preserve the room, whose curved walls and floor work together."
+      },
+      {
+        "id": "d",
+        "text": "Replace the 1954 lobby with a modern one, since it is not original",
+        "rationale": "Being newer than the building does not make it unimportant. It falls within the period of significance."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Age alone does not decide what matters in a historic building. Later work can gain importance of its own, and here the nomination says that it has. The 1954 lobby should be kept. An 1891 lobby would also be guesswork, because no evidence shows what it looked like.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The Secretary of the Interior's Standards for Rehabilitation (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/secretarys-standards-rehabilitation.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2114",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A family bought a 1908 candy factory and will turn it into event rooms with its own money. No federal funds, permits or tax credits are involved. The building is listed in the National Register of Historic Places. The family says, \"It is listed, so we cannot change anything inside.\" What is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Listing protects every original part, so plan only new furniture and lighting",
+        "rationale": "National Register listing alone does not freeze a privately funded building."
+      },
+      {
+        "id": "b",
+        "text": "Listing covers only the outside, so the interior can be planned without a review",
+        "rationale": "The Register does not draw this line, and a state or local law might reach the interior."
+      },
+      {
+        "id": "c",
+        "text": "Listing alone does not stop the work, so check state and local rules next",
+        "rationale": "Without federal involvement, the limits on a private owner come from state or local preservation laws."
+      },
+      {
+        "id": "d",
+        "text": "Listing must be removed first, so ask for the building to be taken off the Register",
+        "rationale": "Owners do not need to end a listing to make changes, and doing so would not remove local rules."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Listing in the National Register recognizes a property. It does not by itself restrict a private owner whose project has no federal involvement. State or local preservation laws may still control the work, so the next step is to find out which ones apply before planning. The state historic preservation office is the place to start.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "FAQs, National Register of Historic Places (National Park Service)",
+        "url": "https://www.nps.gov/subjects/nationalregister/faqs.htm",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "547",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2115",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A language school needs 24 small classrooms, and every one must have a window to the outside. It is comparing three vacant one-story buildings with the same floor area. The budget will not cover new courtyards, skylights or major changes to outside walls. Which building type fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A former supermarket, nearly square, with a tall glass front along the main street",
+        "rationale": "The glass is all on one side. Most of the classrooms would end up deep inside with no outside wall."
+      },
+      {
+        "id": "b",
+        "text": "A former insurance office, in long, shallow wings with many windows",
+        "rationale": "Classrooms can line both sides of each wing, and every one gets a window."
+      },
+      {
+        "id": "c",
+        "text": "A former printing plant, square, with a row of loading doors at the back",
+        "rationale": "The loading doors would light only a few rooms, and the center of the square plan has no outside wall."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The shape of a building decides how many rooms can reach the outside. A deep, nearly square plan has most of its area far from the outside walls. Long, shallow wings have much more window wall for the same floor area, so rooms can line both sides of a central corridor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, Chapter 4: The Building Architectural Design, 2002 (Los Alamos National Laboratory, US Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-22",
+        "page": "52"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2116",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A furniture dealer may buy a closed three-screen cinema for a showroom. Customers will walk among sofas and tables, and staff will move stock on carts. The dealer wants no daylight on the fabrics. Which finding from the site visit should weigh MOST in the decision to buy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The auditoriums have dark fabric panels on their walls",
+        "rationale": "Panels can be removed or covered at a small cost. They are a finish, not a limit of the building."
+      },
+      {
+        "id": "b",
+        "text": "The auditoriums have no windows on any side",
+        "rationale": "This client wants no daylight on the fabrics, so the lack of windows suits the use."
+      },
+      {
+        "id": "c",
+        "text": "The old projection rooms are above the lobby and hard to reach",
+        "rationale": "These small rooms are not needed for the showroom and can be closed off."
+      },
+      {
+        "id": "d",
+        "text": "The auditorium floors slope and step down toward the screens",
+        "rationale": "Furniture, carts and all customers need level floors and accessible routes, and making them is major work."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Some building types are shaped so closely for one purpose that a new use is costly. Sloped and stepped cinema floors do not suit customers with disabilities, carts or furniture displays. Leveling them affects the structure, doors and ceiling heights across the building, so it can decide whether the purchase makes sense.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ADA Guide, Chapter 4: Accessible Routes (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2117",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A landlord owns a one-story building with six shops. A ballroom dance hall wants to take over one shop that has always sold shoes. The other five tenants will stay, with no work in their shops. The landlord fears that the dance hall will force a code upgrade of the whole building. What should the designer say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The whole building must meet current codes, because its use as a whole has changed",
+        "rationale": "Only one shop is changing its use. Requirements do not normally spread to every other space in the building."
+      },
+      {
+        "id": "b",
+        "text": "Nothing must be upgraded, because the building was legal when it was built",
+        "rationale": "A new use in an existing space typically brings in current requirements for that use."
+      },
+      {
+        "id": "c",
+        "text": "The dance hall's space must meet current codes; ask the official what else is affected",
+        "rationale": "The change of use happens in that one space. Asking the official settles any effect on shared parts."
+      },
+      {
+        "id": "d",
+        "text": "Only the new walls and finishes must meet current codes, because the space itself already exists",
+        "rationale": "That may describe a simple alteration. Here the use changes too, so exits and other features also come into question."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A new use with more people in the space brings current requirements to the space that changes, and the existing building code sets how far they go. Shops with no change of use and no work can usually stay as they are. The local code official can still require more where shared systems or exits are affected, so the scope should be confirmed before the lease is signed.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "543",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer. Checked against the guidebook and the administrative and definition chapters of the 2021 IBC; no code value used."
+    }
+  },
+  {
+    "id": "EC-2118",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A theater company is leasing a warehouse bay. For the first eighteen months, it will only store scenery and costumes there. After that, most of the bay will open to the public as a performance room. A grant pays for one renovation, which must be finished before the company moves in. How should the designer handle the two uses in the code research?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Research the storage use now and the performance use when that change is due",
+        "rationale": "The second study would come after the only renovation is finished and paid for."
+      },
+      {
+        "id": "b",
+        "text": "Research both uses now and meet the tougher rule on each point where they differ",
+        "rationale": "The finished bay can then serve the first eighteen months and the planned change without new construction."
+      },
+      {
+        "id": "c",
+        "text": "Research the performance use only, since a public use is always the stricter one",
+        "rationale": "Rules for an audience are often tougher, but not on every point. Stored goods bring fire hazards of their own, and that use would go unchecked."
+      },
+      {
+        "id": "d",
+        "text": "Research the storage use only, since the code looks at the use on opening day",
+        "rationale": "The change is already planned. When the public arrives, the bay will have to suit the new occupancy."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Code research starts with how a space will be used, and that includes a change that is already planned. Storage and performance fall under different occupancies, and neither is tougher on every point. Comparing them now, one requirement at a time, lets a single renovation serve both. Otherwise, opening to the public could force a second round of construction with no money to pay for it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "82",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-2119",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A candy company is planning a packing hall next to a rail stop. To save money, the client wants to drop all staff parking, \"since everyone can take the train.\" The hall will run two shifts, from 7 a.m. to 3:30 p.m. and from 5 p.m. to 1:30 a.m. The last train leaves at 11:50 p.m., and there is no bus. What should the designer point out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The evening shift ends after the last train, so it still needs a way home",
+        "rationale": "The shift ends 100 minutes after the last train, so the site's transit link does not serve it."
+      },
+      {
+        "id": "b",
+        "text": "The rail stop is close enough, so the parking can go and bicycle racks can replace it",
+        "rationale": "Distance is not the problem. A close station is no help when no train is running, and not everyone can cycle at 1:30 a.m."
+      },
+      {
+        "id": "c",
+        "text": "The morning shift will arrive in the rush hour, so it needs most of the parking",
+        "rationale": "Trains run for the morning shift, so this group depends least on parking."
+      },
+      {
+        "id": "d",
+        "text": "The two shifts never overlap, so half of the usual parking will serve everyone",
+        "rationale": "Shifts that do not overlap can share spaces, but this answer still ignores which workers have a train."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Being close to transit helps only when service runs at the hours people travel. The first shift is well served, but the evening shift ends after the last train. The client needs parking or another way home for that shift before the staff parking is dropped.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, 2009 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22",
+        "page": "15"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2120",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A florist owns a shop on a narrow, wedge-shaped lot. They want to add a small glass display room at the front. The planning office says that the addition would extend into the required setback. The building department sees no problem with its construction. The lot's odd shape leaves no other place to build. Which step fits this problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Appeal to the building code board, showing that the room is safe",
+        "rationale": "The building department has no objection. A code board does not decide zoning setbacks."
+      },
+      {
+        "id": "b",
+        "text": "Build with removable glass panels, so that the room is not permanent",
+        "rationale": "An enclosed display room still sits in the setback, whatever its panels are made of."
+      },
+      {
+        "id": "c",
+        "text": "Apply for a zoning variance, based on the shape of the lot",
+        "rationale": "The setback is a zoning rule, and the unusual lot is the kind of hardship a variance request addresses."
+      },
+      {
+        "id": "d",
+        "text": "Apply for a change of use, from a shop to a display space",
+        "rationale": "The business stays a shop. The problem is where the room stands, not what it is used for."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The obstacle is a zoning rule about where a building may stand on its lot. A variance is a request to depart from a zoning rule, and an unusual lot that creates a hardship is a typical reason. A building code appeal is about how a construction requirement is read or met, and nobody has questioned that here.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "505",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  },
+  {
+    "id": "EC-2121",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "An escape room business wants to cover part of its street windows with printed film. The town's zoning rule, made up for this exercise, says that at least 60% of the storefront wall between 2 ft and 8 ft above the sidewalk must be clear glass. The storefront is 40 ft wide. It has five clear glass windows, each 6 ft wide, and each fills the full height of that band. What is the largest area of glass in the band that film may cover?",
+    "answer": {
+      "value": 36,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "Zoning can control how a storefront looks from the street, not only which businesses may open there. The percentage applies to the wall area in the band, not to the glass. Find the clear glass that must remain, then subtract it from the glass that exists.",
+    "steps": [
+      "Height of the band: 8 - 2 = 6 ft",
+      "Wall area in the band: 40 x 6 = 240 square feet",
+      "Clear glass required: 240 x 0.60 = 144 square feet",
+      "Existing glass in the band: 5 x 6 x 6 = 180 square feet",
+      "Glass that may be covered: 180 - 144 = 36 square feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, 2009 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-22",
+        "page": "29"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; arithmetic run. The source supports facade transparency as a zoning tool; the percentage is made up and says so."
+    }
+  },
+  {
+    "id": "EC-2122",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A software firm is moving from an isolated highway office park to a city block. Within a two-minute walk are fourteen lunch places, two gyms and a hotel with meeting rooms for rent. The new floor is 2,500 sq ft too small for the program, which was copied from the old site: desks, team rooms, a 2,000 sq ft cafeteria and a 1,200 sq ft fitness room. Staff rate the team rooms as essential. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce every space in the program by the same share until it fits the floor",
+        "rationale": "Equal cuts look fair, but they weaken the team rooms and keep rooms that the block may already replace."
+      },
+      {
+        "id": "b",
+        "text": "Reduce the team rooms and book meeting rooms in the hotel when they are needed",
+        "rationale": "Staff call the team rooms essential, so this gives up the space with the highest value."
+      },
+      {
+        "id": "c",
+        "text": "Reduce the desks and ask some of the staff to work from home on set days",
+        "rationale": "This changes how the firm works before anyone has questioned the rooms carried over from the old site."
+      },
+      {
+        "id": "d",
+        "text": "Review the cafeteria and fitness room, given what the new block already offers",
+        "rationale": "These rooms made up for an isolated site. If they shrink or go, the shortage can disappear."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A program reflects the place it was written for. In the office park, the firm had to provide lunch and exercise because nothing was nearby. On the new block, the neighborhood offers both. Testing whether those two rooms are still needed could free 3,200 sq ft, more than the shortage, without touching the space that the teams depend on.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Context",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Location and Green Building (US EPA)",
+        "url": "https://www.epa.gov/smartgrowth/location-and-green-building",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-22"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; stem, options and rationales checked against the cited sources; no code value used."
+    }
+  }
+]

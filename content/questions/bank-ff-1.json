@@ -469,7 +469,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised wording solved blind by a second solver; answer matched, one defensible answer; PPI ch. 16 opened and supports stability and the perimeter gap."
+    }
   },
   {
     "id": "FF-2110",
@@ -1474,6 +1479,11 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-22",
+      "resolvedIndependently": true,
+      "note": "Revised wording solved blind by a second solver with the vignette and plan; answer matched, one defensible answer; source section 4.4.1 opened and supports it."
+    }
   }
 ]

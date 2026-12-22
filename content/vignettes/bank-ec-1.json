@@ -1,0 +1,18 @@
+[
+  {
+    "id": "VG-211",
+    "title": "Fire station to ceramics co-op",
+    "scenario": [
+      "A ceramics co-op holds an option to buy a one-story former fire station, built in 1962 and empty for eight years. The exhibit shows the site as surveyed. The option runs out in six weeks. Until then, the co-op can walk away at no cost.",
+      "The co-op will rent studio space to its members, teach evening and weekend classes, and sell finished work in a small shop. The town's planning office has confirmed in writing that all three uses are allowed on this site. The co-op does not plan to enlarge the building.",
+      "Town records list an underground fuel tank, installed in 1962 for the fire trucks. No record shows that it was removed or tested. The co-op's members have walked the site several times and have not noticed any odor.",
+      "The strip of grass north of the building looks unused. The survey marks it as a sewer easement held by the city. The paved yard on the south will become a parking lot shared by members, students and shop customers."
+    ],
+    "exhibit": {
+      "file": "exhibits/bank-ec-1-fire-station-site.svg",
+      "alt": "Site plan, north up. A one-story former fire station stands in the middle. To the west is Route 9, with about 22,000 vehicles a day at 45 mph, a guardrail, no stopping and no sidewalk. To the east is a public sidewalk used by about 700 people a day and then Mill Street, with 1,500 vehicles a day. The sidewalk leads north to a rail stop and south to a market hall. To the north, between the station and a fenced city storage yard, a dashed line marks a sewer easement 24 ft wide, an open grass strip with a sewer main below. To the south, three former truck bay doors face a paved yard that will be the parking lot. A dashed box in the southwest corner of the yard marks a fuel tank from a 1962 record, with no record of removal.",
+      "width": 700,
+      "height": 470
+    }
+  }
+]

@@ -440,7 +440,7 @@
   },
   {
     "id": "L-EC.3",
-    "revision": 1,
+    "revision": 2,
     "area": "EC",
     "task": "EC.3",
     "title": "Take a first look at the codes",
@@ -452,7 +452,7 @@
       },
       {
         "heading": "Classify the occupancy",
-        "markdown": "**Occupancy classification** steers almost every later requirement, so do it first and carefully. You need three facts: the activity, the expected number of people, and any unusual hazard. The main groups are assembly, business, educational, factory, hazardous, institutional, mercantile, residential, storage, and utility. Room names mislead. A \"studio\" where a few people work may be a business use, while one that seats a crowd is usually an assembly use. Many people who may not know the building carry more risk.\n\nIf several uses share a building, ask how they relate:\n\n- A small use that supports the main one may be **accessory**.\n- **Separated** occupancies are divided by rated construction, and each follows its own rules.\n- **Nonseparated** occupancies have no rated division, so the strictest rules govern the whole area.\n\nSeparation costs money and closes the plan. No separation spreads the strictest rules. That is a design choice, so raise it early. When the class is uncertain, get the code official's agreement before going further."
+        "markdown": "**Occupancy classification** steers almost every later requirement, so do it first and carefully. You need three facts: the activity, the expected number of people, and any unusual hazard. The main groups are assembly, business, educational, factory, hazardous, institutional, mercantile, residential, storage, and utility. Room names mislead. A \"studio\" where a few people work may be a business use, while one that seats a crowd is usually an assembly use. Many people who may not know the building carry more risk.\n\nIf several uses share a building, ask how they relate:\n\n- A small use that supports the main one may be **accessory**.\n- **Separated** occupancies are divided by rated construction, and each follows its own rules.\n- **Nonseparated** occupancies have no rated division. Each space still follows the rules for its own use, but the strictest use sets the limits on building height and area and the fire protection systems for the whole nonseparated area.\n\nSeparation costs money and closes the plan. No separation keeps the plan open but can bring stricter limits to more of the building. That is a design choice, so raise it early. When the class is uncertain, get the code official's agreement before going further."
       },
       {
         "heading": "Estimate the occupant load",
@@ -772,6 +772,13 @@
         "title": "The Codes Guidebook for Interiors",
         "edition": "8th",
         "page": "61",
+        "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 508.3, printed page 5-12",
         "openedOn": "2026-12-22"
       }
     ],

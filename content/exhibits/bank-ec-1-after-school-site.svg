@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" font-family="Segoe UI, Arial, sans-serif" fill="#1d2624" font-size="14">
+<rect width="700" height="470" fill="#ffffff"/>
+<rect x="0" y="0" width="700" height="34" fill="#dfe3e1"/><text x="350" y="22" text-anchor="middle" font-weight="600">Alder Lane</text>
+<rect x="0" y="424" width="700" height="46" fill="#dfe3e1"/><text x="350" y="452" text-anchor="middle" font-weight="600">Church Street</text>
+<rect x="170" y="112" width="370" height="136" fill="#ffffff" stroke="#1d2624" stroke-width="7"/>
+<text x="355" y="180" text-anchor="middle" font-weight="600" font-size="16">Program building</text>
+<rect x="198" y="34" width="124" height="74" fill="#f1f3f2" stroke="#7b8984"/>
+<line x1="235" y1="112" x2="285" y2="112" stroke="#ffffff" stroke-width="7"/><line x1="235" y1="112" x2="285" y2="112" stroke="#1d2624" stroke-width="1.500"/>
+<text x="260" y="136" text-anchor="middle">Kitchen door</text>
+<rect x="18" y="34" width="124" height="214" fill="#f1f3f2" stroke="#7b8984"/>
+<text x="80" y="58" text-anchor="middle">Side lot,</text><text x="80" y="76" text-anchor="middle">own driveway</text>
+<rect x="142" y="172" width="25" height="28" fill="#ffffff" stroke="#7b8984"/>
+<line x1="170" y1="166" x2="170" y2="206" stroke="#ffffff" stroke-width="7"/><line x1="170" y1="166" x2="170" y2="206" stroke="#1d2624" stroke-width="1.500"/>
+<text x="180" y="191">Staff door</text>
+<rect x="170" y="252" width="510" height="52" fill="#f7f8f7" stroke="#7b8984"/>
+<line x1="330" y1="248" x2="380" y2="248" stroke="#ffffff" stroke-width="7"/><line x1="330" y1="248" x2="380" y2="248" stroke="#1d2624" stroke-width="1.500"/>
+<text x="355" y="236" text-anchor="middle">Front door</text>
+<rect x="410" y="244.500" width="96" height="7" fill="#ffffff" stroke="#1d2624" stroke-width="1.500"/><text x="458" y="236" text-anchor="middle">Reception</text>
+<rect x="400" y="252" width="130" height="50" fill="none" stroke="#1d2624" stroke-width="1.500" stroke-dasharray="7 4"/>
+<text x="548" y="274">Dashed line:</text><text x="548" y="292">canopy above</text>
+<path d="M680 424 L680 304 L90 304 L90 424 L140 424 L140 352 L630 352 L630 424Z" fill="#dfe3e1" stroke="#7b8984"/>
+<g stroke="#1d2624" stroke-width="2" fill="#1d2624"><line x1="634" y1="328" x2="590" y2="328"/><path d="M578 328 L592 322 L592 334Z"/><line x1="115" y1="370" x2="115" y2="398"/><path d="M115 410 L109 396 L121 396Z"/><line x1="655" y1="414" x2="655" y2="378"/><path d="M655 366 L649 380 L661 380Z"/></g>
+<text x="475" y="333" text-anchor="middle">Family drive, one way</text>
+<rect x="196" y="352" width="380" height="54" fill="#f1f3f2" stroke="#7b8984"/>
+<text x="220" y="384">Angled spaces</text>
+<g transform="translate(650 100)"><line x1="0" y1="34" x2="0" y2="-6" stroke="#1d2624" stroke-width="2"/><path d="M0-14 L-7 2 L7 2Z" fill="#1d2624"/><text x="0" y="-20" text-anchor="middle" font-weight="600">N</text></g>
+</svg>

@@ -551,11 +551,11 @@
   },
   {
     "id": "FC-EC.3-06",
-    "revision": 1,
+    "revision": 2,
     "area": "EC",
     "task": "EC.3",
     "front": "What happens when mixed occupancies have no rated separation between them?",
-    "back": "They are nonseparated, so the strictest requirements apply to the whole area.",
+    "back": "They are nonseparated. Each space follows the rules for its own use, but the strictest use governs building height and area and the fire protection systems for all of them.",
     "sources": [
       {
         "id": "CG",
@@ -570,13 +570,20 @@
         "edition": "8th",
         "page": "93",
         "openedOn": "2026-12-22"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 508.3, printed page 5-12",
+        "openedOn": "2026-12-22"
       }
     ],
     "status": "verified",
     "verification": {
       "checkedOn": "2026-12-22",
       "resolvedIndependently": true,
-      "note": "Front and back checked against the cited page; no code value used."
+      "note": "Front and back checked against IBC 2021 section 508.3; the guidebook wording is broader than the code."
     }
   },
   {

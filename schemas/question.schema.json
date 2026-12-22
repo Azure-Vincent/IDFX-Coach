@@ -486,7 +486,7 @@
         },
         "confirmedIn": {
           "type": "string",
-          "description": "URL of the publisher's viewer page opened"
+          "description": "Where the value was read: the publisher's viewer URL, or the edition and printed page of the code book"
         },
         "confirmedOn": {
           "type": "string",
@@ -506,6 +506,7 @@
           "enum": [
             "CG",
             "PPI",
+            "IBC",
             "WEB"
           ]
         },
@@ -514,7 +515,7 @@
         },
         "page": {
           "type": "string",
-          "description": "Printed page for CG, PDF page for PPI"
+          "description": "Printed page for CG, chapter and heading for PPI, section and printed page for IBC"
         },
         "edition": {
           "type": "string"

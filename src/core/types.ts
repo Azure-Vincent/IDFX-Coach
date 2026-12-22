@@ -4,7 +4,7 @@ export type Confidence = 'guess' | 'fairly' | 'certain'
 
 export interface Target { id: string; label: string; rationale: string; shape: { x: number; y: number; w: number; h: number } }
 export interface Exhibit { file: string; alt: string; width: number; height: number; targets?: Target[]; tokens?: { id: string; label: string }[] }
-export interface Source { id: 'CG' | 'PPI' | 'WEB'; title: string; page?: string; edition?: string; url?: string; openedOn?: string }
+export interface Source { id: 'CG' | 'PPI' | 'IBC' | 'WEB'; title: string; page?: string; edition?: string; url?: string; openedOn?: string }
 export interface CodeRef { code: string; edition: string; section: string; statement: string; confirmedIn?: string; confirmedOn?: string }
 
 export interface Question {
