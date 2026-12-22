@@ -15,7 +15,7 @@ async function answer(right) {
     await page.locator('.option', { hasText: o.text }).click()
   } else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + (right ? 0 : 7)))
   else throw new Error(`no answer step for ${q.type}`)
-  await page.getByRole('radio', { name: 'Certain' }).check()
+  await page.getByRole('radio', { name: 'Certain', exact: true }).check()
   await button('Submit answer').click()
   await page.getByRole('heading', { name: right ? 'Correct' : 'Not correct', exact: true }).waitFor()
   return q

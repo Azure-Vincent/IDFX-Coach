@@ -18,7 +18,7 @@ async function answer() {
   if (q.type === 'multiple_choice') await page.locator('.option', { hasText: q.options.find(o => o.id !== q.answer.optionId).text }).click()
   else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + 7))
   else await page.getByRole('listbox').or(page.locator('.zone, [data-zone]')).first().click()
-  await page.getByRole('radio', { name: 'Guessing' }).or(page.getByRole('radio', { name: 'Certain' })).first().check()
+  await page.getByRole('radio', { name: 'Certain', exact: true }).check()
   await button('Submit answer').click(); await page.locator('.feedback').waitFor()
 }
 
