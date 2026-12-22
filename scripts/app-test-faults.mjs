@@ -17,6 +17,10 @@ async function answer() {
   const q = byStem.get(await page.locator('.stem').textContent())
   if (q.type === 'multiple_choice') await page.locator('.option', { hasText: q.options.find(o => o.id !== q.answer.optionId).text }).click()
   else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + 7))
+  else if (q.type === 'drag_place') for (const [i, t] of q.exhibit.tokens.entries()) {
+    const right = q.exhibit.targets.findIndex(x => x.id === q.answer.placements[t.id])
+    await page.locator('.token').nth(i).click(); await page.locator('.pan .zone').nth(right).click()
+  }
   else await page.getByRole('listbox').or(page.locator('.zone, [data-zone]')).first().click()
   await page.getByRole('radio', { name: 'Certain', exact: true }).check()
   await button('Submit answer').click(); await page.locator('.feedback').waitFor()

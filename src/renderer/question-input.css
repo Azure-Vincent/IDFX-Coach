@@ -1,28 +1,81 @@
 /* QuestionInput.tsx: options, fill in the blank, drawings, zones, tray. ExhibitImage is also used by lessons. */
-.options{max-width:44rem}
-.option{display:grid;grid-template-columns:auto auto 1fr;gap:var(--s3);align-items:start;padding:var(--s3) var(--s4);margin:var(--s2) 0;border:1px solid var(--edge);border-radius:var(--radius);background:var(--panel);cursor:pointer}
-.option input{margin-top:.225rem}
+
+/* Answer options. The last column is kept free for "Right answer", so the text does not move when it appears. */
+.options{max-width:44rem;container-type:inline-size}
+.option{display:grid;grid-template-columns:auto auto minmax(0,1fr) 9.5rem;gap:var(--s3);align-items:start;padding:var(--s3) var(--s4);margin:var(--s2) 0;border:1px solid var(--edge);border-radius:var(--radius);background:var(--panel);cursor:pointer}
+.option strong{grid-column:4;text-align:right;font-size:var(--t-small);line-height:1.7}
+@container(max-width:32rem){.option{grid-template-columns:auto auto minmax(0,1fr)}.option strong{grid-column:3;text-align:left;margin-top:calc(-1*var(--s2))}}
+/* Our own radio mark, because the browser fades a disabled one until the learner's choice is hard to see. */
+.option input{appearance:none;margin-top:.225rem;border:1px solid var(--edge);border-radius:50%;background:var(--bg);cursor:inherit}
+.option input:checked{border:.35rem solid var(--accent)}
+@media(forced-colors:active){.option input{appearance:auto}}
+.option:hover:has(:enabled){border-color:var(--accent)}
 .option:has(:checked){border-color:var(--accent);background:var(--tint);box-shadow:inset 0 0 0 1px var(--accent)}
 .option:has(:focus-visible){outline:3px solid var(--focus);outline-offset:2px}.option :focus-visible{outline:none}
-.option.wrong,.option.wrong:has(:checked){border-color:var(--bad);background:var(--badtint);box-shadow:inset 0 0 0 1px var(--bad)}
-.option.right{border-color:var(--accent);background:var(--tint)}
+.option.right{border-color:var(--accent);background:var(--tint);box-shadow:inset 0 0 0 1px var(--accent)}.option.right strong,.fill.right strong{color:var(--accent)}
+.option.wrong:has(:checked){border-color:var(--bad);background:var(--badtint);box-shadow:inset 0 0 0 1px var(--bad)}.option.wrong strong,.fill.wrong strong{color:var(--bad)}
+.option.wrong input:checked{border-color:var(--bad)}
 :disabled .option{cursor:default}
-.fill label{font-weight:600}
-#fill{width:10rem;font-size:var(--t-lead);margin:var(--s1) var(--s1) var(--s2) 0}
 
-.pan{overflow-x:auto;max-width:46rem;margin:var(--s4) 0}
-.exhibit{position:relative;width:100%;min-width:34rem;background:var(--paper);container-type:inline-size}
+/* Fill in the blank. The error line is always there, so nothing below moves. */
+.fill label{font-weight:600}
+.fill>div{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s3);margin:var(--s1) 0 var(--s2)}
+#fill{width:10rem;min-height:3rem;font-size:var(--t-lead);font-variant-numeric:tabular-nums}
+.fill p{margin-bottom:0}.fill .bad{min-height:1.6em}
+.fill.right #fill{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.fill.wrong #fill{border-color:var(--bad);box-shadow:inset 0 0 0 1px var(--bad)}
+
+/* Drawings. Below its least width a drawing scrolls inside .pan, so its labels stay readable. */
+.pan{overflow-x:auto;max-width:46rem;margin:var(--s4) 0 var(--s3)}
+.exhibit{position:relative;width:100%;min-width:30rem;aspect-ratio:var(--ratio);background:var(--paper);container-type:inline-size}
 /* Multiply lets the paper colour show through a drawing's white ground, so it does not glare in dark. */
 .exhibit img{display:block;width:100%;height:100%;mix-blend-mode:multiply}
-dialog .exhibit{max-width:calc(80vh*1.4)}dialog form{margin-bottom:var(--s3)}
-/* Drawings are always dark lines on light paper, so zone colours are fixed in both themes. */
-.zone,.zone:disabled{position:absolute;min-height:0;padding:0;border:2px dashed #0f5c56;border-radius:0;background:rgb(223 235 232/.8);color:#12201d;font-weight:600;display:grid;place-items:center;line-height:1.15;overflow:hidden}
+.enlarge{margin-bottom:var(--s4)}
+.enlarged{width:fit-content;max-width:96vw}
+.enlarged form{position:sticky;top:0;left:0;z-index:1;width:fit-content;margin-bottom:var(--s3)}
+.enlarged .exhibit{width:min(96vw - 2.5rem,(96vh - 6.5rem)*var(--ratio));min-width:44rem}
+.say{min-height:1.6em}
+
+/* Zones. Drawings are always dark lines on light paper, so zone colours are fixed in both themes. */
+.zone,.zone:disabled{position:absolute;min-height:0;padding:0;border:2px dashed #0f5c56;border-radius:0;background:rgb(223 235 232/.8);color:#12201d;font-weight:600;display:grid;place-items:center;text-align:center;line-height:1.15}
 .zone:hover:enabled{border-color:#0f5c56;background:#cfe3de}
-.zone{scroll-margin-top:10rem}.zone:focus-visible{outline-color:#1d2624}
-.zone[aria-pressed=true],.zone.filled{border:3px solid #0f5c56;background:#c3ddd7}
-.zone.right{border:4px solid #0f5c56;background:#c3ddd7}.zone.wrong{border:4px dotted #96320f;background:#f7e4dc}
-.zone.drop{font-size:clamp(.69rem,1.95cqw,.9rem);letter-spacing:-.01em;border-width:2px}.zone.drop.right,.zone.drop.wrong{border-width:3px}
-.tray{display:flex;flex-wrap:wrap;gap:var(--s2);padding:var(--s3) 0;background:var(--bg);border-bottom:1px solid var(--line);max-width:46rem;position:sticky;top:var(--bar);z-index:1}
-.token:enabled{cursor:grab}.token[aria-pressed=true]{background:var(--accent);color:var(--on);border-color:var(--accent)}
-.token.used{border-style:dashed;color:var(--soft)}.token.used[aria-pressed=true]{color:var(--on)}
-@media(max-width:800px),(max-height:520px){.tray{position:static}.zone{scroll-margin-top:0}}
+.zone{scroll-margin-top:8rem;font-size:clamp(.75rem,2.4cqw,1rem)}.zone:focus-visible{outline-color:#1d2624}
+/* Selected: a solid outline and a dark label */
+.zone[aria-pressed=true]{border:2px solid #0f5c56;background:rgb(195 221 215/.8)}
+.zone[aria-pressed=true]>span{background:#0f5c56;color:#fff;min-width:1.3em;padding:0 .15em}
+/* Drag and place: empty is dashed, filled is solid, held is dark. While an item is held, every zone is outlined as a place to put it. */
+.zone.drop{font-size:clamp(.625rem,1.95cqw,.9rem);letter-spacing:-.01em;line-height:1.1}
+.zone.filled,.zone.named{border-style:solid;background:#c3ddd7}
+.placing .zone.drop:not(.held){box-shadow:0 0 0 2px #0f5c5640}
+.zone.over,.zone.over:hover{border-style:solid;background:#a9d0c7}
+.zone.held,.zone.held:hover{background:#0f5c56;color:#fff}
+/* Graded: outline, ground and a word */
+.zone.right{border:3px solid #0f5c56;background:#c3ddd7}.zone.wrong{border:3px dotted #96320f;background:#f7e4dc}
+.zone.wrong[aria-pressed=true]>span{background:#96320f}
+.verdict{position:absolute;pointer-events:none}
+.verdict b{position:absolute;bottom:100%;left:0;padding:.1em .4em;background:#0f5c56;color:#fff;font-size:clamp(.6875rem,1.8cqw,.8125rem);line-height:1.3;white-space:nowrap}
+.verdict.no b{background:#96320f}.verdict.below b{bottom:auto;top:100%}.verdict.end b{left:auto;right:0}
+.verdict.after b{bottom:auto;top:0;left:100%}.verdict.before b{bottom:auto;top:0;left:auto;right:100%}
+
+/* Tray. While items are being placed, it stays under the session bar as the drawing scrolls. */
+.tray{position:sticky;top:var(--bar);z-index:1;max-width:46rem;padding:var(--s3) 0 var(--s2);background:var(--bg);border-bottom:1px solid var(--line)}
+.tokens{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s2)}
+.tray .say{margin:0;max-width:none}
+.token{border-color:var(--edge)}.token:enabled{cursor:grab}
+.token[aria-pressed=true],.token[aria-pressed=true]:hover{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
+.token.used{border-style:dashed;color:var(--soft);background:none}.token.used[aria-pressed=true]{color:var(--on);background:var(--accent)}
+/* Once graded there is nothing to move, so it scrolls away and leaves the drawing clear. */
+.graded .tray{position:static}
+.drag .pan{margin-top:var(--s3)}
+/* In a low window the drawing shrinks to fit below the tray, down to its least width. */
+.drag .pan .exhibit{max-width:calc((100vh - 15rem)*var(--ratio))}
+
+@media(max-width:800px),(max-height:520px){
+  .pan .exhibit{min-width:34rem}
+  /* One row of items that scrolls, so the tray and the drawing fit in a small window together. */
+  .tray{top:0}.tokens{flex-wrap:nowrap;overflow-x:auto;position:relative;margin:0 0 var(--s1);padding:5px}
+  .tokens button{flex:none;padding-inline:var(--s3)}
+  .tokens .back{position:sticky;right:0}.tokens .back:disabled{display:none}
+  .tray .say{min-height:3.2em}
+  .graded .tokens{flex-wrap:wrap}
+  .zone{scroll-margin-top:9rem}
+}
