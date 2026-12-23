@@ -1,0 +1,225 @@
+[
+  {
+    "id": "L-FF.1.6",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "title": "Source finishes and record them",
+    "minutes": 11,
+    "why": "A calligraphy school opens with one bare wall. The designer had described the wall covering to the client by phone, but no drawing mentioned it. The installer never saw it and nobody ordered it. The maker needs ten weeks, so the school teaches for a term beside raw gypsum board.",
+    "bigIdea": "A finish is ready only when someone can order it in time and knows where it goes.",
+    "newTerms": [
+      "lead-time",
+      "finish-schedule",
+      "finish-legend",
+      "attic-stock"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-FF.1.5",
+        "reason": "You compare what finishes cost. Now you make sure that the chosen one can be bought."
+      },
+      {
+        "lessonId": "L-SP.2.2",
+        "reason": "It explains drawing symbols, codes and schedules."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A recipe needs a shopping list",
+        "markdown": "You plan a dinner for Saturday. A recipe is not enough. You need to know which shop has each item, and whether it will have it by Saturday. You also need a list, so that someone else can shop for you.\n\nFinishes need the same three things: a source, a date and a list."
+      },
+      {
+        "heading": "Confirm the supply before you promise it",
+        "markdown": "Journals and showrooms are good for ideas. For current stock, price and dates, ask the maker or its dealer. For a fair comparison of brands, look for an independent source too, because a maker wants to sell its own product.\n\nAsk four things: Is it still made? How much is in stock? What does it cost now? What is the [[lead-time]]? Lead time runs from placing the order to receiving the product. Some special products need six months or more, while stocked ones come quickly but in fewer colors. Samples can take weeks too, so request those first."
+      },
+      {
+        "heading": "Record each surface in a schedule",
+        "markdown": "A [[finish-schedule]] is a table with one row for each room. It shows the finish of the floor, the base (the strip at the foot of a wall), each wall and often the ceiling. Short codes keep it readable. The letters can hint at the material. In the drawing below, PT is paint and CT is tile.\n\nThe [[finish-legend]] explains each code once: maker, product, number and color. So if a color changes, you correct one line of the legend, not every room.\n\nOne column for each wall works when a wall has one finish. If a wall or floor has several, add a **finish plan**, which shows where each one starts and stops. How to install the products belongs in the **specifications**, the written instructions that go with the drawings."
+      },
+      {
+        "heading": "Check it like a stranger",
+        "markdown": "Read the schedule as if you had never seen the project. Is any box empty? Does every code appear in the legend? Can every product arrive before its installer starts?"
+      },
+      {
+        "heading": "Order enough, once",
+        "markdown": "Add extra for cutting and waste. You may also advise some [[attic-stock]], which is spare material kept for repairs. A later batch may not match, or the product may no longer be made."
+      },
+      {
+        "heading": "Treat a substitute as a new choice",
+        "markdown": "If a product is late, a substitute must do the same job. Check its wear, fire test, look, cost and date. Get the client's approval, and then update the record."
+      }
+    ],
+    "picture": {
+      "caption": "Read across the schedule to find a code. Then read the legend to find the product. The lead time column is a working note that this designer added for ordering.",
+      "exhibit": {
+        "file": "exhibits/guided-ff16-schedule.svg",
+        "width": 700,
+        "height": 585,
+        "alt": "A finish schedule with three rooms. 101 Shop: floor RES-1, base RB-1, north, east and west walls PT-1, south wall PT-2, ceiling AC-1. 102 Studio: floor RES-1, base RB-1, all walls PT-1, ceiling AC-1. 103 Wash room: floor CT-1, base CT-2, all walls CT-3, ceiling AC-1. Below, a finish legend with lead times. RES-1 sheet vinyl, 2 weeks. RB-1 rubber base, 2 weeks. PT-1 warm white paint, in stock. PT-2 green paint, in stock. CT-1 textured floor tile, sand, 9 weeks. CT-2 matching tile base, 9 weeks. CT-3 white wall tile, 3 weeks. AC-1 ceiling tile, 1 week."
+      }
+    },
+    "example": {
+      "situation": "The schedule in the drawing is for a sign-painting school. All orders go out at the end of week 1. The tile installer needs all the tile for the wash room on site by the end of week 6. The dealer also offers a gray textured floor tile with a matching base. Both are in stock and take 2 weeks. Will the wash room be ready? What do you do?",
+      "steps": [
+        {
+          "do": "Read the row for room 103: floor CT-1, base CT-2, walls CT-3.",
+          "why": "The schedule tells you which codes this installer needs."
+        },
+        {
+          "do": "Look up the three codes in the legend: 9, 9 and 3 weeks.",
+          "why": "The legend holds the product and, here, the lead time."
+        },
+        {
+          "do": "Add the order date. Wall tile: 1 + 3 = week 4. Floor tile and base: 1 + 9 = week 10.",
+          "why": "Lead time starts when the order is placed, not today."
+        },
+        {
+          "do": "Compare with week 6. The wall tile is in time. The floor tile and base are 4 weeks late.",
+          "why": "A late floor holds up everything that stands on it."
+        },
+        {
+          "do": "Test the gray tile as a new choice: 1 + 2 = week 3. Compare its wet slip result, wear, price and color with CT-1.",
+          "why": "It is on time, but it must also do the job."
+        },
+        {
+          "do": "If it passes, ask the client to approve it. Then change the lines for CT-1 and CT-2 in the legend, and date the change.",
+          "why": "Room 103 still says CT-1, so no room row needs a correction."
+        }
+      ],
+      "result": "As drawn, the wash room will not be ready. Recommend the gray tile if its test results match and the client approves. If the client wants the sand color, the installer's visit must move by at least four weeks, and the client should agree to that in writing."
+    },
+    "tryIt": {
+      "problem": "You are checking a schedule for a knitting magazine's office before it goes out. Orders are placed at the end of week 2. Installers need everything by the end of week 8.\n\n**Schedule**\n\n- 1 Reception: floor CPT-1, base RB-1, walls PT-1, ceiling AC-1\n- 2 Photo room: floor RES-1, base (blank), walls PT-3, ceiling AC-1\n- 3 Library: floor CPT-1, base RB-1, walls WC-1, ceiling AC-1\n\n**Legend**\n\n- CPT-1 carpet tile, 4 weeks\n- RES-1 sheet vinyl, 6 weeks\n- RB-1 rubber base, 2 weeks\n- PT-1 white paint, in stock\n- WC-1 wall covering, 7 weeks\n- AC-1 ceiling tile, 1 week\n\nFind three problems. Say what you would do about each.",
+      "hints": [
+        "Look for an empty box first.",
+        "Take each code in the schedule and find it in the legend.",
+        "For each product, add the lead time to week 2. Compare with week 8."
+      ],
+      "solution": [
+        "**Blank box.** The photo room has no base. The installer cannot guess.",
+        "**Missing code.** PT-3 is on the photo room walls but not in the legend. It cannot be ordered.",
+        "**Dates.** CPT-1: week 6. RES-1: week 8. RB-1: week 4. AC-1: week 3. All are in time. WC-1: 2 + 7 = week 9, one week late.",
+        "**If you marked RES-1 as late,** check again: it arrives in week 8, which is on time but leaves no spare days."
+      ],
+      "answer": "Ask which base and which paint were intended, and complete both. For the wall covering, order it one week earlier, ask the dealer for faster delivery, or propose a substitute that does the same job. Also watch the sheet vinyl, because any delay makes it late."
+    },
+    "exam": {
+      "tested": "You may be given a finish schedule, a legend or a finish plan, and asked to read it or find what is missing. You may also be asked where to confirm supply, or how to handle a substitute.",
+      "clues": [
+        "A code that appears in one place only.",
+        "\"needed on site by\": add the lead time to the order date.",
+        "Several finishes on one wall: a finish plan is needed.",
+        "\"or equal\" (another product may be offered if it is as good): check that it really does the same job."
+      ],
+      "trap": "Counting the lead time from today. It starts when the order is placed, and orders wait for approvals.",
+      "memorize": "Schedule: which finish goes in which room. Legend: what each code means. Specifications: how to install it. Finish plan: where finishes start and stop.",
+      "lookUp": "Current stock, price and lead time, from the maker or dealer. Ask again right before you order."
+    },
+    "takeaways": [
+      "Confirm supply, price and lead time with the maker or dealer before you promise a finish.",
+      "Every surface needs a code, and every code needs a full line in the legend.",
+      "A substitute is a new choice. Check it, get approval and update the record."
+    ],
+    "simpler": "Imagine leaving your home to a friend who will finish the painting while you travel. You cannot answer the phone.\n\nWhat would you leave? A list of rooms, with a letter for each wall: A, A, B, A. Then a second list: A is this can, from this shop, in this color. B is that one. You would check that both cans are on the shelf before you go.\n\nThen you would walk through the list once more. Did you forget the ceiling? Is there a letter C with no can?\n\nIf your friend can do the whole job without calling you, the list is complete.",
+    "another": {
+      "situation": "A museum of maps uses one patterned floor tile in its entrance. The maker will change the color next month. The entrance is 600 square feet. The installer advises 10% extra for cutting. The museum loses a few tiles each year to heavy carts, and wants 5% of the floor area as spares. A box covers 20 square feet. What do you advise?",
+      "steps": [
+        {
+          "do": "Confirm the news with the maker, and ask how many boxes are left from one batch.",
+          "why": "The maker is the best source for current supply. Even now, color can vary between batches."
+        },
+        {
+          "do": "Work out the order: 600 + 60 for cutting + 30 for spares = 690 square feet.",
+          "why": "The spares are the attic stock. They must be part of this order, because later tiles will have another color."
+        },
+        {
+          "do": "Turn it into boxes: 690 ÷ 20 = 34.5, so 35 boxes.",
+          "why": "You cannot buy half a box, so round up."
+        },
+        {
+          "do": "Note the spares in the documents, and agree where the museum will store them.",
+          "why": "Spares that nobody can find are of no use."
+        }
+      ],
+      "result": "Order 35 boxes now if the maker can supply them from one batch. If it cannot, choose another tile before the order goes out, rather than after the first carts break one."
+    },
+    "checkQuestionIds": [
+      "FF-4601",
+      "FF-4602",
+      "FF-4603"
+    ],
+    "laterCheckIds": [
+      "FF-4604",
+      "FF-4605",
+      "FF-4606"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Information Sources",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, FF&E Research Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, General Guidelines",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

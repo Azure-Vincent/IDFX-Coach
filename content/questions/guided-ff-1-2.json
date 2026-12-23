@@ -1,0 +1,560 @@
+[
+  {
+    "id": "FF-4201",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A call center is choosing carpet for the floor of a corridor that leads to an exit. The code sets a class for this floor. Which result shows whether the carpet meets it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The flame spread index and class, from a tunnel test",
+        "rationale": "That number is for walls and ceilings. Its classes are A, B and C."
+      },
+      {
+        "id": "b",
+        "text": "The critical radiant flux, from a radiant panel test",
+        "rationale": "This test heats a floor covering from above and gives the number used for Class I and Class II."
+      },
+      {
+        "id": "c",
+        "text": "A pass in a flame test for hanging curtains",
+        "rationale": "That test is for fabric with air on both sides, such as drapes. Carpet on a floor burns differently."
+      },
+      {
+        "id": "d",
+        "text": "A pass in a room corner test for wall fabric",
+        "rationale": "That test puts the material on the walls of a room. It does not describe a floor."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The position decides the test. Carpet on a floor is judged by its critical radiant flux, and a higher number is better. The same carpet on a wall would need a wall test.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.2",
+        "statement": "Class I is 0.45 watts per square centimeter or more. Class II is 0.22 or more.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.4.2",
+        "statement": "Floor coverings in exit stairs and corridors are Class I in Groups I-1, I-2 and I-3 and Class II in Groups A, B, E, H, I-4, M, R-1, R-2 and S, with lower levels allowed in buildings with sprinklers throughout.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "424-425",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "430-432",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 804.2 to 804.4.2, printed page 8-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4202",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A travel agency's corridor is shown in the drawing. The building has no sprinklers. Each finish has one certificate that suits its position. The E84 certificate gives the flame spread index first. Match the certificates to the finishes. Use each one once.",
+    "exhibit": {
+      "file": "exhibits/guided-ff12-certificates.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "A cut through a corridor in a building without sprinklers. The ceiling has treated wood panels. The wall has thick felt, glued on. A loose curtain hangs at a window. The floor has carpet. Each of the four has an empty box for a certificate.",
+      "targets": [
+        {
+          "id": "ceil",
+          "label": "Ceiling: treated wood panels",
+          "shape": {
+            "x": 20,
+            "y": 104,
+            "w": 150,
+            "h": 42
+          },
+          "rationale": "The tunnel test gives a class for ceilings and walls. Wood is not a fabric, so the fabric test does not suit them."
+        },
+        {
+          "id": "wall",
+          "label": "Wall: thick felt, glued",
+          "shape": {
+            "x": 20,
+            "y": 244,
+            "w": 150,
+            "h": 42
+          },
+          "rationale": "Felt is a fabric. Without sprinklers, a tunnel test alone is not enough for fabric on a wall, so it needs the room corner test for wall fabrics."
+        },
+        {
+          "id": "win",
+          "label": "Window: loose curtain",
+          "shape": {
+            "x": 530,
+            "y": 159,
+            "w": 150,
+            "h": 42
+          },
+          "rationale": "A loose curtain has air on both sides. NFPA 701 tests hanging fabric."
+        },
+        {
+          "id": "floor",
+          "label": "Floor: carpet",
+          "shape": {
+            "x": 275,
+            "y": 356,
+            "w": 150,
+            "h": 42
+          },
+          "rationale": "A critical radiant flux in watts belongs to a floor covering."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "e84",
+          "label": "E84: 20, smoke 80"
+        },
+        {
+          "id": "n265",
+          "label": "NFPA 265: passed"
+        },
+        {
+          "id": "n701",
+          "label": "NFPA 701: passed"
+        },
+        {
+          "id": "e648",
+          "label": "E648: 0.48 W/sq cm"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "e84": "ceil",
+        "n265": "wall",
+        "n701": "win",
+        "e648": "floor"
+      }
+    },
+    "explanation": "Start with the easy ones: the flux goes to the floor, and the curtain test goes to the loose curtain. Two are left. NFPA 265 is a room corner test for fabric on walls, so it cannot serve the wood ceiling. (Treated wood holds chemicals that slow a flame, so its index can be this low.) The felt could not use the tunnel result anyway, because the building has no sprinklers.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.1.2",
+        "statement": "Tunnel test classes: A is a flame spread index of 0-25, B is 26-75, C is 76-200. The smoke-developed index may be up to 450 for each.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.5",
+        "statement": "Textile wall coverings are tested as they will be used, with the mounting system and adhesive. They pass a room corner test, or are Class A by the tunnel test in a building with sprinklers.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.2",
+        "statement": "Class I is 0.45 watts per square centimeter or more. Class II is 0.22 or more.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "806.2 and 806.4",
+        "statement": "Curtains and hanging fabrics in Groups A, B, E, I, M and R-1 and R-2 dormitories meet a flame test such as NFPA 701. The 10 percent area limit does not apply to window coverings.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "424-425",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "436-438",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2, printed page 8-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.5, printed page 8-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 804.2, printed page 8-4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 806.2, printed page 8-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4203",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A robotics lab has approved treated wood wall panels, 1/2 inch thick. The test report shows them fixed straight to gypsum board, and the class is right for the room. On site, the installer suggests a layer of soft foam behind the panels to cut noise. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept it, because the panel that people see has not changed",
+        "rationale": "The face is one layer of the assembly. The foam behind it was not in the test."
+      },
+      {
+        "id": "b",
+        "text": "Accept it, if the foam has passed a fire test of its own",
+        "rationale": "Two separate results do not show how the layers burn together. The assembly is still untested."
+      },
+      {
+        "id": "c",
+        "text": "Refuse until there is a result for the panels with that foam",
+        "rationale": "The foam makes a new assembly. Only a result for that assembly, or the original one, covers the wall."
+      },
+      {
+        "id": "d",
+        "text": "Refuse, because foam behind a panel always changes its class",
+        "rationale": "Nobody knows yet whether the class changes. The code limits what may go behind some finishes, but it does not ban every layer. A tested assembly that the code allows on this wall may be used."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A wall result covers the finish together with what is behind it. Foam is a serious change, because the code treats foam plastic with special care. The lab can keep the tested assembly, look for a tested panel with a sound-absorbing backing, or place sound absorption somewhere else.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.4",
+        "statement": "Foam plastics may be used as interior finish only as a separate section, 2603.9, allows, also when they are behind a cover.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-2",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "427-429",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.4, printed page 8-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "436",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4204",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A coworking office needs a wall panel for a meeting room where the code asks for Class C. Tunnel tests gave these results, with each panel fixed as planned:\n\n- Panel P: flame spread index 110, smoke-developed index 180\n- Panel Q: flame spread index 15, smoke-developed index 90\n\nIn the 2021 IBC, Class A is an index of 0-25, Class B is 26-75, and Class C is 76-200. Smoke may be up to 450. Neither panel is fabric. Which panel may be used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Panel P only, because its index is in the Class C range",
+        "rationale": "P may be used, but so may Q. The code sets the lowest class allowed, and a better class is fine."
+      },
+      {
+        "id": "b",
+        "text": "Panel Q only, because P lets flame spread faster",
+        "rationale": "P does let flame spread faster, but 110 is still Class C, which is what the room needs."
+      },
+      {
+        "id": "c",
+        "text": "Neither, because the two results are in different classes",
+        "rationale": "The panels do not have to match each other. Each one has to be good enough for the room."
+      },
+      {
+        "id": "d",
+        "text": "Both, because each one is Class C or better",
+        "rationale": "P is Class C. Q is Class A, which is better than Class C. Both are under the smoke limit."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Check each panel against what the room needs. P has an index of 110, which is Class C. Q has 15, which is Class A, and a better class is always allowed. Both smoke results are under 450. The designer can now choose by wear, looks and cost.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.1.2",
+        "statement": "Tunnel test classes: A is a flame spread index of 0-25, B is 26-75, C is 76-200. The smoke-developed index may be up to 450 for each.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "427-429",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2, printed page 8-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4205",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A perfume shop orders a lounge chair. The maker's certificate shows that the complete chair passed a fire test for upholstered seating, in the maker's own fabric. The client then chooses a silk from another company. The city's fire rules call for a tested chair. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask whether this chair with this silk has been tested",
+        "rationale": "The test burned the whole chair, so the fabric was part of it. The answer decides what can be ordered."
+      },
+      {
+        "id": "b",
+        "text": "Send the certificate, because the frame and filling are the same",
+        "rationale": "The cover is the part a flame meets first. With a new cover, the certificate describes another chair."
+      },
+      {
+        "id": "c",
+        "text": "Ask the silk company for a tunnel test of the silk",
+        "rationale": "A tunnel test describes a wall or ceiling finish. It does not show how this chair burns."
+      },
+      {
+        "id": "d",
+        "text": "Order the chair, and have it tested after it is delivered",
+        "rationale": "A full test destroys the chair. If it failed, the shop would have paid for a chair it cannot use."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A result for a whole chair covers that exact combination. A new fabric makes a new combination. The maker may already have tested the silk, or may offer a tested fabric that looks similar. A special test costs time and money, so ask before ordering.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "444-447",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "449",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "486-487",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4206",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A driving school's corridor walls are hit by bags and chairs all day. The code asks for Class B or better in this corridor. In the 2021 IBC, Class B is a flame spread index of 26-75, and smoke may be up to 450. All four wall panels are rigid, not fabric or plastic, and were tested as shown:\n\n- R: heavy-duty impact grade, index 90, smoke 200\n- S: light-duty impact grade, index 15, smoke 60\n- T: heavy-duty impact grade, index 45, smoke 120\n- U: heavy-duty impact grade, critical radiant flux 0.60, tested as a floor\n\nWhich panel should the designer choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Panel R",
+        "rationale": "It can take the knocks, but an index of 90 is Class C. That is not enough for this corridor."
+      },
+      {
+        "id": "b",
+        "text": "Panel S",
+        "rationale": "It has the lowest index, but a light-duty panel will not stand up to bags and chairs all day."
+      },
+      {
+        "id": "c",
+        "text": "Panel T",
+        "rationale": "It is a heavy-duty panel. Its index of 45 is Class B, and its smoke of 120 is under the limit."
+      },
+      {
+        "id": "d",
+        "text": "Panel U",
+        "rationale": "0.60 is a good result for a floor. It gives no class for a wall."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Two separate questions must both get a yes. Does the panel suit the wear? That leaves R, T and U. Does its fire result suit this wall? R spreads flame too fast, and U was tested in the wrong position. A fire result says nothing about knocks, and an impact grade says nothing about fire.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.1.2",
+        "statement": "Tunnel test classes: A is a flame spread index of 0-25, B is 26-75, C is 76-200. The smoke-developed index may be up to 450 for each.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "427-429",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "430-432",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2, printed page 8-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

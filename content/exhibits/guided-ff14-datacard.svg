@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Data card for a wall panel with five lines</title><rect width="700" height="400" fill="#ffffff"/><rect x="60" y="30" width="580" height="345" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="62" font-size="18" text-anchor="middle" fill="#1d2624" font-weight="700">WALL PANEL DATA CARD</text>
+<rect x="80" y="78" width="540" height="52" fill="#ffffff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="86" y="82" width="50" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="152" y="110" font-size="16" text-anchor="start" fill="#1d2624">Company motto: "In love with nature"</text>
+<rect x="80" y="135" width="540" height="52" fill="#ffffff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="86" y="139" width="50" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="152" y="167" font-size="16" text-anchor="start" fill="#1d2624">Recycled content: 45%</text>
+<rect x="80" y="192" width="540" height="52" fill="#ffffff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="86" y="196" width="50" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="152" y="215" font-size="16" text-anchor="start" fill="#1d2624">Gases given off: meets a low-emission standard,</text>
+<text x="152" y="235" font-size="16" text-anchor="start" fill="#1d2624">independent lab report on file</text>
+<rect x="80" y="249" width="540" height="52" fill="#ffffff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="86" y="253" width="50" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="152" y="281" font-size="16" text-anchor="start" fill="#1d2624">Abrasion: heavy-duty grade</text>
+<rect x="80" y="306" width="540" height="52" fill="#ffffff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="86" y="310" width="50" height="44" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="152" y="338" font-size="16" text-anchor="start" fill="#1d2624">Trucks: 30% of deliveries are electric</text></svg>

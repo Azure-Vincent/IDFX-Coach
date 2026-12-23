@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" role="img" font-family="Segoe UI, Arial, sans-serif"><title>The same green on two backgrounds, and three doors on one wall</title><rect width="700" height="420" fill="#ffffff"/><text x="165" y="34" font-size="17" text-anchor="middle" fill="#1d2624" font-weight="700">Neighbors change a color</text>
+<rect x="30" y="55" width="135" height="150" fill="#17402b" stroke="#1d2624" stroke-width="2"/>
+<rect x="165" y="55" width="135" height="150" fill="#d5ecd9" stroke="#1d2624" stroke-width="2"/>
+<rect x="68" y="100" width="60" height="60" fill="#5f9a74" stroke="#5f9a74" stroke-width="0"/>
+<rect x="203" y="100" width="60" height="60" fill="#5f9a74" stroke="#5f9a74" stroke-width="0"/>
+<text x="165" y="232" font-size="15" text-anchor="middle" fill="#1d2624">The two small squares are</text>
+<text x="165" y="252" font-size="15" text-anchor="middle" fill="#1d2624">exactly the same green.</text>
+<text x="505" y="34" font-size="17" text-anchor="middle" fill="#1d2624" font-weight="700">LRV difference shows an edge</text>
+<rect x="350" y="55" width="320" height="150" fill="#e7e7e7" stroke="#1d2624" stroke-width="2"/>
+<text x="510" y="78" font-size="15" text-anchor="middle" fill="#1d2624">Wall: LRV 80</text>
+<rect x="372" y="95" width="62" height="110" fill="#dddddd" stroke="#dddddd" stroke-width="0"/>
+<text x="403" y="232" font-size="15" text-anchor="middle" fill="#1d2624">Door 72</text>
+<rect x="480" y="95" width="62" height="110" fill="#c4c4c4" stroke="#c4c4c4" stroke-width="0"/>
+<text x="511" y="232" font-size="15" text-anchor="middle" fill="#1d2624">Door 55</text>
+<rect x="588" y="95" width="62" height="110" fill="#a0a0a0" stroke="#a0a0a0" stroke-width="0"/>
+<text x="619" y="232" font-size="15" text-anchor="middle" fill="#1d2624">Door 35</text>
+<text x="403" y="254" font-size="15" text-anchor="middle" fill="#1d2624">8 points</text>
+<text x="403" y="275" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">hard to see</text>
+<text x="511" y="254" font-size="15" text-anchor="middle" fill="#1d2624">25 points</text>
+<text x="511" y="275" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">may be enough</text>
+<text x="619" y="254" font-size="15" text-anchor="middle" fill="#1d2624">45 points</text>
+<text x="619" y="275" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">good</text>
+<rect x="30" y="310" width="640" height="80" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="350" y="340" font-size="16" text-anchor="middle" fill="#1d2624" font-weight="700">Judge a sample beside its real neighbors, under the real lamps.</text>
+<text x="350" y="366" font-size="15" text-anchor="middle" fill="#1d2624">LRV runs from 0 (black) to 100 (white). 30 points is guidance, not a US rule.</text></svg>

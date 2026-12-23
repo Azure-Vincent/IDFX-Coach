@@ -1,0 +1,249 @@
+[
+  {
+    "id": "L-FF.2.4",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "title": "Buy, change or custom-make",
+    "minutes": 10,
+    "why": "A dance archive orders forty custom chairs, because no catalog has quite the right curve. The chairs take five months and wobble. A maker had a tested chair in stock with nearly the same back. The archive pays for repairs, and visitors sit on borrowed stools.",
+    "bigIdea": "Leave the maker's standard products only where a real need makes the extra time, cost and risk worthwhile.",
+    "newTerms": [
+      "custom-designed-furniture",
+      "customer-s-own-material"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-FF.2.1",
+        "reason": "It shows who owns an item. Here you decide how far to change it."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Think of a jacket",
+        "markdown": "You can buy a jacket off the rack. You can choose the same jacket in another size. You can have it relined in your own cloth. Or a tailor can make one from nothing.\n\nEach step fits you better. Each step also takes longer, costs more and can go wrong in new ways. Furniture has the same four steps."
+      },
+      {
+        "heading": "Steps 1 and 2: standard, then the maker's options",
+        "markdown": "Ready-made furniture has a known price and usually a warranty, and you can try it before you buy. Changing it yourself may end the warranty. Start here, and ask: **what does this product fail to do?** If the answer is \"nothing important\", stop.\n\nMost makers also offer a list of sizes, fabrics and finishes. This often solves the problem with little extra time. Check the date for the exact option."
+      },
+      {
+        "heading": "Step 3: send your own fabric",
+        "markdown": "With [[customer-s-own-material|customer's own material]], or **COM**, you buy the fabric from another source and ship it to the furniture maker. Three things now need checking:\n\n- **Time.** The fabric has to arrive before the maker can start.\n- **Fit.** The maker should confirm that the fabric suits the piece.\n- **Tests.** A fire test on a whole chair covers that mix of cover and padding. Your fabric makes a new mix, which may need its own test."
+      },
+      {
+        "heading": "Step 4: design a new piece",
+        "markdown": "[[custom-designed-furniture|Custom-designed furniture]] can fit an odd space or a special task exactly. But you now carry much of the burden for its strength, comfort and quality. It usually takes more time and money.\n\nChairs are hard to design well, so they are seldom custom-made for one job. Tables and storage are more common choices."
+      },
+      {
+        "heading": "Decide where custom earns its place",
+        "markdown": "Good reasons are a shape that no maker offers, a task that no product serves, or one piece that everyone will notice. A weak reason is a small difference that nobody will see.\n\nBefore a full order, try a full-size mockup in cardboard or wood. Approve one sample before the shop makes many. Ask who can supply another in five years."
+      },
+      {
+        "heading": "Compare the cost in place",
+        "markdown": "A quote for a chair is not the cost of a chair in the room. Add **freight** (transport to you), delivery into the room, installation, and tax and storage if the job has them. Check that two quotes include the same things.\n\nIf an item is not chosen yet, hold a stated sum for it, called an [[allowance]]. Keep a **contingency** too, a reserve for what nobody foresaw. It is larger early in a project, when less is known."
+      }
+    ],
+    "picture": {
+      "caption": "Each step up gives a closer fit and asks for more in return.",
+      "exhibit": {
+        "file": "exhibits/guided-ff24-steps.svg",
+        "width": 700,
+        "height": 400,
+        "alt": "Four steps rising from left to right. 1, Standard: buy it as it is. 2, Options: pick a size or finish from the maker's list. 3, Own fabric, COM: send your cloth to the maker. 4, Custom: design a new piece. An arrow below shows that time, cost, testing and the designer's responsibility increase."
+      }
+    },
+    "example": {
+      "situation": "A bird-song sound library is fitting out a listening room. It needs 12 lounge chairs and a cabinet that stores and charges 40 headphones. The client wants everything from a catalog, \"so that nothing can go wrong\". Is that right for both items?",
+      "steps": [
+        {
+          "do": "Ask what a standard lounge chair fails to do. The client says: \"Nothing, except that it does not have our color.\"",
+          "why": "A color is a small gap. It may not need a new chair."
+        },
+        {
+          "do": "Look one step up. The chair maker offers 30 fabrics, and one is close to the client's green.",
+          "why": "The maker's own option keeps the known price and the known test results."
+        },
+        {
+          "do": "Ask what a standard cabinet fails to do. It has no hooks, no charging points and no channel for cables.",
+          "why": "This gap is real. The headphones would lie in a tangle, and half would be empty."
+        },
+        {
+          "do": "Check that a custom cabinet is possible: size on the delivery route, power, time and a shop that can build it.",
+          "why": "A custom piece must pass the same checks as any other item."
+        },
+        {
+          "do": "Plan a cardboard mockup of one shelf with its hooks.",
+          "why": "It tests the reach and the spacing before anyone cuts wood."
+        }
+      ],
+      "result": "Buy the chairs in the maker's green, and make the cabinet to order. The catalog is right for the chairs. It fails for the cabinet, because no maker sells what the room needs."
+    },
+    "tryIt": {
+      "problem": "A clock-repair school opens in 14 weeks. It has asked for three things:\n\n1. Eight stools that go up and down. A standard stool does this. The school would like its emblem cut into each seat, and the maker does not offer that.\n2. Workbenches with a raised edge, so that tiny screws do not roll off. One maker offers this edge as an option. It adds one week to a delivery time of six weeks.\n3. A cabinet for 400 clock hands, each in its own slot. No maker has one. A local shop needs nine weeks after the drawings are approved.\n\nHow far would you go for each item?",
+      "hints": [
+        "For each item, say what the standard product fails to do. Is it about work, or about looks?",
+        "Go up one step at a time. Stop at the first step that meets the need.",
+        "For the slowest item, count the weeks. How many are left for everything else?"
+      ],
+      "solution": [
+        "**Stools:** the standard product does the job. The emblem is only for looks, and cutting the seat could affect strength and warranty. Leave it out.",
+        "**Benches:** the maker's option meets the need. 6 + 1 = 7 weeks, well within 14.",
+        "**Cabinet:** no standard product works, so custom earns its place.",
+        "**Time for the cabinet:** 14 - 9 = 5 weeks for drawings, a sample drawer, approval, delivery, setting up and any delay."
+      ],
+      "answer": "Buy the stools as they are, take the maker's edge option for the benches, and custom-make only the cabinet. Start the cabinet drawings now, because everything except the shop's nine weeks must fit into five weeks."
+    },
+    "exam": {
+      "tested": "You may be asked which item deserves the custom budget, what changes when a client supplies the fabric, or what to check before many custom pieces are made.",
+      "clues": [
+        "\"no maker offers\": custom may be right.",
+        "\"nearly the same\": stay with the standard product.",
+        "\"COM\": check time, fit and tests.",
+        "\"before production\": approve a sample or mockup."
+      ],
+      "trap": "Choosing custom because the project is important. The need decides, not the client's pride or the size of the budget.",
+      "memorize": "Standard, options, own fabric, custom. Go up one step at a time and stop when the need is met.",
+      "lookUp": "The maker's list of options, and the test report for the exact chair and fabric."
+    },
+    "takeaways": [
+      "Ask what the standard product fails to do. Stop at the first step that meets the need.",
+      "COM changes the schedule, and it can change the test result.",
+      "Try a custom piece as a mockup or sample before many are made."
+    ],
+    "simpler": "You are hungry. You can eat the restaurant's soup as it comes. You can ask for it with less salt. You can bring your own herbs and ask the cook to add them. Or you can write a new recipe, and hope.\n\nThe first two are quick, and the cook knows how they taste. With your own herbs, the cook has to wait for you, and nobody has tasted the result. With a new recipe, a bad soup is your fault.\n\nSometimes a new recipe is right. Perhaps nothing on the menu is safe for a guest. But you would taste one spoon before cooking for a hundred.",
+    "another": {
+      "situation": "A river-ferry museum has fallen in love with a sailcloth made by a local weaver. It wants the cloth on 30 lobby chairs. The chair maker says that the chair passed a fire test in its own fabric, and that it can start as soon as the sailcloth arrives. The code official has asked for proof that the finished chairs meet the test. What do you advise?",
+      "steps": [
+        {
+          "do": "Name the step: it is a standard chair with COM.",
+          "why": "The chair is known. The mix of this cloth and this padding is not."
+        },
+        {
+          "do": "Check the test. The report covers the maker's fabric, not the sailcloth.",
+          "why": "The proof must match the chairs that will be delivered."
+        },
+        {
+          "do": "Ask the price and time of a new test. It uses up a finished chair.",
+          "why": "The client can then compare the cost with the value of the cloth."
+        },
+        {
+          "do": "Look for a place where the cloth can be used with less risk, such as a framed panel behind glass.",
+          "why": "Visitors still see the weaver's work."
+        }
+      ],
+      "result": "Give the museum two clear choices. It can pay for a test of the exact chair and cloth, and wait for the result. Or it can use the maker's tested fabric on the chairs and show the sailcloth in a frame. Do not order the cloth for the chairs until the museum has chosen."
+    },
+    "checkQuestionIds": [
+      "FF-5401",
+      "FF-5402",
+      "FF-5403"
+    ],
+    "laterCheckIds": [
+      "FF-5404",
+      "FF-5405",
+      "FF-5406"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Samples and Mockups",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Taxes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Contingencies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Parameter Cost Estimate",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Detailed Quantity Takeoffs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Purchase Order",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "444-449",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

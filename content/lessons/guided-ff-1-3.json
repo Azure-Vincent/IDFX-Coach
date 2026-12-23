@@ -1,0 +1,223 @@
+[
+  {
+    "id": "L-FF.1.3",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "title": "Color and contrast in a real room",
+    "minutes": 10,
+    "why": "A chocolate workshop chooses a soft lilac for its shelves, holding the paint card up to a window. At opening, under warm yellow lamps, the shelves look dull and gray. Repainting takes a week, and the workshop loses its first holiday sales.",
+    "bigIdea": "A color is only finished when it sits in its room, with its neighbors, under its lights.",
+    "newTerms": [
+      "simultaneous-contrast",
+      "light-reflectance-value"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.3.3",
+        "reason": "It explains hue, value and chroma, and how schemes are built."
+      },
+      {
+        "lessonId": "L-PD.1.4",
+        "reason": "It explains universal design and how it differs from a legal minimum."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "The same paint can look different",
+        "markdown": "Wear a green sweater with a black coat, then with a white shirt. The sweater looks lighter in the first case. Nothing about it changed except its neighbor.\n\nThis is [[simultaneous-contrast]]. A color looks lighter on a dark ground and darker on a light one. Hue shifts too. Opposite colors, such as yellow and violet, make each other look stronger. Next to red, the eye notices the red in orange less, so the orange looks more yellow."
+      },
+      {
+        "heading": "Light changes color again",
+        "markdown": "Light sources have a color of their own. Light with a strong yellow cast makes yellows look rich, and violets look dull. Dim light makes every color look darker and less distinct.\n\nNeighbors and lamps can pull in opposite directions. A yellow wall makes violet look stronger, and yellow light makes it look duller. That is why you test both together.\n\nUse a large sample, next to the real floor and furniture, under the lamps that the room will have. If the room is used by day and by night, look at both times."
+      },
+      {
+        "heading": "Pattern, texture and grain change with distance",
+        "markdown": "Any surface looks smoother from farther away. Light from the side makes its texture stand out, and very even light hides it. So look at a texture from the distance and in the light of the real room. Look at a pattern at full size on the piece it will cover.\n\nWood has a pattern too. The way its thin top layer, the **veneer**, is cut makes the grain look straight or bold. In **book matching**, every second piece is turned over, so the grain mirrors itself. Ask to see several pieces side by side."
+      },
+      {
+        "heading": "Contrast shows people where things are",
+        "markdown": "A person with low vision finds a door, a floor edge or a switch because it is lighter or darker than what is around it.\n\nDesigners compare the [[light-reflectance-value]] (LRV) of the two surfaces. It runs from 0 for black to 100 for white. Subtract one from the other. Irish guidance on universal design reads the difference this way:\n\n- **30 points or more:** good contrast.\n- **20 to 29:** may be enough in some cases.\n- **Less than 20:** probably too little.\n\nSmall items, such as a door handle, need a bigger difference than large ones, such as a floor against a wall. Two different hues can have the same LRV, so \"red and green\" does not promise contrast."
+      },
+      {
+        "heading": "Contrast in the wrong place misleads",
+        "markdown": "People may read a dark mat on a pale floor as a step. Bold patterns can hide a real step. Large shiny floors reflect lamps and can look wet. Most floors are clearer in a plain color or a small, quiet pattern. Choose a **matte** face (no shine) or a **satin** one (a soft shine)."
+      },
+      {
+        "heading": "Know what is a rule and what is advice",
+        "markdown": "The LRV figures above are advice, not a United States legal requirement. The 2010 ADA Standards do require letters on many signs to contrast with their background, but set no amount. If a client or city adopts a figure for the project, it becomes a project requirement."
+      }
+    ],
+    "picture": {
+      "caption": "Left: a neighbor changes how a color looks. Right: a measured difference helps you judge an edge.",
+      "exhibit": {
+        "file": "exhibits/guided-ff13-contrast.svg",
+        "width": 700,
+        "height": 420,
+        "alt": "Left: two identical mid-green squares, one on dark green and one on pale green. The one on the dark ground looks lighter. Right: a wall with an LRV of 80 and three doors. A door of LRV 72 differs by 8 points and is hard to see. A door of 55 differs by 25 and may be enough. A door of 35 differs by 45 and is good. A note says that 30 points is guidance, not a US rule."
+      }
+    },
+    "example": {
+      "situation": "A physiotherapy practice has pale walls with an LRV of 82. The owner wants all doors to \"blend in\", but some patients have low vision and miss the treatment rooms. The paint company offers three door colors: sand (LRV 68), sage (LRV 55) and clay red (LRV 40). The practice asks you to follow the 30-point guidance. Warm lamps light the corridor. Which color do you recommend?",
+      "steps": [
+        {
+          "do": "Subtract each door from the wall. Sand: 82 - 68 = 14. Sage: 82 - 55 = 27. Clay: 82 - 40 = 42.",
+          "why": "The difference is what the eye uses to find the edge of the door."
+        },
+        {
+          "do": "Rate them. Sand is probably too little. Sage may be enough. Clay is good.",
+          "why": "Only clay reaches the 30 points that the practice asked for."
+        },
+        {
+          "do": "Think about the lamps. Warm light makes a red look richer.",
+          "why": "The clay may look stronger in the corridor than on the paint card."
+        },
+        {
+          "do": "Tape a large clay sample to a real door. Look at it with the corridor lamps on.",
+          "why": "This shows the color with its real neighbors and light, before anyone paints."
+        },
+        {
+          "do": "Tell the owner what this is: good guidance that the practice chose, not a law.",
+          "why": "The owner can then weigh it honestly against the wish to blend in."
+        }
+      ],
+      "result": "Recommend clay red for the treatment room doors, after the test in the corridor. Doors that patients should not use, such as storage, can stay close to the wall color. That gives the owner some of the calm look and helps patients find the right door."
+    },
+    "tryIt": {
+      "problem": "A radio museum has a hallway with a dark green floor of LRV 22 and dark green walls of LRV 25. Its lamps give a warm yellow light. It wants benches and coat hooks that visitors with low vision can find. It follows the Irish guidance on contrast.\n\n**Benches, seen against the floor.** All have a matte face in one plain color.\n\n- A: rose, LRV 38, \"opposite in hue to the floor\"\n- B: near-black, LRV 6, \"the strongest color we make\"\n- C: sand, LRV 60\n- D: gray, LRV 45\n\n**Coat hooks, seen against the wall:** tan, LRV 56, or ivory, LRV 84.\n\nThe manager says, \"The ADA makes us use 30 points.\" Which bench and hook do you choose? What do you test before you order? How do you answer the manager?",
+      "hints": [
+        "Work out the difference between the floor and each bench. The bench may be lighter or darker.",
+        "The words in the sales notes describe hue and strength. Which number tells you about contrast?",
+        "A hook is a very small item. What does that mean for the difference it needs?"
+      ],
+      "solution": [
+        "**Differences.** A: 38 - 22 = 16. B: 22 - 6 = 16. C: 60 - 22 = 38. D: 45 - 22 = 23.",
+        "**A** has another hue, but it is almost as light as the floor. **B** is dark on dark. **D** may be enough, but **C** is good.",
+        "**Hooks.** Tan: 56 - 25 = 31. Ivory: 84 - 25 = 59. A small item needs more than a large surface, so choose ivory.",
+        "**Test.** Put a large sand sample on the real floor, under the hallway lamps.",
+        "**If you chose A,** you trusted the hue and did not subtract."
+      ],
+      "answer": "Choose bench C and the ivory hooks, after a look at both samples in the hallway with its lamps on. Tell the manager that 30 points is good guidance, and that the museum chose to follow it. The ADA Standards do not set that figure."
+    },
+    "exam": {
+      "tested": "You may be asked why an approved color looks wrong on site, which sample to test and where, or which finish helps people see an edge.",
+      "clues": [
+        "\"looked right in the studio\": think of light and neighbors.",
+        "\"low vision\": compare LRVs, not hues.",
+        "\"looks wet\" or \"glare\": think of gloss.",
+        "\"stepped over\" a stripe: contrast in the wrong place."
+      ],
+      "trap": "Choosing two different hues and calling it contrast. A mid red and a mid green can be equally light.",
+      "memorize": "Dark ground, lighter look. Light ground, darker look. LRV runs from 0 to 100, and small items need a bigger difference.",
+      "lookUp": "A product's LRV, on its data sheet or color card, and the contrast guidance that the project follows."
+    },
+    "takeaways": [
+      "Approve a color in its room, beside its neighbors, under its own lamps.",
+      "Use a difference in lightness to mark the edges that people need to find.",
+      "Contrast figures are usually guidance. Say so, unless the project has made them a requirement."
+    ],
+    "simpler": "Think of choosing a frame for a photo. The same photo looks bright in a black frame and quiet in a white one. Hang it under a yellow lamp and it changes once more. So you try the frame at home, on the wall where it will hang.\n\nNow think of a white mug on a white table, in a dim room. You may knock it over. Put it on a dark cloth, and you find it at once.\n\nA room needs both ideas. Test colors where they will live. And make sure the things that people reach for, walk through or step down from do not vanish like that white mug.",
+    "another": {
+      "situation": "A shop hangs lemon-yellow raincoats on a wall. The owner wants the yellow to glow. The wall choices are yellow, white and a soft violet. The shop has warm yellow lamps. Which wall do you test first, and how?",
+      "steps": [
+        {
+          "do": "Name the star of the wall: the lemon-yellow raincoats.",
+          "why": "The wall is only a neighbor. Its job is to make the raincoats look good."
+        },
+        {
+          "do": "Test yellow in your mind. Beside a yellow wall, the eye notices the yellow in the raincoats less.",
+          "why": "The raincoats would sink into the wall and look duller."
+        },
+        {
+          "do": "Compare white and violet. White makes the raincoats look darker. Violet is opposite to yellow, so each makes the other look stronger.",
+          "why": "Violet helps the raincoats without changing them."
+        },
+        {
+          "do": "Now add the light. Yellow light makes violet look duller and grayer.",
+          "why": "The violet on the wall will be quieter than on the card, which may be fine here."
+        },
+        {
+          "do": "Paint a large board in the soft violet, hang two raincoats on it, and switch on the shop lamps.",
+          "why": "Only this test shows wall, raincoats and light together."
+        }
+      ],
+      "result": "Test the soft violet first, on a large board in the shop. If the lamps turn it too gray, try a slightly stronger violet before you paint the wall."
+    },
+    "checkQuestionIds": [
+      "FF-4301",
+      "FF-4302",
+      "FF-4303"
+    ],
+    "laterCheckIds": [
+      "FF-4304",
+      "FF-4305",
+      "FF-4306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Texture",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Pattern",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Types of Veneer Cuts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Veneer Matching",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Access Board, Guide to the ADA Accessibility Standards, Chapter 7: Signs",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "466",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: an example used the same colors and answer as a mock exam question. It has been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

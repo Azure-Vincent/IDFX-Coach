@@ -1,0 +1,430 @@
+[
+  {
+    "id": "FF-4401",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A ukulele workshop is choosing plywood for its shelves. One sheet has a label from a forest certification group. What does this kind of label tell the designer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The plywood gives off low amounts of gas",
+        "rationale": "That is an emissions claim. A forest label does not cover the glue between the layers."
+      },
+      {
+        "id": "b",
+        "text": "The wood came from a responsibly managed forest",
+        "rationale": "The label follows the wood back to how it was grown and harvested."
+      },
+      {
+        "id": "c",
+        "text": "The plywood contains wood that was used before",
+        "rationale": "That is a recycled or reclaimed content claim, which needs its own proof."
+      },
+      {
+        "id": "d",
+        "text": "The plywood has less impact over its whole life",
+        "rationale": "That needs a study of making, use and disposal. This label covers one part."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Each label answers its own question. A forest label is about the source of the wood. Emissions, recycled content and whole-life impact are separate claims, so ask for separate proof if the project needs them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "484-485",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Wood",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4402",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A gym's written goal is: \"Use less new raw material.\" The drawing shows the data card for one wall panel. Select the line that BEST supports this goal.",
+    "exhibit": {
+      "file": "exhibits/guided-ff14-datacard.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "A data card for a wall panel with five lines. 1: company motto, \"In love with nature\". 2: recycled content, 45 percent. 3: gases given off, meets a low-emission standard, independent lab report on file. 4: abrasion, heavy-duty grade. 5: trucks, 30 percent of deliveries are electric.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Line 1: company motto",
+          "shape": {
+            "x": 86,
+            "y": 82,
+            "w": 50,
+            "h": 44
+          },
+          "rationale": "A motto measures nothing, so it cannot support any goal."
+        },
+        {
+          "id": "2",
+          "label": "Line 2: recycled content",
+          "shape": {
+            "x": 86,
+            "y": 139,
+            "w": 50,
+            "h": 44
+          },
+          "rationale": "Recycled material takes the place of new raw material, and the line gives a figure for it."
+        },
+        {
+          "id": "3",
+          "label": "Line 3: gases given off",
+          "shape": {
+            "x": 86,
+            "y": 196,
+            "w": 50,
+            "h": 44
+          },
+          "rationale": "This is well checked, but it is about the air in the room. It says nothing about raw material."
+        },
+        {
+          "id": "4",
+          "label": "Line 4: abrasion",
+          "shape": {
+            "x": 86,
+            "y": 253,
+            "w": 50,
+            "h": 44
+          },
+          "rationale": "This shows how the panel stands up to rubbing. A long life can help, but the line gives no figure for raw material."
+        },
+        {
+          "id": "5",
+          "label": "Line 5: trucks",
+          "shape": {
+            "x": 86,
+            "y": 310,
+            "w": 50,
+            "h": 44
+          },
+          "rationale": "This is about delivery. The panel itself contains the same material."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "The goal is about what goes into the panel, so look for the source of the material. Line 2 gives a figure for it. Line 3 has the strongest proof on the card, but it is proof about the air. Before ordering, ask who checked the 45%.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480-485",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Criteria for Evaluating Building Materials",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4403",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A house-plant subscription company wants its new packing room to have \"the lowest environmental impact overall\". A sales representative offers four worktops that suit the use and the budget. Which evidence supports the goal BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A certificate that the top gives off very little gas",
+        "rationale": "It is good evidence about one issue, indoor air. The goal covers much more."
+      },
+      {
+        "id": "b",
+        "text": "A brochure that lists ten ways the maker protects nature",
+        "rationale": "Ten claims from the seller are still unchecked, and the list may leave out the weak points."
+      },
+      {
+        "id": "c",
+        "text": "A certificate that 90% of the material was used before",
+        "rationale": "It is good evidence about one issue, the source of the material. The rest stays unknown."
+      },
+      {
+        "id": "d",
+        "text": "A certified score for making, use and disposal together",
+        "rationale": "It covers many issues over the whole life, and someone other than the seller checked it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "\"Overall\" is the word that decides. A label for one issue can be excellent and still miss most of the product's life. A label that covers many issues over the whole life fits this goal, as long as an independent body checked it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "481-483",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Life-Cycle Assessment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4404",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A cartoon studio has new desks of MDF, a board made of pressed wood fibers. They carry a label: \"TSCA Title VI compliant\". The studio head says, \"So these desks give off no chemicals.\" What is the BEST reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The label covers formaldehyde from the board, not all gases",
+        "rationale": "The federal limit is for formaldehyde from composite wood. It is a limit, not a zero, and other gases need other proof."
+      },
+      {
+        "id": "b",
+        "text": "The label shows that the desks go beyond what the law asks",
+        "rationale": "Composite wood goods made or imported today must have this label. It shows that the law is met."
+      },
+      {
+        "id": "c",
+        "text": "The label is about recycled wood, so it says nothing of air",
+        "rationale": "It is about air: the gas formaldehyde that some wood glues give off."
+      },
+      {
+        "id": "d",
+        "text": "The label proves it, because the government tested the desks",
+        "rationale": "The government sets the rule. Independent certifiers check the boards."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Read what the label measures. This one is about one gas from three kinds of composite wood: hardwood plywood, MDF and particleboard. It is worth having, but it does not speak for the paint, the edge glue or other gases. If clean air is a main goal, ask for a low-emission certificate for the finished desk.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Frequent Questions for Consumers about the Formaldehyde Standards for Composite Wood Products Act",
+        "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Volatile Organic Compounds' Impact on Indoor Air Quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4405",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A ferry company wants a boardroom table that \"gives old material a second life\". Which offer matches this goal and has the BEST support?",
+    "options": [
+      {
+        "id": "a",
+        "text": "New oak planks, with a certificate from a forest group",
+        "rationale": "The wood is well sourced, but it is new. Nothing gets a second life."
+      },
+      {
+        "id": "b",
+        "text": "Oak planks from a closed barn, with the salvage record",
+        "rationale": "The wood was used before, and the record shows where it came from."
+      },
+      {
+        "id": "c",
+        "text": "New board, \"up to 90% recycled\", with no certificate",
+        "rationale": "\"Up to\" is the most it may contain. This board could have far less, and nobody has checked."
+      },
+      {
+        "id": "d",
+        "text": "Oak that the seller calls \"heritage\", with no papers",
+        "rationale": "The word suggests age but does not say that the wood was used before."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Two tests apply. Does the claim fit the goal? Is there support for it? Only the salvaged planks pass both. \"Heritage\" is a mood, and \"up to 90%\" is not a measured figure. Before ordering, the designer should also ask how the old wood was prepared and finished.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Use of Salvaged Materials",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Best Practices for Reducing, Reusing, and Recycling Construction and Demolition Materials",
+        "url": "https://www.epa.gov/smm/best-practices-reducing-reusing-and-recycling-construction-and-demolition-materials",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4406",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A wind-farm control office needs worktops for desks that are used day and night, with tools and cups set down all the time. The owner's goal is to use as much recycled material as the job allows. All four tops meet the budget:\n\n- E: certified 80% recycled content; maker advises light home use only\n- F: heavy-duty; maker says it is \"full of recycled goodness\", with no figure\n- G: heavy-duty; certified 45% recycled content\n- H: heavy-duty; certified low emissions; recycled content not stated\n\nWhich top should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Top E",
+        "rationale": "It has the highest certified figure, but a top for light home use will not last here."
+      },
+      {
+        "id": "b",
+        "text": "Top F",
+        "rationale": "It can take the wear. Its claim has no figure and no outside check."
+      },
+      {
+        "id": "c",
+        "text": "Top G",
+        "rationale": "It suits the wear, and an outside body has checked its recycled content."
+      },
+      {
+        "id": "d",
+        "text": "Top H",
+        "rationale": "It can take the wear. Its certificate is about air and says nothing about recycled material."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The worktop has a job, so wear comes first: E drops out, although its figure is higher. Then match the claim to the goal. H has a good certificate for a different goal, and F has only words. G is the best that this job allows.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480-485",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -1,0 +1,413 @@
+[
+  {
+    "id": "FF-4601",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "On a schedule for a violin school, the north wall of the practice room is marked WC-4. Where should the contractor look to find the maker and color number of this wall covering?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the finish legend, beside the code WC-4",
+        "rationale": "The legend explains each code once, with the details needed to order the product."
+      },
+      {
+        "id": "b",
+        "text": "In the other rows of the schedule with WC-4",
+        "rationale": "Those rows show where else the same product goes. They only repeat the code."
+      },
+      {
+        "id": "c",
+        "text": "In the specifications, under installation",
+        "rationale": "That part tells the installer how to put the product up. The code is explained in the legend."
+      },
+      {
+        "id": "d",
+        "text": "In the ceiling plan of the same practice room",
+        "rationale": "This is the drawing of the ceiling and its lights. It does not show wall coverings."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The schedule gives the place, and the legend gives the product. Keeping them apart means that a change of color is made in one line. The specifications then add the instructions for installing it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4602",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The drawing shows a finish schedule and its legend for a court reporters' school. One code has NO line in the legend. Five codes have a lettered box below them. Select the box of that code.",
+    "exhibit": {
+      "file": "exhibits/guided-ff16-gap.svg",
+      "width": 700,
+      "height": 520,
+      "alt": "A finish schedule with three rooms. 1 Entry: floor CT-1, base CT-2, north PT-1, east PT-1, south WC-1, west PT-1, ceiling AC-1. 2 Class: floor CPT-1, base RB-1, north PT-1, east WC-2, south PT-1, west PT-1, ceiling AC-1. 3 Office: floor CPT-1, base RB-1, north PT-2, other walls PT-1, ceiling AC-1. The legend lists CT-1 textured floor tile, CT-2 tile base, CPT-1 blue carpet tile, RB-1 rubber base, PT-1 white paint, PT-2 pale blue paint, WC-1 linen wall covering and AC-1 white ceiling tile.",
+      "targets": [
+        {
+          "id": "B",
+          "label": "Entry, south wall: WC-1",
+          "shape": {
+            "x": 477.0,
+            "y": 139,
+            "w": 48,
+            "h": 38
+          },
+          "rationale": "WC-1 is in the legend as a linen wall covering, so it can be ordered."
+        },
+        {
+          "id": "D",
+          "label": "Class, east wall: WC-2",
+          "shape": {
+            "x": 413.0,
+            "y": 217,
+            "w": 48,
+            "h": 38
+          },
+          "rationale": "The legend has WC-1 but no WC-2. Nobody can tell which product, color or price it means."
+        },
+        {
+          "id": "C",
+          "label": "Class, floor: CPT-1",
+          "shape": {
+            "x": 200.0,
+            "y": 217,
+            "w": 48,
+            "h": 38
+          },
+          "rationale": "CPT-1 is in the legend as blue carpet tile."
+        },
+        {
+          "id": "E",
+          "label": "Office, north wall: PT-2",
+          "shape": {
+            "x": 349.0,
+            "y": 295,
+            "w": 48,
+            "h": 38
+          },
+          "rationale": "PT-2 is in the legend as pale blue paint. One wall in another color is a design choice, not an error."
+        },
+        {
+          "id": "A",
+          "label": "Entry, base: CT-2",
+          "shape": {
+            "x": 278.0,
+            "y": 139,
+            "w": 48,
+            "h": 38
+          },
+          "rationale": "CT-2 is in the legend as tile base."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Take each code and look for it in the legend. WC-2 is not there. It may be a typing error for WC-1, or a second product that nobody recorded. Do not guess: ask, then correct the legend or the schedule. The single blue wall in the office is unusual but complete.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4603",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "The wall panels for a hotel gift shop are eight weeks late. The contractor offers other panels and says, \"They are in stock, and the color is nearly the same.\" What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept them, because the opening date is more important than a small color change",
+        "rationale": "Date and color are only two of the questions. The panels might wear badly or fail the fire rules."
+      },
+      {
+        "id": "b",
+        "text": "Refuse them, because the approved schedule cannot be changed once it is issued",
+        "rationale": "A schedule can be revised, with approval. Refusing without a look may cost eight weeks for no reason."
+      },
+      {
+        "id": "c",
+        "text": "Compare their wear, fire test, price and look with the approved panels",
+        "rationale": "This shows whether they can do the same job. Then the client can decide with the facts."
+      },
+      {
+        "id": "d",
+        "text": "Ask the contractor to install one wall, so that the client can see the effect",
+        "rationale": "One wall shows the look only. It also spends money before the basic checks are done."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A substitute is a new selection made in a hurry. It must pass the same tests as the first choice. After the comparison, the client approves or rejects it, and the designer updates the legend.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, General Guidelines",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4604",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A wine club likes three cork wall tiles, each from another brand. The designer wants to know which one wears best. Which source can answer this MOST fairly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The dealer that sells one of the three brands in town",
+        "rationale": "The dealer knows stock, price and dates. On wear, it has a reason to favor the brand it sells."
+      },
+      {
+        "id": "b",
+        "text": "The maker whose tile has been on the market longest",
+        "rationale": "A long history is a good sign, but this maker cannot judge its rivals fairly."
+      },
+      {
+        "id": "c",
+        "text": "A design magazine that showed all three this season",
+        "rationale": "A magazine is good for ideas. A photograph does not show how a tile wears."
+      },
+      {
+        "id": "d",
+        "text": "A test group that tried all three in the same way",
+        "rationale": "It sells none of them, and one method makes the three results comparable."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Match the source to the question. For a fair comparison, look for someone who gains nothing from the answer and who treated all the products alike. For stock, price and dates, go to the maker or the dealer instead.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Information Sources",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4605",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A lantern workshop will lay sheet tile on 1,150 square feet of floor. The installer advises 8% extra for cutting. The owner wants 4% of the floor area as attic stock, and already has 4 unopened boxes from the same batch. One box covers 36 square feet. How many boxes should be ordered?",
+    "answer": {
+      "value": 32,
+      "unit": "boxes",
+      "rounding": "Round up to a whole box.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Cutting: 1,150 × 0.08 = 92 sq ft",
+      "Attic stock: 1,150 × 0.04 = 46 sq ft",
+      "Total: 1,150 + 92 + 46 = 1,288 sq ft",
+      "Boxes needed: 1,288 ÷ 36 = 35.8, so 36 boxes",
+      "To order: 36 - 4 = 32 boxes"
+    ],
+    "explanation": "Both extras are part of the first order, and the boxes in hand come off at the end. An answer of 36 forgets the 4 boxes. An answer of 31 leaves out the attic stock. An answer of 30 leaves out the cutting waste. The old boxes count only because they are from the same batch.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4606",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A shipping company's corridor needs new wall panels on site in 5 weeks. The order can go out in 1 week. For this corridor, the code asks for Class B or better: a flame spread index of 0-75, with smoke of 450 or less. All four products are rigid panels, not fabric or plastic, and suit the wear. Which one should the designer schedule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead time 2 weeks; ASTM E84 index 110, smoke 150",
+        "rationale": "It would arrive in week 3, but an index over 75 is Class C. That is not enough here."
+      },
+      {
+        "id": "b",
+        "text": "Lead time 4 weeks; ASTM E84 index 60, smoke 300",
+        "rationale": "It arrives in week 5, and it is Class B with smoke under the limit."
+      },
+      {
+        "id": "c",
+        "text": "Lead time 3 weeks; passed NFPA 701 as a hanging",
+        "rationale": "It would arrive in week 4. But that test is for fabric that hangs free, so it does not cover a wall panel."
+      },
+      {
+        "id": "d",
+        "text": "Lead time 6 weeks; ASTM E84 index 15, smoke 50",
+        "rationale": "It has the best fire result, but it would arrive in week 7, two weeks late."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A product must pass on supply and on proof. Add one week to each lead time: weeks 3, 5, 4 and 7. That removes the last one. Then check the fire result for this position. Only the panel with an index of 60 passes both. It arrives with no time to spare, so place the order promptly and track it.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.1.2",
+        "statement": "Tunnel test classes: A is a flame spread index of 0-25, B is 26-75, C is 76-200. The smoke-developed index may be up to 450 for each.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "424-425",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2, printed page 8-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

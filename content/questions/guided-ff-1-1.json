@@ -1,0 +1,414 @@
+[
+  {
+    "id": "FF-4101",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "An optician asks a designer to pick a finish for the top of the fitting table. What should the designer write down first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The colors that suit the optician's logo and signs",
+        "rationale": "Color matters, but it comes after the job. A color choice cannot tell you whether the finish will last."
+      },
+      {
+        "id": "b",
+        "text": "The price per square foot of the usual table finishes",
+        "rationale": "Cost is compared among finishes that can do the job. At this point you do not know which ones can."
+      },
+      {
+        "id": "c",
+        "text": "What will touch the top and how it will be cleaned",
+        "rationale": "These facts tell you which properties the finish needs. Then you can judge samples against them."
+      },
+      {
+        "id": "d",
+        "text": "The finishes that other opticians in the area have used",
+        "rationale": "Another shop may treat its tables differently. Its choice could help later, as a reference to check."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A finish is chosen for a job, so the job is written first. What touches the surface, what spills on it and how it is cleaned become the properties to look for. Color, cost and references then help you choose among the finishes that pass.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4102",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The drawing shows one wall of a daycare art room. Four surfaces are listed under it. Match each surface with the property it needs most. Use each property once.",
+    "exhibit": {
+      "file": "exhibits/guided-ff11-artroom.svg",
+      "width": 700,
+      "height": 450,
+      "alt": "One wall of a daycare art room. A felt display panel hangs beside a sunny window. A cloth seat stands in the middle, and a sink on the right. Four empty boxes are labeled: 1, felt panel beside the window; 2, seat that children slide on all day; 3, painted wall, brushed clean daily; 4, floor in front of the sink.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "1. Felt panel beside the window",
+          "shape": {
+            "x": 30,
+            "y": 326,
+            "w": 230,
+            "h": 40
+          },
+          "rationale": "Strong daylight is what this panel meets all day, and light fades color. Colorfastness is the answer to that."
+        },
+        {
+          "id": "2",
+          "label": "2. Seat that children slide on all day",
+          "shape": {
+            "x": 30,
+            "y": 396,
+            "w": 230,
+            "h": 40
+          },
+          "rationale": "Clothes rub this cloth all day. Abrasion resistance is how well it stands up to rubbing."
+        },
+        {
+          "id": "3",
+          "label": "3. Painted wall, brushed clean daily",
+          "shape": {
+            "x": 365,
+            "y": 326,
+            "w": 230,
+            "h": 40
+          },
+          "rationale": "A brush and detergent every day can wear paint away. Scrubbability describes how well it takes that."
+        },
+        {
+          "id": "4",
+          "label": "4. Floor in front of the sink",
+          "shape": {
+            "x": 365,
+            "y": 396,
+            "w": 230,
+            "h": 40
+          },
+          "rationale": "Water lands where people stand and turn. Grip in the wet comes first here."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "slip",
+          "label": "Slip resistance"
+        },
+        {
+          "id": "abr",
+          "label": "Abrasion resistance"
+        },
+        {
+          "id": "col",
+          "label": "Colorfastness"
+        },
+        {
+          "id": "scr",
+          "label": "Scrubbability"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "col": "1",
+        "abr": "2",
+        "scr": "3",
+        "slip": "4"
+      }
+    },
+    "explanation": "Read what each surface meets, then name the property. Sun fades, clothes rub, a brush scours and water makes a floor slippery. The seat and the wall are easy to mix up: both are rubbed, but only the wall is brushed with detergent.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Safety Factors",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4103",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A chocolate maker loves a smooth porcelain tile for the kitchen floor. Melted cocoa butter often drips there. The tile's test report shows a wet friction result of 0.45, and the tile industry's figure for level indoor floors walked on when wet is 0.42. The owner says, \"It passed, so it is safe.\" What is the BEST reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The result settles it, because 0.45 is above the industry figure",
+        "rationale": "The test was done with a wet tile. The kitchen floor will have fat on it, which the result does not describe."
+      },
+      {
+        "id": "b",
+        "text": "The result does not cover fat, so we need slip data for that",
+        "rationale": "The number is real but answers a different question. Data for a greasy floor, from this maker or another, can answer this one."
+      },
+      {
+        "id": "c",
+        "text": "The result is too low, because the ADA Standards ask for more",
+        "rationale": "The ADA Standards ask for slip-resistant floors but give no friction number, so there is no higher figure to meet."
+      },
+      {
+        "id": "d",
+        "text": "The result does not matter, because all tile becomes slippery",
+        "rationale": "Tiles differ a lot. A textured face can give more grip, so test results are still worth comparing."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A test result describes the conditions of the test. This tile was tested wet, and the real floor will be greasy. The designer should ask for results that match the kitchen and compare a more textured tile. The figure of 0.42 helps compare tiles for wet floors, but it does not promise safety everywhere.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Safety Factors",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "454",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Access Board, Guide to the ADA Accessibility Standards, Chapter 3: Floor and Ground Surfaces",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4104",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A model-railway hall sells tickets through a small window. All day, coins and keys slide across the ledge below the glass. Staff wipe it with a damp cloth each evening. The makers tested four tops with keys and with water. Which top fits this job BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bamboo board, oiled: marked by keys; damp wiping allowed",
+        "rationale": "It can be wiped, but keys mark it, and keys slide here all day."
+      },
+      {
+        "id": "b",
+        "text": "Painted board, clear coat: cut by keys; damp wiping allowed",
+        "rationale": "Cleaning is no problem. The keys would cut through the coat and spoil the paint."
+      },
+      {
+        "id": "c",
+        "text": "Paper-faced board, sealed: not marked by keys; keep it dry",
+        "rationale": "It passes the test with keys, but the ledge is wiped with a damp cloth every evening."
+      },
+      {
+        "id": "d",
+        "text": "Quartz surfacing: not marked by keys; damp wiping allowed",
+        "rationale": "It passes both tests. Quartz surfacing is a hard top made of crushed stone and resin."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The job has two conditions: rubbing by hard things all day, and a damp wipe every evening. A top must pass both. The paper-faced board is the tempting one, because it passes the harder-looking test and fails the easy one. The ledge is small, so there is little reason to accept a weak surface in order to save money.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Quartz Surfacing",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4105",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A candle maker asks for \"one durable floor for the whole shop\". Customers walk through the sales room, which stays dry. In the workshop, hot wax drips onto the floor and is scraped off every day. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "List what the floor meets in each of the two rooms",
+        "rationale": "The two rooms treat a floor differently. With both lists, you can see if one floor suits both or if you need two."
+      },
+      {
+        "id": "b",
+        "text": "Ask a maker which of its floors is the most durable",
+        "rationale": "Durable against what? A maker cannot answer well until you name the hot wax and the scraping."
+      },
+      {
+        "id": "c",
+        "text": "Choose for the sales room, because customers see it",
+        "rationale": "That could give the workshop a floor that hot wax or a scraper soon ruins."
+      },
+      {
+        "id": "d",
+        "text": "Choose one floor by color, so that the rooms match",
+        "rationale": "Matching rooms may look good, but color says nothing about wax, scraping or shoes."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "One word, \"durable\", hides two jobs. Write each job first: shoes in the sales room, hot wax and a scraper in the workshop. Then look for floors that pass each list. One floor may pass both, but you cannot know that before you have the lists.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, General Guidelines",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4106",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A soap maker needs a finish for the wall beside the mixing tubs. Splashes are strongly alkaline (the kind of harsh chemical found in many cleaners), and staff scrub the wall every evening. Two finishes look right and cost the same:\n\n- Finish 1: excellent stain test against coffee, ink and lipstick. The data sheet does not mention alkalis.\n- Finish 2: resists alkalis and repeated scrubbing. It comes in a few plain colors.\n\nWhich is the BETTER choice, and why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finish 1, because its stain test covers a longer list of things",
+        "rationale": "The number of substances is not the point. None of the three is what will splash this wall."
+      },
+      {
+        "id": "b",
+        "text": "Finish 1, because an alkali is only one more kind of stain",
+        "rationale": "A stain changes the look. A strong alkali can attack the finish itself, so it needs its own data."
+      },
+      {
+        "id": "c",
+        "text": "Finish 2, because plain colors hide splashes and brush marks",
+        "rationale": "Nothing in the data says so. The choice should rest on the splashes and the scrubbing."
+      },
+      {
+        "id": "d",
+        "text": "Finish 2, because its data match the splashes and scrubs",
+        "rationale": "Both conditions at this wall appear in the data. The small color range is a fair price for that."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Good data on the wrong question is no help. Finish 1 may be excellent in a cafe, but its sheet is silent about alkalis. Finish 2 answers both conditions of this wall. Before ordering, the designer should still confirm the exact soap ingredients with the maker in writing.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, General Guidelines",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

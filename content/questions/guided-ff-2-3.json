@@ -1,0 +1,355 @@
+[
+  {
+    "id": "FF-5301",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A cooking magazine wants one kind of desk chair for 14 editors. The owner suggests a fixed chair \"made for the average person\". What is the main problem with this idea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Average chairs are usually made with cheaper materials",
+        "rationale": "Quality depends on the maker. A fixed chair can be very well made."
+      },
+      {
+        "id": "b",
+        "text": "Very few people match the average in every measurement",
+        "rationale": "A person may have an average height and long legs. A fixed chair fits only a few people well."
+      },
+      {
+        "id": "c",
+        "text": "Average sizes are published for men only, and not for women",
+        "rationale": "Body measurements are published for many groups. The problem lies in using one number for all."
+      },
+      {
+        "id": "d",
+        "text": "The average person needs a chair without any arms or back",
+        "rationale": "Back support helps most people who sit for long. The problem is the fixed size."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Size varies from person to person, and one person's measurements vary among themselves. Chairs that adjust in height and in the back can follow these differences. A fixed average chair asks the people to do the adjusting.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA, Ergonomic Seat Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Ergonomics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5302",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A letter-sorting team is choosing a chair. The seat of the client's favorite adjusts from 17 to 22 inches. The comfortable seat heights of the nine team members, in inches, are 15.5, 16.5, 17, 18, 18.5, 19, 20, 22 and 23. How many of them need a different chair?",
+    "answer": {
+      "value": 3,
+      "unit": "people",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Too low for the chair: 15.5 and 16.5 (2 people)",
+      "Within 17 to 22, including both ends: 17, 18, 18.5, 19, 20, 22 (6 people)",
+      "Too high for the chair: 23 (1 person)",
+      "2 + 1 = 3 people"
+    ],
+    "explanation": "Three people are outside the range. An answer of 5 leaves out the people at 17 and 22 inches, but the lowest and highest settings fit them. An answer of 1 looks only at the tall end. The chair is still a good choice for the team, as long as three other chairs are ordered with it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA, Ergonomic Seat Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Ergonomics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5303",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A harbor pilots' association can afford eight highly adjustable chairs. The rest will be simple chairs. Where will the eight chairs do the MOST good?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The boardroom, where eight members meet for one hour each month",
+        "rationale": "The use is short and rare. A comfortable fixed chair is enough."
+      },
+      {
+        "id": "b",
+        "text": "The lobby, where visitors wait ten minutes and see the furniture first",
+        "rationale": "Visitors will not learn the levers for such a short stay. A mix of seats helps them more."
+      },
+      {
+        "id": "c",
+        "text": "The lunch corner, where 25 people sit in turn for half an hour",
+        "rationale": "Many people sit here, but not for long, and eating does not need fine adjustment."
+      },
+      {
+        "id": "d",
+        "text": "The chart desks, where eight people each type for seven hours a day",
+        "rationale": "Long hours of typing are the best reason to pay for adjustment. Each person can set one chair to fit."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Look at the hours, not at who is important or who sees the chair. At the chart desks, a poor fit is felt for seven hours a day. In the other rooms, people leave before it matters much.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA, Ergonomic Seat Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Types of Furniture",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5304",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A very tall typist at an archive of old films has a chair that is set well: the feet are flat on the floor and the back is supported. But the knees press against the underside of the desk, which is fixed. What should the designer change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Provide a desk that can be raised",
+        "rationale": "It makes room for the knees, and the chair can keep its good setting."
+      },
+      {
+        "id": "b",
+        "text": "Provide a footrest for both feet",
+        "rationale": "It lifts the feet and the knees, so there is even less room."
+      },
+      {
+        "id": "c",
+        "text": "Provide a chair with a thicker seat",
+        "rationale": "It lifts the typist higher, and the legs press harder against the desk."
+      },
+      {
+        "id": "d",
+        "text": "Provide a softer mat for the chair",
+        "rationale": "It changes how the chair rolls. It gives the knees no more room."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Three points must work together: seat, work surface and floor. The seat and the floor already suit this person, so the surface has to change. A footrest is the right answer for the opposite case, when the feet do not reach the floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA, Ergonomic Seat Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Park Service, Reference Manual 50B, Chapter 45: Office Safety",
+        "url": "https://www.nps.gov/subjects/policy/upload/RM-50B_Chp45_Office_Safety-508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5305",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A mosaic workshop runs two-hour classes for people from 9 to 80 years old. The budget does not allow desks that adjust. Which plan suits the MOST people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One table height for everyone in the class, set for the average adult",
+        "rationale": "Children would work with raised arms, and tall adults would stoop."
+      },
+      {
+        "id": "b",
+        "text": "One table height for everyone, set for the smallest child",
+        "rationale": "Adults could hardly get their legs under these tables."
+      },
+      {
+        "id": "c",
+        "text": "Two table heights, with chairs and footrests in several sizes",
+        "rationale": "People can pick the pair that suits them. It gives choice where adjustment is too expensive."
+      },
+      {
+        "id": "d",
+        "text": "Standing-height tables only, so that chairs are not needed",
+        "rationale": "Standing for two hours does not suit everyone, and children could not reach."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When you cannot afford adjustment, offer choice. Two heights and a mix of chairs cover a wide range at a modest price. It also helps to keep one place open for a person who uses a wheelchair.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Types of Furniture",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, complete series (Booklet 6, section 6.5, Waiting Areas and General Seating; Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5306",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A music publisher orders desks that rise from 24 to 50 inches, so that people of all sizes can sit or stand. The desks will stand against a wall. Four things are on or near that wall. Which one will be in the way?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A window whose sill is 54 inches above the floor",
+        "rationale": "The desk stops at 50 inches, which is 4 inches below the sill."
+      },
+      {
+        "id": "b",
+        "text": "A shelf above the desk, 44 inches above the floor",
+        "rationale": "The desk rises to 50 inches, so it would hit the shelf. The shelf or the desk must move."
+      },
+      {
+        "id": "c",
+        "text": "A lamp that hangs 80 inches above the floor",
+        "rationale": "It is well above the desk, even at the highest setting."
+      },
+      {
+        "id": "d",
+        "text": "An outlet under the desk, 18 inches above the floor",
+        "rationale": "The desk stops at 24 inches on its way down, so it stays above the outlet."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Furniture that adjusts needs room for its whole range, not only for the height at which it was drawn. Check the space above, below and behind. The cables need slack for the full rise as well.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "National Park Service, Reference Manual 50B, Chapter 45: Office Safety",
+        "url": "https://www.nps.gov/subjects/policy/upload/RM-50B_Chp45_Office_Safety-508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

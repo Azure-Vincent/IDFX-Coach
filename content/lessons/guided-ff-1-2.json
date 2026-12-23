@@ -1,0 +1,354 @@
+[
+  {
+    "id": "L-FF.1.2",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "title": "What a test result proves",
+    "minutes": 12,
+    "why": "A podcast studio has carpet left over from its floor. The tag says the carpet passed a fire test, so the owner glues it to the walls to soften the sound. The code official orders it taken down before opening day. The carpet was tested as a floor, and the walls need a different test.",
+    "bigIdea": "A test result covers one product, used in one position, put together one way.",
+    "newTerms": [
+      "flame-spread-index",
+      "room-corner-test",
+      "critical-radiant-flux"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-FF.1.1",
+        "reason": "You name what a surface must do. Now you check whether a test result really covers it."
+      },
+      {
+        "lessonId": "L-EC.3.1",
+        "reason": "It explains which code applies to a project."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A license is not for every vehicle",
+        "markdown": "A car license proves that you can drive a car. It says nothing about driving a bus. A test result is like that license. It is good evidence, but only for what was tested.\n\nSo ask three questions about any result: **Which product? In which position? Put together how?**"
+      },
+      {
+        "heading": "Fire tests follow position",
+        "markdown": "Fire climbs a wall and runs along a ceiling. On a floor it behaves differently. So each position has its own tests:\n\n- **Walls and ceilings:** a tunnel test (ASTM E84) gives a [[flame-spread-index]], and lower is better. A [[room-corner-test]] is a pass or a fail.\n- **Carpet on floors:** a radiant panel test (ASTM E648) gives a [[critical-radiant-flux]], and higher is better.\n- **Curtains that hang free:** a flame test (NFPA 701) is a pass or a fail.\n- **Upholstered chairs:** some tests check the parts, and others burn the whole chair."
+      },
+      {
+        "heading": "The code says which result is enough",
+        "markdown": "In the 2021 International Building Code (IBC), the class depends on the use of the building, the place, and whether there are sprinklers. The code sorts buildings into groups by use: B is business, and A is assembly, where people gather. Exit stairs and corridors are often stricter than rooms.\n\n- Wall and ceiling index: **Class A** is 0-25, **Class B** is 26-75, **Class C** is 76-200. Smoke has its own number, the smoke-developed index, with a limit of 450 for all three.\n- Floor flux: **Class I** is 0.45 or more. **Class II** is 0.22 up to 0.45.\n\nA better class than required is fine. \"Passed E84\" is not enough, because the tunnel test gives a class. Compare two numbers only if they come from the same test method."
+      },
+      {
+        "heading": "The sample was a whole sandwich",
+        "markdown": "A wall sample is burned with its backing, its glue and the board behind it. Carpet is tested with its pad. Change one layer and you have a new sandwich, which nobody has tested. The maker may have a list of other backings and glues that were tested too."
+      },
+      {
+        "heading": "Fabric on a wall has an extra rule",
+        "markdown": "Fabric or carpet fixed to a wall must be tested the way it will be mounted. A room corner test can prove it. The tunnel test alone is enough only if the result is Class A **and** the building has sprinklers.\n\nThe code names two versions of the room corner test. NFPA 265 is for fabric on walls. NFPA 286 can be used for walls or ceilings."
+      },
+      {
+        "heading": "What a fire result does not prove",
+        "markdown": "These tests measure how a finish adds to a fire. They do not show how many hours a wall resists fire, which is a different rating. They do not show wear or slip resistance either."
+      }
+    ],
+    "picture": {
+      "caption": "The position picks the test. Check also which way the number runs.",
+      "exhibit": {
+        "file": "exhibits/guided-ff12-positions.svg",
+        "width": 700,
+        "height": 470,
+        "alt": "A cut through a room with labels. Ceiling and wall: tunnel test or room corner test. Hanging fabric: flame test for drapes. Chair: tests of the parts, or of the whole chair. Carpet on the floor: radiant panel test. Two boxes below: for the wall and ceiling number, lower is better. For the floor number, higher is better."
+      }
+    },
+    "example": {
+      "situation": "An adult language school (Group B) has a corridor with noisy, hard walls. The building has no sprinklers. The designer wants to glue a thick wool felt to the gypsum board (ordinary wallboard). The supplier sends one report: \"ASTM E84, felt glued to gypsum board, flame spread index 15, smoke 90.\" Can the designer use it?",
+      "steps": [
+        {
+          "do": "Name the product, position and assembly: wool felt, on a corridor wall, glued to gypsum board.",
+          "why": "You will compare these three with the report."
+        },
+        {
+          "do": "Find what the code asks for. For Group B without sprinklers, the 2021 IBC asks for Class B in corridors.",
+          "why": "This is the target for the class."
+        },
+        {
+          "do": "Read the result. An index of 15 is Class A, and smoke of 90 is under 450.",
+          "why": "Class A is better than Class B, so on the class alone the felt would pass."
+        },
+        {
+          "do": "Check the assembly. The report tested the felt glued to gypsum board, as planned.",
+          "why": "The sandwich matches."
+        },
+        {
+          "do": "Now apply the extra rule for fabric. A tunnel test alone counts only in a building with sprinklers.",
+          "why": "This building has none. The result is good, but it is the wrong kind of proof here."
+        }
+      ],
+      "result": "Do not specify the felt on this report. Ask the supplier for a room corner test, NFPA 265 or NFPA 286, with the same glue and backing. If there is none, choose another wall finish that has the right proof."
+    },
+    "tryIt": {
+      "problem": "A small observatory is adding a visitor wing. It is an assembly building (Group A-3) without sprinklers. For its corridors, the 2021 IBC asks for Class A walls and a floor of Class II or better. The supplier sends three certificates:\n\n1. **Corridor carpet:** ASTM E648, 0.50 watts per square centimeter, tested glued straight to the floor. The plan is to lay it over a soft pad.\n2. **Corridor wall panels, treated wood** (wood with chemicals in it that slow a flame)**:** \"Passed ASTM E84.\" Flame spread index 40, smoke 120, tested as they will be fixed.\n3. **Window curtains for the talk room:** NFPA 701, passed. They will hang free from a rod.\n\nWhich certificates cover the planned use? What do you do about the others?",
+      "hints": [
+        "For each one, ask: which product, which position, put together how?",
+        "For the carpet, compare the layers in the test with the layers in the plan.",
+        "For the panels, turn the index into a class. Then compare it with the class the corridor needs."
+      ],
+      "solution": [
+        "**Carpet.** 0.50 is above 0.45, so the tested carpet is Class I. But the test had no pad. The plan is a different assembly, so the result does not cover it.",
+        "**Panels.** An index of 40 is in the range 26-75, which is Class B. The corridor needs Class A. \"Passed\" hides this.",
+        "**Curtains.** The test is the right one for fabric that hangs free, and they passed.",
+        "**If you accepted the carpet,** you read the number and missed the pad."
+      ],
+      "answer": "Only the curtain certificate covers its planned use. For the carpet, glue it down as tested or ask for a result with that pad. For the corridor walls, choose panels with an index of 25 or less and smoke of 450 or less."
+    },
+    "exam": {
+      "tested": "You may be given a product data sheet and a location, and asked if the product may be used there. You may also be asked which test fits a position, or what to do when an installer changes a layer.",
+      "clues": [
+        "The position: floor, wall, ceiling, window or chair.",
+        "\"with sprinklers\" or \"without sprinklers\".",
+        "\"exit stair\" or \"corridor\": often a stricter class than in a room.",
+        "A new pad, glue or backing: the tested assembly has changed."
+      ],
+      "trap": "Reading every number the same way. A low number is good for walls and ceilings. A high number is good for floors.",
+      "memorize": "Which test goes with which position, and which way each number runs. Classes A, B and C are for walls and ceilings. Classes I and II are for floors.",
+      "lookUp": "The class each use and place needs, in IBC Table 803.13 for walls and ceilings and section 804.4.2 for floors. The index and flux limits are in sections 803.1.2 and 804.2."
+    },
+    "takeaways": [
+      "Ask of every result: which product, which position, put together how?",
+      "Walls and ceilings: lower is better. Carpet on floors: higher is better.",
+      "If a layer changes, the old result no longer covers it. Ask the maker for proof of the new assembly."
+    ],
+    "simpler": "A recipe wins a prize as a soup. That does not mean it would win as a cake, even with the same vegetables. And if you swap the cream for milk, the judges have not tasted your version.\n\nA fire test is the same. The lab tasted one recipe, served one way. The label tells you the recipe: this material, this glue, this board behind it. It also tells you how it was served: on a floor, on a wall, or hanging loose.\n\nWhen someone hands you a certificate, read past the word \"passed\". Find the recipe and the way it was served. Then hold your own plan next to it. If anything differs, ask for another test result.",
+    "another": {
+      "situation": "A tax office has curtains that passed NFPA 701. They hang loose at the windows. The client likes the heavy woven fabric and wants the same fabric glued to one wall of the meeting room. The building has sprinklers throughout. The client says, \"It already passed the fire test.\" What do you say?",
+      "steps": [
+        {
+          "do": "Compare the products: the same fabric in both places.",
+          "why": "This part of the claim is true."
+        },
+        {
+          "do": "Compare the positions: loose at a window before, fixed to a wall now.",
+          "why": "Loose fabric has air on both sides, and fixed fabric does not. They burn differently, so the tests differ."
+        },
+        {
+          "do": "Compare the assemblies: the curtain test had no glue and no wall board.",
+          "why": "Glue and backing are part of a wall sample."
+        },
+        {
+          "do": "Find what would count. With sprinklers throughout, a Class A tunnel test of the fabric as mounted is enough. A passed room corner test is also enough.",
+          "why": "This building has more choices than the language school did, because of its sprinklers."
+        }
+      ],
+      "result": "Tell the client that the curtains are fine where they are, but the result does not follow the fabric to the wall. Ask the maker for a wall test of the fabric with its glue. Order nothing until it arrives."
+    },
+    "editionNote": "All values are from the 2021 IBC, the edition the exam uses. A few details:\n\n- **Some traditional and resilient floor types are exempt** from its floor finish section: wood, vinyl, linoleum, terrazzo, and resilient floors not made of fibers. The codes guidebook describes the radiant panel test for some of these floors, but the code's wording decides.\n- **The pill test** is a small flame test. Carpet and similar floor coverings must pass it everywhere. With sprinklers throughout, carpet that passes only the pill test may be allowed where Class II is otherwise needed.\n- **Very thin materials,** under 0.036 inch, such as paint, need no test when they go directly on a wall or ceiling. Thick felt is over that limit. A heavy fabric may be too, so check its thickness.\n- **Loose chairs** are not covered by the building code's finish chapter. The fire code or local rules may cover them.",
+    "checkQuestionIds": [
+      "FF-4201",
+      "FF-4202",
+      "FF-4203"
+    ],
+    "laterCheckIds": [
+      "FF-4204",
+      "FF-4205",
+      "FF-4206"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.1.2",
+        "statement": "Tunnel test classes: A is a flame spread index of 0-25, B is 26-75, C is 76-200. The smoke-developed index may be up to 450 for each.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.5",
+        "statement": "Textile wall coverings are tested as they will be used, with the mounting system and adhesive. They pass a room corner test, or are Class A by the tunnel test in a building with sprinklers.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 803.13",
+        "statement": "Group B without sprinklers: Class A in exit stairs, Class B in corridors, Class C in rooms.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 803.13",
+        "statement": "Group A-3 without sprinklers: corridor finishes are Class A.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.1",
+        "statement": "Wood, vinyl, linoleum, terrazzo and resilient floors not made of fibers are exempt from the floor finish section.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.2",
+        "statement": "Class I is 0.45 watts per square centimeter or more. Class II is 0.22 or more.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.3",
+        "statement": "Carpet-type floor coverings are tested as proposed for use, including underlayment.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.4.1",
+        "statement": "Floor coverings in all occupancies pass the pill test or ASTM D2859.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "804.4.2",
+        "statement": "Floor coverings in exit stairs and corridors are Class I in Groups I-1, I-2 and I-3 and Class II in Groups A, B, E, H, I-4, M, R-1, R-2 and S, with lower levels allowed in buildings with sprinklers throughout.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "806.2 and 806.4",
+        "statement": "Curtains and hanging fabrics in Groups A, B, E, I, M and R-1 and R-2 dormitories meet a flame test such as NFPA 701. The 10 percent area limit does not apply to window coverings.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-5",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.2",
+        "statement": "Materials thinner than 0.036 inch applied directly to walls or ceilings need no test.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-2",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "424-425",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2, printed page 8-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.5, printed page 8-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 803.13, printed page 8-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 804.2 to 804.4.2, printed page 8-4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 806.2, printed page 8-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "420",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "427-429",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "430-433",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "433-436",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "436-439",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "449",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "486-487",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.2, printed page 8-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

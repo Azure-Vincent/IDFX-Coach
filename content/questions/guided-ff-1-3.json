@@ -1,0 +1,283 @@
+[
+  {
+    "id": "FF-4301",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A calligraphy shop is looking at two samples of cabinet paint. One card says \"LRV 12\". What does this tell the designer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The paint has a low gloss",
+        "rationale": "Gloss describes how a surface mirrors light. A dark paint can be glossy or matte."
+      },
+      {
+        "id": "b",
+        "text": "The color will fade quickly",
+        "rationale": "Fading is a question of colorfastness. The LRV does not describe change over time."
+      },
+      {
+        "id": "c",
+        "text": "The hue is weak and rather grayish",
+        "rationale": "The strength of a hue is its chroma. A strong color and a dull one can share an LRV."
+      },
+      {
+        "id": "d",
+        "text": "The color reflects little light",
+        "rationale": "The scale runs from 0 for black to 100 for white, so 12 is a dark color."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The light reflectance value tells you how much light a surface reflects. A low number means a dark surface. Designers compare the LRVs of two surfaces to see how easily people can tell them apart.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-4302",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A pharmacy has walls with a light reflectance value (LRV) of 78. The door to the consultation room should be darker than the wall. The project follows guidance that calls a difference of 30 points or more good contrast. What is the HIGHEST LRV the door can have and still reach good contrast?",
+    "answer": {
+      "value": 48,
+      "unit": "LRV points",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "The door is darker, so subtract from the wall: 78 - 30 = 48",
+      "Check: 78 - 48 = 30, which is good contrast"
+    ],
+    "explanation": "The door may have an LRV of 48 or less. An answer of 30 mixes up the difference with the door's own value: a door of 30 works, but it is darker than it needs to be. An answer of 58 uses 20 points, where contrast starts to be only a maybe.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-4303",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A map archive has pale walls with an LRV of 75. Some visitors with low vision cannot find the light switches. The archive wants to follow this guidance: 30 points of difference is good, and small items need more than large ones. Which switch plate is the BEST choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "White, LRV 85, because a white plate looks bright on a wall",
+        "rationale": "The difference is only 10 points. A white plate nearly disappears on a pale wall."
+      },
+      {
+        "id": "b",
+        "text": "Dark gray, LRV 15, because a small item needs a strong edge",
+        "rationale": "The difference is 60 points. That is far more than 30, which suits an item as small as a switch."
+      },
+      {
+        "id": "c",
+        "text": "Mid gray, LRV 45, because 30 points is enough for any size",
+        "rationale": "It reaches 30 points, but the guidance asks for more on small items. A better plate is on offer."
+      },
+      {
+        "id": "d",
+        "text": "Light tan, LRV 60, because its hue is different from the wall",
+        "rationale": "The difference is 15 points. A new hue does not help if both surfaces are almost as light."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Start with the difference from the wall: 10, 60, 30 and 15 points. The mid gray looks correct at first, because 30 is the figure people remember. But a switch plate is small, so it needs a larger difference than a floor or a door does.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-4304",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A tea-tin shop has dark blue walls with an LRV of 20. The owner wants a dark red door with an LRV of 23 and says, \"Red on blue is easy to find.\" Some customers have low vision. What is the BEST reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is not enough, because the two are almost equally light",
+        "rationale": "The difference is only 3 points. A person who sees lightness better than hue may miss the door."
+      },
+      {
+        "id": "b",
+        "text": "It is enough, because red and blue are such different hues",
+        "rationale": "Different hues can still be equally light, and these two nearly are."
+      },
+      {
+        "id": "c",
+        "text": "It is enough, because the red is fully as strong as the blue",
+        "rationale": "A strong color is not the same as a lighter or darker one. The LRVs are 23 and 20."
+      },
+      {
+        "id": "d",
+        "text": "It is not enough, because a door needs a glossy paint",
+        "rationale": "Gloss adds reflections. It does not make a dark red lighter than a dark blue."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Subtract the two values: 23 - 20 = 3 points, far below the 20 where contrast may start to be enough. A new hue does not fix that. A much lighter door would, for example one with an LRV of 50 or more, which gives 30 points.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-4305",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "At a tutoring center, the pale entrance floor meets the pale corridor floor at the same level. A broad black strip was laid across the joint as decoration. Some older visitors stop at it or lift their feet high. What is the BEST change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a second black strip, so the pattern looks planned",
+        "rationale": "Two strips look even more like the edges of steps."
+      },
+      {
+        "id": "b",
+        "text": "Polish the strip, so that people notice it from farther away",
+        "rationale": "It is noticed already. That is the problem, and shine may make it look wet as well."
+      },
+      {
+        "id": "c",
+        "text": "Replace the strip with one about as light as the two floors",
+        "rationale": "With no strong line, the floor reads as one level, which it is."
+      },
+      {
+        "id": "d",
+        "text": "Keep the strip and add a sign that says the floor is level",
+        "rationale": "People react to the floor before they read. The false signal would still be there."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Strong contrast tells people that something changes here. On a level floor, a dark line can look like the edge of a step. Keep strong contrast for real edges, and use quiet tones where the floor simply continues.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-4306",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A newsroom's inside stair starts beside the street door, so people climb it with wet shoes. Some staff have low vision and need to see the edge of each step. Which finish is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Polished black stone treads with a pale edge strip",
+        "rationale": "The edge is easy to see, but polished stone is slippery under wet shoes."
+      },
+      {
+        "id": "b",
+        "text": "Textured gray treads with an edge strip in the same gray",
+        "rationale": "The grip is right, but the edges disappear because nothing marks them."
+      },
+      {
+        "id": "c",
+        "text": "Bold patterned carpet with an edge in one of its colors",
+        "rationale": "A busy pattern hides where one step ends and the next begins."
+      },
+      {
+        "id": "d",
+        "text": "Textured pale treads with a textured dark edge strip",
+        "rationale": "It gives grip in the wet on the tread and the edge, and the dark strip marks each step."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Two jobs must be done at once. The surface meets wet shoes, so it needs texture. The step edges must be seen, so they need a clear difference in lightness. Only one choice does both, and its edge strip grips like the tread beside it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Stone Flooring",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "463-464",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

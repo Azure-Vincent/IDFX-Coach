@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Section through a travel agency corridor with four empty certificate boxes</title><rect width="700" height="440" fill="#ffffff"/><rect x="215" y="70" width="270" height="230" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<rect x="201" y="56" width="298" height="14" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<rect x="201" y="70" width="14" height="230" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<rect x="485" y="70" width="14" height="230" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<rect x="201" y="300" width="298" height="14" fill="#7b8984" stroke="#1d2624" stroke-width="2"/>
+<rect x="420" y="110" width="50" height="130" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<line x1="430" y1="110" x2="430" y2="240" stroke="#7b8984" stroke-width="1.5"/>
+<line x1="440" y1="110" x2="440" y2="240" stroke="#7b8984" stroke-width="1.5"/>
+<line x1="450" y1="110" x2="450" y2="240" stroke="#7b8984" stroke-width="1.5"/>
+<line x1="460" y1="110" x2="460" y2="240" stroke="#7b8984" stroke-width="1.5"/>
+<line x1="412" y1="107" x2="478" y2="107" stroke="#1d2624" stroke-width="4"/>
+<text x="350" y="190" font-size="16" text-anchor="middle" fill="#1d2624">Corridor</text>
+<text x="350" y="30" font-size="16" text-anchor="middle" fill="#1d2624" font-weight="700">Travel agency corridor. No sprinklers in the building.</text>
+<text x="20" y="75" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">Ceiling:</text>
+<text x="20" y="95" font-size="15" text-anchor="start" fill="#1d2624">treated wood panels</text>
+<rect x="20" y="104" width="150" height="42" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="172" y1="100" x2="200" y2="66" stroke="#7b8984" stroke-width="1.5"/>
+<text x="20" y="215" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">Wall:</text>
+<text x="20" y="235" font-size="15" text-anchor="start" fill="#1d2624">thick felt, glued</text>
+<rect x="20" y="244" width="150" height="42" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="172" y1="240" x2="205" y2="225" stroke="#7b8984" stroke-width="1.5"/>
+<text x="530" y="130" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">Window:</text>
+<text x="530" y="150" font-size="15" text-anchor="start" fill="#1d2624">loose curtain</text>
+<rect x="530" y="159" width="150" height="42" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="528" y1="150" x2="476" y2="160" stroke="#7b8984" stroke-width="1.5"/>
+<text x="275" y="345" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">Floor: carpet</text>
+<rect x="275" y="356" width="150" height="42" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="350" y1="316" x2="350" y2="330" stroke="#7b8984" stroke-width="1.5"/></svg>

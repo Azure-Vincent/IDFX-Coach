@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 345" width="700" height="345" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Backward schedule from opening day to the latest order date</title><rect width="700" height="345" fill="#ffffff"/><text x="25" y="32" font-size="17" text-anchor="start" fill="#1d2624" font-weight="700">Start at the opening and count back</text>
+<rect x="25" y="120" width="110" height="90" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="80.0" y="148" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">Try a</text>
+<text x="80.0" y="167" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">sample</text>
+<text x="80.0" y="196" font-size="16" text-anchor="middle" fill="#1d2624">4 wk</text>
+<rect x="135" y="120" width="110" height="90" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="190.0" y="148" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">Approve</text>
+<text x="190.0" y="167" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">and order</text>
+<text x="190.0" y="196" font-size="16" text-anchor="middle" fill="#1d2624">2 wk</text>
+<rect x="245" y="120" width="215" height="90" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="352.5" y="158" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">Production</text>
+<text x="352.5" y="196" font-size="16" text-anchor="middle" fill="#1d2624">14 wk</text>
+<rect x="460" y="120" width="90" height="90" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="505.0" y="158" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">Deliver</text>
+<text x="505.0" y="196" font-size="16" text-anchor="middle" fill="#1d2624">1 wk</text>
+<rect x="550" y="120" width="110" height="90" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="605.0" y="148" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">Set up,</text>
+<text x="605.0" y="167" font-size="15" text-anchor="middle" fill="#1d2624" font-weight="700">fix faults</text>
+<text x="605.0" y="196" font-size="16" text-anchor="middle" fill="#1d2624">2 wk</text>
+<path d="M660 85H40M54 77l-14 8 14 8" fill="none" stroke="#0f5c56" stroke-width="3"/>
+<text x="350" y="72" font-size="15" text-anchor="middle" fill="#0f5c56" font-weight="700">count this way</text>
+<line x1="25" y1="210" x2="25" y2="228" stroke="#1d2624" stroke-width="2"/>
+<text x="25" y="247" font-size="15" text-anchor="start" fill="#1d2624">Apr 5</text>
+<line x1="135" y1="210" x2="135" y2="228" stroke="#1d2624" stroke-width="2"/>
+<text x="135" y="247" font-size="15" text-anchor="middle" fill="#1d2624">May 3</text>
+<line x1="245" y1="210" x2="245" y2="228" stroke="#1d2624" stroke-width="2"/>
+<text x="245" y="247" font-size="15" text-anchor="middle" fill="#1d2624">May 17</text>
+<line x1="460" y1="210" x2="460" y2="228" stroke="#1d2624" stroke-width="2"/>
+<text x="460" y="247" font-size="15" text-anchor="middle" fill="#1d2624">Aug 23</text>
+<line x1="550" y1="210" x2="550" y2="228" stroke="#1d2624" stroke-width="2"/>
+<text x="550" y="247" font-size="15" text-anchor="middle" fill="#1d2624">Aug 30</text>
+<line x1="660" y1="210" x2="660" y2="228" stroke="#1d2624" stroke-width="2"/>
+<text x="660" y="247" font-size="15" text-anchor="end" fill="#1d2624">Sep 13</text>
+<text x="25" y="272" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">Start here</text>
+<text x="25" y="291" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">at the latest</text>
+<text x="660" y="272" font-size="15" text-anchor="end" fill="#1d2624" font-weight="700">Opening day</text>
+<text x="350" y="325" font-size="15.5" text-anchor="middle" fill="#1d2624">4 + 2 + 14 + 1 + 2 = 23 weeks. All dates are Mondays in 2027.</text></svg>

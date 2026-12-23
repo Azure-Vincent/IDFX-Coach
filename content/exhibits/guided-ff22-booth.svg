@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Plan of a wax museum lobby with four possible positions for a photo booth</title><rect width="700" height="430" fill="#ffffff"/><rect x="60" y="60" width="580" height="310" fill="#ffffff" stroke="#1d2624" stroke-width="6"/>
+<rect x="200" y="364" width="110" height="12" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="255" y="398" font-size="15" text-anchor="middle" fill="#1d2624">Entrance</text>
+<rect x="634" y="170" width="12" height="90" fill="#ffffff" stroke="#ffffff" stroke-width="0"/>
+<text x="612" y="220" font-size="15" text-anchor="end" fill="#1d2624">Exit</text>
+<rect x="110" y="56" width="150" height="9" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="185" y="48" font-size="14" text-anchor="middle" fill="#1d2624">Window with heater below</text>
+<rect x="142" y="70" width="84" height="66" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="440" y="70" width="84" height="66" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="66" y="190" width="84" height="66" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="500" y="298" width="84" height="66" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="56" y="205" width="8" height="36" fill="#1d2624" stroke="#1d2624" stroke-width="2"/>
+<path d="M160 222h26" stroke="#7b8984" stroke-width="1.5"/>
+<text x="190" y="227" font-size="14" text-anchor="start" fill="#1d2624">Electrical panel on this wall</text>
+<circle cx="130" cy="82" r="8" fill="#ffffff" stroke="#1d2624" stroke-width="2"/><path d="M127 79v6M133 79v6" stroke="#1d2624" stroke-width="2"/>
+<circle cx="538" cy="82" r="8" fill="#ffffff" stroke="#1d2624" stroke-width="2"/><path d="M535 79v6M541 79v6" stroke="#1d2624" stroke-width="2"/>
+<circle cx="80" cy="275" r="8" fill="#ffffff" stroke="#1d2624" stroke-width="2"/><path d="M77 272v6M83 272v6" stroke="#1d2624" stroke-width="2"/>
+<rect x="300" y="240" width="130" height="40" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<text x="365" y="265" font-size="15" text-anchor="middle" fill="#1d2624">Desk</text>
+<circle cx="80" cy="418" r="8" fill="#ffffff" stroke="#1d2624" stroke-width="2"/><path d="M77 415v6M83 415v6" stroke="#1d2624" stroke-width="2"/>
+<text x="96" y="423" font-size="14.5" text-anchor="start" fill="#1d2624">Outlet that the booth can use</text>
+<text x="400" y="423" font-size="14.5" text-anchor="start" fill="#1d2624">Dashed box: photo booth, 7 ft high</text></svg>

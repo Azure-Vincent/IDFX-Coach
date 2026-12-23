@@ -1,0 +1,448 @@
+[
+  {
+    "id": "FF-5101",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A tea importer's office is dividing its project into construction and FF&E. Which item is MOST clearly FF&E?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pantry cabinet screwed to the wall",
+        "rationale": "It is attached, and the wall finish stops at its edges. It leans toward construction."
+      },
+      {
+        "id": "b",
+        "text": "A folding partition that runs on a ceiling track",
+        "rationale": "The track is fixed to the building structure, so other trades are involved."
+      },
+      {
+        "id": "c",
+        "text": "A long table on casters in the tasting room",
+        "rationale": "It can move, needs no other trade and leaves nothing to repair."
+      },
+      {
+        "id": "d",
+        "text": "A tiled bench built on the concrete floor",
+        "rationale": "It is part of the floor and the tile work. It cannot be taken away."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "FF&E is, in general, what can be moved without repair work. The table passes all three questions: it is not attached, no trade works around it, and it leaves no damage. The other three are joined to the building in some way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Construction Costs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5102",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A fire museum is moving its shop to a new room. The drawing shows four items. A contractor will do the construction, and a dealer will supply the FF&E. Place the scope that fits each item BEST. Use each scope once.",
+    "exhibit": {
+      "file": "exhibits/guided-ff21-shop.svg",
+      "width": 700,
+      "height": 395,
+      "alt": "A plan of a shop with four items. 1: a sales counter with a sink, fixed to the wall and floor. 2: new loose stools. 3: a new, movable display case with a plug-in light, in the middle of the floor. 4: an old wood cabinet that stands in the present shop today. A note says that there is no outlet near case 3. Each item has an empty box.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "1. Sales counter with a sink, fixed",
+          "shape": {
+            "x": 12,
+            "y": 120,
+            "w": 160,
+            "h": 42
+          },
+          "rationale": "It is attached, and plumbing runs into it. It belongs with the building work."
+        },
+        {
+          "id": "2",
+          "label": "2. New loose stools",
+          "shape": {
+            "x": 532,
+            "y": 102,
+            "w": 160,
+            "h": 42
+          },
+          "rationale": "They are new, movable and need nothing from the building."
+        },
+        {
+          "id": "3",
+          "label": "3. New movable case with a plug-in light",
+          "shape": {
+            "x": 532,
+            "y": 230,
+            "w": 160,
+            "h": 42
+          },
+          "rationale": "The case can move, so it is FF&E. Its light needs power where there is no outlet, and that is building work."
+        },
+        {
+          "id": "4",
+          "label": "4. Old wood cabinet from the present shop",
+          "shape": {
+            "x": 12,
+            "y": 260,
+            "w": 160,
+            "h": 42
+          },
+          "rationale": "Nobody buys it. Someone still has to pack it, move it and set it up."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "con",
+          "label": "Construction"
+        },
+        {
+          "id": "ffe",
+          "label": "FF&E only"
+        },
+        {
+          "id": "pow",
+          "label": "FF&E + new outlet"
+        },
+        {
+          "id": "own",
+          "label": "Owner's: move it"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "con": "1",
+        "ffe": "2",
+        "pow": "3",
+        "own": "4"
+      }
+    },
+    "explanation": "Ask whether the item is attached, and then what it needs. The case is the one that catches people. It is movable furniture, but its light needs a new outlet in the floor. If only the furniture package mentions the case, the floor will be finished without power.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Construction Costs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5103",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A scuba club will have a heavy rack for air tanks on its locker room wall. The construction drawings say, \"Rack and wall support by others.\" The furniture package says, \"Rack by dealer. Fixing and wall support by contractor.\" The walls will be closed next week. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask both companies to share the cost of the fixing and the wall support",
+        "rationale": "Sharing a cost does not say who does the work. The wall could still be closed without support."
+      },
+      {
+        "id": "b",
+        "text": "Wait for the rack to arrive, and then see what kind of support it needs",
+        "rationale": "The support goes inside the wall. By then the wall would have to be opened."
+      },
+      {
+        "id": "c",
+        "text": "Tell the dealer to order extra screws, so that the installer has enough",
+        "rationale": "Screws need something strong behind them. Nobody has been told to put the support in the wall."
+      },
+      {
+        "id": "d",
+        "text": "Get the owner to name one company for each part, in both contracts",
+        "rationale": "This closes the gap while the wall is still open. Both documents then say the same."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Each document points at the other company, so nobody has priced the fixing or the support in the wall. This is a gap. Time matters, because the support has to go in before the wall is closed. One name for each part, written in both contracts, solves it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Upper Cabinets",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5104",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A seed library will take its oak seed cabinets to new rooms. The scope list says only, \"Seed cabinets: by owner.\" The move is three weeks away. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave the line, because the owner has the cabinets already",
+        "rationale": "Nobody has to buy them. But nobody has been named to move them or set them up."
+      },
+      {
+        "id": "b",
+        "text": "Ask the owner to name who packs, moves and sets them up",
+        "rationale": "The line answers one question out of three. Names for the other tasks close the gap."
+      },
+      {
+        "id": "c",
+        "text": "Add the cabinets to the construction contract, because they are heavy",
+        "rationale": "Weight does not decide who does the work. The owner may prefer its own movers."
+      },
+      {
+        "id": "d",
+        "text": "Add new cabinets to the dealer's list, in case the old ones break",
+        "rationale": "The library would pay for cabinets that it may never need. The gap would still be there."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "\"By owner\" can mean that the owner has the item, moves it, or both. Three weeks before a move, someone should already be booked. Ask, write each name in its box, and check whether the new rooms need any work before the cabinets arrive.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5105",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A tall towel cupboard stands in the lobby of a hot yoga studio. The studio is deciding whether it belongs in the construction contract as millwork, or in the FF&E package. Which fact points MOST strongly to the construction contract?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The cupboard is made of solid oak and will cost more than all the seats",
+        "rationale": "Price and material do not decide. A loose chair can be made of costly oak too."
+      },
+      {
+        "id": "b",
+        "text": "The cupboard was designed for this studio and is not in any maker's catalog",
+        "rationale": "Custom pieces can be FF&E. A one-of-a-kind table can still be carried out."
+      },
+      {
+        "id": "c",
+        "text": "The wall panels stop at the cupboard, and an air duct runs inside it",
+        "rationale": "Other trades must work before, behind and inside it, and removing it would leave repairs."
+      },
+      {
+        "id": "d",
+        "text": "The cupboard will be used by the public and must be strong and easy to clean",
+        "rationale": "That is a good requirement for any piece, fixed or loose."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Look at how the item meets the building, not at its price, its style or who drew it. A duct inside and wall panels that stop at its edge tie this cupboard to other trades. One contractor should put that work in order.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Construction Costs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Architectural Woodwork",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10, casework guide specification",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5106",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A bell-ringing club wants fabric-covered sound panels in its social room. They will be fixed flat to the wall and stay there. The building has no sprinklers. Under which package do the panels fit BEST, and what fire proof should the designer ask for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Construction, with a room corner test of the panels as fixed",
+        "rationale": "They are attached to the wall, so they are building work. Fabric on a wall without sprinklers needs this kind of proof."
+      },
+      {
+        "id": "b",
+        "text": "Construction, with a flame test for curtains that hang free",
+        "rationale": "The package is right. But a panel fixed flat to a wall does not burn like a loose curtain."
+      },
+      {
+        "id": "c",
+        "text": "FF&E, with a room corner test of the panels as fixed",
+        "rationale": "The proof is right. But the panels are fixed for good, and removing them would leave repairs."
+      },
+      {
+        "id": "d",
+        "text": "FF&E, with a flame test for curtains that hang free in a room",
+        "rationale": "These panels are fixed, not loose. Both parts of this answer treat them as a hanging."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The position answers both questions. Fixed panels become part of the wall, so they fit best in the construction contract, and the code treats them as a wall finish. The code's rule for fabric fixed to a wall then applies. L-FF.1.2 explains these tests.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "803.5",
+        "statement": "Textile wall coverings are tested as they will be used, with the mounting system and adhesive. They pass a room corner test, or are Class A by the tunnel test in a building with sprinklers.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "806.2",
+        "statement": "Fixed or movable walls, paneling and wall pads used for decoration or sound control are treated as interior finish.",
+        "confirmedIn": "2021 IBC, first printing, p. 8-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Construction Costs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.5, printed page 8-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 806.2, printed page 8-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "436-438",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

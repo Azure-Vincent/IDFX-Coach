@@ -1,0 +1,348 @@
+[
+  {
+    "id": "FF-4501",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A whale-watching company asks for the life-cycle cost of a new ticket hall floor. Which costs should the designer add up?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buying, installing, care and replacement over a set period",
+        "rationale": "This follows the floor from the first day to the end of the period."
+      },
+      {
+        "id": "b",
+        "text": "Buying and installing the floor, plus a sum for unexpected extras",
+        "rationale": "This is a first cost with a safety margin. It stops on opening day."
+      },
+      {
+        "id": "c",
+        "text": "Making, moving and throwing away the floor, measured as pollution",
+        "rationale": "This is a life cycle assessment. It measures effects on the environment, not money."
+      },
+      {
+        "id": "d",
+        "text": "The yearly care of the floor, multiplied by the years it is used",
+        "rationale": "Care is one part. The price and any replacement are missing."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Life-cycle cost is about money over time. It starts with the first cost and adds care, repairs and replacements, minus any value left at the end. A life cycle assessment sounds similar but measures effects on the environment.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Life-Cycle Assessment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4502",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A bell foundry's gift shop will cover 500 square feet of wall. The owner wants the total cost over 12 years. The wall covering costs $4.00 a square foot installed and lasts 4 years. Each time it is replaced, the old one must first be removed for $0.50 a square foot. Cleaning costs $0.50 a square foot each year. Use plain amounts. What is the total cost over 12 years?",
+    "answer": {
+      "value": 9500,
+      "unit": "dollars",
+      "rounding": "Enter a whole dollar amount.",
+      "tolerance": 0
+    },
+    "steps": [
+      "First cost: 500 × $4.00 = $2,000",
+      "Replacements after years 4 and 8: 2 × 500 × ($4.00 + $0.50) = $4,500",
+      "Cleaning: 500 × $0.50 × 12 = $3,000",
+      "Total: $2,000 + $4,500 + $3,000 = $9,500"
+    ],
+    "explanation": "The covering is replaced twice, after years 4 and 8. At year 12 the study is over. An answer of $11,750 counts a third replacement at year 12. An answer of $9,000 forgets to remove the old covering. An answer of $5,000 leaves out the replacements.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4503",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A sales representative shows a yacht club two carpets and says, \"Ours costs $12,000 over 10 years. The other one costs $18,000 over 20 years. Ours saves you $6,000.\" What is the problem with this comparison?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The prices should be given for each square foot",
+        "rationale": "That would be another way to show the same numbers. The comparison would still be unfair."
+      },
+      {
+        "id": "b",
+        "text": "The totals cover different numbers of years",
+        "rationale": "After 10 years, the first carpet would have to be paid for again. The totals need the same period."
+      },
+      {
+        "id": "c",
+        "text": "The totals should leave out the cost of care",
+        "rationale": "Care is a real cost of owning a carpet. Leaving it out would make both totals wrong."
+      },
+      {
+        "id": "d",
+        "text": "The costs should be compared by first cost alone",
+        "rationale": "First cost hides care and replacement, which is why the club asked for more."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Totals can be compared only over the same years. The first carpet costs $1,200 for each year and the other $900. If the club stays 20 years, the representative's carpet is likely to be the more expensive one.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Department of Energy, Guidance on Life-Cycle Cost Analysis",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4504",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A math tutoring firm has 6 years left on its lease and will then move. Floor V costs $3,600 more to install than Floor W, but saves $450 in care each year. Both floors last longer than the lease. Looking only at cost, what should the designer advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose V, because it has the lower cost of care each year",
+        "rationale": "Lower care helps only if it adds up to more than the extra price before the firm leaves."
+      },
+      {
+        "id": "b",
+        "text": "Choose V, because it pays back its extra price in 6 years",
+        "rationale": "In 6 years it saves 6 × $450 = $2,700. That is $900 short."
+      },
+      {
+        "id": "c",
+        "text": "Choose W, because V needs 8 years to pay back its price",
+        "rationale": "$3,600 ÷ $450 = 8 years. The firm leaves after 6, so it would lose $900."
+      },
+      {
+        "id": "d",
+        "text": "Choose W, because the lower first cost decides for a tenant",
+        "rationale": "The choice is right, but the reason is not. A tenant pays for care too. With 10 years left, V would be cheaper."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Divide the extra price by the yearly saving to find the payback time: $3,600 ÷ $450 = 8 years. Then compare it with the time the client will stay. The same two floors could lead to the opposite advice for a client with a longer lease.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4505",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A letterpress shop compares two floors over 12 years. With first cost, care and new material, Floor J costs $14,000 and Floor K costs $16,000. J must be replaced twice in that time, and K not at all. For each replacement, the shop closes for 3 days and loses $600 a day. Which floor costs less over 12 years, once closing is counted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Floor J, by $2,000",
+        "rationale": "This is the difference before closing is counted."
+      },
+      {
+        "id": "b",
+        "text": "Floor J, by $200",
+        "rationale": "This counts closing for one replacement: 3 × $600 = $1,800. J is replaced twice."
+      },
+      {
+        "id": "c",
+        "text": "Floor K, by $400",
+        "rationale": "This adds $2,400 to J, which is four days of closing. The shop closes for six."
+      },
+      {
+        "id": "d",
+        "text": "Floor K, by $1,600",
+        "rationale": "J costs $14,000 + 2 × 3 × $600 = $17,600. K stays at $16,000."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Closing the shop is a cost of replacing a floor. Two replacements of 3 days are 6 days, and 6 × $600 = $3,600. That brings J to $17,600. A cost that no quote shows can change the answer, so ask how the work will affect the client's business.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-4506",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A harbor swimming club needs a floor beside its showers. People walk there barefoot and wet. The designer has worked out the cost over 15 years:\n\n- Smooth glazed tile: first cost $9,000, total $15,000\n- Resin floor with grit: first cost $8,000, total $17,000\n- Sheet vinyl with texture: first cost $5,000, total $21,000\n- Laminate planks: first cost $4,000, total $24,000\n\nWhich floor should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Smooth glazed tile",
+        "rationale": "It has the lowest total, but smooth tile can be slippery when wet. It fails the job before cost is compared."
+      },
+      {
+        "id": "b",
+        "text": "Resin floor with grit",
+        "rationale": "It suits wet feet, and it has the lowest total of the floors that do."
+      },
+      {
+        "id": "c",
+        "text": "Sheet vinyl with texture",
+        "rationale": "It may suit wet feet, but it costs $4,000 more to own than the resin floor."
+      },
+      {
+        "id": "d",
+        "text": "Laminate planks",
+        "rationale": "It has the lowest first cost. It is not advised for wet areas, and it has the highest total."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Cost is compared only among floors that can do the job. Wet, bare feet rule out the smooth tile, and water rules out laminate. Between the last two, the resin floor costs $3,000 more to buy and $4,000 less in total.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Safety Factors",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Seamless Flooring",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Laminate Flooring",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" role="img" font-family="Segoe UI, Arial, sans-serif"><title>What each surface in a dog grooming salon meets</title><rect width="700" height="430" fill="#ffffff"/><rect x="40" y="50" width="620" height="240" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<line x1="40" y1="290" x2="660" y2="290" stroke="#1d2624" stroke-width="5"/>
+<rect x="70" y="80" width="120" height="90" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<line x1="130" y1="80" x2="130" y2="170" stroke="#1d2624" stroke-width="2"/>
+<line x1="70" y1="125" x2="190" y2="125" stroke="#1d2624" stroke-width="2"/>
+<g stroke="#7b8984" stroke-width="2"><path d="M85 160l30 -30M100 165l30 -30M150 160l30 -30" fill="none"/></g>
+<rect x="192" y="72" width="56" height="118" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<text x="258" y="135" font-size="14" text-anchor="start" fill="#1d2624">Curtain</text>
+<rect x="430" y="215" width="130" height="75" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="495" y="260" font-size="15" text-anchor="middle" fill="#1d2624">Dog bath</text>
+<path d="M530 215v-60h-30v18" fill="none" stroke="#1d2624" stroke-width="4"/>
+<g fill="#0f5c56"><circle cx="500" cy="185" r="3"/><circle cx="492" cy="198" r="3"/><circle cx="508" cy="200" r="3"/><circle cx="455" cy="180" r="3"/><circle cx="440" cy="196" r="3"/></g>
+<rect x="325" y="250" width="80" height="40" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="365" y="275" font-size="14" text-anchor="middle" fill="#1d2624">Bench</text>
+<circle cx="220" cy="130" r="15" fill="#0f5c56"/>
+<text x="220" y="136" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">1</text>
+<circle cx="610" cy="130" r="15" fill="#0f5c56"/>
+<text x="610" y="136" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">2</text>
+<circle cx="345" cy="235" r="15" fill="#0f5c56"/>
+<text x="345" y="241" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">3</text>
+<circle cx="600" cy="290" r="15" fill="#0f5c56"/>
+<text x="600" y="296" font-size="16" text-anchor="middle" fill="#ffffff" font-weight="700">4</text>
+<text x="60" y="325" font-size="16" text-anchor="start" fill="#1d2624" font-weight="700">1  Curtain in the sun:</text>
+<text x="260" y="325" font-size="16" text-anchor="start" fill="#1d2624">fading</text>
+<text x="60" y="355" font-size="16" text-anchor="start" fill="#1d2624" font-weight="700">2  Wall by the bath:</text>
+<text x="260" y="355" font-size="16" text-anchor="start" fill="#1d2624">splashes and daily scrubbing</text>
+<text x="60" y="385" font-size="16" text-anchor="start" fill="#1d2624" font-weight="700">3  Bench seat:</text>
+<text x="260" y="385" font-size="16" text-anchor="start" fill="#1d2624">rubbing from clothes</text>
+<text x="60" y="415" font-size="16" text-anchor="start" fill="#1d2624" font-weight="700">4  Floor by the bath:</text>
+<text x="260" y="415" font-size="16" text-anchor="start" fill="#1d2624">water, soap and wet shoes</text></svg>

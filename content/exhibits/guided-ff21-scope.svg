@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 399" width="700" height="399" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Scope list with one name in each box</title><rect width="700" height="399" fill="#ffffff"/><text x="25" y="32" font-size="18" text-anchor="start" fill="#1d2624" font-weight="700">SCOPE LIST: one name in every box</text>
+<rect x="25" y="50" width="170" height="42" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="76.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Item</text>
+<rect x="195" y="50" width="150" height="42" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="205" y="76.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Who buys</text>
+<rect x="345" y="50" width="150" height="42" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="355" y="76.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Who installs</text>
+<rect x="495" y="50" width="180" height="42" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="505" y="66.0" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">Who prepares</text>
+<text x="505" y="85.0" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">the building</text>
+<rect x="25" y="92" width="170" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="126.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Fixed counter</text>
+<rect x="195" y="92" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="205" y="126.0" font-size="15.5" text-anchor="start" fill="#1d2624">Contractor</text>
+<rect x="345" y="92" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="355" y="126.0" font-size="15.5" text-anchor="start" fill="#1d2624">Contractor</text>
+<rect x="495" y="92" width="180" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="505" y="126.0" font-size="15.5" text-anchor="start" fill="#1d2624">Contractor</text>
+<rect x="25" y="150" width="170" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="184.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Loose chairs</text>
+<rect x="195" y="150" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="205" y="184.0" font-size="15.5" text-anchor="start" fill="#1d2624">Dealer</text>
+<rect x="345" y="150" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="355" y="184.0" font-size="15.5" text-anchor="start" fill="#1d2624">Dealer</text>
+<rect x="495" y="150" width="180" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="505" y="184.0" font-size="15.5" text-anchor="start" fill="#1d2624">nothing needed</text>
+<rect x="25" y="208" width="170" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="242.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Wall screen</text>
+<rect x="195" y="208" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="205" y="242.0" font-size="15.5" text-anchor="start" fill="#1d2624">Owner</text>
+<rect x="345" y="208" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="355" y="242.0" font-size="15.5" text-anchor="start" fill="#1d2624">Contractor</text>
+<rect x="495" y="208" width="180" height="58" fill="#cfe5e1" stroke="#1d2624" stroke-width="1.5"/>
+<text x="505" y="232.0" font-size="15" text-anchor="start" fill="#1d2624">Contractor: power,</text>
+<text x="505" y="251.0" font-size="15" text-anchor="start" fill="#1d2624">blocking in wall</text>
+<rect x="25" y="266" width="170" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="300.0" font-size="15.5" text-anchor="start" fill="#1d2624" font-weight="700">Powered table</text>
+<rect x="195" y="266" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="205" y="300.0" font-size="15.5" text-anchor="start" fill="#1d2624">Dealer</text>
+<rect x="345" y="266" width="150" height="58" fill="#ffffff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="355" y="300.0" font-size="15.5" text-anchor="start" fill="#1d2624">Dealer</text>
+<rect x="495" y="266" width="180" height="58" fill="#cfe5e1" stroke="#1d2624" stroke-width="1.5"/>
+<text x="505" y="290.0" font-size="15" text-anchor="start" fill="#1d2624">Contractor:</text>
+<text x="505" y="309.0" font-size="15" text-anchor="start" fill="#1d2624">floor outlet</text>
+<text x="25" y="356" font-size="15" text-anchor="start" fill="#1d2624">The shaded boxes are building work for items that someone else supplies.</text>
+<text x="25" y="378" font-size="15" text-anchor="start" fill="#1d2624" font-weight="700">They are the easiest to forget.</text></svg>

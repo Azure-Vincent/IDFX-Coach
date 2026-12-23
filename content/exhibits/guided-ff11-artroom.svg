@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" width="700" height="450" role="img" font-family="Segoe UI, Arial, sans-serif"><title>One wall of a daycare art room, with four empty label boxes</title><rect width="700" height="450" fill="#ffffff"/><rect x="30" y="60" width="640" height="220" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<line x1="30" y1="280" x2="670" y2="280" stroke="#1d2624" stroke-width="5"/>
+<rect x="50" y="85" width="130" height="110" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<line x1="115" y1="85" x2="115" y2="195" stroke="#1d2624" stroke-width="2"/>
+<text x="115" y="215" font-size="14" text-anchor="middle" fill="#1d2624">Sunny window</text>
+<rect x="205" y="110" width="110" height="70" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<text x="260" y="142" font-size="14" text-anchor="middle" fill="#1d2624">Felt display</text>
+<text x="260" y="162" font-size="14" text-anchor="middle" fill="#1d2624">panel</text>
+<rect x="345" y="235" width="110" height="45" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="400" y="263" font-size="14" text-anchor="middle" fill="#1d2624">Cloth seat</text>
+<rect x="505" y="205" width="140" height="75" fill="#ffffff" stroke="#1d2624" stroke-width="2"/>
+<text x="575" y="248" font-size="14" text-anchor="middle" fill="#1d2624">Sink</text>
+<line x1="575" y1="205" x2="575" y2="170" stroke="#1d2624" stroke-width="4"/>
+<line x1="575" y1="170" x2="555" y2="170" stroke="#1d2624" stroke-width="4"/>
+<text x="350" y="38" font-size="17" text-anchor="middle" fill="#1d2624" font-weight="700">Daycare art room: write the property each surface needs most</text>
+<text x="30" y="318" font-size="15" text-anchor="start" fill="#1d2624">1  Felt panel beside the window</text>
+<rect x="30" y="326" width="230" height="40" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="30" y="388" font-size="15" text-anchor="start" fill="#1d2624">2  Seat that children slide on all day</text>
+<rect x="30" y="396" width="230" height="40" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="365" y="318" font-size="15" text-anchor="start" fill="#1d2624">3  Painted wall, brushed clean daily</text>
+<rect x="365" y="326" width="230" height="40" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="365" y="388" font-size="15" text-anchor="start" fill="#1d2624">4  Floor in front of the sink</text>
+<rect x="365" y="396" width="230" height="40" fill="#ffffff" stroke="#7b8984" stroke-width="2" stroke-dasharray="6 4"/></svg>

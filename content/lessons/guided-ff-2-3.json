@@ -1,0 +1,209 @@
+[
+  {
+    "id": "L-FF.2.3",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "title": "Choose furniture for the range of users",
+    "minutes": 9,
+    "why": "A local newsroom buys twenty desks and chairs that suit its editor, who is of average height. Reporters sit at them all day. Within a month, the shortest work with their feet hanging, and the tallest hunch over the desk. The chairs are new, and half of them have to be replaced.",
+    "bigIdea": "Furniture for many people needs to adjust or offer a choice, because nobody is exactly average.",
+    "newTerms": [
+      "ergonomics"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.3.2",
+        "reason": "It explains human factors: body size, reach and range. Here you use them to choose furniture."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Nobody buys average shoes",
+        "markdown": "Imagine a store that sells one shoe size, the average one. A few people are happy. Everyone else has sore feet. An average seat height or desk height works in the same way.\n\nFitting tasks and furniture to people is called [[ergonomics]]. You have two tools for a group: **adjustment** and **choice**."
+      },
+      {
+        "heading": "Read the use first",
+        "markdown": "Ask three questions:\n\n- **Who uses it?** One person, a known team, or the public?\n- **How long?** Five minutes or eight hours?\n- **For what?** Typing, eating, waiting, fine handwork?\n\nThe longer the use and the more people share the item, the more adjustment is worth paying for."
+      },
+      {
+        "heading": "Use adjustment for long, shared work",
+        "markdown": "The body meets a workplace at three contact points: the seat, the work surface and the floor. At least two of the three should adjust. A good chair adjusts the first point. A desk that rises adjusts the second, or a footrest brings the floor up to the feet.\n\nWork in general belongs at about elbow height, sitting or standing. The back should be supported and the feet should rest flat.\n\nA good task chair adjusts in seat height, seat angle, back height and back angle. The controls must be easy, or nobody will use them. Even so, a typical adjustable chair fits about 90% of people. Ask who falls outside its range, and plan another chair for them."
+      },
+      {
+        "heading": "Use choice for short, public use",
+        "markdown": "Visitors will not adjust a lobby chair. Offer a mix instead: seats with and without arms, some slightly higher, and some wider. Arms help people push themselves up. Seats without arms give more room.\n\nPlace the wider seats among the others, so that nobody is singled out. Irish design guidance adds a tip: keep one style in each row, because a sudden change can confuse people with low vision. So vary the seats from one row or group to the next. Leave open spaces beside seats, so that people who use wheelchairs can sit with their companions."
+      },
+      {
+        "heading": "Spend where it counts",
+        "markdown": "Full adjustment costs more. A chair for a ten-minute meeting can be plain. A desk where someone types all day cannot. Check the space too: a desk that rises needs clear air above it and slack in its cables.\n\nSome public tables and counters must also be accessible. Those rules set a minimum. This lesson goes further than the minimum."
+      }
+    ],
+    "picture": {
+      "caption": "The fixed chair suits the average. The adjustable chair suits most people. Two people still need something else.",
+      "exhibit": {
+        "file": "exhibits/guided-ff23-range.svg",
+        "width": 700,
+        "height": 335,
+        "alt": "A scale of seat heights from 14 to 22 inches. Eight people are marked at 14.5, 16, 16.5, 17.5, 18, 19, 20 and 21.5 inches. A fixed chair at 18 inches is right for one person. An adjustable chair covers 16 to 21 inches and fits six people. The people at 14.5 and 21.5 need another chair."
+      }
+    },
+    "example": {
+      "situation": "An exam board has a marking center with 20 desks. New markers are hired every season, and each one reads and types for six hours a day. The center also has a small meeting room, used for 20 minutes a day. The budget covers fully adjustable furniture for only part of the center. What do you recommend?",
+      "steps": [
+        {
+          "do": "Read the use of the desks: new people every season, six hours a day, reading and typing.",
+          "why": "Many users and long hours are the strongest case for adjustment."
+        },
+        {
+          "do": "Choose the points that adjust: the chair and the desk height. Add footrests for some.",
+          "why": "With two points adjusting, shorter and taller markers can both have elbows at desk height and feet supported."
+        },
+        {
+          "do": "Check the range. The chair's seat goes from 16 to 21 inches. Ask the markers who needs less or more.",
+          "why": "The maker's range is a number that you can test against real people."
+        },
+        {
+          "do": "Two people are outside the range. Order a special chair for each.",
+          "why": "It is better to plan for them than to call them exceptions later."
+        },
+        {
+          "do": "Read the use of the meeting room: 20 minutes a day.",
+          "why": "Plain, comfortable chairs are enough here."
+        }
+      ],
+      "result": "Put the money into 20 adjustable desks and chairs, plus two special chairs and some footrests. Use simple chairs in the meeting room. Ask for a short training session, because an adjustable chair that nobody adjusts is a fixed chair."
+    },
+    "tryIt": {
+      "problem": "A costume archive has two needs.\n\n**Mending tables.** Eight people sew by hand for seven hours a day, each at a fixed place. The chairs are fixed wooden ones and must stay, because the archive has just had them restored. The tables can be replaced. Three people sit with their feet hanging.\n\n**Visitor corner.** People of all ages watch a short film there, for about 15 minutes. The present seats are one row of narrow chairs, all the same, with fixed arms. The row fills the corner from wall to wall.\n\nThe manager says, \"Let us buy everything in one good average size.\" What do you recommend for each place?",
+      "hints": [
+        "For each place, ask who, how long and for what.",
+        "At the tables, find the three contact points. Which one cannot change? What does that mean for the other two?",
+        "In the visitor corner, look for people who could not use this row at all."
+      ],
+      "solution": [
+        "**Mending tables.** Seven hours of fine handwork call for adjustment.",
+        "**Contact points.** The seat is fixed. So the table and the floor must adjust: a table that goes up and down, and a footrest.",
+        "**Visitor corner.** Short, public use calls for choice, not levers.",
+        "**Who is left out?** People who do not fit between fixed arms, and people who use wheelchairs. Offer some wider seats, some without arms, and open spaces beside seats.",
+        "**If you gave the three people footrests only,** their feet are supported, but the table may still be at the wrong height for their elbows."
+      ],
+      "answer": "At the mending tables, buy tables that adjust, add footrests for those whose feet hang, and train people to set both. Ask who is outside the table's range. In the visitor corner, replace the long row with short ones. Keep one style within each row, vary it from row to row, and leave open spaces. One average size would serve neither place."
+    },
+    "exam": {
+      "tested": "You may be given a group of users and asked which furniture suits them, what must adjust, or how to divide a limited budget. You may also be given a range of sizes and asked who is left out.",
+      "clues": [
+        "\"shared\" or \"all day\": adjustment.",
+        "\"public\" or \"waiting\": a mix of seats.",
+        "\"feet do not reach\": add a footrest, or lower the desk.",
+        "\"average\": be careful, because it fits few people."
+      ],
+      "trap": "Buying the most adjustable chair for every room. It costs more, and visitors who sit for ten minutes will not use the levers.",
+      "memorize": "Elbows at about work height, back supported, feet flat. Of seat, surface and floor, two should adjust.",
+      "lookUp": "The range of each adjustment and the weight limit, in the maker's data. The rules for accessible tables and counters, in the standard that applies to the project."
+    },
+    "takeaways": [
+      "Design for the range of people, not for the average.",
+      "Long or shared work needs adjustment. Short public use needs choice.",
+      "Find out who is outside the range, and plan for them from the start."
+    ],
+    "simpler": "A family shares one car. If the seat were welded in the average place, the short driver could not reach the pedals and the tall one would hit the wheel. So the seat slides. That is adjustment, and everyone who drives uses it.\n\nNow think of a picnic. You do not bring one sliding seat for each guest. You bring some chairs, a bench, and a blanket. People pick what suits them. That is choice.\n\nA workplace is like the car. A waiting room is like the picnic.\n\nIn both, look for the person who is left out: the child who cannot reach, or the guest who cannot get up from the blanket.",
+    "another": {
+      "situation": "A subtitling company bought 12 highly adjustable chairs, each with one user. Three months later, staff still have sore backs. The manager says, \"Adjustable chairs do not work. Find us better ones.\" You visit the office. All 12 chairs are set to the same height. What do you do?",
+      "steps": [
+        {
+          "do": "Notice the clue: 12 people of many sizes, and one setting.",
+          "why": "The chairs can adjust, but nobody adjusts them. They work like fixed chairs."
+        },
+        {
+          "do": "Ask the staff why. Most say that nobody showed them the levers.",
+          "why": "The cause is the use of the chairs, not the product."
+        },
+        {
+          "do": "Look at the people outside the range. One very tall person has the seat at its highest, and the knees are still bent sharply.",
+          "why": "For this person, the chair is wrong even when it is set correctly."
+        },
+        {
+          "do": "Check the other two contact points: the desk and the floor.",
+          "why": "A short person who raises the seat to suit the desk may also need a footrest."
+        }
+      ],
+      "result": "Do not replace the 12 chairs. Arrange a short training session and put a simple guide at each desk. Order one taller chair and a few footrests. Then ask the staff again after some weeks."
+    },
+    "checkQuestionIds": [
+      "FF-5301",
+      "FF-5302",
+      "FF-5303"
+    ],
+    "laterCheckIds": [
+      "FF-5304",
+      "FF-5305",
+      "FF-5306"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA, Ergonomic Seat Adjustment Guide",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Park Service, Reference Manual 50B, Chapter 45: Office Safety",
+        "url": "https://www.nps.gov/subjects/policy/upload/RM-50B_Chp45_Office_Safety-508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, complete series (Booklet 6, section 6.5, Waiting Areas and General Seating; Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Anthropometrics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Types of Furniture",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 9, Bariatric Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "466-470",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

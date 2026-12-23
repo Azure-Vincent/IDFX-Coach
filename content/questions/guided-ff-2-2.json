@@ -1,0 +1,357 @@
+[
+  {
+    "id": "FF-5201",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "An embroidery firm wants a large machine for its second-floor workshop. It fits the room and the route. The structural engineer will check whether the floor can hold it. What must the designer send to the engineer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The machine's full weight, its base size and its exact place",
+        "rationale": "With these three facts, the engineer can judge the load on this part of the floor."
+      },
+      {
+        "id": "b",
+        "text": "The machine's price, its maker and the date of its delivery",
+        "rationale": "These matter for the order. They say nothing about the load on the floor."
+      },
+      {
+        "id": "c",
+        "text": "The machine's shipping size and the width of every door on the way",
+        "rationale": "These answer the first check, the route. The floor needs other facts."
+      },
+      {
+        "id": "d",
+        "text": "The machine's plug, its power use and the heat that it gives off",
+        "rationale": "These go to the electrical and mechanical engineers."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The designer collects the facts, and the structural engineer decides. Use the full weight, with everything in or on the machine. The place matters because one part of a floor may be stronger than another.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Gravity Loads",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5202",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "An ice-sculpture studio puts a freezer against one wall of a room that is 132 inches wide. The maker asks for 4 inches of air behind the freezer. The freezer is 32 inches deep, and its door swings 30 inches out into the room. A fixed workbench, 36 inches deep, stands on the opposite wall. How many inches of floor are left between the open freezer door and the bench?",
+    "answer": {
+      "value": 30,
+      "unit": "inches",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Freezer side: 4 + 32 + 30 = 66 inches",
+      "Both sides: 66 + 36 = 102 inches",
+      "What is left: 132 - 102 = 30 inches"
+    ],
+    "explanation": "An item takes up more room than its own size. An answer of 60 forgets the open door. An answer of 34 forgets the air behind the freezer. Now ask the studio whether 30 inches is enough for a person who carries a block of ice.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5203",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A wax museum wants a photo booth in its lobby. The booth is 7 feet high and needs an outlet beside it. It must not block the exits, the window with its heater, or the electrical panel. The dashed boxes show four possible positions. Select the BEST one.",
+    "exhibit": {
+      "file": "exhibits/guided-ff22-booth.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Plan of a lobby. The entrance is in the bottom wall, left of center, and an exit is in the right wall. Position A is in front of a window with a heater below, with an outlet beside it. Position B is against the top wall, right of center, with an outlet beside it and nothing else on the wall. Position C is against the left wall, in front of an electrical panel, with an outlet nearby. Position D is in the lower right, with no outlet near it. A desk stands in the middle.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Position A",
+          "shape": {
+            "x": 142,
+            "y": 70,
+            "w": 84,
+            "h": 66
+          },
+          "rationale": "It has an outlet, but the booth would cover the window and the heater below it."
+        },
+        {
+          "id": "B",
+          "label": "Position B",
+          "shape": {
+            "x": 440,
+            "y": 70,
+            "w": 84,
+            "h": 66
+          },
+          "rationale": "It has an outlet beside it, a plain wall behind it and stays clear of both doors."
+        },
+        {
+          "id": "C",
+          "label": "Position C",
+          "shape": {
+            "x": 66,
+            "y": 190,
+            "w": 84,
+            "h": 66
+          },
+          "rationale": "It has an outlet, but the booth would stand in front of the electrical panel."
+        },
+        {
+          "id": "D",
+          "label": "Position D",
+          "shape": {
+            "x": 500,
+            "y": 298,
+            "w": 84,
+            "h": 66
+          },
+          "rationale": "The space is free, but there is no outlet near it. A cord across the lobby floor is a trip risk."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "A free space is not enough. Look at what is behind the booth, what is beside it and how people walk past. A covers the heater, C hides the panel and D has no power. Only B passes every condition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5204",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A fossil shop on an upper floor wants to show a mammoth skull in one glass case. The full case will weigh 1,800 pounds on a base of 2 × 3 feet. A helper divides and finds 300 pounds on each square foot. The helper says, \"Offices are designed for less than that, so it is impossible.\" What is the BEST next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drop the case, because the sum proves that the floor would fail",
+        "rationale": "The quick sum shows a risk. It does not describe how this floor carries a load in one place."
+      },
+      {
+        "id": "b",
+        "text": "Order it, because one case is a small part of the whole floor",
+        "rationale": "The load is high for its size. Hoping that it is small enough is not a check."
+      },
+      {
+        "id": "c",
+        "text": "Send the weight, base and position to the structural engineer",
+        "rationale": "The engineer can judge this floor, suggest a stronger place or ask for the load to be spread."
+      },
+      {
+        "id": "d",
+        "text": "Put wheels under the case, so that the load can be moved around",
+        "rationale": "Wheels do not make it lighter. They press the same weight onto smaller spots."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The sum did its job: it showed that this is no ordinary piece of furniture. The answer, yes or no, belongs to the structural engineer. While you wait, prepare a second choice, such as a lighter case or a place on the ground floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Gravity Loads",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5205",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A travel guidebook publisher wants movable office panels to feel private. The first idea is panels 5 feet high. The client now asks for panels that stop 6 inches below the ceiling. Which question becomes MOST important?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Will the taller panels be offered in the same fabric color as the lower ones?",
+        "rationale": "Color matters, but a different fabric would not stop the project."
+      },
+      {
+        "id": "b",
+        "text": "Will the taller panels cost more for each foot than the lower ones?",
+        "rationale": "The cost will probably rise, and it can be budgeted. Another question could rule the panels out."
+      },
+      {
+        "id": "c",
+        "text": "Will staff find it harder to move the taller panels in later years?",
+        "rationale": "It is worth telling the client. It does not decide whether the panels are allowed."
+      },
+      {
+        "id": "d",
+        "text": "Will the code official treat panels of this height as walls?",
+        "rationale": "If so, other rules apply to them. Panels near the ceiling may also get in the way of the sprinklers."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Movable panels usually count as furniture. Above a certain height, the code official may see them as walls, and walls have their own fire and exit rules. Ask before the client counts on the taller panels. The sprinkler layout has to be checked as well.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "FF-5206",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A dog-biscuit bakery is buying its own oven. The construction drawings already show an outlet for it. The bakery now writes that it has chosen a larger model instead. The walls are still open. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the oven into the construction contract, so that the contractor checks it",
+        "rationale": "Who buys the oven has not changed. The new facts still have to reach the people doing the work."
+      },
+      {
+        "id": "b",
+        "text": "Compare the new data sheet with the drawings, and tell the engineers",
+        "rationale": "Size, weight, power and exhaust may all be different, and the walls can still be changed."
+      },
+      {
+        "id": "c",
+        "text": "Keep the drawings as they are, because the owner is buying the oven",
+        "rationale": "The building work for the oven is still in the contract, and the outlet may now be wrong."
+      },
+      {
+        "id": "d",
+        "text": "Ask the contractor to add a second outlet, so that there is power to spare",
+        "rationale": "The larger model may need another kind of connection. Two wrong outlets do not help."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Who buys an item and who prepares the building are two different boxes in the scope list. A new model means a new set of facts, so the checks begin again. It is urgent because the services go in before the walls are closed.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

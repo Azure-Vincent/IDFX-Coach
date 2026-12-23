@@ -1,0 +1,243 @@
+[
+  {
+    "id": "L-FF.2.1",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "title": "Millwork or FF&E?",
+    "minutes": 10,
+    "why": "A barber academy opens on Monday with twelve new chairs and no mirrors. The contractor thought the mirrors came with the furniture. The furniture dealer thought they were part of the building. Nobody priced them, so nobody bought them, and the first class is canceled.",
+    "bigIdea": "For every item, name one party to buy it, one to install it and one to prepare the building.",
+    "newTerms": [
+      "ff-e",
+      "millwork",
+      "blocking"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-FF.1.2",
+        "reason": "It explains the fire tests. One later check asks which test a fabric on a wall needs."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Think of moving out of a home",
+        "markdown": "When you move out, you take the sofa, the lamps and the rug. You leave the kitchen cabinets, because they are screwed to the wall and the floor was laid around them.\n\nProjects are divided in a similar way:\n\n- [[ff-e|FF&E]] means furniture, fixtures and equipment. Do not let the word \"fixtures\" mislead you: here, most of them can be moved. They usually have their own contract.\n- [[millwork|Millwork]] is cabinetry and similar work made for the building in a shop. Most of it is fixed in place and becomes part of the construction. A shop can also make loose pieces, such as a conference table, and some books call those millwork too. In this lesson, what counts is how the item joins the building. That decides the package."
+      },
+      {
+        "heading": "Ask three questions",
+        "markdown": "No single rule decides every item. These questions work well:\n\n1. **Is it attached to the building?** If yes, lean toward construction.\n2. **Must other trades work before, behind or under it?** Trades are electricians, painters and other building workers. If yes, lean toward construction, because one contractor can put the work in order.\n3. **Can you take it away and leave no repair work?** If yes, lean toward FF&E.\n\nSome items sit on the line. Window blinds, wall shelves and refrigerators can go either way. Then the owner decides, and the decision is written down."
+      },
+      {
+        "heading": "Know what the choice changes",
+        "markdown": "Construction work gets drawings, field measurements and a place in the contractor's schedule. Millwork waits until the building is closed in and dry. The contractor also adds a charge for the cost of running its business, and for profit.\n\nFF&E can be ordered directly, moved later and replaced without building work. But the owner, designer or dealer must then match its delivery to the building's progress."
+      },
+      {
+        "heading": "Know where furniture comes from",
+        "markdown": "- **Maker:** some sell to you directly.\n- **Dealer:** takes the order, often for several makers. Many also deliver and install.\n- **Showroom or representative:** you see samples and get product facts and prices. A representative does not usually deliver or install.\n- **Online:** good for current product data. Check who will handle delivery and damage.\n- **Custom shop:** makes a piece from drawings."
+      },
+      {
+        "heading": "Find the building work behind loose items",
+        "markdown": "A movable item can still need something fixed. A screen needs power, and [[blocking]] inside the wall to hold its bracket. A powered table needs a floor outlet. That work belongs on the construction drawings, even when the item is FF&E."
+      },
+      {
+        "heading": "Write a scope list",
+        "markdown": "List every item. For each one, write who buys it, who installs it and who prepares the building. Put one name in each box. An empty box is a gap, and nobody will do that work. Two names are an overlap, and the owner may pay twice.\n\nInclude things the owner already has."
+      }
+    ],
+    "picture": {
+      "caption": "One item can have three different names in its row. Each box still has only one.",
+      "exhibit": {
+        "file": "exhibits/guided-ff21-scope.svg",
+        "width": 700,
+        "height": 399,
+        "alt": "A scope list. Fixed counter: the contractor buys, installs and prepares the building. Loose chairs: the dealer buys and installs, and nothing is needed in the building. Wall screen: the owner buys, the contractor installs, and the contractor provides power and blocking in the wall. Powered table: the dealer buys and installs, and the contractor provides a floor outlet. The building work for the screen and the table is shaded."
+      }
+    },
+    "example": {
+      "situation": "A county election office is renovating its lobby. A contractor will do the building work, and a dealer will supply furniture. The list has four items:\n\n- a long service counter, fixed to the floor, with data cables inside\n- 24 stacking chairs\n- a large wall screen, which the county buys itself\n- a brochure rack on wheels\n\nWho does what?",
+      "steps": [
+        {
+          "do": "Test the counter. It is fixed, cables run through it, and flooring meets it.",
+          "why": "All three questions point to construction. It is millwork."
+        },
+        {
+          "do": "Test the chairs and the rack. They are loose and leave no repairs behind.",
+          "why": "Both are FF&E and go to the dealer."
+        },
+        {
+          "do": "Test the screen. The county buys it, but it hangs on a wall.",
+          "why": "The purchase is decided. The installation and the building work are still open."
+        },
+        {
+          "do": "Name the hidden work for the screen: a bracket, blocking in the wall, power and data.",
+          "why": "The blocking must go in before the wall is closed. After that, the wall must be cut open."
+        },
+        {
+          "do": "Write one name in each box. Screen: county buys; contractor installs; contractor provides blocking, power and data.",
+          "why": "The contractor is on site while the wall is open."
+        }
+      ],
+      "result": "Put the counter in the construction contract, and the chairs and rack in the FF&E package. List the screen as bought by the county and installed by the contractor. Show its blocking, power and data on the construction drawings. Ask the county for the screen's size and weight now, before the walls close."
+    },
+    "tryIt": {
+      "problem": "A stamp-auction house is fitting out a sales room. There is a contractor and a furniture dealer. Sort these six items, and note any work the building needs:\n\n1. A raised platform for the auctioneer, built on the floor with carpet over it\n2. 60 folding chairs\n3. A wall of display cabinets, built to fit between two columns\n4. A movable desk for the clerk, which needs power in the middle of the floor\n5. An antique safe that the owner is bringing from the old office\n6. Window blinds",
+      "hints": [
+        "Use the three questions on each item: attached, other trades, repairs.",
+        "Look again at the items that can move. Does any of them need something in the floor or structure?",
+        "One item can go either way. What must you do with it?"
+      ],
+      "solution": [
+        "**Construction:** the platform and the cabinets. They are fixed and must fit the building and its finishes.",
+        "**FF&E:** the chairs and the desk.",
+        "**Hidden work:** the desk needs a floor outlet, shown on the construction drawings before the floor is finished.",
+        "**The safe** is the owner's. Name who moves it. It may be very heavy, so ask a structural engineer whether the floor can carry it.",
+        "**The blinds** can go either way. Agree with the owner, and write it down."
+      ],
+      "answer": "Items 1 and 3 are construction. Items 2 and 4 are FF&E, with a floor outlet by the contractor for the desk. Item 5 is owner-supplied and needs a named mover and a floor check. Item 6 needs a written decision, so that it is neither forgotten nor bought twice."
+    },
+    "exam": {
+      "tested": "You may be given a list or a plan and asked which package an item belongs in. You may also be asked what building work a movable item needs, or how to fix a gap between two contracts.",
+      "clues": [
+        "\"fixed\", \"built in\", \"fits between\": lean toward the construction contract.",
+        "\"loose\", \"on casters\", \"reused elsewhere\": lean toward FF&E.",
+        "\"by others\": look for a gap.",
+        "\"powered\" or \"wall-mounted\": look for hidden building work."
+      ],
+      "trap": "Thinking that FF&E never touches the building. A loose item may still need power, blocking or a stronger floor.",
+      "memorize": "The three questions: attached? other trades? repairs left behind? One name in each box.",
+      "lookUp": "The owner's own rules for dividing the budget. They can differ from the usual practice."
+    },
+    "takeaways": [
+      "If it is fixed and other trades work around it, lean toward construction. If it leaves no repairs behind, lean toward FF&E.",
+      "Movable items can need building work. Show that work on the construction drawings.",
+      "Write who buys, who installs and who prepares the building. One name in each box."
+    ],
+    "simpler": "Six friends plan a picnic. Everybody thinks that somebody else is bringing the plates. There are three salads and no plates.\n\nThe cure is a list with a name beside each thing. Not \"plates: someone\". One name.\n\nA project is a bigger picnic. Some people build the room, and other people fill it. Most things belong clearly to one group. A few sit in the middle, like a screen that hangs on a wall. One person buys it, and another puts it up. Someone has to put strong wood in the wall first.\n\nSo do not only ask \"Who brings the screen?\" Ask who buys it, who hangs it, and who gets the wall ready.",
+    "another": {
+      "situation": "A surf-rescue station wants 20 tall steel lockers. They come from a furniture maker's catalog and could be moved. But they must be bolted to the wall so that they cannot tip. The contractor says, \"Bolted means it is mine.\" The dealer says, \"Catalog means it is mine.\" How do you settle it?",
+      "steps": [
+        {
+          "do": "Ask the three questions. The lockers are attached, but they come finished. If they leave, only bolt holes need repair.",
+          "why": "The answers point both ways, so this is an item on the line."
+        },
+        {
+          "do": "Find what must happen first. Blocking goes in the wall before it is closed, and the floor finish goes in before the lockers.",
+          "why": "This part is building work, whoever buys the lockers."
+        },
+        {
+          "do": "Look at the practical side. The dealer knows the product and how to assemble it.",
+          "why": "The dealer can also handle damage claims on its own delivery."
+        },
+        {
+          "do": "Ask the owner which budget pays, and write the answer in the scope list.",
+          "why": "Either answer can work. No answer cannot."
+        }
+      ],
+      "result": "Suggest this split: the dealer buys and bolts the lockers, and the contractor puts in the blocking from the maker's drawing. The owner agrees in writing, and both contracts show the same line."
+    },
+    "checkQuestionIds": [
+      "FF-5101",
+      "FF-5102",
+      "FF-5103"
+    ],
+    "laterCheckIds": [
+      "FF-5104",
+      "FF-5105",
+      "FF-5106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Construction Costs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Architectural Woodwork",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Upper Cabinets",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Trade Sources",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Information Sources",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10, casework guide specification",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 3,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the definition of millwork was too narrow, and a check question copied a mock exam question. Both have been corrected, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "L-FF.1.4",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "title": "Read a green claim",
+    "minutes": 9,
+    "why": "A toddler playhouse pays extra for cabinets sold as \"100% green\". The owner wanted clean air for the children. The claim turns out to be about recycled wood, and the brochure says nothing about air. The money is spent, and the question the parents will ask still has no answer.",
+    "bigIdea": "A green claim is only useful when you know what was measured and who checked it.",
+    "newTerms": [
+      "vocs",
+      "single-attribute-label",
+      "multi-attribute-label",
+      "third-party-certification"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.3",
+        "reason": "It shows how to set a sustainability goal for a project. Here you check whether a product serves that goal."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Read past the front of the box",
+        "markdown": "A cereal box says \"wholesome\". You turn it over to see how much sugar it contains. Do the same with building products. \"Green\", \"eco\" and \"natural\" sound good, but they measure nothing.\n\nAsk three questions of every claim: **What was measured? Which part of the product's life does it cover? Who checked it?**"
+      },
+      {
+        "heading": "One issue or many",
+        "markdown": "A product affects the world when it is made, moved, used and thrown away. Some labels look at one issue or one stage. Each is a [[single-attribute-label]]. Others look at many issues across the whole life. Each is a [[multi-attribute-label]].\n\nNeither kind is better in general. If the goal is clean indoor air, a strong label for that one issue may be what you need. If the goal is a lower impact overall, one issue is not enough."
+      },
+      {
+        "heading": "Know what common claims leave out",
+        "markdown": "- **Low emissions:** the product gives off low amounts of certain gases. Many of these are [[vocs]], which can affect health. The claim says nothing about where the material came from.\n- **Recycled content:** some material was used before, or was scrap from a factory. The claim says nothing about gases.\n- **Forest label:** the wood comes from a responsibly managed forest. The claim says nothing about the glue.\n- **Whole-life score:** many issues are rated together, from making to disposal. It may hide a weak result on the one issue you care about.\n- **\"TSCA Title VI compliant\":** the composite wood, such as MDF or particleboard, meets the federal limit for formaldehyde, a gas from some glues. US law requires this, so it is not an extra."
+      },
+      {
+        "heading": "Ask who checked",
+        "markdown": "A maker can test its own product and print its own seal. [[third-party-certification|Third-party certification]] means that an independent body checked it. That is stronger evidence.\n\nAsk for the certificate, not the logo. Check that it names this product, the standard and the date. Labels can belong to governments, nonprofit groups or private companies, so look up what each one covers."
+      },
+      {
+        "heading": "Match the claim to the goal, then check the rest",
+        "markdown": "Go back to the project's goal and find the claim that answers it. Remember the products you do not see. Glue, paint and sealer give off gases too, so a clean floor on a strong-smelling glue misses the goal.\n\nA good green claim never replaces the other checks. The product must still suit the wear and have the right fire test."
+      }
+    ],
+    "picture": {
+      "caption": "Three claims on one tag. Only one of them is about the air in the room.",
+      "exhibit": {
+        "file": "exhibits/guided-ff14-tag.svg",
+        "width": 700,
+        "height": 430,
+        "alt": "A product tag for a shelf board with three claims. \"The green choice\" measures nothing; ask, green in what way? \"60% recycled wood\" tells you that some of the wood was used before, or was scrap, and nothing about indoor air. \"Emissions tested by an independent lab\" tells you about gases in the room; ask which standard and what result."
+      }
+    },
+    "example": {
+      "situation": "A hedgehog rescue charity is fitting out an office. Its written goal is: \"New wood must come from responsibly managed forests.\" You have three choices for the built-in shelves. All suit the wear and the budget.\n\n- A: board with 80% recycled wood, labeled TSCA Title VI compliant\n- B: solid wood with a forest certificate that names this product, finished with a clear oil\n- C: finished new board, certified by an independent body to a low-emission standard\n\nWhich do you recommend?",
+      "steps": [
+        {
+          "do": "Write the goal in the form of a question: which forest did the new wood come from?",
+          "why": "Now you can test each claim against one question."
+        },
+        {
+          "do": "Read A. Most of it is used wood, but 20% may be new. Nothing says where that part came from.",
+          "why": "Its label is about formaldehyde. It does not name a forest."
+        },
+        {
+          "do": "Read B. An independent group follows the wood back to its forest, and the certificate names this product.",
+          "why": "It answers the goal's question."
+        },
+        {
+          "do": "Read C. It has good proof about gases. It says nothing about the forest.",
+          "why": "A strong certificate can still answer another question."
+        },
+        {
+          "do": "Ask for B's certificate, and check the product name and the date. Then ask what the oil gives off.",
+          "why": "The forest label does not cover the finish, and people will breathe near these shelves."
+        }
+      ],
+      "result": "Recommend B, once the certificate names this wood. Then ask what the oil gives off, because the label does not cover it. If the charity's goal had been clean air, C would have been the one to look at first."
+    },
+    "tryIt": {
+      "problem": "A veterans' counseling office wants to replace its carpet. Its written goal is: \"Keep old material out of the trash, and buy products made from used material.\" Three carpets suit the wear, the price and the fire rules:\n\n- X: \"Kind to the Planet\" seal, designed by the maker\n- Y: independent certificate for low emissions\n- Z: independent certificate for 70% recycled content; the maker takes back old carpet and recycles it\n\nThe manager prefers Y, because \"it has a real certificate\". Which one do you recommend, and what do you tell the manager?",
+      "hints": [
+        "Read the goal again and underline what it is about.",
+        "For each carpet, ask what was measured.",
+        "Being well checked and being about the right thing are two different tests. A product must pass both."
+      ],
+      "solution": [
+        "**The goal** is about waste and used material. It is not about indoor air.",
+        "**X** measures nothing, and the maker checks itself.",
+        "**Y** is well checked, but it answers a question about air.",
+        "**Z** is well checked and answers the goal: it uses recycled material and keeps the old carpet out of the trash.",
+        "**If you chose Y,** you asked who checked, and forgot to ask what was measured."
+      ],
+      "answer": "Recommend Z. Tell the manager that Y's certificate is real, but it is about gases. Ask Z's maker whether it also has a low-emission certificate, because indoor air still matters even when it is not the main goal."
+    },
+    "exam": {
+      "tested": "You may be given a goal and several labels, and asked which product supports the goal. You may also be asked what a label proves, or what to request from a maker.",
+      "clues": [
+        "\"main goal\": match the claim to it.",
+        "\"the maker states\": nobody else may have checked.",
+        "\"whole life\" or \"overall impact\": one issue is not enough.",
+        "\"sensitive to odors\": look at emissions, and at the glue too."
+      ],
+      "trap": "Choosing the product with the most green words, or the best-known logo, when it answers a different question.",
+      "memorize": "Emissions are about indoor air. Recycled content is about material. A forest label is about where wood comes from. Independent checking is stronger than a maker's own claim.",
+      "lookUp": "What a label covers, on the website of the group that owns it, and the certificate for the exact product."
+    },
+    "takeaways": [
+      "Ask what was measured, which part of the product's life it covers, and who checked.",
+      "Start from the project's goal. Then look for the claim that answers it.",
+      "The best green label does not replace checks for wear, fire and cost."
+    ],
+    "simpler": "A friend says a restaurant is \"great\". Great for what? The food, the price, the view? And who says so: a guest, or the owner's brother?\n\nTreat a green claim the same way. First find out what it praises. One claim praises the air. Another praises the recycled material inside. A third praises the forest. They are all nice, but they are not the same.\n\nThen find out who is speaking. The company that sells the product wants you to like it. Someone from outside, with a test report, has less reason to flatter.\n\nLast, think about what you wanted in the first place. If you wanted a view, good food does not help.",
+    "another": {
+      "situation": "A surfboard hire shop wants floor tile with \"high recycled content\". Tile M is \"made with up to 90% recycled glass\". Tile N has an independent certificate: 55% recycled content, all from bottles that people had used. Both suit wet, sandy feet. Which is the better evidence?",
+      "steps": [
+        {
+          "do": "Read M's words slowly: \"up to 90%\".",
+          "why": "This is the most any tile might contain. The tile you receive could have far less."
+        },
+        {
+          "do": "Read N's number: 55%, for this product.",
+          "why": "It is lower, but it is a measured figure that you can use."
+        },
+        {
+          "do": "Look at the source. N's material comes from bottles that people had used. M does not say.",
+          "why": "Used goods and factory scrap both count as recycled. The first kind keeps used products out of the trash."
+        },
+        {
+          "do": "Ask who checked. N has an independent certificate. M has a brochure.",
+          "why": "If the client will repeat the claim to its customers, it must be able to support it."
+        }
+      ],
+      "result": "Choose N, unless M's maker can give a certified figure for the exact tile. A smaller number that you can prove is worth more than a larger one that you cannot."
+    },
+    "checkQuestionIds": [
+      "FF-4401",
+      "FF-4402",
+      "FF-4403"
+    ],
+    "laterCheckIds": [
+      "FF-4404",
+      "FF-4405",
+      "FF-4406"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Volatile Organic Compounds' Impact on Indoor Air Quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Frequent Questions for Consumers about the Formaldehyde Standards for Composite Wood Products Act",
+        "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "480-485",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Criteria for Evaluating Building Materials",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Life-Cycle Assessment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Environmental Product Declarations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

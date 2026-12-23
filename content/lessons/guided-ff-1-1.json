@@ -1,0 +1,234 @@
+[
+  {
+    "id": "L-FF.1.1",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.1",
+    "title": "Match the finish to the use",
+    "minutes": 9,
+    "why": "A dog grooming salon opens with the soft fabric wallcovering that the owner loved in a friend's study. By the second week, splashes and daily scrubbing have stained it and lifted its edges beside the baths. The salon must close while the wall is covered again. It pays for two finishes instead of one.",
+    "bigIdea": "Decide what a surface must survive before you decide how it should look.",
+    "newTerms": [
+      "abrasion-resistance",
+      "slip-resistance"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.2.3",
+        "reason": "It explains how a need becomes a requirement that you can test. Here you write such requirements for a surface."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Write the job before you open a sample book",
+        "markdown": "Think of the shoes you own. You would not wear dance shoes to dig a garden. The shoes are not bad. They do not suit the job.\n\nA finish works the same way. So start with one surface in one place, and write down its job. \"The floor beside the baths\" is a job. \"The salon floor\" is too broad, because the baths and the sales desk treat a floor very differently."
+      },
+      {
+        "heading": "Ask what the surface will meet",
+        "markdown": "Four questions cover most surfaces:\n\n- **What touches it?** Shoes, carts, bags, hands, sunlight.\n- **What spills on it?** Water, oil, chemicals.\n- **How will it be cleaned?** A daily scrub is hard on a finish.\n- **What must people do there safely?** Walk, roll a wheelchair, lean, sleep."
+      },
+      {
+        "heading": "Turn each answer into a property",
+        "markdown": "Each answer names a property to look for in the maker's data:\n\n- Rubbing needs [[abrasion-resistance]].\n- Sunlight needs **colorfastness**, which means the color does not fade.\n- Daily brushing with detergent needs **scrubbability**.\n- Spills need resistance to *that* liquid. Smooth or textured rubber is comfortable and quiet, for example, but oil and grease can damage it.\n\nThe word \"durable\" is not enough. A finish can resist one kind of damage and fail at another."
+      },
+      {
+        "heading": "Treat a floor as a safety surface",
+        "markdown": "Polished stone suits a floor that stays dry. Where a floor may get wet, choose a textured surface instead, because water makes a polished one slippery.\n\nPeople with disabilities must be able to use certain paths, called accessible routes. Floors there must be stable, firm and [[slip-resistance|slip resistant]] under the 2010 ADA Standards. The standards give no test number. The tile industry does: a wet friction result of at least 0.42 for level indoor tile that people will walk on when wet. That result helps you compare tiles. It does not prove that a floor is safe with grease on it, on a slope, or when badly cleaned."
+      },
+      {
+        "heading": "Then compare what is left",
+        "markdown": "Several finishes may do the job. Now compare looks, care, cost and supply. Can the owner's staff clean it? Can one damaged piece be replaced?\n\nIf you plan an unusual use, describe it to the maker in writing. Ask for a written answer that the product suits it. Later lessons cover fire tests, cost over time and ordering."
+      }
+    ],
+    "picture": {
+      "caption": "One room, four different jobs. Name what each surface meets before you name a material.",
+      "exhibit": {
+        "file": "exhibits/guided-ff11-surfaces.svg",
+        "width": 700,
+        "height": 430,
+        "alt": "One wall of a dog grooming salon with four numbered surfaces. 1: a curtain beside a window meets sunlight, which causes fading. 2: the wall by the dog bath meets splashes and daily scrubbing. 3: a bench seat meets rubbing from clothes. 4: the floor by the bath meets water, soap and wet shoes."
+      }
+    },
+    "example": {
+      "situation": "A bicycle repair shop needs a floor for its workroom. Staff stand there all day. Chain oil drips, metal tools fall, and staff mop with a degreaser each night. The owner has three samples: polished marble, carpet tile, and a poured resin floor (a liquid plastic that sets hard) with a gritty surface. The owner likes the carpet tile because it is easy on the feet. What do you recommend?",
+      "steps": [
+        {
+          "do": "Name one surface: the workroom floor, not the whole shop.",
+          "why": "The sales area at the front is dry and clean, so it may need a different floor."
+        },
+        {
+          "do": "List what it meets: oil, dropped metal, standing feet, a nightly degreaser.",
+          "why": "Each item is a test that a sample must pass."
+        },
+        {
+          "do": "Test the carpet tile. It is comfortable, but it soaks up oil.",
+          "why": "Oil is there every day. Comfort cannot make up for a floor that stays oily."
+        },
+        {
+          "do": "Test the marble. Polished stone gets slippery when wet or oily.",
+          "why": "It fails on the liquid too, before looks are even discussed."
+        },
+        {
+          "do": "Test the resin floor. Poured floors of this kind are made for heavy use, stains and chemicals.",
+          "why": "It fits the wear. Its gritty surface also gives grip, but you still need proof for oil."
+        },
+        {
+          "do": "Write to the maker. Name the chain oil, the degreaser and the tools, and ask for slip results with oil on the floor.",
+          "why": "The usual tile figure is for a wet floor, not an oily one."
+        }
+      ],
+      "result": "Recommend the resin floor for the workroom, if the maker confirms the use in writing. Suggest loose standing mats at the workbenches for comfort, placed out of the walking route. The carpet tile could still suit the dry sales area."
+    },
+    "tryIt": {
+      "problem": "A fish smokehouse needs two finishes.\n\n**Smoking room floor.** Staff hose it down twice a day. Metal trays are dropped. Choose from:\n\n- cork planks, which their maker does not advise for wet rooms\n- poured resin with a smooth, shiny face\n- sheet flooring made for wet rooms, with grit in its surface\n\n**Sales counter top.** It sits in a sunny window and gets wet from ice. The makers' data say:\n\n- Sample A: resists water; color changes noticeably in strong light.\n- Sample B: resists water; almost no color change in strong light; only six colors.\n- Sample C: almost no color change in strong light; not for wet use.\n\nThe owner prefers Sample A, because it comes in 40 colors. Which floor and which counter do you recommend, and what do you ask the floor's maker?",
+      "hints": [
+        "List what each surface meets before you look at the choices.",
+        "For the floor, think of the material and of the people who walk on it while it is wet.",
+        "For the counter, there are two conditions. A sample must pass both. The number of colors comes later."
+      ],
+      "solution": [
+        "**Floor job.** Water twice a day, wet shoes, dropped trays.",
+        "**Cork planks** are not advised for wet rooms. **Smooth resin** can live with water, but a smooth floor can be slippery when wet. That leaves the sheet flooring with grit.",
+        "**Counter job.** Strong sun and water.",
+        "**Sample A** fades and **Sample C** is not for wet use. Only **Sample B** passes both.",
+        "**If you chose A,** you let choice of color decide before the job did."
+      ],
+      "answer": "Recommend the sheet flooring with grit for the floor and Sample B for the counter. Tell the owner that six lasting colors are better than 40 that fade. Ask the floor's maker for its wet slip results. Ask also for written confirmation that it suits hosing twice a day and dropped trays."
+    },
+    "exam": {
+      "tested": "You may be given a room, how it is used, and three or four finishes. You may be asked for the best finish, the property that matters most, or the first question to ask.",
+      "clues": [
+        "\"hosed\", \"grease\", \"spills\": look for that exact liquid.",
+        "\"sunny\" or \"skylight\": check for fading.",
+        "\"scrubbed daily\": cleaning is part of the wear.",
+        "\"like the one in\" another place: its use may be different."
+      ],
+      "trap": "Choosing the toughest-sounding finish. The right finish passes the one condition that the room really has.",
+      "memorize": "Match the property to the wear. Polished floors do not belong where water is expected. The ADA Standards ask for stable, firm and slip-resistant floors, but give no friction number.",
+      "lookUp": "On a project: the maker's test results, the chemicals it resists, and the cleaning instructions."
+    },
+    "takeaways": [
+      "Name the surface, then what it meets, then the property, then the product.",
+      "\"Durable\" always needs a second half: durable against what?",
+      "A good test result is useful for comparing products. It does not replace thinking about the real conditions."
+    ],
+    "simpler": "Pretend you are hiring someone for a job. You would not start with their photo. You would write the job first: works outdoors, lifts boxes, talks to customers.\n\nDo the same for a floor or a wall. Write its job: gets wet, gets kicked, sits in the sun, is washed each night. Now \"interview\" the samples. Ask each one about those tasks.\n\nA beautiful sample that cannot do one of the tasks does not get the job. If two samples can do everything, pick the one you like better, or the one that is easier to look after.\n\nThe mistake to avoid is falling in love with the photo first.",
+    "another": {
+      "situation": "A youth hostel has a narrow corridor. Guests brush past with large backpacks, and the walls are wiped each morning. The owner wants a soft look and offers three choices: flat paint, a light-duty vinyl wallcovering, or a heavy-duty vinyl wallcovering with a linen pattern. What do you recommend?",
+      "steps": [
+        {
+          "do": "Name the surface: the corridor walls, from the floor to about shoulder height.",
+          "why": "That is where the bags rub. The wall above has an easier life."
+        },
+        {
+          "do": "List what it meets: rubbing, knocks and daily wiping.",
+          "why": "The wear comes from use, not from water or sun."
+        },
+        {
+          "do": "Compare the grades. Light-duty vinyl is meant for places with little or no abuse. Heavy-duty vinyl is meant for hard use, such as public corridors.",
+          "why": "The two can look the same in a sample book. The grade tells them apart."
+        },
+        {
+          "do": "Check the flat paint. It hides small flaws in a wall, but it marks and does not wash as well as a glossier paint.",
+          "why": "It would need touching up often."
+        },
+        {
+          "do": "Note one open question: does this vinyl meet the fire rules for a corridor wall?",
+          "why": "Corridors are part of the way out, so their finishes face fire rules. The next lesson covers them."
+        }
+      ],
+      "result": "Recommend the heavy-duty vinyl, once its fire test information is checked for this corridor. The owner still gets the linen look. Above shoulder height, paint may be enough."
+    },
+    "checkQuestionIds": [
+      "FF-4101",
+      "FF-4102",
+      "FF-4103"
+    ],
+    "laterCheckIds": [
+      "FF-4104",
+      "FF-4105",
+      "FF-4106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, General Guidelines",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Resilient Flooring",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Seamless Flooring",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Safety Factors",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Paint",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 16, Vinyl Wallcovering",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "454-455",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "463-464",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Access Board, Guide to the ADA Accessibility Standards, Chapter 3: Floor and Ground Surfaces",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-floor-and-ground-surfaces/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "L-FF.2.2",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "title": "Will it fit, stand and work?",
+    "minutes": 10,
+    "why": "An observatory buys a stone conference table, 14 feet long, in one piece. It arrives on the day of the move. It cannot turn on the stairs, and it is too long for the elevator. The movers take it back to the warehouse, and the trustees hold their first meeting standing up.",
+    "bigIdea": "An item is right only if it can get in, fit, be held up and be connected.",
+    "newTerms": [
+      "live-load"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-FF.2.1",
+        "reason": "It shows how to find the building work behind an item that moves."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Think of a piano",
+        "markdown": "You find a good used piano. Before you pay, you ask some plain questions. Will it go up the stairs? Is there room to sit and play? Can the floor hold it? Is the wall too close to the heater?\n\nEvery large, heavy or powered item needs the same questions. Ask them while the plan is still easy to change."
+      },
+      {
+        "heading": "1. Can it get there?",
+        "markdown": "Follow the route from the truck to the room. Measure every door, turn, stair and elevator. Use the packed size, and add the height of the cart that carries it. Find the smallest opening, because it decides. Check the elevator's weight limit too. Flat pieces can be carried on edge, so compare their two smaller sizes with the door. In a leased building, ask about delivery hours and the freight elevator."
+      },
+      {
+        "heading": "2. Does it fit in the room?",
+        "markdown": "Draw the item at its true size, with the space that people need to use it, open its doors and repair it. Check what is around it: door swings, columns, windows, heaters, light switches, thermostats, sprinklers and electrical panels. An item that fits can still block one of these. If it could block a sprinkler, ask the fire protection engineer.\n\nTall movable panels need one more question. Above a certain height, the code official may treat them as walls."
+      },
+      {
+        "heading": "3. Can the floor hold it?",
+        "markdown": "A floor is designed for a certain amount of people, furniture and movable equipment, called the [[live-load]]. For offices, the usual design figure is 50 pounds on each square foot. Full shelves, files, safes and tanks can weigh far more.\n\nA quick sum helps you see the risk: **full weight ÷ area of the base = pounds on each square foot**. It does not prove that a floor is safe or unsafe. It tells you when to stop and ask a structural engineer. Send the full weight, the size and the exact place."
+      },
+      {
+        "heading": "4. Can it work?",
+        "markdown": "Read the maker's data sheet. It lists the power, data, water, drain, fresh air and heat that the item needs or gives off. Send it to the engineers, so that the services are in the drawings before the walls close."
+      },
+      {
+        "heading": "Check early, and check again",
+        "markdown": "The answers can change the plan, the budget or the choice of item. Do the four checks before the client falls in love with the item. Repeat them if the model changes, because a new model can have a new size, weight or plug."
+      }
+    ],
+    "picture": {
+      "caption": "Four checks, in the order the item meets them.",
+      "exhibit": {
+        "file": "exhibits/guided-ff22-checks.svg",
+        "width": 700,
+        "height": 330,
+        "alt": "Four boxes. 1, Get there: doors, turns, stairs, elevator. 2, Fit: room for the item, people and doors. 3, Stand: weight on the floor. 4, Work: power, data, water, drain, air, heat."
+      }
+    },
+    "example": {
+      "situation": "A trophy engraver is moving to the second floor of an older building. The key item is a laser engraver. Its data sheet says: 58 inches long, 38 inches wide, 46 inches high in its crate; 900 pounds; special 240-volt plug; a duct to carry fumes outside. The only elevator has a door 36 inches wide and 84 high. Its car is 50 inches wide and 60 deep, and its weight limit is 2,500 pounds. Does the plan work?",
+      "steps": [
+        {
+          "do": "Get there. The crate's smallest side on the floor is 38 inches, and the elevator door is 36.",
+          "why": "The item is 2 inches too wide before anyone lifts it."
+        },
+        {
+          "do": "Ask the maker what can change. The answer: without its crate and side covers, the machine is 56 inches long and 33 inches wide.",
+          "why": "That leaves 3 inches to spare at the door, and it fits in the car. The machine is low, so the height of the door is no problem."
+        },
+        {
+          "do": "Check the elevator's limit. Machine, cart and two movers together must stay under 2,500 pounds.",
+          "why": "The machine takes 900 of them, so there is room. Ask the building to confirm that it allows a load like this."
+        },
+        {
+          "do": "Fit. Draw the machine, the space in front of its lid, and the space to service its back.",
+          "why": "A machine against a wall may fit, and still be impossible to repair."
+        },
+        {
+          "do": "Stand. The base is 56 × 33 inches. Divide by 144, the square inches in one square foot: about 12.8 square feet. Then 900 ÷ 12.8 = about 70 pounds on each square foot.",
+          "why": "It is above the usual 50 for offices, and the building is old. Send it to the structural engineer."
+        },
+        {
+          "do": "Work. Send the plug and the fume duct to the electrical and mechanical engineers.",
+          "why": "A duct needs a way outside. If there is none, the machine cannot run here."
+        }
+      ],
+      "result": "Do not order yet. The plan needs four yes answers. The maker and the movers must agree to unpack the machine at the elevator. The building must accept the machine, cart and movers in its elevator. The structural engineer must accept the load. There must be a route for the duct. If one answer is no, look for a smaller machine or a room on the ground floor."
+    },
+    "tryIt": {
+      "problem": "A hearing research lab wants a soundproof test booth in a third-floor office. The maker says:\n\n- It comes in flat panels. The largest is 40 × 90 inches and 4 inches thick.\n- Assembled, it is 7 feet × 7 feet and 7 feet 6 inches high. It weighs 4,900 pounds.\n- It needs an ordinary outlet and its own fresh air supply.\n\nThe room has a ceiling 8 feet high, with sprinklers. The narrowest door on the route is 34 inches wide and 80 inches high. The freight elevator's car is 64 inches wide, 96 deep and 90 high, and its weight limit is 2,500 pounds. Make the four checks. Who do you call?",
+      "hints": [
+        "A panel can be carried on its edge. Which two of its sizes must pass through the door?",
+        "For the floor, find the area of the base first. Then divide.",
+        "Look up. What is between the top of the booth and the ceiling?"
+      ],
+      "solution": [
+        "**Get there.** Carried on its long edge, a panel is 4 inches thick and 40 inches high. It passes a door of 34 × 80, and 90 inches fits in a car 96 inches deep. The turns still need checking.",
+        "**Elevator limit.** All the panels weigh 4,900 pounds, which is nearly twice the limit. With the movers, plan at least three trips.",
+        "**Fit.** The booth leaves 6 inches below the ceiling. It may block the sprinklers, and people need to reach the booth door.",
+        "**Stand.** 7 × 7 = 49 square feet, and 4,900 ÷ 49 = 100 pounds on each square foot, before anyone steps in.",
+        "**Work.** The outlet is easy. The fresh air needs an engineer."
+      ],
+      "answer": "The booth can probably get in, in several elevator trips, but three checks need experts. Call the structural engineer about 100 pounds on each square foot, the mechanical engineer about the air, and the fire protection engineer about the sprinklers. Ask the lab to wait with the order until all three have answered."
+    },
+    "exam": {
+      "tested": "You may be given an item's data and a plan, and asked where it can go, what would stop it, or whom to ask. You may be asked for a small sum about size or weight.",
+      "clues": [
+        "\"arrives assembled\": check the route.",
+        "\"library\", \"files\", \"safe\", \"tank\": check the floor.",
+        "\"model changed\": repeat all four checks.",
+        "\"near the ceiling\": think of sprinklers and the code official."
+      ],
+      "trap": "Checking only that the item fits in the room. Many failures happen on the way there, or on the first day of use.",
+      "memorize": "Four checks: get there, fit, stand, work. For heavy loads, the structural engineer decides.",
+      "lookUp": "The item's size, weight and services, on the maker's data sheet, and the building's rules for deliveries."
+    },
+    "takeaways": [
+      "Follow the item from the truck to its first day of work.",
+      "Your sum shows the risk. The engineer gives the answer.",
+      "If the model changes, start the checks again."
+    ],
+    "simpler": "Imagine inviting a very large guest to dinner.\n\nFirst, can the guest come through your front door? Second, once inside, is there a place at the table, with room to pull out a chair? Third, will the chair hold? Fourth, can you cook what this guest eats?\n\nA \"no\" at any step ruins the dinner, even if the other three are perfect. And it is better to know before you send the invitation.\n\nHeavy cabinets, machines and long tables are such guests. Ask the four questions while you can still change the guest, the door or the menu. Then ask someone who knows floors about the chair.",
+    "another": {
+      "situation": "A museum of printing wants to keep its lead type in one row of steel cabinets in an upstairs room. Each full cabinet weighs 1,200 pounds on a base of 2 × 4 feet. The museum manager says, \"They fit the room perfectly.\" What do you check?",
+      "steps": [
+        {
+          "do": "Start with the check that the manager skipped: can the floor hold them?",
+          "why": "Fitting is only one of four checks."
+        },
+        {
+          "do": "Do the quick sum: 2 × 4 = 8 square feet, and 1,200 ÷ 8 = 150 pounds on each square foot.",
+          "why": "Lead is heavy, and the cabinets stand side by side, so one strip of floor carries it all."
+        },
+        {
+          "do": "Send the engineer the full weight, the base, the number of cabinets and the exact place.",
+          "why": "Some parts of a building may be stronger than others. The place matters."
+        },
+        {
+          "do": "Prepare another choice: fewer cabinets, or part of the type in trays elsewhere.",
+          "why": "If the answer is no, the museum can still decide quickly."
+        }
+      ],
+      "result": "Do not promise the row. Tell the manager that it fits the room but may be too heavy for the floor. The structural engineer's written answer comes before the order."
+    },
+    "checkQuestionIds": [
+      "FF-5201",
+      "FF-5202",
+      "FF-5203"
+    ],
+    "laterCheckIds": [
+      "FF-5204",
+      "FF-5205",
+      "FF-5206"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1607.1",
+        "statement": "The minimum uniformly distributed live load for offices in office buildings is 50 pounds per square foot. File and computer rooms are designed for heavier loads, based on anticipated occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 16-9",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Gravity Loads",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Rules, Regulations, and Standards for Leased Buildings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "461",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1607.1, printed page 16-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: an example shared the deciding step of a mock exam question. It has been removed, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

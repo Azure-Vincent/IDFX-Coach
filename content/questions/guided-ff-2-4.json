@@ -1,0 +1,413 @@
+[
+  {
+    "id": "FF-5401",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A perfume bottle museum chooses a sofa from a maker's catalog. It wants the sofa covered \"in COM\". What does this mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The museum picks a fabric from the maker's own sample book",
+        "rationale": "That is a maker's option. The maker already has the fabric or orders it as usual."
+      },
+      {
+        "id": "b",
+        "text": "The museum buys the fabric elsewhere and has it sent to the maker",
+        "rationale": "The customer supplies the material, and the maker puts it on the sofa."
+      },
+      {
+        "id": "c",
+        "text": "The museum has the finished sofa covered again after several years of use",
+        "rationale": "That is reupholstery. COM is part of the first order."
+      },
+      {
+        "id": "d",
+        "text": "The museum asks a shop to design and build a completely new sofa",
+        "rationale": "That is custom-designed furniture. With COM, the sofa itself is a standard product."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "COM stands for customer's own material. The furniture comes from the maker, and the fabric comes from somewhere else. Two orders now depend on each other, so the fabric's delivery date matters as much as the sofa's.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5402",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A puppet theater has four needs, as shown. Place the step that meets each need with the LEAST change to a standard product. Use each step once.",
+    "exhibit": {
+      "file": "exhibits/guided-ff24-needs.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "Four cards. A: twenty folding chairs, any plain color will do, the maker keeps them in stock. B: six work tables, 60 inches long; the maker sells this table in 48, 54 and 60 inch lengths. C: twelve lobby armchairs that must wear cloth woven by the theater's own costume shop. D: one ticket table that must fit a corner with an odd angle; no maker sells such a shape. Each card has an empty box.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "A. Folding chairs",
+          "shape": {
+            "x": 70,
+            "y": 155,
+            "w": 220,
+            "h": 48
+          },
+          "rationale": "The chair does everything needed, and the color does not matter."
+        },
+        {
+          "id": "B",
+          "label": "B. Work tables",
+          "shape": {
+            "x": 410,
+            "y": 155,
+            "w": 220,
+            "h": 48
+          },
+          "rationale": "The right length is already on the maker's list."
+        },
+        {
+          "id": "C",
+          "label": "C. Lobby armchairs",
+          "shape": {
+            "x": 70,
+            "y": 345,
+            "w": 220,
+            "h": 48
+          },
+          "rationale": "The chair can be standard, but the cloth comes from the theater."
+        },
+        {
+          "id": "D",
+          "label": "D. Ticket table",
+          "shape": {
+            "x": 410,
+            "y": 345,
+            "w": 220,
+            "h": 48
+          },
+          "rationale": "No product has this shape, so someone must design it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "cus",
+          "label": "Custom design"
+        },
+        {
+          "id": "std",
+          "label": "Standard, as it is"
+        },
+        {
+          "id": "com",
+          "label": "Standard + COM"
+        },
+        {
+          "id": "opt",
+          "label": "Maker's option"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "std": "A",
+        "opt": "B",
+        "com": "C",
+        "cus": "D"
+      }
+    },
+    "explanation": "Start with the standard product, and go up only when it fails. The tables catch some people. A special length sounds like custom work, but this maker already sells it. The armchairs need only another cover, not another chair.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5403",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A sailors' charity opens its new front office in 6 weeks. It wants a custom reception desk that takes 11 weeks. A standard desk takes 4 weeks. It fits the space, meets the accessibility needs and suits the work, but it is gray. The charity's color is blue. The maker also offers a blue front, which adds one week. What is the BEST advice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Order the custom desk, and ask the shop to work twice as fast as usual",
+        "rationale": "It would still take longer than the time left if anything went wrong. Rushed work also risks poor quality."
+      },
+      {
+        "id": "b",
+        "text": "Order the custom desk, and move the opening by five weeks",
+        "rationale": "The charity would open late for the sake of a color. The need does not justify it."
+      },
+      {
+        "id": "c",
+        "text": "Order the standard desk, and repaint it blue on the opening day",
+        "rationale": "Paint on a factory finish may not hold, and it could affect the warranty."
+      },
+      {
+        "id": "d",
+        "text": "Order the standard desk with the maker's blue front",
+        "rationale": "It works, it is blue, and 4 + 1 = 5 weeks is within the 6."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask what the standard desk fails to do. Only the color is missing, and the maker's own option supplies it. That is one step up from standard, so there is no reason to climb to custom.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5404",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A toy-train society orders 30 custom storage benches for its hall. The shop's drawings are approved. The shop offers to make all 30 at once, or to make one first for the society to try. The one-bench trial adds two weeks, and there are five weeks to spare. What should the designer advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make all 30 now, because the approved drawings show every detail",
+        "rationale": "A drawing cannot show whether a lid pinches fingers or a seat feels too high."
+      },
+      {
+        "id": "b",
+        "text": "Make all 30 now, and keep the five weeks for painting and repairs",
+        "rationale": "If the same fault is in every bench, there will be 30 repairs."
+      },
+      {
+        "id": "c",
+        "text": "Make one now, and let the society sit on it, open it and move it",
+        "rationale": "A fault is found once and corrected before 29 more are made. The time is there."
+      },
+      {
+        "id": "d",
+        "text": "Make 15 now and 15 later, so that only half could be wrong",
+        "rationale": "It lowers the risk a little, but 15 faulty benches are still far too many."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "With custom work, nobody has used the product before. One finished piece is the cheapest place to find a mistake. Two weeks is a fair price when five are free.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Samples and Mockups",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5405",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A chamber-music club compares two choices for 8 benches. Standard benches cost $420 each. Custom benches cost $690 each, plus $900 once for drawings and a sample. Freight is $35 for each standard bench and $60 for each custom bench. Ignore tax. How many dollars MORE do the custom benches cost in total?",
+    "answer": {
+      "value": 3260,
+      "unit": "dollars",
+      "rounding": "Enter a whole dollar amount.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Standard: 420 + 35 = 455 each, and 8 × 455 = 3,640",
+      "Custom: 690 + 60 = 750 each, and 8 × 750 = 6,000",
+      "Add the one-time cost: 6,000 + 900 = 6,900",
+      "Difference: 6,900 - 3,640 = 3,260 dollars"
+    ],
+    "explanation": "Freight and the one-time cost both belong in the comparison. An answer of 3,060 leaves out the freight. An answer of 2,360 leaves out the drawings and the sample. The club can now ask whether the closer fit is worth $3,260.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Costs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5406",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A cartography school wants a custom map cabinet 9 feet high for an upstairs room. No standard cabinet holds its largest maps. The shop plans to build the cabinet in one piece. The stairs and the elevator allow nothing over 7 feet, standing or lying down. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the shop to make the cabinet in two parts that join in the room",
+        "rationale": "Each part can be under 7 feet, so it can get in. A custom piece can be designed for its route."
+      },
+      {
+        "id": "b",
+        "text": "Ask the movers to find a way in, because the cabinet is already designed",
+        "rationale": "The drawings can still be changed. After the cabinet is built, they cannot."
+      },
+      {
+        "id": "c",
+        "text": "Choose a standard cabinet 7 feet high, because it will fit the route",
+        "rationale": "It gets in, but it does not hold the largest maps. The need would not be met."
+      },
+      {
+        "id": "d",
+        "text": "Move the map room to the ground floor, so that the cabinet stays whole",
+        "rationale": "This changes the whole plan to protect one detail of a cabinet."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Custom means that you may choose the shape, and also the joints. Check the route before the drawings are approved. The joint has to be strong and must not disturb the maps, so show it on the drawings.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

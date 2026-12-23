@@ -1,0 +1,226 @@
+[
+  {
+    "id": "L-FF.2.5",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "title": "Work backward from opening day",
+    "minutes": 10,
+    "why": "A ski museum opens its new wing with a famous collection and nowhere to sit. The benches need 16 weeks, and they were ordered 12 weeks before the opening. Nobody was slow. Nobody had counted.",
+    "bigIdea": "Count back from the opening. The item with the longest path tells you when to decide.",
+    "newTerms": [
+      "lead-time",
+      "long-lead-item"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-FF.2.4",
+        "reason": "It shows why custom pieces and COM take longer than standard products."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Think of catching a flight",
+        "markdown": "Your flight leaves at 10. You do not ask when you would like to leave home. You count back: security, the drive, breakfast. The answer may be 6 a.m., whether you like it or not.\n\nFurniture works in the same way. The opening is fixed, and you count back to the day when you must order."
+      },
+      {
+        "heading": "Ask what the maker's number means",
+        "markdown": "[[lead-time|Lead time]] is the time between placing an order and receiving the item. But people use the words loosely. \"Twelve weeks\" may start at your order, at your approval of the drawings, or when your fabric arrives. It may end when the item leaves the factory, not when it reaches you.\n\nAlways ask: **When does it start? When does it end?**"
+      },
+      {
+        "heading": "Count the whole path",
+        "markdown": "From the opening, go back through every step:\n\n1. setting up and correcting faults\n2. delivery\n3. production\n4. approval and order\n5. samples and drawings\n\nLeave some spare time as well. Damage, a wrong part or a late truck is normal."
+      },
+      {
+        "heading": "Add steps that wait. Overlap steps that do not",
+        "markdown": "If one step must wait for another, add the two. If they can happen side by side, count only the longer one. Three items with 12, 8 and 5 weeks can be made at the same time. Together they take 12 weeks, not 25."
+      },
+      {
+        "heading": "Find the item that controls the date",
+        "markdown": "The item with the longest path is usually a [[long-lead-item]]. Research and choose it first, even if the lamps are more fun. Good candidates are custom work, COM, special equipment and items from far away.\n\nIts data may be needed even earlier. The contractor needs the size, weight and power of a machine before the walls close, long before the machine arrives."
+      },
+      {
+        "heading": "When the date does not work, and after you order",
+        "markdown": "Look at the choices early, while you still have some:\n\n- decide sooner\n- choose a product in stock, or an option with a shorter lead time\n- receive most of the order now and the rest later\n- borrow something for the opening\n\nCheck the other side too. If the building is late, the furniture may arrive before the room is ready. Then it needs safe, dry storage, and someone has to pay for it.\n\nAfter the order, the seller sends an acknowledgment. Check that its items and ship date match your order."
+      }
+    ],
+    "picture": {
+      "caption": "The opening is fixed. Every other date comes from it.",
+      "exhibit": {
+        "file": "exhibits/guided-ff25-backward.svg",
+        "width": 700,
+        "height": 345,
+        "alt": "A row of five steps with dates below. Opening day is September 13, at the right. Counting back: set up and fix faults, 2 weeks, from August 30. Deliver, 1 week, from August 23. Production, 14 weeks, from May 17. Approve and order, 2 weeks, from May 3. Try a sample, 4 weeks, from April 5, which is the latest start. The total is 23 weeks. All dates are Mondays in 2027."
+      }
+    },
+    "example": {
+      "situation": "A choir academy opens on Monday, September 13, 2027. It needs folding stage platforms. The maker needs 14 weeks for production and 1 week for delivery. The academy wants 2 weeks to set up and correct faults. Approval and ordering take 2 weeks. The choir director wants to try a sample first, which takes 4 weeks. Today is Monday, March 1, 2027. When must the work on the platforms start?",
+      "steps": [
+        {
+          "do": "Ask the maker when the 14 weeks start. The answer: when the approved order arrives.",
+          "why": "So approval comes before the 14 weeks, not inside them."
+        },
+        {
+          "do": "Start at September 13. Go back 2 weeks for setting up: August 30. Go back 1 week for delivery: August 23.",
+          "why": "The platforms must leave the factory by then."
+        },
+        {
+          "do": "Go back 14 weeks for production: May 17. Go back 2 weeks for approval and ordering: May 3.",
+          "why": "The director must have decided by May 3."
+        },
+        {
+          "do": "Go back 4 weeks for the sample: April 5.",
+          "why": "This is the latest date to ask for the sample."
+        },
+        {
+          "do": "Compare with today. From March 1 to April 5 there are 5 weeks.",
+          "why": "This is the spare time. It is useful now, and it can be used up quickly."
+        }
+      ],
+      "result": "Ask for the sample now, not on April 5. Tell the director that the choice must be made by May 3 at the latest. Keep the 5 spare weeks for real problems, and put all the dates in the project schedule."
+    },
+    "tryIt": {
+      "problem": "An archive of regional dialects opens on Monday, May 3, 2027. Today is Monday, January 11, 2027. Every item needs 1 week for delivery and then 1 week for setting up. The other steps are:\n\n- **Reading tables:** approval 1 week, production 10 weeks\n- **Custom map cabinet:** drawings and approval 3 weeks, production 11 weeks\n- **Listening chairs with COM:** approval 1 week, then 5 weeks for the fabric to reach the maker, then production 9 weeks\n\nHow many weeks do you have? Which item is in trouble, and what do you suggest?",
+      "hints": [
+        "Count the weeks from January 11 to May 3 first.",
+        "Add all the steps for each item. Do not forget delivery and setting up.",
+        "Compare each total with the weeks you have. Which step could be removed from the item that is too long?"
+      ],
+      "solution": [
+        "From January 11 to May 3 there are 16 weeks.",
+        "Tables: 1 + 10 + 1 + 1 = 13 weeks. There are 3 weeks to spare. Start the approval by February 1.",
+        "Cabinet: 3 + 11 + 1 + 1 = 16 weeks. Nothing to spare. Start the drawings today.",
+        "Chairs: 1 + 5 + 9 + 1 + 1 = 17 weeks. That is one week too long.",
+        "With the maker's own fabric, the 5 weeks disappear: 17 - 5 = 12 weeks."
+      ],
+      "answer": "The chairs are one week late before the work starts. Suggest a fabric that the maker supplies, which brings them to 12 weeks. Start the cabinet today, and warn the client that it has no spare time. Start the approval of the tables by February 1."
+    },
+    "exam": {
+      "tested": "You may be given an opening date and lead times. The question may ask for the latest order date, the item to choose first or the best answer to a delay.",
+      "clues": [
+        "\"must open by\": count backward.",
+        "\"after approval\" or \"when the fabric arrives\": the lead time starts later.",
+        "\"at the same time\": use the longest, not the sum.",
+        "\"site not ready\": think of storage."
+      ],
+      "trap": "Taking the production time as the whole path. Approval, delivery and setting up count too.",
+      "memorize": "Opening, minus set-up, delivery, production, approval, samples. Steps that wait add up. Steps side by side do not.",
+      "lookUp": "The current lead time, from the maker or dealer. Ask again before the order, because it changes."
+    },
+    "takeaways": [
+      "Start with the opening date and count back through every step.",
+      "Research the item with the longest path first.",
+      "Ask when a lead time starts and where it ends."
+    ],
+    "simpler": "You are cooking dinner for seven o'clock. The roast needs two hours, the potatoes one hour, and the salad ten minutes.\n\nYou do not start with the salad because it is easy. You start the roast at five. The potatoes go in at six, next to the roast. Nobody adds the three times together, because they cook side by side.\n\nBut the roast was frozen. It had to thaw first, and that meant taking it out this morning. That is the step people forget.\n\nIn a project, find the roast. Then ask what must happen before it goes into the oven.",
+    "another": {
+      "situation": "A radio-drama studio opens in 16 weeks. The manager has three lead times: 12 weeks for an acoustic booth, 8 weeks for desks and 5 weeks for chairs. The manager adds them, gets 25 weeks, and wants to cancel the opening. Is that right?",
+      "steps": [
+        {
+          "do": "Ask whether any item waits for another. They come from three makers, and none does.",
+          "why": "Steps that do not wait can run side by side."
+        },
+        {
+          "do": "Take the longest: the booth, 12 weeks.",
+          "why": "The desks and chairs will be ready before it."
+        },
+        {
+          "do": "Ask what the 12 weeks cover. The dealer says: they start when the order is placed. They leave out 1 week for delivery and 2 weeks to build the booth in the room.",
+          "why": "The path of the booth is 12 + 1 + 2 = 15 weeks."
+        },
+        {
+          "do": "Compare: 16 - 15 = 1 week to spare.",
+          "why": "The date works, but only if the order goes out within a week."
+        },
+        {
+          "do": "Set later dates for the desks and chairs, so that they arrive after the booth is built.",
+          "why": "The room stays clear, and nothing has to be stored."
+        }
+      ],
+      "result": "Keep the opening. Order the booth this week, and give the maker its approval without delay. Then plan the desks and chairs to arrive once the booth is standing."
+    },
+    "checkQuestionIds": [
+      "FF-5501",
+      "FF-5502",
+      "FF-5503"
+    ],
+    "laterCheckIds": [
+      "FF-5504",
+      "FF-5505",
+      "FF-5506"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, Samples and Mockups",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Purchase Orders",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 28, Scheduling",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "444-449",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

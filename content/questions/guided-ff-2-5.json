@@ -1,0 +1,393 @@
+[
+  {
+    "id": "FF-5501",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A designer calls the stained-glass screen in a tarot-card museum a \"long-lead item\". What does this mean for the project?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It takes so long to get that it could hold up the schedule",
+        "rationale": "The team should choose and order it early, before easier items."
+      },
+      {
+        "id": "b",
+        "text": "It is so long that it may not pass through the elevator or doors",
+        "rationale": "That is a question of size and route. \"Lead\" is about time here."
+      },
+      {
+        "id": "c",
+        "text": "It will be the first thing that visitors see when they come in",
+        "rationale": "An eye-catching item may be easy to get. The term says nothing about its position."
+      },
+      {
+        "id": "d",
+        "text": "It must be paid for a long time before it is delivered",
+        "rationale": "Some orders do need money early. But the term is about the time between order and arrival."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A long-lead item needs much more time between order and arrival than the rest. It can set the date for the whole project. Research it first, and order it as soon as the decision is firm.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5502",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A beekeeping college opens its new hall at the start of week 30 of the project. The tables need 1 week for approval, then 13 weeks for production, 2 weeks for delivery and 1 week for setting up. Each step waits for the one before. At the start of which week must the approval begin, at the latest?",
+    "answer": {
+      "value": 13,
+      "unit": "week number",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Add the steps: 1 + 13 + 2 + 1 = 17 weeks",
+      "Count back from the opening: 30 - 17 = 13"
+    ],
+    "explanation": "All four steps come before the opening, so all four count. An answer of 17 looks only at the production time. An answer of 14 forgets the week for approval. Week 13 leaves nothing to spare, so a careful team would begin earlier.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 28, Scheduling",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5503",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A reading theater for blind visitors opens in 9 weeks. It is ordering 60 matching chairs. Of these, 52 are in the standard finish and take 6 weeks to arrive. The other 8 have a special finish and take 13 weeks to arrive. The maker offers to ship all 60 together. What is the BEST plan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept one shipment, because one delivery is easier to check",
+        "rationale": "All 60 chairs would arrive after 13 weeks, four weeks after the opening."
+      },
+      {
+        "id": "b",
+        "text": "Wait with the order until the maker can shorten the 13 weeks",
+        "rationale": "Every week of waiting also delays the 52 chairs that could be in time."
+      },
+      {
+        "id": "c",
+        "text": "Order all 60 now, get 52 on time and borrow 8 for a while",
+        "rationale": "Most seats are right on the first day, and the gap is small and short."
+      },
+      {
+        "id": "d",
+        "text": "Order 52 now, and decide about the other 8 after the opening",
+        "rationale": "The 13 weeks would then start much later, and the finish or model could be gone."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Only 8 of the 60 chairs are slow. Do not let them hold up the other 52. Ask the maker to split the shipment, and write both dates in the order. Check too that the borrowed chairs suit the use.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Purchase Orders",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5504",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "The table shows the weeks for each step for four items in a sundial maker's showroom. All of them must arrive on the same day. Which item must the team start on FIRST? Select its letter.",
+    "exhibit": {
+      "file": "exhibits/guided-ff25-leads.svg",
+      "width": 700,
+      "height": 395,
+      "alt": "A table of weeks. A, lounge chairs: drawings and approval 1, production 11, delivery 1. B, pendant lights: 1, 5 and 6. C, custom sales desk: 4, 9 and 2. D, steel shelving: 2, 7 and 1. A note says that the three steps follow one another and all items must arrive on the same day.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "A. Lounge chairs",
+          "shape": {
+            "x": 20,
+            "y": 101,
+            "w": 50,
+            "h": 46
+          },
+          "rationale": "1 + 11 + 1 = 13 weeks. It has the longest production, but not the longest path."
+        },
+        {
+          "id": "B",
+          "label": "B. Pendant lights",
+          "shape": {
+            "x": 20,
+            "y": 161,
+            "w": 50,
+            "h": 46
+          },
+          "rationale": "1 + 5 + 6 = 12 weeks. The delivery is slow, but the other steps are short."
+        },
+        {
+          "id": "C",
+          "label": "C. Custom sales desk",
+          "shape": {
+            "x": 20,
+            "y": 221,
+            "w": 50,
+            "h": 46
+          },
+          "rationale": "4 + 9 + 2 = 15 weeks. This is the longest path, so it has to start first."
+        },
+        {
+          "id": "D",
+          "label": "D. Steel shelving",
+          "shape": {
+            "x": 20,
+            "y": 281,
+            "w": 50,
+            "h": 46
+          },
+          "rationale": "2 + 7 + 1 = 10 weeks. It has the shortest path of the four."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Add the whole row, not only the production time. The desk needs 15 weeks because its drawings must be made and approved first. The chairs have the longest production, but they need only 13 weeks in all.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 28, Scheduling",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5505",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A blood donation center is buying a heavy wall-hung refrigerator directly from a maker. It will arrive in week 20. The contractor will close the walls in week 9. What does the project need from the maker before week 9?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The refrigerator itself, so that it can be hung before the walls close",
+        "rationale": "It is not needed so early. It would have to be stored and could be damaged."
+      },
+      {
+        "id": "b",
+        "text": "The final invoice, so that the center can pay before the price goes up",
+        "rationale": "Payment dates matter, but they do not help the contractor to prepare the wall."
+      },
+      {
+        "id": "c",
+        "text": "The size, weight, fixing points and power needs of the refrigerator",
+        "rationale": "The support and the wiring go inside the wall, so the facts are needed long before the item."
+      },
+      {
+        "id": "d",
+        "text": "The warranty and cleaning guide, for the center's maintenance staff",
+        "rationale": "These are handed over near the end of the project."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The item is FF&E, but the support and the wiring inside the wall are building work. A purchase can have two deadlines: one for its facts and one for the item. The earlier one is easy to miss.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Fixture and Equipment Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10, casework guide specification",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "FF-5506",
+    "revision": 1,
+    "area": "FF",
+    "task": "FF.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A dealer tells a cello rental shop, \"The lead time is 12 weeks.\" The shop opens in 15 weeks and is pleased. What should the designer ask FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Can the price be lowered if the shop agrees to wait for 15 weeks?",
+        "rationale": "It may save money, but nobody knows yet whether the 15 weeks are enough."
+      },
+      {
+        "id": "b",
+        "text": "When do the 12 weeks start, and what do they include at the end?",
+        "rationale": "The 12 weeks may begin after approval and stop at the factory door."
+      },
+      {
+        "id": "c",
+        "text": "Which other customers have ordered the same furniture from this dealer?",
+        "rationale": "References are useful for judging quality. They do not explain this number."
+      },
+      {
+        "id": "d",
+        "text": "Could the shop open a few weeks later, in case something goes wrong?",
+        "rationale": "It is too early to move the date. First find out what the number includes."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "\"Lead time\" is used loosely. If approval takes 2 weeks and delivery takes 2 more, the 12 weeks have become 16, and the shop opens without furniture. Ask what starts the clock and what stops it. Then check the written acknowledgment.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 26, Purchase Orders",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 12 50 00.13 10, Furniture and Furniture Installation",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2012%2050%2000.13%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]
