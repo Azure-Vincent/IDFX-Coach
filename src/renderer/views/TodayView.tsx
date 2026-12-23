@@ -78,7 +78,7 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
         <h2>Study this next</h2>
         {next ? <>
           <p className="big">{next.kind === 'lesson' ? next.lesson.title : next.task.name}</p>
-          <p>{next.kind === 'lesson' && next.lesson.title !== next.task.name && `Topic: ${next.task.name}. `}{reasons(next.task).join(' ')}</p>
+          <p>{next.kind === 'lesson' && next.lesson.title !== next.task.name && (next.lesson.task === next.task.task ? `Topic: ${next.task.name}. ` : `Read this first for the topic ${next.task.name}. `)}{reasons(next.task).join(' ')}</p>
           {next.kind === 'lesson' && next.lesson.status !== 'verified' && <p><b className="bad">Unverified lesson.</b> Check its facts against the sources before you rely on them.</p>}
         </> : <p>There are no unread lessons or verified questions left to suggest.</p>}
         <div className="actions">

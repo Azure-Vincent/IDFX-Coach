@@ -74,7 +74,7 @@ export function GuidedPage({ data, go, start, resume, onHistory, lesson: l, befo
     <p className="soft">{area.name}, {area.weight}% of the exam. Task {l.task}{task && `: ${task.name}`}</p>
     <p className="facts"><span>{l.minutes} min</span><span>{now.stage === 'learned' ? 'Learned' : state === 'unread' ? 'Not read yet' : `Read on ${date(progress!.readAt!)}`}</span><button className="link" onClick={toCheck}>{open ? 'Go to your unfinished check' : 'Go to the check'}</button></p>
     {state === 'updated' && <p className="note"><b>Updated.</b> This lesson has been updated since you read it.</p>}
-    {l.status !== 'verified' && <p className="note"><b className="bad">Unverified.</b> This lesson is awaiting review, so it is not in your study plan. Check facts against its sources before you rely on them.</p>}
+    {l.status !== 'verified' && <p className="note"><b className="bad">Unverified.</b> This lesson is awaiting review, so it is not in your study plan. Check facts against its sources before you rely on them.{l.review && ` Why: ${l.review.note}`}</p>}
     {needs.length > 0 && <p className="soft">Read first: {needs.map((n, i) => <span key={n.lessonId}>{i > 0 && ', '}<button className="link" onClick={() => go('lessons', n.lessonId)}>{n.title}</button></span>)}</p>}
 
     <section><h2>Why it matters</h2><Markdown text={l.why} /></section>

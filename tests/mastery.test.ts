@@ -170,3 +170,17 @@ describe('study this next', () => {
   it('lists unread lessons by priority', () =>
     expect(unreadLessons([lesson('EC.1'), lesson('SP.2'), lesson('SC.1')], { lessons: {} }, taskPriorities(data([]), today)).map(l => l.task)).toEqual(['SP.2', 'SC.1', 'EC.1']))
 })
+
+describe('lessons that build on others', () => {
+  const guided = (id: string, needs: string[] = [], x: Partial<Lesson> = {}) => ({ ...lesson(id.slice(2, 6)), id, bigIdea: 'x', prerequisites: needs.map(lessonId => ({ lessonId, reason: 'x' })), ...x }) as unknown as Lesson
+  const order = (all: Lesson[], read: string[] = []) => unreadLessons(all, { lessons: Object.fromEntries(read.map(id => [id, { lessonId: id, revision: 1, readAt: 'x' }])) }, taskPriorities(data([]), today)).map(l => l.id)
+  const all = [guided('L-SP.1.10', ['L-EC.1.2']), guided('L-SP.1.2'), guided('L-EC.1.1'), guided('L-EC.1.2', ['L-EC.1.1'])]
+  it('puts unread prerequisites first, and sorts a task by number', () => {
+    expect(order(all)).toEqual(['L-SP.1.2', 'L-EC.1.1', 'L-EC.1.2', 'L-SP.1.10'])
+    expect(order(all, ['L-EC.1.1', 'L-SP.1.2'])).toEqual(['L-EC.1.2', 'L-SP.1.10'])
+  })
+  it('skips prerequisites under review and survives a loop', () => {
+    expect(order([guided('L-SP.1.1', ['L-EC.1.1']), guided('L-EC.1.1', [], { status: 'needs_review' })])).toEqual(['L-SP.1.1'])
+    expect(order([guided('L-SP.1.1', ['L-SP.1.2']), guided('L-SP.1.2', ['L-SP.1.1'])])).toHaveLength(2)
+  })
+})

@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { Fragment, useRef, useState } from 'react'
 import { checkQuestions, checkResult, learning, lessonGroups, openCheck, readState } from '../../core/lessons'
 import { sessionOf } from '../../core/session'
 import { localDay } from '../../core/dates'
@@ -49,13 +49,13 @@ function LessonList({ data, param, go, groups }: ViewProps & { groups: ReturnTyp
   return <div className="page lessons"><h1>Lessons</h1>
     {param && <p role="status">That lesson is no longer available. Choose another below.</p>}
     {all.length
-      ? <p>{read} of {all.length} read. {passed} of {all.length} checks with all three right. {guided.length > 0 && `${guided.filter(l => stage(l).stage === 'learned').length} of ${guided.length} new-style ${guided.length === 1 ? 'lesson' : 'lessons'} learned. `}The percentages show how much of the exam each area makes up.</p>
+      ? <p>{read} of {all.length} read. {passed} of {all.length} checks with all three right. {guided.length > 0 && `${guided.filter(l => stage(l).stage === 'learned').length} of ${guided.length} learned on a later day. `}The percentages show how much of the exam each area makes up.</p>
       : <p>No lessons are installed yet. They arrive with an app update. Until then, use Practice to try the sample questions.</p>}
     {next && <section className="resume" aria-labelledby="next-lesson"><h2 id="next-lesson">{read ? 'Next lesson' : 'First lesson'}</h2>
       <p>{next.title}, {next.minutes} min</p><button className="primary" onClick={() => go('lessons', next.id)}>{read ? 'Open the next lesson' : 'Open the first lesson'}</button></section>}
     {all.length > 0 && groups.map(({ area, lessons }) => <section key={area.id} aria-labelledby={`area-${area.id}`}>
       <h2 id={`area-${area.id}`}>{area.name} <span className="soft">{area.weight}% of the exam</span></h2>
-      {lessons.length ? <ul>{lessons.map(l => {
+      {lessons.length ? area.tasks.map(t => ({ t, own: lessons.filter(l => l.task === t.id) })).filter(x => x.own.length).map(({ t, own }) => <Fragment key={t.id}>{lessons.length > area.tasks.length && <h3>{t.name}</h3>}<ul>{own.map(l => {
         const c = checkResult(l, data.history.attempts)
         const state = readState(l, data.history.lessons[l.id]), s = isGuided(l) ? stage(l) : null
         return <li key={l.id}>
@@ -64,7 +64,7 @@ function LessonList({ data, param, go, groups }: ViewProps & { groups: ReturnTyp
           <span className={state === 'read' ? 'good' : state === 'updated' ? 'bad' : 'soft'}>{READ[state]}</span>
           <span className={s ? s.stage === 'learned' || s.stage === 'due' ? 'good' : 'soft' : c.passed ? 'good' : 'soft'}>{openCheck(l, data.sessions.lesson) ? 'Check in progress' : s?.stage === 'learned' ? 'Learned' : s?.stage === 'due' ? 'Later check is ready' : s?.stage === 'waiting' ? `Check again from ${day(s.from)}` : checkQuestions(l, data.questions) || c.answered ? c.answered ? `Check: ${c.right} of ${c.total} right` : 'Check not taken' : 'Check awaiting review'}</span>
         </li>
-      })}</ul> : <p className="soft">No lessons in this area yet.</p>}
+      })}</ul></Fragment>) : <p className="soft">No lessons in this area yet.</p>}
     </section>)}
   </div>
 }

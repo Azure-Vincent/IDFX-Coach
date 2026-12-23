@@ -58,6 +58,7 @@ export interface ClassicLesson extends LessonBase {
 export interface ReasonedExample { situation: string; steps: { do: string; why: string }[]; result: string }
 /** One main idea in nine parts, as set out in docs/lessons/style-guide.md. */
 export interface GuidedLesson extends LessonBase {
+  review?: { round: number; note: string }
   why: string; bigIdea: string; newTerms: string[]; prerequisites: { lessonId: string; reason: string }[]
   explain: { heading: string; markdown: string }[]; picture?: { exhibit: Exhibit; caption: string }
   example: ReasonedExample; tryIt: { problem: string; hints: string[]; solution: string[]; answer: string }

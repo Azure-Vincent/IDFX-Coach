@@ -1,6 +1,6 @@
 import { daysBetween } from './dates'
 import { eligible, shuffle } from './session'
-import type { AreaId, Attempt, ExamConfig, History, Lesson, Question } from './types'
+import { isGuided, type AreaId, type Attempt, type ExamConfig, type History, type Lesson, type Question } from './types'
 
 // Dates are local calendar days, YYYY-MM-DD. Counting them in UTC keeps every day the same length across daylight saving.
 const DAY = 86_400_000
@@ -179,7 +179,23 @@ export function pickWeak(data: Data, today: string, { count = 10, task, random =
 export const isRead = (history: Pick<History, 'lessons'>, l: Lesson) => !!history.lessons[l.id]?.readAt
 /** Verified lessons not read yet, in task priority order. */
 export function unreadLessons(lessons: Lesson[], history: Pick<History, 'lessons'>, priorities: TaskPriority[]): Lesson[] {
-  return priorities.flatMap(t => lessons.filter(l => l.task === t.task && l.status === 'verified' && !isRead(history, l)))
+  const open = lessons.filter(l => l.status === 'verified' && !isRead(history, l)).sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }))
+  const byId = new Map(open.map(l => [l.id, l])), out = new Set<Lesson>(), seen = new Set<string>()
+  // A lesson comes after the unread lessons it builds on, even when those belong to another task.
+  const add = (l: Lesson) => {
+    if (seen.has(l.id)) return
+    seen.add(l.id)
+    if (isGuided(l)) for (const p of l.prerequisites) { const need = byId.get(p.lessonId); if (need) add(need) }
+    out.add(l)
+  }
+  for (const t of priorities) open.filter(l => l.task === t.task).forEach(add)
+  return [...out]
+}
+
+/** The first unread lesson to read on the way to this one. `unread` comes from unreadLessons. */
+function lessonFirst(l: Lesson, unread: Lesson[], from: string[] = []): Lesson {
+  const need = isGuided(l) ? l.prerequisites.flatMap(p => unread.find(x => x.id === p.lessonId && !from.includes(x.id)) ?? [])[0] : undefined
+  return need ? lessonFirst(need, unread, [...from, l.id]) : l
 }
 
 export type Next = { kind: 'lesson'; task: TaskPriority; lesson: Lesson } | { kind: 'weak'; task: TaskPriority }
@@ -187,7 +203,7 @@ export type Next = { kind: 'lesson'; task: TaskPriority; lesson: Lesson } | { ki
 export function studyNext(data: Data & { lessons: Lesson[]; history: Pick<History, 'attempts' | 'lessons'> }, today: string, practiceFirst = false): Next | null {
   const tasks = taskPriorities(data, today), lessons = unreadLessons(data.lessons, data.history, tasks), pool = eligible(data.questions)
   for (const task of tasks) {
-    const lesson = lessons.find(l => l.task === task.task), practice = pool.some(q => q.task === task.task)
+    const own = lessons.find(l => l.task === task.task), lesson = own && lessonFirst(own, lessons), practice = pool.some(q => q.task === task.task)
     if (lesson && !(practiceFirst && practice)) return { kind: 'lesson', task, lesson }
     if (practice) return { kind: 'weak', task }
   }

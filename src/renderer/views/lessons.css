@@ -6,6 +6,8 @@
 .lessons li>*{padding-block:.45rem}.lessons li>div{padding:0}
 .lessons li .link{padding-block:.45rem;min-height:var(--control);text-align:left;text-decoration-line:none}.lessons li .link:hover{text-decoration-line:underline}
 
+.lessons h3{margin:var(--s5) 0 var(--s2)}
+
 /* The reading column */
 .lesson .link{min-height:1.75rem}
 .lesson h1{max-width:var(--column);margin-bottom:var(--s3)}.lesson h1+p{margin-bottom:var(--s1)}
