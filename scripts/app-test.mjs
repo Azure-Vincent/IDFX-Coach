@@ -39,55 +39,65 @@ await run('Question test', async () => {
   await nav('Practice')
   await audit('practice')
   await shot('home')
-  await page.locator('#count').selectOption(String(COUNT))
-  await page.getByRole('button', { name: 'Start practice' }).click()
-
-  const total = Number((await page.locator('.top .count').textContent()).match(/of (\d+)/)[1])
-  assert.ok(total >= COUNT, 'the bank fills a session')
-  const seen = new Set(), types = new Set(); let right = 0, crashed = false
-  for (let n = 0; n < total; n++) {
-    const q = await current()
-    assert.ok(q, 'question on screen is in the bank'); seen.add(q.id); types.add(q.type); assert.ok(q.status === 'verified' && q.pool !== 'mock', `${q.id} may be shown`)
-    const good = n % 3 !== 2
-    await answer(q, good)
-    const submit = () => page.getByRole('button', { name: 'Submit answer' })
-    if (!crashed && q.type === 'drag_place' && n > 1) {
-      // Kill the process with an answer entered but not sent, then resume.
-      await page.waitForTimeout(300); await crash(); await launch(); crashed = true
-      await resume()
-      assert.equal((await current()).id, q.id, 'resumes on the same question')
-      assert.equal(await page.locator('.zone.filled').count(), q.exhibit.tokens.length, 'placed items survive a crash')
+  const types = new Set(); let crashed = false, asked = 0
+  /** Answers one whole session by keyboard. Its questions are drawn at random. */
+  const sit = async count => {
+    await page.locator('#count').selectOption(String(count))
+    await page.getByRole('button', { name: 'Start practice' }).click()
+    const total = Number((await page.locator('.top .count').textContent()).match(/of (\d+)/)[1])
+    assert.ok(total >= count, 'the bank fills a session')
+    const seen = new Set(); let right = 0; asked += total
+    for (let n = 0; n < total; n++) {
+      const q = await current()
+      assert.ok(q, 'question on screen is in the bank'); seen.add(q.id); types.add(q.type); assert.ok(q.status === 'verified' && q.pool !== 'mock', `${q.id} may be shown`)
+      const good = n % 3 !== 2
+      await answer(q, good)
+      const submit = () => page.getByRole('button', { name: 'Submit answer' })
+      if (!crashed && q.type === 'drag_place' && n > 1) {
+        // Kill the process with an answer entered but not sent, then resume.
+        await page.waitForTimeout(300); await crash(); await launch(); crashed = true
+        await resume()
+        assert.equal((await current()).id, q.id, 'resumes on the same question')
+        assert.equal(await page.locator('.zone.filled').count(), q.exhibit.tokens.length, 'placed items survive a crash')
+      }
+      await confident(); await tabTo(submit())
+      const first = !shots || !readdirSync(shots).includes(`${q.vignetteId ? 'vignette-' : ''}${q.type}.png`)
+      if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}`)
+      const cut = await page.locator('.zone span').evaluateAll(all => all.filter(s => s.scrollWidth > s.parentElement.clientWidth || s.offsetHeight > s.parentElement.clientHeight).map(s => s.textContent))
+      if (cut.length) problems.push(`${q.id}: label does not fit: ${cut}`)
+      if (n < 12) await audit(`${q.id} before`)
+      await page.keyboard.press('Enter')
+      const heading = page.getByRole('heading', { name: good ? 'Correct' : 'Not correct', exact: true })
+      await heading.waitFor()
+      if (good) right++
+      await page.waitForFunction(() => document.activeElement?.tagName === 'H2')
+      // The explanation shows at once, or else the result has about half of the space above the bar at the foot of the window
+      const shown = await page.evaluate(text => {
+        const top = document.querySelector('.top').getBoundingClientRect().bottom, foot = document.querySelector('.next').getBoundingClientRect().top
+        const told = [...document.querySelectorAll('.feedback p')].find(p => p.textContent === text).getBoundingClientRect(), at = document.querySelector('.feedback').getBoundingClientRect().top
+        return told.bottom <= foot && at >= top - 1 ? 1 : (foot - at) / (foot - top)
+      }, q.explanation)
+      if (shown < 0.48) problems.push(`${q.id}: only ${Math.round(shown * 100)}% of the window shows the result`)
+      if (n < 12) await audit(`${q.id} feedback`)
+      if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}-feedback`)
+      if (n === 1) { await crash(); await launch(); await resume(); await page.locator('.feedback').waitFor() }
+      await tabTo(page.getByRole('button', { name: /Next question|Finish session/ })); await page.keyboard.press('Enter')
+      if (n + 1 < total) await page.waitForFunction(s => document.querySelector('.stem') && document.querySelector('.stem').textContent !== s, q.stem)
     }
-    await confident(); await tabTo(submit())
-    const first = !shots || !readdirSync(shots).includes(`${q.vignetteId ? 'vignette-' : ''}${q.type}.png`)
-    if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}`)
-    const cut = await page.locator('.zone span').evaluateAll(all => all.filter(s => s.scrollWidth > s.parentElement.clientWidth || s.offsetHeight > s.parentElement.clientHeight).map(s => s.textContent))
-    if (cut.length) problems.push(`${q.id}: label does not fit: ${cut}`)
-    if (n < 12) await audit(`${q.id} before`)
-    await page.keyboard.press('Enter')
-    const heading = page.getByRole('heading', { name: good ? 'Correct' : 'Not correct', exact: true })
-    await heading.waitFor()
-    if (good) right++
-    await page.waitForFunction(() => document.activeElement?.tagName === 'H2')
-    // The explanation shows at once, or else the result has about half of the space above the bar at the foot of the window
-    const shown = await page.evaluate(text => {
-      const top = document.querySelector('.top').getBoundingClientRect().bottom, foot = document.querySelector('.next').getBoundingClientRect().top
-      const told = [...document.querySelectorAll('.feedback p')].find(p => p.textContent === text).getBoundingClientRect(), at = document.querySelector('.feedback').getBoundingClientRect().top
-      return told.bottom <= foot && at >= top - 1 ? 1 : (foot - at) / (foot - top)
-    }, q.explanation)
-    if (shown < 0.48) problems.push(`${q.id}: only ${Math.round(shown * 100)}% of the window shows the result`)
-    if (n < 12) await audit(`${q.id} feedback`)
-    if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}-feedback`)
-    if (n === 1) { await crash(); await launch(); await resume(); await page.locator('.feedback').waitFor() }
-    await tabTo(page.getByRole('button', { name: /Next question|Finish session/ })); await page.keyboard.press('Enter')
-    if (n + 1 < total) await page.waitForFunction(s => document.querySelector('.stem') && document.querySelector('.stem').textContent !== s, q.stem)
+    assert.equal(seen.size, total, 'every question was shown once'); 
+    await page.getByText(`${right} of ${total} correct`).waitFor()
+    await page.getByRole('button', { name: 'Done' }).click()
+    await nav('Practice')
   }
-  assert.equal(seen.size, total, 'every question was shown once'); assert.ok(crashed); assert.equal(types.size, 4, 'all question types came up')
-  await page.getByText(`${right} of ${total} correct`).waitFor()
-  await page.getByRole('button', { name: 'Done' }).click()
+  await sit(COUNT)
+  // A type that the draw left out gets a session of its own
+  for (const [type, label] of [['multiple_choice', 'Multiple choice'], ['fill_blank', 'Fill in the blank'], ['hot_spot', 'Hot spot'], ['drag_place', 'Drag and place']])
+    if (!types.has(type) || (type === 'drag_place' && !crashed)) {
+      await page.getByRole('checkbox', { name: label }).check(); await sit(5); await page.getByRole('checkbox', { name: label }).uncheck()
+    }
+  assert.ok(crashed); assert.equal(types.size, 4, 'all question types came up')
 
   // Mouse drag
-  await nav('Practice')
   await page.getByRole('checkbox', { name: 'Drag and place' }).check()
   await page.getByRole('button', { name: 'Start practice' }).click()
   await page.locator('.pan').evaluate(e => e.scrollIntoView({ block: 'end' }))
@@ -170,5 +180,5 @@ await run('Question test', async () => {
   await app.close(); await launch()
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'dark', 'settings survive a restart')
   await resume(); assert.equal(await page.locator('.top .time').count(), 0, 'the clock stays hidden')
-  return `${total} questions answered by keyboard, report and edit undone, 2 crashes resumed`
+  return `${asked} questions answered by keyboard, report and edit undone, 2 crashes resumed`
 })
