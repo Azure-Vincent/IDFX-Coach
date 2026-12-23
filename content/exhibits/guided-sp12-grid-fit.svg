@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="350" fill="#fff"/>
+<rect x="25" y="84" width="300" height="200" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="22.5" y="81.5" width="305" height="5" fill="#1d2624"/>
+<rect x="22.5" y="281.5" width="305" height="5" fill="#1d2624"/>
+<rect x="22.5" y="81.5" width="5" height="205" fill="#1d2624"/>
+<rect x="322.5" y="81.5" width="5" height="205" fill="#1d2624"/>
+<rect x="23.2" y="122.2" width="303.5" height="3.5" fill="#1d2624"/>
+<rect x="23.2" y="152.2" width="303.5" height="3.5" fill="#1d2624"/>
+<rect x="183.2" y="152.2" width="3.5" height="133.5" fill="#1d2624"/>
+<rect x="53.2" y="152.2" width="3.5" height="133.5" fill="#1d2624"/>
+<rect x="22.0" y="130.5" width="6.0" height="17.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M25 130.5L42.0 130.5" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M42.0 130.5A17.0 17.0 0 0 1 25.0 147.5" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="322.0" y="130.5" width="6.0" height="17.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M325 130.5L342.0 130.5" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M342.0 130.5A17.0 17.0 0 0 1 325.0 147.5" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="143.0" y="151.5" width="17.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M160 154L160.0 171.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M160.0 171.0A17.0 17.0 0 0 1 143.0 154.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="200" y="151.5" width="17.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M200 154L200.0 171.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M200.0 171.0A17.0 17.0 0 0 0 217.0 154.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="34.0" y="151.5" width="16.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M50 154L50.0 170.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M50.0 170.0A16.0 16.0 0 0 1 34.0 154.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="65" y="121.5" width="17.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M65 124L65 107.0" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<path d="M65 107.0A17 17 0 0 1 82.0 124" fill="none" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="120.5" y="179.5" width="9.0" height="9.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<circle cx="125" cy="184" r="13" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<rect x="220.5" y="179.5" width="9.0" height="9.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<circle cx="225" cy="184" r="13" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<rect x="375" y="84" width="300" height="200" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="372.5" y="81.5" width="305" height="5" fill="#1d2624"/>
+<rect x="372.5" y="281.5" width="305" height="5" fill="#1d2624"/>
+<rect x="372.5" y="81.5" width="5" height="205" fill="#1d2624"/>
+<rect x="672.5" y="81.5" width="5" height="205" fill="#1d2624"/>
+<rect x="373.2" y="182.2" width="303.5" height="3.5" fill="#1d2624"/>
+<rect x="473.2" y="82.2" width="3.5" height="103.5" fill="#1d2624"/>
+<rect x="573.2" y="82.2" width="3.5" height="103.5" fill="#1d2624"/>
+<rect x="372.0" y="192.0" width="6.0" height="17.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M375 192.0L392.0 192.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M392.0 192.0A17.0 17.0 0 0 1 375.0 209.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="672.0" y="192.0" width="6.0" height="17.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M675 192.0L692.0 192.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M692.0 192.0A17.0 17.0 0 0 1 675.0 209.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="443.0" y="181.5" width="17.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M460 184L460.0 167.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M460.0 167.0A17.0 17.0 0 0 0 443.0 184.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="543.0" y="181.5" width="17.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M560 184L560.0 167.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M560.0 167.0A17.0 17.0 0 0 0 543.0 184.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="643.0" y="181.5" width="17.0" height="5" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M660 184L660.0 167.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M660.0 167.0A17.0 17.0 0 0 0 643.0 184.0" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="470.5" y="179.5" width="9.0" height="9.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="570.5" y="179.5" width="9.0" height="9.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<path d="M380 216.0L670 216.0" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="6 5"/>
+<path d="M125 297.0L225 297.0" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M225 297.0L216.0 292.7L216.0 301.3Z" fill="#1d2624"/>
+<path d="M225 297.0L125 297.0" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M125 297.0L134.0 301.3L134.0 292.7Z" fill="#1d2624"/>
+<path d="M475 297.0L575 297.0" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M575 297.0L566.0 292.7L566.0 301.3Z" fill="#1d2624"/>
+<path d="M575 297.0L475 297.0" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M475 297.0L484.0 301.3L484.0 292.7Z" fill="#1d2624"/>
+<rect x="258" y="332" width="11" height="11" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<text x="175" y="38" text-anchor="middle" font-size="17" font-weight="600">Walls ignore the columns</text>
+<text x="175" y="60" text-anchor="middle">Columns land in the way</text>
+<text x="43.0" y="219" text-anchor="middle" font-size="14" transform="rotate(-90 43.0 219)">Leftover strip</text>
+<text x="175" y="110.0" text-anchor="middle">Storage</text>
+<text x="120" y="249" text-anchor="middle">Meeting</text>
+<text x="255" y="249" text-anchor="middle">Workroom</text>
+<text x="525" y="38" text-anchor="middle" font-size="17" font-weight="600">Walls follow the columns</text>
+<text x="525" y="60" text-anchor="middle">Columns disappear into the walls</text>
+<text x="425" y="129" text-anchor="middle">Meeting</text>
+<text x="525" y="129" text-anchor="middle">Workroom</text>
+<text x="625" y="129" text-anchor="middle">Storage</text>
+<text x="525" y="249" text-anchor="middle">Open desks</text>
+<text x="175.0" y="317.0" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">20 ft bay</text>
+<text x="525.0" y="317.0" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">20 ft bay</text>
+<text x="278" y="343" text-anchor="start">Structural column</text>
+</svg>

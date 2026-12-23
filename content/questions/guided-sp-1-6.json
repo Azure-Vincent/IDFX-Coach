@@ -1,0 +1,364 @@
+[
+  {
+    "id": "SP-4601",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A real-estate office plans a row of closed rooms along its only window wall. Solid walls divide the rooms from the rest of the floor. Who loses daylight?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the people inside the closed rooms",
+        "rationale": "They are the ones who keep it. The windows are now inside their rooms."
+      },
+      {
+        "id": "b",
+        "text": "Only the people within a few feet of the row",
+        "rationale": "They lose it, but so does everyone deeper in the floor. Light cannot pass the solid walls."
+      },
+      {
+        "id": "c",
+        "text": "Everyone who works behind the row",
+        "rationale": "The windows are the only source of daylight, and the row stands between them and the rest of the floor."
+      },
+      {
+        "id": "d",
+        "text": "Nobody, if the closed rooms have large windows",
+        "rationale": "Large windows make the closed rooms brighter. The solid walls still stop the light there."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "One row of closed rooms takes the daylight from the whole floor behind it. That is why closed rooms often go on the inner side. A room at the window needs a strong reason.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4602",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A stationery design company needs a closed store for paper samples. Nobody works in it. The staff want to keep the daylight and the park view at their desks. The way to the exit stair must stay open. Which position is BEST?",
+    "exhibit": {
+      "file": "exhibits/guided-sp16-check-sample-store.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Plan of an office, 60 feet by 32 feet. Windows run along the bottom wall. The building core is at the top center. A main route crosses the plan below the core, from the entrance at the left to the exit stair at the right. Desks stand between the route and the windows, turned so that the windows are at the side. Four dashed positions: 1 is at the top right, between the core and the right wall, away from the windows. 2 is at the lower left, on the windows. 3 is at the lower center, on the windows. 4 is in the middle, across the main route below the core.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Position 1, beside the core",
+          "shape": {
+            "x": 480,
+            "y": 55,
+            "w": 130,
+            "h": 84
+          },
+          "rationale": "The store is off the window wall and off the route, and it needs no daylight."
+        },
+        {
+          "id": "2",
+          "label": "Position 2, lower left on the windows",
+          "shape": {
+            "x": 80,
+            "y": 246,
+            "w": 120,
+            "h": 105
+          },
+          "rationale": "It would take a stretch of the window wall for a store that needs no daylight."
+        },
+        {
+          "id": "3",
+          "label": "Position 3, lower center on the windows",
+          "shape": {
+            "x": 290,
+            "y": 251,
+            "w": 130,
+            "h": 105
+          },
+          "rationale": "It would block the best part of the view and cut the group of desks in two."
+        },
+        {
+          "id": "4",
+          "label": "Position 4, below the core",
+          "shape": {
+            "x": 285,
+            "y": 144,
+            "w": 130,
+            "h": 54
+          },
+          "rationale": "It stays away from the windows, but it closes the main route to the exit stair."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "1"
+    },
+    "explanation": "Two of the positions take the windows, and one blocks the route. Position 1 is beside the core, where a closed room does the least harm. The store loses nothing there.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4603",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A prosthetics school wants its casting room by the windows. Students there must match skin tones by daylight. The office staff work at computers all day. There is not enough window wall for both. What is the BEST plan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Offices at the windows, because closed rooms with a view are a reward",
+        "rationale": "Computer work does not depend on daylight, and the students would work without the light they need."
+      },
+      {
+        "id": "b",
+        "text": "Casting room at the windows, and offices inside with glass fronts",
+        "rationale": "The daily task that needs daylight gets it, and the offices still receive some borrowed light."
+      },
+      {
+        "id": "c",
+        "text": "No rooms at the windows, because closed rooms never belong there",
+        "rationale": "That turns a good habit into a rule. This room has a real daylight task."
+      },
+      {
+        "id": "d",
+        "text": "Split the wall evenly, so that neither group feels left out",
+        "rationale": "Equal shares look fair, but part of the students' work would still lack daylight."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Give the window wall first to the work that cannot be done without daylight. The offices still get light and a view through their glass fronts. Moving closed rooms inside is a good starting point, not a law.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Daylighting",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4604",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "In a travel agency, afternoon sun falls on the screens of staff who sit facing away from a tall window. They keep the blinds shut all day. Which change should the designer try FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turn the desks so the window is at the side of each screen",
+        "rationale": "The sun no longer shines straight onto the screens or into anyone's eyes, and the view stays."
+      },
+      {
+        "id": "b",
+        "text": "Move the staff to the inner side, and use the window for storage",
+        "rationale": "The glare is gone, but so are the daylight and the view."
+      },
+      {
+        "id": "c",
+        "text": "Turn the desks so that all of the staff face the window directly",
+        "rationale": "Now the bright window is behind each screen, and people look into the glare."
+      },
+      {
+        "id": "d",
+        "text": "Leave the blinds shut, and add more ceiling lights above the desks",
+        "rationale": "This accepts the problem and pays for electric light in place of daylight."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Good daylight needs control. With the window at the side, less glare reaches the screen or the eyes. Then add shades that staff can adjust. Closing off the window gives up the benefit to avoid the problem.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 225-226",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4605",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A coin-grading firm wants its desks inside the main daylight zone beside the windows. On this project, the lighting designer counts that zone as deep as the top of the window (the window head) is high. The window head is 8 feet above the floor, and the window wall is 45 feet long. How many square feet of floor are in the main daylight zone?",
+    "answer": {
+      "value": 360,
+      "unit": "square feet",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Depth of the zone: same as the window head height, 8 ft",
+      "Area: 45 ft × 8 ft = 360 sq ft"
+    ],
+    "explanation": "Taller windows send light deeper. Here the zone is a strip 8 feet deep along the windows. Desks inside it get the most daylight. Many energy rules also ask for lights in this strip to be controlled separately.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "page": "PDF p. 52",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "394",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4606",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A film subtitling company has one floor. The voice team reads lines aloud all day. The subtitle writers need quiet. Both teams want the window side, and there is room for both. The lead writer suggests a row of closed offices between the teams, from the core to the windows. What is the BEST response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agree, because closed offices are the strongest kind of barrier",
+        "rationale": "They would separate the noise, but the last office would take part of the window wall for good."
+      },
+      {
+        "id": "b",
+        "text": "Refuse, because two teams on one floor always share their noise",
+        "rationale": "That is not so. Distance, buffers and the layout can lower the disturbance a good deal."
+      },
+      {
+        "id": "c",
+        "text": "Move the writers to the inner side, where the quiet rooms belong",
+        "rationale": "This gives up the writers' daylight when there is window space for both teams."
+      },
+      {
+        "id": "d",
+        "text": "Put closets near the core, and a glass partition from there to the windows",
+        "rationale": "The closets and the glass separate the noise, and both teams keep the daylight."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Two ideas work together. A noisy group and a quiet group need a buffer between them. The solid part of the buffer needs no daylight, so it belongs on the inner side. Near the windows, glass carries the line on and lets light pass. Its gaps must be sealed, or voices will leak through.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Doors and Interior Glass",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 14, Control of Sound Transmission",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to achieve acoustic comfort in the contemporary office (GSA)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "page": "PDF p. 18-19",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

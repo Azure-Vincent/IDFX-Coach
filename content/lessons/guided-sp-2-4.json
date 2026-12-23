@@ -1,0 +1,205 @@
+[
+  {
+    "id": "L-SP.2.4",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "title": "Draw a first lighting layout",
+    "minutes": 9,
+    "why": "A guitar maker moves into a new shop with thirty bright, even ceiling lights. The maker still cannot see a hairline crack, because their own shadow falls across the bench. Customers walk past the best guitar without noticing it. There is plenty of light. It is not doing any particular job.",
+    "bigIdea": "Decide what each light is for (the room, the work or the thing to look at) before you decide where it goes.",
+    "newTerms": [
+      "ambient-light",
+      "task-light",
+      "accent-light",
+      "control-group"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.2.3",
+        "reason": "It shows how to read a ceiling plan. This lesson starts to draw one."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Three jobs for light",
+        "markdown": "Think of your living room at night. One lamp makes the room safe to cross. Another helps you read. A small one shines on a picture you love. You could not swap them.\n\nDesigners call these jobs layers:\n\n- [[ambient-light|Ambient light]] is soft, general light for the whole room.\n- [[task-light|Task light]] falls on the work: a desk, a counter, a bench.\n- [[accent-light|Accent light]] picks out a feature. It works by contrast, so the things around it must be less bright.\n\nWith good task light, the general light can be lower. That saves energy and makes the room calmer."
+      },
+      {
+        "heading": "Start with people, not with fixtures",
+        "markdown": "Take the furniture plan. Mark what people do in each place and what they should notice. Then add the layers one at a time.\n\nDo not begin with an even pattern of lights. It treats a path, a desk and a painting as if they were the same."
+      },
+      {
+        "heading": "Place each layer with care",
+        "markdown": "- **Ambient:** spread soft light over the room. Let some of it reach the walls and people's faces.\n- **Task:** put the light in front of the person or to the side. If it comes from behind, the body shades the work. Shield it, so that nobody sees the bare lamp.\n- **Accent:** aim at the feature from an angle, not straight into the eyes of visitors.\n\nCheck shiny things. A light can bounce off a screen or a glass case into someone's eyes."
+      },
+      {
+        "heading": "Decide which lights work together",
+        "markdown": "Lights that turn on or dim together form a [[control-group]]. Mark each group with a letter on the plan. Do not mix two layers in one group.\n\nNear windows, group the lights in rows parallel to the glass, because daylight fades with distance. Put switches by the door, where people come in."
+      },
+      {
+        "heading": "Then share the ceiling",
+        "markdown": "Lay your lights over the ceiling plan with the air, sprinklers and exit signs. Move what clashes. Show lights on walls on this plan too, so that every light and group is on one sheet. An elevation gives their height.\n\nLight for the way out is a separate matter. The codes decide where it is needed, and that it must work when the power fails. A mood setting may not leave a way out in the dark while people are in the building.\n\nThis is a first layout. A lighting designer or an engineer checks the light levels and the power."
+      }
+    ],
+    "picture": {
+      "caption": "One ceiling, three layers. Cover one kind of symbol and ask what the shop would lose.",
+      "exhibit": {
+        "file": "exhibits/guided-sp24-three-layers.svg",
+        "width": 700,
+        "height": 500,
+        "alt": "Reflected ceiling plan of a guitar maker's shop, 28 feet by 16 feet, with windows along the bottom wall. Dashed outlines show what is below: an instrument wall at the top and a workbench along the right wall. Ambient layer: six ceiling lights in two rows. The row by the windows is marked a, and the inner row is marked b. Task layer: one line light, marked c, runs above the back half of the workbench, in front of the person who works there. Accent layer: four aimed lights, marked d, point at the instrument wall. Lights with the same letter work together. An exit sign, sprinklers and a legend are also shown."
+      }
+    },
+    "example": {
+      "situation": "A calligraphy studio is 24 feet by 18 feet. Windows run along the north wall. Two long tables for writing stand in the middle, in rows parallel to the windows. A display of finished work hangs on the south wall. The door is in the west wall. The client asks for \"good light everywhere.\" How do you start?",
+      "steps": [
+        {
+          "do": "Mark the furniture plan. Writing happens at the two tables. The display should be noticed from the door.",
+          "why": "\"Good light everywhere\" becomes two clear needs and a general one."
+        },
+        {
+          "do": "Ambient: plan soft, general light that also reaches the walls, lower than at the tables.",
+          "why": "It lets people move and see faces, and it leaves room for the other layers to stand out."
+        },
+        {
+          "do": "Task: run a shielded line light above each table, along its full length, a little in front of the writers.",
+          "why": "The writers' heads do not get between the light and the paper."
+        },
+        {
+          "do": "Accent: aim a row of lights at the display on the south wall.",
+          "why": "It draws people in from the door and shows the texture of the paper."
+        },
+        {
+          "do": "Control groups: a for general light by the windows, b for general light farther in. Then c for the table by the windows, d for the inner table and e for the display.",
+          "why": "Lights near the windows and lights farther in get different amounts of daylight. The display can stay on when class is over."
+        },
+        {
+          "do": "Lay the plan over the ceiling plan. A sprinkler sits in the line of the inner table light. Shift the light, and tell the engineer.",
+          "why": "Sprinklers have their own rules, so the light is easier to move."
+        }
+      ],
+      "result": "The first layout has three layers, five control groups and one note for the engineer. You can explain every light in a few words. If you cannot say what a light is for, take it out."
+    },
+    "tryIt": {
+      "problem": "A hostel is making a reading room that stays open all night. The furniture plan shows:\n\n- four armchairs along the west wall, where guests read alone, often late\n- a long shared table in the center for maps and guidebooks\n- a painted sign from the old hotel on the north wall\n- windows along the east wall\n- the door in the south wall\n\nNo lights are drawn yet. After 11 p.m. there may be one reader and three guests asleep in their chairs.\n\nName a light for each layer. Suggest the control groups. The owner wants to save money. The idea is to leave out the reading lamps and make the ceiling lights brighter. What would go wrong?",
+      "hints": [
+        "Go through the list and ask what people do in each place, or what they should notice.",
+        "What does the one late reader need, and what do the sleepers need?",
+        "If the ceiling lights are the only lights by the armchairs, who else gets the light that the reader needs?"
+      ],
+      "solution": [
+        "**Ambient:** soft general light that also reaches the walls.",
+        "**Task:** a reading lamp beside each armchair, and a shielded light above the table.",
+        "**Accent:** aimed lights on the old sign.",
+        "**Control groups:** general lights by the windows, general lights farther in, the table and the sign. Each reading lamp gets its own switch, so one guest can read while others sleep. The way out keeps the light that the code asks for.",
+        "**The owner's idea:** bright ceiling lights would give the reader enough light, but they would also shine on the sleepers. General light cannot serve one chair. That is the job of task light."
+      ],
+      "answer": "Use soft general light, a lamp at each armchair and a shielded light above the table for the tasks, and aimed lights for the sign. Give each reading lamp its own switch, and separate the general lights near the windows. Do not trade the lamps for brighter ceiling lights, because one reader would light up everyone who sleeps."
+    },
+    "exam": {
+      "tested": "You may be asked which layer is missing, where a light should go for a task, or how to group lights on switches.",
+      "clues": [
+        "\"reading,\" \"writing\" or \"chopping\": task light.",
+        "\"stand out\" or \"draw attention\": accent light.",
+        "\"shadow on the work\": the light comes from behind.",
+        "\"near the windows\": a separate control group."
+      ],
+      "trap": "Solving every complaint with more light. Often the light is in the wrong place, or all of it does the same job.",
+      "memorize": "Ambient for the room, task for the work, accent for the feature. Task light from the front or the side.",
+      "lookUp": "Light levels, power limits and emergency lighting come from the codes and from the engineers. Do not guess them."
+    },
+    "takeaways": [
+      "Give every light a job: the room, the work or the feature.",
+      "Place task light so that the person's body does not shade the work.",
+      "Group lights by layer and by distance from the windows, then check the shared ceiling."
+    ],
+    "simpler": "Think about a small stage. First, soft light comes up, so nobody trips. That is the room. Then a light falls on the musician's page, so the notes can be read. That is the work. Last, one beam finds the singer, and everyone looks there. That is the feature.\n\nIf you turned all the lights to full, you would see everything and look at nothing.\n\nNow imagine that one switch ran the whole show. The singer could not begin in the dark. So each group has its own handle. A room is the same: three jobs, and a separate handle for each.",
+    "another": {
+      "situation": "An embroidery school has twelve places at shared tables. The stitches are tiny, and the students are between 16 and 80 years old. The designer plans one fixed task light in the ceiling above each place. In a trial, the older students ask for more light. The younger ones say that it is too strong. What should change?",
+      "steps": [
+        {
+          "do": "See what the complaints share. The work is the same, but the eyes are not.",
+          "why": "Age is one of the things that change how much light a person needs. One fixed level cannot suit everyone."
+        },
+        {
+          "do": "Move the task light from the ceiling to the table: a lamp on an arm that each student can move and dim.",
+          "why": "Each person sets the level and the angle."
+        },
+        {
+          "do": "Keep the ceiling for soft general light, and do not let it get too dark.",
+          "why": "If only the cloth is bright, the eyes tire each time a student looks up."
+        },
+        {
+          "do": "Show the lamps on the furniture plan, and an outlet at each place on the power plan.",
+          "why": "They are no longer on the ceiling, but they are part of the lighting. Every light must be on a drawing."
+        }
+      ],
+      "result": "The ceiling now does one job, and each student controls the other. Task light does not have to come from the ceiling. It has to reach the work at a level and an angle that suit the person."
+    },
+    "checkQuestionIds": [
+      "SP-5401",
+      "SP-5402",
+      "SP-5403"
+    ],
+    "laterCheckIds": [
+      "SP-5404",
+      "SP-5405",
+      "SP-5406"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224-226",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "page": "PDF p. 52",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Light Levels; Lighting Design Process; Daylighting",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "213, 391-392",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "394",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

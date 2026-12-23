@@ -1,0 +1,408 @@
+[
+  {
+    "id": "SP-4301",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "On the plan of a tax office, one wide path runs from the entrance past the waiting area and meeting rooms to the far exit. Narrow paths branch off it to groups of desks. What is the wide path called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Secondary circulation, because the desks come first",
+        "rationale": "Secondary circulation is the set of smaller paths that serve a few desks each."
+      },
+      {
+        "id": "b",
+        "text": "An exit stair, because it ends at the far exit",
+        "rationale": "The path leads to an exit, but it is not a stair. It is the route that people use all day."
+      },
+      {
+        "id": "c",
+        "text": "Primary circulation, because most people use it",
+        "rationale": "It links the entrance, the shared areas and the exits, and the smaller paths branch off it."
+      },
+      {
+        "id": "d",
+        "text": "A structural bay, because it crosses the whole floor",
+        "rationale": "A bay is the area between neighboring columns. It is not a path."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Primary circulation is the main route that links the entrance, the shared rooms and the ways out. Secondary circulation branches off it and serves a few desks or one room.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 40",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4302",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "Members of a coworking floor walk to the kitchen all day. Which marked place shows the circulation problem to fix FIRST?",
+    "exhibit": {
+      "file": "exhibits/guided-sp13-check-coworking.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "Plan of a coworking floor, 64 feet by 36 feet. A gray main route runs straight across the middle, from the entrance in the left wall to the exit stair in the right wall, with a short branch up to the kitchen at the upper right. Marker 1 is in a narrow gap between two pairs of team desks at the upper left, away from the route. Marker 2 is on the main route where it passes between two rows of quiet desks. The chairs of both rows stand on the route, back to back. Marker 3 is in open floor in front of the phone booths, below the route. Marker 4 is in open floor between the route and the lounge.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Marker 1, gap between team desks",
+          "shape": {
+            "x": 120,
+            "y": 107,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "Only the four people at these desks use this gap. A smaller path is right here."
+        },
+        {
+          "id": "2",
+          "label": "Marker 2, main route between quiet desks",
+          "shape": {
+            "x": 336,
+            "y": 189,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "Everyone who walks to the kitchen passes behind people who need quiet, and their chairs stand on the route."
+        },
+        {
+          "id": "3",
+          "label": "Marker 3, in front of the phone booths",
+          "shape": {
+            "x": 483,
+            "y": 261,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "People stop here for a booth, but this floor is beside the main route, not on it."
+        },
+        {
+          "id": "4",
+          "label": "Marker 4, open floor by the lounge",
+          "shape": {
+            "x": 109,
+            "y": 246,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "This is a short branch to one seating area. It crosses no work space."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "Look for the place where the most people pass through someone else's space. The main route cuts between two rows of quiet desks, and the chairs stand on it. Move the quiet desks away from the route. The other places serve only a few people.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4303",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A news agency's plan fits every room on the list. To save area, it has no corridor on the north side. Reporters reach the edit suites by walking through the interview studio, which is booked most of the day. What is the BEST response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a second door to the studio, so that people cross it faster",
+        "rationale": "People still cross the studio during interviews. A second door makes the shortcut official."
+      },
+      {
+        "id": "b",
+        "text": "Accept the plan, because the corridor area went into larger rooms",
+        "rationale": "Larger rooms are no gain here. A studio that is also a path cannot do its own job."
+      },
+      {
+        "id": "c",
+        "text": "Post a schedule, so that reporters know when the studio is free",
+        "rationale": "The edit suites are needed at all times. A schedule cannot take the place of a path."
+      },
+      {
+        "id": "d",
+        "text": "Draw the path to the edit suites first, and then refit the rooms",
+        "rationale": "The path needs its own floor area. Once it is drawn, the rooms can be resized around it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The saved area was not a real saving, because the interview studio pays for it all day. Circulation is part of the program. When it is missing, draw it and let the rooms adjust.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4304",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "On the plan of a drone test lab, four pairs of paths meet. The designer can remove one of these meetings now. Which one should it be?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trash carts cross the lunch room at noon, on the way to the back door",
+        "rationale": "Waste and food should not share a path, least of all while people eat."
+      },
+      {
+        "id": "b",
+        "text": "Visitors walk past a window that looks into the test hall",
+        "rationale": "They see the work and do not enter it. This meeting does some good."
+      },
+      {
+        "id": "c",
+        "text": "Visitors and engineers share the main route to the meeting room",
+        "rationale": "A shared main route is normal. Both groups walk the same way, and nobody's work is disturbed."
+      },
+      {
+        "id": "d",
+        "text": "Staff cross the lobby to reach the stair at the end of the day",
+        "rationale": "The lobby is a shared space. A few people who walk through it do not disturb its use."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Not every meeting of paths is a fault. Ask what each group carries and what the other is doing at that moment. Trash beside lunch is a health and comfort problem. The other three are harmless or even useful.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4305",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "Three small museums each need a different kind of main route. Match each need with the sketch that serves it best.",
+    "exhibit": {
+      "file": "exhibits/guided-sp13-later-patterns.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Three square sketches with the main route drawn as a thick band. Sketch 1: the band runs in one line from the left side to the right side, with small rooms above and below. Sketch 2: the band enters from the left and runs around all four sides of a central block. Sketch 3: four arms lead out from a round area in the middle, and there is a room in each corner.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Sketch 1",
+          "shape": {
+            "x": 25,
+            "y": 60,
+            "w": 200,
+            "h": 190
+          },
+          "rationale": "One line joins two ends. It is easy to follow, but going back means walking the same way."
+        },
+        {
+          "id": "2",
+          "label": "Sketch 2",
+          "shape": {
+            "x": 250,
+            "y": 60,
+            "w": 200,
+            "h": 190
+          },
+          "rationale": "The route goes around and returns to its start, so people do not need to turn back."
+        },
+        {
+          "id": "3",
+          "label": "Sketch 3",
+          "shape": {
+            "x": 475,
+            "y": 60,
+            "w": 200,
+            "h": 190
+          },
+          "rationale": "All of the arms meet in the middle, so one person there can greet and direct everyone."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "back",
+          "label": "Return without turning back"
+        },
+        {
+          "id": "desk",
+          "label": "One host sees every arrival"
+        },
+        {
+          "id": "line",
+          "label": "Walk from one end to the other"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "line": "1",
+        "back": "2",
+        "desk": "3"
+      }
+    },
+    "explanation": "A line joins two ends. A loop brings people back to the start with no need to turn around. A hub sends every route through one central place, so a host there sees everyone. No pattern is right for every building.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4306",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A chiropractic office has a fixed entrance, a fixed rear exit, and windows on one side. The designer has four half-finished plans. Which one has the soundest start?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treatment rooms take the windows, and the corridor will use whatever is left",
+        "rationale": "Leftover space rarely joins the two doors in a clear line. The path should come before the rooms."
+      },
+      {
+        "id": "b",
+        "text": "A main route joins the entrance and exit, and the rooms are fitted along it",
+        "rationale": "It starts from the two fixed doors, then draws the path that every room depends on."
+      },
+      {
+        "id": "c",
+        "text": "Each room is drawn at its ideal size, and the doors will be added at the end",
+        "rationale": "Doors decide how rooms meet the path. Adding them last often breaks a good layout."
+      },
+      {
+        "id": "d",
+        "text": "The furniture is complete in every room, but the rooms are not yet linked",
+        "rationale": "Furniture is the easiest part to change. It is too early to finish it when nothing connects."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Two ideas work together here. Start with what the building has fixed, which is the two doors. Then draw the main route between them, because each room has to connect to it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -60,7 +60,7 @@ Also required:
 ## Sources
 
 - Open every page you cite, on the day you cite it. View the page image for any table or figure.
-- Code values: 2021 IBC only from the code itself. Nothing from A117.1-2017, IPC, IRC, IECC or NFPA, which cannot be opened.
+- Code values: 2021 IBC only from the code itself. From A117.1-2017, only sections 304 and 305, which ICC publishes as a free sample. Nothing from IPC, IRC, IECC or NFPA, which cannot be opened.
 - The guidebook has known errors. Read the conflict log in `docs/stage-1/source-report.md` first, and report any new conflict.
 - PPI supports design topics only. Never take a code value from it.
 - Original wording, numbers, scenes and drawings. Never copy or closely follow a source.

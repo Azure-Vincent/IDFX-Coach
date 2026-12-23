@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 456" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="456" fill="#fff"/>
+<rect x="70" y="40" width="560" height="308" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="64.4" y="34.4" width="571.2" height="11.2" fill="#1d2624"/>
+<rect x="64.4" y="342.4" width="571.2" height="11.2" fill="#1d2624"/>
+<rect x="64.4" y="34.4" width="11.2" height="319.2" fill="#1d2624"/>
+<rect x="624.4" y="34.4" width="11.2" height="319.2" fill="#1d2624"/>
+<rect x="140" y="34.4" width="112" height="11.2" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M140 40L252 40" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="448" y="34.4" width="112" height="11.2" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M448 40L560 40" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="64.4" y="166" width="11.2" height="44.8" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M70 166L114.8 166.0" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M114.8 166.0A44.8 44.8 0 0 1 70.0 210.8" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="182" y="124" width="56" height="56" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<rect x="200.9" y="100.9" width="18.2" height="18.2" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="200.9" y="184.9" width="18.2" height="18.2" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="322" y="124" width="56" height="56" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<rect x="340.9" y="100.9" width="18.2" height="18.2" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="340.9" y="184.9" width="18.2" height="18.2" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="462" y="124" width="56" height="56" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<rect x="480.9" y="100.9" width="18.2" height="18.2" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="480.9" y="184.9" width="18.2" height="18.2" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<path d="M280 342.4L280 278L532 278L532 342.4" fill="none" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="8 5"/>
+<rect x="315.0" y="308.8" width="182" height="30.8" fill="#efe9dc" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M70 400L110 400" fill="none" stroke="#1d2624" stroke-width="6"/>
+<path d="M230 400L270 400" fill="none" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M396 400L436 400" fill="none" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="8 5"/>
+<rect x="70" y="428" width="40" height="11" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M70 433.5L110 433.5" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M236 424L258 424" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<path d="M258 424A22 22 0 0 1 236 446" fill="none" stroke="#7b8984" stroke-width="1.4"/>
+<rect x="540.0" y="404" width="56.0" height="6" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="596.0" y="404" width="56.0" height="6" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<text x="406" y="329.8" text-anchor="middle" font-size="14">Guard desk</text>
+<text x="70" y="376" text-anchor="start" font-weight="600">Office legend</text>
+<text x="120" y="405" text-anchor="start" font-size="14">Cut wall</text>
+<text x="280" y="405" text-anchor="start" font-size="14">Edge below</text>
+<text x="446" y="405" text-anchor="start" font-size="14">Item above</text>
+<text x="120" y="439" text-anchor="start" font-size="14">Window</text>
+<text x="280" y="439" text-anchor="start" font-size="14">Door and swing</text>
+<text x="540" y="399" text-anchor="middle" font-size="14">0</text>
+<text x="652" y="399" text-anchor="middle" font-size="14">8 ft</text>
+</svg>

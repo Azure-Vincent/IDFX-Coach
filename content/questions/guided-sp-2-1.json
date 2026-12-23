@@ -1,0 +1,371 @@
+[
+  {
+    "id": "SP-5101",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The owner of a golf shop asks, \"How much space is there between the counter and the shelves, and where is the door?\" Which drawing answers this best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A floor plan, seen from above",
+        "rationale": "It shows where walls, doors and furniture stand, and how far apart they are."
+      },
+      {
+        "id": "b",
+        "text": "A perspective from the entrance",
+        "rationale": "It gives a feeling for the room, but distances shrink as they go back."
+      },
+      {
+        "id": "c",
+        "text": "An interior elevation of one wall",
+        "rationale": "It shows what is on that wall. It does not show the floor in front of it."
+      },
+      {
+        "id": "d",
+        "text": "A finish schedule for the shop",
+        "rationale": "It lists the materials for each surface. It does not show any distances."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A question about places and distances on the floor is a question for a floor plan. Name the question first, and the drawing follows.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Plans; Sections; Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-5102",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "On a sheet for a knitting shop, this drawing has the title \"Interior elevation.\" The title is wrong. The drawing is a section. Which part of the drawing proves it?",
+    "exhibit": {
+      "file": "exhibits/guided-sp21-check-knitting.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "A drawing with the title Interior elevation: knitting shop. The floor, the ceiling and the walls at both sides are thick, solid black bands, and a solid black block hangs below the ceiling. Inside this frame, a shelf unit with four shelves stands against the left side, and a counter stands on the floor. A dimension at the right gives a height of 9 feet. Four parts can be selected: 1, the shelf unit; 2, the solid black ceiling and the block below it; 3, the counter; 4, the height dimension.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Part 1, the shelf unit",
+          "shape": {
+            "x": 160,
+            "y": 148,
+            "w": 87,
+            "h": 182
+          },
+          "rationale": "Shelves can appear in an elevation and in a section. They do not settle the question."
+        },
+        {
+          "id": "2",
+          "label": "Part 2, the solid black ceiling and block",
+          "shape": {
+            "x": 258,
+            "y": 60,
+            "w": 192,
+            "h": 57
+          },
+          "rationale": "Solid black shows what the drawing cuts through. An interior elevation usually shows the floor, walls and ceiling only as an outline."
+        },
+        {
+          "id": "3",
+          "label": "Part 3, the counter",
+          "shape": {
+            "x": 336,
+            "y": 235,
+            "w": 99,
+            "h": 94
+          },
+          "rationale": "A counter can stand in front of a wall in either drawing."
+        },
+        {
+          "id": "4",
+          "label": "Part 4, the height of 9 feet",
+          "shape": {
+            "x": 540,
+            "y": 160,
+            "w": 90,
+            "h": 78
+          },
+          "rationale": "Both kinds of drawing can carry heights."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "A section is a cut through the room, so it shows the floor, walls and ceiling as solid, heavy shapes. An interior elevation looks straight at one wall and usually shows only an outline around it. Shelves, counters and heights can appear in both.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Plans; Sections; Elevations",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-5103",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A seminary's committee asks whether the new dining hall will feel \"too much like a hotel.\" Few of its members can read technical drawings. What should the designer show them NEXT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A floor plan, with every dimension and all of the furniture",
+        "rationale": "More detail on a plan answers other questions. The committee cannot see the mood from above."
+      },
+      {
+        "id": "b",
+        "text": "The finish schedule, so that they can read the name of each material",
+        "rationale": "A list of names is even harder to picture than a plan."
+      },
+      {
+        "id": "c",
+        "text": "A section with the height of every beam, light and window",
+        "rationale": "This helps with height, but people who do not read drawings may still not see the room."
+      },
+      {
+        "id": "d",
+        "text": "A perspective from the entrance, with the main materials shown",
+        "rationale": "It shows the room as a visitor would see it, which is what the committee is asking about."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The committee's question is about a feeling. A view at eye level answers it, and people need no training to read it. Real samples of the materials beside it would help even more.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Plans; Sections; Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-5104",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "The owner of a fencing hall has the floor plan and the furniture plan. Now the designer adds this section, with four dimensions marked. Which one can the owner NOT learn from the two plans?",
+    "exhibit": {
+      "file": "exhibits/guided-sp21-later-fencing.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "A section cut along a building. A fencing hall with a high ceiling fills most of the length. At the right end is a lounge with a lower ceiling and a bench. Four dimensions are marked. 1 is the length of the building. 2 is the distance along the hall from the left wall to a door. 3 is the height from the floor to the low ceiling of the lounge. 4 is the length of the bench.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Dimension 1, length of the building",
+          "shape": {
+            "x": 334,
+            "y": 317,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "A floor plan shows the full length of the building."
+        },
+        {
+          "id": "2",
+          "label": "Dimension 2, wall to door",
+          "shape": {
+            "x": 156,
+            "y": 186,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "A floor plan shows where the door stands along the wall."
+        },
+        {
+          "id": "3",
+          "label": "Dimension 3, floor to low ceiling",
+          "shape": {
+            "x": 485,
+            "y": 248,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "Looking down from above, you cannot see how high a ceiling is. The section shows it."
+        },
+        {
+          "id": "4",
+          "label": "Dimension 4, length of the bench",
+          "shape": {
+            "x": 546,
+            "y": 238,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "A furniture plan or a floor plan shows how long the bench is."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "A plan looks down, so it shows lengths and positions on the floor. The building, the door and the bench are all there. A plan does not show heights unless somebody writes them in a note. That is what the section adds.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Plans; Sections; Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-5105",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A letter-carving studio is at its first design meeting. The designer has three rough ideas and wants the owner to argue with them. An assistant offers to turn each idea into a finished image that looks like a photo. What is the BEST way to show the ideas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finished images of all three, because a clear picture gets the best comments",
+        "rationale": "A polished image looks decided. The owner may talk about the color of a lamp and not about the idea."
+      },
+      {
+        "id": "b",
+        "text": "Loose sketches of all three, because rough drawings invite comments",
+        "rationale": "They look open to change, and the owner can compare the ideas on equal terms."
+      },
+      {
+        "id": "c",
+        "text": "A finished image of the best idea, and loose sketches of the other two",
+        "rationale": "The finished one would win because of its drawing, whatever the idea is worth."
+      },
+      {
+        "id": "d",
+        "text": "Dimensioned elevations of all three, because sizes prevent misunderstandings",
+        "rationale": "The ideas are still rough. Exact sizes answer a question that nobody has asked yet."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Match the drawing to the stage. When you want comments, use a drawing that looks unfinished. Show every option in the same way, or the owner will compare the drawings and not the ideas.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-5106",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A perfume bar asks for a test fit of an empty floor by Monday, to decide about the lease. The owner also mentions \"nice drawings.\" Which set should the designer prepare?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rendered perspectives of every room, because they impress people most",
+        "rationale": "They take time and suggest that decisions have been made. They do not show whether the program fits."
+      },
+      {
+        "id": "b",
+        "text": "A full set of elevations and details, so nothing is left open",
+        "rationale": "There is nothing to detail yet. The layout itself is still a question."
+      },
+      {
+        "id": "c",
+        "text": "A scaled plan with main rooms, paths and key furniture, and a quick sketch",
+        "rationale": "The plan answers the lease question. The sketch gives the owner a first feeling for the place."
+      },
+      {
+        "id": "d",
+        "text": "A finish plan and samples, because materials take the longest to choose",
+        "rationale": "Finishes can wait. They do not help anyone decide whether to sign."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Two ideas meet: a test fit asks whether the program works on this floor, and each drawing answers one kind of question. So the plan does the main work, and one quick sketch is enough for the mood.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Plans; Sections; Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

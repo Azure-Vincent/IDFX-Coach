@@ -1,0 +1,416 @@
+[
+  {
+    "id": "SP-4201",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A coin dealer's architect says, \"The bays in this building are 30 feet by 25 feet.\" What does this tell the interior designer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The largest room that the building code lets the dealer build",
+        "rationale": "The code sets no such limit here. A bay describes the structure, and a room may cover several bays."
+      },
+      {
+        "id": "b",
+        "text": "How far apart the building's columns stand in each direction",
+        "rationale": "A bay is the area between neighboring columns, so its size gives the spacing both ways."
+      },
+      {
+        "id": "c",
+        "text": "How much weight each part of the floor can safely carry",
+        "rationale": "That is the floor's load capacity. It comes from the engineer, not from the size of the bay."
+      },
+      {
+        "id": "d",
+        "text": "The size of the windows and the wall panels between them",
+        "rationale": "Windows often line up with the columns, but the bay is not a window measurement."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A structural bay is the area between neighboring columns. Its size tells you early which rooms will fit between columns, and where walls can hide them. It does not tell you how much weight the floor can hold.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4202",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "An esports club needs a tournament room where every seat can see one screen. The route from the entrance to the exit stair must stay open. The four positions are the same size. Which one is BEST?",
+    "exhibit": {
+      "file": "exhibits/guided-sp12-check-tournament.svg",
+      "width": 700,
+      "height": 350,
+      "alt": "Floor plan, 90 feet wide and 54 feet deep. Four columns stand inside it, 30 feet apart from left to right and 18 feet apart from top to bottom. A gray main route runs along the lower part of the plan, from the entrance in the left wall to the exit stair in the right wall. Four dashed rectangles of equal size show possible room positions. A is at the upper left with its long side running left to right. It lies above the upper row of columns and holds no column. B is at the lower left, centered on a column. C is turned, with its long side running up and down, and a column stands inside it. D is at the lower right. It holds no column, but the route passes through it.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Position A, upper left",
+          "shape": {
+            "x": 36,
+            "y": 46,
+            "w": 122,
+            "h": 75
+          },
+          "rationale": "The room lies inside one bay, with its long side along the 30-foot side. Its inside is clear, and the route stays open."
+        },
+        {
+          "id": "B",
+          "label": "Position B, lower left",
+          "shape": {
+            "x": 104,
+            "y": 172,
+            "w": 122,
+            "h": 75
+          },
+          "rationale": "A column stands in the middle of this room and would block part of the view of the screen."
+        },
+        {
+          "id": "C",
+          "label": "Position C, upper right, turned",
+          "shape": {
+            "x": 268,
+            "y": 59,
+            "w": 75,
+            "h": 122
+          },
+          "rationale": "Turned this way, the room is 26 feet deep and crosses a row of columns. One of them stands inside."
+        },
+        {
+          "id": "D",
+          "label": "Position D, lower right",
+          "shape": {
+            "x": 318,
+            "y": 214,
+            "w": 122,
+            "h": 75
+          },
+          "rationale": "No column stands inside, but the room closes the route from the entrance to the exit stair."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "Compare the room with the bay. Its 26-foot side fits the 30-foot side of a bay, and its 16-foot side fits the 18-foot side. So it can sit inside one bay without a column. Positions A and D do that. Position D closes the route, which leaves A.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4203",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "An animation studio plans a corridor 8 feet wide, although 5 feet would be enough. One corridor wall runs 2 feet away from a row of columns, so each column stands alone inside the corridor. Nothing else fixes the place of this wall. What is the BEST change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wrap each column in bright padding, so that people notice it in time",
+        "rationale": "Padding makes a bump softer. The columns still stand in everybody's way."
+      },
+      {
+        "id": "b",
+        "text": "Widen the corridor by 2 feet on the side away from the columns",
+        "rationale": "The path grows, but so does the floor area it takes, and the columns still stand in it."
+      },
+      {
+        "id": "c",
+        "text": "Move the wall onto the column line, so that the columns become part of it",
+        "rationale": "The wall is the part that can move. The corridor is then about 6 feet wide, and no column stands alone in it."
+      },
+      {
+        "id": "d",
+        "text": "Ask an engineer to move the columns back into the line of the wall",
+        "rationale": "The columns hold up the building. A new wall is far easier to move than they are."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A column in a path is a nuisance. A column in a wall is hardly noticed. New walls are flexible and columns are not, so let the walls come to the columns. The corridor is now about 6 feet wide. A column may be thicker than the wall and stick out a few inches, so check the width that is left. Here 5 feet is enough.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4204",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A tile company plans a sample cabinet on an upper floor. Full, it weighs 3,600 pounds. Its base is 6 feet long and 3 feet wide. For this exercise, treat the weight as spread evenly over the base. How many pounds rest on each square foot under the cabinet?",
+    "answer": {
+      "value": 200,
+      "unit": "pounds per square foot",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Base area: 6 ft × 3 ft = 18 sq ft",
+      "Load: 3,600 lb ÷ 18 sq ft = 200 lb per sq ft"
+    ],
+    "explanation": "Divide the weight by the area it stands on. A designer uses this sum as a warning, not as an approval. If the floor was designed for 100 pounds per square foot, give the weight, size and position to a structural engineer before you place the cabinet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4205",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A column stands in the middle of a sushi restaurant's dining room. It cannot be moved, and its size cannot change. The draft plan leaves it alone in the open space between the tables. Servers carry trays past it on both sides. Which change is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paint the column a dark color, so guests notice it less",
+        "rationale": "A column that is hard to see is easier to walk into. The service path is still split around it."
+      },
+      {
+        "id": "b",
+        "text": "Turn all of the tables to a 45-degree angle, to face away from it",
+        "rationale": "This wastes floor area, and the column still stands in the path of the servers."
+      },
+      {
+        "id": "c",
+        "text": "Add a second, false column, so that the first looks planned",
+        "rationale": "This might look balanced, but it takes more floor from a busy room and adds something else to avoid."
+      },
+      {
+        "id": "d",
+        "text": "Build a row of booths along the column line, so it ends one of them",
+        "rationale": "The column becomes the end of something useful. The paths beside the booths are then clear."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "You cannot remove the column, so give it a job. When it lines up with a booth, a counter or a partition, it no longer stands in a path. Hiding it with color does nothing for the servers.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4206",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A pharmacy school is planning a training suite on an upper floor. Place each room in the zone that gives it what it needs. Use each zone once.",
+    "exhibit": {
+      "file": "exhibits/guided-sp12-later-pharmacy.svg",
+      "width": 700,
+      "height": 450,
+      "alt": "Plan of an upper floor suite, 62 feet by 32 feet, with a route across the middle, a building core at the top center, three columns along the lower edge of the route, and windows along the bottom wall. A note says the floor holds 100 pounds per square foot, except in a strip to the right of the core, which holds 150. Water and drain pipes stand beside the right column. Four dashed zones. Zone 1, lower left, is 27 feet by 11 feet with no columns. Zone 2 is in the stronger strip beside the core. Zone 3, lower right, is beside the pipes. Zone 4, upper left, has no windows, pipes or stronger floor.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Zone 1, lower left, 27 by 11 feet, no columns",
+          "shape": {
+            "x": 60,
+            "y": 230,
+            "w": 270,
+            "h": 110
+          },
+          "rationale": "The class needs one wide area without columns. This is the only zone that is wide enough."
+        },
+        {
+          "id": "2",
+          "label": "Zone 2, beside the core, floor marked 150 pounds per square foot",
+          "shape": {
+            "x": 412,
+            "y": 55,
+            "w": 110,
+            "h": 70
+          },
+          "rationale": "Full file shelves are heavy. The drawing marks this strip as the stronger floor."
+        },
+        {
+          "id": "3",
+          "label": "Zone 3, lower right, beside the water and drain pipes",
+          "shape": {
+            "x": 510,
+            "y": 225,
+            "w": 130,
+            "h": 115
+          },
+          "rationale": "Sinks need water and a drain, and this zone is beside the pipes at the column."
+        },
+        {
+          "id": "4",
+          "label": "Zone 4, upper left, no windows or pipes",
+          "shape": {
+            "x": 70,
+            "y": 55,
+            "w": 120,
+            "h": 70
+          },
+          "rationale": "The office has no special need, so it can take the zone that is left."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "files",
+          "label": "Full file shelves"
+        },
+        {
+          "id": "class",
+          "label": "Class for 12"
+        },
+        {
+          "id": "office",
+          "label": "Tutor's office"
+        },
+        {
+          "id": "lab",
+          "label": "Practice lab, sinks"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "class": "1",
+        "files": "2",
+        "lab": "3",
+        "office": "4"
+      }
+    },
+    "explanation": "Look for the room with the fewest choices. Sinks need the pipes, full shelves need the stronger floor, and the class needs a wide area without columns. The office would work almost anywhere, so it goes last.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

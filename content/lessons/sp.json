@@ -83,7 +83,7 @@
       "result": "The plan has a clear route to both stairs, daylight for the people who stay longest, quiet testing rooms, and one item to confirm: the floor capacity under the archive. Every program space stayed. Only the order of decisions changed."
     },
     "commonTrap": "Planning the attractive rooms first and treating circulation as whatever space is left. That is how routes end up through lockable rooms, around columns, or into dead ends. Draw the route to the exits early, then defend it each time a room or a piece of furniture moves.",
-    "editionNote": "Turning space changed between editions. A117.1-2017 uses a 67 inch circle for new construction and allows 60 inches for existing buildings, while the ADA Standards use 60 inches. Clear floor space also grew longer for new construction. Figures drawn for older editions may show the smaller sizes, so read the size in the supplied A117.1-2017 text. The ADA value was read in section 304.3.1 of the 2010 Standards. The A117.1 values come from a guidebook and have not yet been checked against A117.1-2017 itself.",
+    "editionNote": "Turning space changed between editions. A117.1-2017 uses a 67 inch circle for new construction and allows 60 inches for existing buildings, while the ADA Standards use 60 inches. Clear floor space also grew longer for new construction. Figures drawn for older editions may show the smaller sizes, so read the size in the supplied A117.1-2017 text. The ADA value was read in section 304.3.1 of the 2010 Standards. The A117.1 values were read in ICC's sample pages of the 2017 edition, sections 304.3.1.1 and 304.3.1.2.",
     "diagram": {
       "file": "exhibits/lesson-sp1-floor-zoning.svg",
       "width": 700,
@@ -100,7 +100,9 @@
         "code": "ICC A117.1",
         "edition": "2017",
         "section": "304 Turning Space",
-        "statement": "Circular turning space is at least 67 inches in diameter for new construction, with 60 inches allowed for existing buildings."
+        "statement": "Circular turning space is at least 67 inches in diameter for new construction, with 60 inches allowed for existing buildings.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
       },
       {
         "code": "ADA Standards for Accessible Design",
@@ -234,7 +236,12 @@
         "openedOn": "2026-12-22"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Facts checked against the cited pages. The turning space sizes, open until now, were read in ICC's sample pages of A117.1-2017."
+    }
   },
   {
     "id": "L-SP.2",

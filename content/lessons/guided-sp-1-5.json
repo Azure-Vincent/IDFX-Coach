@@ -1,0 +1,191 @@
+[
+  {
+    "id": "L-SP.1.5",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Group by relationship",
+    "minutes": 8,
+    "why": "A hospice family center has a quiet room for bad news. On the plan, it shares a wall with the children's play corner. Every room is the right size. The two should never have been neighbors.",
+    "bigIdea": "Decide what sits next to what by asking who works together, who makes noise and who needs privacy.",
+    "newTerms": [
+      "bubble-diagram",
+      "adjacency-matrix",
+      "acoustic-zoning"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.2.2",
+        "reason": "It shows how to record which rooms need to be close. This lesson turns that record into a plan."
+      },
+      {
+        "lessonId": "L-SP.1.3",
+        "reason": "It draws the main route that the groups of rooms will share."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Ask three questions about every room",
+        "markdown": "At a family party, you put the cooks near the kitchen, the loud cousins in the yard, and the sleeping baby upstairs. You have sorted people by contact, noise and privacy.\n\nAsk the same about rooms:\n\n- **Contact:** who, or what, goes back and forth? How often?\n- **Noise:** does it make noise, need quiet, or neither?\n- **Privacy:** may anyone walk in, or only some people?\n\nAsk the people who do the work. They know which trips they make every day."
+      },
+      {
+        "heading": "From links to zones",
+        "markdown": "An [[adjacency-matrix]] lists each pair of rooms and how close they should be. A [[bubble-diagram]] draws the same links as circles and lines. Neither one is a floor plan.\n\nNext, look for groups. Rooms with strong links to each other form a cluster. Place whole clusters on the base plan first, then sort out the rooms inside them. It is much easier to move four clusters than twenty rooms."
+      },
+      {
+        "heading": "Zone from public to private",
+        "markdown": "Most buildings get more private as you go in. The entrance and lobby are open to all. Meeting rooms come next. Staff areas and records lie deeper.\n\nCheck it by walking. A visitor should not pass a private place to reach a public one."
+      },
+      {
+        "heading": "Keep noise away from quiet",
+        "markdown": "[[acoustic-zoning|Acoustic zoning]] means planning the noisy rooms together, away from the quiet ones. Kitchens, copy areas, meeting rooms and play spaces go on one side. Focus work, exam rooms and rest go on the other.\n\nDistance alone in an open room does less than people expect. So put something between them: closets, storage or a corridor. Avoid doors that face each other. Do this before you pay for special walls."
+      },
+      {
+        "heading": "When two needs pull apart",
+        "markdown": "Some rooms need to be close and also need to be separate. Privacy is a limit, not a wish: meet it in every version. Then rank the other reasons. This is a working order, not a published rule:\n\n1. **Safety:** a lifeguard must see the shallow end of the pool.\n2. **The most frequent trips:** a cook goes to the pantry thirty times a day.\n3. **Comfort:** a writer would like less noise.\n\nThen look for a plan that serves both. Two rooms can be a few steps apart with a closet between them. A window with a counter can link two zones and still keep people out."
+      }
+    ],
+    "picture": {
+      "caption": "The links on the left became the zones on the right. The dotted line, keep apart, became a storage wall and some distance.",
+      "exhibit": {
+        "file": "exhibits/guided-sp15-links-to-zones.svg",
+        "width": 700,
+        "height": 430,
+        "alt": "Two drawings side by side. Left, circles joined by lines. A double line, must be close, joins reception and meeting. Single lines, helpful, join meeting to the team area, meeting to the break room, and the team area to the focus desks. A dotted line, keep apart, joins the break room and the focus desks. Right, a plan 40 feet by 32 feet in three bands. The left band, lively, holds the meeting room, reception and break room. The middle band, mixed, is the team area. The right band, quiet, holds the focus desks. A storage wall with an opening stands between the middle and right bands as a buffer. The entrance leads into reception, and the second way out leads from the team area, so nobody has to walk past the focus desks to leave."
+      }
+    },
+    "example": {
+      "situation": "A translation bureau rents one floor. The program lists a lobby, a client meeting room, a kitchen, supply closets and a shared reference library. It also lists a mailing team, whose machines print and stamp envelopes all day, and a quiet room for written translation. Written translators use the library every hour. The mailing team uses it once a week. How do you group these rooms?",
+      "steps": [
+        {
+          "do": "Mark the contact. The strongest link is between the written translators and the library, every hour.",
+          "why": "Frequent trips cost the most time, so this pair should be neighbors."
+        },
+        {
+          "do": "Mark the noise. The mailing team and the kitchen both make noise. The written translators need quiet.",
+          "why": "Both teams work with paper, so they look alike on a list. Their noise is opposite."
+        },
+        {
+          "do": "Mark the privacy. Clients see the lobby and the meeting room only.",
+          "why": "Documents on translators' desks are private, so clients should not walk past them."
+        },
+        {
+          "do": "Form clusters: lobby with meeting room, mailing team with kitchen, and written translators with library.",
+          "why": "Three clusters are easier to place than six rooms."
+        },
+        {
+          "do": "Put the client cluster at the entrance, the loud cluster next, and the quiet one at the far end. Put the supply closets between the loud and quiet clusters.",
+          "why": "The closets need no quiet, so they make a good buffer."
+        }
+      ],
+      "result": "Clients stay near the entrance. The mailing team and the kitchen share the lively middle. The written translators have the quiet end, with the library beside them and the closets as a shield."
+    },
+    "tryIt": {
+      "problem": "A chocolate company plans an office with these rooms:\n\n- a lobby with a tasting counter that is open to visitors\n- a packing room, where machines are loud. Couriers come in through the lobby and collect boxes there six times a day\n- an accounts team, which works quietly at desks and visits the packing room once a month\n- a recipe lab, where the work is secret\n- a file room for the secret recipes, used every day by the recipe lab\n- supply closets\n\nThe owner would like a window between the lobby and the recipe lab, \"so that visitors can see something.\"\n\nName the two strongest links. List the rooms from the entrance to the most private end. Then answer the owner.",
+      "hints": [
+        "Who goes back and forth every day, and between which places?",
+        "Which room should the couriers reach without passing anything private?",
+        "Which room needs quiet, and what could stand between it and the machines?",
+        "Is the privacy of the recipe lab a wish or a limit?"
+      ],
+      "solution": [
+        "**Strong links:** the recipe lab with the file room (every day), and the packing room with the lobby, where the couriers come in (six times a day).",
+        "**Noise:** the packing room is loud, and the accounts team needs quiet. They seldom meet, so they can be apart. Put the supply closets between them.",
+        "**Privacy:** the recipe lab and the file room go deepest, where no visitor or courier passes.",
+        "**Order:** lobby, packing room, supply closets, accounts team, recipe lab, file room.",
+        "**The owner's window:** the lab is secret, so the answer for that room is no. Offer a window into the packing room, which is next to the lobby and has nothing to hide."
+      ],
+      "answer": "The strong links are the lab with the file room, and the packing room with the lobby. From the entrance: lobby, packing room, supply closets, accounts team, recipe lab, file room. The lab stays closed to view. Visitors can watch the packing instead."
+    },
+    "exam": {
+      "tested": "You may be given a list of needs, a matrix or a plan. The question may ask which rooms belong together, which should be apart, or where one room fits best.",
+      "clues": [
+        "\"many times a day\" is a stronger link than \"once a week.\"",
+        "\"confidential,\" \"records\" or \"staff only\": deep in the plan.",
+        "\"quiet,\" \"recording\" or \"exam\": check every shared wall.",
+        "Storage, closets and corridors next to a quiet room are often a good sign."
+      ],
+      "trap": "Putting two rooms together because their names or teams are alike. Ask how often people go between them and how each one sounds.",
+      "memorize": "Three questions: contact, noise, privacy. Privacy is met in every version. After that, this lesson's working order is safety, the most frequent trips, then comfort.",
+      "lookUp": "Nothing here comes from a code table. Read the stem for three facts: how often, how loud, and who may enter."
+    },
+    "takeaways": [
+      "Sort rooms by contact, noise and privacy before you place them.",
+      "Place clusters first, then the rooms inside each cluster.",
+      "When a link and a conflict join the same two rooms, keep them close with a buffer between them."
+    ],
+    "simpler": "Think about how you unpack groceries. Milk and butter go together in the fridge, because they need the same cold. Coffee and filters sit side by side, because you use them together. Bleach stays far from the bread, because one could spoil the other. Your medicine goes on a high shelf, where a child cannot reach it.\n\nYou have asked four things: what needs the same conditions, what is used together, what must stay apart, and who may reach it.\n\nRooms are no different. Put each one beside its helpers, away from whatever would spoil it, and as deep in the building as its secrets require.",
+    "another": {
+      "situation": "A dog-training school wants a plan for a training hall, a client classroom, an office for private talks with owners, and a kennel for four dogs. The trainers move dogs from the kennel to the hall every half hour. Barking upsets the class next door. The client asks for the kennel to be as far from the hall as possible. Do you agree?",
+      "steps": [
+        {
+          "do": "Look at the reason behind the request. The client wants less noise in the classroom.",
+          "why": "The problem is noise in one room. The request talks about a different room."
+        },
+        {
+          "do": "Check the contact. Dogs go between the kennel and the hall every half hour.",
+          "why": "Moving them apart would add a long walk to the most frequent trip."
+        },
+        {
+          "do": "Group by noise. The hall and the kennel are both loud, so they can be neighbors.",
+          "why": "Loud next to loud does little harm."
+        },
+        {
+          "do": "Move the classroom and the private office to the other side, with storage between.",
+          "why": "The quiet rooms now have distance and a buffer."
+        }
+      ],
+      "result": "You keep the kennel beside the hall and move the classroom away from both. The client gets a quieter class, and the trainers keep a short walk. Solve the reason, not the words of the request."
+    },
+    "checkQuestionIds": [
+      "SP-4501",
+      "SP-4502",
+      "SP-4503"
+    ],
+    "laterCheckIds": [
+      "SP-4504",
+      "SP-4505",
+      "SP-4506"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 14, Room Geometry and Planning Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 34-35",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to achieve acoustic comfort in the contemporary office (GSA)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "page": "PDF p. 18-19",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 3,
+      "accuracy": 4,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the practice problem left out a fact that its solution needed. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

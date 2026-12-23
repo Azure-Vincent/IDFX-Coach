@@ -1,0 +1,349 @@
+[
+  {
+    "id": "SP-4701",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A soap shop's new packing table measures 6 feet by 3 feet. The owner says, \"Then it needs 18 square feet.\" What has the owner left out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The space for people to stand, move and pass around the table",
+        "rationale": "A table is no use without the floor beside it. Its clearance is often larger than the table."
+      },
+      {
+        "id": "b",
+        "text": "The space for the soap boxes that are stored under the table",
+        "rationale": "Boxes under the table fit inside the 18 square feet that it already covers."
+      },
+      {
+        "id": "c",
+        "text": "The thickness of the table top and the height of its four legs",
+        "rationale": "These matter when you choose the table. They do not add floor area on a plan."
+      },
+      {
+        "id": "d",
+        "text": "The extra area that the building code adds to each piece of furniture",
+        "rationale": "No such general rule exists. The extra area comes from the people who use the table."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Each piece of furniture has two sizes: the floor it covers, and the floor people need to use it. Plan with the second size. That is why a room full of furniture that \"fits\" can be impossible to work in.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4702",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "In every aisle of this tent repair shop, somebody must be able to walk past while others work. In aisle D, a cloth cart is always parked along the wall. Use the shop's own sizes. Which aisle is too narrow?",
+    "exhibit": {
+      "file": "exhibits/guided-sp17-check-tent-repair.svg",
+      "width": 700,
+      "height": 495,
+      "alt": "Plan strip of a tent repair shop with four aisles side by side. Aisle A is 60 inches wide, with a bench on its left and a wall on its right. Aisle B is 78 inches wide, with a bench on both sides. Aisle C is 36 inches wide, between two walls. Aisle D is 84 inches wide, with a bench on its left, and a cloth cart parked against the wall on its right. The shop's sizes are printed below: a person working at a bench, 24 inches; a person walking past, 36 inches; a parked cloth cart, 20 inches.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Aisle A, bench on one side",
+          "shape": {
+            "x": 87,
+            "y": 70,
+            "w": 91,
+            "h": 278
+          },
+          "rationale": "It needs 24 + 36 = 60 inches, and it has exactly 60."
+        },
+        {
+          "id": "B",
+          "label": "Aisle B, benches on both sides",
+          "shape": {
+            "x": 235,
+            "y": 70,
+            "w": 118,
+            "h": 278
+          },
+          "rationale": "People stand on both sides, so it needs 24 + 36 + 24 = 84 inches. It has only 78."
+        },
+        {
+          "id": "C",
+          "label": "Aisle C, passing only",
+          "shape": {
+            "x": 411,
+            "y": 70,
+            "w": 54,
+            "h": 278
+          },
+          "rationale": "Nobody works here. It needs 36 inches for passing, and it has 36."
+        },
+        {
+          "id": "D",
+          "label": "Aisle D, bench and parked cloth cart",
+          "shape": {
+            "x": 522,
+            "y": 70,
+            "w": 128,
+            "h": 278
+          },
+          "rationale": "It needs 24 + 36 + 20 = 80 inches. It has 84."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Add up everything that happens in the aisle at one time. Aisle B has a worker on each side and someone walking between them: 24 + 36 + 24 = 84 inches. It is 78 inches wide, so it is 6 inches short.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4703",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A designer sets the gap between chairs in a dialysis center's family lounge. \"I used the hip width of an average adult, so it will be right for most people.\" What is the BEST response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agree, because half of all adults are average or smaller",
+        "rationale": "That also means that about half are larger. The gap would be tight for them."
+      },
+      {
+        "id": "b",
+        "text": "Use a small adult, so that more chairs fit in the lounge",
+        "rationale": "More chairs would fit, but fewer people could move between them."
+      },
+      {
+        "id": "c",
+        "text": "Use a large adult, and allow for a bag, a cane or a helper",
+        "rationale": "If the largest person can pass, smaller people can too. Real visitors also carry things."
+      },
+      {
+        "id": "d",
+        "text": "Use no body data, because the owner knows the visitors best",
+        "rationale": "The owner can say who comes. Body data still tells you how much space they need."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "There is no average person to plan for. For space to pass through, plan for large people and for what they bring with them. A gap that suits only the middle of the range leaves many people stuck.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4704",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "In a typewriter repair shop, a bench 30 inches deep stands against one wall. Shelves 14 inches deep stand against the opposite wall. The repairer sits at the bench and needs 32 inches behind it. A second person must be able to walk past, which takes 36 inches here. What is the least distance between the two walls, in inches?",
+    "answer": {
+      "value": 112,
+      "unit": "inches",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Bench: 30 in",
+      "Space for the seated repairer: 32 in",
+      "Space to walk past: 36 in",
+      "Shelves: 14 in",
+      "30 + 32 + 36 + 14 = 112 in"
+    ],
+    "explanation": "Work from wall to wall and add each thing that happens at the same time. The repairer's space and the passing space are separate, because both people are there together. 112 inches is 9 feet 4 inches.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4705",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "An embassy mail room has an aisle between two rows of sorting shelves. One person at a time walks through it. Staff range from very slim to very broad. Which test shows that the aisle is wide enough?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A person of average size walks through with empty hands",
+        "rationale": "About half of the staff are larger than that, and in a mail room people carry things."
+      },
+      {
+        "id": "b",
+        "text": "A broad member of staff walks through with a full mail tub",
+        "rationale": "If the broadest person can pass with a load, everyone else can pass too."
+      },
+      {
+        "id": "c",
+        "text": "Two slim members of staff try to pass each other",
+        "rationale": "Only one person at a time uses the aisle. The test says nothing about a broad person with a load."
+      },
+      {
+        "id": "d",
+        "text": "The plan shows that the shelves fit between the walls",
+        "rationale": "That proves the shelves fit. It says nothing about the people who work between them."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Space to pass is set by the largest person and by what that person carries. A test with an average or slim person can succeed while part of the staff would still get stuck.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4706",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A taco restaurant's plan shows a clear 5-foot route from the entrance to the exit. All of the chairs are drawn pushed in. When people sit, the chairs on one side stick out 20 inches into the route. The booths on the other side are fixed. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the plan, because it shows that the route is 5 feet wide",
+        "rationale": "The drawing is true only when the restaurant is empty."
+      },
+      {
+        "id": "b",
+        "text": "Paint a line on the floor to show where chairs should stop",
+        "rationale": "People need the space to sit. A line does not make a body thinner."
+      },
+      {
+        "id": "c",
+        "text": "Ask the staff to push chairs in whenever the route looks full",
+        "rationale": "The way out would then depend on someone remembering, at the busiest time."
+      },
+      {
+        "id": "d",
+        "text": "Move the loose tables back at least 20 inches, out of the route",
+        "rationale": "The route is then 5 feet wide when people sit. Loose tables are the easiest part to move."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Two ideas meet here. Clearance has to be measured with people in place, not with the chairs tucked in. When something does not fit, change the loose furniture before the route or the walls. The route is also the way out.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "169",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "L-SP.2.1",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "title": "Choose drawings that carry the intent",
+    "minutes": 8,
+    "why": "The owner of a honey shop nods politely at a floor plan for twenty minutes. On opening day the owner looks up and says, \"I had no idea the ceiling would be so low.\" The ceiling was never a secret. It was not in the drawing that the owner was shown.",
+    "bigIdea": "Every drawing answers one kind of question, so find the question before you choose the drawing.",
+    "newTerms": [
+      "design-intent",
+      "section",
+      "interior-elevation",
+      "perspective-drawing"
+    ],
+    "prerequisites": [],
+    "explain": [
+      {
+        "heading": "One room, many questions",
+        "markdown": "If you describe a cake, you might show it from above, cut a slice, or take a photo of the table. Each view tells something that the others hide.\n\nA drawing does the same for [[design-intent]], the approach that you and the client have chosen for the project. If the reader sees the wrong view, the intent is lost, even when the drawing is perfect."
+      },
+      {
+        "heading": "Four basic drawings",
+        "markdown": "- **Floor plan:** looks down at the floor, as if the top of the room had been cut off. It shows where things stand and how people move.\n- [[section|Section]]: a cut straight down through the building, seen from the side. It shows heights and what is above. The floor, walls and ceiling that it cuts have very heavy outlines. In this lesson they are filled with solid black. Some offices fill them with a pattern that shows the material.\n- [[interior-elevation|Interior elevation]]: one wall, seen straight on. It shows what is on that wall and how high. The floor, side walls and ceiling are usually only an outline around it, with no solid black.\n- [[perspective-drawing|Perspective]]: a view at eye level, like a photo. It shows what the place will feel like.\n\nThe first three are drawn to scale, so you can check sizes. In a perspective, far things look smaller, so nobody should measure from it."
+      },
+      {
+        "heading": "Drawings for special questions",
+        "markdown": "Some questions need their own sheet:\n\n- A ceiling plan shows lights, tiles and air grilles.\n- A finish plan shows which material goes where, and a finish schedule lists the materials.\n- A furniture plan shows each piece and the clear space around it."
+      },
+      {
+        "heading": "Match the reader and the stage",
+        "markdown": "Ask three things before you draw:\n\n- **Who** will read it? Many clients cannot read a section. A builder cannot build from a pretty view.\n- **What** must they decide or do?\n- **When** is it? Early on, use quick, loose drawings, which invite comments. A polished image can make people think that everything is settled.\n\nThen draw as little as answers the question, and make the drawings agree with each other."
+      }
+    ],
+    "picture": {
+      "caption": "One small shop, four drawings. Cover one, and see which question you can no longer answer.",
+      "exhibit": {
+        "file": "exhibits/guided-sp21-four-drawings.svg",
+        "width": 700,
+        "height": 520,
+        "alt": "Four drawings of one small shop. Floor plan, what goes where: seen from above, shelves stand against the back wall, a counter stands in the middle, and the door is in the front wall. A dashed outline around the counter is labeled low part above. Section, how high and what is above: a cut from back to front shows a room 9 feet high, with a lower piece of ceiling over the counter. The floor, walls and ceiling that are cut are solid black. Interior elevation, what is on this wall: the back wall seen straight on, with shelves 7 feet high. Perspective, what will it feel like: a view into the room, with the counter in front, the shelves behind it and the low part of the ceiling above the counter."
+      }
+    },
+    "example": {
+      "situation": "A cat cafe will have a row of shelves near the ceiling, where cats walk over the heads of the guests. You have a floor plan, but two people are confused. The owner asks, \"Will it feel crowded?\" The builder asks, \"How high are the shelves, and how do they turn the corner?\" Which drawings do you add?",
+      "steps": [
+        {
+          "do": "Write down each question in the reader's own words.",
+          "why": "The owner asks about a feeling. The builder asks about heights and shapes."
+        },
+        {
+          "do": "For the owner, draw a perspective from a seat, looking up a little.",
+          "why": "A guest's eye level shows how close the shelves are to people's heads."
+        },
+        {
+          "do": "For the builder, draw an elevation of each wall that has shelves, with heights marked.",
+          "why": "An elevation shows a wall straight on, so heights and lengths can be drawn to scale."
+        },
+        {
+          "do": "Add a section through the room at the corner.",
+          "why": "It shows how far the shelves stick out from the wall and how much space is left above and below."
+        },
+        {
+          "do": "On the floor plan, draw the shelves with dashed lines.",
+          "why": "They are above the level of the plan, and dashed lines show something overhead."
+        }
+      ],
+      "result": "Three kinds of drawing are enough: a view for the owner, and elevations and a section for the builder. The plan stays, with one addition. If the owner lowers the shelves after seeing the view, change them all, the plan too, because they must agree."
+    },
+    "tryIt": {
+      "problem": "A spice shop is almost ready to build. A junior designer has made a list of who gets which drawing:\n\n- The owner asks, \"Will the shop feel cramped?\" **Planned:** a floor plan with all dimensions.\n- The metalworker asks, \"Does the hanging rack clear the top of the counter?\" **Planned:** a section through the rack and the counter.\n- The furniture movers ask, \"How far from the entrance does the long bench stand?\" **Planned:** an interior elevation of the back wall.\n- The electrician asks, \"How high are the three outlets on the back wall?\" **Planned:** an interior elevation of the back wall.\n\nTwo of the four choices are wrong. Which two are they, and what would you send?",
+      "hints": [
+        "For each person, ask first: is the question about a feeling, a height, a wall or the floor?",
+        "Which two questions are about heights? Do their drawings show heights?",
+        "From where do you have to look to see how far apart two things stand on the floor?"
+      ],
+      "solution": [
+        "**Owner:** wrong. The question is about a feeling. Send a perspective from the entrance.",
+        "**Metalworker:** right. A section shows the rack, the counter and the space between them.",
+        "**Movers:** wrong. An elevation shows what is on one wall. Send a furniture plan, which shows each place from above.",
+        "**Electrician:** right. The elevation shows the wall straight on, so the heights can be marked."
+      ],
+      "answer": "The choices for the owner and the movers are wrong. Send the owner a perspective, and send the movers a furniture plan. The section and the elevation answer the other two questions."
+    },
+    "exam": {
+      "tested": "You may be asked which drawing shows a certain thing, which one to give to a certain person, or what is missing from a set.",
+      "clues": [
+        "\"height,\" \"above\" or \"between floors\": section.",
+        "\"on this wall\": interior elevation.",
+        "\"space between\" or \"path\": floor plan.",
+        "\"client\" and \"feel\" or \"picture\": perspective."
+      ],
+      "trap": "Choosing the most impressive drawing. A perspective wins people over, but nobody can build or measure from it.",
+      "memorize": "Plan: where. Section: how high. Elevation: what is on the wall. Perspective: what it feels like.",
+      "lookUp": "You do not need a code here. Read who is asking and what they must do with the answer."
+    },
+    "takeaways": [
+      "Name the question and the reader before you choose a drawing.",
+      "Use scaled drawings for sizes and a perspective for the feeling.",
+      "When one drawing changes, change the others that show the same thing."
+    ],
+    "simpler": "A friend asks about your new home. \"How do I get to the bathroom?\" You sketch the rooms from above. \"Will my tall bookcase fit under the attic roof?\" You draw the slope of the roof from the side. \"What is on the kitchen wall?\" You draw that wall straight on. \"Is it nice?\" You send a photo.\n\nNobody told you which drawing to use. The question told you.\n\nWork is no different. People ask where, how high, what is on it, and what it is like. Listen for that word, and pick the drawing that answers it. If you pick the photo every time, your friend will buy a bookcase that does not fit.",
+    "another": {
+      "situation": "A hostel adds a stair between two floors. The design team has two floor plans, one for each level, and both are correct. A guest with a tall backpack could still hit their head halfway up, because the edge of the upper floor hangs over the stair. Nobody has noticed. Why did the drawings not show it, and what do you add?",
+      "steps": [
+        {
+          "do": "Look at what each plan shows. Each one looks down at a single floor.",
+          "why": "Height between the floors is in neither of them."
+        },
+        {
+          "do": "Ask what could go wrong at a stair: the height above each step, the landing and the edge of the opening.",
+          "why": "These are all vertical questions."
+        },
+        {
+          "do": "Draw a section along the length of the stair, not across it.",
+          "why": "A cut along the stair shows each step together with the floor above it."
+        },
+        {
+          "do": "Mark the smallest height above the steps, and compare it with the code.",
+          "why": "The problem is now a number that someone can check."
+        }
+      ],
+      "result": "The section shows the low point at once, and the opening in the upper floor is made longer. The two plans were right. They were answering a different question."
+    },
+    "checkQuestionIds": [
+      "SP-5101",
+      "SP-5102",
+      "SP-5103"
+    ],
+    "laterCheckIds": [
+      "SP-5104",
+      "SP-5105",
+      "SP-5106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings; Plans; Sections; Elevations",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Elevations",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "section 4.9.1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 3,
+      "accuracy": 4,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: question SP-5102 tested something that the lesson did not teach. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

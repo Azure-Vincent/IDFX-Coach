@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="480" fill="#fff"/>
+<rect x="50" y="64" width="600" height="300" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="46.5" y="60.5" width="607.0" height="7.0" fill="#1d2624"/>
+<rect x="46.5" y="360.5" width="607.0" height="7.0" fill="#1d2624"/>
+<rect x="46.5" y="60.5" width="7.0" height="307.0" fill="#1d2624"/>
+<rect x="646.5" y="60.5" width="7.0" height="307.0" fill="#1d2624"/>
+<rect x="55.0" y="360.5" width="70.0" height="7.0" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M55.0 364L125.0 364" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="155.0" y="360.5" width="70.0" height="7.0" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M155.0 364L225.0 364" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="255.0" y="360.5" width="70.0" height="7.0" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M255.0 364L325.0 364" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="355.0" y="360.5" width="70.0" height="7.0" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M355.0 364L425.0 364" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="455.0" y="360.5" width="70.0" height="7.0" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M455.0 364L525.0 364" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="555.0" y="360.5" width="70.0" height="7.0" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M555.0 364L625.0 364" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="244.0" y="208.0" width="12.0" height="12.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="444.0" y="208.0" width="12.0" height="12.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#0f5c56" stroke-width="1.6"/></pattern></defs>
+<rect x="60" y="158.0" width="580" height="50" fill="#cfd7d4" stroke="none" stroke-width="0"/>
+<rect x="106.0" y="68.0" width="38.0" height="92.0" fill="#cfd7d4" stroke="none" stroke-width="0"/>
+<rect x="566.0" y="68.0" width="38.0" height="92.0" fill="#cfd7d4" stroke="none" stroke-width="0"/>
+<rect x="244.0" y="208.0" width="12.0" height="12.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="444.0" y="208.0" width="12.0" height="12.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="110" y="60.0" width="30" height="8.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M110 64L110 94" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M110 94A30 30 0 0 0 140 64" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="570" y="60.0" width="30" height="8.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M570 64L570 34" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M570 34A30 30 0 0 1 600 64" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="160" y="70.0" width="120" height="84.0" fill="url(#h)" stroke="#0f5c56" stroke-width="2"/>
+<rect x="410" y="224" width="130" height="80" fill="url(#h)" stroke="#0f5c56" stroke-width="2"/>
+<rect x="300" y="70.0" width="110" height="84.0" fill="#fff" stroke="#7b8984" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="420" y="70.0" width="110" height="84.0" fill="#fff" stroke="#7b8984" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="60" y="224" width="170" height="130" fill="#fff" stroke="#7b8984" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="270" y="224" width="120" height="130" fill="#fff" stroke="#7b8984" stroke-width="1.6" stroke-dasharray="6 5"/>
+<rect x="560" y="224" width="80" height="130" fill="#fff" stroke="#7b8984" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="464.0" cy="214" r="6" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<rect x="244.0" y="208.0" width="12.0" height="12.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="444.0" y="208.0" width="12.0" height="12.0" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<path d="M469 209L520 184" stroke="#1d2624" stroke-width="1"/>
+<rect x="50" y="412" width="26" height="18" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="150" y="412" width="26" height="18" fill="#cfd7d4" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="256" y="412" width="26" height="18" fill="url(#h)" stroke="#0f5c56" stroke-width="2"/>
+<rect x="462" y="412" width="26" height="18" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="50.0" y="456" width="50.0" height="6" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="100.0" y="456" width="50.0" height="6" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<text x="220.0" y="117.0" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Reception</text>
+<text x="475.0" y="269.0" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Break room</text>
+<text x="355.0" y="117.0" text-anchor="middle">Office</text>
+<text x="475.0" y="117.0" text-anchor="middle">Office</text>
+<text x="145.0" y="294.0" text-anchor="middle">Open desks</text>
+<text x="330.0" y="294.0" text-anchor="middle">Meeting room</text>
+<text x="600.0" y="294.0" text-anchor="middle">Storage</text>
+<text x="350" y="188.0" text-anchor="middle">Main route</text>
+<text x="125.0" y="52.0" text-anchor="middle">Entrance</text>
+<text x="585.0" y="28.0" text-anchor="middle">Second way out</text>
+<text x="560" y="184" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Wet column</text>
+<text x="84" y="426" text-anchor="start">Fixed</text>
+<text x="184" y="426" text-anchor="start">Route</text>
+<text x="290" y="426" text-anchor="start">Tied to a fixed point</text>
+<text x="496" y="426" text-anchor="start">Free to move</text>
+<text x="50" y="451" text-anchor="middle" font-size="14">0</text>
+<text x="150" y="451" text-anchor="middle" font-size="14">10 ft</text>
+</svg>

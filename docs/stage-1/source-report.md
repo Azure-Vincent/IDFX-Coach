@@ -120,12 +120,41 @@ The exam edition wins in every case. "Hold" means no question may use the value 
 | 52 | CG p. 328 and IBC 2021 section 2902.6 (p. 29-6) | Guidebook says fewer than 15. | Exam edition wins: Drinking fountains are not required for 15 or fewer people. |
 | 53 | CG p. 90 and IBC 2021 section 508.2.3 (p. 5-12) | Guidebook says accessory uses must be less than 10 percent of the floor. Later on the same page it says not more than. | Exam edition wins: Accessory uses together may take up to and including 10 percent of the story. |
 | 54 | CG p. 111 and IBC 2021 section 1004.6 (p. 10-3) | Guidebook measures booth seating along the front edge. | Exam edition wins: Booth seating is measured along the backrest. |
+| 55 | CG p. 91 and IBC 2021 section 303.1.2 | Guidebook asks for both fewer than 50 people and less than 750 sq ft before a small assembly room joins another group. | Exam edition wins: either one is enough. |
+| 56 | CG p. 92 and IBC 2021 section 508.2 | Guidebook applies the strictest fire protection rules to accessory uses. | Exam edition wins: section 508.2 does not say this, so no lesson teaches it. |
+| 57 | CG pp. 92-93 and IBC 2021 section 508.3 | Guidebook applies the strictest rules of all kinds to nonseparated uses. | Exam edition wins: the strictest rule covers Chapter 9 fire protection and the size limits. |
+| 58 | CG p. 138 and IBC 2021 Table 504.3 | Guidebook gives one height for Type V. | Exam edition wins: Types VA and VB differ. |
+| 59 | CG pp. 45-47 | Words are missing in the text on ADA exemptions. | Lessons use the ADA pages of ada.gov and the US Access Board. |
+| 60 | CG p. 23 and pp. 39, 45 | Two dates for the ADA, 1991 and 1990. | The law dates from 1990. Its first standards came in 1991. |
+| 61 | CG pp. 105-106 and IBC 2021 section 1004 | Guidebook also uses occupant load factors for a first room size. | Lessons call that a rough minimum only. The code uses them for exits. |
+| 62 | CG pp. 100, 106 and IBC 2021 section 1004.5.1 | Guidebook says a higher occupant number needs approval. | Exam edition wins: allowed if all other requirements work for it and there are 7 sq ft for each person. The official may ask for a plan. |
+| 63 | CG and IBC 2021 section 1005.5 | Guidebook shares people equally among exits. | Both are taught. The code's own test is that half the capacity remains when one exit is lost. |
+| 64 | CG pp. 202, 204 and IBC 2021 section 1017 | Guidebook starts travel distance 1 ft from the wall. | Exam edition wins: from the most remote point. |
+| 65 | CG p. 200 and IBC 2021 section 1007 | Two ways to measure the distance between exits. | Exam edition wins: any point in one doorway to any point in the other. |
+| 66 | CG p. 206 and IBC 2021 Table 1006.2.1 | Guidebook gives 75 ft of common path for a sprinklered office. | Exam edition wins: 100 ft. |
+| 67 | CG p. 502 and IBC 2021 Table 1020.3 | Guidebook gives 72 in. for all school corridors. | Exam edition wins: 72 in. applies from 100 people. |
+| 68 | CG p. 192 and IBC 2021 chapter 10 | Guidebook gives 1/2 in. for trim projection. | Exam edition wins: 1 1/2 in. |
+| 69 | CG p. 432 and IBC 2021 section 804.1 | Guidebook classifies all floor finishes. | Exam edition wins: some traditional floors are exempt. |
+| 70 | PPI ch. 16 and CG pp. 432-433 | They describe the pill test differently. | Lessons use the IBC text and leave the detail out. |
+| 71 | CG pp. 459 and 460 | Two descriptions of the flame marks on textiles. | Left out of the lessons. |
+| 72 | IBC 2021 section 708.1, item 3 | It cites 1020.3 for corridor ratings, which are in 1020.2. | Lessons cite Table 1020.2. |
+| 73 | ICC A117.1-2017 Figure 304.3.2.2 | The caption says new buildings, and the text covers existing ones. | Lessons follow the text. |
+| 74 | PPI and CG p. 304 | Sprinkler spacing: up to 15 ft, or 12 to 15 ft. | No lesson states a spacing. NFPA 13 was not opened. |
+| 75 | GSA, EPA, PPI and IBC | "Gross area" has several definitions. | The lesson on net to gross names each one. |
+| 76 | GSA, EPA and PPI | Building efficiency: usable or net area over gross, or rentable over usable. | Lessons use usable over gross and say that books differ. |
+| 77 | U.S. Army and EPA guides | Circulation allowance of 25 or 40 percent. | Lessons say that they count different things. Problems always give the figure. |
+| 78 | U.S. Army guide p. 3.2 and pp. 4.8-4.9; PPI ch. 2 | They disagree on whether light colors advance. | Lessons call color effects tendencies. |
+| 79 | PPI, GSA and U.S. Army guides | Post-occupancy evaluation after 3-6 months, 6-12 months or about 1 year. | Lessons say that sources differ. |
+| 80 | PPI and U.S. Army guides | Four kinds of sign, or three. | Lessons teach four. |
+| 81 | PPI ch. 18 and UFC 3-120-10 | Window coverings belong to FF&E, or to the building. | The lesson says that they can go either way, by written decision. |
+| 82 | PPI chs. 17 and 20, and common usage | Whether loose custom furniture is millwork. | The lesson says that some books include it, and sorts by how an item joins the building. |
+| 83 | PPI and the Historic American Buildings Survey | Items overhead are dashed, or dash-dot. | Lessons say to read the legend. |
 
-Rows 1-19 come from stage 1, and rows 20 on from writing and checking the lessons in stage 3. The guidebook has not been read in full, so expect more.
+Rows 1-19 come from stage 1, rows 20-54 from writing and checking the content in stages 3 and 4, and rows 55-83 from the 69 short lessons. "Lessons" in the last column means those. The guidebook has not been read in full, so expect more.
 
 ## What I could not check
 
-- **ICC's free viewer** (`codes.iccsafe.org`) refuses automated requests. Since stage 4, IBC values are confirmed in the PDF you supplied. **No IRC, IPC or A117.1-2017 value is verified yet.**
+- **ICC's free viewer** (`codes.iccsafe.org`) refuses automated requests. Since stage 4, IBC values are confirmed in the PDF you supplied. Two sections of A117.1-2017 (304 turning space, 305 clear floor space) are confirmed in ICC's own [free sample](https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf), pages 9-14. **No IRC or IPC value, and no other A117.1-2017 value, is verified yet.**
 - **PPI's exam page** asks for human verification, so I have not read source C. CIDQ's own documents cover the format; only PPI's study advice is missing.
 - The FAQ dates from February 2025, before the exam launched. The blueprint and Handbook are newer and win if they disagree.
 

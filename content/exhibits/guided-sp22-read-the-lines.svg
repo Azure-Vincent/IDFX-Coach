@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="480" fill="#fff"/>
+<rect x="165" y="84" width="340" height="221" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="158.2" y="77.2" width="353.6" height="13.6" fill="#1d2624"/>
+<rect x="158.2" y="298.2" width="353.6" height="13.6" fill="#1d2624"/>
+<rect x="158.2" y="77.2" width="13.6" height="234.6" fill="#1d2624"/>
+<rect x="498.2" y="77.2" width="13.6" height="234.6" fill="#1d2624"/>
+<rect x="267" y="298.2" width="136" height="13.6" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M267 305L403 305" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="158.2" y="220" width="13.6" height="51" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M165 220L216 220" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M216 220A51 51 0 0 1 165 271" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="182" y="94.2" width="204" height="34" fill="#efe9dc" stroke="#1d2624" stroke-width="1.6"/>
+<path d="M171.8 141.8L396.2 141.8L396.2 90.8" fill="none" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="8 5"/>
+<rect x="426.8" y="186" width="51" height="51" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<rect x="441.2" y="157.9" width="22.1" height="22.1" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="441.2" y="242.9" width="22.1" height="22.1" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<path d="M505 121.4L534 114" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M477.8 203L534 224" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M397.9 310.9L534 340" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M192.2 141.8L136 114" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M200.7 235.3L136 218" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M165 344.1L505 344.1" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M505 344.1L496.0 339.8L496.0 348.4Z" fill="#1d2624"/>
+<path d="M505 344.1L165 344.1" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M165 344.1L174.0 348.4L174.0 339.8Z" fill="#1d2624"/>
+<path d="M165 318.6L165 354.3" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M505 318.6L505 354.3" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M165 392L420 392" fill="none" stroke="#1d2624" stroke-width="2"/>
+<rect x="165.0" y="440" width="85.0" height="6" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="250.0" y="440" width="85.0" height="6" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<path d="M500 440L500 410" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M500 410L495.7 419.0L504.3 419.0Z" fill="#1d2624"/>
+<text x="284" y="117.2" text-anchor="middle" font-size="14">Counter</text>
+<text x="540" y="110" text-anchor="start" font-size="14" font-weight="600">Heavy line</text>
+<text x="540" y="128" text-anchor="start" font-size="14">A wall that is cut</text>
+<circle cx="505" cy="121.4" r="3.5" fill="#0f5c56"/>
+<text x="540" y="220" text-anchor="start" font-size="14" font-weight="600">Thinner line</text>
+<text x="540" y="238" text-anchor="start" font-size="14">An edge you look</text>
+<text x="540" y="256" text-anchor="start" font-size="14">down on: a table</text>
+<circle cx="477.8" cy="203" r="3.5" fill="#0f5c56"/>
+<text x="540" y="336" text-anchor="start" font-size="14" font-weight="600">Window</text>
+<text x="540" y="354" text-anchor="start" font-size="14">Thin lines in</text>
+<text x="540" y="372" text-anchor="start" font-size="14">the wall</text>
+<circle cx="397.9" cy="310.9" r="3.5" fill="#0f5c56"/>
+<text x="130" y="110" text-anchor="end" font-size="14" font-weight="600">Dashed line</text>
+<text x="130" y="128" text-anchor="end" font-size="14">Something above:</text>
+<text x="130" y="146" text-anchor="end" font-size="14">a shelf overhead</text>
+<circle cx="192.2" cy="141.8" r="3.5" fill="#0f5c56"/>
+<text x="130" y="214" text-anchor="end" font-size="14" font-weight="600">Door</text>
+<text x="130" y="232" text-anchor="end" font-size="14">A line for the door,</text>
+<text x="130" y="250" text-anchor="end" font-size="14">a thin arc for</text>
+<text x="130" y="268" text-anchor="end" font-size="14">the swing</text>
+<circle cx="200.7" cy="235.3" r="3.5" fill="#0f5c56"/>
+<text x="335.0" y="338.1" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">20 ft - 0 in</text>
+<text x="165" y="384" text-anchor="start" font-size="17" font-weight="600">Barbecue counter, floor plan</text>
+<text x="165" y="412" text-anchor="start" font-size="14">Scale: 1/4 inch = 1 foot on the full-size sheet</text>
+<text x="165" y="435" text-anchor="middle" font-size="14">0</text>
+<text x="335" y="435" text-anchor="middle" font-size="14">10 ft</text>
+<text x="500" y="404" text-anchor="middle" font-weight="600">N</text>
+</svg>

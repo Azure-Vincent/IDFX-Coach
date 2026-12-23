@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="330" fill="#fff"/>
+<rect x="30" y="90" width="200" height="190" fill="#e4e0d4" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="50" y="160" width="160" height="90" fill="#fff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M231 185L248 185" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M248 185L239.0 180.7L239.0 189.3Z" fill="#1d2624"/>
+<rect x="250" y="90" width="200" height="190" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="270" y="160" width="160" height="90" fill="#fff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<path d="M451 185L468 185" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M468 185L459.0 180.7L459.0 189.3Z" fill="#1d2624"/>
+<rect x="470" y="90" width="200" height="190" fill="#dfebe8" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="490" y="160" width="160" height="90" fill="#fff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="350" y="34" text-anchor="middle" font-size="17" font-weight="600">Refugee support office: from the street to the back</text>
+<text x="130" y="116" text-anchor="middle" font-weight="600">Zone 1</text>
+<text x="130" y="136" text-anchor="middle">Open to everyone</text>
+<text x="350" y="116" text-anchor="middle" font-weight="600">Zone 2</text>
+<text x="350" y="136" text-anchor="middle">By appointment</text>
+<text x="570" y="116" text-anchor="middle" font-weight="600">Zone 3</text>
+<text x="570" y="136" text-anchor="middle">Staff only</text>
+<text x="130" y="304" text-anchor="middle">Street entrance</text>
+<text x="570" y="304" text-anchor="middle">Back of the office</text>
+</svg>

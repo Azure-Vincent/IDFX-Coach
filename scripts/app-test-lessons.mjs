@@ -6,7 +6,8 @@ import { DatabaseSync } from 'node:sqlite'
 import { app, audit, content, data, launch, nav, page, run, shot, shots, tabTo } from './app-driver.mjs'
 
 const questions = content('questions'), byStem = new Map(questions.map(q => [q.stem, q]))
-const lesson = content('lessons').find(l => l.bigIdea && l.status === 'verified')
+// The first lesson that builds on another one, so that the way back can be tested
+const lesson = content('lessons').find(l => l.bigIdea && l.status === 'verified' && l.prerequisites.length)
 const button = name => page.getByRole('button', { name })
 const full = async name => { if (shots) { await page.screenshot({ path: join(shots, `${name}.png`), fullPage: true }) } }
 
@@ -39,7 +40,7 @@ async function tomorrow() {
   db.exec("UPDATE attempts SET day = date(day, '-1 day')"); db.close()
   await launch()
 }
-const open = async () => { await nav('Lessons'); await button(lesson.title).click(); await page.getByRole('heading', { name: lesson.title, level: 1 }).waitFor() }
+const open = async () => { await nav('Lessons'); await page.getByRole('button', { name: lesson.title, exact: true }).click(); await page.getByRole('heading', { name: lesson.title, level: 1 }).waitFor() }
 
 await run('Lesson test', async () => {
   assert.ok(lesson, 'a verified nine-part lesson exists')
@@ -84,6 +85,6 @@ await run('Lesson test', async () => {
   await open(); await audit('lesson dark'); await full('lesson-dark')
   await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].setSize(480, 820))
   for (let i = 0; i < 6; i++) await page.keyboard.press('Control+=')
-  await audit('lesson dark, narrow, large'); const last = page.locator('.term').nth(3); await last.click(); await audit('definition narrow'); await shot('definition-narrow')
+  await audit('lesson dark, narrow, large'); const last = page.locator('.term').last(); await last.click(); await audit('definition narrow'); await shot('definition-narrow')
   return 'definitions, simpler text, examples, hints, flag, quick check, and a later check on another day'
 })

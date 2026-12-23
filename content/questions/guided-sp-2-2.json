@@ -1,0 +1,370 @@
+[
+  {
+    "id": "SP-5201",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "On the floor plan of an oyster bar, the outer walls are the heaviest lines on the sheet. What do the heavy lines tell the reader?",
+    "options": [
+      {
+        "id": "a",
+        "text": "These walls are the most expensive part of the work",
+        "rationale": "Line weight says nothing about cost. A budget or a price list does that."
+      },
+      {
+        "id": "b",
+        "text": "These walls will be removed before the new work starts",
+        "rationale": "Demolition has its own marks, and the legend explains them."
+      },
+      {
+        "id": "c",
+        "text": "These walls are higher than all of the other parts",
+        "rationale": "A plan does not show height with line weight. A section or an elevation shows it."
+      },
+      {
+        "id": "d",
+        "text": "These walls are cut through where the plan looks down",
+        "rationale": "A plan is a cut. The parts that are cut get the heaviest line, so they stand out."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Line weight shows depth. The heaviest lines show what the drawing cuts through. Lighter lines show edges below the cut, and the lightest show patterns such as tile joints.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 4.3.1, 4.5.5, 5.2 and 5.7",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5202",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You stand in the middle of this prison visiting room with the plan in your hand. Use the legend. Which marked item would you have to look UP to see?",
+    "exhibit": {
+      "file": "exhibits/guided-sp22-check-visiting-room.svg",
+      "width": 700,
+      "height": 456,
+      "alt": "Floor plan of a visiting room, 40 feet by 22 feet, with a legend: a heavy line is a cut wall, a thin line is an edge below, a dashed line is an item above, and there are signs for a window and for a door with its swing. Item 1 is a window in the top wall. Item 2 is the entrance door. Item 3 is a table with a thin outline. Item 4 is a dashed line that goes around three sides of the guard desk.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, window",
+          "shape": {
+            "x": 175,
+            "y": 19,
+            "w": 42,
+            "h": 42
+          },
+          "rationale": "The window is in the wall in front of you. The legend shows its sign: a group of thin lines."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, door",
+          "shape": {
+            "x": 73,
+            "y": 167,
+            "w": 42,
+            "h": 42
+          },
+          "rationale": "The door is in the wall, and its arc shows the floor that it sweeps over."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, table",
+          "shape": {
+            "x": 329,
+            "y": 131,
+            "w": 42,
+            "h": 42
+          },
+          "rationale": "The table has a thin outline. The legend says that this is an edge below the cut."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, dashed line around the guard desk",
+          "shape": {
+            "x": 385,
+            "y": 257,
+            "w": 42,
+            "h": 42
+          },
+          "rationale": "The legend says that a dashed line is an item above. Here it is the edge of a lower ceiling."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "Read the legend, and then the line. The dashed line shows something above the level of the cut. It marks where a lower ceiling begins, so you could walk under it. A heavy line in the same place would have meant a wall.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5203",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A set of drawings for a driving simulator room uses three signs for a floor outlet: a circle on one sheet, a square on the next and a star on the third. The electrician asks which is right. What is the BEST correction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use one symbol on every sheet, and explain it in the legend",
+        "rationale": "The reader learns the symbol once and can trust it across the whole set."
+      },
+      {
+        "id": "b",
+        "text": "Keep all three, and add a note to each sheet to explain its sign",
+        "rationale": "The set would be correct, but the reader has to learn a new language on every sheet."
+      },
+      {
+        "id": "c",
+        "text": "Remove the symbols, and write the word \"outlet\" in each place",
+        "rationale": "Words take space and clutter the plan. A symbol does the job if it is explained."
+      },
+      {
+        "id": "d",
+        "text": "Tell the electrician by phone, because the three signs mean the same",
+        "rationale": "The next reader will ask again. The drawings have to speak for themselves."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Graphic standards work only when everyone uses them in the same way. One item gets one symbol, on every sheet, and the legend gives its meaning. Most offices keep a standard list for this reason.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5204",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "An animation school's screening room is 36 feet long. The plan is drawn at a scale of 1/4 inch = 1 foot. How long is the room on the sheet?",
+    "answer": {
+      "value": 9,
+      "unit": "inches",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Each foot is drawn as 1/4 in",
+      "36 × 1/4 in = 9 in"
+    ],
+    "explanation": "Multiply the real length by the size of one foot on paper. Going the other way, you divide: 9 inches ÷ 1/4 inch per foot = 36 feet. Do this sum before you choose a scale, to see whether the drawing fits the sheet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 4.3.1, 4.5.5, 5.2 and 5.7",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5205",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "On a spice importer's plan, one row of dimensions reads 8 feet, 12 feet 6 inches and 6 feet. The overall dimension for the same wall reads 27 feet. The builder must order the wall panels today. What should the builder do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use 27 feet, because the overall dimension is always the right one",
+        "rationale": "No rule makes the overall number right. One of the four numbers is wrong."
+      },
+      {
+        "id": "b",
+        "text": "Add the three parts and use 26 feet 6 inches, because parts are measured first",
+        "rationale": "The parts may hold the error. Nobody can tell from the sheet alone."
+      },
+      {
+        "id": "c",
+        "text": "Measure the wall on the print with a ruler, and use that length",
+        "rationale": "Prints shrink and stretch, and the drawing itself may be off. Do not measure a print to settle a conflict."
+      },
+      {
+        "id": "d",
+        "text": "Ask the designer which number is right, and wait for a written correction",
+        "rationale": "The sum shows a conflict of 6 inches. Only the designer can say what was meant."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The parts add up to 26 feet 6 inches, not 27 feet. When a drawing disagrees with itself, the reader must ask, not guess. The designer should have added up each row before the sheet went out.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5206",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A harp maker's showroom has a wall with a carved wooden joint. The plan is at 1/8 inch = 1 foot. The builder needs to see how the three pieces of the joint fit together. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thicken the lines of the joint on the plan, so that it stands out",
+        "rationale": "At this scale the whole joint is smaller than a pencil dot. Thick lines would fill it in."
+      },
+      {
+        "id": "b",
+        "text": "Draw a detail of the joint at a much larger scale, and mark its place on the plan",
+        "rationale": "The larger scale has space for the three pieces. The mark tells the reader where the detail belongs."
+      },
+      {
+        "id": "c",
+        "text": "Print the whole plan three times larger, and leave the drawing as it is",
+        "rationale": "The lines would grow, but no new information would appear."
+      },
+      {
+        "id": "d",
+        "text": "Send a perspective of the showroom, so that the builder sees the joint in place",
+        "rationale": "A perspective shows the feeling of the room. It does not explain how pieces fit."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Choose the drawing from the question, and then choose the scale from the size of the thing. Rooms suit a small scale. A joint needs a large one. A mark on the plan ties the two drawings together.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 4.3.1, 4.5.5, 5.2 and 5.7",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

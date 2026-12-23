@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 495" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="495" fill="#fff"/>
+<rect x="40" y="70" width="620" height="277.6" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="40.0" y="70.0" width="46.3" height="277.6" fill="#efe9dc" stroke="#1d2624" stroke-width="1.6"/>
+<path d="M89.0 358.7L176.0 358.7" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M176.0 358.7L167.0 354.4L167.0 363.0Z" fill="#1d2624"/>
+<path d="M176.0 358.7L89.0 358.7" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M89.0 358.7L98.0 363.0L98.0 354.4Z" fill="#1d2624"/>
+<rect x="178.8" y="70.0" width="9.3" height="277.6" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="188.1" y="70.0" width="46.3" height="277.6" fill="#efe9dc" stroke="#1d2624" stroke-width="1.6"/>
+<path d="M237.1 358.7L351.9 358.7" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M351.9 358.7L342.9 354.4L342.9 363.0Z" fill="#1d2624"/>
+<path d="M351.9 358.7L237.1 358.7" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M237.1 358.7L246.1 363.0L246.1 354.4Z" fill="#1d2624"/>
+<rect x="354.6" y="70.0" width="46.3" height="277.6" fill="#efe9dc" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="400.9" y="70.0" width="9.3" height="277.6" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<path d="M412.9 358.7L462.9 358.7" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M462.9 358.7L453.9 354.4L453.9 363.0Z" fill="#1d2624"/>
+<path d="M462.9 358.7L412.9 358.7" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M412.9 358.7L421.9 363.0L421.9 354.4Z" fill="#1d2624"/>
+<rect x="465.7" y="70.0" width="9.3" height="277.6" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="474.9" y="70.0" width="46.3" height="277.6" fill="#efe9dc" stroke="#1d2624" stroke-width="1.6"/>
+<path d="M524.0 358.7L648.0 358.7" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M648.0 358.7L639.0 354.4L639.0 363.0Z" fill="#1d2624"/>
+<path d="M648.0 358.7L524.0 358.7" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M524.0 358.7L533.0 363.0L533.0 354.4Z" fill="#1d2624"/>
+<rect x="650.7" y="70.0" width="9.3" height="277.6" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="619.9" y="188.4" width="30.8" height="81.4" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="420" y="443.6119402985074" width="26" height="14" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="420" y="421.6119402985074" width="26" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<text x="132.5" y="376.7" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">60 in</text>
+<text x="294.5" y="376.7" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">78 in</text>
+<text x="437.9" y="376.7" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">36 in</text>
+<text x="586.0" y="376.7" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">84 in</text>
+<text x="63.1" y="269.88059701492534" text-anchor="middle" transform="rotate(-90 63.1 269.88059701492534)">Bench</text>
+<text x="211.2" y="269.88059701492534" text-anchor="middle" transform="rotate(-90 211.2 269.88059701492534)">Bench</text>
+<text x="377.8" y="269.88059701492534" text-anchor="middle" transform="rotate(-90 377.8 269.88059701492534)">Bench</text>
+<text x="498.1" y="269.88059701492534" text-anchor="middle" transform="rotate(-90 498.1 269.88059701492534)">Bench</text>
+<text x="350" y="34" text-anchor="middle" font-size="17" font-weight="600">Tent repair shop: four aisles</text>
+<text x="40" y="409.6119402985074" text-anchor="start" font-weight="600">Sizes in this shop</text>
+<text x="40" y="433.6119402985074" text-anchor="start">Person working at a bench: 24 in</text>
+<text x="40" y="455.6119402985074" text-anchor="start">Person walking past: 36 in</text>
+<text x="40" y="477.6119402985074" text-anchor="start">Parked cloth cart: 20 in</text>
+<text x="454" y="455.6119402985074" text-anchor="start">Cloth cart</text>
+<text x="454" y="433.6119402985074" text-anchor="start">Wall</text>
+</svg>

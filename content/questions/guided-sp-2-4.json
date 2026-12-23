@@ -1,0 +1,445 @@
+[
+  {
+    "id": "SP-5401",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A dumpling bar has four kinds of light. Which one is ACCENT light?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Soft ceiling lights that let guests walk around and see faces",
+        "rationale": "This is ambient light. It serves the whole room."
+      },
+      {
+        "id": "b",
+        "text": "Bright strips above the board where the cooks fold dumplings",
+        "rationale": "This is task light. It helps somebody do a job."
+      },
+      {
+        "id": "c",
+        "text": "Narrow beams aimed at a mural, so that guests notice it first",
+        "rationale": "They pick out one feature and make it stand out."
+      },
+      {
+        "id": "d",
+        "text": "Exit signs and backup lights that show guests the way out",
+        "rationale": "These are safety lights. The code requires them, and they are not one of the three layers."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Ask what each light is for. Ambient light serves the room, task light serves the work, and accent light serves something worth looking at. The same kind of fixture can do any of these jobs.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224-226",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "213, 391-392",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5402",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The first lighting layout for a map room has too many lights for the budget. Every light should serve the room, a task or a feature. Which marked light can the designer take out first?",
+    "exhibit": {
+      "file": "exhibits/guided-sp24-check-map-room.svg",
+      "width": 700,
+      "height": 450,
+      "alt": "Reflected ceiling plan of a map room, 28 feet by 14 feet, with a legend and a door in the left wall. Dashed outlines show what is below: an old map on the upper wall at the left, a closet door in the upper wall at the right, and a reading table at the lower right. Light 1 is an aimed light that points at the old map. Light 2 is a line light above the reading table. Light 3 is an aimed light that points at the closet door. Light 4 is a ceiling light near the entrance. A second ceiling light, sprinklers and an exit sign are also shown.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Light 1, aimed at the old map",
+          "shape": {
+            "x": 190,
+            "y": 90,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "It is aimed at the old map, a feature that visitors should notice."
+        },
+        {
+          "id": "2",
+          "label": "Light 2, line light over the reading table",
+          "shape": {
+            "x": 398,
+            "y": 207,
+            "w": 155,
+            "h": 44
+          },
+          "rationale": "It lights the table where people read."
+        },
+        {
+          "id": "3",
+          "label": "Light 3, aimed at the closet door",
+          "shape": {
+            "x": 494,
+            "y": 90,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "It draws the eye to a closet door. Nobody works there, and there is nothing to look at."
+        },
+        {
+          "id": "4",
+          "label": "Light 4, ceiling light near the entrance",
+          "shape": {
+            "x": 137,
+            "y": 201,
+            "w": 90,
+            "h": 48
+          },
+          "rationale": "It gives general light near the entrance, so that people can find their way."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Look at what is under each light. Light 1 has a feature, light 2 has a task, and light 4 helps people to enter. Light 3 is aimed at a closet door. It makes people look at the one thing they do not need to see.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224-226",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Light Levels; Lighting Design Process; Daylighting",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5403",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A coin shop wants visitors to notice one case with a rare gold coin. A strong light is aimed at it, and the cases around it get less. Still, people walk past. From the door, the case stands in front of a large, sunny window. What is the BEST change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aim a second strong light at the coin, from the other side",
+        "rationale": "The sunny window behind the case is still much brighter than the coin."
+      },
+      {
+        "id": "b",
+        "text": "Move the case in front of a darker wall, and keep its aimed light",
+        "rationale": "Against a darker background, the lit case is the brightest thing in view."
+      },
+      {
+        "id": "c",
+        "text": "Light all of the other cases just as strongly, so that the shop looks lively",
+        "rationale": "Now the coin has more rivals, and the window still wins."
+      },
+      {
+        "id": "d",
+        "text": "Turn off the general light, so that only the aimed lights are on",
+        "rationale": "The room gets darker, but the window behind the coin does not."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Accent light works by contrast. A thing stands out when it is brighter than what the eye sees around it, and behind it. Before you add light, look from the place where people come in, and find what is brighter.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224-226",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5404",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A blood lab's office has windows along the south wall. Three rows of ceiling lights run parallel to that wall. One switch controls all three. Staff need the inner rows all day, but the row by the windows is often not needed. Which change is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the one switch, and put a dimmer on it for all three rows",
+        "rationale": "The inner rows would dim whenever the window row dims. Staff need them all day."
+      },
+      {
+        "id": "b",
+        "text": "Turn the rows, so that each one runs from the windows to the inner wall",
+        "rationale": "Each row would then be half in daylight and half in shade. No single setting would suit it."
+      },
+      {
+        "id": "c",
+        "text": "Split the one switch in two, for the west half and the east half",
+        "rationale": "Both halves would still mix bright and dark areas."
+      },
+      {
+        "id": "d",
+        "text": "Put each row on its own control, and let the window row dim in daylight",
+        "rationale": "Each row gets a different amount of daylight, so each one needs its own control."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Daylight fades with distance from the windows. So group the lights by their distance from the glass. Rows parallel to the windows make this easy, and energy rules often ask for separate control near the windows.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "page": "PDF p. 52",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "394",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Light Levels; Lighting Design Process; Daylighting",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5405",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A birth center needs its first lighting layout. Place the four steps in the order that works best.",
+    "exhibit": {
+      "file": "exhibits/guided-sp24-later-order.svg",
+      "width": 700,
+      "height": 250,
+      "alt": "Four empty boxes in a row, joined by arrows and labeled Step 1 to Step 4. The title is: A first lighting layout. A note says: if a step fails, go back one step and adjust.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Step 1",
+          "shape": {
+            "x": 20,
+            "y": 90,
+            "w": 150,
+            "h": 76
+          },
+          "rationale": "Nobody can place a light well without knowing what people do and see."
+        },
+        {
+          "id": "2",
+          "label": "Step 2",
+          "shape": {
+            "x": 190,
+            "y": 90,
+            "w": 150,
+            "h": 76
+          },
+          "rationale": "Each layer goes in where a task, the room or a feature needs it."
+        },
+        {
+          "id": "3",
+          "label": "Step 3",
+          "shape": {
+            "x": 360,
+            "y": 90,
+            "w": 150,
+            "h": 76
+          },
+          "rationale": "Once the lights are placed, decide which ones people will use together."
+        },
+        {
+          "id": "4",
+          "label": "Step 4",
+          "shape": {
+            "x": 530,
+            "y": 90,
+            "w": 150,
+            "h": 76
+          },
+          "rationale": "The engineer needs the finished layout, to check the light levels and the power."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "group",
+          "label": "Set control groups"
+        },
+        {
+          "id": "tasks",
+          "label": "List tasks, features"
+        },
+        {
+          "id": "clash",
+          "label": "Engineer checks light"
+        },
+        {
+          "id": "place",
+          "label": "Place each layer"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "tasks": "1",
+        "place": "2",
+        "group": "3",
+        "clash": "4"
+      }
+    },
+    "explanation": "Begin with what people do and see. Place the layers, and then decide which lights work together. The engineer checks the light levels and the power at the end, because there must be a layout to check. Expect to go back: a level that is too low may move or add a light.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Light Levels; Lighting Design Process; Daylighting",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5406",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A makeup studio has one recessed light above each chair. Clients see dark shadows under their eyes and chin. The designer will add lights at face height on both sides of each mirror. Which drawings must show the new lights?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The ceiling plan and an elevation of the mirror wall, with the height marked",
+        "rationale": "One shows the position and the control group. The other shows the height on the wall."
+      },
+      {
+        "id": "b",
+        "text": "The finish plan and the finish schedule, because the mirrors are part of the finishes",
+        "rationale": "These show materials. They do not tell anyone where to put a light."
+      },
+      {
+        "id": "c",
+        "text": "The ceiling plan only, because all of the lights in a room belong there",
+        "rationale": "It can show where the lights are along the wall, but not how high they are."
+      },
+      {
+        "id": "d",
+        "text": "The floor plan only, because each of the lights belongs to a chair",
+        "rationale": "A floor plan can show the chairs. It does not show the height or the control group."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Light from above makes shadows on a face, and light from both sides fills them in. The height is what makes this work, and height on a wall is a question for an elevation. The ceiling plan keeps all of the lights and groups together.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224-226",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Elevations",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

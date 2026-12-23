@@ -169,6 +169,86 @@ Each lesson has one main idea and takes 5 to 10 minutes. The share of lessons fo
 
 ## 4. Known gaps before writing starts
 
-- **SP.1.8** needs ICC A117.1-2017. Unless you can supply it, the lesson can teach the 2010 ADA value and the idea, and stays marked "needs review" for the exam-edition value.
+- **SP.1.8** needed ICC A117.1-2017. Resolved: ICC publishes sections 304 and 305 as a free sample.
 - **IPC and IRC 2021** cannot be opened either. No lesson will state a value from them.
 - Several tasks (EC.1, PD, PR, FF.2, SC.3) are thin in the codes guidebook. They rest mainly on your PPI manual and public sources.
+
+## 5. Results
+
+Two review rounds, then a third check of the last fixes. Scores are from round 2, from 1 to 5: clarity, accuracy, exam relevance. "Held" lessons scored under 4 or had a fact error in round 2. They have been corrected, but they stay out of study plans until released. The app shows the reason at the top of each one.
+
+The Beginner was an AI. It is only a rough test, and it does not prove that real students understand.
+
+| Lesson | Clarity | Accuracy | Exam | Status |
+|---|---|---|---|---|
+| EC.1.1 Record the site before you judge it | 5 | 5 | 4 | Passed |
+| EC.1.2 What the sun and climate do to each side | 4 | 5 | 4 | Passed |
+| EC.1.3 Is this use allowed here? | 4 | 5 | 5 | Passed |
+| EC.2.1 What must stay and what can move | 4 | 5 | 5 | Passed |
+| EC.2.2 What the building is made of | 4 | 4 | 5 | Passed |
+| EC.2.3 Suspect, stop, test | 5 | 4 | 3 | Held |
+| EC.3.1 Which rules apply? | 4 | 5 | 3 | Held |
+| EC.3.2 Occupancy: what people do sets the rules | 4 | 4 | 5 | Passed |
+| EC.3.3 Occupant load: how many people must the exits serve? | 4 | 5 | 4 | Passed |
+| PD.1.1 Read the client and the brand | 4 | 5 | 5 | Passed |
+| PD.1.2 Use evidence honestly | 4 | 5 | 5 | Passed |
+| PD.1.3 Sustainability and wellness are goals | 4 | 5 | 5 | Passed |
+| PD.1.4 Accessible or universal? | 4 | 5 | 4 | Passed |
+| PD.1.5 Wayfinding starts in the plan | 5 | 5 | 5 | Passed |
+| PD.2.1 Choose a research method | 4 | 5 | 5 | Passed |
+| PD.2.2 Study the market and the context | 5 | 3 | 4 | Held |
+| PD.2.3 Choose materials by use | 4 | 5 | 5 | Passed |
+| PD.3.1 From request to concept | 4 | 5 | 5 | Passed |
+| PD.3.2 Elements, principles and visual order | 4 | 5 | 5 | Passed |
+| PD.3.3 Color has three dials | 5 | 5 | 3 | Held |
+| PR.1.1 Test the program before you draw | 4 | 5 | 5 | Passed |
+| PR.1.2 From net to gross: the space a room list leaves out | 4 | 5 | 5 | Passed |
+| PR.1.3 Is that area realistic? | 4 | 4 | 5 | Passed |
+| PR.1.4 Occupant load: harder cases | 4 | 4 | 3 | Held |
+| PR.2.1 Build an adjacency matrix | 4 | 4 | 3 | Held |
+| PR.2.2 From matrix to bubbles | 5 | 5 | 3 | Held |
+| PR.2.3 Blocks and stacks: add area, then choose floors | 4 | 5 | 4 | Passed |
+| PR.2.4 The parti, and choosing the right diagram | 4 | 4 | 5 | Passed |
+| PR.3.1 Who are the users? | 4 | 4 | 4 | Passed |
+| PR.3.2 Fit the body and the mind | 4 | 5 | 4 | Passed |
+| PR.3.3 Plan for the senses and for difference | 4 | 4 | 3 | Held |
+| SP.1.1 Plan from fixed to flexible | 4 | 5 | 5 | Passed |
+| SP.1.2 Work with the structure | 4 | 4 | 4 | Passed |
+| SP.1.3 Circulation comes first | 4 | 5 | 4 | Passed |
+| SP.1.4 Circulation is also the way out | 3 | 5 | 5 | Held |
+| SP.1.5 Group by relationship | 3 | 4 | 4 | Held |
+| SP.1.6 Share daylight and views | 4 | 5 | 3 | Held |
+| SP.1.7 Clearances for real bodies | 4 | 3 | 3 | Held |
+| SP.1.8 Accessible routes and turning space | 4 | 5 | 4 | Passed |
+| SP.1.9 Compare two test fits | 4 | 5 | 5 | Passed |
+| SP.2.1 Choose drawings that carry the intent | 3 | 4 | 4 | Held |
+| SP.2.2 Graphic standards | 5 | 4 | 5 | Passed |
+| SP.2.3 Read a reflected ceiling plan | 4 | 5 | 5 | Passed |
+| SP.2.4 Draw a first lighting layout | 4 | 4 | 5 | Passed |
+| FF.1.1 Match the finish to the use | 4 | 5 | 4 | Passed |
+| FF.1.2 What a test result proves | 4 | 4 | 5 | Passed |
+| FF.1.3 Color and contrast in a real room | 4 | 5 | 3 | Held |
+| FF.1.4 Read a green claim | 4 | 5 | 5 | Passed |
+| FF.1.5 What a finish costs over time | 5 | 5 | 5 | Passed |
+| FF.1.6 Source finishes and record them | 4 | 5 | 5 | Passed |
+| FF.2.1 Millwork or FF&E? | 4 | 3 | 3 | Held |
+| FF.2.2 Will it fit, stand and work? | 4 | 5 | 3 | Held |
+| FF.2.3 Choose furniture for the range of users | 4 | 5 | 4 | Passed |
+| FF.2.4 Buy, change or custom-make | 4 | 4 | 5 | Passed |
+| FF.2.5 Work backward from opening day | 4 | 5 | 4 | Passed |
+| SC.1.1 Judge options against agreed goals | 4 | 4 | 5 | Passed |
+| SC.1.2 Use the principles to fix a scheme | 5 | 4 | 4 | Passed |
+| SC.1.3 How people read a space | 4 | 5 | 5 | Passed |
+| SC.1.4 Wayfinding at decision points | 3 | 5 | 5 | Held |
+| SC.1.5 Plan the signs | 4 | 4 | 5 | Passed |
+| SC.2.1 Review in the right order | 4 | 5 | 5 | Passed |
+| SC.2.2 Which document governs? | 4 | 4 | 5 | Held |
+| SC.2.3 How many exits, and how far apart? | 4 | 4 | 5 | Passed |
+| SC.2.4 How wide, and how far to walk? | 4 | 4 | 5 | Passed |
+| SC.2.5 Walls and doors that hold back fire | 5 | 4 | 5 | Passed |
+| SC.2.6 Accessibility and hazards in a scheme | 5 | 5 | 5 | Passed |
+| SC.3.1 Match the view to the decision | 5 | 4 | 5 | Passed |
+| SC.3.2 Add detail as decisions are made | 5 | 5 | 5 | Passed |
+| SC.3.3 Choose tools and present honestly | 5 | 4 | 5 | Passed |
+
+The old lessons for EC.1, PD.1 and SC.3 are retired. The other 13 stay until every new lesson for their task passes.

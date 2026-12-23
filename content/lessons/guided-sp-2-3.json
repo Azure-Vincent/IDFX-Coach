@@ -1,0 +1,189 @@
+[
+  {
+    "id": "L-SP.2.3",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "title": "Read a reflected ceiling plan",
+    "minutes": 8,
+    "why": "In a new chocolate tasting room, the painters ask how low the ceiling over the counter should be. The electrician asks how many lights go there. Everyone looks at the floor plan. It shows the counter perfectly, and it says nothing about what is above.",
+    "bigIdea": "A ceiling plan shows the ceiling as if you saw it in a mirror on the floor, so it lines up with the floor plan.",
+    "newTerms": [
+      "reflected-ceiling-plan",
+      "air-diffuser",
+      "dropped-ceiling-area"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.2.2",
+        "reason": "It explains lines, scale and legends. A ceiling plan depends on all three."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Why it is called \"reflected\"",
+        "markdown": "Put a large mirror on the floor and look down into it. You see the ceiling. The left side of the room is still on your left.\n\nA [[reflected-ceiling-plan]] is that view, drawn to scale. If you lay it over the floor plan, each lamp sits above the table it serves. If you drew the ceiling as you see it when you lie on your back, left and right would be swapped."
+      },
+      {
+        "heading": "What is on it",
+        "markdown": "- **Walls that touch the ceiling**, so you know the shape of the room.\n- **Materials:** a grid of tiles, painted board, wood or open structure.\n- **Heights:** how far each part is above the floor. A [[dropped-ceiling-area]] has its own height.\n- **Lights**, each with a symbol. A recessed light sits up inside the ceiling.\n- **Air:** an [[air-diffuser]] blows air in, and a return grille takes it out.\n- **Safety:** sprinklers, exit signs and alarm devices.\n- **Other items:** speakers and access panels.\n\nFurniture is not part of it. Some designers show it with light dashed lines, to check the lights. The legend explains every symbol. Offices use different ones, so read it first."
+      },
+      {
+        "heading": "Read it in four steps",
+        "markdown": "1. Turn it the same way as the floor plan. Check the north arrow and the doors.\n2. Find the materials and heights. Where does the ceiling drop?\n3. Find the lights. What is below each one?\n4. Look for clashes. Do two things want the same tile? Does a light hang where a door swings?"
+      },
+      {
+        "heading": "Lay it out with care",
+        "markdown": "Center the tile grid so that the pieces at the edges are even and not too thin. Lights, grilles and sprinklers then follow the grid.\n\nA painted ceiling has no grid to guide anyone. So give the distance from the walls to the center of each light.\n\nEngineers decide the air, the sprinklers and the wiring. The designer brings them together on one ceiling. If anything moves on the floor plan, check the ceiling plan too."
+      }
+    ],
+    "picture": {
+      "caption": "One tasting room, from above and in the mirror. Find the table on the left. Then find its four lights on the right.",
+      "exhibit": {
+        "file": "exhibits/guided-sp23-floor-and-ceiling.svg",
+        "width": 700,
+        "height": 480,
+        "alt": "Floor plan and reflected ceiling plan of one tasting room, side by side, drawn at the same scale and facing the same way. The floor plan has a door in the left wall and one in the right wall, a tasting table in the center, and a counter along the bottom. The ceiling plan has a grid of tiles marked 9 feet high, and a lower strip of painted board, 8 feet high, above the counter. Four hanging lights are above the table, and four recessed lights are above the counter. The grid also holds four ceiling lights, two air diffusers, a return grille and sprinklers. Exit signs are beside both doors. A legend explains each symbol."
+      }
+    },
+    "example": {
+      "situation": "You are drawing the ceiling plan of an acupuncture clinic's waiting room, 16 feet by 12 feet. The floor plan shows a door in the west wall, a reception desk along the east wall and six chairs along the north wall. The ceiling is a grid of 2-foot tiles at 9 feet. The client wants a lower painted ceiling over the desk. In what order do you work?",
+      "steps": [
+        {
+          "do": "Trace the walls from the floor plan, facing the same way and at the same scale.",
+          "why": "If the two plans match from the start, you cannot swap left and right."
+        },
+        {
+          "do": "Draw the lower painted ceiling over the desk, 4 feet wide from west to east. Mark its height above the floor: 8 feet.",
+          "why": "It changes the size of the tiled area, so it comes before the grid."
+        },
+        {
+          "do": "Lay the grid in the area that is left, 12 feet by 12 feet.",
+          "why": "Six tiles fit each way, with no thin strips."
+        },
+        {
+          "do": "Place the lights: ceiling lights in the grid, and three recessed lights over the desk.",
+          "why": "Each light has something below it. Give the distance to the center of the three in the painted ceiling."
+        },
+        {
+          "do": "Add the engineers' items: air, sprinklers, the exit sign and alarms. Look for clashes.",
+          "why": "The speaker and the exit sign want the same place by the door. People must be able to see the exit sign from the room, so the speaker moves."
+        }
+      ],
+      "result": "The plan shows two materials, two heights, two kinds of light and all of the shared items, with a legend. You lay it over the floor plan once more. The three recessed lights sit above the desk, on the east side of both drawings."
+    },
+    "tryIt": {
+      "problem": "You are planning the ceiling of an ice cream parlor, 20 feet from west to east and 14 feet from north to south.\n\n- A painted area runs along the whole west wall, above the serving counter. It is 4 feet wide from west to east, and it is 8 feet above the floor.\n- The rest of the ceiling has tiles of 2 feet by 2 feet, at a height of 9 feet.\n- The tiled part holds four ceiling lights of 2 feet by 4 feet, two air diffusers and one return grille. Each diffuser and grille takes the place of one tile.\n- A sign shaped like a cone, 14 inches tall, hangs directly from the painted area. Staff walk below it.\n\nHow many whole tiles are needed? How high above the floor is the bottom of the sign? Is that high enough? For this problem, anything that hangs over a walking path must leave at least 80 inches below it.",
+      "hints": [
+        "Take the painted area away first. How large is the tiled part?",
+        "How many tiles does one light of 2 feet by 4 feet replace?",
+        "Change the height of the sign into inches, and compare it with 80."
+      ],
+      "solution": [
+        "Tiled part: 20 ft − 4 ft = 16 ft by 14 ft. That is 8 tiles by 7 tiles = 56 tiles.",
+        "Lights: 4 × 2 = 8 tiles. Diffusers and grille: 3 tiles. Together 11.",
+        "56 − 11 = 45 whole tiles.",
+        "Sign: the painted area is at 8 ft = 96 in. 96 − 14 = 82 in, or 6 ft 10 in above the floor.",
+        "Check: 82 is more than 80, so people can walk below it. Only 2 inches are left. Write this height on the plan, so that nobody orders a longer sign."
+      ],
+      "answer": "The tiled part needs 45 whole tiles. The bottom of the sign is 82 inches above the floor, which is 6 feet 10 inches. That is high enough, with 2 inches to spare."
+    },
+    "exam": {
+      "tested": "You may be given a ceiling plan with a legend. The question may ask you to find a light, a height, a clash or an item in the wrong place.",
+      "clues": [
+        "A legend on the sheet: read it before the question.",
+        "A height note, such as 8 ft - 0 in: it is measured up from the floor.",
+        "\"centered over\" or \"above\": compare with the floor plan.",
+        "A painted ceiling with no distances: something is missing."
+      ],
+      "trap": "Flipping the plan in your head because you imagine looking up. The ceiling plan already faces the same way as the floor plan.",
+      "memorize": "Mirror on the floor. Same way as the floor plan. Materials, heights, lights, air, safety.",
+      "lookUp": "Symbols are in the legend. Spacing for sprinklers and exit signs comes from the codes and the engineers."
+    },
+    "takeaways": [
+      "A reflected ceiling plan faces the same way as the floor plan, so you can lay one over the other.",
+      "Read the legend, then materials, heights, lights, air and safety items.",
+      "When a wall or a table moves on the floor plan, check the ceiling plan."
+    ],
+    "simpler": "Lay a sheet of clear plastic over a drawing of your living room. With a pen, mark the ceiling lamp right over the coffee table, the smoke alarm over the hallway and the fan over the sofa. The plastic is your ceiling plan.\n\nBecause it lies on top of the floor drawing, nothing is swapped. The lamp mark touches the table it lights. If you slide the sofa, you can see at once that the fan is now over nothing.\n\nThat is all a ceiling plan is: a clear sheet with the ceiling on it, laid over the floor. The rest is learning the little marks, and the key tells you those.",
+    "another": {
+      "situation": "An observatory's shop has no tiles and no painted ceiling. The concrete, ducts and pipes are in view, painted dark. The client says, \"There is no ceiling, so we do not need a ceiling plan.\" Do you agree?",
+      "steps": [
+        {
+          "do": "Ask what is still up there: lights, ducts, sprinklers, speakers, exit signs.",
+          "why": "They are all still there, and now everyone can see them."
+        },
+        {
+          "do": "Think about what usually hides mistakes. Above a tile ceiling, a pipe can take any path.",
+          "why": "Here each path is part of the design, so it needs more planning, not less."
+        },
+        {
+          "do": "Draw the plan with the structure as the background, and mark the height of the lowest duct.",
+          "why": "Hanging lights have to clear the ducts, and people need to know the lowest point."
+        },
+        {
+          "do": "Line up the lights with the ducts or with the beams, the heavy bars that hold up the roof, and give distances to their centers.",
+          "why": "With no grid, the installer has nothing else to follow."
+        }
+      ],
+      "result": "You draw a ceiling plan that shows more than usual. \"Open ceiling\" describes the look. It does not mean that nothing has to be arranged."
+    },
+    "checkQuestionIds": [
+      "SP-5301",
+      "SP-5302",
+      "SP-5303"
+    ],
+    "laterCheckIds": [
+      "SP-5304",
+      "SP-5305",
+      "SP-5306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "section 307.4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1003.3.1, p. 10-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 2. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

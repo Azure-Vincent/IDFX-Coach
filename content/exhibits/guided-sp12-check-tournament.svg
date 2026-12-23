@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="350" fill="#fff"/>
+<rect x="24.0" y="40.0" width="423.0" height="253.8" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="21.4" y="37.4" width="428.2" height="5.2" fill="#1d2624"/>
+<rect x="21.4" y="291.2" width="428.2" height="5.2" fill="#1d2624"/>
+<rect x="21.4" y="37.4" width="5.2" height="259.0" fill="#1d2624"/>
+<rect x="444.4" y="37.4" width="5.2" height="259.0" fill="#1d2624"/>
+<rect x="26.8" y="256.2" width="417.4" height="25.4" fill="#cfd7d4" stroke="none" stroke-width="0"/>
+<rect x="20.7" y="260.9" width="6.6" height="16.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M24.0 260.9L40.0 260.9" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M40.0 260.9A16.0 16.0 0 0 1 24.0 276.9" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="443.7" y="260.9" width="6.6" height="16.0" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M447.0 260.9L463.0 260.9" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M463.0 260.9A16.0 16.0 0 0 1 447.0 276.9" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="35.8" y="45.6" width="122.2" height="75.2" fill="#fff" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="7 5"/>
+<rect x="103.9" y="171.6" width="122.2" height="75.2" fill="#fff" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="7 5"/>
+<rect x="268.4" y="58.8" width="75.2" height="122.2" fill="#fff" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="7 5"/>
+<rect x="317.8" y="213.9" width="122.2" height="75.2" fill="#fff" stroke="#1d2624" stroke-width="1.8" stroke-dasharray="7 5"/>
+<rect x="160.8" y="120.4" width="8.5" height="8.5" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="160.8" y="205.0" width="8.5" height="8.5" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="301.8" y="120.4" width="8.5" height="8.5" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="301.8" y="205.0" width="8.5" height="8.5" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<path d="M165.0 307.0L306.0 307.0" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M306.0 307.0L297.0 302.7L297.0 311.3Z" fill="#1d2624"/>
+<path d="M306.0 307.0L165.0 307.0" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M165.0 307.0L174.0 311.3L174.0 302.7Z" fill="#1d2624"/>
+<path d="M165.0 297.6L165.0 311.7" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M306.0 297.6L306.0 311.7" fill="none" stroke="#1d2624" stroke-width="1"/>
+<rect x="476" y="146" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="476" y="176" width="30" height="16" fill="#cfd7d4" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="226" width="30" height="18" fill="#fff" stroke="#1d2624" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="480.0" y="282" width="47.0" height="6" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="527.0" y="282" width="47.0" height="6" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<text x="165.0" y="274.5" text-anchor="middle" font-size="14">Main route</text>
+<text x="235.5" y="325.0" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">30 ft</text>
+<text x="476" y="60" text-anchor="start" font-weight="600">Tournament room:</text>
+<text x="476" y="80" text-anchor="start" font-weight="600">26 ft × 16 ft</text>
+<text x="476" y="108" text-anchor="start">Column rows: 30 ft apart</text>
+<text x="476" y="128" text-anchor="start">one way, 18 ft the other</text>
+<text x="498" y="157" text-anchor="start">Structural column</text>
+<text x="516" y="189" text-anchor="start">Route, entrance</text>
+<text x="516" y="208" text-anchor="start">to exit stair</text>
+<text x="516" y="240" text-anchor="start">Possible position</text>
+<text x="480" y="277" text-anchor="middle" font-size="14">0</text>
+<text x="574.0" y="277" text-anchor="middle" font-size="14">20 ft</text>
+</svg>

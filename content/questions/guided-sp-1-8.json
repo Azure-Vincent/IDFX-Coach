@@ -1,0 +1,509 @@
+[
+  {
+    "id": "SP-4801",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A kennel's new lobby restroom must have turning space for a wheelchair. Under the 2010 ADA Standards, which floor area meets the rule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An open area of 30 by 48 inches in front of the sink",
+        "rationale": "That is room for a wheelchair to stop. It is not enough to turn around."
+      },
+      {
+        "id": "b",
+        "text": "A strip 36 inches wide that leads to the sink and back out",
+        "rationale": "That is the width of a route. A person would have to back out."
+      },
+      {
+        "id": "c",
+        "text": "A square of 48 inches, with nothing on the floor inside it",
+        "rationale": "A 48-inch square is too small for the circle and for the T."
+      },
+      {
+        "id": "d",
+        "text": "A circle 60 inches across, or a T that fits a 60-inch square",
+        "rationale": "These are the two shapes that the ADA Standards accept for a turn."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "There are two ways to turn: all the way around in a circle, or in three moves in a T. Do not confuse them with the 30-by-48-inch space, where a wheelchair stops, or with the 36-inch route, where it travels. In a new building, ICC A117.1-2017 asks for more: a circle 67 inches across.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "304.3",
+        "statement": "A turning space is a circle at least 60 inches across, or a T inside a 60-inch square with arms and base 36 inches wide.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "305.3",
+        "statement": "A clear floor space for one wheelchair is at least 30 by 48 inches.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.1.1",
+        "statement": "New buildings: the turning circle is at least 67 inches across. Knee and toe clearance under an element may overlap it by at most 10 inches.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Clear Floor or Ground Space and Turning Space (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-clear-floor-or-ground-space-and-turning-space/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 304, 305, 403, 404 and 803",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ICC A117.1-2017 Accessible and Usable Buildings and Facilities, publisher's sample pages (International Code Council)",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "page": "sections 304 and 305, printed pages 10-12",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4802",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The route shown by arrows in this gelato shop has four narrow places. The 2010 ADA Standards ask for a route 36 inches wide. It may narrow to 32 inches for a length of up to 24 inches. Which place does not comply?",
+    "exhibit": {
+      "file": "exhibits/guided-sp18-check-gelato.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Plan of a gelato shop. A route runs straight from the entrance at the left to the counter at the right, through four narrow places. Place 1, between shelves, is 36 inches wide and 60 inches long. Place 2, between two columns, is 32 inches wide and 20 inches long. Place 3, between freezers, is 33 inches wide and 48 inches long. Place 4, between tables, is 44 inches wide and 48 inches long. The stretches between them are wide open, and there is open floor in front of the counter.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Narrow place 1, 36 inches wide, 60 inches long",
+          "shape": {
+            "x": 126,
+            "y": 163,
+            "w": 56,
+            "h": 40
+          },
+          "rationale": "It is 36 inches wide, the least width for a route of any length."
+        },
+        {
+          "id": "2",
+          "label": "Narrow place 2, 32 inches wide, 20 inches long",
+          "shape": {
+            "x": 217,
+            "y": 163,
+            "w": 56,
+            "h": 40
+          },
+          "rationale": "It is below 36 inches, but 32 is allowed for a length of up to 24 inches. This one is 20."
+        },
+        {
+          "id": "3",
+          "label": "Narrow place 3, 33 inches wide, 48 inches long",
+          "shape": {
+            "x": 309,
+            "y": 163,
+            "w": 56,
+            "h": 40
+          },
+          "rationale": "It is 33 inches wide for 48 inches. A width below 36 is allowed only for a length of 24 inches or less."
+        },
+        {
+          "id": "4",
+          "label": "Narrow place 4, 44 inches wide, 48 inches long",
+          "shape": {
+            "x": 423,
+            "y": 163,
+            "w": 56,
+            "h": 40
+          },
+          "rationale": "It is 44 inches wide, more than the 36 that is needed."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Read the width and the length together. Place 2 is narrower than place 3, but it is short, so it is allowed. Place 3 is 33 inches wide for 48 inches, which is too long for any width under 36. Move the freezers 3 inches farther apart.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "403.5.1",
+        "statement": "An accessible route is at least 36 inches wide. It may narrow to 32 inches for a length of up to 24 inches.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Accessible Routes (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 304, 305, 403, 404 and 803",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4803",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "Two designers disagree about the turning circle in an optician's test room. One draws it 60 inches across. The other draws 67. Each one quotes a real standard. Which two facts settle the question?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of staff, and how many customers use a wheelchair",
+        "rationale": "The size of a turning space does not depend on how many people will use it."
+      },
+      {
+        "id": "b",
+        "text": "The standards that apply, and whether the building is new or existing",
+        "rationale": "ICC A117.1-2017 asks for 67 inches in new buildings and 60 in existing ones. The ADA asks for 60."
+      },
+      {
+        "id": "c",
+        "text": "The type of business, and whether the test room has a hard floor",
+        "rationale": "These may matter for other choices. They do not change the size of the circle."
+      },
+      {
+        "id": "d",
+        "text": "The size of the room, and the money that is left in the budget",
+        "rationale": "A small room or budget makes the work harder. It does not lower the size that is asked for."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "One term can have two sizes. First find out which standards apply. Then ask whether the building counts as new or existing. If both standards apply in a new building, the 67-inch circle satisfies both.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.1.1",
+        "statement": "New buildings: the turning circle is at least 67 inches across. Knee and toe clearance under an element may overlap it by at most 10 inches.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.1.2",
+        "statement": "Existing buildings: the turning circle is at least 60 inches across.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "304.3",
+        "statement": "A turning space is a circle at least 60 inches across, or a T inside a 60-inch square with arms and base 36 inches wide.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ICC A117.1-2017 Accessible and Usable Buildings and Facilities, publisher's sample pages (International Code Council)",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "page": "sections 304 and 305, printed pages 10-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 304, 305, 403, 404 and 803",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "334, 337",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4804",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "In a wig boutique, customers turn around the end of a display 40 inches wide. The turn itself will be 48 inches deep. The 2010 ADA Standards then ask for 42 inches of clear width going in and 42 inches coming out. What is the least total width of the two aisles and the display between them, in inches?",
+    "answer": {
+      "value": 124,
+      "unit": "inches",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Aisle going in: 42 in",
+      "Display: 40 in",
+      "Aisle coming out: 42 in",
+      "42 + 40 + 42 = 124 in"
+    ],
+    "explanation": "The display is less than 48 inches wide, so a wheelchair must make a tight half turn around it. The aisles then have to be wider than the usual 36 inches. The other choice is a turn 60 inches deep, which lets the aisles go back to 36.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "403.5.2",
+        "statement": "For a half turn around an element less than 48 inches wide, the route is 42 inches wide going in, 48 at the turn and 42 going out. A turn at least 60 inches wide is the exception.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Accessible Routes (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 304, 305, 403, 404 and 803",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4805",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "In a credit office, visitors pull a door straight toward them to enter a meeting room. The floor beside the handle is clear, but a loose bench stands 44 inches in front of the door. The 2010 ADA Standards ask for 60 inches there. What should the designer change FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the bench at least 16 inches farther from the door",
+        "rationale": "44 + 16 = 60. The bench is loose, so it is the easiest thing to move."
+      },
+      {
+        "id": "b",
+        "text": "Move the bench 4 inches, so that a wheelchair has 48 inches to stop",
+        "rationale": "48 inches is the length of a wheelchair at rest. To pull a door, a person also needs floor to back up."
+      },
+      {
+        "id": "c",
+        "text": "Fit a door that is 16 inches wider into the same wall",
+        "rationale": "A wider door does not add depth in front of it. It also swings farther out."
+      },
+      {
+        "id": "d",
+        "text": "Hang a sign beside the door that offers visitors some help",
+        "rationale": "The barrier would stay. Visitors should be able to open the door themselves."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A person in a wheelchair pulls the door and moves back at the same time, so the floor in front must be deep. Furniture often takes that space after the drawings are approved. As in any plan, change the easiest thing first.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "404.2.4.1",
+        "statement": "To pull a hinged door open from the front, the clear floor is 60 inches deep and reaches 18 inches past the latch side.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Entrances, Doors, and Gates (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "466-467",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 304, 305, 403, 404 and 803",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4806",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A darkroom school plans an aisle 36 inches wide and 18 feet long between two rows of enlargers. The sink that everyone uses is at the closed end. The width meets the 2010 ADA Standards for a route. What would improve the plan MOST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paint the floor of the aisle in a color that stands out from the walls",
+        "rationale": "This may help people see the aisle. It does not help anyone turn around."
+      },
+      {
+        "id": "b",
+        "text": "Make the aisle 40 inches wide along its whole length",
+        "rationale": "It feels better, but a person in a wheelchair still has to back out 18 feet."
+      },
+      {
+        "id": "c",
+        "text": "Give the closed end enough open floor for a wheelchair to turn",
+        "rationale": "The person can reach the sink, turn and come back forward."
+      },
+      {
+        "id": "d",
+        "text": "Keep the plan, because a route of 36 inches meets the minimum",
+        "rationale": "The minimum covers travel in a line. It does not make the aisle good to use."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A legal width is not a complete plan. Think about the whole trip: in, at the sink, and out again. The US Access Board recommends turning space at the end of dead-end aisles, so that nobody has to back up a long way. That is a 60-inch circle under the ADA. In a new building, ICC A117.1-2017 asks for 67 inches.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "304.3",
+        "statement": "A turning space is a circle at least 60 inches across, or a T inside a 60-inch square with arms and base 36 inches wide.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "403.5.1",
+        "statement": "An accessible route is at least 36 inches wide. It may narrow to 32 inches for a length of up to 24 inches.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.1.1",
+        "statement": "New buildings: the turning circle is at least 67 inches across. Knee and toe clearance under an element may overlap it by at most 10 inches.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Clear Floor or Ground Space and Turning Space (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-clear-floor-or-ground-space-and-turning-space/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Accessible Routes (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ICC A117.1-2017 Accessible and Usable Buildings and Facilities, publisher's sample pages (International Code Council)",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "page": "sections 304 and 305, printed pages 10-12",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

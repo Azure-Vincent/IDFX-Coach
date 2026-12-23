@@ -1,0 +1,236 @@
+[
+  {
+    "id": "L-SP.1.6",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Share daylight and views",
+    "minutes": 8,
+    "why": "At a seed bank, the data team keeps its lights on at noon in June. There are big windows 15 feet away. Between the team and the windows stands a row of closed offices, and most of them are empty.",
+    "bigIdea": "Keep the window side open for the people who sit there longest, and put closed rooms on the inner side.",
+    "newTerms": [
+      "daylight-zone",
+      "borrowed-light"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.5",
+        "reason": "It groups rooms by contact, noise and privacy. Daylight is one more reason to choose a place."
+      },
+      {
+        "lessonId": "L-EC.1.2",
+        "reason": "It explains how sun and sky reach each side of a building."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Light travels until something stops it",
+        "markdown": "Stand in a train car with every curtain open, and the aisle is bright. Pull the curtains on one side, and everyone loses that light, not only the people beside the window.\n\nA wall is a curtain that never opens. One closed room at the window takes daylight from everyone behind it."
+      },
+      {
+        "heading": "Turn the usual plan around",
+        "markdown": "Many older offices put closed rooms on the windows and open desks inside. Try the opposite first:\n\n- Put closed rooms and storage by the core.\n- Put open desks and shared areas by the windows.\n- Run the main route between them.\n\nThen most people can see out, even from deep in the floor. Rooms that need no daylight, such as storage and server rooms, are happy inside."
+      },
+      {
+        "heading": "Know how deep the light goes",
+        "markdown": "Daylight fades quickly as you move away from the glass. The [[daylight-zone]] is the strip beside the windows that is lit by daylight for much of the day. Taller windows make it deeper. One common way to draw the main zone is to make it as deep as the top of the window is high. A second strip of the same depth gets less light.\n\nSo a window with its top at 9 feet gives a main zone about 9 feet deep. The lights in these strips should work separately from the rest, so they can dim on a bright day."
+      },
+      {
+        "heading": "Lend light to the rooms inside",
+        "markdown": "[[borrowed-light|Borrowed light]] is daylight that passes through glass into an inside room. Use a glass front, or a strip of glass high in the wall. Low partitions between desks also let light and views pass. Add a film or a blind where people need privacy.\n\nA glass partition from floor to ceiling can also separate two areas. It reduces the sound that passes and still lets light through. Seal the gaps at its edges, because sound leaks through them.\n\nCheck before you put glass in a corridor wall. If the code asks that wall to resist fire, ordinary glass may not be allowed."
+      },
+      {
+        "heading": "Good daylight is controlled daylight",
+        "markdown": "Direct sun can make a room hot and a screen hard to read. Place screens so that the window is at the side, not in front or behind. Give people shades that they can adjust.\n\nA closed room may still earn a place at the window. Ask who is there, for how long, and whether the task needs daylight."
+      }
+    ],
+    "picture": {
+      "caption": "Same floor, same number of offices and desks. The offices on the right are narrower, but the daylight now reaches the seven people at the desks.",
+      "exhibit": {
+        "file": "exhibits/guided-sp16-window-wall.svg",
+        "width": 700,
+        "height": 370,
+        "alt": "Two plans of the same floor, 44 feet by 31 feet, with windows along the bottom wall and a building core at the top. Left, Offices on the windows: four closed offices take the whole window side, and seven desks sit behind their solid walls with no direct daylight. Right, Offices by the core: the four offices stand on both sides of the core with glass fronts, and the seven desks stand near the windows. In both plans each desk is turned so that the windows are at the side of the person who sits there."
+      }
+    },
+    "example": {
+      "situation": "An animation studio rents a floor that is 40 feet deep, with windows along one side. The top of each window is 9 feet above the floor. Twelve artists work at desks all day. An edit room for two people must be closed. The first sketch puts the screening room, the equipment store and the server room along the windows, \"because that wall was free.\" What do you suggest?",
+      "steps": [
+        {
+          "do": "Ask what each room does with daylight. The artists use it all day. The screening room must be dark. The store and the server room do not need it.",
+          "why": "The sketch gives the light to three rooms that cannot use it."
+        },
+        {
+          "do": "Move those three rooms deep into the floor, by the core.",
+          "why": "They lose nothing there, and the window wall is open again."
+        },
+        {
+          "do": "Estimate the main daylight zone: about 9 feet deep, with a second strip to about 18 feet.",
+          "why": "The artists' two rows of desks can fit in these two strips."
+        },
+        {
+          "do": "Put the edit room beside the core, with a glass front that faces the artists.",
+          "why": "It must be closed, but it can still have borrowed light and a view across the desks."
+        },
+        {
+          "do": "Turn the artists' screens so that the windows are at the side, and add adjustable shades.",
+          "why": "Artists judge color and brightness on screens, so glare would spoil the plan."
+        }
+      ],
+      "result": "Twelve artists get daylight and a view. The edit room gets a bright glass front, and the screening room gets the dark. No room was made smaller. The rooms only changed sides."
+    },
+    "tryIt": {
+      "problem": "A charity that protects old paintings rents a floor with windows on the south side only. The top of each window is 10 feet above the floor. The program lists:\n\n- a wrapping room, where paintings are packed for transport\n- open desks for nine staff, used all day\n- a file room\n- a small room for looking at paintings, where direct sun could cause harm\n\nThe curator wants the painting room in the center of the window wall, because visitors like daylight.\n\nHow deep is the main daylight zone if you count it as the height of the window top? Place the four items. What do you tell the curator?",
+      "hints": [
+        "Which items do not need daylight, and which one could be harmed by it?",
+        "Who spends the most hours in one place?",
+        "What do the paintings need from the light, and what do the visitors want from it?"
+      ],
+      "solution": [
+        "Main daylight zone: as deep as the window top is high, so about 10 feet.",
+        "**Inner side, by the core:** the file room, the wrapping room and the painting room, where no direct sun arrives.",
+        "**Window side:** the nine open desks, with the screens turned so that the window is at the side. Add shades, because the windows face south.",
+        "**Curator:** the answer for the window wall is no. Light can fade paintings, and the damage cannot be undone. Offer even electric light that staff can control, and a few seats near the windows where visitors can wait in daylight."
+      ],
+      "answer": "The main daylight zone is about 10 feet deep. Give it to the nine desks. The file room, the wrapping room and the painting room go by the core. Tell the curator that direct sun could harm the paintings, and offer visitors seats near the windows."
+    },
+    "exam": {
+      "tested": "You may be asked where to put closed rooms on a plan with windows. Other questions ask how to bring light to inside rooms, or how to handle glare on a screen.",
+      "clues": [
+        "\"open desks\" with \"all day\": they have a strong claim to the windows.",
+        "\"storage,\" \"server\" or \"screening\": these rooms are happy inside.",
+        "\"glare\" or \"screen\": turn the desk and add control before you give up the window.",
+        "The height of the window top tells you how deep the light goes."
+      ],
+      "trap": "Giving the windows to the person with the highest rank, or treating \"closed rooms inside\" as a rule with no exceptions.",
+      "memorize": "Closed rooms inside, open areas at the windows, glass between them. Window at the side of the screen.",
+      "lookUp": "Light levels and control rules are in the energy code and in lighting guides. You do not need them to choose a place for a room."
+    },
+    "takeaways": [
+      "A closed room at the window takes daylight from everyone behind it.",
+      "Give the window side to the people who are there longest or whose task needs daylight.",
+      "Use glass, low partitions and shades to share daylight without glare."
+    ],
+    "simpler": "Think of a campfire. If the tallest people stand close to it, shoulder to shoulder, the people behind them are cold. If the tall people step back and the small ones sit in front, everyone feels the warmth.\n\nThe window is the fire. Closed rooms are the tall people. Desks and low chairs are the small ones. Put the tall things at the back and the low things in front, and the light reaches everybody.\n\nSometimes the fire is too hot. Then you do not put it out. You turn your chair a little or hold up a hand. For a window, that means turning the desk and adding a shade.",
+    "another": {
+      "situation": "A counseling center for people with sleep problems has one window wall. The first plan follows the usual advice: counseling rooms inside, open waiting area at the windows. The counselors object. They sit with clients all day in rooms with no view, while people spend about five minutes in the waiting area. Privacy means that the rooms cannot have clear glass fronts. Should you change the plan?",
+      "steps": [
+        {
+          "do": "Go back to the reason for the advice. It gives daylight to the people who are there longest.",
+          "why": "Closed or open is only a shortcut. Hours and tasks are the real test."
+        },
+        {
+          "do": "Compare the hours. Counselors are in their rooms all day. Clients wait a few minutes.",
+          "why": "Here the closed rooms have the stronger claim."
+        },
+        {
+          "do": "Look for borrowed light. The need for privacy rules out clear glass at eye level.",
+          "why": "The usual way to help inside rooms works badly here."
+        },
+        {
+          "do": "Put the counseling rooms on the windows. Then add a strip of glass high in their inner walls and a gap at the end of the row.",
+          "why": "Some light still reaches the waiting area, and no one can see in."
+        }
+      ],
+      "result": "The counseling rooms move to the windows, and the waiting area borrows light from above. The plan looks like the one this lesson warned about, but the reason is sound. Test the hours before you follow the habit."
+    },
+    "checkQuestionIds": [
+      "SP-4601",
+      "SP-4602",
+      "SP-4603"
+    ],
+    "laterCheckIds": [
+      "SP-4604",
+      "SP-4605",
+      "SP-4606"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 226",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "page": "PDF p. 52",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "394",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "248, 255",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Daylighting",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Doors and Interior Glass",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 14, Control of Sound Transmission",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Museum Handbook, Part I, Chapter 4: Museum Collections Environment (National Park Service, 2016)",
+        "url": "https://www.nps.gov/subjects/museums/upload/MHI_CH4_ENVIRONMENT.pdf",
+        "page": "printed pages 4:40, 4:41 and 4:49",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: its practice problem was too close to a mock exam question. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

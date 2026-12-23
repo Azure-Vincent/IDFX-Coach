@@ -1,0 +1,189 @@
+[
+  {
+    "id": "L-SP.1.9",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Compare two test fits",
+    "minutes": 8,
+    "why": "A kombucha brewery has to pick one of two floors by Friday. The owner likes the first plan \"because it feels open.\" The office manager likes the second \"because of the kitchen.\" They are both looking at drawings, but they are not answering the same question.",
+    "bigIdea": "Judge every option by the same questions, and check what it must do before you score what would be nice.",
+    "newTerms": [
+      "test-fit",
+      "decision-criteria"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.4",
+        "reason": "A plan that fails as a way out is not a real option."
+      },
+      {
+        "lessonId": "L-SP.1.5",
+        "reason": "Links between rooms become questions that you can ask of each plan."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A quick plan with one job",
+        "markdown": "Before you buy a sofa, you might put tape on the floor to see if it fits. You do not care about the color of the tape.\n\nA [[test-fit]] is that tape for a whole office. It shows the rooms, the main paths and the key furniture on a real floor. It answers one question: can this program work here? It is often drawn before the client signs a lease, while the client can still walk away."
+      },
+      {
+        "heading": "Write the questions first",
+        "markdown": "Agree on the [[decision-criteria]] before anyone sees a drawing. If you write them afterward, people choose questions that help the plan they already like.\n\nSplit the list in two:\n\n- **Must:** the plan fails without it. Examples are the number of desks, a legal way out and an accessible route.\n- **Want:** more is better. Examples are daylight, short walks and room to grow."
+      },
+      {
+        "heading": "Check the musts, then score the wants",
+        "markdown": "A must is answered with yes or no. One \"no\" stops the plan until you repair it. Extra daylight cannot make up for a missing way out.\n\nThen score the wants. Give each a weight that shows how much it matters. Agree in advance what earns a 1 and what earns a 5. Multiply the score by the weight, and add.\n\nUse things you can count where possible: desks near a window, or feet from the entrance. \"Feels open\" is hard to compare."
+      },
+      {
+        "heading": "Read the result with care",
+        "markdown": "The total starts a conversation. It does not end it. Look at three things:\n\n- Is the gap large, or only a point or two?\n- Would the winner change if one weight changed?\n- Can the weak point of one plan be fixed with an idea from the other?\n\nA flaw in the layout can often be repaired. A flaw in the building, such as no windows, usually cannot."
+      },
+      {
+        "heading": "Report it fairly",
+        "markdown": "Show both plans at the same scale, with the same furniture sizes and the same table. Say what each one does badly. Then make a recommendation and give the reason. The client decides."
+      }
+    ],
+    "picture": {
+      "caption": "Both plans pass the two musts. The wants pull in different directions, so the weights will decide.",
+      "exhibit": {
+        "file": "exhibits/guided-sp19-two-test-fits.svg",
+        "width": 700,
+        "height": 480,
+        "alt": "Two test fits of the same floor, 40 feet by 28 feet, with windows along the bottom and a main route across the middle. Test fit A: a meeting room and a store take the left half of the window side. Four desks are at the windows and four are on the inner side. Test fit B: the store and the meeting room are on the inner side, and all eight desks are by the windows. A table asks the same four questions of both. Eight desks fit: yes and yes. The route to both doors is open: yes and yes. Desks near the windows: 4 of 8 and 8 of 8. Short walk from the entrance to the meeting room: 11 feet and 30 feet. The desks are turned so that the windows are at the side. A scale bar shows 10 feet."
+      }
+    },
+    "example": {
+      "situation": "A drone survey company compares two test fits for the same floor. Both pass every must. The team agreed on three wants and their weights, then scored each plan from 1 to 5:\n\n- **Quiet for the analysts, weight 3:** fit A scores 2, fit B scores 4.\n- **Short path from the workshop to the loading door, weight 2:** fit A scores 5, fit B scores 3.\n- **Room for four more desks, weight 1:** fit A scores 4, fit B scores 3.\n\nWhich plan do you recommend?",
+      "steps": [
+        {
+          "do": "Confirm the musts once more: desks, way out and accessible route.",
+          "why": "A score means nothing if the plan cannot be built."
+        },
+        {
+          "do": "Fit A: 3 × 2 + 2 × 5 + 1 × 4 = 6 + 10 + 4 = 20.",
+          "why": "Fit A wins two of the three wants, but not the heaviest one."
+        },
+        {
+          "do": "Fit B: 3 × 4 + 2 × 3 + 1 × 3 = 12 + 6 + 3 = 21.",
+          "why": "One point apart is very close. Do not call it a clear win."
+        },
+        {
+          "do": "Look at the weak points. In fit A, the analysts sit beside the workshop. In fit B, the path to the loading door is long.",
+          "why": "Ask which one could be repaired without harm to the rest."
+        },
+        {
+          "do": "Try a repair: in fit B, move the workshop two rooms closer to the loading door. The path score rises from 3 to 4.",
+          "why": "The new total is 12 + 8 + 3 = 23. In fit A, there is no quiet place left for the analysts, so its weak point stays."
+        }
+      ],
+      "result": "Recommend the repaired fit B. Show the client the first scores, the change and the new scores. Point out that fit A still has more room to grow, in case that matters more than the team thought."
+    },
+    "tryIt": {
+      "problem": "A maker of music boxes compares two test fits. The musts are:\n\n- a polishing room on the solid ground floor, because the machine must not shake\n- two separate ways out\n- ten desks\n\nThe wants are daylight at the desks (weight 3) and a short walk from the lobby to the showroom (weight 1).\n\nFit A has the polishing room on the ground floor, two ways out and ten desks. It scores 2 for daylight and 5 for the walk.\n\nFit B has the polishing room on the ground floor, two ways out and nine desks. It scores 5 for daylight and 3 for the walk.\n\nWork out both totals. Which fit do you recommend today, and what would you try next?",
+      "hints": [
+        "Which list do you check first, the musts or the wants?",
+        "Does one of the fits answer \"no\" to a must?",
+        "Can the missing item be added? What would you do with the score after that?"
+      ],
+      "solution": [
+        "**Musts:** fit A passes all three. Fit B has nine desks, so it fails one.",
+        "**Fit A total:** 3 × 2 + 1 × 5 = 11.",
+        "**Fit B total:** 3 × 5 + 1 × 3 = 18. The score is higher, but the plan does not yet qualify.",
+        "**Today:** fit A is the only plan that meets the program.",
+        "**Next:** look for the tenth desk in fit B. If it fits, check the musts again and score again, because the desk may change the daylight or the walk."
+      ],
+      "answer": "Fit A scores 11 and fit B scores 18, but fit B is one desk short. Today only fit A qualifies. Try to add the tenth desk to fit B, then check and score it again, because it is much stronger on the wants."
+    },
+    "exam": {
+      "tested": "You may be given two plans, or a table of scores, and asked which one to recommend or what to do next.",
+      "clues": [
+        "\"must,\" \"required\" or \"code\": check it first, with yes or no.",
+        "\"weighted\": multiply each score by its weight before you add.",
+        "\"prefers\" or \"likes\": look for the agreed criteria.",
+        "A small gap in points: look for a repair, not a winner."
+      ],
+      "trap": "Choosing the plan with the highest total when it fails a must.",
+      "memorize": "Musts first, yes or no. Then wants: score × weight, and add. Same list for every plan.",
+      "lookUp": "Use the weights and scores in the table. If a must depends on a code limit, look the limit up."
+    },
+    "takeaways": [
+      "Agree on the questions before you draw the options.",
+      "A plan that fails a must is out until it is repaired, whatever its score.",
+      "Use the comparison to improve the best plan, not only to pick it."
+    ],
+    "simpler": "Suppose you must choose between two used cars. You need five seats, and you need it to start. Those are musts. A car with four seats is out, even if it is a lovely blue.\n\nNext come the things you would like: low fuel use, a big trunk, a good radio. You drive to work every day, so fuel matters most. You give both cars marks for the same three things. You do not mark one for its trunk and the other for its color.\n\nIf the marks are close, ask whether something can be fixed. A radio can be changed. A tiny trunk cannot.",
+    "another": {
+      "situation": "A quilting guild has only one floor to consider, and one test fit. The board asks for a yes or a no. The plan meets every must. It has the ten machines, but the fabric store is far from the cutting table, and there is no space to grow. There is nothing to compare it with. How do you help the board to decide?",
+      "steps": [
+        {
+          "do": "Compare the plan with the criteria, not with another plan.",
+          "why": "The list still works when there is only one option."
+        },
+        {
+          "do": "Compare it with staying where they are. Score the present room with the same wants.",
+          "why": "\"Do nothing\" is always an option, and the board knows it well."
+        },
+        {
+          "do": "Draw a second fit for the same floor, with the fabric store moved.",
+          "why": "One weak point may belong to this layout, not to this floor."
+        },
+        {
+          "do": "Tell the board which limits belong to the floor and which to the layout.",
+          "why": "No layout can add floor area. The long walk to the store can be fixed."
+        }
+      ],
+      "result": "The board learns that the long walk can be repaired, but the lack of space to grow cannot. That is the real question about this lease. One plan gave a yes or a no. A comparison gave a reason."
+    },
+    "checkQuestionIds": [
+      "SP-4901",
+      "SP-4902",
+      "SP-4903"
+    ],
+    "laterCheckIds": [
+      "SP-4904",
+      "SP-4905",
+      "SP-4906"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-35, 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

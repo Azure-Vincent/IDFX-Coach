@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="430" fill="#fff"/>
+<rect x="60.0" y="90.0" width="582.8" height="206.8" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="56.2" y="86.2" width="421.1" height="7.5" fill="#1d2624"/>
+<rect x="469.8" y="86.2" width="7.5" height="92.1" fill="#1d2624"/>
+<rect x="469.8" y="170.8" width="176.7" height="7.5" fill="#1d2624"/>
+<rect x="56.2" y="293.0" width="590.3" height="7.5" fill="#1d2624"/>
+<rect x="56.2" y="86.2" width="7.5" height="214.3" fill="#1d2624"/>
+<rect x="639.0" y="170.8" width="7.5" height="129.7" fill="#1d2624"/>
+<rect x="285.6" y="229.1" width="30.1" height="63.9" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<circle cx="310.0" cy="263.0" r="2.5" fill="#1d2624"/>
+<rect x="520.6" y="278.0" width="84.6" height="15.0" fill="#efe9dc" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M64.7 334.4L638.1 334.4" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M638.1 334.4L629.1 330.1L629.1 338.7Z" fill="#1d2624"/>
+<path d="M638.1 334.4L64.7 334.4" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M64.7 334.4L73.7 338.7L73.7 330.1Z" fill="#1d2624"/>
+<path d="M64.7 202.8L285.6 202.8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M285.6 202.8L276.6 198.5L276.6 207.1Z" fill="#1d2624"/>
+<path d="M285.6 202.8L64.7 202.8" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M64.7 202.8L73.7 207.1L73.7 198.5Z" fill="#1d2624"/>
+<path d="M285.6 193.4L285.6 227.2" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M501.8 179.3L501.8 292.1" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M501.8 292.1L506.1 283.1L497.5 283.1Z" fill="#1d2624"/>
+<path d="M501.8 292.1L501.8 179.3" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M501.8 179.3L497.5 188.3L506.1 188.3Z" fill="#1d2624"/>
+<path d="M520.6 255.4L605.2 255.4" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M605.2 255.4L596.2 251.1L596.2 259.7Z" fill="#1d2624"/>
+<path d="M605.2 255.4L520.6 255.4" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M520.6 255.4L529.6 259.7L529.6 251.1Z" fill="#1d2624"/>
+<path d="M520.6 247.9L520.6 276.1" fill="none" stroke="#1d2624" stroke-width="1"/>
+<path d="M605.2 247.9L605.2 276.1" fill="none" stroke="#1d2624" stroke-width="1"/>
+<text x="351.40000000000003" y="328.4" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round"></text>
+<text x="175.15" y="196.8" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round"></text>
+<text x="509.8" y="240.70000000000002" text-anchor="start" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round"></text>
+<text x="562.9000000000001" y="249.4" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round"></text>
+<text x="172.8" y="137.0" text-anchor="middle" font-weight="600">Fencing hall</text>
+<text x="562.0" y="193.4" text-anchor="middle" font-weight="600">Lounge</text>
+<text x="219.8" y="358.8" text-anchor="middle" font-size="14">Length of the building</text>
+<text x="172.8" y="242.3" text-anchor="middle" font-size="14">Wall to door</text>
+<text x="567.6" y="217.8" text-anchor="middle" font-size="14">Length of</text>
+<text x="567.6" y="233.8" text-anchor="middle" font-size="14">the bench</text>
+<text x="452.9" y="216.0" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Floor to low</text>
+<text x="452.9" y="232.9" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">ceiling</text>
+<text x="350" y="34" text-anchor="middle" font-size="17" font-weight="600">Section along the building</text>
+</svg>

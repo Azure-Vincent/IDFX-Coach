@@ -33,6 +33,7 @@ describe('blocks', () => {
 })
 it('reads glossary links, alone and inside other text', () => {
   expect(parseInline('the [[net-area]] or **big** [[gross-area|Gross]].')).toEqual(['the ', { term: 'net-area' }, ' or ', { style: 'strong', children: ['big'] }, ' ', { term: 'gross-area', text: 'Gross' }, '.'])
+  expect(parseInline('A **[[net-area|Net]] rule**, *[[scale]]*')).toEqual(['A ', strong({ term: 'net-area', text: 'Net' }, ' rule'), ', ', em({ term: 'scale' })])
   expect(parseInline('[[Not a term]]')).toEqual(['[[Not a term]]'])
 })
 it('writes a term as it reads inside a sentence', () => {

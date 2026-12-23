@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="430" fill="#fff"/>
+<rect x="38.0" y="60.0" width="616.0" height="246.4" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="32.6" y="54.6" width="626.8" height="10.8" fill="#1d2624"/>
+<rect x="32.6" y="301.0" width="626.8" height="10.8" fill="#1d2624"/>
+<rect x="32.6" y="54.6" width="10.8" height="257.2" fill="#1d2624"/>
+<rect x="648.6" y="54.6" width="10.8" height="257.2" fill="#1d2624"/>
+<rect x="31.8" y="158.6" width="12.3" height="49.3" fill="#fff" stroke="none" stroke-width="0"/>
+<path d="M38.0 158.6L87.3 158.6" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M87.3 158.6A49.3 49.3 0 0 1 38.0 207.8" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="586.2" y="69.2" width="55.4" height="227.9" fill="#efe9dc" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="115.0" y="69.2" width="77.0" height="90.9" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="115.0" y="206.3" width="77.0" height="90.9" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M153.5 320L153.5 308.2" fill="none" stroke="#7b8984" stroke-width="1"/>
+<rect x="232.0" y="69.2" width="25.7" height="93.4" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="232.0" y="203.7" width="25.7" height="93.4" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M244.9 320L244.9 308.2" fill="none" stroke="#7b8984" stroke-width="1"/>
+<rect x="306.0" y="69.2" width="61.6" height="92.8" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="306.0" y="204.4" width="61.6" height="92.8" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M336.8 320L336.8 308.2" fill="none" stroke="#7b8984" stroke-width="1"/>
+<rect x="419.9" y="69.2" width="61.6" height="85.7" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="419.9" y="211.4" width="61.6" height="85.7" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M450.7 320L450.7 308.2" fill="none" stroke="#7b8984" stroke-width="1"/>
+<path d="M244.4 47L244.4 84.6" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M90.4 183.2L111.9 183.2" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<path d="M111.9 183.2L102.9 178.9L102.9 187.5Z" fill="#0f5c56"/>
+<path d="M195.1 183.2L216.6 183.2" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<path d="M216.6 183.2L207.6 178.9L207.6 187.5Z" fill="#0f5c56"/>
+<path d="M272.1 183.2L299.8 183.2" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<path d="M299.8 183.2L290.8 178.9L290.8 187.5Z" fill="#0f5c56"/>
+<path d="M373.7 183.2L413.8 183.2" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<path d="M413.8 183.2L404.8 178.9L404.8 187.5Z" fill="#0f5c56"/>
+<path d="M487.7 183.2L580.1 183.2" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<path d="M580.1 183.2L571.1 178.9L571.1 187.5Z" fill="#0f5c56"/>
+<rect x="40.0" y="400" width="77.0" height="6" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="117.0" y="400" width="77.0" height="6" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<text x="619.0" y="183.2" text-anchor="middle" font-weight="600" transform="rotate(-90 619.0 183.2)">Counter</text>
+<text x="153.5" y="115.4" text-anchor="middle" font-size="14">Shelves</text>
+<text x="153.5" y="334" text-anchor="middle" font-size="14">36 in wide</text>
+<text x="153.5" y="353" text-anchor="middle" font-size="14">60 in long</text>
+<text x="244.9" y="334" text-anchor="middle" font-size="14">32 in wide</text>
+<text x="244.9" y="353" text-anchor="middle" font-size="14">20 in long</text>
+<text x="336.8" y="115.4" text-anchor="middle" font-size="14">Freezers</text>
+<text x="336.8" y="334" text-anchor="middle" font-size="14">33 in wide</text>
+<text x="336.8" y="353" text-anchor="middle" font-size="14">48 in long</text>
+<text x="450.7" y="115.4" text-anchor="middle" font-size="14">Tables</text>
+<text x="450.7" y="334" text-anchor="middle" font-size="14">44 in wide</text>
+<text x="450.7" y="353" text-anchor="middle" font-size="14">48 in long</text>
+<text x="244.4" y="42" text-anchor="middle" font-size="14">Columns</text>
+<text x="24" y="185" text-anchor="middle" transform="rotate(-90 24 185)">Entrance</text>
+<text x="40" y="395" text-anchor="middle" font-size="14">0</text>
+<text x="194.0" y="395" text-anchor="middle" font-size="14">10 ft</text>
+<text x="420" y="408" text-anchor="middle" font-size="14">Arrows: route to the counter</text>
+</svg>

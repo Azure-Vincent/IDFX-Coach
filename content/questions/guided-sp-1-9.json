@@ -1,0 +1,372 @@
+[
+  {
+    "id": "SP-4901",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A vaccine clinic is thinking of leasing one of two floors. The designer draws a test fit for each. What question should these drawings answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which finishes and colors suit the clinic's brand on each floor?",
+        "rationale": "Finishes come much later. They do not show whether the rooms will fit."
+      },
+      {
+        "id": "b",
+        "text": "Can the clinic's program work on this floor, and with what limits?",
+        "rationale": "This is why a test fit is drawn before the lease is signed."
+      },
+      {
+        "id": "c",
+        "text": "How should the builder construct each wall, door and ceiling?",
+        "rationale": "That is the job of construction drawings, after the design is approved."
+      },
+      {
+        "id": "d",
+        "text": "How much will each piece of furniture and equipment cost?",
+        "rationale": "A price list answers this. A test fit may help you to count pieces, but that is not its purpose."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A test fit checks a space against a program while the client can still say no. It shows rooms, main paths and key furniture, and it stays rough on purpose.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4902",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A comic publisher has three must-haves: six desks, a closed meeting room, and an open route from the entrance to the exit. Which plan meets all three?",
+    "exhibit": {
+      "file": "exhibits/guided-sp19-check-comic-publisher.svg",
+      "width": 700,
+      "height": 520,
+      "alt": "Four small plans of the same floor, each with an entrance at the left and an exit at the right. Plan 1 has five desks, a closed meeting room at the upper right and an open middle. Plan 2 has six desks and a closed meeting room that runs from the top wall to the bottom wall in the middle of the floor, between the entrance and the exit. Plan 3 has six desks and an open middle, and its meeting table stands in the open with no walls. Plan 4 has six desks, a closed meeting room at the upper right and an open middle.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Plan 1, five desks",
+          "shape": {
+            "x": 36,
+            "y": 56,
+            "w": 280,
+            "h": 161
+          },
+          "rationale": "The route is open and the meeting room has walls, but only five desks fit."
+        },
+        {
+          "id": "2",
+          "label": "Plan 2, meeting room in the middle of the floor",
+          "shape": {
+            "x": 368,
+            "y": 56,
+            "w": 280,
+            "h": 161
+          },
+          "rationale": "It has six desks and a closed meeting room, but that room runs from wall to wall across the route to the exit."
+        },
+        {
+          "id": "3",
+          "label": "Plan 3, meeting table in the open",
+          "shape": {
+            "x": 36,
+            "y": 281,
+            "w": 280,
+            "h": 161
+          },
+          "rationale": "The meeting area has no walls or door, so it is not a closed room."
+        },
+        {
+          "id": "4",
+          "label": "Plan 4, meeting room at the upper right",
+          "shape": {
+            "x": 368,
+            "y": 281,
+            "w": 280,
+            "h": 161
+          },
+          "rationale": "It has six desks, a closed meeting room and an open route. It meets all three."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "Ask the same three questions of each plan. Plan 1 is one desk short. In plan 2, the meeting room blocks the route. In plan 3, the meeting area has no walls. Only plan 4 answers yes three times.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4903",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "An orthodontist compares two test fits. Fit A scores 41 points and fit B scores 35. One must on the list reads \"two separate ways out.\" In fit A, the clinic's two doors open into the same small lobby. In fit B, they open into two different corridors. What should the designer recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose fit A, because its higher score makes up for one weak point",
+        "rationale": "A must is not a weak point to be weighed. If smoke fills the lobby, both doors lead into it."
+      },
+      {
+        "id": "b",
+        "text": "Choose fit A, because its two doors already meet the must",
+        "rationale": "Two doors are not two separate ways out when both lead to the same small lobby."
+      },
+      {
+        "id": "c",
+        "text": "Set fit A aside until its ways out are separate, and then score it again",
+        "rationale": "A must comes before the points. If the repair works, the comparison is fair again."
+      },
+      {
+        "id": "d",
+        "text": "Average the two scores, and start a third plan from the middle",
+        "rationale": "An average hides the problem. It tells nobody what to change."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Check each must against the drawing, not only against the list. Fit A has two doors, but only one way out past the lobby. It is out until it is repaired, however good its score. The repair may change other things, so score the plan again afterward.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "201-202",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4904",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A saddle maker scores a test fit from 1 to 5 on three wants. Daylight at the benches has a weight of 3, and the fit scores 4. A short path to the leather store has a weight of 2, and it scores 3. A view of the street has a weight of 1, and it scores 5. What is the total weighted score?",
+    "answer": {
+      "value": 23,
+      "unit": "points",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "Daylight: 3 × 4 = 12",
+      "Short path: 2 × 3 = 6",
+      "Street view: 1 × 5 = 5",
+      "12 + 6 + 5 = 23"
+    ],
+    "explanation": "Multiply each score by its weight, then add. The street view has the best score, but it matters least, so it adds the fewest points. The total helps only when the other test fit is scored with the same weights.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4905",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A map publisher agrees on five wants and their weights. Fit A turns out ahead. Then the director, who prefers fit B, asks to raise the weight of \"a short walk to the lobby\" from 1 to 5. What is the BEST response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask what need lies behind it. If the team agrees, score both fits with the new weight",
+        "rationale": "Needs can turn out to matter more. The fair way is to use the same weights for both plans."
+      },
+      {
+        "id": "b",
+        "text": "Raise the weight, and give fit B a higher score as well, because the director is the client",
+        "rationale": "A score describes the plan. Changing it to please someone makes the comparison worthless."
+      },
+      {
+        "id": "c",
+        "text": "Refuse, because a weight can never change once the team has agreed on it",
+        "rationale": "Weights can change when there is a reason. They should not change to rescue a favorite."
+      },
+      {
+        "id": "d",
+        "text": "Drop the weights, and let the team vote for the plan that it likes best",
+        "rationale": "A vote measures taste. It does not show which plan serves the program."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Weights keep a comparison honest, because everyone agrees on them before the result is known. If somebody wants to change one late, find out whether it is a need or a way to win. Whatever the answer, use the same weights for both plans.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4906",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A makeup school has two test fits, and both meet every must-have. In fit A, the classroom has the windows and students cross it to reach the store room. In fit B, the classroom has no windows and nobody crosses it. Color work needs daylight. What is the BEST next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose fit B, because a room without crossing paths always wins",
+        "rationale": "The crossing is a flaw, but fit B lacks the daylight that color work needs."
+      },
+      {
+        "id": "b",
+        "text": "Choose fit A as drawn, because the daylight matters more",
+        "rationale": "The crossing would interrupt each lesson, and it can be fixed. Do not accept it yet."
+      },
+      {
+        "id": "c",
+        "text": "Start again with a new plan, because each fit has one flaw",
+        "rationale": "Most test fits have a flaw. Starting again throws away what already works."
+      },
+      {
+        "id": "d",
+        "text": "Keep the classroom from fit A, and give the store its own path",
+        "rationale": "This keeps the daylight and removes the crossing. Then check the must-haves again."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A comparison does more than pick a winner. It shows what each plan does well. Here the flaw in fit A is in the paths, which can change. The flaw in fit B is the lack of windows, which cannot.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-35, 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

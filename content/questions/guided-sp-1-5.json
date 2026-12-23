@@ -1,0 +1,392 @@
+[
+  {
+    "id": "SP-4501",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A dog-food company's program says that the test kitchen and the photo studio \"must be next to each other.\" What does this tell the designer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both rooms make noise, so they belong in the lively zone",
+        "rationale": "The statement says nothing about noise. Two rooms can be linked and still differ in sound."
+      },
+      {
+        "id": "b",
+        "text": "The two rooms are used together, so the walk should be short",
+        "rationale": "A required link is about people or things that move between two rooms often or in a hurry."
+      },
+      {
+        "id": "c",
+        "text": "The two rooms must be the same size and the same shape",
+        "rationale": "Being close says nothing about size. Each room gets the area that its own work needs."
+      },
+      {
+        "id": "d",
+        "text": "Both rooms are private, so they belong far from the entrance",
+        "rationale": "Privacy is a separate question. The statement is only about being close."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A must-be-close link comes from the work: people, food or goods go back and forth. Noise and privacy are two more questions. Ask all three before you place the rooms.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 34-35",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4502",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A proofreading firm needs one room for silent reading. Rooms A to D are the same height and have the same walls. Which one is the BEST place to read?",
+    "exhibit": {
+      "file": "exhibits/guided-sp15-check-proofreading.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Plan of a proofreading firm's floor, 60 feet by 32 feet. A corridor runs across the middle to an exit stair on the right. Above it, from left to right: kitchen, room A, storage, room B. Below it, from left to right: lobby with the entrance, room C, meeting room, room D. Room A shares a wall with the kitchen. Room B is at the far right end, and its only neighbor is the storage room. Room C shares walls with the lobby and the meeting room. Room D is at the far right end and shares a wall with the meeting room.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Room A, beside the kitchen",
+          "shape": {
+            "x": 216,
+            "y": 50,
+            "w": 148,
+            "h": 118
+          },
+          "rationale": "It shares a wall with the kitchen, where machines run and people talk."
+        },
+        {
+          "id": "B",
+          "label": "Room B, beside the storage room",
+          "shape": {
+            "x": 516,
+            "y": 50,
+            "w": 128,
+            "h": 118
+          },
+          "rationale": "Its only neighbor is a storage room, which makes little noise, and it is far from the lobby and kitchen."
+        },
+        {
+          "id": "C",
+          "label": "Room C, beside the lobby",
+          "shape": {
+            "x": 206,
+            "y": 240,
+            "w": 138,
+            "h": 118
+          },
+          "rationale": "It lies between the lobby and the meeting room, so sound can arrive from both sides."
+        },
+        {
+          "id": "D",
+          "label": "Room D, beside the meeting room",
+          "shape": {
+            "x": 476,
+            "y": 240,
+            "w": 168,
+            "h": 118
+          },
+          "rationale": "It is far from the lobby, but it shares a wall with the meeting room, where people talk."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Look at what is on the other side of each wall. A has the kitchen. C has the lobby and a meeting room. D has the meeting room. B has a storage room, which makes little noise. The reading room still needs good walls and a good door.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 14, Room Geometry and Planning Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to achieve acoustic comfort in the contemporary office (GSA)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "page": "PDF p. 18-19",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4503",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A police station is planning a records office. Patrol officers use the records many times a day. Members of the public collect copies there twice a week. Case files must stay private. Where is the BEST place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the public lobby, so that visitors can find it without any help",
+        "rationale": "This helps the few visitors, but it puts private files in the most public place."
+      },
+      {
+        "id": "b",
+        "text": "At the back, behind the patrol area, with visitors walked in by staff",
+        "rationale": "The files are safe, but members of the public would cross the most sensitive part of the station."
+      },
+      {
+        "id": "c",
+        "text": "On another floor, where neither the patrol nor the public will pass",
+        "rationale": "This protects the files, but officers would lose time on every one of their many trips."
+      },
+      {
+        "id": "d",
+        "text": "Between the two, with a staff door to patrol and a window to the lobby",
+        "rationale": "The frequent trip is short, visitors stay on the public side, and the files stay behind the window."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Privacy is a limit, so every version must keep the files out of the public's reach. After that, weigh the trips. The patrol link is the most frequent, so it gets the door. The public link is rare, so a window is enough.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 34-35",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4504",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A refugee support office is zoned from public to private. Place each item in the zone where it belongs.",
+    "exhibit": {
+      "file": "exhibits/guided-sp15-later-privacy.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Diagram of three zones in a row, joined by arrows from left to right. Zone 1, open to everyone, is by the street entrance. Zone 2, by appointment, is in the middle. Zone 3, staff only, is at the back of the office. Each zone has one empty box.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Zone 1, by the street entrance, open to everyone",
+          "shape": {
+            "x": 50,
+            "y": 160,
+            "w": 160,
+            "h": 90
+          },
+          "rationale": "Anyone may walk in and pick up a leaflet, so this belongs next to the entrance."
+        },
+        {
+          "id": "2",
+          "label": "Zone 2, middle, by appointment",
+          "shape": {
+            "x": 270,
+            "y": 160,
+            "w": 160,
+            "h": 90
+          },
+          "rationale": "Visitors come here, but only with a caseworker, and the talk is private."
+        },
+        {
+          "id": "3",
+          "label": "Zone 3, back, staff only",
+          "shape": {
+            "x": 490,
+            "y": 160,
+            "w": 160,
+            "h": 90
+          },
+          "rationale": "Private records must be out of reach of visitors."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "files",
+          "label": "Case file room"
+        },
+        {
+          "id": "rack",
+          "label": "Leaflet shelf"
+        },
+        {
+          "id": "talk",
+          "label": "Caseworker rooms"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rack": "1",
+        "talk": "2",
+        "files": "3"
+      }
+    },
+    "explanation": "Public things go near the entrance, and private things go deep in the plan. Visitors reach the caseworker rooms only with staff, so those rooms sit between the two. Nobody should pass the file room on the way to an appointment.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4505",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A blood donor center plans a rest area where donors sit after giving blood. Staff must be able to see them. The draft puts it in a quiet corner behind the storage room, with a noisy corridor to the exit stair beside it. What should the designer change FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the rest area next to the donor chairs, in view of the staff",
+        "rationale": "Being seen by staff is a safety need. It is the link that cannot be given up."
+      },
+      {
+        "id": "b",
+        "text": "Move the corridor, so the rest area becomes the quietest corner",
+        "rationale": "The corridor leads to a fixed stair, and donors would still be out of sight."
+      },
+      {
+        "id": "c",
+        "text": "Add sound-absorbing panels beside the corridor, and keep the plan",
+        "rationale": "The panels may help with the noise, but nobody can see a donor who feels faint."
+      },
+      {
+        "id": "d",
+        "text": "Place a sign that asks people to be quiet as they walk past",
+        "rationale": "A sign deals with the smaller problem and leaves the serious one alone."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Not all links are equal. A link that protects someone comes before comfort. Place the rest area where staff can see it, then lower the noise there. The corridor stays, because it serves a fixed exit.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 34-35",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4506",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A clarinet makers' school has 24 rooms in its program. The designer has moved single rooms around the base plan all day. Each move breaks another link. What should the designer do NEXT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Place the largest room first, and fit the others around it by size",
+        "rationale": "Size says nothing about who works together. The links would break again."
+      },
+      {
+        "id": "b",
+        "text": "Give every room the same size, so that any two can change places",
+        "rationale": "The rooms do different jobs. Equal sizes would not repair one link."
+      },
+      {
+        "id": "c",
+        "text": "Group the rooms with strong links, and place whole groups first",
+        "rationale": "The links inside a group stay whole when the group moves."
+      },
+      {
+        "id": "d",
+        "text": "Drop the links that broke most often, and keep the rest as they are",
+        "rationale": "A link that is hard to keep may still be the most important one."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Strong links turn many rooms into a few clusters. Place the clusters first. Then sort out the rooms inside each one.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies; Public Versus Private",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 34-35",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

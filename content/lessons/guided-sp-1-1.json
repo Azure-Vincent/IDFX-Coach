@@ -1,0 +1,190 @@
+[
+  {
+    "id": "L-SP.1.1",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Plan from fixed to flexible",
+    "minutes": 8,
+    "why": "The owner of a chocolate workshop loves a sketch with the sinks along the front window, where people can watch. The only drain is at the back, 50 feet away, and the lease is about to be signed. A pretty layout has met a pipe that nobody marked.",
+    "bigIdea": "Place what cannot move first, then fit the things that can move around it.",
+    "newTerms": [
+      "base-plan",
+      "building-core",
+      "wet-column"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.2.1",
+        "reason": "It sorts an existing building into parts that stay and parts that can go. This lesson uses that list to start a plan."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Begin with what is there",
+        "markdown": "Think about moving into a new kitchen. You find the pipes and the window before you decide where the table goes.\n\nA designer does the same on paper. The [[base-plan]] is a scaled drawing of the space as it is now. Mark the outer walls, windows, columns, bearing walls, stairs, ways out, entrance, toilets and pipes. Add nothing new yet.\n\nIn a larger building, many fixed parts sit together in the [[building-core]]: the elevators, stairs, toilets and utility closets."
+      },
+      {
+        "heading": "Sort by how hard it is to move",
+        "markdown": "- **Fixed:** the building has decided it. Columns, bearing walls, windows, stairs, ways out and main pipes.\n- **Tied:** a new room that needs something fixed nearby. A room with a sink is tied to water and a drain. Reception is tied to the entrance.\n- **Free:** a room that would work in several places, such as an office or a supply closet.\n- **Loose:** furniture.\n\nKeeping rooms with sinks close to existing pipes costs less and makes the work simpler. Some floors have a [[wet-column]], a column with water and drain pipes beside it. It gives you a second place for a sink, away from the core."
+      },
+      {
+        "heading": "Place things in that order",
+        "markdown": "1. Draw the fixed parts.\n2. Sketch the main route from the entrance to the ways out.\n3. Place the tied rooms beside what they need, clear of the route.\n4. Fit the free rooms into what is left. Use the links in the program, the client's list of rooms and needs.\n5. Add furniture to test the plan.\n\nThe route comes early because it touches every room. If you leave it until last, it has to twist through the gaps."
+      },
+      {
+        "heading": "Go back when something does not fit",
+        "markdown": "Planning is a loop. If furniture blocks the route in step 5, change the easiest thing first. Swap the sofa before you move a wall, and move a free room before a tied one."
+      },
+      {
+        "heading": "Fixed is not the same as wanted",
+        "markdown": "\"The last tenant had reception here\" is not a limit. Neither is \"we like it by the window.\" Ask what makes a thing fixed.\n\nThe reverse is also true. A few fixed things can change at a price. An engineer may design an opening in a bearing wall, and a drain can be made longer. So do not say \"impossible.\" Say what it involves, and ask whether the goal is worth it."
+      }
+    ],
+    "picture": {
+      "caption": "One suite, sorted by how hard each part is to move. The striped rooms sit where they do for a reason. The dashed rooms could trade places.",
+      "exhibit": {
+        "file": "exhibits/guided-sp11-fixed-flexible.svg",
+        "width": 700,
+        "height": 480,
+        "alt": "Plan of an office suite 60 feet by 30 feet, drawn to scale. Shown solid black as fixed: the outer walls, two columns, and pipes beside the right column, labeled wet column. Windows run along the bottom wall. The entrance is at the upper left and a second way out is at the upper right. A gray band, the main route, runs across the middle and turns up to each door. Two rooms are striped as tied to a fixed point: reception beside the entrance, and the break room against the wet column. Dashed as free to move: two offices, open desks, a meeting room and storage."
+      }
+    },
+    "example": {
+      "situation": "An optician is taking a ground-floor shop, 30 feet wide and 60 feet deep. The street window and entrance are at the front. A second door leads out at the back. The side walls have no windows. The only water and drain are in the back left corner, by the toilet. The program lists a sales floor with a window display, a lens workroom with a sink, two eye exam rooms, a stock closet and a waiting bench. The owner's sketch puts the lens workroom in the front window. What do you change?",
+      "steps": [
+        {
+          "do": "Draw the base plan: walls, street window, both doors, toilet and pipes.",
+          "why": "These decide the rest, and the sketch left out the pipes."
+        },
+        {
+          "do": "Mark the tied spaces. The lens workroom needs the drain. The window display needs the street window.",
+          "why": "Each one has a reason to be in one place. The sketch had them the wrong way around."
+        },
+        {
+          "do": "Sketch a straight route from the front door to the back door.",
+          "why": "Customers and staff share it, and it is a way out, so rooms must not cut it."
+        },
+        {
+          "do": "Put the lens workroom in the back left, next to the pipes and beside the route. Put the sales floor and display at the front.",
+          "why": "Both tied spaces now have what they need, and the drain stays short."
+        },
+        {
+          "do": "Fit the exam rooms and stock closet along the route between front and back.",
+          "why": "They work in several places. The owner said they need no window and no sink."
+        },
+        {
+          "do": "Draw the furniture. The sales counter is 2 feet too long for its place, so order a shorter one.",
+          "why": "The counter is new and easy to change. Do not move a wall for it."
+        }
+      ],
+      "result": "Show the owner the revised plan: display in front, workroom by the drain, and a clear route between the two doors. If the owner wants customers to watch the lens work, offer a glass panel into the workroom, or price a longer drain. The owner can then choose with the facts in hand."
+    },
+    "tryIt": {
+      "problem": "An acupuncture clinic is taking part of an upper floor. The entrance from the elevator lobby is in the west wall. An exit stair is in the east wall. Windows run along the south side. A wet column stands in the northeast part, clear of the line between the two doors.\n\nThe program lists:\n\n- a reception area\n- a wash-up room with a sink\n- four treatment rooms without sinks\n- a desk for the staff\n- six waiting chairs\n\nThe client's sketch puts the wash-up room next to the entrance, \"because it was there in our last clinic.\" Put the five items in the order you would place them. Then say what you would tell the client.",
+      "hints": [
+        "Two of the items need something that the building has already fixed. Which two, and what does each one need?",
+        "Before you place any room, what should link the west wall to the east wall?",
+        "What makes the old position of the wash-up room a limit, if anything does?"
+      ],
+      "solution": [
+        "**Before the items:** draw the fixed parts (entrance, exit stair, windows, wet column). Then sketch the route from the entrance to the stair.",
+        "**First, the tied items:** the reception area goes by the entrance, and the wash-up room goes by the wet column. Either one may come first, because they need different things.",
+        "**Next, the free rooms:** the four treatment rooms.",
+        "**Then the loose items:** the desk for the staff and the waiting chairs. They test the plan.",
+        "**The client's reason** is a habit from another building. Nothing here ties the room to the entrance."
+      ],
+      "answer": "Reception and wash-up room first, then the treatment rooms, then the desk for the staff and the chairs. Tell the client that the wash-up room belongs by the wet column in the northeast. Next to the entrance it would need a long pipe run and would take the spot that reception needs."
+    },
+    "exam": {
+      "tested": "You may be given a plan with columns, pipes, windows and exits, and asked where a room belongs. You may also be asked what to do first, or what to change when a layout does not fit.",
+      "clues": [
+        "\"existing,\" \"remains\" or \"landlord\": probably fixed.",
+        "\"sink,\" \"drain\" or \"wet column\": the room is tied to the pipes.",
+        "\"first\": look for the fixed facts or the route, not the furniture.",
+        "\"always had\" or \"prefers\": a wish, not a limit."
+      ],
+      "trap": "Choosing the position with the best view or the client's favorite spot while the drawing shows a drain, an exit or a column somewhere else.",
+      "memorize": "The order: fixed parts, main route, tied rooms, free rooms, furniture. When it does not fit, change the easiest thing first.",
+      "lookUp": "Nothing in this lesson needs a code table. Read the plan and its legend for pipes, columns and doors before you read the answer choices."
+    },
+    "takeaways": [
+      "Draw what the building has fixed before you draw any new room.",
+      "Rooms tied to pipes, doors or windows come before rooms that can go anywhere.",
+      "When the plan does not work, move the easiest thing first."
+    ],
+    "simpler": "Imagine packing a car for a trip. The seats and the wheel arches are already there, so you start with their shape. Next goes the one big case that fits only behind the back seat. Then the soft bags, which can go in many places. Last come the coats, pushed in wherever there is a gap.\n\nIf you start with the coats, you will be unpacking again in ten minutes.\n\nA floor plan works the same way. The building is the car. A room with a sink is the big case. An office is a soft bag. A chair is a coat. When the last thing will not go in, you move a coat. You do not cut the car.",
+    "another": {
+      "situation": "A jigsaw puzzle club is renting a former lecture hall. No room in the program needs water, so the designer first thinks that everything is free to move. Most of the hall has a floor that slopes gently toward a platform. Only a wide strip in front of the platform and a small area inside the entrance are level. The client's sketch puts the contest tables on the slope, because it is the largest area. Rows of seats for talks fill the level strip. Where should each one go?",
+      "steps": [
+        {
+          "do": "Look for other kinds of fixed facts: a sloped floor, ceiling height, outside doors, and large areas without columns.",
+          "why": "Pipes are only one kind. Here the slope is the fact that matters."
+        },
+        {
+          "do": "Match each need to the floor. Puzzle pieces and chairs should not slide, so the tables need a level floor.",
+          "why": "The tables are tied to the level strip. They cannot work well on the slope."
+        },
+        {
+          "do": "Test the seats for talks. Rows of seats can stand on a gentle slope, as they did in the lecture hall.",
+          "why": "The seats have another place that works, so they give way. Keep level places for people who use wheelchairs."
+        },
+        {
+          "do": "Tell the client what a level floor would involve, in case they want tables everywhere.",
+          "why": "A slope can be leveled at a price. The client may decide that the goal is worth it."
+        }
+      ],
+      "result": "The contest tables take the level strip, and the seats go on the slope, facing the platform. When two uses want one spot, give it to the use that has no other choice."
+    },
+    "checkQuestionIds": [
+      "SP-4101",
+      "SP-4102",
+      "SP-4103"
+    ],
+    "laterCheckIds": [
+      "SP-4104",
+      "SP-4105",
+      "SP-4106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions; Organization Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns; Furnishings Layout",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 34, 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

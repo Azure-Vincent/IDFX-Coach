@@ -6,18 +6,21 @@ export type Block = { type: 'p'; children: Inline[] } | { type: 'ul' | 'ol'; sta
 const MARK = /\*\*(?=\S)(.+?)(?<=\S)\*\*(?!\*)|(?<![\w*])\*(?=[^\s*])((?:[^*]|\*\*[^*]+\*\*)+?)(?<=\S)\*(?![\w*])/
 
 const LINK = /\[\[([a-z0-9-]+)(?:\|([^\]|]+))?\]\]/
+// Bold and italic are read first, because they may hold a glossary link: **a [[net-area]] rule**
 export function parseInline(text: string): Inline[] {
-  const link = LINK.exec(text)
-  if (link) return [...parseInline(text.slice(0, link.index)), { term: link[1]!, ...(link[2] && { text: link[2] }) }, ...parseInline(text.slice(link.index + link[0].length))]
   const out: Inline[] = []
   for (let rest = text; rest;) {
     const m = MARK.exec(rest)
-    if (!m) { out.push(rest); break }
-    if (m.index) out.push(rest.slice(0, m.index))
-    out.push({ style: m[1] !== undefined ? 'strong' : 'em', children: parseInline(m[1] ?? m[2]!) })
+    if (!m) { out.push(...links(rest)); break }
+    out.push(...links(rest.slice(0, m.index)), { style: m[1] !== undefined ? 'strong' : 'em', children: parseInline(m[1] ?? m[2]!) })
     rest = rest.slice(m.index + m[0].length)
   }
   return out
+}
+function links(text: string): Inline[] {
+  const m = LINK.exec(text)
+  if (!m) return text ? [text] : []
+  return [...links(text.slice(0, m.index)), { term: m[1]!, ...(m[2] && { text: m[2] }) }, ...links(text.slice(m.index + m[0].length))]
 }
 
 export function parseMarkdown(source: string): Block[] {

@@ -1,0 +1,184 @@
+[
+  {
+    "id": "L-SP.1.7",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Clearances for real bodies",
+    "minutes": 8,
+    "why": "A bookbinding class buys six handsome tables. On the plan they fit, with room to spare. On the first evening, everyone sits down, and the teacher cannot get past a single chair. The plan had tables in it. It had no people.",
+    "bigIdea": "Plan for the person who uses the furniture and the person who walks past, not only for the furniture.",
+    "newTerms": [
+      "clearance",
+      "anthropometrics"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.3.2",
+        "reason": "It explains how body sizes and habits shape a design. This lesson puts that knowledge on a plan."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Furniture has two sizes",
+        "markdown": "Open your oven door. The oven takes up two feet of kitchen. With the door down and you in front of it, it takes up much more.\n\nEvery piece works like this. It covers some floor, and it needs more floor to be used. That extra floor is its [[clearance]]. A chair moves back. A person stands, bends and turns. Draw this space around each piece before you decide that the room works."
+      },
+      {
+        "heading": "Using and passing are different",
+        "markdown": "Two things can happen beside a table:\n\n- **Use:** someone sits or stands to use it.\n- **Pass:** someone else walks by at the same time.\n\nIf both happen at once, add the two spaces. If nobody needs to pass, leave the second one out. Behind the chairs along a wall, for example, you may need space to sit but not to walk.\n\nThe rule for sums: add everything that happens at the same time, from one fixed edge to the next."
+      },
+      {
+        "heading": "Which body do you plan for?",
+        "markdown": "[[anthropometrics|Anthropometrics]] is the study of body sizes. Its tables show the range of people, from small to large. Do not plan for the middle.\n\n- **Space to pass or sit in:** plan for a large person. Smaller people fit too.\n- **Things to reach:** plan for a small person. Larger people can reach them too.\n- **Things that touch the body for hours**, such as a chair: make them adjustable.\n\nAlso ask what people bring: coats, bags, trays, a stroller, a cane, a helper."
+      },
+      {
+        "heading": "Where the numbers come from",
+        "markdown": "Some sizes come from a body-size table, some from the client's standards and some from the maker of the furniture.\n\nCodes and accessibility standards set minimum sizes for some paths. Check those first. A minimum keeps a space legal. It does not promise comfort."
+      },
+      {
+        "heading": "Draw the room in use",
+        "markdown": "Show chairs pulled out and doors swung. Put people in the drawing. If a chair in use sticks into the main route, the route is narrower than you thought."
+      }
+    ],
+    "picture": {
+      "caption": "The gap between the table and the lower wall is 5 feet 6 inches. It looks generous until you count the people in it.",
+      "exhibit": {
+        "file": "exhibits/guided-sp17-use-and-pass.svg",
+        "width": 700,
+        "height": 430,
+        "alt": "Plan of a class with one long work table between two walls. Between the upper wall and the table is a strip 2 feet 6 inches deep with people on stools, marked sit, no passing. Between the table and the lower wall are two strips: 2 feet 6 inches for people who sit at the table, and 3 feet for someone who walks past. Together they make 5 feet 6 inches. A note says that the sizes are for this class only."
+      }
+    },
+    "example": {
+      "situation": "A pasta studio teaches classes. One long bench stands along a wall. The ovens are built into the opposite wall. They are used only after class, so their doors stay shut while students are there. On class days, the staff roll in tall racks where the fresh pasta dries. The racks stand in a row in front of the wall beside the ovens. They are not on the plan. The studio's own standard allows 28 inches for a student at the bench, 36 inches for the teacher to pass, and 24 inches for a rack. The draft shows 72 inches from the bench to the opposite wall. Is that enough?",
+      "steps": [
+        {
+          "do": "List what fills the aisle on a class day: a student works, the teacher passes, and the racks stand there.",
+          "why": "The plan shows an empty aisle, because the racks come in later."
+        },
+        {
+          "do": "Add them: 28 in + 36 in + 24 in = 88 in.",
+          "why": "You add from the edge of the bench to the opposite wall."
+        },
+        {
+          "do": "Compare. The draft has 72 inches, so it is 16 inches short.",
+          "why": "Everything fits while the room is empty. It does not fit during a class."
+        },
+        {
+          "do": "Ask which of the three could be somewhere else. The racks can stand along the end wall.",
+          "why": "The aisle cannot grow, because the walls are fixed. So take something out of it."
+        },
+        {
+          "do": "Add again for the aisle: 28 in + 36 in = 64 in. That fits in 72, with 8 inches to spare.",
+          "why": "Then check the end wall in the same way, with a rack and a person who loads it."
+        }
+      ],
+      "result": "The racks move to the end wall, and the aisle stays open. The designer adds them to the plan, with a note, so that nobody rolls them back into the aisle."
+    },
+    "tryIt": {
+      "problem": "An office wants a copy corner between two walls that face each other. A copier 28 inches deep stands against the left wall. A sorting table 24 inches deep stands against the right wall. The client's standard gives these sizes:\n\n- a person using the copier: 30 inches\n- a person standing at a table: 26 inches\n- a person walking past: 36 inches\n\nTwo people may use the copier and the table at the same time, back to back. Nobody needs to walk between them.\n\nWhat is the least distance from wall to wall, in inches? Then say what changes if a third person must be able to walk through.",
+      "hints": [
+        "Start at the left wall and list each thing until you reach the right wall.",
+        "Both people are there at the same time. Do you count both of their spaces?",
+        "Does the first question ask for any space to walk past?"
+      ],
+      "solution": [
+        "Copier 28 in, and the person using it 30 in.",
+        "Person at the sorting table 26 in, and the table 24 in.",
+        "Sum: 28 + 30 + 26 + 24 = 108 in, which is 9 ft.",
+        "Walking past is not included, because nobody needs to go between the two people.",
+        "With a third person who walks through: 108 + 36 = 144 in, which is 12 ft. If this is a required path, check the least width in the code as well."
+      ],
+      "answer": "The least distance is 108 inches, or 9 feet. If someone must also walk through, it grows by 36 inches to 144 inches, or 12 feet."
+    },
+    "exam": {
+      "tested": "You may be asked to add up a room width, find an aisle that is too narrow, or choose which body size should set a dimension.",
+      "clues": [
+        "\"at the same time\": add the spaces.",
+        "\"on both sides\": count the user space twice.",
+        "\"reach\" points to a small person. \"pass\" or \"fit\" points to a large one.",
+        "Inches and feet in the same stem: change them all to one unit first."
+      ],
+      "trap": "Forgetting the depth of the furniture itself, or the second row of people, when you add from wall to wall.",
+      "memorize": "Reach: plan for small. Space: plan for large. Contact for hours: make it adjustable.",
+      "lookUp": "Take the client's sizes from the stem or the drawing. For the least width of a path, look in the code or the accessibility standard, not in a furniture guide."
+    },
+    "takeaways": [
+      "Draw the space that people need to use a piece, not only the piece.",
+      "Add everything that happens at the same time, from one fixed edge to the next.",
+      "Plan reach for small people and space for large people."
+    ],
+    "simpler": "Try this at home. Push every chair under the dining table and walk around it. Easy. Now ask your family to sit down for dinner, and walk around it again with a hot dish.\n\nThe table did not grow. The people arrived.\n\nOn a plan, furniture is always tidy. The chairs are in and nobody is home. So the plan looks bigger than the room will feel. Before you trust it, sit everyone down on paper. Pull out the chairs, open the oven, and let someone carry a dish past. If that person gets through, the room works.",
+    "another": {
+      "situation": "A cycling club wants a changing room with one long bench. The plan allows 24 inches in front of it, \"because a seated person needs 24 inches.\" You visit the old club. Members sit down and stretch out a leg to pull on a shoe. They stand up in thick jackets and drop large bags on the floor. What do you change?",
+      "steps": [
+        {
+          "do": "Watch what people do, not what the room is called.",
+          "why": "\"Sitting\" is one moment. Changing clothes is a set of larger movements."
+        },
+        {
+          "do": "Pick the largest one that is common: a leg stretched out, with a bag on the floor.",
+          "why": "If the space works for that, it works for sitting still."
+        },
+        {
+          "do": "Ask whether others must pass while someone changes.",
+          "why": "In this club they arrive together, so passing happens at the same time and must be added."
+        },
+        {
+          "do": "Give the bags their own place: hooks and a shelf under the bench.",
+          "why": "The best way to gain clearance may be to take something off the floor."
+        }
+      ],
+      "result": "You test the larger movement with club members and tape on the floor, then set the size. Bags go under the bench. A number from a table was a start, but it described the wrong activity."
+    },
+    "checkQuestionIds": [
+      "SP-4701",
+      "SP-4702",
+      "SP-4703"
+    ],
+    "laterCheckIds": [
+      "SP-4704",
+      "SP-4705",
+      "SP-4706"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 3,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: an example did not say whether the oven doors were open, and the picture was too close to a mock exam question. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

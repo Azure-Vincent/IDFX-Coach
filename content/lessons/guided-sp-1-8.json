@@ -1,0 +1,313 @@
+[
+  {
+    "id": "L-SP.1.8",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Accessible routes and turning space",
+    "minutes": 11,
+    "why": "A hearing-aid shop opens with wide doors and a ramp. At the hearing-test room, a customer using a wheelchair cannot pull the door open. A plant stand fills the floor beside the handle. Each piece passed a check. The trip did not.",
+    "bigIdea": "Plan the whole trip of a person using a wheelchair: travel, pass through doors, stop, turn and come back.",
+    "newTerms": [
+      "accessible-route",
+      "turning-space",
+      "maneuvering-clearance"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.7",
+        "reason": "It adds space for the person to the space for the furniture. This lesson does the same for a person using a wheelchair."
+      },
+      {
+        "lessonId": "L-PD.1.4",
+        "reason": "It explains how accessible design and universal design differ."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Follow the whole trip",
+        "markdown": "Push a full shopping cart through a small store. You notice every tight corner, every door that opens toward you and every aisle that stops at a wall. A person using a wheelchair notices the same things on each visit.\n\nAn [[accessible-route]] is a path with no breaks and no barriers. It links the entrance to the rooms and to the things people use. One tight place breaks the whole route."
+      },
+      {
+        "heading": "Widths for traveling",
+        "markdown": "These sizes come from the 2010 ADA Standards:\n\n- **Route:** at least 36 inches clear.\n- **Short narrow place:** 32 inches is allowed, for a length of up to 24 inches.\n- **Doorway:** at least 32 inches clear with the door open.\n- **Half turn** around something less than 48 inches wide: 42 inches going in, 48 at the turn, 42 coming out. If the turn is at least 60 inches deep, the aisles may stay at 36."
+      },
+      {
+        "heading": "Space to stop and to turn",
+        "markdown": "The exam uses the standard **ICC A117.1-2017**. Its sizes depend on the building:\n\n- **New building:** 30 by 52 inches to stop, and a circle 67 inches across to turn.\n- **Existing building:** 30 by 48 inches to stop, and 60 to turn.\n\nThe 2010 ADA Standards ask for 30 by 48 and 60 in both.\n\nA [[turning-space]] can also be a T. In a new building, one allowed T is 64 inches wide and 60 deep. The ADA T fits a 60-inch square.\n\nPart of the circle may lie under an open counter. In new buildings, that part is at most 10 inches deep.\n\nSo do not answer \"60\" from memory. Ask which standard the question names, and whether the building is new or existing. For work inside an old building, ask the code official which size applies. A 67-inch circle satisfies both.\n\nCertain rooms must have a turning space, such as accessible fitting rooms. It is wise at the end of any dead-end aisle."
+      },
+      {
+        "heading": "Floor beside the door",
+        "markdown": "A door needs [[maneuvering-clearance]] on both sides. Under the ADA, to pull a door open from the front, a person needs floor 60 inches deep that reaches 18 inches past the handle side. The amount changes with the direction of approach, and with pushing or pulling. Keep cabinets, plants and trash cans out of this space."
+      },
+      {
+        "heading": "Go past the minimum",
+        "markdown": "A plan can meet every size and still send some people another way. Universal design asks for one plan that works for as many people as possible. Use the same entrance and the same route for everyone. Leave room for a helper to move beside a person. Make main paths wide enough for two people to pass. See the lesson “Accessible or universal?”."
+      }
+    ],
+    "picture": {
+      "caption": "Three spaces to look for on every trip. The size of the circle depends on the standard and on the building.",
+      "exhibit": {
+        "file": "exhibits/guided-sp18-turn-and-door.svg",
+        "width": 700,
+        "height": 430,
+        "alt": "Three plan drawings. First, turn in a circle: two circles at the same scale, one inside the other. The larger is 67 inches across, for new buildings under ICC A117.1-2017, the edition on the exam. The smaller is 60 inches across, for existing buildings under ICC A117.1-2017 and for the 2010 ADA Standards. Second, turn around a shelf, 2010 ADA Standards: an aisle 42 inches wide goes in beside the shelf, the turn past its end is 48 inches deep, and an aisle 42 inches wide comes back on the other side. Third, pull a door open, 2010 ADA Standards: clear floor 60 inches deep in front of the door, reaching 18 inches past the handle side."
+      }
+    },
+    "example": {
+      "situation": "A notary office serves the public in an existing room. A client using a wheelchair must be able to enter, reach the signing table and leave. The plan shows:\n\n- an entrance door with 33 inches of clear opening\n- a path between a column and a brochure rack, 34 inches wide for a length of 30 inches\n- a meeting room door that clients pull from the front, with 14 inches between its handle side and a cabinet\n- a signing table with 30 by 48 inches of open floor in front of it\n\nCheck the trip against the 2010 ADA Standards.",
+      "steps": [
+        {
+          "do": "Entrance door: 33 inches clear. The minimum is 32.",
+          "why": "It passes. The opening is measured with the door open, not from the size of the door."
+        },
+        {
+          "do": "Path by the column: 34 inches wide for 30 inches. A width under 36 is allowed only for up to 24 inches.",
+          "why": "It fails because of its length. Move the rack at least 2 inches to reach 36."
+        },
+        {
+          "do": "Meeting room door, pull side: 14 inches beside the handle. It needs 18.",
+          "why": "It fails. See what stands beside the door before you think about moving the wall."
+        },
+        {
+          "do": "Signing table: 30 by 48 inches to stop.",
+          "why": "It passes. This space is for stopping, not for turning."
+        },
+        {
+          "do": "Now plan the way back. Mark a place to turn, such as a circle 60 inches across in the meeting room.",
+          "why": "The ADA may not require it in this room, but without it the client has to leave backward. In an existing building, A117.1-2017 also asks for 60."
+        }
+      ],
+      "result": "Two things move: the brochure rack and the cabinet beside the meeting room door. No wall changes. The designer also draws the turning circle on the plan, so that nobody fills the space with chairs later."
+    },
+    "tryIt": {
+      "problem": "A pilates studio is in a new building. It plans a coat room that is 72 inches wide and 84 inches deep. People enter through an opening without a door. A row of coat cabinets 24 inches deep runs along the whole back wall. The studio wants turning space in the room, and the cabinets may not take any of it.\n\nCheck the room twice:\n\n- against ICC A117.1-2017 for a new building\n- against the 2010 ADA Standards\n\nThen say what you would do.",
+      "hints": [
+        "How much open floor is left between the cabinets and the front of the room?",
+        "Compare the open floor with a 67-inch circle and with a 60-inch circle, in both directions.",
+        "A circle is not the only shape. How wide and how deep is the T that this lesson gives for new buildings?"
+      ],
+      "solution": [
+        "Open floor: 84 in − 24 in = 60 in deep, and 72 in wide.",
+        "**A117.1-2017, new building, circle:** 67 inches fits the width but not the depth. The room is 7 inches short.",
+        "**ADA, circle:** 60 inches fits, with nothing to spare in depth.",
+        "**A117.1-2017, new building, T:** one allowed T is 64 inches wide and 60 deep. It fits in 72 by 60.",
+        "**Choice 1:** draw that T on the plan, and keep its floor clear.",
+        "**Choice 2:** make the room 7 inches deeper, so that the circle fits: 24 + 67 = 91 in."
+      ],
+      "answer": "The 60-inch circle fits, but the 67-inch circle for new buildings does not. The room can still work in two ways. Draw a T 64 inches wide and 60 deep, which A117.1-2017 allows. Or make the room 91 inches deep, so that the 67-inch circle fits. In both, the 60-inch ADA circle fits too, if you keep the whole open floor clear."
+    },
+    "exam": {
+      "tested": "You may be asked to find the place on a plan that breaks an accessible route. You may also have to choose the right turning size, or place a door so that people can open it.",
+      "clues": [
+        "Which standard is named: the ADA Standards or ICC A117.1?",
+        "\"new building\" or \"existing building\": the size may depend on it.",
+        "A width that comes with a length: check both.",
+        "\"pull side\" or \"push side\": the space beside the handle is different."
+      ],
+      "trap": "Answering \"60 inches\" as soon as you see \"turning space.\" It is right for the ADA and for existing buildings. A new building under ICC A117.1-2017 needs 67.",
+      "memorize": "New buildings, A117.1-2017: 30 by 52 to stop, 67 to turn. Existing buildings and the ADA: 30 by 48 to stop, 60 to turn. ADA route: 36 inches.",
+      "lookUp": "CIDQ supplies code text with the exam. In ICC A117.1-2017, turning space is in section 304, clear floor space is in section 305, and routes are in chapter 4."
+    },
+    "takeaways": [
+      "Follow the whole trip, including the way back.",
+      "Check the width and the length of every narrow place, and the floor beside every door.",
+      "Before you draw a turning space, ask which standard applies and whether the building is new."
+    ],
+    "simpler": "Imagine moving a wide armchair through your home on a cart. You cannot step sideways. The hallway must be wide enough all the way, not only in most places. At a door that opens toward you, you need space to stand beside the handle, or the door hits the cart. At the end of the hall, you need a bit of open floor to swing around.\n\nA wheelchair trip has the same four parts: roll, open, stop, turn.\n\nThe sizes for each part are written in rule books. There is more than one book, and they do not always agree. So check which book is on the table before you read out the number.",
+    "another": {
+      "situation": "A pharmacy is adding a shelf unit 36 inches wide. Customers go down one aisle, turn around the end of the shelf and come back up the other. Both aisles are 38 inches wide. The turn at the end is 48 inches deep. The owner says that both aisles are over 36 inches, so the plan meets the 2010 ADA Standards. Does it?",
+      "steps": [
+        {
+          "do": "See what kind of movement this is. It is a half turn around something less than 48 inches wide.",
+          "why": "The 36-inch width is for travel. Tight turns have their own rule."
+        },
+        {
+          "do": "Compare. With a turn 48 inches deep, each aisle must be 42 inches wide. These are 38.",
+          "why": "The plan is 4 inches short in both aisles."
+        },
+        {
+          "do": "Look for the other choice. If the turn is at least 60 inches deep, the aisles may stay at 36 or more.",
+          "why": "It may be easier to find 12 inches at the end than 4 inches in each aisle."
+        },
+        {
+          "do": "Shorten the shelf unit by 12 inches at the turning end.",
+          "why": "The turn grows from 48 to 60 inches, and the 38-inch aisles now comply."
+        }
+      ],
+      "result": "The aisles stay as they are, and the shelf gets shorter. The owner checked the right number for the wrong movement."
+    },
+    "editionNote": "The exam uses ICC A117.1-2017. This lesson takes its sizes for stopping and turning from sections 304 and 305 of that edition. The sizes for routes, half turns and doors are from the 2010 ADA Standards, because we could not open those sections of A117.1-2017. Look them up in the text you are given.",
+    "checkQuestionIds": [
+      "SP-4801",
+      "SP-4802",
+      "SP-4803"
+    ],
+    "laterCheckIds": [
+      "SP-4804",
+      "SP-4805",
+      "SP-4806"
+    ],
+    "codeRefs": [
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.1.1",
+        "statement": "New buildings: the turning circle is at least 67 inches across. Knee and toe clearance under an element may overlap it by at most 10 inches.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.1.2",
+        "statement": "Existing buildings: the turning circle is at least 60 inches across.",
+        "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "304.3.2.1",
+        "statement": "New buildings: a T-shaped turning space may be 64 inches wide and 60 inches deep, with arms and base 40 inches wide. Two other shapes are listed.",
+        "confirmedIn": "ICC sample pages, printed p. 10-11, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "305.3.1",
+        "statement": "New buildings: a clear floor space is at least 30 by 52 inches.",
+        "confirmedIn": "ICC sample pages, printed p. 12, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ICC A117.1",
+        "edition": "2017",
+        "section": "305.3.2",
+        "statement": "Existing buildings: a clear floor space is at least 30 by 48 inches.",
+        "confirmedIn": "ICC sample pages, printed p. 12, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "304.3",
+        "statement": "A turning space is a circle at least 60 inches across, or a T inside a 60-inch square with arms and base 36 inches wide.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "403.5.1",
+        "statement": "An accessible route is at least 36 inches wide. It may narrow to 32 inches for a length of up to 24 inches.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "403.5.2",
+        "statement": "For a half turn around an element less than 48 inches wide, the route is 42 inches wide going in, 48 at the turn and 42 going out. A turn at least 60 inches wide is the exception.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "404.2.4.1",
+        "statement": "To pull a hinged door open from the front, the clear floor is 60 inches deep and reaches 18 inches past the latch side.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "404.2.3",
+        "statement": "A doorway has a clear opening at least 32 inches wide.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "803.2",
+        "statement": "An accessible dressing or fitting room has turning space inside the room.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "305.3",
+        "statement": "A clear floor space for one wheelchair is at least 30 by 48 inches.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ICC A117.1-2017 Accessible and Usable Buildings and Facilities, publisher's sample pages (International Code Council)",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "page": "sections 304 and 305, printed pages 10-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 304, 305, 403, 404 and 803",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 3: Clear Floor or Ground Space and Turning Space (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-clear-floor-or-ground-space-and-turning-space/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Accessible Routes (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Entrances, Doors, and Gates (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "334, 337",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 2, exam relevance 2. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

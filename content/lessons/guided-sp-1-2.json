@@ -1,0 +1,191 @@
+[
+  {
+    "id": "L-SP.1.2",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Work with the structure",
+    "minutes": 8,
+    "why": "A billiard club signs a lease on a big, bright floor. The first tables go in, and at two of them nobody can swing a cue, because a column stands behind the player. The structure of a building shapes the plan long before anyone picks a finish.",
+    "bigIdea": "Let the building's columns and floor strength help decide where rooms go, because you cannot plan them away.",
+    "newTerms": [
+      "structural-bay",
+      "bearing-wall",
+      "live-load"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.1",
+        "reason": "It places fixed parts first. The structure is the most fixed part of all."
+      },
+      {
+        "lessonId": "L-EC.2.2",
+        "reason": "It explains how a building carries its weight down to the ground."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Two kinds of support",
+        "markdown": "Look at a table. Four legs hold it up, and you can put your knees anywhere between them. Now think of a bookcase. Its side panels hold it up, so you cannot take one away.\n\nBuildings work in both ways. In a frame, columns carry the weight, and most inside walls carry none. In other buildings, a [[bearing-wall]] carries weight. You can often move an inside wall that carries nothing. A bearing wall stays unless an engineer designs a change."
+      },
+      {
+        "heading": "Read the bay",
+        "markdown": "The area between neighboring columns is a [[structural-bay]]. If columns stand 30 feet apart one way and 25 feet the other, the bay is 30 by 25 feet.\n\nWide bays give you more freedom. In small bays, large rooms are hard to place. Compare your biggest room with the bay early:\n\n- If the room fits inside a bay, it can be free of columns.\n- If only one side is longer than a bay, let that side run along a row of columns. Fit the shorter side between two rows.\n- If it is larger than the bay in both directions, at least one column will be hard to avoid. Look for another place, or plan the room around the column."
+      },
+      {
+        "heading": "Make the column useful",
+        "markdown": "A column alone in a path is a nuisance. A column in a wall, at the end of a counter or between two booths is hardly noticed. So try walls on the column lines first.\n\nDo not strip the covering from a column without checking. It may be protecting the structure from fire."
+      },
+      {
+        "heading": "Ask how much the floor can hold",
+        "markdown": "People, furniture, books and equipment make up the [[live-load]] on a floor. A floor is designed for a certain amount per square foot.\n\nRows of full shelves, safes, and dense file storage can be too much for an ordinary office floor. Some buildings have a stronger area near the core. Heavy storage often suits that place, because it has no need for daylight."
+      },
+      {
+        "heading": "Know when to call the engineer",
+        "markdown": "You can spot the problem. You do not approve the answer. Send a structural engineer the weight, size and position of heavy items. Do the same before anyone cuts a floor or changes a bearing wall."
+      }
+    ],
+    "picture": {
+      "caption": "The same suite, twice. The columns are in the same places. Only the walls have moved.",
+      "exhibit": {
+        "file": "exhibits/guided-sp12-grid-fit.svg",
+        "width": 700,
+        "height": 350,
+        "alt": "Two plans of the same 60 foot by 40 foot suite, drawn to the same scale, with columns 20 feet apart. Left, titled Walls ignore the columns: one column stands near the middle of the meeting room and another stands inside the workroom, just past its door. A narrow leftover strip beside the meeting room has no use. Right, titled Walls follow the columns: the walls run along the column lines, so both columns are buried in wall corners. The meeting room, workroom and storage room each fill one bay, a corridor runs beside the column line, and open desks take the other side."
+      }
+    },
+    "example": {
+      "situation": "A robotics club is taking part of an upper floor. The bays are 30 feet by 25 feet. The club needs a practice arena 27 feet by 23 feet with no column in it, two classrooms, and a parts store. The parts rack weighs 6,000 pounds when full and stands on a base of 12 feet by 3 feet. The landlord's drawing shows a floor capacity of 100 pounds per square foot. How do you begin the plan?",
+      "steps": [
+        {
+          "do": "Compare the largest room with the bay. The arena is 27 by 23 feet, and the bay is 30 by 25 feet.",
+          "why": "It fits inside one bay, with a little room left for walls and columns. If you turned it, it would cross a column line."
+        },
+        {
+          "do": "Put the arena in a bay first, then run the classroom walls along the column lines.",
+          "why": "The arena has very few places to go. The classrooms can adjust."
+        },
+        {
+          "do": "Work out the load under the rack. 12 ft × 3 ft = 36 sq ft, and 6,000 lb ÷ 36 sq ft is about 167 lb per sq ft.",
+          "why": "The weight is spread over a small area. Comparing it with 100 shows that there is a question to ask."
+        },
+        {
+          "do": "Send the engineer the weight, base size and planned position.",
+          "why": "The sum is a warning, not a verdict. The engineer knows how the structure spreads the load."
+        },
+        {
+          "do": "Until the answer arrives, show the rack near the core, away from the arena.",
+          "why": "The floor may be stronger there, and a store does not need a window."
+        }
+      ],
+      "result": "The arena fills one bay, the classrooms follow the column lines, and the parts store waits for the engineer's answer. The engineer may accept the position, ask for smaller racks spread out, or design extra support."
+    },
+    "tryIt": {
+      "problem": "A record store is moving to an upper floor. The bays are 20 feet by 20 feet. The program lists these items:\n\n- a listening room, 26 feet by 18 feet, with no column inside it\n- a stock wall of full record crates, which weighs 4,800 pounds and stands on a base of 16 feet by 2 feet\n- a small office\n\nThe floor capacity is 100 pounds per square foot. Say how the listening room should sit among the columns. Work out the load under the stock wall. Then say what you do next.",
+      "hints": [
+        "The listening room is wider than one bay. In its other direction, is it larger or smaller than a bay?",
+        "To keep a column out of the room, on which side of the row of columns should the whole room stay?",
+        "Divide the weight by the area of the base. What does it mean if the answer is above the floor capacity?"
+      ],
+      "solution": [
+        "The room is 26 feet one way, which is more than a 20-foot bay. It is 18 feet the other way, which is less.",
+        "So let its long side run along a row of columns, and keep its short side between two rows. No column stands inside.",
+        "Base of the stock wall: 16 ft × 2 ft = 32 sq ft.",
+        "Load: 4,800 lb ÷ 32 sq ft = 150 lb per sq ft. This is more than 100.",
+        "Send the engineer the weight, size and position. Do not approve it or reject it yourself.",
+        "Place the office last. It fits almost anywhere."
+      ],
+      "answer": "Fit the listening room between two rows of columns, with its 18-foot side inside one bay. The stock wall puts about 150 pounds on each square foot, more than the stated 100, so an engineer must review it before the plan is final."
+    },
+    "exam": {
+      "tested": "You may be shown a plan with columns and asked where a large room fits. You may also be asked what to do about a heavy item, a bearing wall or a covered column.",
+      "clues": [
+        "\"wider than the bay\": check where the columns fall inside the room.",
+        "\"full shelves,\" \"safe\" or \"aquarium\": think about floor load.",
+        "\"FIRST\" with a wall to be removed: find out whether it carries weight.",
+        "\"weight,\" \"crack\" or \"remove the wall\": a structural engineer should be part of the answer."
+      ],
+      "trap": "Doing the load sum and then approving the item yourself. The sum tells you that a question exists. The engineer gives the answer.",
+      "memorize": "Load on each square foot = weight ÷ area of the base. Columns belong in walls, counters and booths, not in paths.",
+      "lookUp": "Look for the bay size, the weight and the floor capacity in the stem or the drawing. You do not need to remember capacities."
+    },
+    "takeaways": [
+      "Compare your largest rooms with the bay size before you place anything else.",
+      "Line up walls, counters and booths with the columns.",
+      "Flag heavy items and bearing walls, then let a structural engineer decide."
+    ],
+    "simpler": "Picture setting up a room for a party in a barn with posts. You do not wish the posts away. You put the dance floor in the widest gap between them. You push the food table up against a post, so nobody bumps into it. The posts were there first, and the party fits around them.\n\nThen a friend brings a very heavy piano. The barn has an old wooden floor. You do not guess. You ask someone who understands the floor whether it will hold, and where.\n\nThat is the whole lesson: use the gaps, lean things on the posts, and ask about the heavy piece.",
+    "another": {
+      "situation": "A juice bar takes a ground-floor corner shop, 24 feet wide. One column stands 9 feet inside the entrance, right where the line of customers would form. The owner wants it removed. The landlord's engineer has said no, because it carries the floors above. The counter still needs a place, and people must be able to pass the line. What do you do with the column?",
+      "steps": [
+        {
+          "do": "Accept the column as fixed, and say so to the owner plainly.",
+          "why": "The engineer has answered. More time on this question would delay the opening."
+        },
+        {
+          "do": "List what could line up with it: the end of the counter, a condiment shelf or a low partition.",
+          "why": "Something the shop needs anyway can hide the column at no loss of floor."
+        },
+        {
+          "do": "Turn the counter so that it ends at the column. Let the line form along the counter.",
+          "why": "Customers now wait beside the column, not around it."
+        },
+        {
+          "do": "Check the path on the other side of the line, from the entrance to the seats.",
+          "why": "A clever counter is no help if people cannot get past the line."
+        }
+      ],
+      "result": "The column marks the end of the counter and carries the menu board. The line runs along one side, and the path to the seats stays open on the other. The structure did not change. The counter did."
+    },
+    "checkQuestionIds": [
+      "SP-4201",
+      "SP-4202",
+      "SP-4203"
+    ],
+    "laterCheckIds": [
+      "SP-4204",
+      "SP-4205",
+      "SP-4206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls; Loads on Buildings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "pp. 33-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "118",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

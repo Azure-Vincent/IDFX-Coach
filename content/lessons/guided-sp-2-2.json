@@ -1,0 +1,180 @@
+[
+  {
+    "id": "L-SP.2.2",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "title": "Graphic standards",
+    "minutes": 8,
+    "why": "A synagogue library gets a new reading room. On the drawing, a dashed line crosses the floor. The carpenter reads it as a low wall and builds it. It was meant to be the edge of a ceiling panel, nine feet up. One line, two meanings, and three days of work to undo.",
+    "bigIdea": "A drawing works only when every line, symbol and scale means the same thing to the person who drew it and the person who reads it.",
+    "newTerms": [
+      "line-weight",
+      "drawing-legend",
+      "graphic-scale"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.2.1",
+        "reason": "It chooses the drawing. This lesson makes that drawing easy to read."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Lines have a voice",
+        "markdown": "When you read aloud, you say the important words louder. Drawings do this with [[line-weight]], the thickness of a line.\n\n- **Heaviest:** what is cut through, such as the walls on a plan.\n- **Medium and thin:** edges you look down on, such as tables and counters.\n- **Lightest:** patterns, such as tile joints.\n\nIf every line has the same weight, the reader cannot tell a wall from a rug."
+      },
+      {
+        "heading": "Broken lines show what you cannot see directly",
+        "markdown": "A dashed line often shows something above the cut, such as a high shelf or a lowered ceiling. It can also show something hidden. Offices differ here. Some use dashes for hidden items and a dash-dot line for items overhead.\n\nSo do not trust a habit. Look at the [[drawing-legend]], the key that explains each line and symbol. When you draw, use one symbol for one thing on every sheet."
+      },
+      {
+        "heading": "Scale turns paper into feet",
+        "markdown": "At a scale of 1/4 inch = 1 foot, each quarter inch on paper is one real foot. A 20-foot wall is 5 inches long on the sheet. To go back, divide: 5 inches ÷ 1/4 inch = 20 feet.\n\nPick the scale by the size of the thing. A whole floor may need 1/8 inch = 1 foot. A room often suits 1/4 inch = 1 foot. A joint in a cabinet needs a detail, which is a large drawing of one small part.\n\nThe written scale is true only at the original print size. If someone shrinks the sheet, the words stay the same and become wrong. A [[graphic-scale]] is a drawn bar that shrinks with the drawing, so it stays right."
+      },
+      {
+        "heading": "Dimensions come first",
+        "markdown": "Builders use the written dimensions and do not measure the paper. So check that each row of small dimensions adds up to the overall one. If two numbers disagree, the reader has to stop and ask."
+      },
+      {
+        "heading": "Finish the sheet",
+        "markdown": "Give each drawing a title and a scale. Put a north arrow on every plan, and turn all plans the same way. Set notes and dimensions beside the drawing, not across it. Then ask someone who does not know the project to read it to you."
+      }
+    ],
+    "picture": {
+      "caption": "A small plan with its marks explained. Notice which lines are heavy, which are thin and which are broken.",
+      "exhibit": {
+        "file": "exhibits/guided-sp22-read-the-lines.svg",
+        "width": 700,
+        "height": 480,
+        "alt": "Floor plan of a small room, 20 feet wide, with labels that explain its lines. The walls are heavy lines, because they are cut. The table is drawn with a thinner line, because you look down on its edge. A window is a group of thin lines in the wall. A dashed line above the counter shows a shelf overhead. A door is drawn as a line with a thin arc for its swing. Below the plan are a dimension line, a title, a written scale, a scale bar and a north arrow."
+      }
+    },
+    "example": {
+      "situation": "A barbecue restaurant asks for a plan of its new dining room, 48 feet long and 30 feet wide, at 1/4 inch = 1 foot. In the first draft, each door is only a gap in the wall, and the shelf above the bar has a sign that no legend explains. The dimensions of the long wall read 14 feet, 20 feet and 14 feet. How do you check and fix the sheet?",
+      "steps": [
+        {
+          "do": "Check the scale. 48 feet × 1/4 inch = 12 inches, and 30 feet × 1/4 inch = 7 1/2 inches.",
+          "why": "The room on the sheet should measure 12 by 7 1/2 inches. If it does not, the scale in the title is wrong."
+        },
+        {
+          "do": "Draw each door as a line with a thin arc for its swing.",
+          "why": "A gap does not say whether there is a door, or which way it opens. On this plan, one door would hit a chair, and now you can see it."
+        },
+        {
+          "do": "Add up the dimensions: 14 + 20 + 14 = 48 feet.",
+          "why": "The row matches the overall length, so the builder can trust it."
+        },
+        {
+          "do": "Put the sign for the shelf in the legend, and use the same sign for every shelf like it.",
+          "why": "The reader should not have to guess. One sign has one meaning on every sheet."
+        },
+        {
+          "do": "Add a title, the written scale, a scale bar and a north arrow.",
+          "why": "A reader who has never seen the project can now find their way."
+        }
+      ],
+      "result": "The plan can be read without a phone call. It also shows a problem that the gaps had hidden, and the designer moves one table. Clear drawing is a way to check the design."
+    },
+    "tryIt": {
+      "problem": "A taco stand sends you two drawings on one sheet:\n\n- a floor plan at 1/4 inch = 1 foot\n- a detail of the counter at 1 1/2 inches = 1 foot\n\nOn the plan, the counter is 3 inches long. On the detail, the counter top is also 3 inches from front to back. The owner says, \"Then the counter is as deep as it is long.\"\n\nOn the plan, there is a gap at one end of the counter. A short line and a thin arc are drawn there. The owner wants to put a trash can inside the arc.\n\nHow long and how deep is the real counter? What went wrong in the owner's thinking? What does the arc tell you about the trash can?",
+      "hints": [
+        "Do both drawings use the same scale?",
+        "On the plan, how many quarter inches are in 3 inches?",
+        "On the detail, how many times does 1 1/2 inches fit into 3 inches?",
+        "Which item in this lesson is drawn as a line with a thin arc?"
+      ],
+      "solution": [
+        "Plan: 3 ÷ 1/4 = 12, so the counter is 12 feet long.",
+        "Detail: 3 ÷ 1 1/2 = 2, so the counter top is 2 feet deep.",
+        "The owner compared inches on paper from two drawings with different scales.",
+        "The line and the arc are a small door or gate at the end of the counter. The arc shows the floor that it sweeps over. Check this in the legend.",
+        "A trash can inside the arc would stop the gate. Keep that floor clear."
+      ],
+      "answer": "The counter is 12 feet long and 2 feet deep. The same 3 inches on paper mean different sizes, because the two drawings have different scales. The arc is the swing of a gate, so the trash can has to stand somewhere else."
+    },
+    "exam": {
+      "tested": "You may be asked what a line or symbol means, which scale suits a drawing, how long something is, or what to do when a sheet is unclear.",
+      "clues": [
+        "\"reduced copy\" or \"half size\": use the scale bar, not the written scale.",
+        "\"dashed\": think of something above or hidden, and check the legend.",
+        "\"does not add up\": ask for a correction.",
+        "Several symbols for one thing: choose one and explain it."
+      ],
+      "trap": "Using the written scale on a sheet that has been reduced or enlarged.",
+      "memorize": "Heavy = cut. Thin = edge. Lightest = pattern. Paper length = real feet × the size of one foot on paper.",
+      "lookUp": "Read the legend, the title and the scale of each drawing before you read the question again."
+    },
+    "takeaways": [
+      "Give the heaviest line to what is cut and the lightest to patterns.",
+      "Trust the scale bar on a copy, and the written dimensions over any measuring.",
+      "Use one symbol for one thing, and explain it in the legend."
+    ],
+    "simpler": "Think of road signs. A red eight-sided sign means stop in every town. If each town made its own stop sign, drivers would crash while they tried to read it.\n\nA drawing is a small road system. A thick line says \"wall.\" A curved line beside a door says \"it opens this way.\" A broken line says \"look up, or look behind.\" The key in the corner is there for any sign you do not know.\n\nA map also has a little bar that shows one mile. If you photocopy the map smaller, the bar gets smaller too, so you can still use it. That is why drawings have one.",
+    "another": {
+      "situation": "A bike cafe orders its counter from the floor plan and its shelves from the furniture plan. Each sheet is correct. The lines, symbols and scales are right. To fit the paper, the drafter turned the furniture plan a quarter turn. The installer reads the two sheets side by side and puts the shelves on the wrong wall. What would you change?",
+      "steps": [
+        {
+          "do": "Compare the north arrows. On one sheet north is up, and on the other it points left.",
+          "why": "The clue was there, but few people look for it on a sheet that seems familiar."
+        },
+        {
+          "do": "Turn the furniture plan so that north points the same way on both sheets.",
+          "why": "Readers lay plans over each other in their minds. The same direction makes this easy."
+        },
+        {
+          "do": "If the plan no longer fits, use a smaller scale or a larger sheet.",
+          "why": "A change of scale is written on the sheet and easy to see. A turn is easy to miss."
+        },
+        {
+          "do": "Give each wall the same number on every plan.",
+          "why": "Then \"the shelves on wall 2\" means the same wall everywhere."
+        }
+      ],
+      "result": "The shelves move to the right wall, and the next set has every plan turned the same way. Each sheet had met the standard alone. A set has to be consistent as well."
+    },
+    "checkQuestionIds": [
+      "SP-5201",
+      "SP-5202",
+      "SP-5203"
+    ],
+    "laterCheckIds": [
+      "SP-5204",
+      "SP-5205",
+      "SP-5206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Plans; Scales; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 4.3.1, 4.5.5, 5.2 and 5.7",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

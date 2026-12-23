@@ -1,0 +1,274 @@
+[
+  {
+    "id": "L-SP.1.4",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Circulation is also the way out",
+    "minutes": 11,
+    "why": "An escape-game studio has a clever plan: a long, winding corridor with a surprise door at the end. The client loves it. The plan reviewer asks one question. \"If someone runs the wrong way in smoke, how far do they go before they find out?\"",
+    "bigIdea": "A path that works on an ordinary day must also give people a choice of ways out, soon enough, in an emergency.",
+    "newTerms": [
+      "common-path-of-travel",
+      "dead-end-corridor",
+      "exit-access-doorway"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.3",
+        "reason": "It draws the main route. This lesson tests that route as a way out."
+      },
+      {
+        "lessonId": "L-EC.3.3",
+        "reason": "It shows how to find the number of people in a space, which decides some of these limits."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Two questions about every path",
+        "markdown": "Think of a street that is closed at one end. Until you reach the open end, there is one way to go. If something blocks it, you are stuck.\n\nTest your plan for two kinds of \"only one way\":\n\n- How far must a person walk before there is a choice?\n- Can a person go the wrong way and get trapped?"
+      },
+      {
+        "heading": "Common path: how long until there is a choice",
+        "markdown": "The [[common-path-of-travel]] starts at the farthest point of a space. The code calls it the common path of egress travel. Egress means the way out. The path ends where a person can reach two separate ways out. Follow the path people will walk, around the furniture. Go through more than one room if there is still no choice.\n\nA room may have only one [[exit-access-doorway]] if it passes two tests: the number of people, and the length of the common path. In the 2021 IBC, the limit is 49 people for Groups A (assembly), B (business), E (schools), F (factories), M (stores) and U (small utility buildings). The common path limits are:\n\n- **Groups A, E and M:** 75 feet, with or without sprinklers.\n- **Group B:** 100 feet with sprinklers. Without them, 100 feet for up to 30 people, and 75 feet for more.\n\nOther groups have their own rows in the table, and rooms with fixed seats have their own rule.\n\nIf a room fails either test, it needs a second way out. Two doors do not end the test. If people must walk farther than the limit before they can choose between the doors, the layout still fails."
+      },
+      {
+        "heading": "Dead end: how far you can go wrong",
+        "markdown": "A [[dead-end-corridor]] is a piece of corridor with no way out at its end. In smoke, people may walk to the end and have to come back.\n\nWhere two or more exits are required, the 2021 IBC allows a dead end of 20 feet. There are exceptions:\n\n- With a full sprinkler system designed to the standard NFPA 13, up to 50 feet in Groups B, E, F, M and U. It also covers S (storage), R-1 and R-2 (places to sleep, such as hotels and apartments) and I-1 (supervised care homes). Group A is not on this list.\n- With no length limit, if the dead end is shorter than 2.5 times its least width. It is then more like a room."
+      },
+      {
+        "heading": "Fix the layout, not the label",
+        "markdown": "A sign does not shorten a dead end. These changes do:\n\n- Take leftover corridor into the room at its end.\n- Move a door closer to the point of choice.\n- Join the end to another path, to make a loop.\n- Add a second doorway, far enough from the first.\n\nDo not borrow a way out from a kitchen, a storage room or a room that can be locked."
+      }
+    ],
+    "picture": {
+      "caption": "Two different tests on one floor. The common path is about the start of the trip. The dead end is about a wrong turn.",
+      "exhibit": {
+        "file": "exhibits/guided-sp14-common-and-dead.svg",
+        "width": 700,
+        "height": 480,
+        "alt": "Plan of an upper floor, 88 feet by 50 feet. A straight corridor runs across the middle. Two exit stairs open off its upper side, one near the left end and one near the right end. A suite on the lower side has one door to the corridor. A thick line, the common path, starts at the far lower corner of the suite, goes around the desks and through the door, and ends in the corridor. From there, dashed lines lead left to one stair and right to the other. The pieces of corridor at each end, past the stairs, are shaded and labeled Dead end, because no exit lies beyond the stair."
+      }
+    },
+    "example": {
+      "situation": "A private high school (Group E) rents an upper floor with NFPA 13 sprinklers throughout. The floor needs two exits. A study room for 38 people has one door to the corridor. From its farthest point, a person walks 61 feet to that door. Outside it, there is a stair in each direction. At one end, the corridor is 8 feet wide and runs 56 feet past the last stair, to a storage room. Does the plan work under the 2021 IBC?",
+      "steps": [
+        {
+          "do": "Test the study room for one way out. It holds 38 people, and the limit in Group E is 49.",
+          "why": "It passes the first test. There is a second one."
+        },
+        {
+          "do": "Find the common path. It is 61 feet, from the farthest point to the door. The limit in Group E is 75.",
+          "why": "It passes. Past the door, people can turn either way, so the common path ends there."
+        },
+        {
+          "do": "Now test the corridor. Group E is on the list for sprinklered buildings, so a dead end may be up to 50 feet. This one is 56.",
+          "why": "It is too long. Sprinklers raise the limit. They do not take it away."
+        },
+        {
+          "do": "Try the width rule: 2.5 × 8 ft = 20 ft.",
+          "why": "56 is not less than 20, so the width does not help either."
+        },
+        {
+          "do": "Make the storage room 8 feet longer, so that it takes the end of the corridor. 56 − 8 = 48 ft.",
+          "why": "The dead end is now under 50 feet. No stair moves, and the school gains storage."
+        }
+      ],
+      "result": "The study room may keep its one door. The corridor had to change, and it now ends sooner. A plan has to pass both kinds of test, for rooms and for corridors."
+    },
+    "tryIt": {
+      "problem": "A comic-book store (Group M) is in a building with a full NFPA 13 sprinkler system. It holds 62 people and has two doors, far apart. Today, a customer in the back corner can walk to either door as soon as they have gone 20 feet.\n\nThe owner wants one long shelf across the back of the store, with no gap in it. A customer in the back corner would then walk 52 feet along the shelf to its end. Then comes a side aisle of 30 feet. Only after that can they choose between the two doors.\n\nOutside, the shared corridor ends 42 feet past the last exit.\n\nUse the 2021 IBC limits from this lesson. Does the long shelf work? What would you change? Is the dead end allowed?",
+      "hints": [
+        "The store has two doors. Does that help the customer in the back corner before they reach a point of choice?",
+        "Which common path limit belongs to Group M, and do sprinklers change it?",
+        "Is Group M on the list for the 50-foot dead end?"
+      ],
+      "solution": [
+        "Common path today: 20 ft.",
+        "Common path with the shelf: 52 ft + 30 ft = 82 ft.",
+        "The limit for Group M is 75 feet, with or without sprinklers. 82 is more, so the shelf does not work as drawn.",
+        "Change the easiest thing: leave a gap in the middle of the shelf, wide enough for an aisle. Then measure the path again.",
+        "Dead end: Group M is on the list for buildings with NFPA 13 sprinklers, so the limit is 50 feet. 42 feet is allowed."
+      ],
+      "answer": "The long shelf does not work. It makes the common path 82 feet, and the limit for Group M is 75, although the store has two doors. Leave a gap in the shelf, so that customers reach a choice sooner. The 42-foot dead end is allowed."
+    },
+    "exam": {
+      "tested": "You may be asked to find the common path on a plan, spot a dead end that is too long, or choose the change that fixes one.",
+      "clues": [
+        "The occupancy group: Group A does not get the 50-foot dead end.",
+        "\"sprinklers throughout\": check whether it changes this limit.",
+        "An aisle that joins another aisle is not a choice unless two ways out follow.",
+        "A very wide dead end: test 2.5 times the width."
+      ],
+      "trap": "Stopping after the head count. A room with 49 people or fewer can still need two ways out, because its common path is too long.",
+      "memorize": "Common path ends at a real choice. Dead end: 20 feet is the starting point, and exceptions need the right group and the right sprinklers.",
+      "lookUp": "Look for the common path limits in Table 1006.2.1 and dead ends in section 1020.5. The numbers change with occupancy and sprinklers, so read the row and the notes."
+    },
+    "takeaways": [
+      "Measure the common path to the first real choice between two ways out.",
+      "A dead end starts at a limit of 20 feet. Check the group and the sprinklers before you allow more.",
+      "Fix a bad path by changing the plan, not by adding a sign."
+    ],
+    "simpler": "Imagine a cave tour. At first there is one tunnel. You walk and walk, and the guide says, \"In a moment the tunnel splits, and both ways lead out.\" The walk before the split is the risky part, so it must be short. That is the common path.\n\nFarther on, there is a side tunnel that stops at a wall. If your lamp goes out, you might walk into it and have to feel your way back. So it must be short too. That is the dead end.\n\nOne rule limits the walk before you get a choice. The other limits how far a wrong turn can take you.",
+    "another": {
+      "situation": "A law office (Group B) rents a floor in a building without sprinklers. The floor needs two exits. Two dead ends show on the plan. The first is a corridor 5 feet wide that runs 28 feet past the last exit. The second is a wide display hall, open to the corridor, 10 feet wide and 22 feet long, with no exit at its end. The architect says that both are fine \"because Group B may have 50 feet.\" Is that right under the 2021 IBC?",
+      "steps": [
+        {
+          "do": "Look at the condition for 50 feet. It needs NFPA 13 sprinklers throughout, and this building has none.",
+          "why": "The group is on the list, but that is only half of the exception. The starting limit of 20 feet applies."
+        },
+        {
+          "do": "Test the first one. It is 28 feet long, which is over 20. For the width rule, 2.5 × 5 ft = 12.5 ft.",
+          "why": "28 is not less than 12.5. It fails both tests."
+        },
+        {
+          "do": "Test the second one. It is 22 feet long, which is over 20. For the width rule, 2.5 × 10 ft = 25 ft.",
+          "why": "22 is less than 25, so the length has no limit here. It passes because of its shape."
+        },
+        {
+          "do": "Fix the first one by taking the end of the corridor into the room beside it.",
+          "why": "The leftover piece becomes useful floor, and the dead end gets shorter."
+        }
+      ],
+      "result": "The first dead end must change, and the second may stay. The architect was half right, for the wrong reason. Always check what an exception depends on."
+    },
+    "editionNote": "A guidebook shows 75 feet as the common path limit for a sprinklered business space. Table 1006.2.1 in the 2021 IBC gives 100 feet, and this lesson follows the code. Your own city may use another edition or its own changes.",
+    "checkQuestionIds": [
+      "SP-4401",
+      "SP-4402",
+      "SP-4403"
+    ],
+    "laterCheckIds": [
+      "SP-4404",
+      "SP-4405",
+      "SP-4406"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "The common path of egress travel runs from the most remote point of a room, area or space to the point where people have separate and distinct access to two exits or exit access doorways.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "A Group A, B, E, F, M or U space may have one exit or exit access doorway with up to 49 people, if its common path is also within the limit.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "Common path of egress travel in Groups A, E and M: 75 feet, with or without sprinklers.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "Common path of egress travel in Group B: 100 feet with sprinklers. Without them, 100 feet for up to 30 people and 75 feet for more than 30.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5",
+        "statement": "Where more than one exit or exit access doorway is required, a dead-end corridor may be no longer than 20 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 2",
+        "statement": "Dead-end corridors may be up to 50 feet in Groups B, E, F, I-1, M, R-1, R-2, S and U where the building has an NFPA 13 sprinkler system throughout.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 3",
+        "statement": "A dead-end corridor has no length limit where it is shorter than 2.5 times its least width.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1016.2",
+        "statement": "Egress may not pass through kitchens, storage rooms, closets or similar spaces, with limited exceptions, or through a room that can be locked to prevent egress.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-31",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1006.2.1 and Table 1006.2.1, printed pages 10-5 and 10-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1020.5, printed page 10-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1016.2, printed page 10-31",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "201-202",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "206, 209",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "169",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 3,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: one wrong answer in SP-4403 could be defended. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

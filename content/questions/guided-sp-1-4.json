@@ -1,0 +1,449 @@
+[
+  {
+    "id": "SP-4401",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "In a guitar shop, a customer stands in the farthest corner. Under the 2021 IBC, where does the customer's common path of egress travel END?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Where they can first choose between two separate ways out",
+        "rationale": "The common path is the stretch with only one way to go. It stops as soon as there is a real choice."
+      },
+      {
+        "id": "b",
+        "text": "At the front door of the shop, which leads out to the street",
+        "rationale": "It may end earlier or later. What matters is the point of choice, not a certain door."
+      },
+      {
+        "id": "c",
+        "text": "Where they first reach the main aisle, whatever lies beyond it",
+        "rationale": "An aisle ends the common path only if it offers two separate ways out."
+      },
+      {
+        "id": "d",
+        "text": "At the exit stair, once its door has closed behind them",
+        "rationale": "That is where travel distance ends. The common path is usually the first part of that trip."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The common path is measured from the most remote point to the place where a person has separate and distinct access to two ways out. Travel distance is longer. It carries on to the exit itself.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "The common path of egress travel runs from the most remote point of a room, area or space to the point where people have separate and distinct access to two exits or exit access doorways.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-6",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "201-202",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4402",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A visa agency floor (Group B) has no sprinklers and needs two exits. Under the 2021 IBC, a dead end here may be 20 feet long. A longer one is allowed only if its length is less than 2.5 times its width. Which dead end is too long?",
+    "exhibit": {
+      "file": "exhibits/guided-sp14-check-visa-agency.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "Plan of the corridors on an upper floor. A main corridor runs left to right, and two exit stairs open off its upper side, far apart. Four pieces of corridor lead nowhere. A runs left past the left stair and is 14 feet long. B runs right past the right stair and is 18 feet long. C goes down from the main corridor between the stairs and is 22 feet long and 6 feet wide. D goes up from the main corridor between the stairs and is 28 feet long and 12 feet wide.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Dead end A, left end",
+          "shape": {
+            "x": 84,
+            "y": 221,
+            "w": 44,
+            "h": 32
+          },
+          "rationale": "It is 14 feet long, which is under the 20-foot limit."
+        },
+        {
+          "id": "B",
+          "label": "Dead end B, right end",
+          "shape": {
+            "x": 594,
+            "y": 221,
+            "w": 44,
+            "h": 32
+          },
+          "rationale": "It is 18 feet long. That is close to the 20-foot limit, but within it."
+        },
+        {
+          "id": "C",
+          "label": "Dead end C, lower branch",
+          "shape": {
+            "x": 403,
+            "y": 327,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "It is 22 feet long, over 20. The width rule does not help, because 2.5 × 6 is only 15 feet."
+        },
+        {
+          "id": "D",
+          "label": "Dead end D, upper branch",
+          "shape": {
+            "x": 316,
+            "y": 66,
+            "w": 44,
+            "h": 40
+          },
+          "rationale": "It is the longest, but it is also wide. 2.5 × 12 is 30 feet, and 28 is less than that."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Test the length first. A and B are within 20 feet. C and D are longer, so test the width. For D, 2.5 × 12 ft = 30 ft, and 28 is less. For C, 2.5 × 6 ft = 15 ft, and 22 is more. C fails both tests, although D is longer.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5",
+        "statement": "Where more than one exit or exit access doorway is required, a dead-end corridor may be no longer than 20 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 3",
+        "statement": "A dead-end corridor has no length limit where it is shorter than 2.5 times its least width.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1020.5, printed page 10-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "206, 209",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4403",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "In a print shop (Group B) without sprinklers, the corridor runs 30 feet past the last exit stair to one office door. The 2021 IBC limits this dead end to 20 feet. The owner likes the plan. Which change is BEST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hang bright exit signs in the last 30 feet of the corridor",
+        "rationale": "A sign cannot fix it. People who go the wrong way still have to turn back."
+      },
+      {
+        "id": "b",
+        "text": "Put a bench and a plant at the closed end, as a waiting area",
+        "rationale": "The dead end is still there, and now there is furniture in it."
+      },
+      {
+        "id": "c",
+        "text": "Move the office door closer to the stair, and enclose the rest",
+        "rationale": "With the door within 20 feet of the stair, the corridor stops there. The office gains the floor area behind it."
+      },
+      {
+        "id": "d",
+        "text": "Add a window at the closed end, so that people can see out",
+        "rationale": "A window lets in light, but it is not a way out. The dead end is still 30 feet long."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A dead end is a problem of layout, so change the layout. Taking leftover corridor into the room at its end is often the simplest fix. Remember that the office must still meet its own exit rules.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5",
+        "statement": "Where more than one exit or exit access doorway is required, a dead-end corridor may be no longer than 20 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1020.5, printed page 10-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "206, 209",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4404",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A mosque annex has an inner office with one door. That door opens into a library, and the library's one door opens onto a corridor. From that point, two separate exit stairs can be reached. From the farthest point, a person walks 18 feet to the office door, 27 feet across the library to its door, and 40 feet along the corridor to the nearer stair. How long is the common path of egress travel?",
+    "answer": {
+      "value": 45,
+      "unit": "feet",
+      "rounding": "whole number",
+      "tolerance": 0
+    },
+    "steps": [
+      "One way only, inner office: 18 ft",
+      "One way only, library: 27 ft",
+      "Common path: 18 ft + 27 ft = 45 ft",
+      "The corridor offers two ways, so its 40 ft is not part of it."
+    ],
+    "explanation": "Count every step taken before there is a choice. The library is a second room, but it has only one door, so the path is still common there. The last 40 feet belong to the travel distance, not to the common path.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "The common path of egress travel runs from the most remote point of a room, area or space to the point where people have separate and distinct access to two exits or exit access doorways.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-6",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "201-202",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4405",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A hotel's conference floor is Group A and has NFPA 13 sprinklers throughout. It needs two exits. The plan shows a corridor 6 feet wide that runs 32 feet past the last exit. The designer notes, \"Sprinklered, so 50 feet is allowed.\" What is wrong under the 2021 IBC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing. With this sprinkler system, 50 feet is the limit for every group",
+        "rationale": "The 50-foot exception names certain groups. Group A is not one of them."
+      },
+      {
+        "id": "b",
+        "text": "The limit for Group A stays 20 feet, so this dead end is too long",
+        "rationale": "Group A is not in the exception. The width rule does not help either, since 2.5 × 6 is 15 feet."
+      },
+      {
+        "id": "c",
+        "text": "The corridor is allowed, but only if its walls have a one-hour rating",
+        "rationale": "A fire rating does not make a dead end shorter. This answer mixes two separate rules."
+      },
+      {
+        "id": "d",
+        "text": "Sprinklers never change the length that is allowed for a dead end",
+        "rationale": "They do change it, for the groups listed in the exception, such as Groups B and M."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Never use an exception until you have checked that the occupancy is on its list. The 50-foot length applies to Groups B, E, F, M, S and U, and to R-1, R-2 and I-1. Group A stays at 20 feet unless the dead end is short for its width.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5",
+        "statement": "Where more than one exit or exit access doorway is required, a dead-end corridor may be no longer than 20 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 2",
+        "statement": "Dead-end corridors may be up to 50 feet in Groups B, E, F, I-1, M, R-1, R-2, S and U where the building has an NFPA 13 sprinkler system throughout.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 3",
+        "statement": "A dead-end corridor has no length limit where it is shorter than 2.5 times its least width.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1020.5, printed page 10-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "206, 209",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4406",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A designer takes over the plan of one floor in a rented building. A corridor 6 feet wide runs 36 feet past the last exit stair. The notes are missing. Which facts settle whether the 2021 IBC allows this dead end?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of rooms that open onto it, and how often people use them",
+        "rationale": "The limit does not depend on how busy the corridor is. One person can take a wrong turn."
+      },
+      {
+        "id": "b",
+        "text": "The fire rating of its walls, and the place of the nearest exit sign",
+        "rationale": "Neither one makes the dead end shorter or changes its limit."
+      },
+      {
+        "id": "c",
+        "text": "The distance from the farthest room to the stair, and the size of that stair",
+        "rationale": "These matter for other checks. The dead-end limit does not use them."
+      },
+      {
+        "id": "d",
+        "text": "The occupancy group, and whether NFPA 13 sprinklers cover the whole building",
+        "rationale": "The 50-foot exception needs a listed group and this sprinkler system. Without both, 36 feet is too long."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The starting limit is 20 feet. The width rule cannot help, because 2.5 × 6 ft = 15 ft, and 36 is more. That leaves the 50-foot exception. It needs two facts: a group on the list and an NFPA 13 sprinkler system throughout the building.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5",
+        "statement": "Where more than one exit or exit access doorway is required, a dead-end corridor may be no longer than 20 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 2",
+        "statement": "Dead-end corridors may be up to 50 feet in Groups B, E, F, I-1, M, R-1, R-2, S and U where the building has an NFPA 13 sprinkler system throughout.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1020.5, exception 3",
+        "statement": "A dead-end corridor has no length limit where it is shorter than 2.5 times its least width.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1020.5, printed page 10-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "206, 209",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

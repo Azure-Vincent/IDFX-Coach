@@ -1,0 +1,423 @@
+[
+  {
+    "id": "SP-5301",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A sushi bar's owner asks what the reflected ceiling plan is for. Which answer is right?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It shows how shiny the ceiling finish is, and what it reflects",
+        "rationale": "The word \"reflected\" is about the way the plan is drawn, not about shine."
+      },
+      {
+        "id": "b",
+        "text": "It shows the ceiling and what is on it, facing the same way as the floor plan",
+        "rationale": "You read it as if a mirror on the floor showed you the ceiling."
+      },
+      {
+        "id": "c",
+        "text": "It shows the structure of the floor above, so the engineer can check it",
+        "rationale": "That belongs on the structural drawings, which show how the building stands up."
+      },
+      {
+        "id": "d",
+        "text": "It shows one wall from floor to ceiling, with its lights and shelves",
+        "rationale": "That is an interior elevation. It faces a wall, not the ceiling."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A reflected ceiling plan shows ceiling materials, heights, lights, air grilles, sprinklers and signs. It faces the same way as the floor plan, so you can compare the two at a glance.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5302",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "In a court interpreter room, people at the right-hand table say that cold air falls on their necks. The dashed outlines show the tables below. Which marked item should the designer ask the engineer to move?",
+    "exhibit": {
+      "file": "exhibits/guided-sp23-check-interpreter-room.svg",
+      "width": 700,
+      "height": 440,
+      "alt": "Reflected ceiling plan of a court interpreter room, 30 feet by 14 feet, with a grid of ceiling tiles. Three tables below are shown as dashed outlines in a row, and a hanging light is over the center of each. Item 1 is an air diffuser near the top wall, above open floor between the left and middle tables. Item 2 is the hanging light over the middle table. Item 3 is an air diffuser over the right table, at its lower left corner. Item 4 is a return grille at the upper right, away from the tables. Six sprinklers and an exit sign beside the door are also shown.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, air diffuser near the top wall",
+          "shape": {
+            "x": 206,
+            "y": 70,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "It blows air, but down to the open floor between two tables."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, hanging light",
+          "shape": {
+            "x": 326,
+            "y": 150,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "It lights the middle table. It does not move any air."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, air diffuser over the right table",
+          "shape": {
+            "x": 446,
+            "y": 190,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "It is a diffuser, and it is right above the edge of the table where people sit."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, return grille",
+          "shape": {
+            "x": 566,
+            "y": 70,
+            "w": 48,
+            "h": 48
+          },
+          "rationale": "It takes air out of the room, and it is not above a table."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Two clues lead to the answer. The legend tells you which symbol blows air into the room: the square with an X. The dashed outlines tell you what is below. Only item 3 is both a diffuser and above the right-hand table.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5303",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A hospice lounge has a painted ceiling with three recessed lights. The ceiling plan shows their symbols, and the legend names them. The electrician still cannot start. What is missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The furniture below the lights, drawn with solid lines",
+        "rationale": "It may help to check the design. It does not tell the electrician where to cut the holes."
+      },
+      {
+        "id": "b",
+        "text": "A note that the lights should look evenly spaced",
+        "rationale": "\"Evenly\" is not a place. Two electricians would cut in two different spots."
+      },
+      {
+        "id": "c",
+        "text": "The same three lights, drawn on the floor plan as well",
+        "rationale": "A second drawing without sizes would leave the same question open."
+      },
+      {
+        "id": "d",
+        "text": "The distance from the walls to the center of each light",
+        "rationale": "A painted ceiling has no tiles to count. Only a written distance fixes the spot."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "In a tile ceiling, the installer can count tiles. A painted ceiling is one plain surface. So the plan must say how far the center of each light is from the walls.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5304",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A wig studio puts four recessed lights in a row in a painted ceiling. The wall is 26 feet long. The designer wants equal spaces between the lights, and half of that space between each end light and the wall. How far is the first light's center from the wall?",
+    "answer": {
+      "value": 3.25,
+      "unit": "feet",
+      "rounding": "two decimal places",
+      "tolerance": 0
+    },
+    "steps": [
+      "Four lights with half spaces at the ends divide the wall into 4 equal parts: 26 ÷ 4 = 6.5 ft",
+      "Half of one space: 6.5 ÷ 2 = 3.25 ft"
+    ],
+    "explanation": "The three spaces between the lights and the two half spaces at the ends make four spaces. A painted ceiling has no tiles to guide the installer. So the plan must give the distance to the center of each light.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5305",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A client reads the ceiling plan of a tax help office. Match each marked item with its job.",
+    "exhibit": {
+      "file": "exhibits/guided-sp23-later-tax-help.svg",
+      "width": 700,
+      "height": 480,
+      "alt": "Reflected ceiling plan of a tax help office with a grid of ceiling tiles and one door in the left wall. Four items are joined by lines to empty boxes. Item 1 is a round sign with an X, beside the door. Item 2 is a small solid dot, one of four spread over the room. Item 3 is a long rectangle, one of four in the grid. Item 4 is a square with an X, set in the grid. A legend names the symbols: exit sign, sprinkler, ceiling light, air diffuser and return grille.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, beside the door",
+          "shape": {
+            "x": 30,
+            "y": 300,
+            "w": 145,
+            "h": 56
+          },
+          "rationale": "It hangs beside the door, so people can find the way out."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, small solid dot",
+          "shape": {
+            "x": 195,
+            "y": 300,
+            "w": 145,
+            "h": 56
+          },
+          "rationale": "The legend says sprinkler. Sprinklers are spread over the room, so that water can reach a fire anywhere."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, long rectangle in the grid",
+          "shape": {
+            "x": 360,
+            "y": 300,
+            "w": 145,
+            "h": 56
+          },
+          "rationale": "The long rectangles are ceiling lights. They give the whole room its light."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, square with an X",
+          "shape": {
+            "x": 525,
+            "y": 300,
+            "w": 145,
+            "h": 56
+          },
+          "rationale": "The legend says air diffuser. It blows heated or cooled air into the room."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "light",
+          "label": "General light"
+        },
+        {
+          "id": "air",
+          "label": "Blows air in"
+        },
+        {
+          "id": "way",
+          "label": "Shows the way out"
+        },
+        {
+          "id": "fire",
+          "label": "Puts out a fire"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "way": "1",
+        "fire": "2",
+        "light": "3",
+        "air": "4"
+      }
+    },
+    "explanation": "A ceiling belongs to many trades. Signs, sprinklers, lights and air grilles all share it. The ceiling plan shows them together, so that they do not claim the same spot. The legend gives the name of each sign. You add what the item does for the room.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-5306",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "For a kindergarten, the designer moves one classroom wall 3 feet on the floor plan. The ceiling plan is not changed. The electrician notices a row of lights that now crosses the wall. What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tell the electrician to move the lights to wherever they fit best",
+        "rationale": "The electrician would be designing the lighting. The diffusers and sprinklers might clash as well."
+      },
+      {
+        "id": "b",
+        "text": "Move the wall back, because the ceiling plan has already been issued",
+        "rationale": "The wall moved for a reason. A drawing that is out of date is not a reason to undo it."
+      },
+      {
+        "id": "c",
+        "text": "Update the ceiling plan from the new floor plan, and check all of its items",
+        "rationale": "Lights, tiles, air, sprinklers and signs all depend on the walls. One update fixes the cause."
+      },
+      {
+        "id": "d",
+        "text": "Add a note to the floor plan that says to ignore the ceiling plan",
+        "rationale": "The builder needs the ceiling plan. A note to ignore it leaves no instruction at all."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Two drawings of one room must agree. When a wall moves, everything above it has to be checked. Send the new sheet to the engineers too, because the air and the sprinklers may need to move.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

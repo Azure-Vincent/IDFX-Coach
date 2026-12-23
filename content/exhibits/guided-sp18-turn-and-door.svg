@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="430" fill="#fff"/>
+<circle cx="130" cy="192.9" r="87.1" fill="#dfebe8" stroke="#0f5c56" stroke-width="3"/><circle cx="130" cy="202.0" r="78.0" fill="#fff" stroke="#1d2624" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M52.0 202.0L208.0 202.0" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M208.0 202.0L199.0 197.7L199.0 206.3Z" fill="#1d2624"/>
+<path d="M208.0 202.0L52.0 202.0" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M52.0 202.0L61.0 206.3L61.0 197.7Z" fill="#1d2624"/>
+<path d="M42.9 93.8L217.1 93.8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M217.1 93.8L208.1 89.5L208.1 98.1Z" fill="#1d2624"/>
+<path d="M217.1 93.8L42.9 93.8" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M42.9 93.8L51.9 98.1L51.9 89.5Z" fill="#1d2624"/>
+<rect x="292" y="75.19999999999999" width="167" height="175" fill="#dfebe8" stroke="none" stroke-width="0"/>
+<path d="M292 250L292 75.2L459.4 75.2L459.4 250" fill="none" stroke="#1d2624" stroke-width="5"/>
+<rect x="348.7" y="140" width="54" height="110" fill="#cfd7d4" stroke="#1d2624" stroke-width="1.6"/>
+<path d="M296 232L348.7 232" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M348.7 232L339.7 227.7L339.7 236.3Z" fill="#1d2624"/>
+<path d="M348.7 232L296 232" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M296 232L305.0 236.3L305.0 227.7Z" fill="#1d2624"/>
+<path d="M402.7 232L455.4 232" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M455.4 232L446.4 227.7L446.4 236.3Z" fill="#1d2624"/>
+<path d="M455.4 232L402.7 232" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M402.7 232L411.7 236.3L411.7 227.7Z" fill="#1d2624"/>
+<path d="M375.7 78.2L375.7 140" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M375.7 140L380.0 131.0L371.4 131.0Z" fill="#1d2624"/>
+<path d="M375.7 140L375.7 78.2" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M375.7 78.2L371.4 87.2L380.0 87.2Z" fill="#1d2624"/>
+<path d="M320.4 210L320.4 126L336.4 108L415.1 108L431.1 126L431.1 206" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<path d="M431.1 206L435.4 197.0L426.7 197.0Z" fill="#0f5c56"/>
+<rect x="520" y="100" width="135" height="150" fill="#dfebe8" stroke="#0f5c56" stroke-width="2.5"/>
+<rect x="498" y="250" width="22" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="610" y="250" width="61" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<path d="M520 254L520 160.0" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M520 160.0A90.0 90.0 0 0 1 610.0 250" fill="none" stroke="#7b8984" stroke-width="1.4"/>
+<path d="M610.0 240L655.0 240" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M655.0 240L646.0 235.7L646.0 244.3Z" fill="#1d2624"/>
+<path d="M655.0 240L610.0 240" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M610.0 240L619.0 244.3L619.0 235.7Z" fill="#1d2624"/>
+<path d="M540 100L540 250" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M540 250L544.3 241.0L535.7 241.0Z" fill="#1d2624"/>
+<path d="M540 250L540 100" fill="none" stroke="#1d2624" stroke-width="0.01"/>
+<path d="M540 100L535.7 109.0L544.3 109.0Z" fill="#1d2624"/>
+<path d="M632.0 268L632.0 248" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M632.0 248L627.7 257.0L636.3 257.0Z" fill="#1d2624"/>
+<circle cx="42" cy="330" r="11" fill="#dfebe8" stroke="#0f5c56" stroke-width="3"/><circle cx="42" cy="364" r="10" fill="#fff" stroke="#1d2624" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="130.0" y="195.0" text-anchor="middle" font-size="14" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">60 in</text>
+<text x="130.0" y="86.79999999999998" text-anchor="middle" font-size="14" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">67 in</text>
+<text x="130" y="38" text-anchor="middle" font-size="16" font-weight="600">Turn in a circle</text>
+<text x="375.7" y="200" text-anchor="middle" font-size="14">Shelf</text>
+<text x="322.35" y="225.0" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">42 in</text>
+<text x="429.04999999999995" y="225.0" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">42 in</text>
+<text x="382.7" y="114.1" text-anchor="start" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">48 in</text>
+<text x="375.7" y="38" text-anchor="middle" font-size="16" font-weight="600">Turn around a shelf</text>
+<text x="632.5" y="233.0" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">18 in</text>
+<text x="546.0" y="133.0" text-anchor="start" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">60 in</text>
+<text x="587" y="38" text-anchor="middle" font-size="16" font-weight="600">Pull a door open</text>
+<text x="596.0" y="282" text-anchor="start" font-size="14">Handle side</text>
+<text x="375" y="58" text-anchor="middle" font-size="14">2010 ADA Standards</text>
+<text x="587" y="58" text-anchor="middle" font-size="14">2010 ADA Standards</text>
+<text x="64" y="335" text-anchor="start" font-weight="600">67 inches: new buildings under ICC A117.1-2017, the edition on the exam</text>
+<text x="64" y="369" text-anchor="start">60 inches: existing buildings under ICC A117.1-2017, and the 2010 ADA Standards</text>
+</svg>

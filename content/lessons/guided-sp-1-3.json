@@ -1,0 +1,170 @@
+[
+  {
+    "id": "L-SP.1.3",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Circulation comes first",
+    "minutes": 8,
+    "why": "A fertility clinic's first plan has beautiful rooms. It also sends every patient past the open door of the staff lunch room to reach the lab. Nobody chose that path. It was the space left between the rooms.",
+    "bigIdea": "Draw the paths that people will walk before you settle the rooms, because every room depends on them.",
+    "newTerms": [
+      "primary-circulation",
+      "secondary-circulation"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.1",
+        "reason": "It sets the order: fixed parts, main route, then rooms. This lesson explains the second step."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Paths are part of the program",
+        "markdown": "Think of a hotel. The wide hall by the elevators takes everyone to the pool and the restaurant. The narrow halls take you to a few bedrooms. You find your way because the two look different.\n\nA good floor plan works like that. It has two levels of path:\n\n- [[primary-circulation|Primary circulation]] is the main route. It links the entrance, the shared rooms and the ways out.\n- [[secondary-circulation|Secondary circulation]] is the set of smaller paths that branch off it to a few desks or one room.\n\nPaths take up real floor area. If the program lists only rooms, add the area for circulation before you say that everything fits. Ask your team what share to allow at this stage."
+      },
+      {
+        "heading": "Pick a pattern that suits the use",
+        "markdown": "- **Line:** one route between two ends. It is clear and saves space.\n- **Loop:** the route goes around something, often the core, and comes back. Nobody has to turn around.\n- **Hub:** routes meet in one central space. One person there can greet everyone, but the hub gets busy.\n\nMany plans mix them. Let the entrance, the exits and the way people work decide, not the shape that looks best from above."
+      },
+      {
+        "heading": "Ask who is walking",
+        "markdown": "List the groups: visitors, staff, patients, deliveries, waste. Then draw a line for each one. Mark each place where two lines cross or share a path.\n\nSome meetings are welcome. A visitor may enjoy passing the workshop. Others are not. Food should not cross waste, and a patient in a gown should not cross the lobby."
+      },
+      {
+        "heading": "Keep the main route out of rooms",
+        "markdown": "A route that cuts through a work area takes that area away from the people in it. Run it along the edge of a group of desks, not through the middle.\n\nWatch for rooms that have become corridors. At home, nobody wants a bedroom that is the only way to the bathroom."
+      },
+      {
+        "heading": "Check it by walking",
+        "markdown": "Put your finger on the entrance. Walk to each room, then from each room to a way out. If you hesitate, a visitor will too.\n\nThe main route is usually the way out as well, so its width and its dead ends come under the code. The next lesson takes that up."
+      }
+    ],
+    "picture": {
+      "caption": "Two levels of path on one floor. Everyone uses the gray loop. Each dashed path serves only the desks beside it.",
+      "exhibit": {
+        "file": "exhibits/guided-sp13-two-levels.svg",
+        "width": 700,
+        "height": 480,
+        "alt": "Plan of an office floor, 64 feet by 40 feet. A wide gray loop, labeled Main route, runs around the building core and links the entrance in the left wall with the second way out in the right wall. A meeting room and a print room sit beside the core and open onto the loop. Desks stand in rows at the top and bottom, each turned so that the window is at the side. Six short dashed paths branch off the loop, and each one leads between desks to the window side."
+      }
+    },
+    "example": {
+      "situation": "A makerspace is renting a floor with an entrance on the west side and an exit stair on the east. The program lists a wood shop, an electronics room, a class area and a tool counter, where members borrow tools. The first sketch puts the class area in the middle of the floor. The tool counter is in the far corner behind it. How do you plan the paths?",
+      "steps": [
+        {
+          "do": "List who moves: members, people who come for a class, and staff.",
+          "why": "Each group has its own start, its own end and its own reason to walk."
+        },
+        {
+          "do": "Draw the main route from the west entrance to the east stair.",
+          "why": "It joins the two fixed points that everyone needs."
+        },
+        {
+          "do": "Trace one evening of a member: entrance, tool counter, wood shop, tool counter, exit.",
+          "why": "Every member goes to the tool counter twice. In the sketch, both trips cut through the class area."
+        },
+        {
+          "do": "Move the tool counter beside the main route, near the entrance.",
+          "why": "The busiest stop is now on the way to everything else."
+        },
+        {
+          "do": "Put the class area on one side of the route. Put the wood shop on the other side, and branch a short path to the electronics room.",
+          "why": "Nobody crosses the class. The branch serves one room only, so it can be small."
+        }
+      ],
+      "result": "The main route stays straight and clear, and the class is no longer a shortcut. The rooms are the same size as before. The paths decided where they went."
+    },
+    "tryIt": {
+      "problem": "A calligraphy school rents a long floor. The entrance is in the south wall, near the west end. The exit stair is in the east wall. The program lists a gallery that is open to the public, two classrooms and an office.\n\nA sketch puts the gallery at the far east end, past both classrooms. The path to it runs through the first classroom.\n\nName two problems with the paths. Then say how you would change the plan.",
+      "hints": [
+        "Which group of people walks the farthest in this sketch, and do they know the building?",
+        "What happens in the first classroom each time a visitor goes to the gallery?",
+        "Which path should you draw before you move any room?"
+      ],
+      "solution": [
+        "**Problem 1:** the path to the gallery runs through a classroom, so visitors interrupt lessons.",
+        "**Problem 2:** members of the public walk the whole length of the school, past private areas.",
+        "**Draw first:** a main route from the south entrance to the east stair that passes through no room.",
+        "**Then place the rooms:** the gallery beside the entrance, the classrooms along the route, and the office where staff can see the entrance."
+      ],
+      "answer": "The sketch turns a classroom into a corridor and takes the public through the whole school. Draw a clear route from the entrance to the stair. Put the gallery near the entrance and line the classrooms along the route, so nobody crosses one room to reach another."
+    },
+    "exam": {
+      "tested": "You may be asked to spot a poor path on a plan, choose a circulation pattern, or say what to draw first.",
+      "clues": [
+        "\"through\" a room to reach another: that room has become a corridor.",
+        "\"visitors\" and \"deliveries\" in one stem: look for crossing paths.",
+        "\"returns to the start\" suggests a loop. \"One point of control\" suggests a hub.",
+        "A plan where every room fits but no path is drawn is not finished."
+      ],
+      "trap": "Choosing the plan with the least circulation because it looks efficient. It may have hidden the paths inside the rooms.",
+      "memorize": "Primary: the main route that most people use. Secondary: smaller branches to a few desks or one room.",
+      "lookUp": "Widths come from the codes, so look them up. The pattern and the crossings you judge from the plan."
+    },
+    "takeaways": [
+      "Draw the main route before you settle the rooms.",
+      "Keep the main route beside work areas and rooms, not through them.",
+      "Trace each group of people, and look for places where the wrong ones meet."
+    ],
+    "simpler": "Think about a town. If builders put up houses wherever they liked, the streets would be the crooked gaps between them. Some homes could be reached only through a neighbor's garden.\n\nGood towns lay out the main street first. Side streets branch off it. Then come the houses, each with a front door on a street.\n\nYour plan is a small town. The main route is the main street. The smaller paths are side streets. The rooms are houses. If someone has to walk through one house to reach another, you have forgotten to draw a street.",
+    "another": {
+      "situation": "An audiology clinic is small: 40 feet by 36 feet, with one entrance and one member of staff at the front desk. The first plan uses a corridor with test rooms on both sides. From the desk, the staff member cannot see who is walking around. The test rooms must stay quiet. What pattern would work better?",
+      "steps": [
+        {
+          "do": "Name the real need: one person must see every arrival and help people find a room.",
+          "why": "A long corridor hides people from the desk."
+        },
+        {
+          "do": "Try a hub. Put the desk and waiting area in the middle, with rooms around three sides.",
+          "why": "Every trip starts and ends in view of the desk, and the walks are short."
+        },
+        {
+          "do": "Check the weak point. A hub is busy, and busy means noisy.",
+          "why": "The test rooms need quiet, so the pattern that helps the desk may hurt the tests."
+        },
+        {
+          "do": "Put offices and supply rooms next to the hub. Put the test rooms at the back, behind a short branch and a door.",
+          "why": "The noise drops before it reaches them. The desk still sees who goes in."
+        }
+      ],
+      "result": "The clinic gets a hub for people and a short, quiet branch for the test rooms. The corridor was not wrong in itself. It served this staff and these tests badly."
+    },
+    "checkQuestionIds": [
+      "SP-4301",
+      "SP-4302",
+      "SP-4303"
+    ],
+    "laterCheckIds": [
+      "SP-4304",
+      "SP-4305",
+      "SP-4306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

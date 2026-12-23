@@ -1,0 +1,431 @@
+[
+  {
+    "id": "SP-4101",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A driving school is planning a rented floor. The designer is sorting the parts of the plan by how hard they are to move. Which part belongs in the FIXED group?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The simulator room, which holds six driving simulators",
+        "rationale": "The room is important to the school, but new walls can put it in several places."
+      },
+      {
+        "id": "b",
+        "text": "The exit stair at the end of the corridor",
+        "rationale": "The stair belongs to the building and is one of its ways out. The layout must work around it."
+      },
+      {
+        "id": "c",
+        "text": "The front counter, where learners book their lessons",
+        "rationale": "The counter should be near the entrance, but it is new work and can still shift."
+      },
+      {
+        "id": "d",
+        "text": "The instructors' desks, which the school already owns",
+        "rationale": "Owned furniture is a fact to plan for, but desks are among the easiest things to move."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Fixed means that the building has already decided it. Stairs, exits, columns and windows are in that group. New rooms, counters and furniture can still move, even when the client cares a great deal about them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4102",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A perfume workshop is placing its rooms. The supply store needs no window and no water. Still to come are a wash room with two sinks and blending benches that need daylight. The route to the exit stair must stay open. Which zone is BEST for the supply store?",
+    "exhibit": {
+      "file": "exhibits/guided-sp11-check-supply-store.svg",
+      "width": 700,
+      "height": 430,
+      "alt": "Plan of a perfume workshop floor, 56 feet by 32 feet, with the entrance in the left wall and the exit stair in the right wall. A gray route runs straight across the middle between them. The only water and drain pipes stand beside a column just below the route, right of center. Windows run along the bottom wall. Four dashed zones: A at the lower left, beside the windows; B at the top, above the route, away from the windows and the pipes; C on the route itself; D at the lower right, beside the column with the pipes and near the windows.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Zone A, lower left",
+          "shape": {
+            "x": 97,
+            "y": 271,
+            "w": 136,
+            "h": 100
+          },
+          "rationale": "It would work for a store, but it takes part of the window side. The benches need that place."
+        },
+        {
+          "id": "B",
+          "label": "Zone B, upper middle",
+          "shape": {
+            "x": 244,
+            "y": 66,
+            "w": 136,
+            "h": 100
+          },
+          "rationale": "It has no window and no pipes, and it is clear of the route. The store needs none of these, so nothing is lost."
+        },
+        {
+          "id": "C",
+          "label": "Zone C, middle right",
+          "shape": {
+            "x": 470,
+            "y": 163,
+            "w": 136,
+            "h": 80
+          },
+          "rationale": "The store would block the route from the entrance to the exit stair."
+        },
+        {
+          "id": "D",
+          "label": "Zone D, lower right",
+          "shape": {
+            "x": 456,
+            "y": 268,
+            "w": 136,
+            "h": 100
+          },
+          "rationale": "It takes the floor beside the only water and drain. The wash room will need that place."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "The store is a free room. It would work in several places, so do not give it a place that a tied room needs. Zone D belongs to the sinks, and zone A to the benches by the windows. Zone C blocks the route. Zone B costs nobody anything.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4103",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A hostel lounge is planned and furnished on paper. A deep bookcase now narrows the route to the exit stair below the width it needs. The walls are not built yet. The stair and the building's windows are fixed. What should the designer change FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept the narrower route, since only guests use the lounge",
+        "rationale": "The route has to work for everyone who leaves. A furniture choice is not a reason to shrink it."
+      },
+      {
+        "id": "b",
+        "text": "Send the route through the linen store beside the lounge",
+        "rationale": "This solves a furniture problem by moving a route into a store room, which a way out should not depend on."
+      },
+      {
+        "id": "c",
+        "text": "Choose a shallower bookcase, or put it on another wall",
+        "rationale": "The bookcase is the easiest thing to move. Changing it keeps the route, the stair and the rooms as they are."
+      },
+      {
+        "id": "d",
+        "text": "Move the lounge wall and make the next bedroom smaller",
+        "rationale": "This would work, but it takes area from a room to save one piece of furniture. Try the easier change first."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When something does not fit, change the most flexible item first. Furniture comes before walls, and walls come before anything the building has fixed. The route is protected because everyone depends on it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4104",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A guitar repair shop has a base plan and a list of needs. Put the four groups in the order in which the designer should place them.",
+    "exhibit": {
+      "file": "exhibits/guided-sp11-later-order.svg",
+      "width": 700,
+      "height": 300,
+      "alt": "Four empty boxes in a row, joined by arrows and labeled First, Second, Third and Last. The title is: Order of work on the base plan. A note says: if a later step does not fit, go back and change the most flexible thing first.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "First place",
+          "shape": {
+            "x": 20,
+            "y": 90,
+            "w": 150,
+            "h": 70
+          },
+          "rationale": "Everything else has to fit around what the building has already decided."
+        },
+        {
+          "id": "2",
+          "label": "Second place",
+          "shape": {
+            "x": 190,
+            "y": 90,
+            "w": 150,
+            "h": 70
+          },
+          "rationale": "The drain ties this room to one part of the floor, so it goes in before rooms that could go anywhere."
+        },
+        {
+          "id": "3",
+          "label": "Third place",
+          "shape": {
+            "x": 360,
+            "y": 90,
+            "w": 150,
+            "h": 70
+          },
+          "rationale": "These rooms need no special connection, so they fill what is left."
+        },
+        {
+          "id": "4",
+          "label": "Last place",
+          "shape": {
+            "x": 530,
+            "y": 90,
+            "w": 150,
+            "h": 70
+          },
+          "rationale": "Loose furniture is easiest to move. It tests whether the plan works."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "chairs",
+          "label": "Benches and stools"
+        },
+        {
+          "id": "spray",
+          "label": "Room needing a drain"
+        },
+        {
+          "id": "walls",
+          "label": "Columns and exits"
+        },
+        {
+          "id": "offices",
+          "label": "Office, supply closet"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "walls": "1",
+        "spray": "2",
+        "offices": "3",
+        "chairs": "4"
+      }
+    },
+    "explanation": "Go from fixed to flexible. The building's columns and exits come first. A room that needs a drain is tied to the pipes, so it is next. Rooms with no special connection follow. Loose furniture goes last and tests the result.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Space Allocation",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4105",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A podcast company sends the designer four statements about its new suite. Which one is a fixed limit that the plan must work around?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"The brochure shows a photo studio in the north corner.\"",
+        "rationale": "A brochure shows a layout that someone imagined. Nothing in the building ties a studio to that corner."
+      },
+      {
+        "id": "b",
+        "text": "\"Our director's office has always been in the corner.\"",
+        "rationale": "This is a habit or a wish. It may matter, but it does not limit the building."
+      },
+      {
+        "id": "c",
+        "text": "\"We would like the kitchen counter to face the windows.\"",
+        "rationale": "This is a preference. The drain, not the view, limits where a kitchen counter fits easily."
+      },
+      {
+        "id": "d",
+        "text": "\"The structural drawing shows a bearing wall across the suite.\"",
+        "rationale": "A bearing wall holds up part of the building. The plan works around it unless an engineer designs a change."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask what makes each statement true. A bearing wall is a fact about the building. Habits, wishes and old layouts are useful to know, but they can change. Mixing the two groups closes off good plans for no reason.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-4106",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A locksmith school's new floor has a bearing wall between the workshop and the classroom. The owner says, \"We need a wide opening in it.\" What should the designer do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask what the opening is for, and compare its cost with a plan that works without it",
+        "rationale": "The wall can be changed at a price. The goal shows whether that price is worth paying."
+      },
+      {
+        "id": "b",
+        "text": "Draw the opening where the owner wants it, because most inside walls hold nothing up",
+        "rationale": "The base plan already says that this one is a bearing wall. It holds up part of the building."
+      },
+      {
+        "id": "c",
+        "text": "Refuse the opening and explain to the owner that a bearing wall can never be changed",
+        "rationale": "An engineer may be able to design an opening. \"Never\" closes off a choice that belongs to the owner."
+      },
+      {
+        "id": "d",
+        "text": "Give the opening its own place in the plan, and call an engineer when work starts",
+        "rationale": "By then the plan depends on the opening. The engineer has to look at it before the plan is settled."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A bearing wall is fixed, but fixed is not the same as impossible. Ask what the opening should do. People may need to see across, or to walk through. A door in another place could be enough. If only a wide opening will do, bring in an engineer early and let the owner see the cost.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

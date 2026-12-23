@@ -26,6 +26,8 @@ jobs:
         run: npm run test:study -- "release/win-unpacked/IDFX Coach.exe"
       - name: Test the nine-part lesson in the packaged app
         run: npm run test:lessons -- "release/win-unpacked/IDFX Coach.exe"
+      - name: Open every lesson and try its words, pictures and links
+        run: npm run test:tour -- "release/win-unpacked/IDFX Coach.exe"
       - name: Test faults in the packaged app
         run: npm run test:faults -- "release/win-unpacked/IDFX Coach.exe"
       - uses: actions/upload-artifact@v4
