@@ -36,6 +36,8 @@ export interface PracticeSession { id: string; mode: Mode; lessonId?: string; st
 export interface ExamConfig { items: { total: number }; minutes: number; areas: { id: AreaId; name: string; weight: number; tasks: { id: string; name: string }[] }[] }
 export interface Settings {
   theme: 'system' | 'light' | 'dark'; textScale: number
+  /** Leaves the running clock out of practice. Time is recorded either way. */
+  hideTimer?: boolean
   /** Local date, YYYY-MM-DD */
   testDate?: string; weeklyHours?: number
   /** Path to the learner's own guidebook PDF, and how many PDF pages come before printed page 1 */

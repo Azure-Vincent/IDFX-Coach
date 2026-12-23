@@ -67,7 +67,7 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
     const sure = session.items.filter(i => i.correct === false && i.confidence === 'certain').length
     return <div className="page complete"><h1 ref={top} tabIndex={-1}>Session complete</h1>
       <p className="big">{right} of {session.items.length} correct</p>
-      <p>{sure ? `You were certain on ${sure} that you missed. Review those first.` : 'You had no confident mistakes.'}</p>
+      <p>{sure ? `You were certain on ${sure} that you missed. ${sure === 1 ? 'It is' : 'They are'} marked in your mistakes log.` : 'You missed none that you were certain on.'}</p>
       {session.mode === 'diagnostic' && <>
         <h2>Your starting point</h2>
         <table><thead><tr><th scope="col">Area</th><th scope="col">Right</th></tr></thead>
@@ -99,7 +99,7 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
         <span className="count">Question {session.index + 1} of {session.items.length}</span>
         <span className="area">{area?.name}</span>
         {question.status !== 'verified' && <span className="flag">Not verified</span>}
-        <span className="time" role="timer" aria-label={`Time on this question ${clock(item.seconds)}`}>{clock(item.seconds)}</span>
+        {!data.settings.hideTimer && <span className="time" role="timer" aria-label={`Time on this question ${clock(item.seconds)}`}>{clock(item.seconds)}</span>}
         <button onClick={onLeave}>Save and leave</button>
       </header>
       <div className={vignette ? (question.exhibit ? 'split wide' : 'split') : 'single'}>
@@ -109,7 +109,7 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
           {vignette.exhibit && <ExhibitImage exhibit={vignette.exhibit} src={data.exhibits[vignette.exhibit.file]} />}
         </section>}
         <section className="question">
-          {vignette && <p className="soft">Scenario question {linked.indexOf(item) + 1} of {linked.length}</p>}
+          {vignette && <p className="soft">{linked.length > 1 ? `${linked.indexOf(item) + 1} of ${linked.length} on this scenario` : 'One question on this scenario'}</p>}
           <h1 className="stem" ref={top} tabIndex={-1}><Stem text={question.stem} /></h1>
           <QuestionInput key={question.id} question={question} item={item} src={question.exhibit && data.exhibits[question.exhibit.file]} locked={answered || busy}
             onChange={(response: Response) => update({ response })} />

@@ -17,5 +17,4 @@ export interface ViewProps {
   onSettings: (s: Settings) => void
 }
 export const AREA_ORDER = ['EC', 'PD', 'PR', 'SP', 'FF', 'SC'] as const
-/** A source location as shown: "p. 34" or "pp. 34-36" for numbers, or the content's own words, such as "section 3.5". */
-export const pageLabel = (page: string) => /^(\d|[ivxl]+$)/.test(page) ? `${/[-,;\u2013]| to /.test(page) ? 'pp.' : 'p.'} ${page}` : page
+export { pageLabel } from '../core/sources'

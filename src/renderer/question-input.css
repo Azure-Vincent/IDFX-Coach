@@ -60,6 +60,8 @@
 .tray{position:sticky;top:var(--bar);z-index:1;max-width:46rem;padding:var(--s3) 0 var(--s2);background:var(--bg);border-bottom:1px solid var(--line)}
 .tokens{display:flex;flex-wrap:wrap;gap:var(--s2);margin-bottom:var(--s2)}
 .tray .say{margin:0;max-width:none}
+/* The way back shares the line of the message, so it does not take a row of its own from the drawing. */
+@media(min-width:801px) and (min-height:521px){.tray .say{min-height:var(--control);padding:.45rem 10rem 0 0}.tray .back{position:absolute;right:0;bottom:var(--s2)}.graded .back{display:none}}
 .token{border-color:var(--edge)}.token:enabled{cursor:grab}
 .token[aria-pressed=true],.token[aria-pressed=true]:hover{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
 .token.used{border-style:dashed;color:var(--soft);background:none}.token.used[aria-pressed=true]{color:var(--on);background:var(--accent)}

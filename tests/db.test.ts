@@ -20,6 +20,10 @@ it('keeps an open session, answers and settings after a restart', () => {
   expect(store.history().attempts).toMatchObject([{ questionId: 'PR-0001', area: 'PR', correct: true }])
   expect(store.settings()).toEqual({ theme: 'dark', textScale: 1.4, guidebookOffset: 34, testDate: '2027-04-10', weeklyHours: 6 })
 })
+it('keeps the choice to hide the timer, and shows the timer for a file saved before the choice existed', () => {
+  store.saveSettings({ theme: 'light', textScale: 1, guidebookOffset: 34 }); expect(store.settings().hideTimer).toBeUndefined()
+  store.saveSettings({ ...store.settings(), hideTimer: true }); store.close(); store = new Store(file()); expect(store.settings().hideTimer).toBe(true)
+})
 it('records a repeated submit once', () => { store.submit(session(), question); store.submit(session(), question); expect(store.history().attempts.length).toBe(1) })
 it('saves reports and edits, and undoes them', () => {
   store.setReport('PR-0001', { kind: 'answer', note: 'why' }); store.setEdit('PR-0001', 1, { stem: 'a', explanation: 'b', checked: true }); store.setEdit('PR-0001', 1, { stem: 'c', explanation: 'b', checked: true })

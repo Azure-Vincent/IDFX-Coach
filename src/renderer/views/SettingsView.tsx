@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { TEXT_SIZES } from '../../core/display'
 import type { Settings } from '../../core/types'
 import type { ViewProps } from '../view'
 import { ScheduleForm } from './ScheduleForm'
@@ -10,9 +11,13 @@ export function SettingsView({ data: { settings, version }, onSettings: onChange
     <fieldset className="chips"><legend>Theme</legend>{([['system', 'Match Windows'], ['light', 'Light'], ['dark', 'Dark']] as const).map(([v, l]) =>
       <label key={v}><input type="radio" name="theme" checked={settings.theme === v} onChange={() => onChange({ ...settings, theme: v })} />{l}</label>)}</fieldset>
     <p className="field"><label htmlFor="size">Text size</label><select id="size" value={settings.textScale} onChange={e => onChange({ ...settings, textScale: Number(e.target.value) })}>
-      {[[0.9, '90%, smaller'], [1, '100%, standard'], [1.1, '110%'], [1.2, '120%, large'], [1.3, '130%'], [1.4, '140%, larger'], [1.6, '160%, largest']].map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></p>
+      {TEXT_SIZES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></p>
     <div className="sample" role="group" aria-label="Sample text"><p>A client asks for a quieter meeting room. What should the designer ask first?</p>
       <p>Questions look like the line above. Lessons and explanations look like this one. Choose a size you can read without leaning in.</p></div>
+    <p className="soft">On any screen, Ctrl with plus or minus changes the size, and Ctrl with 0 returns to 100%.</p>
+    <h2>Practice</h2>
+    <p className="chips"><label><input type="checkbox" checked={!settings.hideTimer} aria-describedby="timer-help" onChange={e => onChange({ ...settings, hideTimer: !e.target.checked })} />Show the running timer on questions</label></p>
+    <p id="timer-help" className="soft">Your time is recorded either way, for your pace on Today.</p>
     <h2>Test date and study time</h2>
     <ScheduleForm settings={settings} onSettings={onChange} />
     <Guidebook settings={settings} onChange={onChange} />

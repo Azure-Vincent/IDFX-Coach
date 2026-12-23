@@ -28,8 +28,7 @@ function Report({ question: q, onQuestion, onClose }: Props & { onClose: () => v
       <fieldset className="reasons"><legend>What is wrong?</legend>
         {REPORTS.map(([k, label]) => <label key={k}><input type="radio" name="kind" checked={kind === k} onChange={() => { setKind(k); setError('') }} />{label}</label>)}</fieldset>
       <label className="field">Notes, if you like<textarea rows={3} maxLength={2000} value={note} onChange={e => setNote(e.target.value)} /></label>
-      <p role="alert" className="bad">{error}</p>
-      <div className="actions"><button className="primary">Save report</button><button type="button" onClick={close}>Cancel</button></div>
+      <div className="actions foot"><button className="primary">Save report</button><button type="button" onClick={close}>Cancel</button><p role="alert" className="bad">{error}</p></div>
     </form>
   </Dialog>
 }
@@ -55,8 +54,7 @@ function Edit({ question: q, onQuestion, onClose }: Props & { onClose: () => voi
       <label className="field">Explanation<textarea rows={5} value={e.explanation} onChange={x => setE({ ...e, explanation: x.target.value })} /></label>
       <label className="pick"><input type="checkbox" checked={e.checked} onChange={x => setE({ ...e, checked: x.target.checked })} />I checked this version against its source</label>
       <p className="soft">Without this check, the question stays out of your sessions and figures.</p>
-      <p role="alert" className="bad">{error}</p>
-      <div className="actions"><button className="primary">Save changes</button><button type="button" onClick={close}>Cancel</button></div>
+      <div className="actions foot"><button className="primary">Save changes</button><button type="button" onClick={close}>Cancel</button><p role="alert" className="bad">{error}</p></div>
     </form>
   </Dialog>
 }

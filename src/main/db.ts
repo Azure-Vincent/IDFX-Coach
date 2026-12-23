@@ -27,6 +27,8 @@ const MIGRATIONS = [`
   CREATE TABLE edits (question_id TEXT PRIMARY KEY, base INTEGER NOT NULL, n INTEGER NOT NULL, data TEXT NOT NULL) STRICT;`]
 
 
+/** Text size as page zoom, kept to the range the layout supports */
+export const scale = (n: unknown) => Math.min(1.6, Math.max(0.9, Number(n) || 1))
 const DEFAULTS: Settings = { theme: 'system', textScale: 1, guidebookOffset: 34 }
 
 export class Store {
@@ -47,9 +49,9 @@ export class Store {
   }
   saveSettings(s: Settings) {
     const theme = ['system', 'light', 'dark'].includes(s.theme) ? s.theme : 'system'
-    const textScale = Math.min(1.6, Math.max(0.9, Number(s.textScale) || 1))
+    const textScale = scale(s.textScale)
     this.db.prepare("INSERT OR REPLACE INTO settings VALUES ('app', ?)").run(JSON.stringify({
-      theme, textScale,
+      theme, textScale, hideTimer: s.hideTimer === true || undefined,
       testDate: /^\d{4}-\d{2}-\d{2}$/.test(s.testDate ?? '') ? s.testDate : undefined,
       weeklyHours: s.weeklyHours && s.weeklyHours > 0 ? Math.min(60, s.weeklyHours) : undefined,
       guidebookPath: s.guidebookPath || undefined,

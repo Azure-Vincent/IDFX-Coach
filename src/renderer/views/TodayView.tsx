@@ -56,6 +56,15 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
   const diagnostic = unfinished(data.sessions.diagnostic), taken = data.history.attempts.some(a => a.mode === 'diagnostic')
   const begin = () => start(sessionOf(pickDiagnostic(data.exam, data.questions, data.history), 'diagnostic'))
   const needs = [ready.missing.answers && `${ready.missing.answers} more first answers in total`, ...ready.missing.areas.map(a => `${a.needed} more in ${a.name}`)].filter(Boolean)
+  // Once the learner has as many answers as the diagnostic would give, it is still there but no longer in the way.
+  const later = !diagnostic && ready.firstAnswers >= DIAGNOSTIC
+  const offer = (diagnostic || !taken) && <section className="diagnostic">
+    <h2>Find your starting point</h2>
+    {diagnostic ? <><p>{diagnostic.items.filter(i => i.correct !== undefined).length} of {diagnostic.items.length} diagnostic questions answered. Your place is saved.</p>
+      <button onClick={() => resume('diagnostic')}>Resume diagnostic</button></>
+      : <><p>The diagnostic has {DIAGNOSTIC} questions in the same proportions as the exam and takes about {Math.round(DIAGNOSTIC * v.pace.target / 300) * 5} minutes. Your results put the topics you need most at the front of your plan. You can stop and resume.</p>
+        <button onClick={begin}>Start diagnostic</button></>}
+  </section>
 
   return (
     <div className="page today">
@@ -75,19 +84,13 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
             : next.kind === 'lesson' ? <button className="primary" onClick={() => go('lessons', next.lesson.id)}>Open lesson, {next.lesson.minutes} min</button>
               : <button className="primary" onClick={() => go('weak', next.task.task)}>Practice this topic</button>}
           {dueCards !== undefined && <button className="link" onClick={() => go('cards')}>{dueCards} {dueCards === 1 ? 'flashcard' : 'flashcards'} to study</button>}
-          {dueMistakes !== undefined && <button className="link" onClick={() => go('mistakes')}>{dueMistakes} {dueMistakes === 1 ? 'mistake' : 'mistakes'} to retest</button>}
+          {!!dueMistakes && <button className="link" onClick={() => go('mistakes')}>{dueMistakes} {dueMistakes === 1 ? 'mistake' : 'mistakes'} to re-test</button>}
         </div>
       </section>
 
-      {(diagnostic || !taken) && <section className="diagnostic">
-        <h2>Find your starting point</h2>
-        {diagnostic ? <><p>{diagnostic.items.filter(i => i.correct !== undefined).length} of {diagnostic.items.length} diagnostic questions answered. Your place is saved.</p>
-          <button onClick={() => resume('diagnostic')}>Resume diagnostic</button></>
-          : <><p>The diagnostic has {DIAGNOSTIC} questions in the same proportions as the exam and takes about {Math.round(DIAGNOSTIC * v.pace.target / 300) * 5} minutes. Your results put the topics you need most at the front of your plan. You can stop and resume.</p>
-            <button onClick={begin}>Start diagnostic</button></>}
-      </section>}
+      {!later && offer}
 
-      <div className="sides">
+      <div className={planned ? 'sides' : 'sides open'}>
         <section>
           <h2 ref={heading} tabIndex={-1}>{planned ? 'This week' : 'Your plan'}</h2>
           {plan.status === 'ok' && now ? <>
@@ -140,14 +143,17 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
 
       <section>
         <h2 id="mastery">Mastery by area</h2>
+        {!data.history.attempts.length ? <p>Your mastery of each exam area appears here once you have 10 answers in it.</p> : <>
         <div className="scroll"><table className="mastery" aria-labelledby="mastery">
           <thead><tr><th scope="col">Area</th><th scope="col">Mastery</th><th scope="col">14-day trend</th></tr></thead>
           <tbody>{v.areas.map(a => <tr key={a.area}><th scope="row">{a.name} <span className="soft">{a.weight}% of exam</span></th>
             <td>{a.mastery === null ? <span className="soft">Not enough data, {a.answers} of 10 answers</span>
               : <span className="level">{percent(a.mastery)}<span className="bar" aria-hidden="true"><i style={{ width: percent(a.mastery) }} /></span></span>}</td>
             <td>{trend(a)}</td></tr>)}</tbody></table></div>
-        <p className="soft">Mastery is your share of right answers on verified questions. Recent answers and harder questions count more. The trend compares the last 14 days with the 14 before, and needs 5 answers in each.</p>
+        <p className="soft">Mastery is your share of right answers on verified questions. Recent answers and harder questions count more. The trend compares the last 14 days with the 14 before, and needs 5 answers in each.</p></>}
       </section>
+
+      {later && offer}
     </div>
   )
 }

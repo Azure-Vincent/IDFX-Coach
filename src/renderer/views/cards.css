@@ -12,10 +12,10 @@
 .cards>.flash{flex:0 1 30rem;min-height:auto;max-width:var(--measure)}
 .flash>.soft{margin:0 0 var(--s1)}
 .front{font-size:var(--t-big);line-height:1.3;min-height:3lh;margin:0 0 var(--s4);text-wrap:pretty;overflow-wrap:break-word}
-.back{border-top:1px solid var(--line);padding-top:var(--s4)}
-.back h3{font-weight:400;margin:0 0 var(--s1)}.back h3:focus{outline:none}
+.flash .back{border-top:1px solid var(--line);padding-top:var(--s4)}
+.flash .back h3{font-weight:400;margin:0 0 var(--s1)}.flash .back h3:focus{outline:none}
 .answer{font-size:var(--t-lead);line-height:1.5;min-height:3lh;margin:0 0 var(--s4);white-space:pre-line;overflow-wrap:break-word}
-.back ul{font-size:var(--t-small);list-style:none;margin:0;padding:0}.back .link{min-height:1.75rem}
+.flash .sources{font-size:var(--t-small);margin:0}
 .dock{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:var(--s3) 0;max-width:var(--measure)}
 @media(min-width:801px) and (min-height:521px){html:has(.dock){scroll-padding-bottom:14rem}}
 .dock .rate{margin:0;max-width:var(--measure)}
@@ -23,8 +23,8 @@
 .rate>div{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:var(--s2);min-height:4rem}
 .rate button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.4;padding:var(--s2) var(--s4)}
 .rate .primary{align-items:center}
-.say{min-height:3.2em;margin-top:var(--s2)}.say p{margin:0}
+.dock .say{min-height:3.2em;margin-top:var(--s2)}.dock .say p{margin:0}
 main:has(>.alert) .dock{bottom:3.5rem}
 .done{margin-top:var(--s6)}.done>.actions{margin-top:var(--s5)}
 @media(max-width:800px),(max-height:520px){.cards:has(.dock){display:block;height:auto;padding-bottom:var(--s5)}.dock{position:static}}
-@media(max-width:500px){.front,.answer{min-height:4lh}.rate>div{grid:1fr 1fr/1fr 1fr;grid-auto-flow:row;min-height:8.5rem}.rate .primary{grid-area:1/1/-1/-1}.say{min-height:8em}}
+@media(max-width:500px){.front,.answer{min-height:4lh}.rate>div{grid:1fr 1fr/1fr 1fr;grid-auto-flow:row;min-height:8.5rem}.rate .primary{grid-area:1/1/-1/-1}.dock .say{min-height:8em}}

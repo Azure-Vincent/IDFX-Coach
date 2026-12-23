@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { checkQuestions, checkResult, guidebookPages, lessonGroups, openCheck, readState } from '../../core/lessons'
 import { sessionOf } from '../../core/session'
+import { editionLabel } from '../../core/sources'
 import type { Lesson } from '../../core/types'
 import { ExhibitImage } from '../QuestionInput'
 import { pageLabel, type ViewProps } from '../view'
@@ -150,7 +151,7 @@ function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, aft
     </section>}
 
     <section><h2>Sources</h2><ul className="rows">{sourceRows(l).map((s, i) => <li key={i}>
-      {s.title}{s.edition && `, ${s.edition} edition`.replace(/(edition|ed\.) edition$/, '$1')}{s.page && !s.pages.length && `, ${pageLabel(s.page)}`}
+      {s.title}{s.edition && `, ${editionLabel(s.edition)}`}{s.page && !s.pages.length && `, ${pageLabel(s.page)}`}
       {s.url?.startsWith('https://') && <> <button className="link" aria-label={`Open in browser: ${s.title}`} onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}
       {s.pages.length > 0 && <>
         <div className="pages"><span>Open my PDF at</span>{s.pages.map(p => <button key={p.label} aria-label={`Open my PDF at p. ${p.label}`} onClick={() => void openPages(i, p.first)}>p. {p.label}</button>)}</div>

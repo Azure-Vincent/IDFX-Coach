@@ -15,7 +15,8 @@ export function Home({ data, start, resume, onQuestion }: ViewProps) {
   const session = unfinished(data.sessions.practice)
   const [f, setF] = useState<Filters>({ ...NO_FILTERS, count: 10 })
   const filters = useRef<HTMLHeadingElement>(null), filtered = f.areas.length + f.types.length + f.difficulty.length > 0
-  const available = useMemo(() => eligible(data.questions, f).length, [data.questions, f])
+  const fit = useMemo(() => eligible(data.questions, f), [data.questions, f]), available = fit.length
+  const together = available > f.count && fit.some(q => q.vignetteId)
   const verified = useMemo(() => eligible(data.questions).length, [data.questions])
   const toggle = <K extends 'areas' | 'types' | 'difficulty'>(key: K, value: Filters[K][number]) =>
     setF(o => ({ ...o, [key]: (o[key] as unknown[]).includes(value) ? (o[key] as unknown[]).filter(x => x !== value) : [...o[key], value] }))
@@ -34,7 +35,7 @@ export function Home({ data, start, resume, onQuestion }: ViewProps) {
         <button className="primary" onClick={() => resume('practice')}>Resume session</button></section>}
       <section className={session ? 'new' : 'resume'}><h2>New session</h2>
         <p role="status">{!available ? 'No questions match. Clear a filter to continue.'
-          : `${available} ${available === 1 ? 'question matches' : 'questions match'}${available < f.count ? ', so the session will be shorter' : ''}.`}</p>
+          : `${available} ${available === 1 ? 'question matches' : 'questions match'}${available < f.count ? ', so the session will be shorter' : ''}.${together ? ' Scenario questions stay together, so a session can run a few over.' : ''}`}</p>
         <div className="actions">
           <button className={session ? '' : 'primary'} disabled={!available} onClick={() => start(buildSession(data.questions, 'practice', f))}>{session ? 'Start new and discard saved session' : 'Start practice'}</button>
           <span className="count"><label htmlFor="count">Number of questions</label>

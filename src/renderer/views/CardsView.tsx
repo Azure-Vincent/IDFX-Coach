@@ -3,7 +3,8 @@ import { flushSync } from 'react-dom'
 import { counts, nextDue, previews, queue, RATINGS, review, showDay } from '../../core/cards'
 import { localDay } from '../../core/dates'
 import type { AreaId, Flashcard, Rating } from '../../core/types'
-import { pageLabel, type ViewProps } from '../view'
+import { SourceList } from '../SourceList'
+import type { ViewProps } from '../view'
 import './cards.css'
 
 const NEW_PER_DAY = 10
@@ -141,7 +142,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
           <h3 ref={back} tabIndex={-1} className="soft">Answer</h3>
           <p className="answer">{card.back}</p>
           <h3 className="soft">Source</h3>
-          <ul>{card.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, ${pageLabel(s.page)}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul>
+          <SourceList sources={card.sources} />
         </div>}
       </article>
       {/* One place for the next step. Its three rows keep their height, so nothing moves between cards. */}

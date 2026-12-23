@@ -7,6 +7,8 @@
 .today .link{min-height:1.75rem;text-align:left}
 
 .sides{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:var(--s7)}
+/* Without a plan the first column is short, so how things stand goes below it instead of leaving a hole. */
+.sides.open{display:block}.sides.open .standing{display:grid;grid-template-columns:1fr 1fr;gap:var(--s7);margin-top:var(--s6)}.sides.open .standing section{margin:0}
 .sides h2+p{margin-bottom:var(--s2)}
 .standing section+section{margin-top:var(--s6)}.standing .big{font:600 var(--t-lead)/1.4 var(--sans)}.standing p{margin-bottom:var(--s2)}
 
@@ -25,6 +27,7 @@
 .level{display:flex;align-items:center;gap:var(--s3)}.level .bar{flex:1;max-width:11rem;height:.5rem;background:var(--line)}.level i{display:block;height:100%;background:var(--accent)}
 
 @media(max-width:1080px){.sides{display:block}.standing{margin-top:var(--s7)}}
+@media(max-width:800px){.sides.open .standing{display:block}.sides.open .standing section+section{margin-top:var(--s6)}}
 @media(max-width:560px){
   .plan li{grid-template-columns:5.5rem minmax(0,1fr)}.plan li>:last-child{grid-column:2}
   .mastery{font-size:var(--t-small)}.mastery th,.mastery td{padding-right:var(--s2);overflow-wrap:break-word}.mastery th:first-child{width:42%}.mastery th:last-child,.mastery td:last-child{width:25%;padding-right:0}

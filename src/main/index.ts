@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url'
 import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, Lesson, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
 import { applyOverride, editError, REPORTS } from '../core/edits'
 import { reconcile } from '../core/session'
-import { Store } from './db'
+import { scale, Store } from './db'
 
 const root = app.isPackaged ? process.resourcesPath : app.getAppPath()
 const json = <T>(file: string): T => JSON.parse(readFileSync(file, 'utf8'))
@@ -56,7 +56,10 @@ function start() {
     if (!q) throw new Error('Unknown question')
     return store.submit(s, q)
   })
-  ipcMain.handle('saveSettings', (_e, s: Settings) => { store.saveSettings(s); win?.webContents.setZoomFactor(store.settings().textScale) })
+  ipcMain.handle('saveSettings', (_e, s: Settings) => {
+    // The new text size shows at once, even when the save has to be tried again.
+    win?.webContents.setZoomFactor(scale(s.textScale)); store.saveSettings(s)
+  })
   ipcMain.handle('setCause', (_e, id: string, cause: Cause | null) => store.setCause(id, cause))
   ipcMain.handle('reportQuestion', (_e, id: string, r: Pick<QuestionReport, 'kind' | 'note'> | null) => change(id, () => {
     if (r && !REPORTS.some(([k]) => k === r.kind)) throw new Error('Unknown kind of report')
@@ -140,7 +143,8 @@ else {
   app.on('window-all-closed', () => app.quit())
   app.on('will-quit', () => store?.close())
   app.whenReady().then(() => {
-    if (app.isPackaged) Menu.setApplicationMenu(null)
+    // Electron's own menu has zoom shortcuts that would work against the text size setting.
+    if (!process.env.ELECTRON_RENDERER_URL) Menu.setApplicationMenu(null)
     try { start(); open() } catch (e) { dialog.showErrorBox('IDFX Coach could not start', e instanceof Error ? e.message : String(e)); app.exit(1) }
   })
 }

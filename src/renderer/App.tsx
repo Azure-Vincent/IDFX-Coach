@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Bootstrap, History, Mode, PracticeSession, Question, Settings } from '../core/types'
 import { counts } from '../core/cards'
 import { localDay } from '../core/dates'
+import { sizeForKey } from '../core/display'
 import { openMistakes, retest } from '../core/mistakes'
 import { Home } from './Home'
 import { Practice } from './Practice'
@@ -34,6 +35,7 @@ export function App() {
   const change = (part: (d: Bootstrap) => Partial<Bootstrap>) => { if (latest.current) setData(latest.current = { ...latest.current, ...part(latest.current) }) }
   // One write that succeeds says nothing about an earlier one that failed, so only the retry below clears the warning.
   const track = (p: Promise<unknown>) => { p.catch(() => setUnsaved(true)) }
+  const saveSettings = (settings: Settings) => { change(() => ({ settings })); track(window.idfx.saveSettings(settings)) }
   const main = useRef<HTMLElement>(null)
 
   useEffect(() => { window.idfx.bootstrap().then(d => setData(latest.current = d), e => setError(String(e))) }, [])
@@ -58,6 +60,21 @@ export function App() {
     return () => { over = true; clearTimeout(t) }
   }, [unsaved])
 
+  // Ctrl with plus, minus or 0 changes the text size setting from any screen. The browser's own zoom keys never act.
+  const [said, setSaid] = useState('')
+  useEffect(() => {
+    const press = (e: KeyboardEvent) => {
+      const now = latest.current?.settings, size = e.ctrlKey && !e.altKey && !e.metaKey && now ? sizeForKey(e.key, now.textScale) : null
+      if (size === null) return
+      e.preventDefault()
+      if (e.repeat) return
+      setSaid(`Text size ${Math.round(size * 100)}%`)
+      if (size !== now!.textScale) saveSettings({ ...now!, textScale: size })
+    }
+    window.addEventListener('keydown', press)
+    return () => window.removeEventListener('keydown', press)
+  }, [])
+
   // Left open past midnight, the screens move on to the new day.
   const [, setDay] = useState('')
   useEffect(() => {
@@ -81,7 +98,7 @@ export function App() {
     resume: open,
     onHistory: (history: History) => change(() => ({ history })),
     onQuestion: (q: Question) => change(d => ({ questions: d.questions.map(x => x.id === q.id ? q : x) })),
-    onSettings: (settings: Settings) => { change(() => ({ settings })); track(window.idfx.saveSettings(settings)) }
+    onSettings: saveSettings
   }
   const session = running && data.sessions[running]
   const leave = () => go(HOME[running!], session?.lessonId ?? param)
@@ -98,6 +115,7 @@ export function App() {
           ? <Practice key={session.id} data={data} session={session} onSave={s => save(s.mode, s)} onHistory={props.onHistory} onQuestion={props.onQuestion} onLeave={leave} onFinish={() => { save(session.mode, null); leave() }} />
           : NAV.find(n => n[0] === view)![2](props)}
       </main>
+      <p role="status" className="sr">{said}</p>
     </div>
   )
 }

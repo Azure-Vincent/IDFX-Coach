@@ -5,9 +5,15 @@ dialog.tool{width:min(44rem,calc(100vw - 2rem));max-height:calc(100vh - 2rem);ov
 .tool .field{display:block;margin-bottom:var(--s4)}
 .tool textarea,.tool .field input{display:block;width:100%;margin-top:var(--s1);font:inherit;color:inherit}
 .tool textarea{padding:var(--s2) var(--s3);background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);resize:vertical;line-height:1.5}
+.tool .field{font-weight:600}.tool :is(textarea,.field input){font-weight:400}.tool .option-edit .field{font-weight:400}
 .tool fieldset{margin-bottom:var(--s4)}
+/* Save and Cancel stay in view however long the form is. */
+.tool .foot{position:sticky;bottom:calc(-1*var(--s5));margin:0 calc(-1*var(--s5)) calc(-1*var(--s5));padding:var(--s3) var(--s5) var(--s4);background:var(--bg);border-top:1px solid var(--line)}
+dialog.tool{scroll-padding:1rem 0 8rem}
 .tool .reasons label,.tool .pick{display:flex;gap:var(--s2);align-items:center;min-height:var(--control);cursor:pointer}
 .tool .option-edit{border-top:1px solid var(--line);padding-top:var(--s3)}
-.tool [role=alert]{min-height:1.6em;margin-bottom:var(--s2)}
-.changed ul{list-style:none;padding:0;max-width:var(--column)}
+/* Beside the buttons, so that an error moves nothing. */
+.tool [role=alert]{flex:1 1 12rem;margin:0;line-height:1.4}.tool [role=alert]:empty{display:none}
+@media(max-width:800px),(max-height:520px){.tool .foot{position:static}}
+.changed{margin-top:var(--s7)}.changed ul{list-style:none;padding:0;max-width:var(--column)}
 .changed li{margin:0;padding:var(--s3) 0;border-top:1px solid var(--line)}.changed li p{margin-bottom:var(--s1)}

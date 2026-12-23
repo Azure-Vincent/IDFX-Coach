@@ -17,22 +17,21 @@
 .feedback .figure{font-size:var(--t-lead);font-weight:600;margin-bottom:var(--s2)}
 .feedback ol{font-variant-numeric:tabular-nums}
 
-.cause{margin:var(--s6) 0 0}.cause legend{margin:0}.cause p{margin:0}
+.feedback .cause{margin:var(--s6) 0 0}.cause legend,.feedback .cause p{margin:0}
 .cause-error{min-height:1.6em}
 
 /* Where it came from: there when wanted, quiet otherwise. */
 .origin{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);font-size:var(--t-small);color:var(--soft)}
 .origin h3{font-size:inherit;margin:0 0 var(--s1)}
-.origin ul{list-style:none;padding:0}.origin ul,.origin p{margin-bottom:var(--s2)}
-.origin .link{min-height:1.75rem}
-.origin b{color:var(--ink)}
+.origin ul,.origin p{margin-bottom:var(--s2)}
+.origin b,.origin .sources{color:var(--ink)}
 
 /* The next step keeps one place at the foot of the window, however long the feedback is. */
-.next{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s4);margin-top:var(--s5)}
+.question .next{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s4);margin-top:var(--s5)}
 @media(min-width:801px) and (min-height:521px){
-  .next{position:sticky;bottom:0;z-index:1;min-height:var(--bar);padding:.55rem 0;background:var(--bg);border-top:1px solid var(--line)}
+  .question .next{position:sticky;bottom:0;z-index:1;min-height:var(--bar);padding:.55rem 0;background:var(--bg);border-top:1px solid var(--line)}
   .single:has(.next),.split .question:has(.next){padding-bottom:0}
-  html:has(.next){scroll-padding-bottom:6rem}
+  html:has(.question .next){scroll-padding-bottom:6rem}
   /* The save warning covers the foot of the window, so the button moves above it. */
-  main:has(>.alert) .next{padding-bottom:max(5.25rem,11rem - 6vw)}html:has(.alert):has(.next){scroll-padding-bottom:10rem}
+  main:has(>.alert) .question .next{padding-bottom:max(5.25rem,11rem - 6vw)}html:has(.alert):has(.question .next){scroll-padding-bottom:10rem}
 }

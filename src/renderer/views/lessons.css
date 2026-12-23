@@ -21,14 +21,14 @@
 .terms p{margin:0}.terms dl div{border:0;padding:var(--s1) 0 var(--s2)}.lesson .terms dd{line-height:1.5}
 @media(min-width:1180px){
   .terms{float:right;clear:right;width:14.5rem;margin:.2rem 0 var(--s5)}
-  .wide,.lesson .resume{clear:right}
+  .lesson .wide,.lesson .resume{clear:right}
 }
 
 /* After the text */
 .lesson .resume{padding:var(--s5);max-width:var(--column)}.lesson .resume h2{margin-bottom:var(--s2)}
 .outcome{flex:1 1 12rem;line-height:1.5}.reply{min-height:1.75rem;margin-top:var(--s2)}
-.steps{display:flex;flex-wrap:wrap;gap:var(--s3);justify-content:space-between;max-width:var(--column)}.lesson .steps{margin-top:var(--s5)}
-.steps button{text-align:left;max-width:100%}
+.lesson .steps{display:flex;flex-wrap:wrap;gap:var(--s3);justify-content:space-between;max-width:var(--column)}.lesson section.steps{margin-top:var(--s5)}
+.lesson .steps button{text-align:left;max-width:100%}
 .rows{list-style:none;padding:0}.lesson .rows li{margin:0;border-bottom:1px solid var(--line);padding:var(--s3) 0;overflow-wrap:anywhere;line-height:1.6}.lesson .rows li:last-child{border-bottom:0}
 .pages{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin-top:var(--s2)}.pages span{margin-right:var(--s1)}.pages button{padding-inline:var(--s3)}
 

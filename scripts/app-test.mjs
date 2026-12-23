@@ -69,6 +69,13 @@ await run('Question test', async () => {
     await heading.waitFor()
     if (good) right++
     await page.waitForFunction(() => document.activeElement?.tagName === 'H2')
+    // The explanation shows at once, or else the result has about half of the space above the bar at the foot of the window
+    const shown = await page.evaluate(text => {
+      const top = document.querySelector('.top').getBoundingClientRect().bottom, foot = document.querySelector('.next').getBoundingClientRect().top
+      const told = [...document.querySelectorAll('.feedback p')].find(p => p.textContent === text).getBoundingClientRect(), at = document.querySelector('.feedback').getBoundingClientRect().top
+      return told.bottom <= foot && at >= top - 1 ? 1 : (foot - at) / (foot - top)
+    }, q.explanation)
+    if (shown < 0.48) problems.push(`${q.id}: only ${Math.round(shown * 100)}% of the window shows the result`)
     if (n < 12) await audit(`${q.id} feedback`)
     if (first) await shot(`${q.vignetteId ? 'vignette-' : ''}${q.type}-feedback`)
     if (n === 1) { await crash(); await launch(); await resume(); await page.locator('.feedback').waitFor() }
@@ -124,6 +131,17 @@ await run('Question test', async () => {
   await resume(); assert.equal((await current())?.id, m.id, 'the original text is back')
   await page.getByRole('button', { name: 'Next question' }).click()
 
+  // Text size keys work inside a question, stop at each end, and match Settings. The clock can be hidden, and time is still recorded.
+  const zoom = async want => { for (let i = 0; ; i++) { const z = await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].webContents.getZoomFactor()); if (Math.abs(z - want) < 0.01) return; assert.ok(i < 40, `text size ${z}, not ${want}`); await page.waitForTimeout(50) } }
+  for (const [key, want] of [['Equal', 1.1], ['Shift+Equal', 1.2], ['Minus', 1.1], ['0', 1], ['Minus', 0.9], ['Minus', 0.9], ['NumpadAdd', 1], ['Equal', 1.1]]) { await page.keyboard.press(`Control+${key}`); await zoom(want) }
+  assert.equal(await page.locator('.top .time').count(), 1)
+  await nav('Settings'); assert.equal(await page.locator('#size').inputValue(), '1.1', 'the keys change the setting itself')
+  await page.keyboard.press('Control+0'); await zoom(1)
+  await page.getByRole('checkbox', { name: 'Show the running timer on questions' }).uncheck()
+  await resume(); assert.equal(await page.locator('.top .time').count(), 0, 'the clock is hidden')
+  const spent = () => { const db = new DatabaseSync(join(data, 'progress.db'), { readOnly: true }); try { const s = JSON.parse(db.prepare("SELECT data FROM sessions WHERE mode = 'practice'").get().data); return s.items[s.index].seconds } finally { db.close() } }
+  const was = spent(); await page.waitForTimeout(2500); assert.ok(spent() > was, 'time is recorded with the clock hidden')
+
   // Another program locks the progress file: warn, keep the question, then recover
   const lock = new DatabaseSync(join(data, 'progress.db')); lock.exec('BEGIN IMMEDIATE')
   await page.getByText('not saved yet').waitFor({ timeout: 20000 })
@@ -144,5 +162,6 @@ await run('Question test', async () => {
   assert.match(net, /BLOCKED_BY_CLIENT/, 'network requests are refused')
   await app.close(); await launch()
   assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'dark', 'settings survive a restart')
+  await resume(); assert.equal(await page.locator('.top .time').count(), 0, 'the clock stays hidden')
   return `${total} questions answered by keyboard, report and edit undone, 2 crashes resumed`
 })

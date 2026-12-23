@@ -72,6 +72,7 @@ fieldset{border:0;padding:0;margin:0 0 var(--s5);min-width:0}legend{font-weight:
 /* Groups and messages */
 .resume{background:var(--panel);border-radius:var(--radius);padding:var(--s5);margin-bottom:var(--s6)}.resume>:last-child{margin-bottom:0}
 .note{background:var(--panel);border-radius:var(--radius);padding:var(--s3) var(--s4);max-width:var(--measure)}
+.sources{list-style:none;padding:0}.sources .link{min-height:1.75rem}
 .scroll{overflow-x:auto;margin:var(--s4) 0}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}caption{text-align:left;font:var(--t-h2)/1.25 var(--serif);padding-bottom:var(--s2)}
 th,td{text-align:left;padding:var(--s3) var(--s5) var(--s3) 0;border-bottom:1px solid var(--line);vertical-align:top}thead th{font-size:var(--t-small);font-weight:600;color:var(--soft);padding-block:var(--s2);vertical-align:bottom}tbody th{font-weight:400}

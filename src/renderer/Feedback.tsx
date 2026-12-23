@@ -1,7 +1,7 @@
-import { pageLabel } from './view'
 import { useEffect, useRef, type ReactNode } from 'react'
 import type { Question, SessionItem } from '../core/types'
 import { letter } from './QuestionInput'
+import { SourceList } from './SourceList'
 import './feedback.css'
 
 interface Row { key: string; mark?: string; text: string; why: string; note?: string; bad?: boolean }
@@ -10,10 +10,23 @@ interface Row { key: string; mark?: string; text: string; why: string; note?: st
 const Item = ({ row: { mark, text, why, note, bad } }: { row: Row }) => <div className={mark && 'lettered'}>
   <dt>{mark && <span>{mark}<span className="sr">. </span></span>}<span>{text}</span>{note && <span className={`said ${bad ? 'bad' : 'good'}`}><span className="sr">. </span>{note}</span>}</dt><dd>{why}</dd></div>
 
+/**
+ * Scrolls just far enough to read the result: down to the end of the explanation when it fits. The learner's own answer stays in view
+ * (for a drawing, the words below it), unless that would leave the result less than half of the window.
+ */
+function reveal(result: HTMLElement, told: HTMLElement) {
+  const edge = (el: Element | null) => el && getComputedStyle(el).position === 'sticky' ? el.getBoundingClientRect() : undefined
+  const top = edge(document.querySelector('.practice .top'))?.bottom ?? 0, foot = edge(document.querySelector('.question .next'))?.top ?? innerHeight
+  const head = result.getBoundingClientRect().top, mine = document.querySelector('.option:has(:checked), .fill, .question > .say, .drag .enlarge')
+  const own = mine ? mine.getBoundingClientRect().top - top - 12 : 0
+  window.scrollBy(0, Math.max(0, Math.min(told.getBoundingClientRect().bottom + 16 - foot, head - top, Math.max(own, head - (top + foot) / 2))))
+}
+
 export function Feedback({ question: q, item, last, onNext, tools, children }: { question: Question; item: SessionItem; last: boolean; onNext: () => void; tools?: ReactNode; children?: ReactNode }) {
   const heading = useRef<HTMLHeadingElement>(null)
-  // Runs when an answer is graded. On resume, the question heading takes focus afterwards.
-  useEffect(() => { heading.current?.focus() }, [])
+  const told = useRef<HTMLParagraphElement>(null)
+  // Runs when an answer is graded. On resume, the question heading takes focus and the page starts at its top afterwards.
+  useEffect(() => { heading.current?.focus({ preventScroll: true }); reveal(heading.current!.parentElement!, told.current!) }, [])
   // Ctrl+Enter moves on from anywhere on the page. A held key is ignored, so one long press cannot skip the feedback.
   useEffect(() => {
     const press = (e: KeyboardEvent) => {
@@ -44,7 +57,7 @@ export function Feedback({ question: q, item, last, onNext, tools, children }: {
     return { key: t.id, text: `${t.label}: ${name(want) ?? 'leave empty'}`, why: t.rationale, bad: put !== want,
       note: put === want ? (want && 'You placed this correctly') : put ? `You placed ${name(put)} here` : 'You left this empty' }
   })
-  const explanation = <p>{q.explanation}</p>
+  const explanation = <p ref={told}>{q.explanation}</p>
 
   return <>
     <section className="feedback">
@@ -61,8 +74,8 @@ export function Feedback({ question: q, item, last, onNext, tools, children }: {
       {children}
       <div className="origin">
         <h3>Source</h3>
-        {q.sources.length ? <ul>{q.sources.map(s => <li key={s.title + s.page}>{s.title}{s.edition && `, ${s.edition}`}{s.page && `, ${pageLabel(s.page)}`}{s.url && <> <button className="link" onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}</li>)}</ul> : <p>No source has been checked for this question yet.</p>}
-        {q.codeRefs?.map(c => <p key={c.section}>{c.code} {c.edition}, {c.section}: {c.statement}{!c.confirmedOn && <b> Not yet confirmed in the exam edition.</b>}</p>)}
+        {q.sources.length ? <SourceList sources={q.sources} /> : <p>No source has been checked for this question yet.</p>}
+        {q.codeRefs?.map(c => <p key={c.section}>{c.code} {c.edition}, {/^\d/.test(c.section) ? `section ${c.section}` : c.section}: {c.statement}{!c.confirmedOn && <b> Not yet confirmed in the exam edition.</b>}</p>)}
         <p>Question {q.id}, {q.report ? 'reported by you' : q.edited ? (q.status === 'verified' ? 'edited and checked by you' : 'edited by you, not checked') : q.status === 'verified' ? 'verified' : 'not verified'}</p>
         {tools}
       </div>
