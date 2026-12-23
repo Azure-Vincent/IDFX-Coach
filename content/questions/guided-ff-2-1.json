@@ -393,7 +393,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "The position answers both questions. Fixed panels become part of the wall, so they fit best in the construction contract, and the code treats them as a wall finish. The code's rule for fabric fixed to a wall then applies. L-FF.1.2 explains these tests.",
+    "explanation": "The position answers both questions. Fixed panels become part of the wall, so they fit best in the construction contract, and the code treats them as a wall finish. The code's rule for fabric fixed to a wall then applies. The lesson “What a test result proves” explains these tests.",
     "usesCodeValue": true,
     "codeRefs": [
       {

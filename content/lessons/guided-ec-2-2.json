@@ -30,7 +30,7 @@
       },
       {
         "heading": "Why the type limits the use",
-        "markdown": "Hundreds of people high up in a building need a lot of time to get out. A light wood frame may not give them that time. So the code sets three limits: **height in feet, number of stories, and area**.\n\nTo find them, you need the construction type, the kind of use, and whether there are sprinklers throughout. The kind of use is a letter, such as B for offices, M for stores and A-2 for restaurants. Lesson L-EC.3.2 explains the letters.\n\nCheck each limit on its own. Passing two of three is not enough. Sprinklers often raise the limits, because they slow a fire while people leave."
+        "markdown": "Hundreds of people high up in a building need a lot of time to get out. A light wood frame may not give them that time. So the code sets three limits: **height in feet, number of stories, and area**.\n\nTo find them, you need the construction type, the kind of use, and whether there are sprinklers throughout. The kind of use is a letter, such as B for offices, M for stores and A-2 for restaurants. The lesson “Occupancy: what people do sets the rules” explains the letters.\n\nCheck each limit on its own. Passing two of three is not enough. Sprinklers often raise the limits, because they slow a fire while people leave."
       },
       {
         "heading": "The weakest part decides",

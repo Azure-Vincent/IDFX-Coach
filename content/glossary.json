@@ -1,17 +1,174 @@
 [
   {
+    "id": "abrasion-resistance",
+    "term": "Abrasion resistance",
+    "meaning": "How well a finish stands up to being rubbed without wearing away or changing its look.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "accent-light",
+    "term": "Accent light",
+    "meaning": "Light aimed at one feature, such as a picture or a display, so that it stands out from what is around it.",
+    "contrast": "Task light helps a person to do something. Accent light tells people where to look.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "accessible-design",
+    "term": "Accessible design",
+    "meaning": "Design that meets set requirements so that people with disabilities can reach and use a place.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "40",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "Universal design is a wider, voluntary aim for everyone."
+  },
+  {
+    "id": "accessible-route",
+    "term": "Accessible route",
+    "meaning": "A continuous path without barriers that a person who uses a wheelchair, a walker or another aid can follow. It links entrances, rooms and the things people use in them.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Accessible Routes (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "sections 402 and 403",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "accessory-occupancy",
+    "term": "Accessory occupancy",
+    "meaning": "A small use that supports the main use of a building. In the 2021 IBC, all accessory uses together may take up to 10 percent of the floor area of their story.",
+    "contrast": "If the smaller uses are larger than that, the building is a mixed occupancy.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 508.2 and 508.3, printed page 5-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "90-91",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
     "id": "accredited-asbestos-inspector",
     "term": "Accredited asbestos inspector",
     "meaning": "A trained professional who may assess conditions and sample suspected material.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "acoustic-zoning",
+    "term": "Acoustic zoning",
+    "meaning": "Planning noisy rooms and quiet rooms in separate parts of a floor, so that sound has less chance to disturb people.",
+    "contrast": "Soundproof construction blocks sound at a wall. Zoning keeps the two apart in the first place.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sound Matters: How to achieve acoustic comfort in the contemporary office (GSA)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "page": "PDF p. 18-19",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "adjacency",
+    "term": "Adjacency",
+    "meaning": "How close two spaces need to be so that people, things or information can move between them. Some pairs need to be kept apart.",
+    "contrast": "It describes a need between two spaces. It does not say how large either space is.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "adjacency-matrix",
     "term": "Adjacency matrix",
     "meaning": "A grid that rates how spaces relate to one another, often with a reason for each rating.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "aging-in-place",
@@ -21,33 +178,161 @@
     "status": "needs_review"
   },
   {
+    "id": "air-diffuser",
+    "term": "Air diffuser",
+    "meaning": "A grille in a ceiling or wall that blows heated or cooled air into a room.",
+    "contrast": "A return grille takes the used air back out of the room.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
     "id": "allowance",
     "term": "Allowance",
     "meaning": "A stated sum held in the budget for an item that cannot be priced exactly yet.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Parameter Cost Estimate",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "ambient-light",
     "term": "Ambient light",
     "meaning": "Soft, general light for moving around, seeing faces, and reading the shape of a room.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "code-amendment",
+    "term": "Amendment",
+    "meaning": "A local change to an adopted code. It can add a rule, make one stricter or take one out.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492-494",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "ada",
+    "term": "Americans with Disabilities Act (ADA)",
+    "meaning": "The federal civil rights law that bars discrimination against people with disabilities, including in places open to the public.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "39-40",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Update: A Primer for Small Business (U.S. Department of Justice)",
+        "url": "https://www.ada.gov/resources/title-iii-primer/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "A building code is adopted by a state or city and checked by its code official. The ADA is federal law."
   },
   {
     "id": "analogous-scheme",
     "term": "Analogous scheme",
     "meaning": "A related color scheme built from neighboring hues on the color wheel.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, p. 3.8",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "anthropometrics",
     "term": "Anthropometrics",
     "meaning": "Measurements of the human body, still and moving, used to size furniture and the space around it.",
     "contrast": "Ergonomics uses these measurements to fit tasks and furniture to people.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "asbestos",
+    "term": "Asbestos",
+    "meaning": "A mineral fiber once used in many building materials, such as floor tile, pipe wrap and textured ceilings. It is dangerous when damage or work releases the fibers.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "attic-stock",
+    "term": "Attic stock",
+    "meaning": "Extra material bought with the first order and stored, so that worn or damaged pieces can be replaced with a match.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "authority-having-jurisdiction",
@@ -60,78 +345,345 @@
     "id": "axonometric-drawing",
     "term": "Axonometric drawing",
     "meaning": "A three-dimensional view with parallel lines kept parallel, so it can be measured along its axes.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, axonometric drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (US National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 3.3.11"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "balance",
+    "term": "Balance",
+    "meaning": "An arrangement in which the visual weights feel settled, either as a mirror image, as unlike items of equal pull, or around a center.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Balance",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "base-plan",
+    "term": "Base plan",
+    "meaning": "A scaled drawing of the existing space, with nothing new on it. It shows the walls, windows, columns, stairs, exits and pipes that a new layout must work around.",
+    "contrast": "A floor plan of the finished project shows the new work too.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "bearing-wall",
     "term": "Bearing wall",
     "meaning": "A wall that is part of the structure and helps support the weight of the building.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "benchmarking",
     "term": "Benchmarking",
     "meaning": "Comparing a project with similar places to test its areas, ratios or features.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Benchmarking",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "block-diagram",
     "term": "Block diagram",
     "meaning": "Program areas drawn to scale as simple blocks inside the real floor outline to test fit and adjacency.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies; Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "blocking",
+    "term": "Blocking",
+    "meaning": "Pieces of wood or metal placed inside a wall so that heavy items can be fixed to it.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Upper Cabinets",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFGS 06 41 16.00 10, casework guide specification",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2006%2041%2016.00%2010.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "borrowed-light",
+    "term": "Borrowed light",
+    "meaning": "Daylight that reaches an inside room or corridor through glass in a wall it shares with a brighter space.",
+    "contrast": "The light is shared. The room still has no window of its own.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 226",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and health (GSA)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "brand-standards",
     "term": "Brand standards",
-    "meaning": "A client's rules for how its identity appears, including logos, colors, type and signs.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "An organization's written rules for how it presents itself, such as its logo and signs. What else they cover differs.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "bubble-diagram",
     "term": "Bubble diagram",
     "meaning": "A drawing of spaces as loose shapes with lines for their relationships. It is not a floor plan.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "building-core",
+    "term": "Building core",
+    "meaning": "The part of a building that groups shared services, such as elevators, stairs, toilet rooms and utility closets. It is very hard to move.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "building-efficiency",
     "term": "Building efficiency",
-    "meaning": "Usable area divided by gross area, shown as a percentage.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "The share of a building's gross area that is usable, as a percentage. Some books use net area in place of usable area.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "GSA P100 Facilities Standards 2024 (section 1.8.2, p. 25)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "building-information-model",
     "term": "Building information model (BIM)",
     "meaning": "A digital building whose elements carry data as well as shape.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024 (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 25"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "by-right",
     "term": "By right",
     "meaning": "Allowed under the zoning rules without rezoning or special discretionary approval.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, page 5 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "certificate-of-occupancy",
+    "term": "Certificate of occupancy",
+    "meaning": "The code official's document that allows a building or space to be used for its stated purpose.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 111.1, printed page 1-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "change-of-use",
     "term": "Change of use",
     "meaning": "A new purpose or level of activity in an existing building, which can bring in current code requirements.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, change of occupancy, printed page 2-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "chroma",
     "term": "Chroma",
-    "meaning": "The intensity of a color compared with a white area under the same light.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "How pure a color is, compared with a neutral gray of the same value.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Basics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "circulation-factor",
+    "term": "Circulation factor",
+    "meaning": "A percentage of the net area, added early in planning to allow for corridors and aisles.",
+    "contrast": "It is a percentage of the net area. An efficiency factor works the other way and divides the net area.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "clash-detection",
@@ -139,6 +691,45 @@
     "meaning": "Using a coordinated model to find building parts that overlap or invade a needed clearance.",
     "sources": [],
     "status": "needs_review"
+  },
+  {
+    "id": "clear-width",
+    "term": "Clear width",
+    "meaning": "The open width that people can really use to pass, with nothing in the way. At a swinging door, it is measured with the door open to 90 degrees.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1010.1.1, printed page 10-13",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "It is smaller than the size of the door itself."
+  },
+  {
+    "id": "clearance",
+    "term": "Clearance",
+    "meaning": "The open floor left beside or around something so that people can use it, reach it or walk past it.",
+    "contrast": "Size is how much floor the piece covers. Clearance is the extra floor it needs.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Furnishings Layout",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "code-official",
@@ -151,6 +742,20 @@
         "edition": "2021",
         "page": "section 202, printed page 2-4",
         "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202 (building official), printed page 2-4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "40",
+        "openedOn": "2026-12-23"
       }
     ],
     "status": "verified"
@@ -159,127 +764,712 @@
     "id": "common-path-of-travel",
     "term": "Common path of travel",
     "meaning": "The part of an exit route where a person can go only one way before reaching a choice of two.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, common path of egress travel, printed page 2-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "complementary-scheme",
     "term": "Complementary scheme",
     "meaning": "A contrasting color scheme built from two hues opposite each other on the color wheel.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, p. 3.8",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "construction-type",
     "term": "Construction type",
     "meaning": "A code category, I through V, based on the materials and fire resistance of a building's main elements.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 602.1 and Table 601, printed page 6-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 602.1, printed page 6-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "contextual-influences",
     "term": "Contextual influences",
     "meaning": "Outside conditions a design must respond to, such as existing elements, region, regulations and culture.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Social and Cultural Influences",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. A, p. A.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "contract-furniture",
+    "term": "Contract furniture",
+    "meaning": "Furniture made for long daily use in places such as offices and reception areas, but not for abuse.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.1",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "Residential furniture is lighter; institutional furniture is made for heavy use and abuse."
+  },
+  {
+    "id": "contrast",
+    "term": "Contrast",
+    "meaning": "A clear difference between things that are seen together, such as light beside dark or rough beside smooth.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Contrast and Variety",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "Harmony comes from what things share. Contrast comes from how they differ."
+  },
+  {
+    "id": "control-group",
+    "term": "Control group",
+    "meaning": "A set of lights that turn on, turn off or dim together.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "page": "PDF p. 52",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Lighting Design Process",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "critical-radiant-flux",
+    "term": "Critical radiant flux",
+    "meaning": "The lowest amount of heat, measured in watts per square centimeter, that keeps flame moving across a floor finish. A higher number means the floor resists flame better.",
+    "contrast": "The flame spread index is for walls and ceilings, and there a lower number is better.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "430-432",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 804.2, printed page 8-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "cultural-context",
+    "term": "Cultural context",
+    "meaning": "The shared habits, beliefs and values of the people who will use a place, which affect how they use it and what it means to them.",
+    "contrast": "Demographics count who people are. Cultural context is about how they live and what matters to them.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Social and Cultural Influences",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "custom-designed-furniture",
+    "term": "Custom-designed furniture",
+    "meaning": "Furniture drawn and made for one project. The designer carries more responsibility for how well it works.",
+    "contrast": "Ready-made furniture is a maker's standard product, which you can see and try before you buy.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Selection of Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "customer-s-own-material",
     "term": "Customer's own material (COM)",
     "meaning": "Fabric or other material the customer selects outside the furniture maker's own offering.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "444-449",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "daylight-zone",
+    "term": "Daylight zone",
+    "meaning": "The part of a floor close enough to the windows to be lit by daylight for much of the day.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "LED Lighting and Controls Guidance for Federal Buildings, September 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/LED%20and%20Controls%20Guidance%20for%20GSA.pdf",
+        "page": "PDF p. 52",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "dead-end-corridor",
     "term": "Dead-end corridor",
     "meaning": "A corridor with only one way out, where people may have to turn back.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1020.5, printed page 10-34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "decision-criteria",
     "term": "Decision criteria",
-    "meaning": "A short list of approved points that every design option is judged against.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "The points, set at the start, that every design option is judged against.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 23",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, The Programming Process",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 1-42"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "decision-point",
     "term": "Decision point",
     "meaning": "A place on a route, such as a corridor junction, where a person must choose a direction.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 24",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 and 9-2-5"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "demographics",
     "term": "Demographics",
     "meaning": "Facts about a population, such as age and number, that help identify who a project will serve.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "p. 8",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Aquaponics Business Plan User Guide (2016; p. 8)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "design-concept",
     "term": "Design concept",
     "meaning": "The central idea that answers the client's problem and guides later choices.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "design-intent",
     "term": "Design intent",
-    "meaning": "What the design must achieve for its users, its expression and its upkeep over time.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "How the designer and the client have decided that the project should answer its needs, including its look.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 21, Reviewing Design Details: Design Intent",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "directional-sign",
+    "term": "Directional sign",
+    "meaning": "A sign that points the way to a place, usually with a name and an arrow.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 56"
+      }
+    ],
+    "status": "verified",
+    "contrast": "An identification sign says that you have arrived."
+  },
+  {
+    "id": "dropped-ceiling-area",
+    "term": "Dropped ceiling area",
+    "meaning": "A part of the ceiling that hangs lower than the rest, for example to hide ducts.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, System Requirements: Space for Ducts, Pipes, and Mixing Boxes",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "efficiency-factor",
     "term": "Efficiency factor",
-    "meaning": "As used here, net area divided by the usable area of a suite. Divide net area by it to estimate usable area. It is not building efficiency, which compares usable area with gross area.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "Net area divided by the usable area of a suite. Divide net area by it to estimate usable area. It is about one tenant's space. Building efficiency is about the whole building.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area; Table 23.1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "emphasis",
     "term": "Emphasis",
     "meaning": "Making one feature lead and others support it, through position, light, shape or contrast.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, p. 4.5",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Emphasis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 4.5"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "enclosure",
+    "term": "Enclosure",
+    "meaning": "How closely walls, screens, furniture and the ceiling surround a person in a space.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Components of Interior Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "It is a matter of degree. A screen on one side encloses a little, and four walls enclose fully."
+  },
+  {
+    "id": "environmental-site-assessment",
+    "term": "Environmental site assessment",
+    "meaning": "A study of whether a property may be polluted. It starts with the site's history and a visit. Samples are tested later if they are needed.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Climate Smart Brownfields Manual, chapter 2, pages 20-21 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2021-06/documents/final_climate_smart_brownfields_manual_6-10-21_508_complaint.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "ergonomics",
     "term": "Ergonomics",
     "meaning": "Fitting tasks, furniture and surroundings to the people who use them.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "evidence-based-design",
     "term": "Evidence-based design",
-    "meaning": "Basing design choices on the strongest findings available, checked for fit with the people being served.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "Using sound research about how places affect people to decide what to design.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "exit-access-doorway",
+    "term": "Exit access doorway",
+    "meaning": "A door or opening on the way out that leads from a room or area toward an exit. A room with two of them gives people a choice.",
+    "contrast": "An exit is the protected part, such as an enclosed exit stair or a door to the outside.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "201-202",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1006.2.1, printed page 10-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "ff-e",
     "term": "FF&E",
     "meaning": "Furniture, fixtures and equipment. Broadly, the movable items needed to use a space, usually documented apart from the building work.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Furniture, Fixtures, and Equipment",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "finish-legend",
+    "term": "Finish legend",
+    "meaning": "A list that explains each finish code on the drawings: the maker, the product, the color and other details needed to order it.",
+    "contrast": "A finish schedule lists the codes room by room.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "finish-schedule",
     "term": "Finish schedule",
     "meaning": "A table that lists each room and its finishes, such as floor, base and walls.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10, Interior Design (2018, change 3; archived)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "fire-barrier",
+    "term": "Fire barrier",
+    "meaning": "A rated wall that separates areas of a building to slow the spread of fire. It runs without a break from the floor to the floor or roof deck above. Exit stair walls are an example.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, fire barrier, printed page 2-12, and sections 707 and 708, printed pages 7-12 to 7-14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "A fire partition, such as a rated corridor wall, may in some cases stop at a rated ceiling."
+  },
+  {
+    "id": "fire-protection-rating",
+    "term": "Fire protection rating",
+    "meaning": "The time that a door, window or other opening protective held back fire in a test, given in hours or minutes.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, fire protection rating, printed page 2-12, and Table 716.1(2), printed pages 7-25 to 7-26",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "Walls and floors have a fire-resistance rating, which comes from a different test."
   },
   {
     "id": "fire-resistance-rating",
     "term": "Fire-resistance rating",
     "meaning": "The hours an element or assembly is rated to resist fire. It does not mean fireproof.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, fire-resistance rating, printed page 2-13",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "118-119",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "first-cost",
+    "term": "First cost",
+    "meaning": "What it costs to buy something and put it in place, before anyone uses it.",
+    "contrast": "Life-cycle cost adds care, repair and replacement over the years.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "fixed-seating",
@@ -300,6 +1490,43 @@
         "edition": "2021",
         "page": "section 1004.6, printed page 10-3",
         "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-13, and section 1004.6, printed page 10-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "flame-spread-index",
+    "term": "Flame spread index",
+    "meaning": "A number from a tunnel test that shows how fast flame moves along a wall or ceiling finish. Lower means slower.",
+    "contrast": "Critical radiant flux is for floors, and there a higher number is better.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "427-429",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 803.1.2, printed page 8-1",
+        "openedOn": "2026-12-23"
       }
     ],
     "status": "verified"
@@ -308,21 +1535,36 @@
     "id": "graphic-scale",
     "term": "Graphic scale",
     "meaning": "A drawn scale bar that stays accurate when the sheet is enlarged or reduced.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Graphic Scales",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "gross-area",
     "term": "Gross area (programming)",
     "meaning": "The total area of a building, measured to the outside of its exterior walls.",
     "contrast": "The building code measures gross floor area to the inside of the exterior walls.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Gross Area, p. 16)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "gross-floor-area",
     "term": "Gross floor area",
-    "meaning": "In the building code, all the floor area inside the exterior walls, with nothing taken out for corridors, stairs, closets or interior walls. Shafts and open courts do not count.",
+    "meaning": "In the building code, all the floor area inside the exterior walls, with nothing taken out for corridors, closets or the thickness of interior walls. Closed shafts and courts are left out.",
     "contrast": "Net floor area leaves those spaces out.",
     "sources": [
       {
@@ -343,46 +1585,195 @@
     "status": "verified"
   },
   {
+    "id": "harmony",
+    "term": "Harmony",
+    "meaning": "The parts of a room seem to belong together, because they share something such as a color, a shape or a material.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Harmony and Unity",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "Too much of it is dull. Contrast adds the difference that keeps a view alive."
+  },
+  {
     "id": "hue-value-and-chroma",
     "term": "Hue, value and chroma",
     "meaning": "A color's family, its lightness or darkness, and its purity.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Color Basics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, pp. 3.6-3.7",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "human-factors",
     "term": "Human factors",
     "meaning": "The physical, mental and social characteristics of people that affect how they use a space or an item.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "identification-sign",
+    "term": "Identification sign",
+    "meaning": "A sign that names the place where it stands, such as a room number or \"Registration\".",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 56"
+      }
+    ],
+    "status": "verified",
+    "contrast": "A directional sign points to a place somewhere else."
   },
   {
     "id": "informational-hierarchy",
     "term": "Informational hierarchy",
     "meaning": "Ranking content by importance and showing that rank through size, weight, contrast and position.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service)",
+        "page": "p. 61",
+        "edition": "2019",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, p. 4.5",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "informational-sign",
+    "term": "Informational sign",
+    "meaning": "A sign that explains a building or facility as a whole, such as a directory or a \"you are here\" map.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 56"
+      }
+    ],
+    "status": "verified",
+    "contrast": "A directional sign helps with the next turn. An informational sign gives the overview."
   },
   {
     "id": "interior-elevation",
     "term": "Interior elevation",
     "meaning": "A straight-on, scaled view of one wall and what is on it.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "jurisdiction",
     "term": "Jurisdiction",
     "meaning": "The city, county, state or other authority whose adopted codes control the project.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, jurisdiction, printed page 2-18",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "landmark",
     "term": "Landmark",
     "meaning": "A memorable feature that people use to orient themselves and give directions.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 10",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 1-22"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "lc-50",
@@ -395,8 +1786,53 @@
     "id": "lead-time",
     "term": "Lead time",
     "meaning": "The time from placing an order to receiving the product.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Furniture Integration",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "lead-based-paint",
+    "term": "Lead-based paint",
+    "meaning": "Paint that contains lead, a poisonous metal. It was banned for homes, child care centers and preschools in 1978. Work on old paint can make toxic dust.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Lead Renovation, Repair and Painting Program (EPA)",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "drawing-legend",
+    "term": "Legend",
+    "meaning": "A key on a drawing that explains the codes or symbols used on it.",
+    "contrast": "A schedule lists the items themselves. A legend explains the marks.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Finish Schedules and Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "life-cycle-assessment",
@@ -411,57 +1847,152 @@
     "term": "Life-cycle cost",
     "meaning": "The total cost of buying, installing, running, maintaining and replacing something over a set period.",
     "contrast": "A life cycle assessment (LCA) measures effects on the environment, not money.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Department of Energy, Guidance on Life-Cycle Cost Analysis",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "light-reflectance-value",
     "term": "Light reflectance value (LRV)",
     "meaning": "How much light a surface reflects, from 0 for black to 100 for white. Used to judge visual contrast between surfaces.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal environment and services (Irish guidance)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "25-27"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "line-weight",
     "term": "Line weight",
-    "meaning": "The thickness of a line. Heavier lines show what is cut. Lighter lines show edges and patterns.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "The thickness of a line on a drawing. The heaviest lines in a plan show what is cut. Lighter lines show edges, and the lightest show joints.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "HABS Guidelines: Recording Historic Structures and Sites with HABS Measured Drawings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HABS-Guidelines-Measured-Drawings_508.pdf",
+        "page": "sections 4.3.1 and 4.6.7",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "live-load",
     "term": "Live load",
     "meaning": "Weight on a floor that is not part of the structure, such as people, furniture, books and equipment.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Gravity Loads",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "long-lead-item",
     "term": "Long-lead item",
     "meaning": "As used here, an item that takes so long to arrive that it could control the opening date.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "maneuvering-clearance",
+    "term": "Maneuvering clearance",
+    "meaning": "The clear floor beside and in front of a door that lets a person using a wheelchair reach the handle, open the door and go through.",
+    "contrast": "Clear width is measured in the open doorway. Maneuvering clearance is on the floor on each side of it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 4: Entrances, Doors, and Gates (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "section 404.2.4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "market-analysis",
     "term": "Market analysis",
     "meaning": "A study of likely customers, their needs, and the competition for them.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-8",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "market-sector",
     "term": "Market sector",
-    "meaning": "The kind of organization and use an interior serves, such as healthcare, office or residential. It shapes durability, users and measures of success.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "The kind of use an interior serves, such as office, hospital or home. It helps you judge how sturdy the furniture must be.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.1",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "market-segment",
     "term": "Market segment",
     "meaning": "A smaller group within the market that shares needs or habits.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "p. 8",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "massing-model",
@@ -497,22 +2028,126 @@
     "id": "microclimate",
     "term": "Microclimate",
     "meaning": "The particular sun, wind, and weather conditions at one site.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 3, Building Siting, pages 38-41 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "millwork",
     "term": "Millwork",
-    "meaning": "Built-in casework and similar shop-made work that becomes part of the building.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "Cabinets and similar pieces made to order in a shop. Most are fixed in place and become part of the building.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 17, Architectural Woodwork",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Construction Costs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "mixed-occupancy",
+    "term": "Mixed occupancy",
+    "meaning": "A building or space with two or more occupancy groups that do not fit the limits for accessory uses. The parts are either separated, or they share the strictest fire protection rules and size limits among their groups.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 508.2 and 508.3, printed page 5-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 508.4.4 and Table 508.4, printed page 5-13",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "92-93",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "model-code",
+    "term": "Model code",
+    "meaning": "A code written by an outside group for cities and states to adopt. It has no force in a place until that place adopts it.",
+    "contrast": "An adopted code is law in that place, with any local changes.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492-494",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "multi-attribute-label",
+    "term": "Multi-attribute label",
+    "meaning": "A label that covers many environmental issues over a product's whole life, from making it to disposal.",
+    "contrast": "A single-attribute label covers one issue or one stage.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "481-483",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "net-area",
     "term": "Net area (programming)",
     "meaning": "The space inside the listed rooms and workstations, without the circulation that links them.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "net-floor-area",
@@ -538,6 +2173,45 @@
     "status": "verified"
   },
   {
+    "id": "nonbearing-partition",
+    "term": "Nonbearing partition",
+    "meaning": "An interior wall that divides space and does not hold up the building.",
+    "contrast": "A bearing wall helps carry the weight of the building.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "noncombustible",
+    "term": "Noncombustible",
+    "meaning": "Does not catch fire or burn in the test that the code names. Steel, brick and concrete are examples.",
+    "contrast": "It does not mean fire-resistant. Bare steel does not burn, but it loses strength when it gets hot.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "118-119",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
     "id": "occupancy-classification",
     "term": "Occupancy classification",
     "meaning": "The code category for a building or space, based on what people do there, how many there are and what hazards are present.",
@@ -548,6 +2222,13 @@
         "title": "The Codes Guidebook for Interiors",
         "edition": "8th",
         "page": "61-62",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61-63",
         "openedOn": "2026-12-23"
       }
     ],
@@ -595,6 +2276,13 @@
         "edition": "2021",
         "page": "Table 1004.5, printed page 10-3",
         "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "100-101",
+        "openedOn": "2026-12-23"
       }
     ],
     "status": "verified"
@@ -610,29 +2298,97 @@
     "id": "parti",
     "term": "Parti",
     "meaning": "A word designers use for the basic arrangement behind a design.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA (GSA; parti of the main building)",
+        "url": "https://www.gsa.gov/real-estate/historic-preservation/explore-historic-buildings/find-a-building/all-historic-buildings/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "pcbs",
+    "term": "PCBs (polychlorinated biphenyls)",
+    "meaning": "Harmful chemicals found in some caulk, paint and fluorescent light parts, mainly in buildings built or renovated between about 1950 and 1979.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Polychlorinated Biphenyls (PCBs) in Building Materials (EPA)",
+        "url": "https://www.epa.gov/pcbs/polychlorinated-biphenyls-pcbs-building-materials",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "perspective-drawing",
     "term": "Perspective drawing",
-    "meaning": "A view from one position, with parallel lines meeting at a vanishing point. It looks real but cannot be scaled.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "A view from one position, with lines that run away from the viewer meeting at a vanishing point. It looks real but cannot be scaled.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "post-occupancy-evaluation",
     "term": "Post-occupancy evaluation",
     "meaning": "A study after move-in that checks how well a space performs against its goals.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 31, Post-Occupancy Evaluations",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "precedent-study",
+    "term": "Precedent study",
+    "meaning": "A look at how earlier projects solved a similar problem, to learn what may fit the new one.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Precedent Studies",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "preliminary-review",
     "term": "Preliminary review",
     "meaning": "An early meeting or exchange with code officials to confirm how the code applies before the design is developed.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "502-503",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "presentation-board",
@@ -645,64 +2401,230 @@
     "id": "primary-circulation",
     "term": "Primary circulation",
     "meaning": "The main path on a floor, shared by everyone going to the elevators and exits.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "primary-space",
     "term": "Primary space",
     "meaning": "A space essential to a historic building's character, often public or finely detailed.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "program-validation",
     "term": "Program validation",
     "meaning": "Testing a program's uses, areas, relationships and budget before design relies on them.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; p. 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Programming",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "programming",
     "term": "Programming",
     "meaning": "The work of finding out what a project must achieve and provide, done before design.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Programming",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "proportion",
+    "term": "Proportion",
+    "meaning": "How well the sizes of the parts of something suit each other and the whole.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Proportion",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "Scale compares a thing with something of known size, such as a person."
+  },
+  {
+    "id": "protruding-object",
+    "term": "Protruding object",
+    "meaning": "Something fixed to a wall, post or ceiling that reaches into the path where people walk, often too high for a cane to find.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 3: Protruding Objects (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-protruding-objects/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "proxemics",
+    "term": "Proxemics",
+    "meaning": "The study of how much distance people keep between them, and how that changes with the situation and the culture.",
+    "contrast": "Territoriality, the claiming of a place, is a related idea. Some books treat it as part of proxemics.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "qualitative-data",
     "term": "Qualitative data",
     "meaning": "Information about meaning, such as goals, values and opinions.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 12",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "quantitative-data",
     "term": "Quantitative data",
     "meaning": "Information that is counted or measured, such as staff numbers or room use.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 12",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "reference-standard",
     "term": "Reference standard",
     "meaning": "A document of test methods or requirements that becomes enforceable when an adopted code calls for it.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 102.4, printed page 1-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "reflected-ceiling-plan",
     "term": "Reflected ceiling plan",
     "meaning": "A plan of the ceiling that shows its layout, lights, exit signs, and similar items overhead.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 3-120-10 Interior Design, 16 May 2018, Change 3 (superseded edition, used for general practice)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_3_120_10_2018_c3.pdf",
+        "page": "PDF p. 29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "regulatory-sign",
+    "term": "Regulatory sign",
+    "meaning": "A sign that says what is or is not allowed, or gives safety information.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "rendering",
     "term": "Rendering",
     "meaning": "A finished image of something not yet built, most often a color perspective.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, perspective drawings and renderings",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "rentable-area",
@@ -712,25 +2634,108 @@
     "status": "needs_review"
   },
   {
+    "id": "rhythm",
+    "term": "Rhythm",
+    "meaning": "Repeated or gradually changing elements that lead the eye along.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Rhythm",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "room-corner-test",
+    "term": "Room corner test",
+    "meaning": "A fire test of a wall or ceiling finish, mounted as it will be used, in the corner of a full-size room.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "436-439",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 803.1.1 and 803.5.1, printed pages 8-1 and 8-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
     "id": "scale",
     "term": "Scale",
     "meaning": "The size of something compared with a known reference, often the human body.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 4.6"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "secondary-circulation",
     "term": "Secondary circulation",
     "meaning": "The smaller aisles that take a person from the main path to one desk or room.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 40",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "section",
     "term": "Section",
     "meaning": "A view made by cutting through a space vertically to show heights and vertical relationships.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, sections",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings: Sections",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "shop-drawings",
@@ -743,106 +2748,526 @@
     "id": "simultaneous-contrast",
     "term": "Simultaneous contrast",
     "meaning": "A change in how a color looks because of the color around it. A gray looks lighter on black than on white.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "single-attribute-label",
     "term": "Single-attribute label",
     "meaning": "A label that covers one environmental issue or one stage of a product's life.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Introduction to Ecolabels and Standards for Greener Products",
+        "url": "https://www.epa.gov/greenerproducts/introduction-ecolabels-and-standards-greener-products",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "site-inventory",
     "term": "Site inventory",
     "meaning": "A record of the existing features and limits of a site, made before any design decision.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 3, Building Siting, pages 38-41 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis and Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "slip-resistance",
+    "term": "Slip resistance",
+    "meaning": "How much grip a floor gives, so that people can walk on it without slipping. Water, grease, slope and cleaning all change it.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "454",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "463-464",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "solar-orientation",
     "term": "Solar orientation",
     "meaning": "The direction a building side or window faces relative to the path of the sun.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "stacking-diagram",
     "term": "Stacking diagram",
     "meaning": "A diagram that assigns groups or functions to floors and shows how they relate vertically.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4.2, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "structural-bay",
     "term": "Structural bay",
     "meaning": "The area between columns. Its size influences where workstations and aisles can go.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Space Acquisition and Planning Guidelines, EPA Facilities Manual, Volume 1 (US EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "page": "p. 33",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "study-model",
+    "term": "Study model",
+    "meaning": "A small, rough model that a designer uses to study a space in three dimensions.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Models",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "A presentation model is detailed and finished. It shows a design that is settled."
+  },
+  {
+    "id": "study-period",
+    "term": "Study period",
+    "meaning": "The number of years over which you compare the costs of two or more choices. It must be the same for each choice.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 18, Life-Cycle Cost Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "U.S. Department of Energy, Guidance on Life-Cycle Cost Analysis",
+        "url": "https://www.energy.gov/sites/prod/files/2013/10/f3/lcc_guide_05.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "sustainability",
+    "term": "Sustainability",
+    "meaning": "Meeting present needs without harming the ability of later generations to meet theirs, across the environment, society and the economy.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Learn About Sustainability (U.S. Environmental Protection Agency)",
+        "url": "https://www.epa.gov/sustainability/learn-about-sustainability",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "526",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "tactile-sign",
     "term": "Tactile sign",
-    "meaning": "A sign with raised characters repeated in braille, used to identify permanent rooms.",
-    "sources": [],
-    "status": "needs_review"
+    "meaning": "A sign with raised characters repeated in braille, mainly used to identify permanent rooms.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 7: Signs (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "task-light",
     "term": "Task light",
     "meaning": "Light placed at the work itself, so the whole room does not need the higher level.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, May 2024 (GSA)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "PDF p. 224",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "territoriality",
+    "term": "Territoriality",
+    "meaning": "The need of people and groups to claim a space as their own and to control who enters it.",
+    "contrast": "Proxemics is about the distance between people. Territoriality is about whose place it is.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Territoriality",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "test-fit",
+    "term": "Test fit",
+    "meaning": "An early plan that shows whether a program fits in a certain space, before anyone signs a lease or develops a design.",
+    "contrast": "A test fit answers \"can it work here?\" It is not the finished plan.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Request for Lease Proposals template R100, June 2025 (GSA)",
+        "url": "https://www.gsa.gov/system/files/Global%20Request%20for%20Lease%20Proposal%20(RLP)%20Template%20R100%20(June%202025).pdf",
+        "page": "p. 9, section 2.01",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "third-party-certification",
+    "term": "Third-party certification",
+    "meaning": "A check of a product by an independent organization that neither makes nor sells it.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA, Frequent Questions for Consumers about the Formaldehyde Standards for Composite Wood Products Act",
+        "url": "https://www.epa.gov/formaldehyde/frequent-questions-consumers-about-formaldehyde-standards-composite-wood-products-act",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Environmental Product Declarations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "travel-distance",
+    "term": "Travel distance",
+    "meaning": "How far a person walks from the farthest point of a space to the entrance of the nearest exit, along the path that people can use.",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1017.3, printed page 10-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "The common path of travel is the first part of it, before a person has two ways to go."
   },
   {
     "id": "turning-space",
     "term": "Turning space",
     "meaning": "Clear floor area, shaped as a circle or a T, that lets a wheelchair user turn around.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (ADA.gov)",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "page": "section 304.3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ICC A117.1-2017 Accessible and Usable Buildings and Facilities, publisher's sample pages (International Code Council)",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "page": "section 304.3, printed pages 10-11",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "universal-design",
     "term": "Universal design",
     "meaning": "Design meant to be usable by all people, whatever their age or ability, without separate versions. It is voluntary.",
     "contrast": "Accessible design meets a legal minimum. Universal design goes further.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "usable-area",
+    "term": "Usable area",
+    "meaning": "The space one occupant has for its own use: its rooms, the paths between them and its interior walls. Shared lobbies, stairs and shafts are left out.",
+    "contrast": "Net area is only the listed rooms. Gross area is the whole building.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.2.2, p. 32)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Usable Area, p. 21)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "variance",
+    "term": "Variance",
+    "meaning": "Permission to depart from a zoning rule because the rule causes a real hardship on one property. The owner applies for it, and neighbors can often speak at a public hearing.",
+    "contrast": "It is an exception for one property. Rezoning changes the rules for the land itself.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "vertical-circulation",
     "term": "Vertical circulation",
     "meaning": "Stairs, elevators and escalators that link floors and affect where functions are stacked.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "visioning",
     "term": "Visioning",
     "meaning": "A guided session that defines an organization's current state and the future it wants.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 16",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "visual-weight",
+    "term": "Visual weight",
+    "meaning": "How strongly an object draws the eye. Large, dark, bright, textured or unusual things feel heavier than small, plain ones.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Balance",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "contrast": "It is about how things look, not what they weigh."
   },
   {
     "id": "vocs",
     "term": "VOCs",
     "meaning": "Volatile organic compounds: chemicals that some products give off as gases, which can affect indoor air and health.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and Health (U.S. General Services Administration)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA, Volatile Organic Compounds' Impact on Indoor Air Quality",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Volatile Organic Compounds' Impact on Indoor Air Quality (US EPA)",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "wayfinding",
     "term": "Wayfinding",
     "meaning": "The full set of cues, including layout, landmarks, finishes and signs, that helps people move through a place.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 6-7",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "wellness",
+    "term": "Wellness",
+    "meaning": "A state of good physical, mental and social health, which interiors can support but not guarantee.",
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and Health (U.S. General Services Administration)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "wet-column",
+    "term": "Wet column",
+    "meaning": "A structural column away from the core with water and drain pipes beside it, so that a tenant can connect a sink there.",
+    "contrast": "An ordinary column carries weight only.",
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   },
   {
     "id": "zoning",
     "term": "Zoning",
     "meaning": "Local law that controls how land is used and can set density, setbacks, height, and parking.",
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, pages 4-8 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
   }
 ]
