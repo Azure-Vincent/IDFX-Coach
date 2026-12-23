@@ -1,13 +1,14 @@
 // Writes what a Beginner reviewer may see of a nine-part lesson, with the answers in a separate folder.
-// node scripts/review-packet.mjs L-EC.3.3 <folder outside the repository>
+// node scripts/review-packet.mjs L-EC.3.3 <folder outside the repository>   (DRAFT=folder of proposed glossary entries, as in check-content)
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { chromium } from 'playwright-core'
 const [id, out] = process.argv.slice(2)
 const all = d => readdirSync(`content/${d}`).filter(f => f.endsWith('.json')).flatMap(f => JSON.parse(readFileSync(`content/${d}/${f}`)))
-const l = all('lessons').find(x => x.id === id), qs = new Map(all('questions').map(q => [q.id, q])), words = JSON.parse(readFileSync('content/glossary.json'))
+const l = all('lessons').find(x => x.id === id), qs = new Map(all('questions').map(q => [q.id, q])), words = [...JSON.parse(readFileSync('content/glossary.json')), ...(process.env.DRAFT ? readdirSync(process.env.DRAFT).filter(f => f.endsWith('.json')).flatMap(f => JSON.parse(readFileSync(join(process.env.DRAFT, f)))) : [])]
 if (!l?.bigIdea || !out) { console.error('Give the id of a nine-part lesson and a folder'); process.exit(1) }
-const used = new Set(), plain = t => t.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, w, shown) => { used.add(w); return shown ?? words.find(x => x.id === w).term.toLowerCase() })
+const inSentence = t => /[A-Z]/.test(t.replace(/\s*\(.*\)/, '').slice(1)) ? t.replace(/\s*\(.*\)/, '') : t.replace(/\s*\(.*\)/, '').toLowerCase()
+const used = new Set(), plain = t => t.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, w, shown) => { used.add(w); return shown ?? inSentence(words.find(x => x.id === w).term) })
 const example = e => `${e.situation}\n\n${e.steps.map((s, i) => `${i + 1}. ${s.do} Why: ${s.why}`).join('\n')}\n\nResult: ${e.result}`
 const x = l.exam
 let text = `# ${l.title}\n\n## Why it matters\n${l.why}\n\n## The big idea\n${l.bigIdea}\n\n## Explanation\n${l.explain.map(p => `### ${p.heading}\n${p.markdown}`).join('\n\n')}\n\n${l.picture ? `## Picture it\nSee picture.png. ${l.picture.caption}\n\n` : ''}## Worked example\n${example(l.example)}\n\n## Now you try\n${l.tryIt.problem}\n\n## On the exam\n${x.tested}\n\nClue words:\n${x.clues.map(c => `- ${c}`).join('\n')}\n\nCommon trap: ${x.trap}\n\nMemorize: ${x.memorize}\n\nLook up: ${x.lookUp}\n\n## Remember this\n${l.takeaways.map(c => `- ${c}`).join('\n')}\n\n## Button: Explain it more simply\n${l.simpler}\n\n## Button: Show another example\n${example(l.another)}\n${l.editionNote ? `\n## Edition note\n${l.editionNote}\n` : ''}`

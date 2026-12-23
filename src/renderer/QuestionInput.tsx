@@ -57,7 +57,7 @@ export function QuestionInput({ question: q, item, src, locked, onChange }: Prop
     const word = (t: Target) => !graded ? '' : t.id === q.answer.targetId ? (item.correct ? 'Right' : 'Right answer') : t.id === r.targetId ? 'Wrong' : ''
     return <>
       <ExhibitImage exhibit={e} src={src}>{e.targets!.map(t =>
-        <button key={t.id} type="button" className={`zone${mark(t.id === q.answer.targetId, t.id === r.targetId)}`} style={at(e, t)} aria-pressed={r.targetId === t.id} aria-label={t.label + (word(t) && `, ${word(t).toLowerCase()}`)} disabled={locked}
+        <button key={t.id} type="button" className={`zone${roomy(e, t) ? ' see' : ''}${mark(t.id === q.answer.targetId, t.id === r.targetId)}`} style={at(e, t)} aria-pressed={r.targetId === t.id} aria-label={t.label + (word(t) && `, ${word(t).toLowerCase()}`)} disabled={locked}
           onClick={() => onChange({ targetId: t.id })}><span aria-hidden="true">{t.id}</span></button>)}<Tags e={e} word={word} /></ExhibitImage>
       <p className="say" role="status">{graded ? (item.correct ? `Right: ${label(r.targetId)}.` : `You chose ${label(r.targetId)}. Right answer: ${label(q.answer.targetId)}.`)
         : r.targetId ? `${label(r.targetId)} selected.` : 'Select one zone. With the keyboard, press Tab to move and Enter to select.'}</p></>
@@ -65,6 +65,9 @@ export function QuestionInput({ question: q, item, src, locked, onChange }: Prop
 
   return <DragPlace q={q} exhibit={e} src={src} locked={locked} graded={graded} placed={r.placements ?? {}} onChange={p => onChange({ placements: p })} />
 }
+
+/** A large zone lets the drawing show through, with its letter in the corner, because there may be words under it. */
+const roomy = (e: Exhibit, { shape: s }: Target) => s.w * 700 / e.width >= 80 && s.h * 700 / e.width >= 36
 
 type Box = Target['shape']
 const hits = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h

@@ -39,3 +39,9 @@ export function parseMarkdown(source: string): Block[] {
   }
   return blocks.map(b => b.type === 'p' ? { type: 'p', children: parseInline(b.text) } : { ...b, items: b.items.map(parseInline) })
 }
+
+/** A glossary term as it reads inside a sentence: "Occupant load" becomes "occupant load", but "PCBs" and names keep their capitals. */
+export const inSentence = (term: string) => {
+  const t = term.replace(/\s*\(.*\)/, '')
+  return /[A-Z]/.test(t.slice(1)) ? t : t.toLowerCase()
+}

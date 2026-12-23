@@ -1,3 +1,4 @@
+import { inSentence } from '../../core/markdown'
 import { createContext, useContext, useId, useRef } from 'react'
 import type { GlossaryTerm } from '../../core/types'
 
@@ -7,7 +8,7 @@ export const Glossary = createContext<GlossaryTerm[]>([])
 export function Term({ id, text }: { id: string; text?: string }) {
   const t = useContext(Glossary).find(g => g.id === id), box = useRef<HTMLSpanElement>(null), name = useId()
   const later = useRef<ReturnType<typeof setTimeout>>(undefined)
-  const words = text ?? t?.term.replace(/\s*\(.*\)/, '').toLowerCase() ?? id.replaceAll('-', ' ')
+  const words = text ?? (t && inSentence(t.term)) ?? id.replaceAll('-', ' ')
   if (!t) return <>{words}</>
   const show = () => { clearTimeout(later.current); if (box.current?.isConnected && !box.current.matches(':popover-open')) box.current.showPopover() }
   const hide = () => { clearTimeout(later.current); if (box.current?.matches(':popover-open')) box.current.hidePopover() }

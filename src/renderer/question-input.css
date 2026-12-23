@@ -51,6 +51,11 @@
 /* Graded: outline, ground and a word */
 .zone.right{border:3px solid #0f5c56;background:#c3ddd7}.zone.wrong{border:3px dotted #96320f;background:#f7e4dc}
 .zone.wrong[aria-pressed=true]>span{background:#96320f}
+.zone.see,.zone.see:disabled{place-items:start;background:none}.zone.see:hover:enabled,.zone.see[aria-pressed=true]{background:rgb(15 92 86/.1)}
+.zone.see[aria-pressed=true]{border-width:4px}
+.zone.see>span{min-width:1.3em;padding:0 .15em;background:#dfebe8}
+.zone.see[aria-pressed=true]>span,.zone.see.right>span{background:#0f5c56;color:#fff}
+.zone.see.right{border-width:4px;background:rgb(15 92 86/.1)}.zone.see.wrong{border-width:4px;background:rgb(150 50 15/.08)}.zone.see.wrong>span{background:#96320f;color:#fff}
 .verdict{position:absolute;pointer-events:none}
 .verdict b{position:absolute;bottom:100%;left:0;padding:.1em .4em;background:#0f5c56;color:#fff;font-size:clamp(.6875rem,1.8cqw,.8125rem);line-height:1.3;white-space:nowrap}
 .verdict.no b{background:#96320f}.verdict.below b{bottom:auto;top:100%}.verdict.end b{left:auto;right:0}

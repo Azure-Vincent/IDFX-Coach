@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { parseInline, parseMarkdown } from '../src/core/markdown'
+import { inSentence, parseInline, parseMarkdown } from '../src/core/markdown'
 
 const strong = (...children: unknown[]) => ({ style: 'strong', children }), em = (...children: unknown[]) => ({ style: 'em', children })
 
@@ -34,4 +34,7 @@ describe('blocks', () => {
 it('reads glossary links, alone and inside other text', () => {
   expect(parseInline('the [[net-area]] or **big** [[gross-area|Gross]].')).toEqual(['the ', { term: 'net-area' }, ' or ', { style: 'strong', children: ['big'] }, ' ', { term: 'gross-area', text: 'Gross' }, '.'])
   expect(parseInline('[[Not a term]]')).toEqual(['[[Not a term]]'])
+})
+it('writes a term as it reads inside a sentence', () => {
+  expect(['Occupant load', 'PCBs', 'Americans with Disabilities Act (ADA)', 'Construction type (IBC)'].map(inSentence)).toEqual(['occupant load', 'PCBs', 'Americans with Disabilities Act', 'construction type'])
 })

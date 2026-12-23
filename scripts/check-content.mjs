@@ -115,6 +115,7 @@ for (const { x: l, f } of lessons) {
   }
   for (const t of l.newTerms) if (!text.explanation.includes(`[[${t}`)) err(`new term "${t}" is not linked in the explanation`)
   for (const p of l.prerequisites) if (!lessons.some(x => x.x.id === p.lessonId)) (draft ? warn : err)(`unknown lesson ${p.lessonId}`)
+  for (const [part, t] of Object.entries(text)) for (const m of t.matchAll(/(?:^|[.!?:]\s|^- |^\d+\. )\**\[\[([^\]|]*)\]\]/gm)) warn(`"${m[1]}" starts a sentence in "${part}": write [[${m[1]}|Shown with a capital]]`)
   const n = words(text.explanation)
   if (n > 520) warn(`explanation has ${n} words`)
   for (const s of Object.values(text).join('\n').split(/(?<=[.!?]"?)\s+|\n/)) if (words(s) > 28) warn(`long sentence: "${s.slice(0, 60)}"`)
