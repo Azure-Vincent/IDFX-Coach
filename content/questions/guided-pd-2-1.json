@@ -1,0 +1,406 @@
+[
+  {
+    "id": "PD-5101",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A canteen beside a toll road seems badly laid out. The designer spends two mornings watching drivers move through it. What can watching alone not show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which way most drivers turn after paying",
+        "rationale": "This is an action. An observer can see it."
+      },
+      {
+        "id": "b",
+        "text": "Where the line blocks the way to the coffee",
+        "rationale": "This is visible, and it can be marked on the plan."
+      },
+      {
+        "id": "c",
+        "text": "How many drivers carry a tray in one hand",
+        "rationale": "This can be seen and counted while watching."
+      },
+      {
+        "id": "d",
+        "text": "Why many drivers eat in their trucks",
+        "rationale": "The action can be seen, but the reason is in the drivers' heads. Someone has to ask."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Watching is strong on what people do and weak on why they do it. To learn the reason, add a few short interviews.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5102",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "Students complain about long waits at a university parcel window. The records in the chart are from a typical day. You can watch the window for one hour to find out what slows it down. Click the hour to watch.",
+    "exhibit": {
+      "file": "exhibits/guided-pd21-parcel.svg",
+      "width": 700,
+      "height": 415,
+      "alt": "Bar chart for a university parcel window, with four hours of one day. A, 9 to 10 a.m.: 20 visitors, average wait 2 minutes. B, 12 to 1 p.m.: 60 visitors, average wait 4 minutes. C, 2 to 3 p.m.: 35 visitors, average wait 3 minutes. D, 4 to 5 p.m.: 25 visitors, average wait 13 minutes.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Hour A, 9 to 10 a.m.",
+          "shape": {
+            "x": 50,
+            "y": 338,
+            "w": 140,
+            "h": 60
+          },
+          "rationale": "The wait is short here, so the cause of long waits is unlikely to show."
+        },
+        {
+          "id": "B",
+          "label": "Hour B, 12 to 1 p.m.",
+          "shape": {
+            "x": 208,
+            "y": 338,
+            "w": 140,
+            "h": 60
+          },
+          "rationale": "This is the busiest hour, but the wait is only 4 minutes. A crowd is not the cause."
+        },
+        {
+          "id": "C",
+          "label": "Hour C, 2 to 3 p.m.",
+          "shape": {
+            "x": 366,
+            "y": 338,
+            "w": 140,
+            "h": 60
+          },
+          "rationale": "More people come than in hour D, and still they wait only 3 minutes."
+        },
+        {
+          "id": "D",
+          "label": "Hour D, 4 to 5 p.m.",
+          "shape": {
+            "x": 524,
+            "y": 338,
+            "w": 140,
+            "h": 60
+          },
+          "rationale": "Few visitors but the longest wait. Something other than the crowd slows the window here."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "The question is about waiting, not about crowds. The numbers show when the trouble happens. Watching then can show what happens, such as a truck delivery or a staff change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 12",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "pp. 58-60",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5103",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A skating club wants to ask all its members about the changing room. The draft questionnaire has one item: \"Do you agree that our cramped changing room must grow?\" What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Send it as it is, because it is short and clear",
+        "rationale": "It is short, but it tells people what to answer. The result cannot be trusted."
+      },
+      {
+        "id": "b",
+        "text": "Ask how well the room works for them, and what goes wrong there",
+        "rationale": "The words leave every answer open, and the replies show what to fix."
+      },
+      {
+        "id": "c",
+        "text": "Send it as it is, but only to members who have complained",
+        "rationale": "Now both the question and the choice of people push toward yes."
+      },
+      {
+        "id": "d",
+        "text": "Drop the questionnaire, and count the lockers in the room",
+        "rationale": "A count of lockers does not show what the members find difficult."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "\"Cramped\" and \"must grow\" suggest the answer. A fair question does not. Ask openly first. The trouble may be the benches or the timetable and not the size.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "A Catalog of Biases in Questionnaires (Preventing Chronic Disease, CDC)",
+        "page": "Types of Bias in Question Design, Leading questions",
+        "edition": "2005",
+        "url": "https://www.cdc.gov/pcd/issues/2005/jan/04_0050.htm",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5104",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A mountain guides' office has 45 guides. They are out on tours all week and return at different times. You have five short questions about storing ropes and skis. Which method fits best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A short questionnaire that you first try out on a few guides",
+        "rationale": "It reaches many people at different times with the same questions, and the trial finds unclear wording."
+      },
+      {
+        "id": "b",
+        "text": "A two-hour talk with each of the 45 guides, one after another",
+        "rationale": "This would take 90 hours for five short questions."
+      },
+      {
+        "id": "c",
+        "text": "A single group talk on Wednesday at noon",
+        "rationale": "Most guides are on tour then, so you hear only from those who are not."
+      },
+      {
+        "id": "d",
+        "text": "One day of watching the empty storage room",
+        "rationale": "The guides are away, so there is nobody to watch."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Many people, few questions and different hours point to a questionnaire. Try it first, because you will not be there to explain a question that people read in the wrong way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, pp. B.2 and B.3",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5105",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "The staff of a coin-grading room say that they use the magnifier station \"all day\". The log of the machine shows 40 minutes a day. The owner wants to remove the station and gain space. What do you advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove it, because the log is a fact and the staff only have an opinion",
+        "rationale": "The log gives the time of use. It does not show what the staff do there when the machine is off."
+      },
+      {
+        "id": "b",
+        "text": "Keep it, because the staff know their own work best",
+        "rationale": "People often misjudge time. Their word alone does not settle it."
+      },
+      {
+        "id": "c",
+        "text": "Split the difference, and keep a station that is half as large",
+        "rationale": "This picks a size without knowing what the station is for."
+      },
+      {
+        "id": "d",
+        "text": "Watch the station for a day, and ask about each use before you decide",
+        "rationale": "The two facts disagree, so go and see what the log and the staff each leave out."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "When counts and words disagree, do not choose a side. The gap is a clue. The staff may use the station for its lamp or its table while the magnifier is off.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 12",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 26",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5106",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "The office of a flea market will test a new stall layout in 10 of its 40 rows. In a year, it wants to say honestly whether the layout raised sales. What should it record?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sales in the 10 new rows and in similar old rows, before and after the change",
+        "rationale": "The old rows show what would have happened anyway."
+      },
+      {
+        "id": "b",
+        "text": "Sales in the 10 new rows, starting on the day they open",
+        "rationale": "There is no figure from before and nothing to compare with."
+      },
+      {
+        "id": "c",
+        "text": "The opinion of all the sellers in the 10 new rows, collected once at the end of the year",
+        "rationale": "Opinions are useful, but they do not measure sales."
+      },
+      {
+        "id": "d",
+        "text": "Total sales of the whole market this year and next year",
+        "rationale": "Weather, prices or a new road could change the total. The layout would be hidden in it."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The question asks \"how much\", so count. The claim is about a change, so you need figures from before and a similar group that stays the same.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 23",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

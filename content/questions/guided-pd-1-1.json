@@ -1,0 +1,402 @@
+[
+  {
+    "id": "PD-4101",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A designer is sorting four jobs by how tough the furniture must be. Which job most clearly calls for institutional furniture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The reception area of a small accounting firm",
+        "rationale": "Reception areas see long daily use but not abuse. Contract furniture is made for that."
+      },
+      {
+        "id": "b",
+        "text": "The public waiting hall of a city hospital",
+        "rationale": "Large numbers of people use it, under stress and at every hour. Institutional furniture is built for heavy use and even abuse."
+      },
+      {
+        "id": "c",
+        "text": "The living room of a private apartment",
+        "rationale": "A home is where lighter residential furniture usually belongs."
+      },
+      {
+        "id": "d",
+        "text": "The private office of one attorney",
+        "rationale": "One person using a room in office hours is ordinary contract use."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Ask who uses the seat, how many hours a day, and how roughly. Home, office and hospital use lead to three different levels of sturdiness.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.1",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4102",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A stationery chain is opening a shop. You have its brand guide and four notes from your review. Place the right action on each note.",
+    "exhibit": {
+      "file": "exhibits/guided-pd11-notes.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "Four boxes, each a note about a new stationery shop, with an empty space for an action. Note 1: the brand guide gives the exact logo file and size. Note 2: the brand guide draws an aisle narrower than the local code allows. Note 3: the guide shows white cloth stools at the ink-testing table. Note 4: the guide says nothing about the staff break room.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Note 1",
+          "shape": {
+            "x": 45,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "An exact logo rule protects recognition and harms nobody, so it is followed as given."
+        },
+        {
+          "id": "2",
+          "label": "Note 2",
+          "shape": {
+            "x": 375,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "A brand rule cannot override the code. The aisle must be made wide enough."
+        },
+        {
+          "id": "3",
+          "label": "Note 3",
+          "shape": {
+            "x": 45,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "The rule is legal but does not suit the use. Offer a finish that cleans well, and let the chain approve it."
+        },
+        {
+          "id": "4",
+          "label": "Note 4",
+          "shape": {
+            "x": 375,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "With no rule to follow, the people who use the room are the best guide."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "use",
+          "label": "Plan it from how staff use it"
+        },
+        {
+          "id": "ask",
+          "label": "Propose a tougher finish"
+        },
+        {
+          "id": "exact",
+          "label": "Follow it as written"
+        },
+        {
+          "id": "code",
+          "label": "Change it to meet the law"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "exact": "1",
+        "code": "2",
+        "ask": "3",
+        "use": "4"
+      }
+    },
+    "explanation": "Take the rules in order. Law and code come first. Exact identity rules are followed. A rule that fails in use is changed only with the brand owner's approval. Where the guide is silent, study the use.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, pp. B.8-B.10",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4103",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A charity lends wheelchairs. Its brand guide fixes a bright purple front desk. You find the purple ugly. The desk can be wiped, meets the code and suits the people who use it. What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Build the desk in the purple that the guide gives",
+        "rationale": "It is an identity rule, and nothing in the real use speaks against it."
+      },
+      {
+        "id": "b",
+        "text": "Offer a calmer purple, and ask the charity to approve it",
+        "rationale": "You ask for a change when a rule fails in use. This one only fails your own taste."
+      },
+      {
+        "id": "c",
+        "text": "Build it in a calmer purple, and mention this at the opening",
+        "rationale": "The rule is broken without approval, and the desk may have to be replaced."
+      },
+      {
+        "id": "d",
+        "text": "Keep the purple, but only on the side that faces the staff",
+        "rationale": "Visitors no longer see it, so the rule cannot do its job."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Test a brand rule against the law and against the real use. If it passes both, follow it. Your own taste is not one of the tests. People recognize the charity by that color.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4104",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "You are fitting out a franchised photo studio. The franchise standards name one vinyl floor, but the maker has stopped producing it. The local owner says, \"Pick anything, I am paying.\" What do you do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Find a floor with the same look and performance, and ask the franchise to approve it",
+        "rationale": "The rule had a purpose. A close match keeps it, and the owner of the standard gives the approval."
+      },
+      {
+        "id": "b",
+        "text": "Choose the least costly floor in the same color, because the local owner is paying",
+        "rationale": "Color is only part of what the standard fixed. The local owner also cannot waive the franchise's rule."
+      },
+      {
+        "id": "c",
+        "text": "Keep the old product name on the drawings, and let the contractor find something",
+        "rationale": "This hands a brand decision to someone who does not know why the floor was named."
+      },
+      {
+        "id": "d",
+        "text": "Choose a floor that suits the local owner's own taste, because the rule is now out of date",
+        "rationale": "One missing product does not cancel the standard. It only means the choice needs a new approval."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Separate the product from its purpose. The product is gone, but the reasons for it remain: a certain look and a certain performance. Propose an equal and send it to whoever owns the standard.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4105",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A firm of six architects needs eight chairs for its client meeting room. Adults use the room for several hours on most working days. Which chairs fit best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Residential dining chairs, because the group is small",
+        "rationale": "The group is small, but the chairs are in use for hours on most days. Light household chairs may loosen early."
+      },
+      {
+        "id": "b",
+        "text": "Institutional chairs made for a hospital emergency room",
+        "rationale": "These resist abuse that nobody expects here, and they may feel cold in a meeting with clients."
+      },
+      {
+        "id": "c",
+        "text": "Contract chairs made for daily office use",
+        "rationale": "Long, ordinary use by adults without abuse is what contract furniture is made for."
+      },
+      {
+        "id": "d",
+        "text": "Residential chairs, with thicker seat pads added",
+        "rationale": "A pad changes the comfort. The light frame under it stays the same."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Judge hours and treatment, not only the number of people. Regular office use without rough treatment points to the middle level, contract furniture.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.1",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4106",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A toy chain is opening a shop inside a children's hospital. The chain's guide asks for cloth floor cushions that children climb on. The hospital wipes every public surface each day with its own disinfectant. What should you do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Find covers in the chain's colors that withstand that disinfectant, and ask for approval",
+        "rationale": "This starts from the hardest condition and still leaves room for the brand."
+      },
+      {
+        "id": "b",
+        "text": "Follow the chain's guide, because the shop belongs to the retail sector",
+        "rationale": "The label \"retail\" hides the real setting. The cushions are used and cleaned in a hospital."
+      },
+      {
+        "id": "c",
+        "text": "Use the plain gray seating of the hospital, and leave the chain's colors out of the shop",
+        "rationale": "This solves cleaning but removes the look that the chain is paying for, before any other option is tried."
+      },
+      {
+        "id": "d",
+        "text": "Keep the cloth cushions, and ask the shop to wash the covers once a week",
+        "rationale": "The hospital cleans every day. A weekly wash does not meet the rule of the building."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The shop sits in two sectors at once. The daily disinfectant is the condition a cover cannot escape, so test it first. The chain's colors can then be carried by a material that passes, with the chain's approval.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.1",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

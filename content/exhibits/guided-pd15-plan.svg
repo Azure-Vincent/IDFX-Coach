@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 425" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="425" fill="#fff"/>
+<rect x="30" y="20" width="640" height="370" fill="#fff" stroke="#1d2624" stroke-width="5"/>
+<g fill="#f4f6f5" stroke="#1d2624" stroke-width="3"><rect x="30" y="20" width="130" height="150"/><rect x="160" y="20" width="130" height="150"/><rect x="290" y="20" width="130" height="150"/><rect x="290" y="250" width="380" height="140"/></g>
+<rect x="420" y="20" width="250" height="150" fill="#dfebe8" stroke="#1d2624" stroke-width="3"/>
+<g text-anchor="middle"><text x="95" y="90">Practice</text><text x="225" y="90">Practice</text><text x="355" y="90">Practice</text><text x="545" y="75" font-size="18" font-weight="600">Recital hall</text><text x="480" y="325">Teachers' offices</text><text x="90" y="330" font-size="17" font-weight="600">Lobby</text><text x="160" y="412">Entrance</text></g>
+<rect x="125" y="386" width="70" height="8" fill="#fff"/><rect x="460" y="166" width="70" height="8" fill="#fff"/>
+<path d="M30 250 H60 M250 250 H290" stroke="#1d2624" stroke-width="5"/><path d="M60 250 H250" stroke="#7b8984" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M160 380 V210 H495 V150" fill="none" stroke="#0f5c56" stroke-width="5"/><path d="M485 152 L495 134 L505 152 Z" fill="#0f5c56"/>
+<path d="M560 186 h54 q12 22 -12 40 h-42 z" fill="#fff" stroke="#1d2624" stroke-width="2"/><text x="587" y="240" text-anchor="middle" font-size="14">Old piano</text><circle cx="232" cy="272" r="15" fill="#0f5c56"/><text x="232" y="278" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">1</text><circle cx="640" cy="206" r="15" fill="#0f5c56"/><text x="640" y="212" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">2</text><circle cx="160" cy="210" r="15" fill="#0f5c56"/><text x="160" y="216" text-anchor="middle" fill="#fff" font-weight="700" font-size="17">3</text>
+</svg>

@@ -1,0 +1,274 @@
+[
+  {
+    "id": "L-PD.1.4",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "title": "Accessible or universal?",
+    "minutes": 12,
+    "why": "A shop that sells clay is getting new sinks where customers wash their hands. The faucets on the drawing meet every legal rule. Even so, people with wet clay on both hands will struggle with the small handles, and so will small children. If you stop at the minimum, the sinks are legal and still hard to use. If you skip the minimum, the owner may have to rebuild.",
+    "bigIdea": "The law sets the least you must do for people with disabilities, and good design can go on to serve everyone.",
+    "newTerms": [
+      "accessible-design",
+      "ada",
+      "code-official",
+      "universal-design"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.1",
+        "reason": "It explains why law comes before a client's own rules."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Keep three things apart",
+        "markdown": "Words such as \"accessible\" and \"ADA\" are often mixed up. Ask who stands behind each one.\n\n1. **Federal law.** The [[ada]] is a civil rights law. It covers places open to the public, such as shops, and state and local government. New and altered workplaces, such as offices, warehouses and factories, must also meet its building standards, even if the public never enters. The sizes are in the 2010 ADA Standards. Religious organizations and true private clubs are outside the part of the ADA that covers businesses (Title III). The adopted building code can still apply to them.\n2. **The adopted building code.** A state or city adopts a code, often the International Building Code (IBC). Chapter 11 of the IBC says **what** must be accessible. It points to a standard, ICC A117.1, for **how** to build it. The [[code-official]], who enforces the code, checks your plans against it.\n3. **A design aim.** [[universal-design]] means one solution that as many people as possible can use, whatever their age, size or ability. No code requires it by name. The owner chooses it."
+      },
+      {
+        "heading": "Both legal layers count",
+        "markdown": "A project may have to meet the ADA and the adopted code. Where they differ, the stricter rule usually satisfies both. If it does not, look for a solution that meets each one, and ask the code official or the U.S. Access Board.\n\nA building permit does not prove that you meet the ADA. The code official checks the adopted code, not the federal law.\n\nThe ADA also reaches old buildings. A business open to the public must remove barriers when this is **readily achievable**, which means easy to do at little cost and effort. A local rule that spares old buildings does not cancel this duty."
+      },
+      {
+        "heading": "Accessible and universal are not the same",
+        "markdown": "[[accessible-design|Accessible design]] meets set requirements so that people with disabilities can use a place. Sometimes the result is a separate feature, such as a lift beside the stairs.\n\nUniversal design tries to remove the need for a separate feature. Everyone uses the same gentle slope. It also helps people whom the rules do not mention, such as a child, a traveler with bags, or someone who cannot read the language."
+      },
+      {
+        "heading": "What to look for",
+        "markdown": "Universal design has seven principles. A good solution:\n\n- works for people with different abilities (**equitable use**)\n- gives a choice of ways to use it (**flexibility in use**)\n- is easy to understand (**simple and intuitive use**)\n- gives information in more than one way (**perceptible information**)\n- keeps mistakes from causing harm (**tolerance for error**)\n- takes little effort, such as a door handle you can push down with an elbow (**low physical effort**)\n- leaves enough room (**size and space for approach and use**)"
+      },
+      {
+        "heading": "Work in this order",
+        "markdown": "First meet both legal layers. Then ask, \"Who could still have trouble here?\" Look for one change that helps them all. Never use the aim as proof of the minimum: a friendly idea can still have the wrong size."
+      }
+    ],
+    "example": {
+      "situation": "Customers of the clay shop try the clay at a table and then wash at a row of four sinks. You have three choices for the faucets. Choice 1 is a small push handle at each sink. It meets the ADA and the adopted code. Choice 2 keeps choice 1 and adds a fifth sink with a long lever handle and a sign, \"Easy use\". Choice 3 is a faucet at every sink that runs while hands are under it. Which one do you recommend?",
+      "steps": [
+        {
+          "do": "Check the legal layers first, for all three choices.",
+          "why": "No choice is worth comparing until it passes. Choice 1 passes. Choices 2 and 3 need the same check."
+        },
+        {
+          "do": "Ask what the law demands. In the 2010 ADA Standards, an accessible faucet must work with one hand, without a tight grip or a twist of the wrist. It may need 5 pounds of force at most.",
+          "why": "The Standards do not ask for a faucet that runs by itself. Some local, energy or green codes do, so check the adopted codes too. Here they do not, so choice 3 is a choice, not a duty."
+        },
+        {
+          "do": "Ask who still has trouble with choice 1.",
+          "why": "People with clay on both hands, and small children who find the handle hard to push. They are a large part of the shop's customers."
+        },
+        {
+          "do": "Look at choice 2.",
+          "why": "It helps some of them, but sends them to a different sink. That is a separate version."
+        },
+        {
+          "do": "Look at choice 3.",
+          "why": "Everyone uses the same faucet with almost no effort. The reach and the space at the sinks must still be checked."
+        }
+      ],
+      "result": "Recommend the faucets that run by themselves. The small handles lose because they stop at the minimum and leave out many of the shop's own customers. The extra sink loses because it separates people. Explain to the owner that these faucets are a design aim, while the size and height of the sinks are still a legal matter."
+    },
+    "tryIt": {
+      "problem": "You are reviewing a list for a new bridal shop that is open to the public. The town has adopted the IBC.\n\n1. At least one fitting room must be accessible under the ADA and the code.\n2. The owner wants all six fitting rooms to be large enough for a wheelchair, a wide gown and two helpers.\n3. The contractor says, \"The town approved our plans, so the ADA is done.\"\n4. The owner says, \"We have one accessible fitting room, so we can call the shop universal.\"\n\nFor each line, say whether it is a legal minimum, a design aim or a mistake. Correct the mistakes.",
+      "hints": [
+        "Ask who stands behind each line: the federal government, the town or the owner.",
+        "What does a town check when it approves plans? What does it not check?",
+        "Is a single special room the same as one solution for everyone?"
+      ],
+      "solution": [
+        "**Line 1** is a legal minimum. Both layers ask for accessible fitting rooms, and one is the least that a group of six may have.",
+        "**Line 2** is a design aim. No rule asks for six large rooms. The owner chooses it so that every bride gets the same choice of rooms.",
+        "**Line 3** is a mistake. The town checks its adopted code. Someone on the design side must still check the ADA.",
+        "**Line 4** is a mistake. One accessible room meets a minimum. It does not make the shop universal."
+      ],
+      "answer": "Line 1 is the minimum, line 2 is the aim, and lines 3 and 4 are mistakes. Build all six rooms large, check them against the ADA and the adopted code, and do not use the word \"universal\" to prove either one."
+    },
+    "exam": {
+      "tested": "You may be given a feature or a statement and asked what stands behind it, or which choice serves the most people. You may also be asked what to do when the ADA and the code differ.",
+      "clues": [
+        "\"Civil rights\" or \"federal\": the ADA.",
+        "\"Adopted\" or \"code official\": the building code.",
+        "\"Everyone\", \"same way\" or \"without a separate version\": universal design.",
+        "\"Existing building, no work planned\": the ADA may still apply."
+      ],
+      "trap": "Believing that an approved plan has been checked for the ADA. The code official reviews the adopted code only.",
+      "memorize": "Who stands behind each layer, the idea of the stricter rule, and the meaning of readily achievable.",
+      "lookUp": "Numbers and sizes, in the ADA Standards and in the adopted code with its accessibility standard. The two can give different sizes for the same item."
+    },
+    "takeaways": [
+      "The ADA is federal law, the building code is adopted locally, and universal design is a choice.",
+      "Meet both legal layers first. Where they differ, the stricter rule usually satisfies both.",
+      "Then look for one solution that nobody has to ask for."
+    ],
+    "simpler": "Picture a dinner for ten guests. One guest cannot eat nuts. The least you must do is give that guest a safe plate. That is the minimum, and it matters.\n\nNow think again. You could cook one meal without nuts that all ten people enjoy. Nobody has to ask, and nobody sits there with a different plate. A guest who dislikes nuts is happy too.\n\nThe first idea is like accessible design. The second is like universal design. You still have to check the second meal for nuts. Good wishes do not make it safe. In a building, the check is done against the federal law and the local code.",
+    "another": {
+      "situation": "A ski-rental shop is planning its counter. Customers sign forms, try on boots and pay there. Many are children, and some use a wheelchair or a sit-ski. Plan A is a 42 inch counter with a lower section at the far end. Plan B is one counter that is 36 inches high along its whole length. The owner prefers plan A, because \"the low part covers the law\". Which plan do you recommend?",
+      "steps": [
+        {
+          "do": "Find the legal minimum. The 2010 ADA Standards limit the accessible part of the counter to 36 inches high.",
+          "why": "For a customer who pulls up with the wheelchair side-on to the counter, that part must be at least 36 inches long, with clear floor beside it."
+        },
+        {
+          "do": "Check plan A. It can pass, if the low part is long enough, stays clear, and customers can both sign and pay there.",
+          "why": "Low ends often collect leaflets and card machines. A blocked section serves nobody."
+        },
+        {
+          "do": "Check plan B. The whole counter is within the height limit.",
+          "why": "Any place along it can serve any customer, if the floor in front is clear."
+        },
+        {
+          "do": "Ask who still has trouble with plan A.",
+          "why": "Many children cannot see over 42 inches. A family with one seated member is sent to the far end."
+        }
+      ],
+      "result": "Recommend plan B. It meets the ADA height everywhere and gives every customer the same service. Plan A loses because it is only the minimum, and it depends on staff to keep the low end clear. Check the adopted code too before you fix the height."
+    },
+    "editionNote": "The 2021 IBC points to the 2017 edition of ICC A117.1. The federal sizes are in the 2010 ADA Standards. Some sizes differ between the two, so a project checks both. A real project uses the code edition that its own city or state has adopted.",
+    "checkQuestionIds": [
+      "PD-4401",
+      "PD-4402",
+      "PD-4403"
+    ],
+    "laterCheckIds": [
+      "PD-4404",
+      "PD-4405",
+      "PD-4406"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1102.1",
+        "statement": "Buildings are made accessible by following the code and ICC A117.1.",
+        "confirmedIn": "2021 IBC, first printing, p. 11-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1110.14",
+        "statement": "At least 5 percent of fitting rooms of each type in each group, and never fewer than one, are accessible.",
+        "confirmedIn": "2021 IBC, first printing, p. 11-15",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA",
+        "edition": "2010",
+        "section": "904.4",
+        "statement": "An accessible part of a sales or service counter is 36 inches high at most. For a side approach it is at least 36 inches long.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA",
+        "edition": "2010",
+        "section": "309.4 and 606.4",
+        "statement": "The controls of an accessible faucet work with one hand, without tight grasping, pinching or twisting of the wrist, and need 5 pounds of force at most.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA",
+        "edition": "2010",
+        "section": "222.1",
+        "statement": "At least 5 percent of fitting rooms of each type in each group, and never fewer than one, are accessible.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "38-42",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "45-47",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Businesses That Are Open to the Public: ADA Title III (U.S. Department of Justice)",
+        "url": "https://www.ada.gov/topics/title-iii/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "322 and 327",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "53",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Update: A Primer for Small Business (U.S. Department of Justice)",
+        "url": "https://www.ada.gov/resources/title-iii-primer/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (U.S. Department of Justice)",
+        "page": "sections 222.1, 227.3, 309.4, 606.4 and 904.4",
+        "edition": "2010",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1102.1 and 1103.1, printed page 11-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1110.14, printed page 11-15",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

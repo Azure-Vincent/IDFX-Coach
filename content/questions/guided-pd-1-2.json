@@ -1,0 +1,330 @@
+[
+  {
+    "id": "PD-4201",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A potters' co-op needs lighting for its glazing room. Which way of working is evidence-based design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copy the lighting of a pottery studio that won a design award",
+        "rationale": "An award shows that a jury liked the studio. It does not show how well people work under the lamps."
+      },
+      {
+        "id": "b",
+        "text": "Ask the members to vote for the lamp they like best",
+        "rationale": "A vote records taste. It is useful, but it does not show which light helps with the task."
+      },
+      {
+        "id": "c",
+        "text": "Read reliable studies, check that they fit, and measure the result",
+        "rationale": "It starts from tested findings, checks the fit, and then checks what happened."
+      },
+      {
+        "id": "d",
+        "text": "Use the figures in the lamp maker's brochure, because they come from tests",
+        "rationale": "The maker gains from a good result. Its figures need an independent check."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Evidence-based design starts from strong findings. A careful designer also checks that they fit the people and tasks at hand, and looks at the result.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4202",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A ski school has two similar locker halls. Over the summer, hall A gets a new bench layout. Hall B stays as it was. Complaints about crowding are counted for each 1,000 visits, before and after. Hall A falls from 30 to 18. Hall B falls from 30 to 26. By how many complaints for each 1,000 visits did hall A improve beyond the change that happened anyway?",
+    "answer": {
+      "value": 8,
+      "unit": "complaints per 1,000 visits",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Drop in hall A: 30 - 18 = 12",
+      "Drop in the unchanged hall B: 30 - 26 = 4",
+      "Drop beyond the change that happened anyway: 12 - 4 = 8"
+    ],
+    "explanation": "Hall B shows what happened without a new layout, so its drop of 4 is taken away from hall A's drop of 12. An answer of 12 credits the layout with everything. The 8 is a sign that the layout helped. It is not proof, because the two halls may differ in other ways.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4203",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A family shelter wants rocking chairs for its quiet room. Four reliable, independent studies, each in several family shelters, found that parents said they felt calmer. What do you write in the proposal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Rocking chairs will calm the parents who stay here.\"",
+        "rationale": "This turns a finding from other places into a promise for this one."
+      },
+      {
+        "id": "b",
+        "text": "\"Studies in similar shelters support this. We will check whether it holds here.\"",
+        "rationale": "The words match several good studies that agree, and there is a plan to check."
+      },
+      {
+        "id": "c",
+        "text": "\"There is no evidence for rocking chairs, because nobody has studied this building.\"",
+        "rationale": "Good studies in similar places are evidence. They do not have to come from your own building."
+      },
+      {
+        "id": "d",
+        "text": "\"Rocking chairs are proven to shorten the time that families stay.\"",
+        "rationale": "The studies asked how calm parents felt. They did not measure the length of a stay."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Several good studies in similar places agree, so you may say that the evidence supports the chairs. You may not promise, and you may not stretch the finding to something it did not measure.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4204",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "An independent study in four engraving workshops found that people felt less tired at an adjustable bench. Your client, an engraver, asks, \"Will the bench cut the number of pieces I scratch?\" What do you answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Yes. People who are less tired scratch fewer pieces.\"",
+        "rationale": "It sounds likely, but the study did not test it. This is a guess dressed as a finding."
+      },
+      {
+        "id": "b",
+        "text": "\"The study did not count scratches. Let us count them at one bench, before and after.\"",
+        "rationale": "It names the limit of the study and shows how to find out."
+      },
+      {
+        "id": "c",
+        "text": "\"No. If the bench cut scratches, the study would have said so.\"",
+        "rationale": "The study did not look, so its silence proves nothing."
+      },
+      {
+        "id": "d",
+        "text": "\"The study cannot help us, because it was done in other workshops.\"",
+        "rationale": "The workshops are similar and the source is independent. It is good support for less tiredness."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Ask what was measured. The study supports the claim about tiredness. The client asks about scratches, which is a different result, so it needs its own count.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4205",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A telephone museum will change its layout in two months so that visitors get lost less often. The director wants to know later whether it worked. What should you do now?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Count how often visitors ask staff for directions, and plan to repeat the count",
+        "rationale": "The count made before the change gives something to compare with."
+      },
+      {
+        "id": "b",
+        "text": "Wait for the opening, and then ask the new visitors if they find the layout better than before",
+        "rationale": "New visitors never saw the old layout, so they cannot compare."
+      },
+      {
+        "id": "c",
+        "text": "Use the visitor figures of a larger museum as the starting point",
+        "rationale": "Another museum has other rooms and other visitors. Its figures do not describe this one."
+      },
+      {
+        "id": "d",
+        "text": "Ask the contractor to confirm that the new layout matches the drawings",
+        "rationale": "That checks the building work. It says nothing about lost visitors."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "You can only show a change if you know where you started. Choose the measure first, record it before the work, and repeat it in the same way afterward.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 23",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4206",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A franchised pilates studio must have scent machines, because the brand guide says so. The guide adds that they are \"proven to raise membership\". The proof is a survey by the brand itself. How do you treat this in your proposal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave the machines out of the design, because the claim about members has not been proved",
+        "rationale": "Weak proof does not cancel a brand rule. Leaving it out needs the brand owner's approval."
+      },
+      {
+        "id": "b",
+        "text": "State that membership will rise, because the brand has studied it",
+        "rationale": "You would be promising a result on the word of a party that gains from it."
+      },
+      {
+        "id": "c",
+        "text": "Show the machines as a brand rule, and say the claim rests on the brand's own survey",
+        "rationale": "The rule is respected, and the reader can see how strong the support is."
+      },
+      {
+        "id": "d",
+        "text": "Replace the machines with plants, and explain the change after the opening",
+        "rationale": "This breaks the rule without approval and hides it from the client."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Two questions are mixed here. Must it be in the design? The brand guide answers that. Is the claim true? A survey by the brand itself is weak support, so name the source and do not repeat the promise.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

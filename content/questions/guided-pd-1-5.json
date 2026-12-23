@@ -1,0 +1,397 @@
+[
+  {
+    "id": "PD-4501",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "An indoor fish market hangs up four new signs. Which one is a directional sign?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Stall 14, Smoked Fish\"",
+        "rationale": "It names a place, so it is an identification sign."
+      },
+      {
+        "id": "b",
+        "text": "\"No carts beyond this line\"",
+        "rationale": "It tells people what they must not do, so it is a regulatory sign."
+      },
+      {
+        "id": "c",
+        "text": "\"Open 6 a.m. to noon\"",
+        "rationale": "It explains something, so it is an informational sign."
+      },
+      {
+        "id": "d",
+        "text": "\"Oysters, to the left\"",
+        "rationale": "It points the way at the place where shoppers choose."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask what the sign does. It can name a place, point the way, explain something or state a rule. Only one of these four points the way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4502",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A community workshop building has three entrances. A donor offers one large wooden boat to hang from the ceiling. It should help visitors from every entrance find their way. Click the best spot.",
+    "exhibit": {
+      "file": "exhibits/guided-pd15-landmark.svg",
+      "width": 700,
+      "height": 420,
+      "alt": "Plan of a community workshop building. One corridor runs from the main entrance at the bottom to the bus stop entrance at the top. A second corridor runs from the parking entrance on the left to a blank wall on the right. The two corridors cross near the middle. Spot A is in the second corridor, just inside the parking entrance on the left. Spot B is where the two corridors cross. Spot C is at the blank right end of the second corridor. Spot D is inside a tool store, bottom right.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Spot A, corridor by the parking entrance",
+          "shape": {
+            "x": 56,
+            "y": 172,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "It greets visitors from the parking entrance only. The other two groups do not see it before they turn."
+        },
+        {
+          "id": "B",
+          "label": "Spot B, corridor crossing",
+          "shape": {
+            "x": 302,
+            "y": 172,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "Every route from the three entrances meets here, and here people must choose a direction."
+        },
+        {
+          "id": "C",
+          "label": "Spot C, right end of the corridor",
+          "shape": {
+            "x": 600,
+            "y": 172,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "Few people walk to the blank end. From the main and bus stop entrances the boat cannot be seen before the turn."
+        },
+        {
+          "id": "D",
+          "label": "Spot D, tool store",
+          "shape": {
+            "x": 594,
+            "y": 275,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "A store room is not on the way to anything."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Put a landmark where most routes meet and where people must choose. At the crossing the boat can be seen from all three entrances, and it helps people describe the way back.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 7",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4503",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "People come to a water department office to pay a bill. A tall display wall inside the door hides the payment counter. Three signs already point to it, and visitors still stop and ask. There is money for one change. Which do you choose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a fourth sign, larger than the others, just inside the door",
+        "rationale": "Three signs have not solved it. A fourth adds to the clutter and leaves the counter hidden."
+      },
+      {
+        "id": "b",
+        "text": "Remove the display wall, so that the counter can be seen from the door",
+        "rationale": "Visitors see where they are going and need little help from signs."
+      },
+      {
+        "id": "c",
+        "text": "Paint a wide colored line on the floor, from the door around to the counter",
+        "rationale": "People must notice the line and know what it means. The counter itself stays out of sight."
+      },
+      {
+        "id": "d",
+        "text": "Place a staff member at the door to guide the visitors",
+        "rationale": "This can help, but it is a cost every day for a fault in the layout."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The cause is in the plan: the goal is hidden. When the goal can be seen from the entrance, signs only need to confirm it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 6-7",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, p. B.9",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4504",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A conference center has three wings with 12 rooms each. What should the first directional sign inside the main entrance show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All 36 room names in one long list, each with its own arrow",
+        "rationale": "Too much to read while walking. Most names do not matter to any one visitor."
+      },
+      {
+        "id": "b",
+        "text": "Only the name and logo of the center",
+        "rationale": "This tells visitors where they are, but not which way to go."
+      },
+      {
+        "id": "c",
+        "text": "The rules on food, photography and noise",
+        "rationale": "Rules matter, but they do not answer the first question, which is where to go."
+      },
+      {
+        "id": "d",
+        "text": "The three wings and their room numbers, each with an arrow",
+        "rationale": "It answers the first choice only. Room names can follow in each wing."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Give information from broad to narrow. At the entrance people choose a wing. In the wing they choose a corridor, and then they look for a door.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 13 and 24",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4505",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "At a dog training center, owners come in by the right door and then walk the wrong way. A sign with ring numbers and arrows hangs 30 feet past the point where the corridor splits. What is the best change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the sign to the point where the corridor splits",
+        "rationale": "Owners read it at the moment when they must choose."
+      },
+      {
+        "id": "b",
+        "text": "Make the sign twice as large, and leave it where it hangs",
+        "rationale": "Owners still see it after the choice has been made."
+      },
+      {
+        "id": "c",
+        "text": "Add a second copy of the sign at the far end of the corridor",
+        "rationale": "It is even farther from the place where people go wrong."
+      },
+      {
+        "id": "d",
+        "text": "Print a map of the building on each training contract",
+        "rationale": "Few owners carry the contract, and the help is not where they choose."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A directional sign belongs at the decision point. The words on this sign are right, but its place is wrong. A larger copy of a late sign is still late.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 24",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4506",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A library lends audiobooks. Many of its visitors are blind or have low vision. Which approach to the route from the door to the desk best applies universal design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A large painted mural at the desk, as a landmark",
+        "rationale": "A flat picture helps only people who can see it."
+      },
+      {
+        "id": "b",
+        "text": "A straight route marked by floor texture, with a soft sound at the desk",
+        "rationale": "It works by sight, by touch and by hearing, and everyone uses the same route."
+      },
+      {
+        "id": "c",
+        "text": "A touch screen map just inside the door",
+        "rationale": "A flat screen can be hard to use without sight, and everyone must stop to learn it."
+      },
+      {
+        "id": "d",
+        "text": "A bell at the door that calls a staff member, who then guides blind visitors",
+        "rationale": "This makes some visitors wait for help that others do not need."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Two ideas meet here. A direct route is the first tool of wayfinding. Universal design gives the same information in more than one way. Signs that must be accessible are still checked against the ADA and the adopted code.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 6-7",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

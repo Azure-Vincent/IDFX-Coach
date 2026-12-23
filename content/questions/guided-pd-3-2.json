@@ -1,0 +1,457 @@
+[
+  {
+    "id": "PD-6201",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "On the stair of a ballet school, small wall lamps are set closer and closer together toward the studio door. Which principle makes the eye climb with them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symmetrical balance",
+        "rationale": "That would place equal parts on both sides of a center line."
+      },
+      {
+        "id": "b",
+        "text": "Rhythm through gradual change",
+        "rationale": "A repeated element that changes step by step leads the eye in one direction."
+      },
+      {
+        "id": "c",
+        "text": "Human scale",
+        "rationale": "Scale compares the size of a thing with the body or another known size."
+      },
+      {
+        "id": "d",
+        "text": "Harmony through one shared color",
+        "rationale": "All the lamps may match, but the pull comes from the changing distance."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Rhythm comes from repeating something, or from changing it step by step. Here the distance shrinks toward the door, so the eye moves that way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, pp. 4.1-4.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Rhythm",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6202",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "At a county fair, visitors keep missing the last bus to town. Its time is on the wall. Which panel should you make smaller and lighter first, so that the bus time can lead? Click it.",
+    "exhibit": {
+      "file": "exhibits/guided-pd32-tickets.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "A wall beside the ticket window of a county fair, with four panels. A, in the center: a very large black panel with big white letters, Our sponsors. B, on the left: a medium white panel with prices. C, on the right: a medium white panel with a site map. D, at the lower right: a small panel with thin gray letters, Last bus: 9 p.m.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Panel A, sponsors",
+          "shape": {
+            "x": 215,
+            "y": 45,
+            "w": 270,
+            "h": 215
+          },
+          "rationale": "It wins by size, contrast and central position, and visitors need it least."
+        },
+        {
+          "id": "B",
+          "label": "Panel B, prices",
+          "shape": {
+            "x": 45,
+            "y": 60,
+            "w": 140,
+            "h": 180
+          },
+          "rationale": "Visitors need the prices, and this panel is not what pulls the eye away."
+        },
+        {
+          "id": "C",
+          "label": "Panel C, site map",
+          "shape": {
+            "x": 515,
+            "y": 60,
+            "w": 140,
+            "h": 180
+          },
+          "rationale": "It is useful and has medium weight. Making it lighter would change little."
+        },
+        {
+          "id": "D",
+          "label": "Panel D, last bus",
+          "shape": {
+            "x": 470,
+            "y": 290,
+            "w": 185,
+            "h": 48
+          },
+          "rationale": "This is the message that must lead. It should grow, not shrink."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "Emphasis is relative. The bus time cannot lead while a larger, darker panel sits in the center. First take weight away from the sponsors. Then give the bus time size, contrast and a better place.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, pp. 4.1-4.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6203",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A museum hall has four reading chairs in the middle of the floor. People who sit there have their backs to the entrance, and visitors squeeze past behind them. Hardly anyone sits down. What do you try first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the chairs to a wall, with a view of the entrance",
+        "rationale": "Many people prefer a protected back and a view of who comes in. The move costs little to test."
+      },
+      {
+        "id": "b",
+        "text": "Buy larger chairs with softer seats, in the same place",
+        "rationale": "Comfort is not what is missing. The backs stay open to the traffic."
+      },
+      {
+        "id": "c",
+        "text": "Hang a bright lamp over the chairs, so that people notice them",
+        "rationale": "People see the chairs already. The light puts the sitters on display."
+      },
+      {
+        "id": "d",
+        "text": "Add four more chairs, so that the group looks lively",
+        "rationale": "More people would sit in the same exposed place."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Seats can be empty although they are comfortable. Look at what is behind the person and what the person can see. This is a tendency and not a law, so move the chairs for two weeks and watch.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 2, pp. 2.1-2.5",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Proxemics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6204",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A board stands at the start of a coastal walk that is under water twice a day. Staff update it each morning. Walkers read it for a few seconds. Place each piece of content in the space that fits its importance.",
+    "exhibit": {
+      "file": "exhibits/guided-pd32-tide.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "An empty sign with four spaces. Space 1 is at the top, for the largest letters. Space 2 is below it, for large letters. Space 3 is below that, for a block of normal text. Space 4 is a small space at the lower right, for the smallest letters.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Space 1, largest letters",
+          "shape": {
+            "x": 120,
+            "y": 35,
+            "w": 460,
+            "h": 100
+          },
+          "rationale": "The message that protects walkers must be seen first, even from a distance."
+        },
+        {
+          "id": "2",
+          "label": "Space 2, large letters",
+          "shape": {
+            "x": 120,
+            "y": 150,
+            "w": 460,
+            "h": 64
+          },
+          "rationale": "The reason supports the warning and is read next."
+        },
+        {
+          "id": "3",
+          "label": "Space 3, normal text",
+          "shape": {
+            "x": 120,
+            "y": 230,
+            "w": 460,
+            "h": 90
+          },
+          "rationale": "Interesting details are for people who stay and read."
+        },
+        {
+          "id": "4",
+          "label": "Space 4, smallest letters",
+          "shape": {
+            "x": 400,
+            "y": 338,
+            "w": 180,
+            "h": 36
+          },
+          "rationale": "It must be there, but walkers do not need it for a decision."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "made",
+          "label": "Sign made by the county"
+        },
+        {
+          "id": "life",
+          "label": "What lives in the rock pools"
+        },
+        {
+          "id": "leave",
+          "label": "Turn back by 3 p.m. today"
+        },
+        {
+          "id": "why",
+          "label": "Reason: the sea covers the path at 4 p.m."
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "leave": "1",
+        "why": "2",
+        "life": "3",
+        "made": "4"
+      }
+    },
+    "explanation": "Rank the content before you design the sign. Ask what happens if a walker reads only one line. That line goes first and largest, then the reason, then the details, and last the credit.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Harpers Ferry Center Accessibility Guidelines (National Park Service)",
+        "url": "https://www.nps.gov/features/hfc/guidelines/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Standard Exhibit Planning, Design, and Fabrication Specifications (National Park Service)",
+        "page": "p. 61",
+        "edition": "2019",
+        "url": "https://www.nps.gov/subjects/hfc/upload/NPS-Exhibit-Planning-Design-and-Fabrication-Specifications-2019.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6205",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A library hangs one picture, 12 inches wide, on a wall that is 30 feet long. People enter at the far side of the hall, and the picture looks lost. Which change corrects its scale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Put a bright, thin frame around the picture",
+        "rationale": "The frame adds a little contrast, but the picture stays tiny on a long wall."
+      },
+      {
+        "id": "b",
+        "text": "Replace it with one wide hanging that suits the wall",
+        "rationale": "The size of the piece now relates to the length of the wall and to the distance."
+      },
+      {
+        "id": "c",
+        "text": "Hang the picture closer to the ceiling",
+        "rationale": "Its position changes. Its size does not."
+      },
+      {
+        "id": "d",
+        "text": "Move the picture to one end of the wall",
+        "rationale": "The same small picture is now next to an even larger empty area."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Scale is about size compared with something else. Here that is a wall 30 feet long, seen from across a hall. Only one change alters the size.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, pp. 4.1-4.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Scale",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6206",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "The concept for a storytelling club is: \"Come close enough to hear a whisper.\" The room holds 40 people. Which layout supports the concept best and still lets listeners feel at ease?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eight straight rows of five chairs, facing a raised stage",
+        "rationale": "Most listeners sit far away, and the stage adds more distance."
+      },
+      {
+        "id": "b",
+        "text": "Forty armchairs spread evenly through the whole room",
+        "rationale": "The distances are comfortable but large. Nobody is close to the teller."
+      },
+      {
+        "id": "c",
+        "text": "Forty chairs pushed close together, with no gaps, on all four sides of the teller",
+        "rationale": "It is close, but people have no space of their own, and some see only the teller's back."
+      },
+      {
+        "id": "d",
+        "text": "Three curved rows around the teller, with a gap between small groups of seats",
+        "rationale": "The curve brings everyone near, and the gaps leave some personal space."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Start from the concept, which asks for closeness. Then use what you know about distance: people accept being near, but they want some space and a choice. Curved rows with gaps serve both.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 2, pp. 2.1-2.5",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

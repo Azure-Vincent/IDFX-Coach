@@ -1,0 +1,226 @@
+[
+  {
+    "id": "L-PD.3.3",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "title": "Color has three dials",
+    "minutes": 11,
+    "why": "The owner of a voice-acting studio points at a dark blue corridor and says, \"Make it a brighter blue.\" You order a stronger blue. The owner meant a lighter one. The corridor is still dark, the paint is paid for, and the painters must come back.",
+    "bigIdea": "Every color can be changed in three ways, so find out which one the client means.",
+    "newTerms": [
+      "hue-value-and-chroma",
+      "analogous-scheme",
+      "complementary-scheme",
+      "simultaneous-contrast"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.3.2",
+        "reason": "It explains emphasis and contrast, which color can support."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Three dials, not one",
+        "markdown": "Words such as \"bright\", \"soft\" and \"warm\" mean different things to different people. Designers describe a color with [[hue-value-and-chroma]]:\n\n- **Hue** is the color family, such as red or blue.\n- **Value** is how light or dark it is. In the Munsell system, a common way to number colors, 0 is black and 10 is white.\n- **Chroma** is how pure it is. At 0 it is gray. A higher number is a stronger color.\n\nWhite raises the value. Black lowers it. Gray, or a little of the opposite color, lowers the chroma. When a client says \"brighter\", show a lighter sample and a purer sample, and ask which one fits."
+      },
+      {
+        "heading": "Schemes on the color wheel",
+        "markdown": "The color wheel puts hues in a circle, so that you can see how they relate.\n\n- **One hue** in several values and chromas looks calm and unified.\n- An [[analogous-scheme]] uses neighbors, such as blue, blue-green and green. It looks related.\n- A [[complementary-scheme]] uses opposites, such as red and green. It looks lively.\n- A **triad** uses three hues that are equally far apart.\n\nTwo strong opposites can clash if both cover a lot of surface. So keep the big surfaces grayish, and save the pure color for one small spot."
+      },
+      {
+        "heading": "Neighbors and lamps change a color",
+        "markdown": "The same gray looks lighter on black and darker on white. This is [[simultaneous-contrast]]. Opposites also make each other look stronger.\n\nLight matters too. A color can look right in the store and wrong in the room. So judge a large sample in the real room, by day and by lamp light, next to the other finishes. Lesson FF.1.3 shows how."
+      },
+      {
+        "heading": "Color can change how large a room feels",
+        "markdown": "Reds, oranges and yellows are called warm. Blues and greens are called cool. Light colors, and cool ones, tend to make a surface seem farther away. Dark colors, and warm ones, tend to bring it closer. When the two pull in different directions, as in dark blue, test a sample. Surfaces in similar colors look larger than surfaces broken up by contrast. These are tendencies. They differ between people, so test them.\n\nTake care with feelings too. \"Blue calms people\" is not a law. Culture and personal memories change what a color means."
+      },
+      {
+        "heading": "Never let color speak alone",
+        "markdown": "Some people cannot tell certain hues apart, often red and green. If a color carries a message, add a word, a shape or a clear difference in value."
+      }
+    ],
+    "picture": {
+      "caption": "Each row mainly turns one dial. At this middle value, yellow looks brownish.",
+      "exhibit": {
+        "file": "exhibits/guided-pd33-dials.svg",
+        "width": 700,
+        "height": 400,
+        "alt": "Three rows of labeled color samples. Hue, the color family: red, yellow, green, blue, purple, all about equally light. Value, light or dark: one blue in five steps, from lightest to darkest. Chroma, pure or gray: one blue in five steps, from purest to gray, all about equally light."
+      }
+    },
+    "example": {
+      "situation": "The corridor at the voice-acting studio is long, narrow and has no windows. The walls are dark blue, with value 3 and chroma 6. The owner says, \"Brighter, but still our blue.\" Which dials do you turn, and which do you leave alone?",
+      "steps": [
+        {
+          "do": "Show two samples. One is lighter: value 8, chroma 2. One is purer: value 3, chroma 10.",
+          "why": "Both could be called \"brighter\". The owner points at the lighter one."
+        },
+        {
+          "do": "Keep the hue.",
+          "why": "\"Still our blue\" fixes the color family."
+        },
+        {
+          "do": "Raise the value from 3 to 8.",
+          "why": "A lighter surface reflects more of the lamp light, so the corridor looks less dark."
+        },
+        {
+          "do": "Lower the chroma to 2, and keep the strong blue for the studio doors.",
+          "why": "A pale tint on the large walls stays quiet. The small, strong doors carry the identity and are easy to find."
+        },
+        {
+          "do": "Hang a large sample in the corridor, and look at it under its own lamps.",
+          "why": "There is no daylight here. The lamps decide how this blue looks."
+        }
+      ],
+      "result": "Paint the walls a light, soft blue and the doors the strong blue. The purer blue at value 3 loses because it is as dark as before. White walls also lose: they would be light, but they are no longer \"our blue\"."
+    },
+    "tryIt": {
+      "problem": "A birdseed shop has strong yellow walls, strong orange shelves and red price signs. The seed bags are colorful too. The owner says, \"I want it calmer, but still warm. And people should find the new seed-mixing counter.\"\n\nWhich dials do you turn on the walls and shelves? How do you mark the counter? What do you check before you buy the paint?",
+      "hints": [
+        "What does \"still warm\" fix, and what does \"calmer\" leave open?",
+        "Where does strong color cover the largest areas? Where would it do the most good?",
+        "What could make the paint look different in the shop than on the sample card?"
+      ],
+      "solution": [
+        "**Hue.** \"Still warm\" means that you stay in the yellow and orange family.",
+        "**Chroma.** Turn it down on the large areas, the walls and shelves. This makes the shop calmer.",
+        "**Value.** Keep the walls light. Make the shelves a little darker than the walls, so that people can see their edges.",
+        "**Accent.** Save one strong color for the sign over the mixing counter. Make the price signs quiet, or the counter will not lead. Add the words \"Mix your own\".",
+        "**Check.** Hang large samples beside the seed bags, and look at them by day and under the shop's lamps."
+      ],
+      "answer": "Keep the warm hues, lower the chroma on walls and shelves, and use one strong accent with words at the counter. Painting everything white loses because the owner wants warmth. Adding a purple counter to the strong walls loses because it is one more loud color among many."
+    },
+    "exam": {
+      "tested": "You may be given a wish, a color wheel or a room. You may be asked which dial to turn, which scheme it is, or how a color will affect the room.",
+      "clues": [
+        "\"Lighter\" or \"darker\": value.",
+        "\"Duller\", \"grayer\" or \"purer\": chroma.",
+        "\"Neighbors\": analogous. \"Opposites\": complementary.",
+        "\"Looks different in the room\": the lamps or the colors beside it."
+      ],
+      "trap": "Answering \"brighter\" with a stronger color. A pure color can still be dark. Ask whether value or chroma is meant.",
+      "memorize": "The three dials, what white, black, gray and the opposite color do, and the main schemes.",
+      "lookUp": "The color code of a paint and how much light it reflects. The maker lists both."
+    },
+    "takeaways": [
+      "Hue is the family, value is light or dark, and chroma is pure or gray.",
+      "Neighbors look related, and opposites look lively. Keep large areas quiet.",
+      "Judge a large sample in the real room, and never let color carry a message alone."
+    ],
+    "simpler": "Think of music from a radio. You can change the station, which is like hue. You can make it louder or quieter, which is like value: light or dark. And the sound can be clear or full of noise, which is like chroma: pure or gray.\n\nSomeone says, \"Fix the radio.\" You would ask what is wrong. The wrong station? Too quiet? Too much noise? Turning all the knobs at once will not help.\n\nColor works the same way. \"Brighter\" could mean lighter, or it could mean purer. Hold up one sample of each and let the person point. Then start with that dial, and touch another only for a reason.",
+    "another": {
+      "situation": "A silversmith shows polished silver rings on a cream cloth. Customers say that the rings \"disappear\". The shop suggests a bright red cloth. What do you recommend?",
+      "steps": [
+        {
+          "do": "Find the dial that is missing. Polished silver looks light here, and cream is light too.",
+          "why": "The two have nearly the same value, so the edges of the rings are hard to see."
+        },
+        {
+          "do": "Choose a cloth with a low value.",
+          "why": "Light on dark gives a strong contrast. The rings also look lighter against a dark cloth."
+        },
+        {
+          "do": "Keep the chroma low: a dark gray-blue.",
+          "why": "A quiet color does not compete with the rings."
+        },
+        {
+          "do": "Test the bright red cloth beside it.",
+          "why": "Polished silver mirrors what is around it, so the rings pick up red. The cloth also draws the eye to itself."
+        }
+      ],
+      "result": "Recommend a dark, soft gray-blue cloth. The cream cloth loses because its value is too close to the silver. The bright red cloth loses because its strong color competes with the rings and shows in their surface. Look at the cloth under the lamps of the case before you order it."
+    },
+    "editionNote": "The sources disagree on one point. Two of them say that light colors make a room feel larger. One section of the older federal guide says that lighter colors seem to come forward. This lesson follows the first view.",
+    "checkQuestionIds": [
+      "PD-6301",
+      "PD-6302",
+      "PD-6303"
+    ],
+    "laterCheckIds": [
+      "PD-6304",
+      "PD-6305",
+      "PD-6306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Basics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Systems",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Psychology of Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, pp. 3.2, 3.4 and 3.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, pp. 3.6-3.8",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, pp. 4.7-4.10",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 5,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: a check question copied a mock exam question. It has been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

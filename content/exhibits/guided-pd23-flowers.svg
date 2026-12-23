@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="40" y="30" width="620" height="340" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<path d="M350 30 V370 M40 210 H350 M350 170 H660" stroke="#1d2624" stroke-width="4" fill="none"/>
+<g text-anchor="middle"><text x="195" y="70" font-size="17" font-weight="600">Bucket washing</text><text x="195" y="94">Floor hosed twice a day</text><text x="195" y="250" font-size="17" font-weight="600">Cold store</text><text x="195" y="274">Damp floor, steel carts</text><text x="505" y="66" font-size="17" font-weight="600">Loading area</text><text x="505" y="88">Carts, rain from the open gate</text><text x="505" y="215" font-size="17" font-weight="600">Sales office</text><text x="505" y="239">Two desks, dry, three visitors a day</text></g><rect x="172" y="125" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/><rect x="482" y="108" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/><rect x="172" y="300" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/><rect x="482" y="275" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+</svg>

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "L-PD.2.2",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "title": "Study the market and the context",
+    "minutes": 10,
+    "why": "An owner wants a phone repair shop near a train station and loves the look of a hotel lounge. You draw sofas and soft lamps. But the people who pass by have six minutes before their train. They need a quick handover, not a sofa. The shop could pay rent every month for space that nobody uses.",
+    "bigIdea": "Learn who will come, who else serves them and what the place around you demands before you shape the space.",
+    "newTerms": [
+      "market-analysis",
+      "market-segment",
+      "demographics",
+      "contextual-influences"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.2.1",
+        "reason": "It shows when to count, ask or watch. You need this to collect the facts."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Two sets of questions",
+        "markdown": "Before you design, look outward. One set of questions is about people and business. The other is about the place.\n\nA [[market-analysis]] studies the likely customers, their needs and the competition for them. [[contextual-influences|Contextual influences]] are conditions around the project that the design must respond to."
+      },
+      {
+        "heading": "Study the market",
+        "markdown": "Ask four things:\n\n1. **Who might come?** Look at [[demographics]], which are facts about a population, such as age, income and household size. Public figures and local records can supply them.\n2. **How do they differ?** Split them into groups with similar needs. Each group is a [[market-segment]]. Commuters want speed. Students may want a low price.\n3. **Who serves them now?** List the competitors, and note what they do well.\n4. **What is missing?** A gap can be a chance. It can also mean that few people want the thing. Check the demand before you plan for it. Of 1,000 households, 50 percent may have students, and 20 percent of those may want the thing: 1,000 × 0.5 × 0.2 = 100.\n\nThis helps the designer because each group uses space in its own way. It affects the size of rooms, the opening hours and what people see first."
+      },
+      {
+        "heading": "Study the context",
+        "markdown": "- **The building:** structure, windows, noise, what must stay.\n- **The site and climate:** street, sun, rain, snow, mud.\n- **The rules:** codes, lease, historic protection, and zoning, which controls what a site may be used for.\n- **Culture and customs:** how people greet each other, queue, eat or seek privacy.\n- **The organization:** how it makes decisions, and how it is likely to grow.\n\nBe careful with culture. General ideas about a group can be wrong for the people in front of you, so ask them."
+      },
+      {
+        "heading": "Turn each finding into a decision",
+        "markdown": "A report full of facts does not help by itself. After each finding, ask, \"So what?\"\n\n- \"Most people pass before 8 a.m.\" So a bakery needs its counter at the door and an early start.\n- \"It snows four months a year.\" So the entrance needs room for wet boots.\n\nIf a finding changes nothing in the design, leave it out of the summary."
+      }
+    ],
+    "example": {
+      "situation": "The phone repair shop has 600 square feet beside a busy station. You find three facts. About 70 percent of the people who pass are commuters, and most of them pass after 6 p.m. Three rivals nearby offer cheap repairs, and all of them close at 6 p.m. A college is two streets away, and its students bring laptops that take longer to check. The owner still wants the hotel lounge. What do you propose?",
+      "steps": [
+        {
+          "do": "Split the market: commuters with a few minutes, and students with a longer problem.",
+          "why": "They need different things. One plan for an \"average customer\" would suit neither."
+        },
+        {
+          "do": "Look for the gap: no repair shop nearby is open after 6 p.m.",
+          "why": "Price is not the gap, because three rivals already compete on price."
+        },
+        {
+          "do": "Check the demand. Ask commuters on two evenings if they would use it.",
+          "why": "A gap is not proof. In this case, most say yes."
+        },
+        {
+          "do": "Ask \"so what?\" Put a drop-off counter at the door, and lockers that open with a code.",
+          "why": "A commuter can drop off or pick up in a minute, even after the technician has left."
+        },
+        {
+          "do": "Give students a set time for laptop checks at the same counter, from 2 to 4 p.m.",
+          "why": "The check takes time. At that hour few commuters pass, so nobody has to wait behind a laptop."
+        }
+      ],
+      "result": "Propose one quick counter with lockers at the door, and set hours for laptop checks in the afternoon. The lounge loses because most customers have no time to sit. A shop that only copies the cheap rivals loses because it misses the one need that nobody serves."
+    },
+    "tryIt": {
+      "problem": "An owner wants an art-supply shop of 1,200 square feet and has three facts for you.\n\n- An art college with 900 students is next door. Classes end at 9 p.m.\n- A large discount store across town sells the same paint for less. It closes at 8 p.m.\n- The shop has a single large window on the street, on the ground floor. The river has flooded this street twice in ten years.\n\nThe owner's idea is a \"gallery-like\" shop, open from 10 to 5, with paper stored in the basement. Which parts would you change, and why?",
+      "hints": [
+        "Sort the facts first. Which ones are about the market, and which are about the place?",
+        "When can the students come? What do they need that the discount store does not give them?",
+        "Ask \"so what?\" about the flood. Which goods suffer most from water?"
+      ],
+      "solution": [
+        "**Market.** The main group is 900 students who are in class until 9 p.m. The rival is cheaper, but it is far away and closes at 8.",
+        "**So what?** Do not compete on price. Offer what students need at once, close by and late. Put kits and single items near the door, and stay open after 9 on class days.",
+        "**Context.** The street floods. Paper in a basement could be ruined.",
+        "**So what?** Store paper above the ground on this floor. Keep only goods that can stand water at the lowest level.",
+        "**Check.** Ask students which evenings they would come before the owner pays staff for late hours."
+      ],
+      "answer": "Change the hours, the layout near the door and the storage. The gallery look may stay for the window display, but it should not take the space of the quick items. The basement loses because of the flood risk."
+    },
+    "exam": {
+      "tested": "You may be given a few facts about customers, rivals or the site. You may be asked which kind of finding it is, what it means for the design, or what to check next.",
+      "clues": [
+        "Age, income or household size: demographics.",
+        "\"No competitors\": check the demand.",
+        "Climate, structure, rules or customs: context.",
+        "Two groups with different visits: plan for each, not for an average."
+      ],
+      "trap": "Stopping at the fact. The best answer usually says what the fact changes in the plan.",
+      "memorize": "The four market questions, and the kinds of context: building, site, rules, culture, organization.",
+      "lookUp": "Population figures, local records and the client's own sales data. Check the date, because areas change."
+    },
+    "takeaways": [
+      "Study customers, groups, rivals and gaps. Then study the place.",
+      "A gap is a chance only if there is demand.",
+      "Ask \"So what?\" after every finding."
+    ],
+    "simpler": "You are going to sell lemonade. First you look around. Who walks by? Children from the pool, and joggers. The children want something sweet. The joggers want something fast and cold. Is anyone else selling drinks? Yes, but only until noon.\n\nThen you look at the place. The sun burns on one side of the street. On the other side there is a tree.\n\nNow you can decide. Stand under the tree, start at noon and fill small cups in advance for the joggers. You did not guess. You looked at the people and at the place, and each fact changed something you did.\n\nAn interior starts with the same two looks around.",
+    "another": {
+      "situation": "A co-op that sells crop insurance rents a ground floor. Above it are the practice room and the storage room of a dance school. Farmers come mainly in two busy months, often straight from the field. The co-op asks for one open office \"like the modern ones in the city\", with talks about claims held at the desks. What do you advise?",
+      "steps": [
+        {
+          "do": "Look at the building. The dance school practices from 3 to 8 p.m.",
+          "why": "Steps and music come through the ceiling. A talk about a lost harvest needs quiet."
+        },
+        {
+          "do": "Look at the site and season. Farmers arrive with mud on their boots, many in the same weeks.",
+          "why": "The entrance needs a tough floor. The number of people waiting changes a lot, so use folding seats."
+        },
+        {
+          "do": "Look at customs. Ask farmers how they feel about talking of money in an open room.",
+          "why": "Do not assume. Here, most say that they want a closed door."
+        },
+        {
+          "do": "Turn it into a plan: two closed rooms under the dance school's storage, not under its dance floor.",
+          "why": "The quietest place in the building goes to the talks that need it most."
+        }
+      ],
+      "result": "Advise an open work area with two closed talk rooms below the storage, a floor by the door that takes mud, and folding seats for the busy months. The fully open office loses because it suits the picture from the city, not the noise, the mud and the private talks here."
+    },
+    "checkQuestionIds": [
+      "PD-5201",
+      "PD-5202",
+      "PD-5203"
+    ],
+    "laterCheckIds": [
+      "PD-5204",
+      "PD-5205",
+      "PD-5206"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. A, p. A.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 5, Site Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 2, p. 2.4",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 3,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the answer to one check question relied on a fact the question did not give. The question has been corrected, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

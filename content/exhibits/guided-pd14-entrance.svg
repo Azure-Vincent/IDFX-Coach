@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="410" fill="#fff"/>
+<rect x="0" y="352" width="700" height="58" fill="#e9eceb"/><text x="350" y="397" text-anchor="middle" font-size="16">Sidewalk (level)</text>
+<rect x="90" y="40" width="550" height="312" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<line x1="430" y1="40" x2="430" y2="190" stroke="#1d2624" stroke-width="4"/><line x1="430" y1="190" x2="640" y2="190" stroke="#1d2624" stroke-width="4"/>
+<text x="545" y="110" text-anchor="middle">Stock room</text><text x="270" y="150" text-anchor="middle" font-size="17" font-weight="600">Sales floor</text><text x="270" y="174" text-anchor="middle">level with the sidewalk</text>
+<rect x="440" y="240" width="110" height="34" fill="#dfebe8" stroke="#1d2624" stroke-width="1.5"/><text x="495" y="262" text-anchor="middle">Counter</text>
+<rect x="160" y="200" width="150" height="26" fill="#fff" stroke="#7b8984"/><text x="235" y="219" text-anchor="middle" font-size="14">Magazine racks</text>
+<rect x="22" y="104" width="46" height="46" fill="#fff" stroke="#1d2624"/><line x1="37" y1="104" x2="37" y2="150" stroke="#1d2624"/><line x1="52" y1="104" x2="52" y2="150" stroke="#1d2624"/><text x="44" y="172" text-anchor="middle" font-size="14">3 steps</text><text x="44" y="190" text-anchor="middle" font-size="14">up from</text><text x="44" y="208" text-anchor="middle" font-size="14">side yard</text>
+<text x="470" y="27" text-anchor="end" font-size="14">Delivery lane behind the shop</text>
+<rect x="645" y="263" width="50" height="90" fill="#e9eceb"/><text x="670" y="312" text-anchor="middle" font-size="14">Walk</text><text x="671" y="120" text-anchor="middle" font-size="14">Parking</text><text x="671" y="138" text-anchor="middle" font-size="14">lot</text><text x="671" y="156" text-anchor="middle" font-size="14">(level)</text><rect x="67" y="104" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/><rect x="330" y="329" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/><rect x="520" y="17" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/><rect x="617" y="215" width="46" height="46" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+</svg>

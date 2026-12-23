@@ -1,0 +1,209 @@
+[
+  {
+    "id": "L-PD.2.3",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "title": "Choose materials by use",
+    "minutes": 10,
+    "why": "A tofu maker is building a new kitchen. Water runs over the floor all day. The owner loves the warm oak floor in the shop next door. Wood does not stand up well to water. If you choose by looks, the kitchen may have to close within a year or two to replace its floor.",
+    "bigIdea": "Ask what a surface must survive before you ask how it looks.",
+    "newTerms": [],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.2.1",
+        "reason": "It shows how to find out what really happens in a room."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Describe a day in the life of the surface",
+        "markdown": "Before you open a sample book, write down what the surface will meet:\n\n- **Water, oil, chemicals:** what is spilled, and how often?\n- **Wear:** feet, wheels, dragged furniture, things that hit the wall.\n- **Sun:** will it fade?\n- **People:** can they slip? Do they stand for hours? Do they need quiet?\n- **Cleaning:** who cleans, how often, and with what?"
+      },
+      {
+        "heading": "Separate musts from wishes",
+        "markdown": "A **must** is a condition the material cannot fail. A **wish** is something you would like, such as a certain color. Test the musts first, and cross out what fails. Then use the wishes to choose among the rest.\n\nThis order saves time. A beautiful floor that cannot take water is not a choice for a wet kitchen."
+      },
+      {
+        "heading": "Know the strong and weak sides",
+        "markdown": "These are general patterns. Products differ, so check each one.\n\n- **Quarry tile:** thick, rough clay tile. It takes water, grease and heavy traffic. It is hard underfoot.\n- **Ceramic tile:** fired clay. **Porcelain** is a denser kind that resists stains. Both suit wet areas. The surface must not be slippery.\n- **Terrazzo:** stone chips set in cement or resin, then ground smooth. Terrazzo and polished stone last long, but are slippery when wet.\n- **Vinyl composition tile (VCT):** thin vinyl squares with many joints. It is low in price and resists oil. It needs regular care and does not suit standing water.\n- **Sheet vinyl:** has few joints, which can be welded to keep water out. It needs a smooth base.\n- **Rubber:** soft and quiet, but many types do not resist grease and oil.\n- **Carpet tile:** absorbs sound, and one stained tile can be replaced. It is not for wet rooms.\n- **Wood and cork:** for dry rooms. Wood also wears under carts and heavy traffic, but it can be refinished. Ordinary wood feels hard. A sports floor can have soft pads under the wood, so that it gives a little.\n- **Walls:** tile suits walls that are splashed and scrubbed. Vinyl wallcovering suits medium traffic. Fabric suits clean places with little abuse. Paint costs little and is easy to renew."
+      },
+      {
+        "heading": "Check before you decide",
+        "markdown": "Ask the maker to confirm in writing that the product suits this use. Visit a similar place where it has been in use for some years, and ask the people who clean it.\n\nThe finish must also pass fire and slip rules, and the price to buy it is only part of what it costs. Lessons FF.1.1 to FF.1.5 cover these steps."
+      },
+      {
+        "heading": "One room can need two materials",
+        "markdown": "Use may change within a few feet. A tough floor at the sinks and a softer one at the desk can be better than one compromise. Plan the joint between them, so that nobody trips and no water gets in."
+      }
+    ],
+    "example": {
+      "situation": "In the tofu kitchen, beans soak in open tubs and water drips on the floor all day. Loaded carts cross it. Staff hose it down every evening and stand on it for hours. You have four samples: oak, VCT, polished terrazzo and quarry tile with a rough surface. Which one do you choose?",
+      "steps": [
+        {
+          "do": "List the musts: takes water all day, takes carts, does not get slippery.",
+          "why": "Each one happens every day. A floor that fails one of them fails the kitchen."
+        },
+        {
+          "do": "Test oak. It is warm and handsome, but it resists neither water nor carts well.",
+          "why": "It fails two musts. Its looks are a wish, so they cannot save it."
+        },
+        {
+          "do": "Test VCT. It is low in price, but it does not suit standing water.",
+          "why": "The hose would send water into the many joints every evening."
+        },
+        {
+          "do": "Test polished terrazzo. It takes water and carts, but it is slippery when wet.",
+          "why": "A person who carries a full tub could fall."
+        },
+        {
+          "do": "Test rough quarry tile. It takes water and heavy traffic, and the surface grips.",
+          "why": "It passes all three musts. It is hard, so look at the wish for comfort next."
+        },
+        {
+          "do": "Add mats made for wet kitchens where people stand.",
+          "why": "They bring back some comfort and can be washed or replaced."
+        }
+      ],
+      "result": "Choose quarry tile with a rough surface, plus mats at the work tables. Oak loses because of the water and the carts, although it looked best in the sample book. Ask the maker to confirm the tile, the joints and the mats for daily hosing."
+    },
+    "tryIt": {
+      "problem": "A public hall offers warm footbaths. Visitors walk barefoot between six basins, and the floor is wet all day. The client has three samples and prefers the first:\n\n- polished terrazzo, \"because it looks like a spa\"\n- VCT in a stone color\n- small ceramic tiles with a rough surface\n\nWhich floor do you choose? What do you tell the client about the others?",
+      "hints": [
+        "Write down the musts. What is true of the floor all day long?",
+        "Which samples fail when water stands on them or when bare feet cross them?",
+        "The client wants the look of a spa. Is this a must or a wish, and can it be met in another way?"
+      ],
+      "solution": [
+        "**Musts.** The floor must stand up to water all day and grip wet bare feet.",
+        "**Terrazzo.** It takes heavy use, but polished it is slippery when wet. It fails the second must.",
+        "**VCT.** It does not suit standing water. It fails the first must.",
+        "**Small rough ceramic tiles.** They suit wet areas, and the rough surface grips.",
+        "**Wish.** The look can come from the color and pattern of the tiles, and from the walls."
+      ],
+      "answer": "Choose the small ceramic tiles with a rough surface. Tell the client that polished terrazzo could cause falls and that VCT would fail in the water. Offer a tile color and pattern that keeps the spa look, and ask the maker to confirm the tile for wet, barefoot use."
+    },
+    "exam": {
+      "tested": "You may be given a room and four materials and asked for the best or the worst match. The case may add who cleans it, or a change of use.",
+      "clues": [
+        "\"Standing water\", \"grease\" or \"hosed\": test this first.",
+        "\"Barefoot\" or \"wet\": think of slipping.",
+        "\"Little maintenance\": avoid finishes that need regular care.",
+        "\"New use\": check the old finish again."
+      ],
+      "trap": "Choosing the toughest material for every room. A quiet, dry room does not need a kitchen floor, and it may be loud and cold.",
+      "memorize": "The order: describe the use, separate musts from wishes, test, confirm. Also the strong and weak side of each common floor.",
+      "lookUp": "The maker's data on chemicals, slip, wear and cleaning. General patterns do not replace the data for one product."
+    },
+    "takeaways": [
+      "Describe what the surface must survive.",
+      "Test the musts first, then choose by the wishes.",
+      "Get written confirmation, and ask people who already use the material."
+    ],
+    "simpler": "You are packing one jacket for a trip. If it will rain every day, a wool jacket is out, however good it looks. You put the rain jackets on the bed and choose the nicest one.\n\nYou did two things. First you asked what the jacket must do. Then you asked what you like. If you start with the nicest jacket, you may get wet for a week.\n\nFloors and walls work the same way. Ask what falls on them, who walks on them and who cleans them. Take away the ones that cannot cope. Choose the best-looking one from the rest. Then ask someone who has worn it in the rain.",
+    "another": {
+      "situation": "A publisher of children's books wants a reading room in its office. School groups visit twice a week. The children sit on the floor for an hour while the staff work next door. Now and then there is a spill of juice. The publisher likes a wood floor. What do you propose?",
+      "steps": [
+        {
+          "do": "List the musts: quiet for the staff, soft and warm to sit on, easy to put right after a spill.",
+          "why": "The room is dry most of the time. Noise and sitting matter more here than water."
+        },
+        {
+          "do": "Test wood. It looks warm, but it is hard to sit on and does little to absorb noise.",
+          "why": "It fails two musts. It could still work at the edge of the room."
+        },
+        {
+          "do": "Test carpet tile. It absorbs sound and is softer, and one stained tile can be exchanged.",
+          "why": "It passes all three, if the publisher keeps some spare tiles."
+        },
+        {
+          "do": "Look at where the juice is served, and move it to a hard floor by the sink.",
+          "why": "This takes away most of the spills, so the carpet has an easier life."
+        }
+      ],
+      "result": "Propose carpet tile in the sitting area, a hard floor at the sink and a box of spare tiles. Wood everywhere loses because it is loud and hard. Large carpet from wall to wall loses because one bad stain could spoil the whole piece."
+    },
+    "checkQuestionIds": [
+      "PD-5301",
+      "PD-5302",
+      "PD-5303"
+    ],
+    "laterCheckIds": [
+      "PD-5304",
+      "PD-5305",
+      "PD-5306"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.10-6.13",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.31-6.33",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.14 and 6.20",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, p. 6.34",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 16, Tile",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 16, Terrazzo",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 16, Wood Flooring",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

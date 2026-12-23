@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="20" y="20" width="660" height="340" fill="#f4f6f5" stroke="#1d2624" stroke-width="3"/><text x="350" y="388" text-anchor="middle">Wall beside the ticket window</text>
+<rect x="215" y="45" width="270" height="215" fill="#1d2624"/><text x="350" y="140" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">OUR</text><text x="350" y="178" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">SPONSORS</text>
+<rect x="45" y="60" width="140" height="180" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="115" y="100" text-anchor="middle" font-size="18" font-weight="600">Prices</text><text x="115" y="140" text-anchor="middle">Adult 12</text><text x="115" y="165" text-anchor="middle">Child 6</text>
+<rect x="515" y="60" width="140" height="180" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="585" y="100" text-anchor="middle" font-size="18" font-weight="600">Site map</text><path d="M540 210 L565 150 L600 185 L632 130" fill="none" stroke="#7b8984" stroke-width="2"/>
+<rect x="470" y="290" width="185" height="48" fill="#fff" stroke="#7b8984"/><text x="562" y="319" text-anchor="middle" font-size="14" fill="#4b5753">Last bus: 9 p.m.</text>
+</svg>

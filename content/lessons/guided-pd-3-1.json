@@ -1,0 +1,209 @@
+[
+  {
+    "id": "L-PD.3.1",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "title": "From request to concept",
+    "minutes": 10,
+    "why": "At a family visit center, children spend an hour with a parent who no longer lives with them. The center asks for \"bright colors and more toys\". You could paint and shop. But if the children are quiet because strangers walk past, the new toys change nothing, and the center has spent its money.",
+    "bigIdea": "Find the goal behind the request, then let one clear idea guide every choice.",
+    "newTerms": [
+      "visioning",
+      "design-concept",
+      "decision-criteria"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.2.1",
+        "reason": "It shows how to ask and watch, which is how you find the goal."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A request is not yet a goal",
+        "markdown": "Clients often ask for things: a bigger room, a new counter, brighter colors. The thing is their first idea for a solution. Behind it is a **goal**, which is what should be different for people.\n\nTo find it, ask, \"What would that let you do?\" or \"What goes wrong today?\" The goal may have better solutions than the one in the request."
+      },
+      {
+        "heading": "Look ahead together",
+        "markdown": "For larger projects, hold a [[visioning]] session. This is a guided talk about how the organization is now and how it wants to be. Hold it early, before the list of rooms is fixed, because changes cost little then. Invite a mix of people, not only managers.\n\nPictures and comparisons can help people say what they mean: \"If this place were a kind of weather, what would it be today? What should it be?\""
+      },
+      {
+        "heading": "Agree on what matters most",
+        "markdown": "People will disagree. Do not choose a side. Write down the goals, ask the group to rank them, and turn the top ones into [[decision-criteria]]. These are the tests that every design option must face. Get the client's agreement in writing, so that later talks return to the goals and not to taste."
+      },
+      {
+        "heading": "Give the design one guiding idea",
+        "markdown": "A [[design-concept]] is the central idea that answers the goal and guides later choices. One to four sentences are enough. A useful concept:\n\n- **grows from the goal,** not from a trend\n- **says how** the design will work\n- **rules things out**\n\nIt is easy to confuse with its neighbors:\n\n- Goal: \"Visitors should feel at ease within minutes.\"\n- Requirement: \"Seats for 12.\"\n- Style: \"Scandinavian.\"\n- Concept: \"A harbor wall, where you can stand at the edge and look on before you join in.\""
+      },
+      {
+        "heading": "Use the concept as a test",
+        "markdown": "Hold each choice against the concept: plan, light, seats, colors. If a choice does not support it, change the choice. If nothing ever fails the test, the concept is too vague to help. Show the concept to the client before you work on details, because it is cheaper to correct a sentence than a set of drawings."
+      }
+    ],
+    "example": {
+      "situation": "The family visit center has two rooms and a corridor with a window into each room. Staff must be able to see every visit. The manager asks for bright colors and more toys. What goal and what concept do you propose, and what happens to the toys?",
+      "steps": [
+        {
+          "do": "Ask what goes wrong today.",
+          "why": "The manager says, \"Children sit still for the first 20 minutes.\" The request was about toys, but the trouble is the start of the visit."
+        },
+        {
+          "do": "Watch three visits. The children look at the window each time someone walks past.",
+          "why": "Being watched by strangers seems to keep them from settling. More toys would not stop that."
+        },
+        {
+          "do": "Write the goal: \"A child and a parent are doing something together within five minutes.\"",
+          "why": "It can be checked, and it does not name a product."
+        },
+        {
+          "do": "Write the concept: \"A kitchen table, not a stage. Something to do with your hands, and nobody walking past.\"",
+          "why": "It comes from the goal, says how, and rules out seats that face the window."
+        },
+        {
+          "do": "Test the choices. Put a table for baking and drawing in the middle. Cover the corridor window with a curtain, and give staff a seat inside the room, at the side.",
+          "why": "Staff can still see, which is a must. Strangers can no longer look in."
+        }
+      ],
+      "result": "Propose the kitchen table, the covered window and a staff seat at the side. A few simple things to do at the table stay, and the large toy order goes. Painting and buying toys loses because it leaves the window, and the strangers, where they are."
+    },
+    "tryIt": {
+      "problem": "A community orchestra rehearses in a rented hall. The board asks for \"a real stage\". You talk to the players and watch a rehearsal. They sit in long rows and cannot hear each other. At the break they leave quickly, because there is nowhere to stand and talk. They give two concerts a year, and both are in a church.\n\nWrite the goal behind the request. Then choose the best concept:\n\n1. \"A classic concert hall in dark red and gold.\"\n2. \"A circle: everyone can hear and see everyone else, and the circle stays open at the break.\"\n3. \"A flexible, modern and welcoming space for music.\"\n\nWhat do you say about the stage?",
+      "hints": [
+        "What would a stage let the players do? Do they give concerts in this hall?",
+        "Which sentence says how the design will work?",
+        "Try to find a choice that each concept would rule out."
+      ],
+      "solution": [
+        "**Goal.** The players should hear each other in rehearsal and want to stay for a talk. They do not perform here, so a stage serves an audience that is not there.",
+        "**Concept 1** is a style. It does not help anyone hear.",
+        "**Concept 3** rules nothing out. Almost any room could claim these words.",
+        "**Concept 2** grows from both findings and guides the seating, the ceiling and the place for the break. It rules out long rows, and it rules out a stage at one end."
+      ],
+      "answer": "The goal is hearing each other and staying together. Choose concept 2. Tell the board that a stage would turn the players toward an empty hall, and ask it to agree to the goal before you draw."
+    },
+    "exam": {
+      "tested": "You may be given what a client says and what you have found. You may be asked for the real goal, the best next question, or the choice that fits a concept.",
+      "clues": [
+        "\"The client asks for\": look for the goal behind it.",
+        "\"Before programming\", which means before the list of needs and rooms is written: visioning.",
+        "\"Flexible, modern, welcoming\": too vague to guide a choice.",
+        "\"Partners disagree\": return to agreed goals and criteria."
+      ],
+      "trap": "Choosing a style as the concept. A style names a look. A concept says how the design will meet the goal.",
+      "memorize": "The difference between request, goal, requirement, style and concept.",
+      "lookUp": "The client's mission statement and earlier plans. They often state goals that nobody mentioned in the talk."
+    },
+    "takeaways": [
+      "Ask what the request would let people do.",
+      "Hold visioning early and with a mix of people. Then write the agreed goals down.",
+      "A good concept grows from the goal and rules some choices out."
+    ],
+    "simpler": "A friend says, \"I need a bigger car.\" You ask why. \"Because the dog gets sick on the back seat.\" Now you know the goal: a calm dog. A bigger car may not help. Shorter trips or a box with a view might.\n\nNext you need one idea to guide you: \"The dog travels low, dark and still.\" This sentence is useful. It tells you to put the box on the floor, cover it and drive gently. It also tells you what not to buy, such as a seat by the window.\n\nA client's request is the bigger car. Ask about the dog. Then find the one sentence that helps you choose.",
+    "another": {
+      "situation": "A school teaches adults to read and write. Its director asks for \"an impressive glass front, so that people see us\". In quiet talks, eight of ten students say that they feared being seen by a neighbor on the first day. What do you propose?",
+      "steps": [
+        {
+          "do": "Ask the director what the glass front should do. \"Bring more people through the door.\"",
+          "why": "That is the goal. Glass is one possible way to reach it."
+        },
+        {
+          "do": "Hold it against what the students say.",
+          "why": "People who fear being seen may stay away from a room behind glass. The request could work against its own goal."
+        },
+        {
+          "do": "Write the concept: \"Arrive as if you were visiting a library. You are seen only when you want to be.\"",
+          "why": "It grows from the goal and rules out classrooms on display."
+        },
+        {
+          "do": "Test the front: a glass wall with books, public notices and a coffee table behind it, and the classrooms farther back.",
+          "why": "The street sees an open, lively place. Nobody can tell a student from a visitor."
+        }
+      ],
+      "result": "Propose glass for the public front room and solid walls for the classrooms. The full glass front loses because it shows the students to the street and may keep new ones away. A closed front also loses, because nobody would notice the school."
+    },
+    "checkQuestionIds": [
+      "PD-6101",
+      "PD-6102",
+      "PD-6103"
+    ],
+    "laterCheckIds": [
+      "PD-6104",
+      "PD-6105",
+      "PD-6106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 16",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 17",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "pp. 22 and 26",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, pp. B.8-B.10",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

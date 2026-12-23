@@ -1,0 +1,390 @@
+[
+  {
+    "id": "PD-6101",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A club of community gardeners is planning a clubhouse. Which sentence is a design concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Members should want to stay and talk with each other after they finish in the garden.\"",
+        "rationale": "This is a goal. It says what should happen, not how the design will bring it about."
+      },
+      {
+        "id": "b",
+        "text": "\"The clubhouse needs a sink, 20 hooks and seats for 16.\"",
+        "rationale": "These are requirements. They list what must be there."
+      },
+      {
+        "id": "c",
+        "text": "\"We like a farmhouse style with old wood and white enamel.\"",
+        "rationale": "This is a style. It describes a look, without a reason."
+      },
+      {
+        "id": "d",
+        "text": "\"The clubhouse is one shared potting bench, and all of club life happens around it.\"",
+        "rationale": "It is one idea that answers the goal and guides the layout, the furniture and the light."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A goal says what should change. Requirements list what is needed. A style names a look. A design concept is the one idea that ties the design to the goal.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6102",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The concept for a carpenters' co-op is: \"Every visitor meets the making first.\" Click the plan that carries it out.",
+    "exhibit": {
+      "file": "exhibits/guided-pd31-plans.svg",
+      "width": 700,
+      "height": 420,
+      "alt": "Four small plans for a carpenters' co-op. In plan A, the entrance leads into a hall with the office on the left. The workshop is at the back left, behind a solid wall. In plan B, the entrance hall runs beside the workshop, and the wall between them is glass. In plan C, the entrance is at the far left, and the store room lies between the entrance hall and the workshop at the far right. In plan D, the workshop is across the back, and a solid screen stands between the entrance and the workshop.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Plan A",
+          "shape": {
+            "x": 30,
+            "y": 30,
+            "w": 290,
+            "h": 130
+          },
+          "rationale": "The workshop is behind a solid wall. Visitors meet the hall and the office first."
+        },
+        {
+          "id": "B",
+          "label": "Plan B",
+          "shape": {
+            "x": 380,
+            "y": 30,
+            "w": 290,
+            "h": 130
+          },
+          "rationale": "From the entrance, visitors look straight through the glass at people working."
+        },
+        {
+          "id": "C",
+          "label": "Plan C",
+          "shape": {
+            "x": 30,
+            "y": 220,
+            "w": 290,
+            "h": 130
+          },
+          "rationale": "The store room lies between the visitor and the workshop."
+        },
+        {
+          "id": "D",
+          "label": "Plan D",
+          "shape": {
+            "x": 380,
+            "y": 220,
+            "w": 290,
+            "h": 130
+          },
+          "rationale": "The workshop is close, but the screen hides it at the moment of arrival."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "A concept is a test for a plan. Read the words \"meets the making first\", stand at each entrance and ask what you would see. Only plan B shows the work at once.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6103",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A sleep clinic says, \"Make the patient rooms look like a hotel.\" What is the most useful thing to do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Collect photographs of good hotels, and let the clinic choose one of them",
+        "rationale": "This accepts the request before anyone knows what it is for."
+      },
+      {
+        "id": "b",
+        "text": "Ask what a hotel gives that the clinic's rooms do not give now",
+        "rationale": "The answer names the goal, such as feeling safe or falling asleep easily."
+      },
+      {
+        "id": "c",
+        "text": "Explain that a clinic must look clean and medical",
+        "rationale": "This closes the talk, and it confuses a look with a need."
+      },
+      {
+        "id": "d",
+        "text": "Order hotel furniture that can be wiped clean",
+        "rationale": "It is a product decision, made before the goal is clear."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "\"Like a hotel\" is a request. The goal may be calm, privacy, darkness or a feeling of welcome. Each leads to a different design, so ask first.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 26",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6104",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "The concept for a court interpreters' office is: \"Loud work at the edge, quiet work at the heart.\" Which proposal goes against the concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phone booths along the outer wall",
+        "rationale": "Calls are loud work, and they are at the edge."
+      },
+      {
+        "id": "b",
+        "text": "A reading room in the middle, reached through two doors",
+        "rationale": "Quiet work is at the heart and protected."
+      },
+      {
+        "id": "c",
+        "text": "A coffee bar in the center, open to the reading room",
+        "rationale": "This puts the loudest place at the heart, next to the quiet work."
+      },
+      {
+        "id": "d",
+        "text": "A training room beside the entrance",
+        "rationale": "Group talk stays at the edge."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A good concept rules things out. Test every proposal against its words. The coffee bar may be a good idea in another place, but not in the center.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6105",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A volunteer fire company will build a new station. You plan a visioning session. When do you hold it, and with whom?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Before the room list is fixed, with new and long-time volunteers and the chief",
+        "rationale": "Goals can still shape the list, and different views are in the room."
+      },
+      {
+        "id": "b",
+        "text": "Before the room list is fixed, with the chief and the senior officers",
+        "rationale": "The timing is right, but the volunteers who use the station every week are missing."
+      },
+      {
+        "id": "c",
+        "text": "After the floor plan is approved, with all of the volunteers and their families present",
+        "rationale": "The people are right, but a new goal would now mean drawing the plan again."
+      },
+      {
+        "id": "d",
+        "text": "After the move, with the volunteers who use the station most",
+        "rationale": "This would be a check of the result, not a vision for it."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Visioning asks where the group is now and where it wants to be. It works best early, when changes cost little, and with a mix of people.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 16",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 17",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-6106",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A hiking association asks for a hall twice as large. Its booking list shows that at most 30 of the 120 seats are used. Members tell you that the hall feels \"dead\". What do you propose as the goal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Double the hall to 240 seats.\"",
+        "rationale": "This only repeats the request. The records show that seats are not missing."
+      },
+      {
+        "id": "b",
+        "text": "\"Make an evening with 30 people feel lively, and still allow for 120.\"",
+        "rationale": "It joins what the records show with what the members feel."
+      },
+      {
+        "id": "c",
+        "text": "\"Keep the hall as it is, because it is large enough.\"",
+        "rationale": "The number of seats is enough, but the members still have a real problem."
+      },
+      {
+        "id": "d",
+        "text": "\"Give the hall a fresh mountain look with new colors.\"",
+        "rationale": "This is a style. Nobody has shown that color is what makes the hall feel dead."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The request, the records and the feelings point to different things. Counting shows how the hall is used, and asking shows how it feels. The goal behind the request is a lively evening, not more seats.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "pp. 58-60",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 26",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

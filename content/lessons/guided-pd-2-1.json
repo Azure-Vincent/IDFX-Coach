@@ -1,0 +1,207 @@
+[
+  {
+    "id": "L-PD.2.1",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "title": "Choose a research method",
+    "minutes": 10,
+    "why": "School classes come into the gift shop of a small zoo and leave without buying. The owner sends a questionnaire to the zoo's members. The answers praise the shop. The teachers who left never got the questionnaire, so the cause stays hidden, and new shelves are bought for nothing.",
+    "bigIdea": "Write down the question first, because the question tells you whether to count, ask or watch.",
+    "newTerms": [
+      "quantitative-data",
+      "qualitative-data",
+      "precedent-study"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.2",
+        "reason": "It shows how to judge evidence and compare before with after."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Start with one clear question",
+        "markdown": "\"Let us do a survey\" is a method without a question. First write what you need to know and which decision depends on it. \"Do we need more lockers?\" may decide the size of a room. If no decision depends on the answer, you may not need to ask."
+      },
+      {
+        "heading": "Count: how many, how often, how long?",
+        "markdown": "Use records, sensors, or a person with a list. The result is [[quantitative-data]], which means facts in numbers. Counting shows how large something is. It does not explain it."
+      },
+      {
+        "heading": "Ask: what do people think, feel or want?",
+        "markdown": "The result is often [[qualitative-data]], which means words and descriptions.\n\n- **Interview:** a talk with one person or a few. It goes deep, and you can ask \"why?\" It takes time.\n- **Questionnaire:** the same questions for many people. Do not suggest the answer in the question. Try it on a few people first, because you cannot explain a question later.\n- **Focus group:** a guided talk with several people. They build on each other's ideas. Some may stay silent if their manager is in the room.\n\nCheck who answered. People you did not reach may think differently."
+      },
+      {
+        "heading": "Watch: what do people really do?",
+        "markdown": "People often misjudge their own habits. Watching shows what happens, and where. It does not show why, so ask a few people afterward.\n\nTo learn whether something will fit or feel right, build a quick model of it at full size and let people try it. This is called a **mock-up**."
+      },
+      {
+        "heading": "Look at what others have learned",
+        "markdown": "Read published studies. Visit or study earlier projects with a similar problem. This is a [[precedent-study]]. If you study one whole place in detail, to see how it works for its users, it is called a **case study**. Copy the reason behind a solution, not the solution itself, because the setting may differ."
+      },
+      {
+        "heading": "Use two methods when much depends on it",
+        "markdown": "Each method has a blind spot, so pair them. A count finds the hour when the trouble happens, and watching shows what causes it. If the counts and the words disagree, do not pick a winner. Go and look. The gap often shows the real problem.\n\nTo show that a change worked, record before and after, and compare with a similar place that did not change (L-PD.1.2)."
+      }
+    ],
+    "example": {
+      "situation": "The zoo shop has one door, one cash register and one narrow aisle. The owner thinks that school classes leave because the shelves look dull. New shelves would cost most of the budget. What research do you do before anyone buys shelves?",
+      "steps": [
+        {
+          "do": "Write the question: \"Why do school classes leave before they buy?\"",
+          "why": "The owner's sentence was already an answer. The decision that depends on it is where the money goes."
+        },
+        {
+          "do": "Choose who to study: the classes that leave.",
+          "why": "The zoo's members are other visitors. They cannot answer this question."
+        },
+        {
+          "do": "Watch the door on several school days, and count.",
+          "why": "You see what happens. Of 20 classes, 14 turn back, and all 14 turn back at the same spot."
+        },
+        {
+          "do": "Look at that spot. The line at the register fills the only aisle.",
+          "why": "The classes never reach the shelves, so the shelves cannot be the reason."
+        },
+        {
+          "do": "Ask a few teachers as they leave.",
+          "why": "Watching shows where. Asking shows why. They say, \"We could not keep the class together.\""
+        }
+      ],
+      "result": "Move the register and its line, so that a class can walk in together and reach the shelves. Do not buy new shelves. The questionnaire loses because it went to the wrong people. New shelves lose because the classes never got as far as seeing them."
+    },
+    "tryIt": {
+      "problem": "A kite workshop needs a new cutting table. Its 14 makers differ a lot in height, and they cut standing up for hours. The owner plans to send an email: \"What table height would you like, in inches?\"\n\nWhat is the real question? Which method would you use, and what would you do with the result?",
+      "hints": [
+        "Can most people name a comfortable table height in inches?",
+        "What would show you the answer better than words?",
+        "Fourteen people differ. Does the answer have to be one height?"
+      ],
+      "solution": [
+        "**Question.** \"At what height can each maker cut for a long time without bending or raising the shoulders?\"",
+        "**Why not the email.** Most people do not know such a number. They would guess, or name the height of the table they have.",
+        "**Method.** Set up a mock-up: a board on supports that can be raised and lowered. Let all 14 makers do real cutting. Watch their backs and shoulders, ask how it feels, and write down the height.",
+        "**Use the result.** If the heights spread widely, one fixed table will not suit everyone. Choose a table with adjustable height, or tables of two heights."
+      ],
+      "answer": "Test a mock-up with all 14 makers, then choose the height or the range from what you see. The email loses because it collects guesses. An average height would also lose if the makers differ a lot, because it could suit few of them."
+    },
+    "exam": {
+      "tested": "You may be given a question or a complaint and asked for the best method, the best people to ask, or what a result means.",
+      "clues": [
+        "\"How many\" or \"how often\": count.",
+        "\"Why\" or \"how do they feel\": ask.",
+        "\"What do they really do\": watch.",
+        "\"Many people, the same questions\": a questionnaire. \"Depth\": an interview.",
+        "Two results that disagree: look more closely before you decide."
+      ],
+      "trap": "Choosing the method that reaches the most people. A large number of answers from the wrong people does not help.",
+      "memorize": "What each method shows and what it misses. Also the difference between quantitative and qualitative data.",
+      "lookUp": "Earlier studies and records that the client already has. Look for them before you collect anything new."
+    },
+    "takeaways": [
+      "The question chooses the method.",
+      "Counting shows how much, asking shows why, and watching shows what really happens.",
+      "Check who answered, and use a second method when much depends on the result."
+    ],
+    "simpler": "Your cat has stopped eating at home. You could weigh the food bowl every evening. That tells you how much is missing. You could watch the bowl. Then you might see the dog eat the food. And you would like to ask the cat why, but a cat cannot answer.\n\nPeople can answer, so with people you have all three tools: count, watch and ask. Each tells you a different part.\n\nIf you only count, you may think that the cat eats well. If you only ask, you hear what people believe. Before you pick a tool, say what you want to find out. Then choose the one that can show it.",
+    "another": {
+      "situation": "The laundry of a hospital has 60 lockers for 48 staff. The manager says, \"They all complain, so we need 30 more lockers.\" There is little space. What do you do?",
+      "steps": [
+        {
+          "do": "Write the question: \"What is wrong with the lockers?\"",
+          "why": "\"We need 30 more\" is a solution. The complaint does not say what is missing."
+        },
+        {
+          "do": "Count at the change of shift, when most staff are in the room. At most 31 lockers are in use.",
+          "why": "There are 29 free lockers at the busiest time. The number is not the problem."
+        },
+        {
+          "do": "Watch the same change of shift. Staff hang wet coats on pipes and stand boots on the floor.",
+          "why": "Now you see what does not fit."
+        },
+        {
+          "do": "Ask six staff members, without the manager.",
+          "why": "They say that the lockers are too narrow for a coat and boots, and nothing dries."
+        }
+      ],
+      "result": "Do not add lockers. Replace some of them with fewer, wider ones, and add an aired place for wet coats. Thirty more narrow lockers lose because they use up the space and leave the wet coats on the pipes."
+    },
+    "checkQuestionIds": [
+      "PD-5101",
+      "PD-5102",
+      "PD-5103"
+    ],
+    "laterCheckIds": [
+      "PD-5104",
+      "PD-5105",
+      "PD-5106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 12",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "pp. 22-23 and 26",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "pp. 58-60",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, pp. B.2 and B.3",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "A Catalog of Biases in Questionnaires (Preventing Chronic Disease, CDC)",
+        "page": "Types of Bias in Question Design, Leading questions",
+        "edition": "2005",
+        "url": "https://www.cdc.gov/pcd/issues/2005/jan/04_0050.htm",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

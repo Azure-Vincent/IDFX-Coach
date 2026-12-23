@@ -1,0 +1,419 @@
+[
+  {
+    "id": "PD-6301",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A canoe school chose green locker paint from a small sample in a store. On the lockers it looks yellowish. The paint is the right one. What should the school have done first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chosen a green paint with a higher chroma",
+        "rationale": "A purer green would also change in this room."
+      },
+      {
+        "id": "b",
+        "text": "Asked the maker for a fresher sample card",
+        "rationale": "The sample was right, and so is the paint. The room is what differs."
+      },
+      {
+        "id": "c",
+        "text": "Looked at a large sample in the locker room, day and night",
+        "rationale": "The sample would have shown the color in the light where the lockers stand."
+      },
+      {
+        "id": "d",
+        "text": "Compared the small sample with the greens on a color wheel",
+        "rationale": "A wheel shows how hues relate. It does not show how a color looks in this room."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A color can look right in the store and wrong in the room, because the light differs. Lamps with a lot of yellow in their light can pull a green toward yellow. So judge a large sample in the real room before you order.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effects of Adjacent Colors and Light",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-6302",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You showed four clients the same start color. Each asked for one change. Place each wish on the sample that carries it out.",
+    "exhibit": {
+      "file": "exhibits/guided-pd33-notes.svg",
+      "width": 700,
+      "height": 415,
+      "alt": "A start color and four labeled samples. Start color: blue, value 5, chroma 4. Sample 1: blue, value 8, chroma 4. Sample 2: blue, value 3, chroma 4. Sample 3: blue, value 5, chroma 1. Sample 4: green, value 5, chroma 4.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Sample 1",
+          "shape": {
+            "x": 130,
+            "y": 181,
+            "w": 210,
+            "h": 50
+          },
+          "rationale": "Only the value goes up, from 5 to 8. Higher value is lighter."
+        },
+        {
+          "id": "2",
+          "label": "Sample 2",
+          "shape": {
+            "x": 460,
+            "y": 181,
+            "w": 210,
+            "h": 50
+          },
+          "rationale": "Only the value goes down, from 5 to 3. Lower value is darker."
+        },
+        {
+          "id": "3",
+          "label": "Sample 3",
+          "shape": {
+            "x": 130,
+            "y": 336,
+            "w": 210,
+            "h": 50
+          },
+          "rationale": "Only the chroma goes down, from 4 to 1. The color moves toward gray."
+        },
+        {
+          "id": "4",
+          "label": "Sample 4",
+          "shape": {
+            "x": 460,
+            "y": 336,
+            "w": 210,
+            "h": 50
+          },
+          "rationale": "Value and chroma stay the same. Only the hue changes."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "gray",
+          "label": "\"Just as light, but grayer\""
+        },
+        {
+          "id": "fam",
+          "label": "\"Another color family\""
+        },
+        {
+          "id": "light",
+          "label": "\"The same, but lighter\""
+        },
+        {
+          "id": "dark",
+          "label": "\"The same, but darker\""
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "light": "1",
+        "dark": "2",
+        "gray": "3",
+        "fam": "4"
+      }
+    },
+    "explanation": "Turn each wish into a dial. Lighter and darker are value. Grayer is chroma. Another family is hue. Then find the sample where only that dial has moved.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Basics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, pp. 3.6-3.8",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-6303",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "In a dance club, red booths are for members and green booths are for everyone. Both colors have the same value, and the room is dim. Guests keep sitting in the wrong booths. What do you change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a purer red and a purer green, so that both colors look stronger under the dim lamps",
+        "rationale": "The value is still the same, and people who confuse red and green are no better off."
+      },
+      {
+        "id": "b",
+        "text": "Print the meaning of the colors on the entrance ticket",
+        "rationale": "Guests must remember a code, and they still cannot tell the booths apart."
+      },
+      {
+        "id": "c",
+        "text": "Dim the lamps further, so that the colors do not disturb",
+        "rationale": "Less light makes both colors even harder to tell apart."
+      },
+      {
+        "id": "d",
+        "text": "Make one kind of booth much lighter than the other, and mark both with a word",
+        "rationale": "Light against dark works without seeing the hue, and the word states the meaning."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Red and green can look alike to some people, and colors of the same value merge in dim light. Use a difference in value, and add a word or a picture. Color may support the message, but it should not carry it alone.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, pp. 3.2 and 3.4",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Basics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-6304",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "The office of a boat race uses blue and blue-green. The client wants a third color that keeps the scheme calm and related. Click the best choice on the wheel.",
+    "exhibit": {
+      "file": "exhibits/guided-pd33-wheel.svg",
+      "width": 700,
+      "height": 420,
+      "alt": "A color wheel with twelve named colors. Clockwise from the top: yellow, yellow-green, green, blue-green, blue, blue-violet, violet, red-violet, red, red-orange, orange and yellow-orange. Blue and blue-green are marked as already chosen. Four colors carry letters: A is yellow, B is blue-violet, C is red and D is orange.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "A, yellow",
+          "shape": {
+            "x": 330,
+            "y": 63,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "It is four steps from blue and would stand out as a contrast."
+        },
+        {
+          "id": "B",
+          "label": "B, blue-violet",
+          "shape": {
+            "x": 396,
+            "y": 309,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "It lies next to blue, so the three colors are neighbors and look related."
+        },
+        {
+          "id": "C",
+          "label": "C, red",
+          "shape": {
+            "x": 216,
+            "y": 261,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "It lies almost opposite blue-green, which gives a lively contrast."
+        },
+        {
+          "id": "D",
+          "label": "D, orange",
+          "shape": {
+            "x": 216,
+            "y": 129,
+            "w": 40,
+            "h": 40
+          },
+          "rationale": "It is the opposite of blue, the strongest contrast of hue."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Neighbors on the wheel make an analogous scheme, which looks related. Blue-green, blue and blue-violet lie side by side. The other three colors would add contrast.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, pp. 3.6-3.8",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-6305",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "Bell ringers practice in a room with a low ceiling and cream walls. They say it feels as if the ceiling presses on them. You may only repaint. What is most likely to help?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ceiling a little lighter than the walls, in the same color family",
+        "rationale": "A light ceiling tends to look higher, and the small difference hides the edge."
+      },
+      {
+        "id": "b",
+        "text": "A dark brown ceiling, like old wood",
+        "rationale": "A dark, warm ceiling tends to look lower."
+      },
+      {
+        "id": "c",
+        "text": "A strong orange ceiling to add warmth",
+        "rationale": "A strong warm color tends to come closer."
+      },
+      {
+        "id": "d",
+        "text": "A wide, dark band painted around the top of all the walls, just below the ceiling",
+        "rationale": "The band draws a dark line just below the ceiling and makes the edge stronger."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Light colors tend to make a surface seem farther away. Dark or strong warm colors tend to bring it closer. Surfaces that blend also look larger than surfaces that are broken up. The effect differs between people, so test it with a large sample.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 4, pp. 4.7-4.10",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-6306",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A toy train shop is blue throughout. The walls, the shelves and the play table all have the same strong blue. The owner wants the table to lead, and wants no other color family. What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make the walls and shelves pale and grayish, and keep the table strong",
+        "rationale": "The background becomes quiet in value and chroma, so the one strong blue leads."
+      },
+      {
+        "id": "b",
+        "text": "Paint the walls, the shelves and the table a lighter blue",
+        "rationale": "All three change together, so the table still does not stand out."
+      },
+      {
+        "id": "c",
+        "text": "Paint the shelves a purer blue than the walls and the table",
+        "rationale": "Now the shelves lead, and the table drops back."
+      },
+      {
+        "id": "d",
+        "text": "Add a dark blue band around the walls at the height of the table",
+        "rationale": "The band draws the eye along the walls and away from the table."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "This joins two ideas. Emphasis needs a quiet background, and one hue can still give strong contrast. Turn value and chroma, and leave the hue alone.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Schemes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Color Basics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "PD-5301",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A model-boat club has an indoor test tank. The floor around it is often wet. One member suggests polished terrazzo, because it lasts for many years. What is its weak point here?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It wears out quickly under heavy traffic",
+        "rationale": "Terrazzo is known for long life under heavy traffic."
+      },
+      {
+        "id": "b",
+        "text": "It is damaged by a little grease",
+        "rationale": "That is a weakness of many rubber floors."
+      },
+      {
+        "id": "c",
+        "text": "It lets water through its many joints",
+        "rationale": "That describes thin vinyl squares. Terrazzo is a ground, continuous surface."
+      },
+      {
+        "id": "d",
+        "text": "It is slippery when it is wet",
+        "rationale": "A smooth, polished surface gives little grip once water lies on it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A long life is only one good point. Ask next what happens on this floor every day. Here people walk on a wet surface, so grip is a must.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.10-6.13",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.31-6.33",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5302",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A cut-flower wholesaler has some carpet tile left over from another job, enough for one room. Click the room where it can be used.",
+    "exhibit": {
+      "file": "exhibits/guided-pd23-flowers.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "Plan of a flower wholesaler with four rooms. A, bucket washing: the floor is hosed twice a day. B, loading area: carts, and rain from the open gate. C, cold store: damp floor and steel carts. D, sales office: two desks, dry, three visitors a day.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Room A, bucket washing",
+          "shape": {
+            "x": 172,
+            "y": 125,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "This floor is hosed twice a day. Carpet that stays wet can grow mold."
+        },
+        {
+          "id": "B",
+          "label": "Room B, loading area",
+          "shape": {
+            "x": 482,
+            "y": 108,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "Rain comes in through the gate, and the carts carry it across the floor."
+        },
+        {
+          "id": "C",
+          "label": "Room C, cold store",
+          "shape": {
+            "x": 172,
+            "y": 300,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "The floor is damp, so the carpet would stay wet."
+        },
+        {
+          "id": "D",
+          "label": "Room D, sales office",
+          "shape": {
+            "x": 482,
+            "y": 275,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "It is dry, and carpet absorbs the sound of two people at work."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Three of the rooms bring water to the floor, and carpet tile is not for wet rooms. The office is dry and gains from the quiet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, p. 6.20",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, p. 6.14",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5303",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A jump-rope club is fitting out a dry practice hall. Members jump for hours and want a floor that gives a little. The club's treasurer wants quarry tile, \"because it lasts longest\". What do you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quarry tile, because it takes the heaviest wear of all the common floors",
+        "rationale": "It would last, but it does not give at all, and hours of jumping are the main use."
+      },
+      {
+        "id": "b",
+        "text": "A wood sports floor on soft pads, because it suits what members do here",
+        "rationale": "The pads under the wood give, not the wood itself. The room is dry, which suits wood, and a worn surface can be refinished."
+      },
+      {
+        "id": "c",
+        "text": "Polished terrazzo, because it takes heavy traffic for many years",
+        "rationale": "It is as hard as tile. It answers a question about traffic, not about jumping."
+      },
+      {
+        "id": "d",
+        "text": "Rough ceramic tile, because nobody can slip on it",
+        "rationale": "The grip suits a wet floor. This room is dry, and the tile is hard."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The toughest floor is not the best floor for every room. The musts here are some give and a dry-room finish. Quarry tile answers water and grease, which this hall does not have. Ask the maker for a floor made for sports.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.31-6.33",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 16, Wood Flooring",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5304",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "At a basket-weaving school, the wall behind the soaking sinks is wet most of the day. It is wiped down each evening. What should cover it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fabric, stretched over soft panels",
+        "rationale": "Fabric suits clean walls with little abuse. It would soak up the water."
+      },
+      {
+        "id": "b",
+        "text": "Flat paint in a dark color",
+        "rationale": "A flat finish seals poorly, so it does not suit a damp wall. The dark color does not change that."
+      },
+      {
+        "id": "c",
+        "text": "Glazed ceramic tile",
+        "rationale": "Water does not go through it, and it suits walls that are wet and must be kept clean."
+      },
+      {
+        "id": "d",
+        "text": "Paper wallcovering with a woven pattern",
+        "rationale": "Paper breaks down faster when it is damp."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Look at what happens to this wall every day: it stays wet. Tile takes the water and the wiping. It would be a weaker choice where heavy objects strike the wall, because its glaze can chip.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.22, 6.24, 6.33 and 6.34",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5305",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A community hall will turn a store room into a place to wash dishes. The room has a handsome cork floor in good condition. The client wants to keep it to save money. What do you advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace it, because the new use brings water that cork does not suit",
+        "rationale": "The floor was right for the old use. The use has changed, so the match must be checked again."
+      },
+      {
+        "id": "b",
+        "text": "Keep it, because it is in good condition today",
+        "rationale": "Its condition shows how it stood up to a dry store room, not to a wash-up."
+      },
+      {
+        "id": "c",
+        "text": "Keep it, because it is well made, and lay a small rug in front of the new sink",
+        "rationale": "A rug holds water against the cork and can trip people."
+      },
+      {
+        "id": "d",
+        "text": "Replace it only after the first stains appear",
+        "rationale": "By then water may have reached the floor below, and the room would have to close."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A material is not good or bad by itself. It fits a use or it does not. Cork is porous, so a room with daily water needs another floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.10-6.13",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-5306",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A sales representative says that a new rubber floor is \"fine with diesel oil\". You are designing the canteen beside a bus garage, where mechanics walk in with oil on their boots. What do you do before you choose it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the maker for written proof, and visit a garage that has the floor",
+        "rationale": "A written answer covers this exact use, and the garage shows how the floor holds up."
+      },
+      {
+        "id": "b",
+        "text": "Accept the statement, because the representative knows the product best",
+        "rationale": "The representative also gains from the sale. A spoken word is weak support."
+      },
+      {
+        "id": "c",
+        "text": "Reject the product, because rubber can never be used near oil",
+        "rationale": "Rubber types differ. Ask for proof before you rule this one out."
+      },
+      {
+        "id": "d",
+        "text": "Order it for the whole canteen, and check it after a year",
+        "rationale": "A failed floor would then have to be paid for twice."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Many rubber floors do not resist oil well, so this claim needs support. Go to the maker for a written answer and to people who live with the product. It is the same rule as for studies: ask who says so, and what they gain.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.10-6.13",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 6, pp. 6.31-6.33",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

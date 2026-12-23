@@ -1,0 +1,237 @@
+[
+  {
+    "id": "L-PD.1.5",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "title": "Wayfinding starts in the plan",
+    "minutes": 10,
+    "why": "Parents arrive at a music school for a recital. They stop inside the door, look both ways and ask a student where the hall is. The school has bought new signs twice. If it buys a third set and the hall stays hidden behind a wall, people will still get lost.",
+    "bigIdea": "If the building itself shows the way, signs only have to confirm it.",
+    "newTerms": [
+      "wayfinding",
+      "landmark",
+      "decision-point"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.4",
+        "reason": "It explains universal design, which also applies to finding the way."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "How people find their way",
+        "markdown": "Think of your first visit to a large building. You looked for a view through, a wide path, a bright area or a person to ask. You read signs when those clues ran out.\n\n[[wayfinding|Wayfinding]] is everything that helps people know where they are, choose a direction and recognize the place they were looking for. Signs are one part. Layout, light, floors, ceilings and objects also help.\n\nThis is why it starts in the plan. A wall in the wrong place is easy to move on paper and costly to move later."
+      },
+      {
+        "heading": "Tool 1: the layout",
+        "markdown": "- Let people see their goal, or part of it, from the entrance.\n- Keep main routes direct, and make them wider or brighter than side routes. Then people can tell which is which.\n- Give views to the outside. They help people keep their sense of direction.\n- Help people who cannot see signs. A change of floor texture or a steady sound can guide them too."
+      },
+      {
+        "heading": "Tool 2: landmarks and zones",
+        "markdown": "A [[landmark]] is a feature that people remember: a stair, a sculpture, a tall window. \"Left at the piano\" is easier to pass on than \"the third corridor\".\n\nIn a large building, give each floor or wing its own look. Do not rely on color alone, because some people cannot tell certain colors apart. Add a number, a name or a picture."
+      },
+      {
+        "heading": "Tool 3: signs where people choose",
+        "markdown": "A [[decision-point]] is a place where someone must choose a direction, such as a junction or an elevator lobby. Directional signs belong there. After the turn, the help comes too late.\n\nThere are four common kinds of sign:\n\n- **Identification:** names a place, such as \"Room 12\".\n- **Directional:** points the way.\n- **Informational:** explains, such as opening hours or a floor directory.\n- **Regulatory:** tells people what they must or must not do.\n\nGive information from broad to narrow: first the wing or floor, then the corridor, then the room."
+      },
+      {
+        "heading": "Use the tools in order",
+        "markdown": "When people get lost, look at the layout first, then landmarks, then signs. More signs on a confusing plan give people more to read without making the route easier to see.\n\nSometimes the plan cannot change. Then strong landmarks and well-placed signs must do more of the work. Signs also have their own legal rules, which are checked separately."
+      }
+    ],
+    "picture": {
+      "caption": "The music school after the change. 1 is the opened wall, 2 is the landmark, and 3 is the sign at the decision point. The second sign, the name at the hall door, is not drawn.",
+      "exhibit": {
+        "file": "exhibits/guided-pd15-plan.svg",
+        "width": 700,
+        "height": 425,
+        "alt": "Plan of a music school after the change. The entrance leads up into a lobby at the lower left. A dashed line shows that the wall between the lobby and the corridor has been opened, marked 1. An old piano stands at the right end of the corridor beside the door of the recital hall, marked 2. One sign hangs where the lobby meets the corridor, marked 3. A thick line shows the route: from the entrance up to the corridor, right along the corridor, and up into the hall at the upper right."
+      }
+    },
+    "example": {
+      "situation": "At the music school, a solid wall divides the lobby from the corridor. To reach the recital hall, visitors go through a small door, turn right and walk past the practice rooms. Eleven signs hang along the way. The school can afford one building change and a few small items. What do you do?",
+      "steps": [
+        {
+          "do": "Walk the route as a first-time visitor, and mark where you must choose.",
+          "why": "There are two choices: how to leave the lobby, and which way to turn in the corridor."
+        },
+        {
+          "do": "Ask what a visitor can see at the first choice.",
+          "why": "Only a wall and a small door. The layout gives no clue that there is a hall."
+        },
+        {
+          "do": "Open the wall between the lobby and the corridor. An engineer and the code official must agree first.",
+          "why": "People can now see the corridor from the entrance. The wall may carry load or be part of a protected way out."
+        },
+        {
+          "do": "Stand the school's old piano at the far end, beside the hall door.",
+          "why": "It is a landmark that can be seen after the turn, and it says \"music\". It must leave the exit route clear."
+        },
+        {
+          "do": "Replace the 11 signs with one directional sign where the lobby meets the corridor, and a name at the hall door.",
+          "why": "One sign helps at the choice. The other confirms the arrival."
+        }
+      ],
+      "result": "Open the wall, add the piano as a landmark and keep two signs. A third set of signs loses because the first choice would still be made in front of a blank wall. If the wall cannot be opened, put a landmark at the small door and the sign right beside it."
+    },
+    "tryIt": {
+      "problem": "An indoor sports dome has a round corridor. Four changing rooms open onto it, and their doors look the same. The front desk sends teams to \"changing room 3\". Players walk all the way around, and many open the wrong door. Room numbers are small and flat on each door, so nobody sees them until they stand in front.\n\nYou may choose two changes:\n\n- a color for each door\n- a large number that sticks out from the wall beside each door\n- a list of all rooms at the main entrance\n- a sign at the desk with arrows: \"1 and 2 left, 3 and 4 right\"\n\nWhich two do you choose, and why?",
+      "hints": [
+        "Where is the first place that a player must choose a direction?",
+        "What must a player see while walking along a curve?",
+        "Which choices repeat what the desk already told the players?"
+      ],
+      "solution": [
+        "**First choice.** At the desk, a player must go left or right. The sign with arrows helps exactly there.",
+        "**Finding the door.** On a curve, a flat number is hidden until the last moment. A number that sticks out can be seen from both directions.",
+        "**Color alone** depends on telling the colors apart and on knowing the code. The desk says \"3\", not \"green\".",
+        "**The list** repeats what players already know. It does not say which way to turn."
+      ],
+      "answer": "Choose the sign with arrows at the desk and the large numbers that stick out. Together they help at the decision point and at the arrival. The numbers must be placed so that nobody walks into them, which the code and the ADA also cover."
+    },
+    "exam": {
+      "tested": "You may be given a plan, a complaint or a list of signs. You may be asked for the best first fix, the best place for a sign, or the kind of sign.",
+      "clues": [
+        "\"More signs have not helped\": look at the layout.",
+        "\"At the junction\" or \"at the elevator\": a decision point.",
+        "\"First-time visitors\": use broad information first.",
+        "\"Color-coded\" with nothing else: add a number, a word or a picture."
+      ],
+      "trap": "Choosing the largest or brightest sign. First ask whether people could see the goal if the plan were clearer.",
+      "memorize": "The order of tools: layout, landmarks, signs. Also the four kinds of sign.",
+      "lookUp": "Sizes, mounting heights and tactile rules for signs, in the ADA Standards and the adopted code."
+    },
+    "takeaways": [
+      "Fix the layout first, then landmarks, then signs.",
+      "Put directional signs where people must choose.",
+      "Give information from broad to narrow, and never by color alone."
+    ],
+    "simpler": "You invite friends to a picnic in a park. You could send a page of directions. Or you could sit under the biggest tree, on the main path, where everyone can see you from the gate. Then your message is one line: \"Under the big tree.\"\n\nThe main path is the layout. The big tree is the landmark. Your message is the sign.\n\nIf you sit behind a hedge at the far end, you need a longer message and more arrows, and someone will still get lost. So before you write more signs, ask whether you can sit under the tree. In a building, that means a clear path and something to remember.",
+    "another": {
+      "situation": "An old textile mill holds 60 artists' studios on four floors. Three identical stairs lead up. Visitors climb the wrong one and end up in the wrong wing. The stairs and walls are protected as historic and cannot be moved. The artists ask for a longer list of names at the entrance. What do you do?",
+      "steps": [
+        {
+          "do": "Accept the limit: the layout stays.",
+          "why": "The first tool is not available, so landmarks and signs must do more."
+        },
+        {
+          "do": "Find the decision points: the entrance hall and each stair door.",
+          "why": "A visitor who starts up the wrong stair has already made the mistake."
+        },
+        {
+          "do": "Give each stair a name, a color and a large picture of a mill tool: spindle, shuttle, bobbin.",
+          "why": "Three clues say the same thing. Someone who does not notice the color still sees the picture and the name."
+        },
+        {
+          "do": "Repeat the name and picture at every floor door of that stair.",
+          "why": "People can check that they are still on the right stair."
+        },
+        {
+          "do": "At the entrance, group the studios by stair: \"Spindle Stair, studios 1 to 20\".",
+          "why": "The first choice is which stair. The studio number comes later."
+        }
+      ],
+      "result": "Name and mark the three stairs, and group the studios by stair at the entrance. A longer list of 60 names loses because it does not tell a visitor which of three equal stairs to take."
+    },
+    "editionNote": "Books group signs in different ways. The Interior Design Reference Manual uses the four kinds in this lesson. The U.S. Army Design Guide for Interiors, from 1997, uses three and puts room names with informational signs.",
+    "checkQuestionIds": [
+      "PD-4501",
+      "PD-4502",
+      "PD-4503"
+    ],
+    "laterCheckIds": [
+      "PD-4504",
+      "PD-4505",
+      "PD-4506"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 5-7",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 9-10 and 13",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "pp. 22 and 24",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 3, p. 3.2",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, p. B.9",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.8",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Accessibility Standards, Chapter 7: Signs",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 17",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,413 @@
+[
+  {
+    "id": "PD-4301",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The president of a model airplane club says, \"Sustainability only means recycling.\" Which three concerns should you say it brings together?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The environment, people and money",
+        "rationale": "Sustainability asks all three questions: does it harm nature, is it good for people, and can it be paid for over time?"
+      },
+      {
+        "id": "b",
+        "text": "Energy, water and waste",
+        "rationale": "These matter, but all three belong to the environmental side only."
+      },
+      {
+        "id": "c",
+        "text": "Physical, mental and social health",
+        "rationale": "These are the parts of wellness, a different goal."
+      },
+      {
+        "id": "d",
+        "text": "Reduce, reuse and recycle",
+        "rationale": "These are ways to cut waste. They cover one part of one side."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Sustainability looks at environmental, social and economic effects together. Wellness looks at the health of the people inside. The two can support each other, but they are not the same.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Learn About Sustainability (U.S. Environmental Protection Agency)",
+        "url": "https://www.epa.gov/sustainability/learn-about-sustainability",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "526",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4302",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A farm co-op is remodeling its office. The goals are agreed. Place on each goal the design move that serves it most directly.",
+    "exhibit": {
+      "file": "exhibits/guided-pd13-goals.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "Four boxes, each a goal for the office of a farm co-op, with an empty space for a design move. Goal 1: lower the electric bill. Goal 2: send less to the dump during the remodel. Goal 3: fewer fumes in the air after the work. Goal 4: staff can focus again after hard phone calls.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Goal 1",
+          "shape": {
+            "x": 45,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "Lamps that switch off in empty rooms use less electricity, so the bill falls."
+        },
+        {
+          "id": "2",
+          "label": "Goal 2",
+          "shape": {
+            "x": 375,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "Furniture that is repaired and kept does not become waste."
+        },
+        {
+          "id": "3",
+          "label": "Goal 3",
+          "shape": {
+            "x": 45,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "Products with low emissions give off fewer gases into the room."
+        },
+        {
+          "id": "4",
+          "label": "Goal 4",
+          "shape": {
+            "x": 375,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "A calm room away from the phones supports mental health."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "voc",
+          "label": "Paint with low emissions"
+        },
+        {
+          "id": "quiet",
+          "label": "A quiet room with a view"
+        },
+        {
+          "id": "sensor",
+          "label": "Sensors that switch lamps off"
+        },
+        {
+          "id": "desk",
+          "label": "Repair and keep the old desks"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "sensor": "1",
+        "desk": "2",
+        "voc": "3",
+        "quiet": "4"
+      }
+    },
+    "explanation": "Start from the result and ask which move changes it. Two goals here are about the planet, and two are about the people in the office. No single product serves all four.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and Health (U.S. General Services Administration)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "536",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 10, Environmental and Wellness Attributes",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4303",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A sail-making loft wants more daylight, to use its lamps less. The sewers say that sun on the white cloth already gives them headaches. What do you propose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cover the windows, because the health of the sewers matters more than the electricity bill",
+        "rationale": "This solves one goal by giving up the other. Try to serve both first."
+      },
+      {
+        "id": "b",
+        "text": "Add windows, and tell the sewers that daylight is good for them",
+        "rationale": "The sewers have named a real problem. More direct sun would make it worse."
+      },
+      {
+        "id": "c",
+        "text": "Leave the windows alone, and buy benches with recycled content",
+        "rationale": "Recycled benches serve neither goal, the lamps or the headaches."
+      },
+      {
+        "id": "d",
+        "text": "Bring in daylight, and add shades that soften the direct sun at the sewing tables",
+        "rationale": "Softer daylight can cut the use of lamps and remove the glare that hurts."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Two goals pull against each other: less electricity and healthy work. Look first for a move that serves both. Then ask the sewers whether the headaches have stopped.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and Health (U.S. General Services Administration)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Sustainability (U.S. Environmental Protection Agency)",
+        "url": "https://www.epa.gov/sustainability/learn-about-sustainability",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4304",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A sheet-music publisher used 18,000 kilowatt-hours of electricity for lighting last year. Its goal for the remodel is a cut of 20 percent. In the first full year after the remodel, it uses 13,950 kilowatt-hours. By how many kilowatt-hours is this below the most that the goal allows?",
+    "answer": {
+      "value": 450,
+      "unit": "kilowatt-hours",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Cut that the goal asks for: 18,000 × 0.20 = 3,600 kWh",
+      "Most that the goal allows: 18,000 - 3,600 = 14,400 kWh",
+      "Below that: 14,400 - 13,950 = 450 kWh"
+    ],
+    "explanation": "The goal is met with 450 kilowatt-hours to spare. An answer of 4,050 compares with last year and not with the goal. An answer of 3,600 is the cut that was asked for. The check is only possible because the goal had a number and a starting point.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 23",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4305",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A firm of insurance brokers says, \"Our goal is a green rating plaque in the lobby.\" What is the most useful reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"We will choose the rating with the lowest fee.\"",
+        "rationale": "This settles the plaque before anyone knows what it should stand for."
+      },
+      {
+        "id": "b",
+        "text": "\"What should be better a year from now? Then we can see which rating measures that.\"",
+        "rationale": "It turns a symbol into a result. The rating can then support the goal."
+      },
+      {
+        "id": "c",
+        "text": "\"A plaque has no value, so let us leave ratings out.\"",
+        "rationale": "A rating can give a useful outside check. The trouble is only that it was chosen first."
+      },
+      {
+        "id": "d",
+        "text": "\"We will buy only products with green labels, and then the plaque will follow by itself.\"",
+        "rationale": "Products still come before the goal, so nobody knows what they are for."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A plaque is a sign of a result. It is not the result. Ask what should improve, such as energy, waste, air or comfort. Then choose a rating that checks it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "526",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4306",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A firm of customs brokers wants its staff to feel less stressed. Several independent studies in offices like this one agree: people report less stress when they can control their own lamp. A lamp seller sent you the studies. The director says, \"Then we cannot use them.\" What do you answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"We can. The studies are independent, and we will ask staff before and after.\"",
+        "rationale": "Who passed on a study matters less than who made it. The strength, the fit and the check are all there."
+      },
+      {
+        "id": "b",
+        "text": "\"We cannot. Whatever a seller hands over must be left out.\"",
+        "rationale": "The seller gains from the sale, but the seller did not do the studies."
+      },
+      {
+        "id": "c",
+        "text": "\"We can, and we may promise that stress will fall.\"",
+        "rationale": "Good evidence supports a choice. It does not allow a promise."
+      },
+      {
+        "id": "d",
+        "text": "\"We cannot, because nobody has studied this office.\"",
+        "rationale": "Studies in similar offices are evidence. Your own check comes after the change."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The goal is clear and the evidence fits it. Judge a study by who made it, who took part and what was measured. All three are good here, so say yes and plan a check.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Buildings and Health (U.S. General Services Administration)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

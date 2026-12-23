@@ -1,0 +1,171 @@
+[
+  {
+    "id": "L-PD.1.1",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "title": "Read the client and the brand",
+    "minutes": 9,
+    "why": "A charity runs a homework club for children and asks you to furnish its reading room. Its brand guide shows white walls and white felt chairs. You could copy the guide exactly. But if the seats are stained by spring, the charity must pay for them twice.",
+    "bigIdea": "The kind of client changes what a good result means, so find that out before you choose anything.",
+    "newTerms": [
+      "market-sector",
+      "contract-furniture",
+      "brand-standards"
+    ],
+    "prerequisites": [],
+    "explain": [
+      {
+        "heading": "A good result depends on who uses the place",
+        "markdown": "Think of a chair at home and a chair in a hospital waiting hall. They may look alike, but they lead different lives.\n\nThe kind of organization and use that an interior serves is its [[market-sector]]. Offices, shops, hotels, schools, healthcare and homes are examples. The sector gives you a first idea of three things:\n\n- **Who uses it:** staff, shoppers, patients, children, a family.\n- **How hard they use it:** hours a day, number of people, spills, rough handling.\n- **What success means:** a shop may count sales. A hotel may ask if guests come back, and an office if staff can concentrate. A clinic may care most about easy cleaning and calm patients."
+      },
+      {
+        "heading": "Match sturdiness to the use",
+        "markdown": "Furniture is made for different levels of use:\n\n- **Residential** furniture is for homes. It is often smaller and more lightly built.\n- [[contract-furniture|Contract]] furniture is for long daily use, but not abuse. Offices and reception areas are typical.\n- **Institutional** furniture is for heavy use and even abuse, as in many schools and hospitals. It should be tough and easy to clean.\n\nThe reason is cost and comfort. A chair that is too light can fail early. A chair built for abuse can feel cold in a place that has none."
+      },
+      {
+        "heading": "Treat the sector as a first guess",
+        "markdown": "The label can mislead you. A shop inside a hospital is cleaned like a hospital. So check the real use: who comes, for how long, what gets spilled, who cleans and with what. When the label and the real use disagree, follow the real use."
+      },
+      {
+        "heading": "Read a brand rule for its purpose",
+        "markdown": "Many clients have [[brand-standards]]: written rules for how their logo and signs must look. Many also set colors and lettering, and some name furniture. Read the client's own guide to see what it covers. The purpose is that people recognize the client anywhere.\n\nTake the rules in this order:\n\n1. **Law and code come first.** A brand rule cannot cancel them.\n2. **Follow exact identity rules,** such as the logo. They are easy to keep and easy to notice when wrong.\n3. **If a rule does not suit the real use,** ask what it is for. Then find another way to do the same job.\n4. **Get approval in writing** from whoever owns the standards. A change you make quietly may have to be undone.\n\nWhere the guide says nothing, plan from the real use."
+      }
+    ],
+    "example": {
+      "situation": "The homework club serves 45 children, aged 7 to 12, every school day. Snacks are allowed. One cleaner comes for an hour each evening with a mop, a cloth and mild soap. The brand guide fixes the blue logo. It also shows white walls and white felt chairs. Which chairs do you propose?",
+      "steps": [
+        {
+          "do": "Name the sector, then check the real use: many children, every day, with snacks.",
+          "why": "\"Charity\" tells you little. Treat the room like a school, not like an office."
+        },
+        {
+          "do": "Set the level: institutional chairs, easy to wipe.",
+          "why": "They will be pushed, climbed on and spilled on. Lightly built chairs could loosen early."
+        },
+        {
+          "do": "Test the white felt against the cleaning: a cloth and mild soap for one hour.",
+          "why": "Felt soaks up a spill. Nobody here has the time or equipment to clean 45 fabric seats."
+        },
+        {
+          "do": "Ask what the white felt is for. The charity says, \"We want to look friendly and be recognized.\"",
+          "why": "Now you know the purpose. White felt is one way to serve it, not the only one."
+        },
+        {
+          "do": "Keep the white walls, and paint the exact blue logo large above the bookshelves. Offer smooth wooden seats that can be wiped, and send the change for written approval.",
+          "why": "The wall now does the work of recognition, so the chairs only have to be tough and friendly."
+        }
+      ],
+      "result": "Propose smooth wooden institutional chairs, with the white walls and the logo as the guide shows them. The white felt chairs lose because the club cannot keep them clean. Dropping the guide and painting the room gray also loses. It would hide stains, but nobody would recognize the charity."
+    },
+    "tryIt": {
+      "problem": "A car-rental company wants a new desk in an airport hall. Its brand guide fixes an orange logo sign. It also asks for a pale, unsealed wood panel across the front of the desk, \"to feel warm\". The desk is open 20 hours a day. Travelers rest suitcases against it, and carts often hit the lowest 12 inches of the panel.\n\nWhat do you keep, what do you change, and who must agree?",
+      "hints": [
+        "Sort the two rules. Which one is an exact identity rule, and which one is there to give a feeling?",
+        "Look at what touches the panel, and where. Does the whole front get the same wear?",
+        "Find a way to stay warm above and tough below. Then ask who owns the rule you are changing."
+      ],
+      "solution": [
+        "**Use.** Bags and carts strike the desk for most of the day. That is heavy use, whatever the sector is called.",
+        "**Logo sign.** It is an exact rule and causes no problem. Keep it as written.",
+        "**Panel.** Its purpose is warmth. Unsealed wood would dent and stain where carts hit it.",
+        "**Change.** Use a tough base, such as metal, for the lowest part. Above it, use a sealed pale wood or a wood-look surface that can be wiped.",
+        "**Approval.** Send a drawing and a sample to the company's brand owner before you order."
+      ],
+      "answer": "Keep the orange sign exactly. Change the panel to a tough base with a sealed, warm surface above, and get the brand owner's written approval. Unsealed wood to the floor loses because the carts would damage it. An all-metal front loses because it drops the warmth that the rule is for."
+    },
+    "exam": {
+      "tested": "You may be given a client, a few facts about use and a brand rule, then asked for the best choice or the next step.",
+      "clues": [
+        "Hours, crowds, children or cleaning methods: judge the real use, not the label.",
+        "\"Exact logo\" or \"exact color\": follow it.",
+        "A brand rule against a code or a law: the law wins.",
+        "\"The owner said go ahead\": ask whether that person owns the brand standards."
+      ],
+      "trap": "Treating a brand guide as all or nothing. One answer copies every rule, another throws the guide away. The better answer keeps the purpose and asks for approval.",
+      "memorize": "The three levels of furniture: residential, contract, institutional. Also the order: law, identity rules, real use, approval.",
+      "lookUp": "The client's brand standards and the maker's cleaning instructions. On a real job, read both before you choose a finish."
+    },
+    "takeaways": [
+      "The market sector is a first guess. The real use decides.",
+      "Match furniture to the hours and the treatment it will get.",
+      "Keep the purpose of a brand rule, and get approval before you change how it is met."
+    ],
+    "simpler": "Think of buying shoes for someone else. Before you look at color, you ask what the shoes are for. Walking to an office is one thing. Digging a garden is another.\n\nNow suppose that person's team always wears red. You would not buy red cloth slippers for digging. You would look for boots with red on them, and you would check that the team is happy with them.\n\nAn interior works the same way. First ask what the place must live through. Then ask how the client wants to be recognized. Look for a choice that does both. If the client's rule and the real use clash, show a better way and ask.",
+    "another": {
+      "situation": "A couple foster children and usually have six at home, aged 4 to 15. They ask for a dining table with eight chairs. It is a private house, so a sales assistant offers light residential chairs with cloth seats. Which chairs do you propose?",
+      "steps": [
+        {
+          "do": "Name the sector: residential.",
+          "why": "It suggests lighter furniture and a homely look. That is only a first guess."
+        },
+        {
+          "do": "Check the real use: eight people, three meals a day, homework, young children.",
+          "why": "This is far more use than most dining sets get. The label and the use disagree."
+        },
+        {
+          "do": "Move up one level to contract chairs.",
+          "why": "They are made for long daily use. Institutional chairs, built for abuse, go further than this home needs."
+        },
+        {
+          "do": "Choose a wood frame with a wipeable seat pad that can be replaced.",
+          "why": "Spills come off, and one torn pad does not mean a new chair. The room still feels like a home."
+        }
+      ],
+      "result": "Propose contract chairs in wood with wipeable, replaceable pads. The light residential chairs lose because the use is too heavy for them. Steel institutional chairs lose because nobody here abuses furniture, and the family wants a home."
+    },
+    "checkQuestionIds": [
+      "PD-4101",
+      "PD-4102",
+      "PD-4103"
+    ],
+    "laterCheckIds": [
+      "PD-4104",
+      "PD-4105",
+      "PD-4106"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "ch. 7, p. 7.1",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. B, pp. B.8-B.10",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 20, Criteria for Selection",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

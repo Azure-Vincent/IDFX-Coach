@@ -1,0 +1,192 @@
+[
+  {
+    "id": "L-PD.1.2",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "title": "Use evidence honestly",
+    "minutes": 10,
+    "why": "A laboratory that tests drinking water is about to buy new lamps for every bench. The seller says a study shows that people make fewer mistakes under them. If you repeat that as a promise and nothing improves, the laboratory has spent its money on your word.",
+    "bigIdea": "Say only as much as your proof can carry.",
+    "newTerms": [
+      "evidence-based-design",
+      "post-occupancy-evaluation"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.1",
+        "reason": "It shows how to find out what a good result means for this client."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Not all support is equal",
+        "markdown": "Someone tells you that a chair, a color or a lamp \"works\". Ask how they know. The answer may be:\n\n- **a sales claim,** made by someone who gains if you agree\n- **experience,** which is real but comes from one place\n- **a study,** in which someone measured results and wrote down how\n\n[[evidence-based-design|Evidence-based design]] means basing choices on the strongest findings you can get, and checking that they fit your project."
+      },
+      {
+        "heading": "Ask four questions about a study",
+        "markdown": "1. **Who did it, and who paid?** A seller may leave out poor results.\n2. **Who took part, and where?** Warehouse packers reading labels are not analysts doing fine work.\n3. **What was measured?** A study of typing speed says nothing about back pain.\n4. **What else changed at the same time?** If a room got new lamps and new managers, you cannot tell which one helped."
+      },
+      {
+        "heading": "Separate your change from the rest",
+        "markdown": "Things often change on their own. So compare with a similar place that stays the same. Suppose errors fall by 10 where you changed the room, and by 3 where you did not. Only the difference, 7, can point to your change.\n\nEven then, change one thing at a time where you can. Otherwise you will not know what to repeat."
+      },
+      {
+        "heading": "Match your words to the proof",
+        "markdown": "- **Several good studies in similar places agree:** \"The evidence supports this.\"\n- **One good study, or a different kind of place:** \"This may help. Let us test it on a small scale.\"\n- **Only a sales claim:** \"We have no independent evidence yet.\"\n\nAvoid \"will\" and \"guaranteed\". Real people and places differ from the ones in a study, so a good finding still may not repeat."
+      },
+      {
+        "heading": "Decide how you will check",
+        "markdown": "Before the work starts, choose something you can count or ask about, and record it. After people have settled in, record it again in the same way. This check is part of a [[post-occupancy-evaluation]], a study of how well a finished space does its job. Sources give different times for it, from a few months to about a year after move-in.\n\nThe result helps this client fix problems. It also gives your next project better evidence."
+      }
+    ],
+    "example": {
+      "situation": "The water laboratory has 18 analysts at three long benches. The study behind the lamps tested 30 packers in a warehouse, who read box labels for one morning. The lamp seller paid for it. The laboratory already counts how many samples must be tested again because of a mistake. The director asks, \"Should we buy the lamps for all three benches?\"",
+      "steps": [
+        {
+          "do": "Ask who did the study. The seller paid for it.",
+          "why": "That does not make it false, but the seller gains from a good result. Look for an independent source."
+        },
+        {
+          "do": "Ask who took part and where: packers, box labels, one morning.",
+          "why": "The analysts do fine work for full days. The fit is poor."
+        },
+        {
+          "do": "Set the strength of your words: \"may help\".",
+          "why": "One study of a different task cannot carry a promise."
+        },
+        {
+          "do": "Plan a small test: new lamps at one bench, old lamps at the other two, for eight weeks.",
+          "why": "The unchanged benches show what would have happened anyway. Nothing else should change at the test bench."
+        },
+        {
+          "do": "Use the count of repeated samples, from the eight weeks before and the eight weeks of the test.",
+          "why": "The laboratory already records it, and it measures what the director cares about."
+        }
+      ],
+      "result": "Fit the lamps at one bench, compare for eight weeks, then decide. Buying all of them now loses because one paid study of packers cannot support the cost. Refusing them also loses: weak evidence means \"not shown yet\", not \"false\"."
+    },
+    "tryIt": {
+      "problem": "An independent university team studied four senior centers. In the computer rooms, older adults typed faster and with fewer errors when they had adjustable chairs. You are designing a computer room for a fifth senior center with visitors of similar age. The director wants to write in the grant request: \"New adjustable chairs will halve back pain.\"\n\nWhat may the director say? What should you measure?",
+      "hints": [
+        "Look at who did the study, who took part and where. How good is the fit?",
+        "What exactly was measured? Compare it with the director's sentence.",
+        "Write a sentence that uses the finding without promising. Then pick one measure that you can take before and after."
+      ],
+      "solution": [
+        "**Source and fit.** The team is independent, and the visitors and rooms are similar. This is fair support.",
+        "**What was measured.** Typing speed and errors. Back pain was not studied.",
+        "**Words.** \"A study of four similar centers suggests that adjustable chairs may make computer work easier for our visitors.\"",
+        "**Check.** Time a short typing task before and after. If comfort matters too, ask visitors the same question about it both times."
+      ],
+      "answer": "The director may say that adjustable chairs may make computer work easier, and name the study. The claim about back pain must go, because nobody measured it. The chairs are still a sound choice."
+    },
+    "exam": {
+      "tested": "You may be given a claim and the facts behind it. You may be asked which source to trust, what to tell the client, or how to check the result.",
+      "clues": [
+        "\"The manufacturer reports\": look for an independent source.",
+        "\"At the same time\": more than one thing changed.",
+        "\"Proven\", \"will\" or \"guarantee\": the words may be too strong.",
+        "\"How will we know?\": choose a measure before the work starts."
+      ],
+      "trap": "Throwing out a useful study because it has limits. Limits change your words and may call for a small test. They do not turn \"may help\" into \"useless\".",
+      "memorize": "The four questions: who did it, who took part, what was measured, what else changed.",
+      "lookUp": "The study itself. A brochure or a news story often leaves out the limits."
+    },
+    "takeaways": [
+      "Ask who did the study, who took part, what was measured and what else changed.",
+      "Use words that are only as strong as the proof.",
+      "Record a measure before the change, or you cannot show a result after it."
+    ],
+    "simpler": "A friend tells you about a wonderful diet. You ask a few questions. Who says so? The company that sells the food. Who tried it? Three athletes. What did it do? They ran faster. Did anything else change? They also got a new coach.\n\nNow you know what to say. You would not promise your grandmother that she will lose weight. You might say, \"It may be worth a small try, and we will see.\"\n\nTreat claims about lamps, chairs and colors the same way. A few plain questions tell you how sure to sound. Then write down how things are today, so that you can see later whether anything changed.",
+    "another": {
+      "situation": "A kindergarten has four nap rooms. The staff hung sound-absorbing panels in one of them and changed nothing else. For the first three days, the children there fell asleep in 15 minutes and not 25. The principal wants to order panels for the other three rooms today. What do you advise?",
+      "steps": [
+        {
+          "do": "Say what was seen: \"Children fell asleep faster on three days.\"",
+          "why": "That is true. \"Panels work\" says more than three days can show."
+        },
+        {
+          "do": "Ask what else is special about these days. The room was new and exciting, and the staff were watching closely.",
+          "why": "People often behave differently when something is new or when they are watched. The effect may fade."
+        },
+        {
+          "do": "Time all four rooms in the same way for six weeks.",
+          "why": "The three rooms without panels show what happens anyway. Six weeks are long enough for the panels to become ordinary."
+        },
+        {
+          "do": "Agree now on the result that would justify the order, such as five minutes faster than the other rooms.",
+          "why": "A line drawn in advance keeps the decision honest."
+        }
+      ],
+      "result": "Wait six weeks and compare the four rooms, then decide. Ordering now loses because a result from three days may only be the effect of something new. Taking the panels down also loses, because the first sign is good."
+    },
+    "checkQuestionIds": [
+      "PD-4201",
+      "PD-4202",
+      "PD-4203"
+    ],
+    "laterCheckIds": [
+      "PD-4204",
+      "PD-4205",
+      "PD-4206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Environmental Design Research and Evidence-Based Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 19, How to Research",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 31, Post-Occupancy Evaluations",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 23",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. A",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

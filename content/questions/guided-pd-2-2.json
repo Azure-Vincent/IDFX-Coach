@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PD-5201",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A rug importer is planning a showroom in an old warehouse. Which finding is about the context, not the market?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most buyers are between 35 and 50 years old",
+        "rationale": "This describes the customers, so it belongs to the market."
+      },
+      {
+        "id": "b",
+        "text": "Two other importers sell rugs within a mile",
+        "rationale": "This describes competitors, so it belongs to the market."
+      },
+      {
+        "id": "c",
+        "text": "The warehouse floor slopes and must be kept",
+        "rationale": "This is a condition of the place itself. The design has to respond to it."
+      },
+      {
+        "id": "d",
+        "text": "Many customers ask for small rugs for apartments",
+        "rationale": "This describes what customers need, so it belongs to the market."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The market is about customers, their needs and competitors. The context is about the conditions around the project, such as the building, the climate, the rules and the local culture.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. A, p. A.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 5, Site Analysis",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-5202",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You have four findings for a new laundrette. Place on each finding the design response that follows from it.",
+    "exhibit": {
+      "file": "exhibits/guided-pd22-findings.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "Four boxes, each a finding for a new laundrette, with an empty space for a design response. Finding 1: most customers read or study while they wait. Finding 2: it rains here on half of the days. Finding 3: apartments upstairs, with families asleep by nine. Finding 4: the rival nearby closes at six, and many people here work late.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Finding 1",
+          "shape": {
+            "x": 45,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "People who read need a table and good light."
+        },
+        {
+          "id": "2",
+          "label": "Finding 2",
+          "shape": {
+            "x": 375,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "Wet shoes come in with the customers, so the floor at the entrance must deal with water."
+        },
+        {
+          "id": "3",
+          "label": "Finding 3",
+          "shape": {
+            "x": 45,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "Machines shake and hum. Softer mounts and a quiet ceiling protect the families above."
+        },
+        {
+          "id": "4",
+          "label": "Finding 4",
+          "shape": {
+            "x": 375,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "There is a need after six that nobody serves. An entrance that is safe without staff makes late hours possible."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "mat",
+          "label": "Long mat and a tough floor at the door"
+        },
+        {
+          "id": "late",
+          "label": "Lit entry with a door code"
+        },
+        {
+          "id": "sound",
+          "label": "Vibration pads under machines"
+        },
+        {
+          "id": "table",
+          "label": "Tables with reading lamps"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "table": "1",
+        "mat": "2",
+        "sound": "3",
+        "late": "4"
+      }
+    },
+    "explanation": "A finding is useful only when it changes the design. Ask \"so what?\" after each one. Findings 1 and 4 come from the market, and findings 2 and 3 come from the context.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (U.S. Army Corps of Engineers)",
+        "page": "App. A, p. A.6",
+        "edition": "1997",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 5, Site Analysis",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-5203",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "Nobody in a small town rents out jigsaw puzzles. An owner wants a large puzzle-rental shop and says, \"No rivals, so everyone will come to us.\" What do you say before you plan the space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"A gap may mean that few people want this. Let us check first.\"",
+        "rationale": "No rivals is only half of the picture. The other half is whether enough people would pay."
+      },
+      {
+        "id": "b",
+        "text": "\"Good. Without rivals, we can plan a shop for the whole population.\"",
+        "rationale": "Not everyone rents puzzles. A shop of that size could stand empty."
+      },
+      {
+        "id": "c",
+        "text": "\"A town with no rivals has no market, so choose another idea.\"",
+        "rationale": "This is the opposite mistake. A gap can be a chance, but it must be checked."
+      },
+      {
+        "id": "d",
+        "text": "\"Let us copy a puzzle shop from a large city, because it worked there.\"",
+        "rationale": "The city has other people and other habits. Its success does not prove demand here."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A gap between what people need and what is offered can be a chance. It counts only if there is demand. Find that out before the size of the shop is fixed.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-5204",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "An indoor mini golf course wants to add one party room. A reliable survey covers the 1,500 households nearby. In 40 percent of them there are children under 12. Of those, 30 percent say they would book one party a year there. How many parties a year does the survey suggest?",
+    "answer": {
+      "value": 180,
+      "unit": "parties a year",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Households with children under 12: 1,500 × 0.40 = 600",
+      "Households that would book: 600 × 0.30 = 180",
+      "One party each: 180 parties a year"
+    ],
+    "explanation": "Work from the whole area to the group, and from the group to the people who would come. An answer of 600 counts every family with young children. An answer of 450 skips the first step. The 180 parties are about 3 or 4 a week. Treat the figure as a high estimate, because people say yes more easily than they pay.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-5205",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A T-shirt printing shop is moving. Now 70 percent of its orders come in online and go out by mail, and these buyers never visit. The other buyers come in to choose colors. Sales have doubled, and nearly all of the growth is online. The owner wants a showroom twice as large. What do you advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Double the showroom, because sales have doubled",
+        "rationale": "Most of the growth comes from buyers who never see the showroom."
+      },
+      {
+        "id": "b",
+        "text": "Have no showroom, because most of the orders come in online",
+        "rationale": "The other 30 percent come in to choose colors and need a place to do it."
+      },
+      {
+        "id": "c",
+        "text": "Split the space equally between the showroom and packing",
+        "rationale": "An equal split looks fair, but it does not follow from how the orders come in."
+      },
+      {
+        "id": "d",
+        "text": "Size the showroom for the people who visit, and give the growth to packing",
+        "rationale": "Each group of buyers gets the space that it uses."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask who uses which space. Mail orders need packing tables, shelves and a pick-up point for the carrier. Visitors need a place to compare colors. A total such as \"sales have doubled\" hides the two groups.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PD-5206",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "The owner of a family spice shop says, \"Our customers are older people who cook at home, and they come in the morning.\" The cash register shows that 60 percent of sales are after 5 p.m. What do these two sources tell you so far?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most customers are young people who buy on the way home from work",
+        "rationale": "Nobody has recorded age or reason. This story is a guess."
+      },
+      {
+        "id": "b",
+        "text": "The owner is wrong, so the plan can leave out the morning customers",
+        "rationale": "The other 40 percent of sales come before 5 p.m. The owner may be right about those people."
+      },
+      {
+        "id": "c",
+        "text": "The register must be wrong, because the owner meets the customers daily",
+        "rationale": "A daily impression is easily shaped by regular customers. It does not cancel the records."
+      },
+      {
+        "id": "d",
+        "text": "Most sales are in the evening, but who buys then is still open",
+        "rationale": "The register shows when and how much. It cannot show who the buyers are or what they want."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Numbers show how much and when. They do not show who or why. So separate what you know from what you still have to find out, and then watch and ask in the evening. This uses the idea from L-PD.2.1 that each method has a blind spot.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Aquaponics Business Plan User Guide (U.S. Environmental Protection Agency)",
+        "page": "pp. 7-9",
+        "edition": "2016",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 12",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, Information Gathering",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

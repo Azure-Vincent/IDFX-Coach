@@ -1,0 +1,481 @@
+[
+  {
+    "id": "PD-4401",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A bird-watching center lists four features. Which one is the clearest example of universal design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Large-print guides kept behind the desk",
+        "rationale": "Some visitors must ask for a special version."
+      },
+      {
+        "id": "b",
+        "text": "A second, lighter gate for visitors who ask",
+        "rationale": "It helps, but it sends some visitors through a separate gate."
+      },
+      {
+        "id": "c",
+        "text": "Lever handles on every door in the building",
+        "rationale": "Everyone uses the same handle, including people with weak or full hands."
+      },
+      {
+        "id": "d",
+        "text": "One reserved seat at the end of the back row",
+        "rationale": "A special place is set aside, and everyone else sits elsewhere."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Universal design looks for one solution that works for as many people as possible. A special version or a separate place may help some people and still fall short of that aim. A lever can also be a way to meet the legal minimum. It is universal here because one handle on every door serves everybody.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4402",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A frozen yogurt shop is being designed in a town that has adopted the International Building Code. Place the right name on each statement.",
+    "exhibit": {
+      "file": "exhibits/guided-pd14-layers.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "Four boxes, each a statement about a new frozen yogurt shop, with an empty space for a name. Statement 1: a federal civil rights duty, wherever the shop is. Statement 2: adopted by the town and checked by its code official. Statement 3: gives the detailed sizes that the building code points to. Statement 4: chosen by the owner to serve more people than any rule asks.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Statement 1",
+          "shape": {
+            "x": 45,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "The ADA protects civil rights across the whole country. It does not depend on what a town adopts."
+        },
+        {
+          "id": "2",
+          "label": "Statement 2",
+          "shape": {
+            "x": 375,
+            "y": 136,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "A town adopts a building code, and its code official checks plans against that code."
+        },
+        {
+          "id": "3",
+          "label": "Statement 3",
+          "shape": {
+            "x": 45,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "The building code says what must be accessible. ICC A117.1 says how to build it."
+        },
+        {
+          "id": "4",
+          "label": "Statement 4",
+          "shape": {
+            "x": 375,
+            "y": 326,
+            "w": 280,
+            "h": 46
+          },
+          "rationale": "Universal design is an aim. The owner chooses it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "ud",
+          "label": "Universal design"
+        },
+        {
+          "id": "ibc",
+          "label": "Building code, chapter 11"
+        },
+        {
+          "id": "ada",
+          "label": "ADA"
+        },
+        {
+          "id": "ansi",
+          "label": "ICC A117.1"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "ada": "1",
+        "ibc": "2",
+        "ansi": "3",
+        "ud": "4"
+      }
+    },
+    "explanation": "Ask who stands behind each one. The federal government stands behind the ADA. The town stands behind the building code, which points to ICC A117.1 for sizes. Only the owner stands behind the design aim.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "39-42",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1102.1, printed page 11-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4403",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A shoe-repair shop has had one step at its door for 30 years. The owner says, \"We are not remodeling, so the ADA has nothing to do with us.\" What do you answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Right. Old buildings are exempt until someone alters them.\"",
+        "rationale": "A shop open to the public has a duty under the ADA even when nothing is being built."
+      },
+      {
+        "id": "b",
+        "text": "\"The ADA still applies. Let us find out whether removing the step is readily achievable.\"",
+        "rationale": "For places open to the public, the ADA asks for barriers to go when that is readily achievable."
+      },
+      {
+        "id": "c",
+        "text": "\"Ask the town. If its code official has no complaint about the step, you are fully covered.\"",
+        "rationale": "The code official checks the adopted code. That does not settle a federal law."
+      },
+      {
+        "id": "d",
+        "text": "\"Universal design requires you to build a ramp this year.\"",
+        "rationale": "Universal design is an aim, so it requires nothing."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The ADA covers existing shops as well as new ones. Owners must remove barriers when it is \"readily achievable\", which means easy to do at little cost and effort. What counts depends on the size and means of the business.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ADA Update: A Primer for Small Business (U.S. Department of Justice)",
+        "url": "https://www.ada.gov/resources/title-iii-primer/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "38",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "53",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4404",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A newsstand shop will have one new public entrance. Customers come on foot, by bus and by car. The owner wants every customer to arrive in the same way. Click the best spot for it.",
+    "exhibit": {
+      "file": "exhibits/guided-pd14-entrance.svg",
+      "width": 700,
+      "height": 410,
+      "alt": "Plan of a newsstand shop. The sales floor is level with the sidewalk along the front. Spot A is on the left side wall, where three steps lead up from a side yard. Spot B is in the front wall, facing the sidewalk and opening straight onto the sales floor. Spot C is in the back wall, from a delivery lane into the stock room. Spot D is in the right side wall, level with a parking lot, near the counter. A walk leads from spot D along the wall to the front sidewalk.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Spot A, left side wall",
+          "shape": {
+            "x": 67,
+            "y": 104,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "Three steps shut out people who use wheels, and a ramp would then become a second way in."
+        },
+        {
+          "id": "B",
+          "label": "Spot B, front wall",
+          "shape": {
+            "x": 330,
+            "y": 329,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "It is level, in plain view, and opens straight onto the sales floor for everyone."
+        },
+        {
+          "id": "C",
+          "label": "Spot C, back wall",
+          "shape": {
+            "x": 520,
+            "y": 17,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "Customers would come through a delivery lane and a stock room."
+        },
+        {
+          "id": "D",
+          "label": "Spot D, right side wall",
+          "shape": {
+            "x": 617,
+            "y": 215,
+            "w": 46,
+            "h": 46
+          },
+          "rationale": "It is level, but customers on foot would have to go around the corner to a door beside moving cars."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "One entrance can serve everyone when it is level, easy to see and leads straight to the goods. Spot B does this without a lift, a ramp or a separate door.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4405",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A battlefield visitor center lends binoculars. Borrowers include children, people who sit, and people with the use of one hand. Which storage best follows universal design?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One open rack within everyone's reach, where one hand can lift out a pair",
+        "rationale": "Every borrower uses the same rack in the same way, with little effort."
+      },
+      {
+        "id": "b",
+        "text": "A tall cabinet, with a staff member who hands the pairs down",
+        "rationale": "Everyone must wait for help that a lower rack would make needless."
+      },
+      {
+        "id": "c",
+        "text": "A tall rack, and a separate low rack for wheelchair users",
+        "rationale": "This is a separate version, and it leaves out children and people who cannot reach up."
+      },
+      {
+        "id": "d",
+        "text": "A tall rack, with a step stool beside it for short visitors",
+        "rationale": "A stool does not help people who sit, and it can cause a fall."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Look for one solution that nobody has to ask for. Two of the seven principles point the way: low physical effort, and enough size and space to reach. The reach heights are still checked against the ADA and the adopted code.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PD-4406",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A bus tour company's brand guide shows ticket counters that are 44 inches high from end to end. You are designing a new ticket office that is open to the public. What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Build the counter as shown, because the company sets its own standards",
+        "rationale": "A brand rule cannot cancel a federal law."
+      },
+      {
+        "id": "b",
+        "text": "Build it as shown, and have the staff walk around with a clipboard whenever a visitor asks",
+        "rationale": "New construction must meet the ADA Standards. Staff help does not replace the counter."
+      },
+      {
+        "id": "c",
+        "text": "Lower at least the accessible part to meet the law, keep the colors, and ask for approval",
+        "rationale": "The law sets the limit, the colors keep the look, and the brand owner agrees to the change."
+      },
+      {
+        "id": "d",
+        "text": "Ask the local code official for permission to leave the ADA out",
+        "rationale": "The code official enforces the adopted code and cannot waive a federal law."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Law comes before brand. The 2010 ADA Standards limit the accessible part of a service counter to 36 inches high, so 44 inches from end to end fails. The adopted code must be checked as well. Then keep what makes the brand easy to recognize.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA",
+        "edition": "2010",
+        "section": "904.4",
+        "statement": "An accessible part of a sales or service counter is 36 inches high at most. For a side approach it is at least 36 inches long.",
+        "confirmedIn": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "2010 ADA Standards for Accessible Design (U.S. Department of Justice)",
+        "page": "sections 227.3 and 904.4",
+        "edition": "2010",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "40",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards (Military Health System)",
+        "page": "p. 15",
+        "edition": "2022",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

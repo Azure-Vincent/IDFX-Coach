@@ -1,0 +1,198 @@
+[
+  {
+    "id": "L-PD.1.3",
+    "revision": 1,
+    "area": "PD",
+    "task": "PD.1",
+    "title": "Sustainability and wellness are goals",
+    "minutes": 9,
+    "why": "A trade school for electricians asks for \"something green\". The designer orders a floor with recycled content. A year later the workshop air is still stale, and the lamps still burn all night. The money is gone, and nobody can say whether the project worked, because nobody said what should get better.",
+    "bigIdea": "Decide what should get better, for the planet and for people, before you pick products.",
+    "newTerms": [
+      "sustainability",
+      "wellness",
+      "vocs"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.2",
+        "reason": "It shows how to choose a measure and check a claim."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Two goals with different questions",
+        "markdown": "\"Green\" and \"healthy\" are often said in one breath. They ask different questions.\n\n[[sustainability|Sustainability]] asks: can we meet our needs today without harming people who come later? It has three sides, which are the environment, society and the economy.\n\n[[wellness|Wellness]] asks: does this place support the health of the people in it? That means physical, mental and social health.\n\nOne choice may serve both. Daylight can save electricity and lift the mood. But a floor made from old tires could save raw material and still smell. So check each goal by itself."
+      },
+      {
+        "heading": "Turn a wish into a goal",
+        "markdown": "\"Make it green\" cannot be checked. A useful goal says **what** should change, **by how much**, and **how you will know**.\n\n- Wish: \"Use less energy.\"\n- Goal: \"Cut electricity for lighting by 30 percent from last year, measured on the meter.\"\n\nThen work in this order: goal, measure, design moves, products. Products come last because you cannot judge a product until you know what it is for."
+      },
+      {
+        "heading": "Link each goal to a move",
+        "markdown": "- **Less energy:** daylight, and lamps that switch off in empty rooms.\n- **Less waste:** keep what is sound, repair it, and choose parts that can be used again.\n- **Cleaner air:** fresh air, and products that give off few [[vocs]]. These are chemicals that some paints, glues and furnishings release as gases.\n- **Calm and focus:** quiet rooms, views, and control over light and temperature.\n- **Contact with others:** places to talk in private and to meet by chance."
+      },
+      {
+        "heading": "One good point is not the whole story",
+        "markdown": "A label may cover a single quality. \"Recycled content\" tells you about raw material. It does not tell you what the product gives off, how far it traveled or how long it lasts. Lesson FF.1.4 shows how to read such labels."
+      },
+      {
+        "heading": "When goals compete",
+        "markdown": "More daylight can also bring glare and heat. First look for a move that serves both goals. If there is none, put health risks first. Then ask the people affected to rank the rest, and write the ranking down.\n\nSome wishes are not open to ranking. Fire safety, fresh air and access must meet the code whatever the client prefers."
+      }
+    ],
+    "example": {
+      "situation": "The trade school has three workshops. The floor is ten years old and sound. The lamps are left on day and night and used 40,000 kilowatt-hours last year. A kilowatt-hour is the unit on an electric bill. Teachers say the air feels stale every afternoon. The school can pay for one package this summer. Package A is a new floor with recycled content. Package B is lamp sensors and a check of the fresh air supply by an engineer. Which one do you recommend?",
+      "steps": [
+        {
+          "do": "Ask what should be better in a year.",
+          "why": "The principal says, \"Lower bills, and students who stay awake after lunch.\" Now there are two results, not a color."
+        },
+        {
+          "do": "Write two goals. Cut lighting electricity by 30 percent. Halve the stale-air complaints, which the log puts at 20 a month.",
+          "why": "Each one can be checked, with the meter and with a simple log."
+        },
+        {
+          "do": "Work out the first target: 30 percent of 40,000 is 12,000, so aim for 28,000 kilowatt-hours.",
+          "why": "A number gives everyone the same finish line. Next year, compare the meter with 28,000."
+        },
+        {
+          "do": "Test package A against the goals.",
+          "why": "A new floor lowers no bill and moves no air. It also throws away a floor that still works."
+        },
+        {
+          "do": "Test package B against the goals.",
+          "why": "Sensors cut the hours that lamps burn. The engineer can find out why the air is stale."
+        }
+      ],
+      "result": "Recommend package B, and keep the floor. Package A loses because it serves neither goal, even though it carries the word \"recycled\". If the engineer finds a fault in the air system, its repair comes before any new finish."
+    },
+    "tryIt": {
+      "problem": "A school that teaches furniture restoration asks for \"more wellness\". The director has seen a plant wall and wants one. You talk with the students and learn three things. Fumes from paint stripper hang in the air. All workbenches have one fixed height, and tall students bend over them. There is nowhere quiet to sit at lunch.\n\nThe budget covers two moves this year. Write the two goals you would put first, and one move for each. What happens to the plant wall?",
+      "hints": [
+        "Wellness has three parts. Which part does each finding belong to?",
+        "Which finding can do the most harm if it stays as it is?",
+        "Give each goal a check: something you can count or ask."
+      ],
+      "solution": [
+        "**Sort.** Fumes and bench height affect physical health. The lack of a quiet place affects mental and social health.",
+        "**First goal.** Clear the fumes. Move: strippers with lower emissions, and an exhaust system designed by an engineer. Check: air tests, and a log of complaints.",
+        "**Second goal.** Fit the bench to the student. Move: benches with adjustable height. Check: ask students about back strain before and after.",
+        "**Plant wall.** It removes no fumes at the source and fits no bench. Keep it, with the quiet lunch place, on the list for next year."
+      ],
+      "answer": "Put clean air first and adjustable benches second. The plant wall waits. A quiet lunch corner could be second if the students report more strain from noise than from bending, so ask them to rank the two."
+    },
+    "exam": {
+      "tested": "You may be given a client's wish and some facts, and asked for the best goal, the best first step, or the move that serves a goal.",
+      "clues": [
+        "\"Green\", \"healthy\" or \"natural\" with no measure: write a goal first.",
+        "\"Recycled content\": it covers raw material, not air quality.",
+        "\"Best first step\": agree on the result before choosing products.",
+        "Two goals that clash: look for a move that serves both, then rank."
+      ],
+      "trap": "Choosing the answer with the greenest-sounding product. Check whether it changes the result that the client asked for.",
+      "memorize": "The three sides of sustainability, the three parts of wellness, and the order: goal, measure, move, product.",
+      "lookUp": "Emission data, energy use and the rules of any rating system. Take them from the current document, because they change."
+    },
+    "takeaways": [
+      "Sustainability covers the environment, society and the economy. Wellness covers physical, mental and social health.",
+      "Write a goal that can be checked before you choose a product.",
+      "One green quality says nothing about the others."
+    ],
+    "simpler": "Suppose you say, \"I want to be fit.\" A friend hands you new running shoes. Are you fit now? No. First decide what fit means for you: climbing the stairs without stopping by June. Then you can choose what to do, and shoes may be part of it.\n\n\"Green\" and \"healthy\" are wishes of the same kind. Ask what should be different next year. Lower bills? Less trash? Fresher air? A calmer lunch break? Pick one or two and decide how you will check.\n\nOnly then look at floors, lamps and plants. Some will help. Others will only look as if they do.",
+    "another": {
+      "situation": "An exhibition about bridges will travel to eight cities. It has 12 panels. The organizer wants \"a green exhibition\" and has found foam boards with recycled content. Boards would be printed and thrown away at every stop, because the text changes with the city. What do you propose?",
+      "steps": [
+        {
+          "do": "Turn the wish into a goal: send as little as possible to the dump over the whole tour.",
+          "why": "The organizer agrees that waste is the main worry. Now you have something to count."
+        },
+        {
+          "do": "Count the boards: 12 panels × 8 cities = 96 boards.",
+          "why": "The label describes one board. The goal is about the whole tour."
+        },
+        {
+          "do": "Look for parts that can travel: 12 metal frames with printed cloth that slides out.",
+          "why": "The frames serve all eight cities. Only the cloth with local text changes."
+        },
+        {
+          "do": "Check the other sides: weight in the truck, cost and safe setup.",
+          "why": "Heavy frames would use more fuel. A light frame keeps the gain. The cloth must also meet the fire rules of each hall."
+        }
+      ],
+      "result": "Propose 12 light, reusable frames, and change only the panels with local text. The recycled boards lose because 96 of them would still be thrown away."
+    },
+    "editionNote": "Sources name the parts of wellness in different ways. This lesson uses physical, mental and social health. The reference manual says physical, emotional and cognitive.",
+    "checkQuestionIds": [
+      "PD-4301",
+      "PD-4302",
+      "PD-4303"
+    ],
+    "laterCheckIds": [
+      "PD-4304",
+      "PD-4305",
+      "PD-4306"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Learn About Sustainability (U.S. Environmental Protection Agency)",
+        "url": "https://www.epa.gov/sustainability/learn-about-sustainability",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Buildings and Health (U.S. General Services Administration)",
+        "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "526",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "536",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 10, Environmental and Wellness Attributes",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 19",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (U.S. General Services Administration)",
+        "page": "p. 23",
+        "edition": "2006",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]
