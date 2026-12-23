@@ -2,8 +2,9 @@ import { app, BrowserWindow, dialog, ipcMain, Menu, session, shell } from 'elect
 import { closeSync, existsSync, openSync, readdirSync, readFileSync, readSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, GlossaryTerm, Lesson, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
+import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, GlossaryTerm, Lesson, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
 import { applyOverride, editError, REPORTS } from '../core/edits'
+import { finish, refit } from '../core/mock'
 import { reconcile } from '../core/session'
 import { scale, Store } from './db'
 
@@ -31,6 +32,7 @@ function start() {
   const vignettes = all<Vignette>('vignettes')
   const lessons = all<Lesson>('lessons')
   const glossary = json<GlossaryTerm[]>(join(root, 'content', 'glossary.json'))
+  const clashes = json<string[][]>(join(root, 'content', 'mock-clashes.json'))
   const flashcards = all<Flashcard>('flashcards')
   const exhibits = Object.fromEntries(readdirSync(join(root, 'content', 'exhibits')).filter(f => f.endsWith('.svg')).map(f =>
     [`exhibits/${f}`, `data:image/svg+xml;base64,${readFileSync(join(root, 'content', 'exhibits', f)).toString('base64')}`]))
@@ -50,13 +52,17 @@ function start() {
   // Fitted to the current questions when read. Nothing is written at start, so a locked file cannot stop the app from opening.
   const sessions = () => Object.fromEntries(Object.values(store.sessions()).flatMap(s => { const fit = reconcile(s, byId); return fit ? [[s.mode, fit]] : [] }))
 
-  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), version: app.getVersion() }))
+  const mock = () => { const e = store.openMock(); return e && refit(e, byId) }
+
+  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), mock: mock(), clashes, version: app.getVersion() }))
   ipcMain.handle('saveSession', (_e, mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
   ipcMain.handle('submit', (_e, s: PracticeSession) => {
     const q = byId.get(s.items[s.index]?.questionId ?? '')
     if (!q) throw new Error('Unknown question')
     return store.submit(s, q)
   })
+  ipcMain.handle('saveMock', (_e, e: MockExam) => store.saveMock(e))
+  ipcMain.handle('finishMock', (_e, e: MockExam) => store.finishMock(finish(refit(e, byId), byId), byId))
   ipcMain.handle('saveSettings', (_e, s: Settings) => {
     // The new text size shows at once, even when the save has to be tried again.
     win?.webContents.setZoomFactor(scale(s.textScale)); store.saveSettings(s)

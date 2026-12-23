@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 466" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="466" fill="#fff"/>
+<rect x="64.1" y="30" width="571.8" height="360" fill="#f4f6f5"/>
+<path d="M222.9 30L222.9 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M350 30L350 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M466.5 30L466.5 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M64.1 178.2L222.9 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M222.9 178.2L350 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M350 178.2L466.5 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M466.5 178.2L635.9 178.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<rect x="64.1" y="30" width="571.8" height="360" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M85.3 178.2L117.1 178.2" stroke="#f4f6f5" stroke-width="15"/>
+<path d="M85.3 178.2L85.3 146.5" stroke="#1d2624" stroke-width="2.5"/><path d="M85.3 146.5A31.8 31.8 0 0 1 117.1 178.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M244.1 178.2L275.9 178.2" stroke="#f4f6f5" stroke-width="15"/>
+<path d="M244.1 178.2L244.1 146.5" stroke="#1d2624" stroke-width="2.5"/><path d="M244.1 146.5A31.8 31.8 0 0 1 275.9 178.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M350 120L350 151.8" stroke="#f4f6f5" stroke-width="15"/>
+<path d="M350 151.8L318.2 151.8" stroke="#1d2624" stroke-width="2.5"/><path d="M318.2 151.8A31.8 31.8 0 0 1 350 120" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M487.6 178.2L519.4 178.2" stroke="#f4f6f5" stroke-width="15"/>
+<path d="M487.6 178.2L487.6 146.5" stroke="#1d2624" stroke-width="2.5"/><path d="M487.6 146.5A31.8 31.8 0 0 1 519.4 178.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M334.1 390L365.9 390" stroke="#f4f6f5" stroke-width="8"/>
+<path d="M334.1 390L334.1 358.2" stroke="#1d2624" stroke-width="2.5"/><path d="M334.1 358.2A31.8 31.8 0 0 1 365.9 390" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<text x="143.5" y="81.1" text-anchor="middle" font-size="15" font-weight="600">Room 1</text>
+<text x="143.5" y="100.1" text-anchor="middle" font-size="14">15 ft x 14 ft</text>
+<text x="286.5" y="81.1" text-anchor="middle" font-size="15" font-weight="600">Room 2</text>
+<text x="286.5" y="100.1" text-anchor="middle" font-size="14">12 ft x 14 ft</text>
+<text x="408.2" y="81.1" text-anchor="middle" font-size="15" font-weight="600">Room 3</text>
+<text x="408.2" y="100.1" text-anchor="middle" font-size="14">11 ft x 14 ft</text>
+<text x="551.2" y="81.1" text-anchor="middle" font-size="15" font-weight="600">Room 4</text>
+<text x="551.2" y="100.1" text-anchor="middle" font-size="14">16 ft x 14 ft</text>
+<text x="350" y="281.1" text-anchor="middle" font-size="15" font-weight="600">Open work area</text>
+<text x="350" y="300.1" text-anchor="middle" font-size="14">54 ft x 20 ft</text>
+<path d="M30 422L64 422" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="74" y="427" text-anchor="start" font-size="14">Divides space only</text>
+<path d="M233.8 431.0V411.0" stroke="#1d2624" stroke-width="2.5"/><path d="M233.8 411.0A20 20 0 0 1 253.8 431.0" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<text x="269.8" y="427" text-anchor="start" font-size="14">Door</text>
+<text x="30" y="450" text-anchor="start" font-size="14">Sizes: left to right x top to bottom, inside faces. Ignore wall thickness.</text>
+</svg>

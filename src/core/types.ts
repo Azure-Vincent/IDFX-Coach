@@ -12,6 +12,8 @@ export interface Question {
   difficulty: 1 | 2 | 3; skill: 'recall' | 'apply' | 'judge'
   /** later_check: kept for a lesson's check on a later day, and shown nowhere before it */
   pool: 'practice' | 'lesson_check' | 'later_check' | 'diagnostic' | 'mock'
+  /** A theme that runs across tasks and can be practiced alone */
+  topic?: 'wall_removal'
   stem: string; exhibit?: Exhibit
   options?: { id: string; text: string; rationale: string }[]
   answer: { optionId?: string; targetId?: string; value?: number; unit?: string; tolerance?: number; rounding?: string; placements?: Record<string, string> }
@@ -33,6 +35,19 @@ export interface SessionItem { questionId: string; revision: number; optionOrder
 /** practice: filtered. weak: adaptive. mistakes: due re-tests. lesson: a lesson's three checks. diagnostic: 30 questions in exam proportion. */
 export type Mode = 'practice' | 'weak' | 'mistakes' | 'lesson' | 'diagnostic'
 export interface PracticeSession { id: string; mode: Mode; lessonId?: string; startedAt: string; index: number; items: SessionItem[] }
+
+/** One question of a mock exam. After a break, viewed ones are locked. `answered` and `correct` are set at the end. */
+export interface MockItem extends Omit<SessionItem, 'confidence'> { scored: boolean; viewed?: boolean; flagged?: boolean; locked?: boolean; answered?: boolean }
+export interface MockExam {
+  id: string; startedAt: string; finishedAt?: string; minutes: number; secondsLeft: number
+  /** The open question. items.length is the overview. */
+  index: number; items: MockItem[]
+  onBreak?: boolean; breaks: number
+  /** Times the learner left, which stopped the clock */
+  leaves: number
+  /** Questions that an earlier exam had shown */
+  repeated: number
+}
 
 export interface ExamConfig { items: { total: number }; minutes: number; areas: { id: AreaId; name: string; weight: number; tasks: { id: string; name: string }[] }[] }
 export interface Settings {
@@ -72,7 +87,7 @@ export interface Flashcard { id: string; revision: number; area: AreaId; task: s
 
 export type Cause = 'concept' | 'misread' | 'calculation' | 'lookup' | 'time'
 /** One graded answer. `day` is the learner's local date. */
-export interface Attempt { questionId: string; area: AreaId; mode: Mode; correct: boolean; confidence: Confidence; seconds: number; at: string; day: string }
+export interface Attempt { questionId: string; area: AreaId; mode: Mode | 'mock'; correct: boolean; /** Not asked in a mock exam */ confidence?: Confidence; seconds: number; at: string; day: string }
 export type Rating = 'again' | 'hard' | 'good' | 'easy'
 /** The FSRS state of one card, with dates as ISO strings. `state` is opaque to everything except core/cards.ts. */
 export interface CardState { cardId: string; due: string; state: string; reviews: number; lapses: number }
@@ -86,14 +101,19 @@ export interface History {
   lessons: Record<string, LessonProgress>
   /** When the learner said a lesson is still confusing, by lesson */
   confused: Record<string, string>
+  /** Finished mock exams, oldest first */
+  mocks: MockExam[]
 }
-export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; version: string }
+export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; /** The open mock exam */ mock?: MockExam; /** Mock questions that give each other away, so they never share an exam */ clashes: string[][]; version: string }
 export interface Filters { areas: AreaId[]; types: (QuestionType | 'vignette')[]; difficulty: number[]; count: number }
 
 export interface Api {
   bootstrap(): Promise<Bootstrap>
   saveSession(mode: Mode, s: PracticeSession | null): Promise<void>
   submit(s: PracticeSession): Promise<History>
+  saveMock(e: MockExam): Promise<void>
+  /** Grades and records an exam. Doing it twice records it once. */
+  finishMock(e: MockExam): Promise<History>
   setCause(questionId: string, cause: Cause | null): Promise<History>
   reviewCard(card: CardState, rating: Rating): Promise<History>
   markLessonRead(lessonId: string, revision: number, read: boolean): Promise<History>

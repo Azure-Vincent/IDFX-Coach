@@ -4,7 +4,7 @@ import type { Attempt, Confidence, History, Question } from '../src/core/types'
 
 const q = (id: string, x: Partial<Question> = {}): Question => ({ id, revision: 1, area: 'PR', task: 'PR.1', type: 'multiple_choice', difficulty: 1, skill: 'apply', pool: 'practice', stem: id, answer: {}, explanation: '', usesCodeValue: false, sources: [], status: 'verified', ...x })
 const a = (questionId: string, day: string, correct: boolean, confidence: Confidence = 'fairly'): Attempt => ({ questionId, area: 'PR', mode: 'practice', correct, confidence, seconds: 5, at: `${day}T12:00:00Z`, day })
-const h = (attempts: Attempt[], causes: History['causes'] = {}): History => ({ attempts, causes, cards: {}, cardReviews: [], lessons: {}, confused: {} })
+const h = (attempts: Attempt[], causes: History['causes'] = {}): History => ({ attempts, causes, cards: {}, cardReviews: [], lessons: {}, confused: {}, mocks: [] })
 const [D1, D2, D3, D4, D5] = ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01'] as const
 
 describe('mistakes log', () => {
@@ -29,9 +29,9 @@ describe('mistakes log', () => {
     expect(openMistakes([q('x')], log, D5)[0]).toMatchObject({ rightDays: 0, confident: true }); expect(clearedMistakes([q('x')], log, D5)).toEqual([])
   })
   it('judges confidence by the most recent wrong answer', () => expect(openMistakes([q('x')], h([a('x', D1, false, 'certain'), a('x', D2, false, 'guess')]), D3)[0]!.confident).toBe(false))
-  it('leaves out questions that are gone, unverified or in the mock pool', () => {
+  it('keeps questions missed in a mock exam, and leaves out those that are gone or unverified', () => {
     const log = h(['gone', 'draft', 'mock'].map(id => a(id, D1, false)))
-    expect(openMistakes([q('draft', { status: 'needs_review' }), q('mock', { pool: 'mock' })], log, D2)).toEqual([])
+    expect(openMistakes([q('draft', { status: 'needs_review' }), q('mock', { pool: 'mock' })], log, D2).map(m => m.question.id)).toEqual(['mock'])
   })
   it('lists confident mistakes first, then the most recent', () => {
     const log = h([a('old', D1, false), a('sure', D1, false, 'certain'), a('new', D2, false)])

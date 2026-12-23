@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 532" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="532" fill="#fff"/>
+<rect x="30" y="30" width="153.6" height="281.6" fill="#f4f6f5"/>
+<rect x="183.6" y="30" width="307.2" height="281.6" fill="#f4f6f5"/>
+<rect x="490.8" y="30" width="179.2" height="281.6" fill="#f4f6f5"/>
+<rect x="30" y="311.6" width="153.6" height="140.8" fill="#f4f6f5"/>
+<rect x="183.6" y="311.6" width="307.2" height="140.8" fill="#f4f6f5"/>
+<rect x="490.8" y="311.6" width="179.2" height="140.8" fill="#f4f6f5"/>
+<path d="M183.6 30L183.6 452.4" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M490.8 30L490.8 452.4" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M30 311.6L670 311.6" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M30 30L670 30L670 452.4L30 452.4Z" fill="none" stroke="#1d2624" stroke-width="7"/>
+<rect x="175.6" y="162.8" width="16" height="16" fill="#1d2624"/>
+<path d="M81.2 30L119.6 30" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M311.6 30L350 30" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M567.6 30L606 30" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M81.2 452.4L119.6 452.4" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M222 452.4L260.4 452.4" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M606 452.4L644.4 452.4" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<text x="106.8" y="166.8" text-anchor="middle" font-weight="600">Gear</text>
+<text x="106.8" y="184.8" text-anchor="middle" font-size="14">12 x 22 ft</text>
+<text x="337.2" y="166.8" text-anchor="middle" font-weight="600">Hall</text>
+<text x="337.2" y="184.8" text-anchor="middle" font-size="14">24 x 22 ft</text>
+<text x="580.4" y="166.8" text-anchor="middle" font-weight="600">Lounge</text>
+<text x="580.4" y="184.8" text-anchor="middle" font-size="14">14 x 22 ft</text>
+<text x="106.8" y="378" text-anchor="middle" font-weight="600">Staff</text>
+<text x="106.8" y="396" text-anchor="middle" font-size="14">12 x 11 ft</text>
+<text x="337.2" y="378" text-anchor="middle" font-weight="600">Lockers</text>
+<text x="337.2" y="396" text-anchor="middle" font-size="14">24 x 11 ft</text>
+<text x="580.4" y="378" text-anchor="middle" font-weight="600">Office</text>
+<text x="580.4" y="396" text-anchor="middle" font-size="14">14 x 11 ft</text>
+<path d="M119.6 30A38.4 38.4 0 0 1 81.2 68.4L81.2 30" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M350 30A38.4 38.4 0 0 1 311.6 68.4L311.6 30" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M606 30A38.4 38.4 0 0 1 567.6 68.4L567.6 30" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M119.6 452.4A38.4 38.4 0 0 0 81.2 414L81.2 452.4" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M260.4 452.4A38.4 38.4 0 0 0 222 414L222 452.4" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M644.4 452.4A38.4 38.4 0 0 0 606 414L606 452.4" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="183.6" cy="241.2" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="183.6" y="246.2" text-anchor="middle" font-weight="600">1</text>
+<circle cx="490.8" cy="388.4" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="490.8" y="393.4" text-anchor="middle" font-weight="600">2</text>
+<circle cx="490.8" cy="170.8" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="490.8" y="175.8" text-anchor="middle" font-weight="600">3</text>
+<circle cx="337.2" cy="311.6" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="337.2" y="316.6" text-anchor="middle" font-weight="600">4</text>
+<path d="M30 486.4H64" fill="none" stroke="#1d2624" stroke-width="7"/>
+<text x="72" y="491.4" font-size="14">Outside wall</text>
+<path d="M179.6 486.4H213.6" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="221.6" y="491.4" font-size="14">Divides space only</text>
+<rect x="383" y="480.4" width="12" height="12" fill="#1d2624"/>
+<text x="415" y="491.4" font-size="14">Column (stays)</text>
+<text x="30" y="517.4" font-size="14">Sizes are inside the rooms. Ignore wall thickness.</text>
+</svg>

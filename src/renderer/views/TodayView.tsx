@@ -45,7 +45,7 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
   const kinds = { lesson: 'Lesson', practice: 'Practice', mock: 'Mock exam', review: 'Review' }
   const item = (x: PlanItem, i: number) => <li key={i}><span className="minutes">{time(x.minutes)}</span> <span className="soft">{kinds[x.kind]}</span> <span>{
     x.kind === 'lesson' ? <button className="link" onClick={() => go('lessons', x.lessonId)}>{x.title}</button>
-      : x.kind === 'practice' ? x.name : x.kind === 'mock' ? <span className="soft">Available in a later version</span> : 'Mistakes, flashcards and weak spots'}</span></li>
+      : x.kind === 'practice' ? x.name : x.kind === 'mock' ? <button className="link" onClick={() => go('mock')}>{data.exam.items.total} questions, {data.exam.minutes / 60} hours</button> : 'Mistakes, flashcards and weak spots'}</span></li>
   const list = (items: PlanItem[]) => <ul className="plan">{items.map(item)}</ul>
   const week = (w: PlanWeek) => w.items.length ? list(w.items) : <p>Nothing planned. There is too little time left in this week for another item.</p>
   // A long week shows its first items. One or two more are not worth a click.

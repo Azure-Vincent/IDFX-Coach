@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 730" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="730" fill="#fff"/>
+<rect x="191.1" y="30" width="302.7" height="121.1" fill="#f4f6f5"/>
+<rect x="70" y="151.1" width="121.1" height="272.4" fill="#f4f6f5"/>
+<rect x="191.1" y="151.1" width="302.7" height="272.4" fill="#f4f6f5"/>
+<rect x="493.8" y="151.1" width="136.2" height="272.4" fill="#f4f6f5"/>
+<rect x="70" y="423.5" width="560" height="75.7" fill="#fff"/>
+<rect x="70" y="499.2" width="272.4" height="151.4" fill="#f4f6f5"/>
+<rect x="342.4" y="499.2" width="287.6" height="151.4" fill="#f4f6f5"/>
+<path d="M191.1 151.1L493.8 151.1" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M191.1 151.1L191.1 423.5" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M493.8 151.1L493.8 423.5" fill="none" stroke="#7b8984" stroke-width="12"/><path d="M493.8 151.1L493.8 423.5" fill="none" stroke="#e3e7e5" stroke-width="8"/>
+<path d="M70 423.5L630 423.5" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M70 499.2L630 499.2" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M342.4 499.2L342.4 650.5" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M191.1 30L493.8 30L493.8 151.1L630 151.1L630 650.5L70 650.5L70 151.1L191.1 151.1Z" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M221.4 151.1L266.8 151.1" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M115.4 423.5L160.8 423.5" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M221.4 423.5L266.8 423.5" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M539.2 423.5L584.6 423.5" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M191.1 499.2L236.5 499.2" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M463.5 499.2L508.9 499.2" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M70 487.1L70 441.7" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<text x="342.4" y="86.5" text-anchor="middle" font-weight="600">Records</text>
+<text x="342.4" y="104.5" text-anchor="middle" font-size="14">20 x 8 ft</text>
+<text x="126.5" y="258.3" text-anchor="middle" font-weight="600">Store</text>
+<text x="126.5" y="276.3" text-anchor="middle" font-size="14">8 x 18 ft</text>
+<text x="342.4" y="283.3" text-anchor="middle" font-weight="600">Workshop</text>
+<text x="342.4" y="301.3" text-anchor="middle" font-size="14">20 x 18 ft</text>
+<text x="564.9" y="258.3" text-anchor="middle" font-weight="600">Plaster</text>
+<text x="564.9" y="276.3" text-anchor="middle" font-size="14">9 x 18 ft</text>
+<text x="350" y="466.4" text-anchor="middle" font-weight="600">Hall, 37 x 5 ft</text>
+<text x="206.2" y="570.9" text-anchor="middle" font-weight="600">Fitting 1</text>
+<text x="206.2" y="588.9" text-anchor="middle" font-size="14">18 x 10 ft</text>
+<text x="486.2" y="570.9" text-anchor="middle" font-weight="600">Fitting 2</text>
+<text x="486.2" y="588.9" text-anchor="middle" font-size="14">19 x 10 ft</text>
+<path d="M266.8 151.1A45.4 45.4 0 0 1 221.4 196.5L221.4 151.1" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M160.8 423.5A45.4 45.4 0 0 0 115.4 378.1L115.4 423.5" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M266.8 423.5A45.4 45.4 0 0 0 221.4 378.1L221.4 423.5" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M584.6 423.5A45.4 45.4 0 0 0 539.2 378.1L539.2 423.5" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M236.5 499.2A45.4 45.4 0 0 1 191.1 544.6L191.1 499.2" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M508.9 499.2A45.4 45.4 0 0 1 463.5 544.6L463.5 499.2" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M70 441.7A45.4 45.4 0 0 1 115.4 487.1L70 487.1" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<text x="62" y="469.4" text-anchor="end" font-size="14">Entry</text>
+<path d="M30 684.5H64" fill="none" stroke="#1d2624" stroke-width="7"/>
+<text x="72" y="689.5" font-size="14">Outside wall</text>
+<path d="M179.6 684.5H213.6" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="221.6" y="689.5" font-size="14">Divides space only</text>
+<path d="M373 684.5H407" fill="none" stroke="#7b8984" stroke-width="12"/><path d="M373 684.5H407" fill="none" stroke="#e3e7e5" stroke-width="8"/>
+<text x="415" y="689.5" font-size="14">Holds pipes</text>
+<text x="30" y="715.5" font-size="14">Sizes are inside the rooms. Ignore wall thickness.</text>
+</svg>

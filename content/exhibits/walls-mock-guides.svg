@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 443" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="443" fill="#fff"/>
+<rect x="30" y="30" width="139.1" height="333.9" fill="#f4f6f5"/>
+<rect x="169.1" y="30" width="264.3" height="333.9" fill="#f4f6f5"/>
+<rect x="433.5" y="30" width="236.5" height="333.9" fill="#f4f6f5"/>
+<path d="M169.1 30L169.1 363.9" fill="none" stroke="#1d2624" stroke-width="11"/>
+<path d="M433.5 30L433.5 363.9" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M30 30L670 30L670 363.9L30 363.9Z" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M71.7 363.9L113.5 363.9" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M210.9 363.9L252.6 363.9" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M600.4 363.9L642.2 363.9" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<text x="99.6" y="193" text-anchor="middle" font-weight="600">Office</text>
+<text x="99.6" y="211" text-anchor="middle" font-size="14">10 x 24 ft</text>
+<text x="301.3" y="184" text-anchor="middle" font-weight="600">Training room</text>
+<text x="301.3" y="202" text-anchor="middle" font-size="14">19 ft wide</text>
+<text x="301.3" y="220" text-anchor="middle" font-size="14">24 ft deep</text>
+<text x="551.7" y="184" text-anchor="middle" font-weight="600">Store</text>
+<text x="551.7" y="202" text-anchor="middle" font-size="14">17 ft wide</text>
+<text x="551.7" y="220" text-anchor="middle" font-size="14">24 ft deep</text>
+<path d="M113.5 363.9A41.7 41.7 0 0 0 71.7 322.2L71.7 363.9" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M252.6 363.9A41.7 41.7 0 0 0 210.9 322.2L210.9 363.9" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M642.2 363.9A41.7 41.7 0 0 0 600.4 322.2L600.4 363.9" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M30 397.9H64" fill="none" stroke="#1d2624" stroke-width="7"/>
+<text x="72" y="402.9" font-size="14">Outside wall</text>
+<path d="M179.6 397.9H213.6" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="221.6" y="402.9" font-size="14">Divides space only</text>
+<path d="M373 397.9H407" fill="none" stroke="#1d2624" stroke-width="11"/>
+<text x="415" y="402.9" font-size="14">Holds up the roof</text>
+<text x="30" y="428.9" font-size="14">Sizes are inside the rooms. Ignore wall thickness.</text>
+</svg>

@@ -14,9 +14,9 @@ const PRIOR = 4
 const MAX_GAP = 28, MAX_PUSH = 4
 
 type Known = Attempt & { question: Question }
-/** Answers, oldest first, whose question is still in the verified bank. Mock questions are left out. */
+/** Answers, oldest first, whose question is still in the verified bank. */
 const known = ({ questions, history }: Data): Known[] => {
-  const bank = new Map(questions.filter(q => q.status === 'verified' && q.pool !== 'mock').map(q => [q.id, q]))
+  const bank = new Map(questions.filter(q => q.status === 'verified').map(q => [q.id, q]))
   return history.attempts.flatMap(a => { const question = bank.get(a.questionId); return question ? [{ ...a, question }] : [] })
 }
 const age = (a: Attempt, today: string) => Math.max(0, daysBetween(a.day, today))

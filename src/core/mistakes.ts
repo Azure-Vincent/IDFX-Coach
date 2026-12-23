@@ -20,7 +20,7 @@ export interface Cleared { question: Question; wrongOn: string; clearedOn: strin
 function log(questions: Question[], history: History, today: string) {
   const byQuestion = new Map<string, Attempt[]>()
   for (const a of history.attempts) { const list = byQuestion.get(a.questionId); if (list) list.push(a); else byQuestion.set(a.questionId, [a]) }
-  return questions.filter(q => q.status === 'verified' && q.pool !== 'mock').flatMap(question => {
+  return questions.filter(q => q.status === 'verified').flatMap(question => {
     const all = byQuestion.get(question.id) ?? [], at = all.findLastIndex(a => !a.correct)
     if (at < 0) return []
     const wrong = all[at]!, right = [...new Set(all.slice(at + 1).map(a => a.day).filter(d => d > wrong.day))]

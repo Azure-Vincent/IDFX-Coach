@@ -1,0 +1,639 @@
+[
+  {
+    "id": "SP-2501",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A scout group wants a bigger main room. It needs at least 640 square feet, but the heater can warm no more than 680. Which walls should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-mock-scouts.svg",
+      "alt": "Plan of a scout hall, 42 by 28 feet inside. The main room, 30 by 16 feet, fills the lower left. Above it are a craft room, 12 by 12 feet, on the left and a kit store, 18 by 12 feet, on the right. To the right of the main room is an office, 12 by 16 feet. The toilets, 12 by 12 feet, are in the upper right corner, behind walls that hold pipes. Wall 1 is between the main room and the craft room. Wall 2 is between the main room and the kit store. Wall 3 is between the main room and the office. All three only divide space. Every room has its own outside door.",
+      "width": 700,
+      "height": 536
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Wall 1 only",
+        "rationale": "The craft room adds 144 square feet. The total is 624, which is 16 too few."
+      },
+      {
+        "id": "b",
+        "text": "Wall 2 only",
+        "rationale": "The kit store adds 216 square feet. The total is 696, more than the heater can warm."
+      },
+      {
+        "id": "c",
+        "text": "Wall 3 only",
+        "rationale": "The office adds 192 square feet. The total is 672, inside both limits."
+      },
+      {
+        "id": "d",
+        "text": "Walls 1 and 3",
+        "rationale": "Both rooms together bring the total to 816 square feet, far over the heater limit."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The joined room has a lower and an upper limit. The main room is 480 square feet, so it must gain between 160 and 200. The office adds 192 and gives 672. The craft room adds too little and the kit store adds too much. The key shows that wall 3 only divides space, and a design professional still confirms that before demolition.",
+    "steps": [
+      "Main room: 30 x 16 = 480 sq ft, so it needs 160 to 200 sq ft more",
+      "Office: 12 x 16 = 192 sq ft",
+      "480 + 192 = 672 sq ft, between 640 and 680"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2502",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A hotel wants daylight in its windowless guest reading room. One wall may come out. Walls that hold pipes or are fire-rated must stay. Which wall should come out? Select it.",
+    "exhibit": {
+      "file": "exhibits/walls-mock-hotel.svg",
+      "alt": "Plan of the ground floor of a hotel. The reading room, 20 by 14 feet, is in the middle and has no window. North of it is the linen room, 20 by 10 feet, with a window; the wall between them, wall 1, holds pipes. East of it is the luggage room, 16 by 24 feet, with no windows; the wall between them, wall 2, only divides space. South of it is the lobby, 54 by 11 feet, with windows; the wall between them, wall 3, is fire-rated. West of it is the business center, 18 by 24 feet, with a wide window in its west wall; the wall between them, wall 4, only divides space. The reading room, business center and luggage room have doors to the lobby. The linen room has a door to the luggage room.",
+      "width": 700,
+      "height": 524,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Wall between the reading room and the linen room",
+          "shape": {
+            "x": 339.9,
+            "y": 131.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The linen room has a window, but this wall holds pipes and must stay."
+        },
+        {
+          "id": "2",
+          "label": "Wall between the reading room and the luggage room",
+          "shape": {
+            "x": 458.4,
+            "y": 214.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "This wall could go, but the luggage room has no window, so no daylight is gained."
+        },
+        {
+          "id": "3",
+          "label": "Wall between the reading room and the lobby",
+          "shape": {
+            "x": 363.6,
+            "y": 297.4,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The lobby has windows, but this wall is fire-rated and must stay."
+        },
+        {
+          "id": "4",
+          "label": "Wall between the reading room and the business center",
+          "shape": {
+            "x": 221.3,
+            "y": 214.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "This wall only divides space, and the business center has a wide window."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "4"
+    },
+    "explanation": "The reading room needs a neighbor that has a window and a wall that is free to go. Three neighbors have windows: the linen room, the lobby and the business center. The key rules out the first two walls, because one holds pipes and one is fire-rated. Wall 4 only divides space, and daylight from the west window then reaches the joined room. Both rooms already open to the lobby. An architect or engineer still confirms the wall before demolition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "129",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2503",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "An infusion clinic removes the one wall that the key allows. Pipes and fire-rated walls stay. Treatment chairs will stand side by side along the window wall. Each chair station takes 7 feet of that wall. How many stations fit in the joined room?",
+    "exhibit": {
+      "file": "exhibits/walls-mock-infusion.svg",
+      "alt": "Plan of three treatment rooms in a row, all 15 feet deep, with windows along the whole north wall. From west to east: room 1 is 13 feet wide, room 2 is 17 feet wide and room 3 is 20 feet wide. The wall between rooms 1 and 2 only divides space. The wall between rooms 2 and 3 holds pipes. A hall runs along the south side of all three rooms, behind a fire-rated wall. Each room has a door to the hall.",
+      "width": 700,
+      "height": 391
+    },
+    "answer": {
+      "value": 4,
+      "unit": "stations",
+      "rounding": "Enter a whole number of stations.",
+      "tolerance": 0
+    },
+    "explanation": "Only the wall between rooms 1 and 2 may come out, because the next one holds pipes. The joined room has 30 feet of window wall. Four stations use 28 feet and leave 2 feet spare. As separate rooms, the two would hold only one and two stations, so the wall was costing the clinic one place. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Joined length: 13 + 17 = 30 ft",
+      "30 / 7 = 4.3",
+      "Only whole stations count: 4"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2504",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A table tennis club wants one clear playing area at least 20 feet wide and 36 feet long, with nothing standing in it. One wall may come out. Which one?",
+    "exhibit": {
+      "file": "exhibits/walls-mock-tennis.svg",
+      "alt": "Plan of a club, 50 by 33 feet inside, with two rows of three rooms. North row, 22 feet deep, from west to east: gear room, 12 feet wide; hall, 24 feet wide; lounge, 14 feet wide. South row, 11 feet deep: staff room, 12 feet wide; lockers, 24 feet wide; office, 14 feet wide. All inside walls only divide space. Wall 1 is between the gear room and the hall, and a column that stays stands halfway along it. Wall 2 is between the lockers and the office. Wall 3 is between the hall and the lounge, with no column. Wall 4 is between the hall and the lockers. Each room has an outside door.",
+      "width": 700,
+      "height": 532
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Wall 1",
+        "rationale": "The joined room is 36 by 22 feet, but the column stays and stands inside it."
+      },
+      {
+        "id": "b",
+        "text": "Wall 2",
+        "rationale": "The joined room is 38 feet long but only 11 feet wide."
+      },
+      {
+        "id": "c",
+        "text": "Wall 3",
+        "rationale": "The joined room is 38 by 22 feet and has no column."
+      },
+      {
+        "id": "d",
+        "text": "Wall 4",
+        "rationale": "The joined room is 24 by 33 feet, so it is 3 feet too short."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Check both dimensions, then look for anything left standing. Taking out wall 3 gives 38 by 22 feet with no column, so a 36 by 20 foot area fits. Wall 1 gives the exact length, but its column would stand inside the playing area. Wall 2 leaves a room that is too narrow, and wall 4 one that is too short. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Wall 3: 24 + 14 = 38 ft long, 22 ft wide",
+      "Wall 1: 12 + 24 = 36 ft long, but with a column in it",
+      "Wall 4: 22 + 11 = 33 ft long"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2505",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A workshop makes braces and shoe insoles. It must grow to at least 510 square feet by losing one wall. There is no budget to move pipes. People must still walk from the entry to every other room without crossing the workshop. Which wall should come out? Select it.",
+    "exhibit": {
+      "file": "exhibits/walls-mock-orthotics.svg",
+      "alt": "Plan of a clinic. The workshop, 20 by 18 feet, is in the middle. North of it is the records room, 20 by 8 feet; the wall between them is wall 1. East of it is the plaster room, 9 by 18 feet; the wall between them, wall 2, holds pipes. South of it is a hall, 37 by 5 feet, with the entry at its west end; the wall between them is wall 3. West of it is a store, 8 by 18 feet; the wall between them is wall 4. South of the hall are fitting room 1, 18 by 10 feet, and fitting room 2, 19 by 10 feet. The store, the workshop, the plaster room and both fitting rooms have doors to the hall. The records room has a door to the workshop only. Walls 1, 3 and 4 only divide space.",
+      "width": 700,
+      "height": 730,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Wall between the workshop and the records room",
+          "shape": {
+            "x": 350.7,
+            "y": 134.1,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The records room adds 160 square feet, and every other room still opens to the hall."
+        },
+        {
+          "id": "2",
+          "label": "Wall between the workshop and the plaster room",
+          "shape": {
+            "x": 471.8,
+            "y": 300.6,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The total would be 522 square feet, but this wall holds pipes and there is no budget to move them."
+        },
+        {
+          "id": "3",
+          "label": "Wall between the workshop and the hall",
+          "shape": {
+            "x": 350.7,
+            "y": 406.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The total would be 545 square feet, but the way to every other room would then cross the workshop."
+        },
+        {
+          "id": "4",
+          "label": "Wall between the workshop and the store",
+          "shape": {
+            "x": 169.1,
+            "y": 300.6,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "The total would be 504 square feet, which is 6 too few."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "1"
+    },
+    "explanation": "The workshop has 360 square feet and needs 150 more. The records room adds 160, and no other room depends on it. The hall would add 185, but it is the only way from the entry to the other rooms, so people would cross the workshop. The plaster room is large enough, but its wall holds pipes. The store is 6 square feet too small. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Workshop: 20 x 18 = 360 sq ft, so it needs 150 sq ft more",
+      "Records: 20 x 8 = 160 sq ft, total 520 sq ft",
+      "Store: 8 x 18 = 144 sq ft, total 504 sq ft"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2506",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A boat-building club rents this building. It needs two separate rooms: a workshop of at least 650 square feet and a classroom of at least 560 square feet. Two walls may come out, and no new walls are planned. Which two?",
+    "exhibit": {
+      "file": "exhibits/walls-mock-bikes.svg",
+      "alt": "Plan of a building, 42 by 30 feet inside, with four rooms. Room A, 360 square feet, runs the full depth on the west side. Room D, 300 square feet, runs the full depth on the east side. Between them are room B, 280 square feet, to the north and room C, 320 square feet, to the south. Wall 1 is between A and C. Wall 2 is between B and D. Wall 3 is between B and C. Wall 4 is between A and B. Wall 5 is between C and D. All five only divide space. Each room has an outside door.",
+      "width": 700,
+      "height": 567
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Walls 1 and 2",
+        "rationale": "A with C gives 680 square feet and B with D gives 580. Both rooms are large enough."
+      },
+      {
+        "id": "b",
+        "text": "Walls 1 and 3",
+        "rationale": "A, B and C become one room. Room D alone has only 300 square feet for a classroom."
+      },
+      {
+        "id": "c",
+        "text": "Walls 3 and 5",
+        "rationale": "B, C and D become one room. Room A alone has only 360 square feet for a classroom."
+      },
+      {
+        "id": "d",
+        "text": "Walls 4 and 5",
+        "rationale": "A with B gives 640 square feet and C with D gives 620. Neither is enough for the workshop."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Two large rooms must come from four rooms, so each wall has to join a different pair. Walls 1 and 2 join A with C and B with D. That gives 680 square feet for the workshop and 580 for the classroom. Walls 4 and 5 also make two pairs, but the larger room is 10 square feet short. Any choice with wall 3 and a neighboring wall runs three rooms together. An architect or engineer still confirms the walls before demolition.",
+    "steps": [
+      "Walls 1 and 2: A + C = 360 + 320 = 680 sq ft; B + D = 280 + 300 = 580 sq ft",
+      "Walls 4 and 5: A + B = 360 + 280 = 640 sq ft; C + D = 320 + 300 = 620 sq ft"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2507",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "mock",
+    "stem": "A tour guide school wants its training room to hold 30 people at 20 square feet each. No structural work is allowed. The school will take down the wall that only divides space and rebuild it farther into the store. The room keeps its full depth. What is the least distance the wall must move, in feet?",
+    "exhibit": {
+      "file": "exhibits/walls-mock-guides.svg",
+      "alt": "Plan of a tour guide school with three rooms in a row, all 24 feet deep. From west to east: an office, 10 feet wide; the training room, 19 feet wide; and a store, 17 feet wide. The wall between the office and the training room holds up the roof. The wall between the training room and the store only divides space. Each room has an outside door in the south wall.",
+      "width": 700,
+      "height": 443
+    },
+    "answer": {
+      "value": 6,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "Start from the people. Thirty people need 600 square feet, and a room 24 feet deep must then be 25 feet wide. It is 19 feet wide now, so the wall moves 6 feet. The store shrinks to 11 feet but keeps its door at the far end. The wall to the office stays, because it holds up the roof. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Area needed: 30 x 20 = 600 sq ft",
+      "Width needed: 600 / 24 = 25 ft",
+      "Wall moves: 25 - 19 = 6 ft"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2508",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A day hospice needs one activity room of at least 950 square feet. It must open to both the garden and reception through the doors already there. The room left over becomes an office, which people must reach without crossing the activity room. No new doors are planned, and the next tenant's wall stays. Which two walls should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-mock-hospice.svg",
+      "alt": "Plan of a day hospice. The garden is outdoors at the northwest corner, with reception directly south of it. East of the garden is room A, 360 square feet, with a door to the garden. East of room A is room B, 320 square feet. South of room A is room C, 324 square feet, with a door to reception. East of room C and south of room B is room D, 288 square feet, with its own outside door. The next tenant's space is east of rooms B and D. Room B has one door only, to room A. There is also a door between rooms A and C. Wall 1 is the tenant's wall, east of room B. Wall 2 is between B and D. Wall 3 is between C and D. Wall 4 is between A and C. Wall 5 is between A and B. Walls 2 to 5 only divide space.",
+      "width": 700,
+      "height": 490
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Walls 2 and 3",
+        "rationale": "B, C and D give 932 square feet, which is 18 short, and none of them opens to the garden."
+      },
+      {
+        "id": "b",
+        "text": "Walls 2 and 5",
+        "rationale": "A, B and D give 968 square feet, but none of them opens to reception."
+      },
+      {
+        "id": "c",
+        "text": "Walls 3 and 4",
+        "rationale": "A, C and D give 972 square feet, but the only door of room B then opens into the activity room."
+      },
+      {
+        "id": "d",
+        "text": "Walls 4 and 5",
+        "rationale": "A, B and C give 1,004 square feet and reach the garden and reception. Room D keeps its outside door."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Only room A opens to the garden and only room C opens to reception, so both must be in the activity room and wall 4 must go. They give 684 square feet, so a third room is needed. Room B or room D would be enough. If D joins, room B is left with one door, and it opens into the activity room. If B joins, room D keeps its own outside door. So walls 4 and 5 come out. An architect or engineer still confirms the walls before demolition.",
+    "steps": [
+      "A + C = 360 + 324 = 684 sq ft",
+      "With B: 684 + 320 = 1,004 sq ft",
+      "With D: 684 + 288 = 972 sq ft"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-2509",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "mock",
+    "stem": "A parade club builds floats 11 feet wide in the build hall. It wants to roll them straight into the paint hall through one opening at least 12 feet wide. Columns, pipes and the spray booth stay. One piece of the wall between columns may come out. Which piece? Select it.",
+    "exhibit": {
+      "file": "exhibits/walls-mock-parade.svg",
+      "alt": "Plan of a club building. The build hall, 65 feet long, fills the south half and has a wide street door in its south wall. North of it are the paint hall on the west and a store on the east. Four columns divide the long wall on the north side of the build hall into five pieces, numbered from west to east. Piece 1 is 13 feet wide; the spray booth, which stays, stands right behind it in the paint hall. Piece 2 is 9 feet wide and backs onto the paint hall. Piece 3 is 14 feet wide and backs onto the paint hall. Piece 4 is 12 feet wide, backs onto the paint hall and holds pipes. Piece 5 is 13 feet wide and backs onto the store. Pieces 1, 2, 3 and 5 fill the gaps between columns and hold nothing up.",
+      "width": 700,
+      "height": 444,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Wall piece 1 from the west, 13 feet wide",
+          "shape": {
+            "x": 72.0,
+            "y": 170.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "It is wide enough, but the spray booth stands right behind it and stays."
+        },
+        {
+          "id": "2",
+          "label": "Wall piece 2 from the west, 9 feet wide",
+          "shape": {
+            "x": 190.2,
+            "y": 170.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "It opens to the paint hall, but 9 feet is too narrow."
+        },
+        {
+          "id": "3",
+          "label": "Wall piece 3 from the west, 14 feet wide",
+          "shape": {
+            "x": 313.2,
+            "y": 170.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "It is 14 feet wide, holds no pipes and opens to clear floor in the paint hall."
+        },
+        {
+          "id": "4",
+          "label": "Wall piece 4 from the west, 12 feet wide",
+          "shape": {
+            "x": 451.1,
+            "y": 170.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "It is wide enough, but it holds pipes, and they stay."
+        },
+        {
+          "id": "5",
+          "label": "Wall piece 5 from the west, 13 feet wide",
+          "shape": {
+            "x": 584.0,
+            "y": 170.5,
+            "w": 44,
+            "h": 34
+          },
+          "rationale": "It is wide enough, but it opens to the store and not to the paint hall."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Test each piece against all the conditions: at least 12 feet wide, no pipes, the paint hall behind it and a clear way through. Piece 3 passes them all. Piece 1 is wide enough but leads into the spray booth. Piece 5 is wide enough but leads into the store. Piece 2 is too narrow, and piece 4 holds pipes. The columns carry the load and stay, and a design professional confirms this before demolition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

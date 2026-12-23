@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os'
 import { DatabaseSync } from 'node:sqlite'
 import { join } from 'node:path'
 import { afterEach, beforeEach, expect, it } from 'vitest'
-import type { PracticeSession, Question } from '../src/core/types'
+import type { MockExam, PracticeSession, Question } from '../src/core/types'
 import { Store } from '../src/main/db'
 
 let dir: string, store: Store
@@ -59,4 +59,17 @@ it('upgrades a stage 2 file without losing answers or the open session', () => {
 it('flags a confusing lesson and clears the flag', () => {
   store.flagLesson('L-EC.3.3', true); store.close(); store = new Store(file())
   expect(store.history().confused['L-EC.3.3']).toBeTruthy(); expect(store.flagLesson('L-EC.3.3', false).confused).toEqual({})
+})
+
+it('keeps an open mock exam, records it once at the end, and never opens it again', () => {
+  const item = (questionId: string, answered: boolean) => ({ questionId, revision: 1, response: {}, seconds: 9, scored: true, viewed: true, answered, correct: answered })
+  const e: MockExam = { id: 'm1', startedAt: 'x', minutes: 180, secondsLeft: 60, index: 0, breaks: 0, leaves: 0, repeated: 0, items: [item('PR-0001', true), item('PR-0002', false)] }
+  store.saveMock(e); store.saveMock({ ...e, secondsLeft: 50 }); store.close(); store = new Store(file())
+  expect(store.openMock()?.secondsLeft).toBe(50)
+  const end = { ...e, finishedAt: new Date().toISOString() }, all = new Map([['PR-0001', question]])
+  store.finishMock(end, all); store.finishMock(end, all); store.saveMock(e)
+  expect(store.openMock()).toBeUndefined()
+  expect(store.history().mocks).toMatchObject([{ id: 'm1', finishedAt: end.finishedAt }])
+  // An unanswered question says nothing about a topic, so it is no attempt.
+  expect(store.history().attempts).toMatchObject([{ questionId: 'PR-0001', mode: 'mock', correct: true, confidence: undefined }])
 })

@@ -1,0 +1,897 @@
+[
+  {
+    "id": "SP-0501",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A rug shop wants one showroom of at least 850 square feet. It will take out one wall. The lease allows no structural work, so every bearing wall must stay as it is. Which wall should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-rug-shop.svg",
+      "alt": "Floor plan of a one-story shop with four rooms in two rows. All sizes are left to right by top to bottom. Top left: Room 1, 24 ft by 20 ft. Top right: Room 2, 20 ft by 20 ft. Bottom left: Room 3, 24 ft by 18 ft. Bottom right: Room 4, 20 ft by 18 ft. The wall between Rooms 1 and 2 and the wall between Rooms 3 and 4 are bearing walls. The wall between Rooms 1 and 3 and the wall between Rooms 2 and 4 divide space only. Each room has its own door to the outside.",
+      "width": 700,
+      "height": 420,
+      "targets": [
+        {
+          "id": "C",
+          "label": "Wall between Room 1 and Room 2",
+          "shape": {
+            "x": 242,
+            "y": 92,
+            "w": 44,
+            "h": 70
+          },
+          "rationale": "880 square feet is enough, but this is a bearing wall, and the lease allows no structural work."
+        },
+        {
+          "id": "A",
+          "label": "Wall between Room 2 and Room 4",
+          "shape": {
+            "x": 316,
+            "y": 203,
+            "w": 90,
+            "h": 44
+          },
+          "rationale": "This wall may come out, but the two rooms add up to only 760 square feet."
+        },
+        {
+          "id": "D",
+          "label": "Wall between Room 3 and Room 4",
+          "shape": {
+            "x": 242,
+            "y": 277,
+            "w": 44,
+            "h": 70
+          },
+          "rationale": "This is a bearing wall, and the two rooms add up to only 792 square feet."
+        },
+        {
+          "id": "B",
+          "label": "Wall between Room 1 and Room 3",
+          "shape": {
+            "x": 102,
+            "y": 203,
+            "w": 90,
+            "h": 44
+          },
+          "rationale": "The two rooms add up to 912 square feet, and the wall only divides space."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Work in three steps. First, read the key and set aside the walls that must stay. Here those are the two bearing walls. Second, add up the rooms on each side of the walls that are left. Third, compare each sum with the need. Only Rooms 1 and 3 reach 850 square feet without touching a bearing wall. Rooms 1 and 2 also have enough area, which is why you read the key before you choose. An architect or engineer still checks the wall on site before anyone takes it down.",
+    "steps": [
+      "Walls that may come out: the wall between Rooms 1 and 3, and the wall between Rooms 2 and 4.",
+      "Room 1: 24 x 20 = 480 sq ft. Room 3: 24 x 18 = 432 sq ft. Together: 912 sq ft, enough.",
+      "Room 2: 20 x 20 = 400 sq ft. Room 4: 20 x 18 = 360 sq ft. Together: 760 sq ft, too small."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0502",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A soup cafe needs one dining room of at least 700 square feet. It may use any rooms in the row, and the passage must stay. The owner wants to take out as few walls as possible. All the numbered walls only divide space. Which should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-soup-cafe.svg",
+      "alt": "Floor plan with four rooms in a row above a passage. All sizes are left to right by top to bottom. From left to right: Room A, 18 ft by 20 ft; Room B, 16 ft by 20 ft; Room C, 14 ft by 20 ft; Room D, 22 ft by 20 ft. The passage below is 70 ft by 6 ft, with an outside door at each end. Each room has a door to the passage. Wall 1 is between Rooms A and B. Wall 2 is between Rooms B and C. Wall 3 is between Rooms C and D. Every wall inside the building divides space only.",
+      "width": 700,
+      "height": 343
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Wall 1 only",
+        "rationale": "Rooms A and B add up to 680 square feet, which is 20 short."
+      },
+      {
+        "id": "b",
+        "text": "Wall 2 only",
+        "rationale": "Rooms B and C add up to 600 square feet, the smallest pair."
+      },
+      {
+        "id": "c",
+        "text": "Wall 3 only",
+        "rationale": "Rooms C and D add up to 720 square feet, and only one wall comes out."
+      },
+      {
+        "id": "d",
+        "text": "Walls 1 and 2",
+        "rationale": "Rooms A, B and C give 960 square feet, but this takes out two walls where one is enough."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "When every wall may come out, the question is only about area. Find the area of each room, write the sum for each pair of neighbors, and compare every sum with the need. Do not stop at the first pair or at a pair that looks big enough. Rooms A and B fall 20 square feet short. Rooms C and D pass, and only one wall comes out. Keeping the other walls saves cost and waste. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Room A: 18 x 20 = 360 sq ft. Room B: 16 x 20 = 320 sq ft. Room C: 14 x 20 = 280 sq ft. Room D: 22 x 20 = 440 sq ft.",
+      "A + B = 680 sq ft, too small.",
+      "B + C = 600 sq ft, too small.",
+      "C + D = 720 sq ft, enough."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0503",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A weaving studio will take out every wall that only divides space. The bearing walls and the walls with pipes will stay as they are. How many square feet will the largest room have after the work?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-weaving-studio.svg",
+      "alt": "Floor plan with six rooms in two rows. All sizes are left to right by top to bottom. Top row, from left to right: Room A, 20 ft by 18 ft; Room B, 16 ft by 18 ft; Room C, 20 ft by 18 ft. Bottom row, from left to right: Room D, 18 ft by 16 ft; Room E, 22 ft by 16 ft; Room F, 16 ft by 16 ft. The whole wall between the two rows is a bearing wall. The wall between A and B and the wall between D and E divide space only. The wall between B and C and the wall between E and F hold pipes. Each room has its own door to the outside.",
+      "width": 700,
+      "height": 494
+    },
+    "answer": {
+      "value": 648,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "Start with the key, not with the sums. Cross out the walls that stay, then see which rooms are still able to join. The bearing wall keeps the top row apart from the bottom row. The pipe walls cut off Room C and Room F. That leaves two joined rooms, A with B and D with E. Work out both, because they look almost the same size. If you got 1,008, you added Room C, which stays behind the pipes. An architect or engineer still confirms the walls before demolition.",
+    "steps": [
+      "Walls that come out: the one between A and B, and the one between D and E.",
+      "A + B: 20 x 18 = 360 and 16 x 18 = 288. 360 + 288 = 648 sq ft.",
+      "D + E: 18 x 16 = 288 and 22 x 16 = 352. 288 + 352 = 640 sq ft.",
+      "Room C has 360 sq ft and Room F has 256 sq ft. They stay alone.",
+      "The largest room is A + B, 648 sq ft."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0504",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A notary's office rents Rooms 1, 2 and 3. It wants one signing room of at least 650 square feet and may change only the space it rents. The dental lab is another tenant, and all tenants share the corridor. Which one wall should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-notary-office.svg",
+      "alt": "Floor plan with four spaces in a row above a shared corridor. All sizes are left to right by top to bottom. From left to right: a dental lab, 16 ft by 24 ft, which is another tenant; Room 1, 14 ft by 24 ft; Room 2, 12 ft by 24 ft; Room 3, 16 ft by 24 ft. The corridor below is 58 ft by 6 ft, with an outside door at each end. Each space has a door to the corridor. The wall between the dental lab and Room 1 is shared with another tenant. The walls between Rooms 1 and 2 and between Rooms 2 and 3 divide space only. The whole corridor wall is fire-rated.",
+      "width": 700,
+      "height": 465,
+      "targets": [
+        {
+          "id": "C",
+          "label": "Wall between Dental lab and Room 1",
+          "shape": {
+            "x": 185,
+            "y": 96,
+            "w": 44,
+            "h": 80
+          },
+          "rationale": "The space on the other side belongs to another tenant, so the office may not take it."
+        },
+        {
+          "id": "A",
+          "label": "Wall between Room 1 and Room 2",
+          "shape": {
+            "x": 339,
+            "y": 96,
+            "w": 44,
+            "h": 80
+          },
+          "rationale": "This wall may come out, but Rooms 1 and 2 add up to only 624 square feet."
+        },
+        {
+          "id": "D",
+          "label": "Wall between Room 2 and Room 3",
+          "shape": {
+            "x": 471,
+            "y": 96,
+            "w": 44,
+            "h": 80
+          },
+          "rationale": "Rooms 2 and 3 add up to 672 square feet, and the wall lies inside the rented space."
+        },
+        {
+          "id": "B",
+          "label": "Wall between Room 3 and Corridor",
+          "shape": {
+            "x": 569,
+            "y": 277,
+            "w": 80,
+            "h": 36
+          },
+          "rationale": "The corridor serves all the tenants, and this wall is fire-rated. It cannot become part of a private room."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Before you add any areas, draw a line around the space that the client rents. A wall on that line has something on the other side that belongs to other people, so it stays. Then test the walls inside the line. Rooms 1 and 2 are 26 square feet short. Rooms 2 and 3 pass, and Room 1 still has its own door to the corridor. The corridor wall also has a fire rating, which has to be kept when a space is remodeled. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Room 1: 14 x 24 = 336 sq ft. Room 2: 12 x 24 = 288 sq ft. Room 3: 16 x 24 = 384 sq ft.",
+      "Rooms 1 + 2 = 624 sq ft, too small.",
+      "Rooms 2 + 3 = 672 sq ft, enough."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "229",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0505",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A photo studio needs one shooting room of at least 700 square feet. Inside it there must be a clear rectangle at least 20 feet wide and 30 feet long, for the backdrop, lights and camera. All walls inside the building only divide space, and one will come out. Which one?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-photo-studio.svg",
+      "alt": "Floor plan with five rooms in two rows. All sizes are left to right by top to bottom. Top row: Room A at the left, 22 ft by 14 ft; Room B at the right, 30 ft by 14 ft. Bottom row, from left to right: Room C, 22 ft by 18 ft; Room D, 18 ft by 18 ft; Room E, 12 ft by 18 ft. Room C lies directly below Room A. Rooms D and E lie below Room B. Wall 1 is between A and B. Wall 2 is between A and C. Wall 3 is between B and D. Wall 4 is between C and D. Wall 5 is between B and E. Wall 6 is between D and E. Every wall inside the building divides space only. Each room has its own door to the outside.",
+      "width": 700,
+      "height": 466
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Wall 1",
+        "rationale": "A and B give 728 square feet, but the room is 52 feet by 14 feet. It is too narrow."
+      },
+      {
+        "id": "b",
+        "text": "Wall 2",
+        "rationale": "A and C give 704 square feet in one rectangle, 22 feet by 32 feet."
+      },
+      {
+        "id": "c",
+        "text": "Wall 3",
+        "rationale": "B and D give 744 square feet in an L shape. The part that runs the full 32 feet is only 18 feet wide."
+      },
+      {
+        "id": "d",
+        "text": "Wall 4",
+        "rationale": "C and D give 720 square feet, but the room is 40 feet by 18 feet. It is 2 feet too narrow."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Area is only the first test. Each of these four walls gives more than 700 square feet, so the shape decides. For each pair, find the outline and ask for the narrowest part. Two rooms with the same width, stacked one above the other, make one full rectangle. Two rooms with different widths make an L, and only the shared part of the width runs the full length. That is why B and D fail with 744 square feet, the largest area, while A and C pass with 704. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Wall 1, A + B: 308 + 420 = 728 sq ft, 52 ft x 14 ft. Too narrow.",
+      "Wall 2, A + C: 308 + 396 = 704 sq ft, 22 ft x 32 ft. Passes both tests.",
+      "Wall 3, B + D: 420 + 324 = 744 sq ft, L-shaped. Its longest clear strip is 18 ft x 32 ft. Too narrow.",
+      "Wall 4, C + D: 396 + 324 = 720 sq ft, 40 ft x 18 ft. Too narrow."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0506",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A tapas restaurant will take out one wall to make its dining room. The dining room needs at least 700 square feet, a wall shared with the kitchen, and a window to the street. The kitchen and its walls stay as they are. Which wall should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-tapas-restaurant.svg",
+      "alt": "Floor plan of a restaurant space with two rows. All sizes are left to right by top to bottom. Top row, from left to right: the kitchen, 22 ft by 18 ft; Room 1, 16 ft by 18 ft; Room 2, 20 ft by 18 ft. Bottom row, from left to right: Room 3, 22 ft by 20 ft; Room 4, 16 ft by 20 ft; Room 5, 20 ft by 20 ft. The street is at the bottom. Rooms 3, 4 and 5 each have a street window and a street door. The top row has back doors and no windows. The kitchen shares walls with Room 1 and Room 3 only, and both of these walls hold pipes. A door links the kitchen and Room 3. The walls between Rooms 1 and 2, 1 and 4, 2 and 5, 3 and 4, and 4 and 5 divide space only.",
+      "width": 700,
+      "height": 488,
+      "targets": [
+        {
+          "id": "B",
+          "label": "Wall between Room 1 and Room 2",
+          "shape": {
+            "x": 413,
+            "y": 97,
+            "w": 44,
+            "h": 70
+          },
+          "rationale": "Rooms 1 and 2 touch the kitchen, but they have only 648 square feet and no window."
+        },
+        {
+          "id": "E",
+          "label": "Wall between Room 1 and Room 4",
+          "shape": {
+            "x": 314,
+            "y": 181,
+            "w": 90,
+            "h": 40
+          },
+          "rationale": "Rooms 1 and 4 touch the kitchen and the street, but they have only 608 square feet."
+        },
+        {
+          "id": "A",
+          "label": "Wall between Room 2 and Room 5",
+          "shape": {
+            "x": 485,
+            "y": 181,
+            "w": 90,
+            "h": 40
+          },
+          "rationale": "Rooms 2 and 5 have 760 square feet and a window, but neither one touches the kitchen."
+        },
+        {
+          "id": "C",
+          "label": "Wall between Room 3 and Room 4",
+          "shape": {
+            "x": 262,
+            "y": 246,
+            "w": 44,
+            "h": 80
+          },
+          "rationale": "Rooms 3 and 4 have 760 square feet, share a wall with the kitchen, and face the street."
+        },
+        {
+          "id": "D",
+          "label": "Wall between Room 4 and Room 5",
+          "shape": {
+            "x": 413,
+            "y": 246,
+            "w": 44,
+            "h": 80
+          },
+          "rationale": "Rooms 4 and 5 have 720 square feet and windows, but neither one touches the kitchen."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Turn the request into a short checklist: area, kitchen, window. Then test every wall against all three points, and drop it at the first failure. Three pairs have enough area. Rooms 2 and 5 and Rooms 4 and 5 lie away from the kitchen, so food would have to cross other rooms. Rooms 3 and 4 pass all three tests. Room 3 touches the kitchen, and both rooms face the street. Marking the fixed things on the plan first, here the kitchen and the windows, makes this quick. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Rooms 1 + 2: 288 + 360 = 648 sq ft. Too small, and no window.",
+      "Rooms 1 + 4: 288 + 320 = 608 sq ft. Too small.",
+      "Rooms 2 + 5: 360 + 400 = 760 sq ft. No wall shared with the kitchen.",
+      "Rooms 4 + 5: 320 + 400 = 720 sq ft. No wall shared with the kitchen.",
+      "Rooms 3 + 4: 440 + 320 = 760 sq ft, with the kitchen and windows. Passes."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0507",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A chocolate shop will join two rooms into one tasting room by taking out the only wall that may come out. Bearing walls and walls with pipes must stay. A serving counter will use 120 square feet of the joined room. The shop plans on 24 square feet for each guest in the rest of the room. How many guests can it plan for?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-chocolate-shop.svg",
+      "alt": "Floor plan with four rooms. All sizes are left to right by top to bottom. Top left: Room A, 26 ft by 20 ft. Top right: Room B, 18 ft by 20 ft. Bottom right: Room C, 18 ft by 26 ft. Bottom left: Room D, 26 ft by 26 ft. The wall between A and B holds pipes. The wall between B and C divides space only. The wall between A and D and the wall between C and D are bearing walls. Each room has its own door to the outside.",
+      "width": 700,
+      "height": 445
+    },
+    "answer": {
+      "value": 29,
+      "unit": "guests",
+      "rounding": "Whole number of guests who each get the full 24 square feet.",
+      "tolerance": 0
+    },
+    "explanation": "Take the steps in this order. Key first: only the wall between Rooms B and C divides space without holding weight or pipes. Then the joined area. Then take off the floor that guests cannot use, here the counter. Divide by the area for each person last. Round down, because a 30th guest would have less than the 24 square feet the shop wants. If you got 34, you left the counter in the sum. If you got 31, you joined Rooms A and B through the pipe wall. The code limit on people is a separate check. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "The wall that may come out is between Rooms B and C.",
+      "Room B: 18 x 20 = 360 sq ft. Room C: 18 x 26 = 468 sq ft. Together: 828 sq ft.",
+      "Take off the counter: 828 - 120 = 708 sq ft.",
+      "Divide by the area for each guest: 708 / 24 = 29.5.",
+      "Round down: 29 guests."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0508",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A board-game cafe needs one tournament room of at least 1,020 square feet. All walls inside the building only divide space, and any rooms may be used. The owner wants to take out as few walls as possible. Which walls should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-game-cafe.svg",
+      "alt": "Floor plan with six rooms in two rows. All sizes are left to right by top to bottom. Top row, from left to right: Room A, 20 ft by 18 ft; Room B, 18 ft by 18 ft; Room C, 20 ft by 18 ft. Bottom row, from left to right: Room D, 20 ft by 16 ft, below A; Room E, 18 ft by 16 ft, below B; Room F, 20 ft by 16 ft, below C. Wall 1 is between A and B. Wall 2 is between B and C. Wall 3 is between D and E. Wall 4 is between E and F. Wall 5 is between A and D. Wall 6 is between B and E. Wall 7 is between C and F. Every wall inside the building divides space only. Each room has its own door to the outside.",
+      "width": 700,
+      "height": 476
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Walls 1 and 2",
+        "rationale": "A, B and C give 1,044 square feet with two walls out."
+      },
+      {
+        "id": "b",
+        "text": "Walls 1 and 5",
+        "rationale": "A, B and D give 1,004 square feet, which is 16 short."
+      },
+      {
+        "id": "c",
+        "text": "Walls 3 and 4",
+        "rationale": "D, E and F give 928 square feet, which is 92 short."
+      },
+      {
+        "id": "d",
+        "text": "Walls 1, 2 and 6",
+        "rationale": "A, B, C and E give 1,332 square feet, but Wall 6 does not need to come out."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "First ask how many rooms you need. Even the two largest rooms add up to only 720 square feet, so at least three must join. Three rooms need two walls out. Now compare groups of three rooms in which each room touches another. Only A, B and C reach 1,020. Then look at each wall on your list and ask, \"Would the room still pass if this wall stayed?\" Wall 6 fails that test: without it, the room already has 1,044 square feet. A room that is not needed keeps its walls. An architect or engineer still confirms the walls before demolition.",
+    "steps": [
+      "A and C: 20 x 18 = 360 sq ft each. B: 18 x 18 = 324 sq ft. D and F: 20 x 16 = 320 sq ft each. E: 18 x 16 = 288 sq ft.",
+      "A + B + C = 360 + 324 + 360 = 1,044 sq ft, enough.",
+      "A + B + D = 360 + 324 + 320 = 1,004 sq ft, too small.",
+      "D + E + F = 320 + 288 + 320 = 928 sq ft, too small."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0509",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A publisher's director needs a private office of at least 350 square feet that can be locked. One wall will come out, and no doors will be added or moved. All walls inside the office only divide space. Every room that is not part of the director's office must still be reached without going through it. Which wall should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-publisher-office.svg",
+      "alt": "Floor plan of an office. All sizes are left to right by top to bottom. Four rooms are in a row along the top, from left to right: Room 1, 15 ft by 14 ft; Room 2, 12 ft by 14 ft; Room 3, 11 ft by 14 ft; Room 4, 16 ft by 14 ft. Below them is one open work area, 54 ft by 20 ft, with the entrance door in its bottom wall. Rooms 1, 2 and 4 each have a door to the open work area. Room 3 has one door only, and it opens into Room 2. Every wall inside the office divides space only.",
+      "width": 700,
+      "height": 466,
+      "targets": [
+        {
+          "id": "B",
+          "label": "Wall between Room 1 and Room 2",
+          "shape": {
+            "x": 204,
+            "y": 41,
+            "w": 38,
+            "h": 66
+          },
+          "rationale": "378 square feet is enough, but the only door of Room 3 opens into Room 2. Room 3 could be reached only through the private office."
+        },
+        {
+          "id": "D",
+          "label": "Wall between Room 2 and Room 3",
+          "shape": {
+            "x": 331,
+            "y": 41,
+            "w": 38,
+            "h": 66
+          },
+          "rationale": "Rooms 2 and 3 add up to only 322 square feet."
+        },
+        {
+          "id": "A",
+          "label": "Wall between Room 3 and Room 4",
+          "shape": {
+            "x": 447,
+            "y": 41,
+            "w": 38,
+            "h": 66
+          },
+          "rationale": "378 square feet is enough, and Rooms 1 and 2 keep their own doors to the work area."
+        },
+        {
+          "id": "C",
+          "label": "Wall between Room 4 and Open work area",
+          "shape": {
+            "x": 532,
+            "y": 158,
+            "w": 90,
+            "h": 40
+          },
+          "rationale": "This opens the office to the work area, so it would not be private and could not be locked."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "After the area check, test the rooms that you did not join. Put a finger on the entrance and trace the way to each one. Two pairs have the same area, 378 square feet, so the doors decide. Room 3 has only one door, and it opens into Room 2. If Rooms 1 and 2 become the director's office, everyone who needs Room 3 must walk through it. If Rooms 3 and 4 join, Rooms 1 and 2 keep their own doors to the work area. A private office that may be locked cannot be the only way out of another room. An architect or engineer still confirms the wall before demolition.",
+    "steps": [
+      "Rooms 1 + 2: 15 x 14 = 210 and 12 x 14 = 168. Together: 378 sq ft.",
+      "Rooms 2 + 3: 168 and 11 x 14 = 154. Together: 322 sq ft, too small.",
+      "Rooms 3 + 4: 154 and 16 x 14 = 224. Together: 378 sq ft."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "169",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0510",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A seafood restaurant wants a party room of at least 640 square feet with a street window. The party room must be closed off from the main dining room. Deliveries use the passage from the rear door to the kitchen, so the party room may not take in any part of it. The numbered walls only divide space. Which should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-seafood-restaurant.svg",
+      "alt": "Floor plan of a restaurant. All sizes are left to right by top to bottom. Top row, from left to right: the kitchen, 20 ft by 16 ft; Room A, 22 ft by 16 ft; Room B, 18 ft by 16 ft. The next building stands against the top wall, which has no windows. A passage, 60 ft by 6 ft, runs the full width below the top row. Its right end has the rear door. Bottom row, from left to right: the main dining room, 20 ft by 18 ft; Room C, 14 ft by 18 ft; Room D, 12 ft by 18 ft; Room E, 14 ft by 18 ft. The street is at the bottom. Every space in the bottom row has a street window, and the main dining room has the street door. Every room has a door to the passage. Wall 1 is between the main dining room and C. Wall 2 is between C and D. Wall 3 is between D and E. Wall 4 is between the passage and C. Wall 5 is between A and the passage. Wall 6 is between A and B. The numbered walls divide space only. The wall between the kitchen and Room A holds pipes.",
+      "width": 700,
+      "height": 538
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Walls 1 and 2",
+        "rationale": "This gives 828 square feet, but it joins the party room to the main dining room."
+      },
+      {
+        "id": "b",
+        "text": "Walls 2 and 3",
+        "rationale": "C, D and E give 720 square feet with street windows, and the passage and the main dining room stay as they are."
+      },
+      {
+        "id": "c",
+        "text": "Walls 4 and 5",
+        "rationale": "A, C and the passage between them give over 640 square feet, but the party room would take in part of the passage."
+      },
+      {
+        "id": "d",
+        "text": "Wall 6 only",
+        "rationale": "A and B give exactly 640 square feet, but neither room has a window."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Four needs are hidden in the text: area, window, closed off from the main dining room, passage kept separate. Write them down, then try to fail each option. Every option here reaches 640 square feet, so area alone does not help. Rooms A and B have no window, since the next building stands against that side. Joining A and C takes in the middle of the passage. Joining C and D with the main dining room breaks the need for a closed room. Rooms C, D and E pass all four tests. You need all three, because C and D have only 468 square feet, and so do D and E. An architect or engineer still confirms the walls before demolition.",
+    "steps": [
+      "Walls 1 and 2: main dining + C + D = 360 + 252 + 216 = 828 sq ft. Not closed off from the main dining room.",
+      "Walls 2 and 3: C + D + E = 252 + 216 + 252 = 720 sq ft. All four needs are met.",
+      "Walls 4 and 5: A + the part of the passage below it + C = 352 + 132 + 252 = 736 sq ft. The passage is cut.",
+      "Wall 6: A + B = 352 + 288 = 640 sq ft. No window."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0511",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "wall_removal",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A mosaic studio wants the widest possible opening between Room 1 and Room 2. The studio has no budget to move pipes, and the fire-rated wall around the stair must stay. The structural engineer says that the column stays, with 1 foot of wall kept on each side of it. No other wall has to be kept. How wide, in feet, is the widest single opening?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-mosaic-studio.svg",
+      "alt": "Floor plan with Room 1, 36 ft by 18 ft, at the top. Below it are Room 2, 28 ft by 16 ft, at the left, and an enclosed stair, 8 ft by 16 ft, at the right. All sizes are left to right by top to bottom. The line between the top and the bottom is 36 ft long and has five parts. From left to right: 5 ft of wall with pipes, 10 ft of wall that divides space only, a column 1 ft wide, 12 ft of wall that divides space only, and 8 ft of fire-rated wall along the stair. The first four parts lie between Room 1 and Room 2. The wall between Room 2 and the stair is also fire-rated. Room 1, Room 2 and the stair each have a door to the outside.",
+      "width": 700,
+      "height": 486
+    },
+    "answer": {
+      "value": 11,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "One line on a plan can be several walls in a row, so read it piece by piece. Mark the pieces that stay: pipes, column, and the fire-rated wall at the stair. Then take the 1 foot of wall beside the column off each piece that is left. The column splits the opening in two, so do not add the two parts together. An answer of 20 is the total wall that comes out, not one opening. An answer of 12 forgets the wall beside the column. Before work starts, the engineer and the architect confirm the plan on site.",
+    "steps": [
+      "Parts from left to right: pipes 5 ft, plain wall 10 ft, column 1 ft, plain wall 12 ft, fire-rated wall 8 ft. Total: 36 ft.",
+      "Left of the column: 10 - 1 = 9 ft can open.",
+      "Right of the column: 12 - 1 = 11 ft can open.",
+      "The widest single opening is 11 ft."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "228-229",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-0512",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A company that films online courses needs one training room for 24 people. It plans on 25 square feet of usable floor for each person. Paths will take 25% of the joined room, so only 75% of its floor is usable. There is no budget for structural work or for moving pipes. Which walls should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-practice-course-company.svg",
+      "alt": "Floor plan with six rooms in two rows. All sizes are left to right by top to bottom. Top row, from left to right: Room A, 18 ft by 20 ft; Room B, 20 ft by 20 ft; Room C, 22 ft by 20 ft. Bottom row, from left to right: Room D, 18 ft by 17 ft, below A; Room E, 20 ft by 17 ft, below B; Room F, 22 ft by 17 ft, below C. Wall 1, between A and B, divides space only. Wall 2, between B and C, holds pipes. Walls 3, 4 and 5, between A and D, B and E, and C and F, are bearing walls. Wall 6, between D and E, divides space only. Wall 7, between E and F, divides space only. Each room has its own door to the outside.",
+      "width": 700,
+      "height": 494
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Wall 1 only",
+        "rationale": "A and B give 760 square feet. Only 570 of that is usable, and the company needs 600."
+      },
+      {
+        "id": "b",
+        "text": "Walls 1 and 2",
+        "rationale": "A, B and C give 1,200 square feet, but Wall 2 holds pipes, and there is no budget to move them."
+      },
+      {
+        "id": "c",
+        "text": "Wall 5 only",
+        "rationale": "C and F give 814 square feet, which is enough, but Wall 5 is a bearing wall."
+      },
+      {
+        "id": "d",
+        "text": "Walls 6 and 7",
+        "rationale": "D, E and F give 1,020 square feet, 765 of it usable, and both walls only divide space."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Work backward from the people. The 600 square feet of usable floor is the net area. The room must be larger, because the paths need floor too. Paths take 25% of the whole room, so divide the net area by 0.75. Do not add 25% to 600. That gives 750, and A and B would seem large enough. With a target of 800, no pair of rooms works unless a pipe wall or a bearing wall is opened. So look for three rooms. D, E and F reach 1,020 square feet through walls that only divide space. An architect or engineer still confirms the walls before demolition.",
+    "steps": [
+      "Usable floor needed: 24 people x 25 sq ft = 600 sq ft.",
+      "Whole room needed: 600 / 0.75 = 800 sq ft.",
+      "Wall 1: A + B = 360 + 400 = 760 sq ft, too small.",
+      "Walls 6 and 7: D + E + F = 306 + 340 + 374 = 1,020 sq ft, enough.",
+      "Check: 1,020 x 0.75 = 765 sq ft usable, more than 600."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

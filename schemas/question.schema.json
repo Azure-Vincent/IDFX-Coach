@@ -55,6 +55,12 @@
       "type": "string",
       "pattern": "^VG-[0-9]{3}$"
     },
+    "topic": {
+      "enum": [
+        "wall_removal"
+      ],
+      "description": "A theme that runs across tasks. Each mock exam gets its share of every topic, and the topic can be practiced alone"
+    },
     "difficulty": {
       "enum": [
         1,
@@ -77,7 +83,7 @@
         "diagnostic",
         "mock"
       ],
-      "description": "mock items never appear outside a mock exam. later_check items appear only in a lesson's check on a later day"
+      "description": "mock items appear first in a mock exam. One that is missed there can return in Mistakes. later_check items appear only in a lesson's check on a later day"
     },
     "stem": {
       "type": "string",

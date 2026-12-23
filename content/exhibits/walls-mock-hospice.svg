@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 490" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="490" fill="#fff"/>
+<rect x="30" y="30" width="140" height="200" fill="#dfebe8"/>
+<rect x="30" y="30" width="140" height="200" fill="none" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="170" y="30" width="180" height="200" fill="#f4f6f5"/>
+<rect x="350" y="30" width="160" height="200" fill="#f4f6f5"/>
+<rect x="510" y="30" width="160" height="380" fill="#fff"/>
+<rect x="30" y="230" width="140" height="180" fill="#f4f6f5"/>
+<rect x="170" y="230" width="180" height="180" fill="#f4f6f5"/>
+<rect x="350" y="230" width="160" height="180" fill="#f4f6f5"/>
+<path d="M350 30L350 410" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M170 230L510 230" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M170 230L170 410" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M510 30L510 410" fill="none" stroke="#1d2624" stroke-width="11"/><path d="M510 30L510 410" fill="none" stroke="#fff" stroke-width="5"/>
+<path d="M170 30L670 30L670 410L30 410L30 230L170 230Z" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M170 150L170 120" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M80 410L110 410" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M170 360L170 330" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M190 230L220 230" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M350 205L350 175" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M450 410L480 410" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M580 410L610 410" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<text x="100" y="135" text-anchor="middle" font-weight="600">Garden</text>
+<text x="260" y="103" text-anchor="middle" font-weight="600">Room A</text>
+<text x="260" y="121" text-anchor="middle" font-size="14">18 x 20 ft</text>
+<text x="260" y="139" text-anchor="middle" font-size="14">360 sq ft</text>
+<text x="430" y="103" text-anchor="middle" font-weight="600">Room B</text>
+<text x="430" y="121" text-anchor="middle" font-size="14">16 x 20 ft</text>
+<text x="430" y="139" text-anchor="middle" font-size="14">320 sq ft</text>
+<text x="590" y="216" text-anchor="middle" font-weight="600">Next</text>
+<text x="590" y="234" text-anchor="middle" font-weight="600">tenant</text>
+<text x="100" y="325" text-anchor="middle" font-weight="600">Reception</text>
+<text x="260" y="313" text-anchor="middle" font-weight="600">Room C</text>
+<text x="260" y="331" text-anchor="middle" font-size="14">18 x 18 ft</text>
+<text x="260" y="349" text-anchor="middle" font-size="14">324 sq ft</text>
+<text x="430" y="313" text-anchor="middle" font-weight="600">Room D</text>
+<text x="430" y="331" text-anchor="middle" font-size="14">16 x 18 ft</text>
+<text x="430" y="349" text-anchor="middle" font-size="14">288 sq ft</text>
+<path d="M170 120A30 30 0 0 0 140 150L170 150" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M110 410A30 30 0 0 0 80 380L80 410" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M170 330A30 30 0 0 0 140 360L170 360" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M220 230A30 30 0 0 1 190 260L190 230" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M350 175A30 30 0 0 1 380 205L350 205" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M480 410A30 30 0 0 0 450 380L450 410" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M610 410A30 30 0 0 0 580 380L580 410" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="510" cy="130" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="510" y="135" text-anchor="middle" font-weight="600">1</text>
+<circle cx="430" cy="230" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="430" y="235" text-anchor="middle" font-weight="600">2</text>
+<circle cx="350" cy="320" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="350" y="325" text-anchor="middle" font-weight="600">3</text>
+<circle cx="280" cy="230" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="280" y="235" text-anchor="middle" font-weight="600">4</text>
+<circle cx="350" cy="110" r="14" fill="#fff" stroke="#1d2624" stroke-width="1.5"/><text x="350" y="115" text-anchor="middle" font-weight="600">5</text>
+<path d="M30 444H64" fill="none" stroke="#1d2624" stroke-width="7"/>
+<text x="72" y="449" font-size="14">Outside wall</text>
+<path d="M179.6 444H213.6" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="221.6" y="449" font-size="14">Divides space only</text>
+<path d="M373 444H407" fill="none" stroke="#1d2624" stroke-width="11"/><path d="M373 444H407" fill="none" stroke="#fff" stroke-width="5"/>
+<text x="415" y="449" font-size="14">Next tenant's wall</text>
+<text x="30" y="475" font-size="14">Sizes are inside the rooms. Ignore wall thickness.</text>
+</svg>

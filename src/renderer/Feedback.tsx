@@ -22,7 +22,7 @@ function reveal(result: HTMLElement, told: HTMLElement) {
   window.scrollBy(0, Math.max(0, Math.min(told.getBoundingClientRect().bottom + 16 - foot, head - top, Math.max(own, head - (top + foot) / 2))))
 }
 
-export function Feedback({ question: q, item, last, onNext, tools, children }: { question: Question; item: SessionItem; last: boolean; onNext: () => void; tools?: ReactNode; children?: ReactNode }) {
+export function Feedback({ question: q, item, last, next, blank, onNext, tools, children }: { question: Question; item: SessionItem; last: boolean; /** Words for the button, in place of the usual ones */ next?: string; /** Not answered at all */ blank?: boolean; onNext: () => void; tools?: ReactNode; children?: ReactNode }) {
   const heading = useRef<HTMLHeadingElement>(null)
   const told = useRef<HTMLParagraphElement>(null)
   // Runs when an answer is graded. On resume, the question heading takes focus and the page starts at its top afterwards.
@@ -61,12 +61,12 @@ export function Feedback({ question: q, item, last, onNext, tools, children }: {
 
   return <>
     <section className="feedback">
-      <h2 ref={heading} tabIndex={-1} className={item.correct ? 'good' : 'bad'}>{item.correct ? 'Correct' : 'Not correct'}</h2>
+      <h2 ref={heading} tabIndex={-1} className={item.correct ? 'good' : 'bad'}>{item.correct ? 'Correct' : blank ? 'Not answered' : 'Not correct'}</h2>
       {!item.correct && item.confidence === 'certain' && <p>You were certain about this one, so it is worth a careful look.</p>}
       {answer && <><h3>Right answer</h3><dl className="key"><Item row={answer} /></dl>{explanation}</>}
       {q.type === 'fill_blank' && <><h3>Right answer</h3>
         <p className="figure">{q.answer.value!.toLocaleString('en-US')} {q.answer.unit}</p>
-        {!item.correct && <p className="bad">You entered {r.text}</p>}{explanation}</>}
+        {!item.correct && !blank && <p className="bad">You entered {r.text}</p>}{explanation}</>}
       {places.length > 0 && explanation}
       {q.steps && <><h3>Step by step</h3><ol>{q.steps.map(s => <li key={s}>{s}</li>)}</ol></>}
       {others.length > 0 && <><h3>{q.type === 'hot_spot' ? 'Why not the others' : 'Why not the other options'}</h3><dl>{others.map(x => <Item key={x.key} row={x} />)}</dl></>}
@@ -82,7 +82,7 @@ export function Feedback({ question: q, item, last, onNext, tools, children }: {
     </section>
     {/* Outside the section, so that it stays at the foot of the window while the question above is read again. */}
     <div className="next">
-      <button className="primary" aria-keyshortcuts="Control+Enter" onClick={onNext}>{last ? 'Finish session' : 'Next question'}</button>
+      <button className="primary" aria-keyshortcuts="Control+Enter" onClick={onNext}>{next ?? (last ? 'Finish session' : 'Next question')}</button>
       <span className="soft small">or press Ctrl+Enter</span>
     </div>
   </>

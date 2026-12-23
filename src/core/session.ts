@@ -15,7 +15,7 @@ export function eligible(all: Question[], f?: Partial<Filters>): Question[] {
     (!f?.difficulty?.length || f.difficulty.includes(q.difficulty)))
 }
 
-const fresh = (q: Question, random = Math.random) =>
+export const fresh = (q: Question, random = Math.random) =>
   ({ questionId: q.id, revision: q.revision, response: {}, seconds: 0, ...(q.options && { optionOrder: shuffle(q.options.map(o => o.id), random) }) })
 
 /** Starts a session with exactly these questions in this order. Vignette questions should already be together. */

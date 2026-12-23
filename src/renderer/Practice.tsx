@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useRef, useState } from 'react'
 import { grade, isAnswered } from '../core/grade'
-import type { Bootstrap, Confidence, History, PracticeSession, Question, Response } from '../core/types'
+import type { Bootstrap, Confidence, History, PracticeSession, Question, Response, SessionItem } from '../core/types'
 import { Feedback } from './Feedback'
 import { ExhibitImage, QuestionInput } from './QuestionInput'
 import { QuestionTools } from './QuestionTools'
@@ -12,7 +12,7 @@ const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60))
 
 const LABEL = /^([^.:]{1,60}:)( .+)$/
 /** Stems are plain text with line breaks. Lines between the first and the last, or lines set apart by a blank line, are a list. The text itself is never changed. */
-function Stem({ text }: { text: string }) {
+export function Stem({ text }: { text: string }) {
   const lines = text.split('\n'), spaced = lines.includes('')
   const listed = lines.map((l, i) => {
     if (!l || l.endsWith(':')) return false
@@ -25,12 +25,30 @@ function Stem({ text }: { text: string }) {
   })}</>
 }
 
+/** The question with its input, beside its scenario if it has one. `items` are all the questions of the session or exam. */
+export function Stage({ data, question, item, items, top, locked, onChange, children }: { data: Bootstrap; question: Question; item: SessionItem; items: { questionId: string }[]; top: React.Ref<HTMLHeadingElement>; locked: boolean; onChange: (r: Response) => void; children?: React.ReactNode }) {
+  const vignette = data.vignettes.find(v => v.id === question.vignetteId)
+  const linked = vignette ? items.filter(i => data.questions.find(q => q.id === i.questionId)?.vignetteId === vignette.id) : []
+  return <div className={vignette ? (question.exhibit ? 'split wide' : 'split') : 'single'}>
+    {vignette && <section className="scenario" tabIndex={0} aria-label="Scenario">
+      <h2>{vignette.title}</h2>
+      {vignette.scenario.map(p => <p key={p}>{p}</p>)}
+      {vignette.exhibit && <ExhibitImage exhibit={vignette.exhibit} src={data.exhibits[vignette.exhibit.file]} />}
+    </section>}
+    <section className="question">
+      {vignette && <p className="soft">{linked.length > 1 ? `${linked.findIndex(i => i.questionId === question.id) + 1} of ${linked.length} on this scenario` : 'One question on this scenario'}</p>}
+      <h1 className="stem" ref={top} tabIndex={-1}><Stem text={question.stem} /></h1>
+      <QuestionInput key={question.id} question={question} item={item} src={question.exhibit && data.exhibits[question.exhibit.file]} locked={locked} onChange={onChange} />
+      {children}
+    </section>
+  </div>
+}
+
 interface Props { data: Bootstrap; session: PracticeSession; onSave: (s: PracticeSession) => void; onHistory: (h: History) => void; onQuestion: (q: Question) => void; onLeave: () => void; onFinish: () => void }
 
 export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave, onFinish }: Props) {
   const item = session.items[session.index]
   const question = data.questions.find(q => q.id === item?.questionId)
-  const vignette = data.vignettes.find(v => v.id === question?.vignetteId)
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   const send = useRef<HTMLButtonElement>(null)
@@ -91,7 +109,6 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
     setBusy(false)
   }
   const area = data.exam.areas.find(a => a.id === question.area)
-  const linked = vignette ? session.items.filter(i => data.questions.find(q => q.id === i.questionId)?.vignetteId === vignette.id) : []
 
   return (
     <div className="practice">
@@ -102,23 +119,12 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
         {!data.settings.hideTimer && <span className="time" role="timer" aria-label={`Time on this question ${clock(item.seconds)}`}>{clock(item.seconds)}</span>}
         <button onClick={onLeave}>Save and leave</button>
       </header>
-      <div className={vignette ? (question.exhibit ? 'split wide' : 'split') : 'single'}>
-        {vignette && <section className="scenario" tabIndex={0} aria-label="Scenario">
-          <h2>{vignette.title}</h2>
-          {vignette.scenario.map(p => <p key={p}>{p}</p>)}
-          {vignette.exhibit && <ExhibitImage exhibit={vignette.exhibit} src={data.exhibits[vignette.exhibit.file]} />}
-        </section>}
-        <section className="question">
-          {vignette && <p className="soft">{linked.length > 1 ? `${linked.indexOf(item) + 1} of ${linked.length} on this scenario` : 'One question on this scenario'}</p>}
-          <h1 className="stem" ref={top} tabIndex={-1}><Stem text={question.stem} /></h1>
-          <QuestionInput key={question.id} question={question} item={item} src={question.exhibit && data.exhibits[question.exhibit.file]} locked={answered || busy}
-            onChange={(response: Response) => update({ response })} />
-          {answered && <Feedback question={question} item={item} tools={<QuestionTools question={question} onQuestion={onQuestion} />}
-            last={session.index + 1 === session.items.length} onNext={() => onSave({ ...session, index: session.index + 1 })}>
-            {!item.correct && <CausePicker questionId={question.id} history={data.history} onHistory={onHistory} />}
-          </Feedback>}
-        </section>
-      </div>
+      <Stage data={data} question={question} item={item} items={session.items} top={top} locked={answered || busy} onChange={response => update({ response })}>
+        {answered && <Feedback question={question} item={item} tools={<QuestionTools question={question} onQuestion={onQuestion} />}
+          last={session.index + 1 === session.items.length} onNext={() => onSave({ ...session, index: session.index + 1 })}>
+          {!item.correct && <CausePicker questionId={question.id} history={data.history} onHistory={onHistory} />}
+        </Feedback>}
+      </Stage>
       {/* Outside the question, so that confidence and Submit stay in one place whatever its length. */}
       {!answered && <footer className="send">
         {error && <p role="alert" className="bad">{error}</p>}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 391" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="391" fill="#fff"/>
+<rect x="30" y="30" width="166.4" height="192" fill="#f4f6f5"/>
+<rect x="196.4" y="30" width="217.6" height="192" fill="#f4f6f5"/>
+<rect x="414" y="30" width="256" height="192" fill="#f4f6f5"/>
+<rect x="30" y="222" width="640" height="89.6" fill="#fff"/>
+<path d="M196.4 30L196.4 222" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M414 30L414 222" fill="none" stroke="#7b8984" stroke-width="12"/><path d="M414 30L414 222" fill="none" stroke="#e3e7e5" stroke-width="8"/>
+<path d="M30 222L670 222" fill="none" stroke="#1d2624" stroke-width="9" stroke-dasharray="3 3"/>
+<path d="M30 30L670 30L670 311.6L30 311.6Z" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M37.7 30L191.3 30" fill="none" stroke="#0f5c56" stroke-width="9"/><path d="M37.7 30L191.3 30" fill="none" stroke="#fff" stroke-width="5"/><path d="M37.7 30L191.3 30" fill="none" stroke="#0f5c56" stroke-width="1.5"/>
+<path d="M201.5 30L406.3 30" fill="none" stroke="#0f5c56" stroke-width="9"/><path d="M201.5 30L406.3 30" fill="none" stroke="#fff" stroke-width="5"/><path d="M201.5 30L406.3 30" fill="none" stroke="#0f5c56" stroke-width="1.5"/>
+<path d="M421.7 30L662.3 30" fill="none" stroke="#0f5c56" stroke-width="9"/><path d="M421.7 30L662.3 30" fill="none" stroke="#fff" stroke-width="5"/><path d="M421.7 30L662.3 30" fill="none" stroke="#0f5c56" stroke-width="1.5"/>
+<path d="M68.4 222L106.8 222" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M337.2 222L375.6 222" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M593.2 222L631.6 222" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<path d="M30 292.4L30 254" stroke="#f4f6f5" stroke-width="9.5" fill="none"/>
+<text x="113.2" y="122" text-anchor="middle" font-weight="600">Room 1</text>
+<text x="113.2" y="140" text-anchor="middle" font-size="14">13 x 15 ft</text>
+<text x="305.2" y="122" text-anchor="middle" font-weight="600">Room 2</text>
+<text x="305.2" y="140" text-anchor="middle" font-size="14">17 x 15 ft</text>
+<text x="542" y="122" text-anchor="middle" font-weight="600">Room 3</text>
+<text x="542" y="140" text-anchor="middle" font-size="14">20 x 15 ft</text>
+<text x="350" y="271.8" text-anchor="middle" font-weight="600">Hall</text>
+<path d="M106.8 222A38.4 38.4 0 0 0 68.4 183.6L68.4 222" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M375.6 222A38.4 38.4 0 0 0 337.2 183.6L337.2 222" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M631.6 222A38.4 38.4 0 0 0 593.2 183.6L593.2 222" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M30 254A38.4 38.4 0 0 1 68.4 292.4L30 292.4" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M30 345.6H64" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="72" y="350.6" font-size="14">Divides space only</text>
+<path d="M223.4 345.6H257.4" fill="none" stroke="#7b8984" stroke-width="12"/><path d="M223.4 345.6H257.4" fill="none" stroke="#e3e7e5" stroke-width="8"/>
+<text x="265.4" y="350.6" font-size="14">Holds pipes</text>
+<path d="M365.7 345.6H399.7" fill="none" stroke="#1d2624" stroke-width="9" stroke-dasharray="3 3"/>
+<text x="407.7" y="350.6" font-size="14">Fire-rated</text>
+<path d="M500.7 345.6H534.7" fill="none" stroke="#0f5c56" stroke-width="9"/><path d="M500.7 345.6H534.7" fill="none" stroke="#fff" stroke-width="5"/><path d="M500.7 345.6H534.7" fill="none" stroke="#0f5c56" stroke-width="1.5"/>
+<text x="542.7" y="350.6" font-size="14">Window</text>
+<text x="30" y="376.6" font-size="14">Sizes are inside the rooms. Ignore wall thickness.</text>
+</svg>

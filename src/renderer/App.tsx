@@ -1,22 +1,25 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Bootstrap, History, Mode, PracticeSession, Question, Settings } from '../core/types'
+import type { Bootstrap, History, MockExam, Mode, PracticeSession, Question, Settings } from '../core/types'
 import { counts } from '../core/cards'
 import { localDay } from '../core/dates'
 import { sizeForKey } from '../core/display'
 import { openMistakes, retest } from '../core/mistakes'
+import { leave as leaveMock, refit } from '../core/mock'
 import { Home } from './Home'
+import { MockRun } from './MockRun'
 import { Practice } from './Practice'
 import type { ViewId, ViewProps } from './view'
 import { CardsView } from './views/CardsView'
 import { LessonsView } from './views/LessonsView'
 import { MistakesView } from './views/MistakesView'
+import { MockView } from './views/MockView'
 import { SettingsView } from './views/SettingsView'
 import { TodayView } from './views/TodayView'
 import { WeakView } from './views/WeakView'
 
 const NAV: [ViewId, string, (p: ViewProps) => React.ReactNode][] = [
   ['today', 'Today', p => <Today {...p} />], ['lessons', 'Lessons', p => <LessonsView {...p} />], ['practice', 'Practice', p => <Home {...p} />],
-  ['weak', 'Weak spots', p => <WeakView {...p} />], ['cards', 'Flashcards', p => <CardsView {...p} />], ['mistakes', 'Mistakes', p => <MistakesView {...p} />], ['settings', 'Settings', p => <SettingsView {...p} />]]
+  ['weak', 'Weak spots', p => <WeakView {...p} />], ['cards', 'Flashcards', p => <CardsView {...p} />], ['mistakes', 'Mistakes', p => <MistakesView {...p} />], ['mock', 'Mock exam', p => <MockView {...p} />], ['settings', 'Settings', p => <SettingsView {...p} />]]
 function Today(p: ViewProps) {
   const now = new Date(), cards = counts(p.data.flashcards.filter(f => f.status === 'verified'), p.data.history, now, undefined, undefined, p.data.settings.testDate)
   return <TodayView {...p} dueCards={cards.due + cards.learning + cards.new} dueMistakes={retest(openMistakes(p.data.questions, p.data.history, localDay(now))).length} />
@@ -30,6 +33,7 @@ export function App() {
   const [unsaved, setUnsaved] = useState(false)
   const [{ view, param }, setView] = useState<{ view: ViewId; param?: string }>({ view: 'today' })
   const [running, setRunning] = useState<Mode | null>(null)
+  const [sitting, setSitting] = useState(false)
   // The newest state, kept outside React so that a retry never writes an older one.
   const latest = useRef<Bootstrap | null>(null)
   const change = (part: (d: Bootstrap) => Partial<Bootstrap>) => { if (latest.current) setData(latest.current = { ...latest.current, ...part(latest.current) }) }
@@ -51,10 +55,14 @@ export function App() {
     if (!unsaved) return
     let t = setTimeout(retry, 1000), over = false
     async function retry() {
+      const stored = latest.current
       try {
         await window.idfx.saveSettings(latest.current!.settings)
         for (const m of Object.keys(HOME) as Mode[]) await window.idfx.saveSession(m, latest.current!.sessions[m] ?? null)
-        if (!over) setUnsaved(false)
+        if (latest.current!.mock) await window.idfx.saveMock(latest.current!.mock)
+        // Something newer may have failed in the meantime.
+        if (!over && latest.current !== stored) t = setTimeout(retry, 200)
+        else if (!over) setUnsaved(false)
       } catch { if (!over) t = setTimeout(retry, 1000) }
     }
     return () => { over = true; clearTimeout(t) }
@@ -90,16 +98,27 @@ export function App() {
     change(d => ({ sessions: { ...d.sessions, [mode]: s ?? undefined } }))
     track(window.idfx.saveSession(mode, s))
   }
+  const saveMock = (mock: MockExam) => { change(() => ({ mock })); track(window.idfx.saveMock(mock)) }
   const go = (v: ViewId, p?: string) => { setView({ view: v, param: p }); setRunning(null); window.scrollTo(0, 0); requestAnimationFrame(() => main.current?.focus({ preventScroll: true })) }
   const open = (mode: Mode) => { setView(v => ({ view: HOME[mode], param: v.view === HOME[mode] ? v.param : undefined })); setRunning(mode) }
   const props: ViewProps = {
     data, param, go,
     start: s => { save(s.mode, s); open(s.mode) },
     resume: open,
+    sit: e => { saveMock(e); setSitting(true) },
     onHistory: (history: History) => change(() => ({ history })),
-    onQuestion: (q: Question) => change(d => ({ questions: d.questions.map(x => x.id === q.id ? q : x) })),
+    onQuestion: (q: Question) => change(d => {
+      const questions = d.questions.map(x => x.id === q.id ? q : x)
+      return { questions, ...(d.mock && { mock: refit(d.mock, new Map(questions.map(x => [x.id, x]))) }) }
+    }),
     onSettings: saveSettings
   }
+  // The exam takes the whole window: no other section can be opened while its clock runs.
+  if (sitting && data.mock) return <div className="app solo"><main ref={main} tabIndex={-1}>
+    {unsaved && <p role="alert" className="alert">Your latest change is not saved yet. IDFX Coach will keep trying. Close any backup or sync tool that may be using its files.</p>}
+    <MockRun key={data.mock.id} data={data} exam={data.mock} onSave={saveMock} onLeave={e => { saveMock(leaveMock(e)); setSitting(false); go('mock') }}
+      onDone={(history, id) => { change(() => ({ history, mock: undefined })); setSitting(false); go('mock', id) }} />
+  </main><p role="status" className="sr">{said}</p></div>
   const session = running && data.sessions[running]
   const leave = () => go(HOME[running!], session?.lessonId ?? param)
 

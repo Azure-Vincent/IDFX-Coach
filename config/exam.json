@@ -42,9 +42,9 @@
     "NFPA"
   ],
   "bank": {
-    "mockReserved": 345,
-    "practiceOnly": 115,
-    "total": 460
+    "mockReserved": 354,
+    "practiceOnly": 127,
+    "total": 481
   },
   "areas": [
     {

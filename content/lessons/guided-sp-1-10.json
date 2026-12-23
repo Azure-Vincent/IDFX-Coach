@@ -1,0 +1,231 @@
+[
+  {
+    "id": "L-SP.1.10",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "title": "Which walls come out?",
+    "minutes": 10,
+    "why": "A florist school needs one workroom of 600 square feet. The plan takes out the wall that is easiest to break, and the joined room comes to 540. The rooms on the other side of the plan would have given 620, but nobody added them up. The money for demolition is spent, and the class still does not fit.",
+    "bigIdea": "Find the rooms that must join, and then take out only the walls between them that can go.",
+    "newTerms": [],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.2.1",
+        "reason": "It teaches how to tell a wall that holds weight from a wall that only divides space. This lesson uses that skill."
+      },
+      {
+        "lessonId": "L-SP.1.1",
+        "reason": "It teaches why fixed parts come first, and what \"fixed\" really means."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Step 1: Read what the client needs",
+        "markdown": "To make one long table from several small ones, you first ask how many people are coming. Only then do you choose which tables to push together.\n\nWalls work the same way. Before you look at any wall, write down the need:\n\n- the area, in square feet\n- the least width or length, if there is one\n- the links, such as a window or an entrance\n- the rooms that must stay as they are"
+      },
+      {
+        "heading": "Step 2: Read the key",
+        "markdown": "The key tells you what each wall does. Never guess from how thick the line looks.\n\n- **[[bearing-wall|Bearing wall]]:** it carries weight. Opening it takes an engineer, a new beam and money.\n- **Wall with pipes:** the pipes must move first.\n- **[[fire-resistance-rating|Fire-rated]] wall:** it is built to hold back fire for a set time. The rating must not be lost.\n- **[[nonbearing-partition|Nonbearing partition]]:** it does not hold up the building. If it also has no pipes and no fire rating, it only divides space, and it is the first choice to remove.\n- **Wall shared with another tenant:** the space beyond it is not your client's, so leave it alone.\n\nOne wall can do two jobs, so check for each. Bearing, pipe and fire-rated walls are hard to change, but not always impossible. Look for the sentence that rules them out, such as \"no structural work.\""
+      },
+      {
+        "heading": "Step 3: Find the rooms that must join",
+        "markdown": "Multiply length by width for each room. Then add the areas of rooms that share a wall, and compare the total with the need.\n\nCount rooms, not walls. Two rooms join when one wall goes. Three rooms in a row need two walls gone. Two walls in different parts of the plan give you two medium rooms, not one large one."
+      },
+      {
+        "heading": "Step 4: Take out only the walls between them",
+        "markdown": "Mark the fewest walls that give the space. Each extra wall costs money, makes waste and takes away a room that someone may use. On many drawings, dashed lines mark walls to be removed. Here, thick black dashes mean a fire-rated wall that stays, so read the key."
+      },
+      {
+        "heading": "Step 5: Test the result",
+        "markdown": "**The new room.** Enough area can still be the wrong shape. A room of 10 by 50 feet has 500 square feet, but a circle of chairs 16 feet wide will not fit. In an L-shaped room, check the largest rectangle, not only the total. Try each rectangle that fits: one across both rooms, using the smaller depth, and one in the deeper room alone. For example, a room 10 wide and 20 deep joins one 10 wide and 12 deep. Across both: 20 × 12 = 240. Deeper room alone: 10 × 20 = 200. Keep 240.\n\n**The rooms around it.** Does each one still have a door? Can people reach it, and leave it, without crossing someone's private room? The 2021 International Building Code (IBC) does not allow a way out through a room that can be locked against the people leaving. Do people who work there all day still have daylight?\n\nLast, have an architect or engineer confirm every wall before anyone cuts."
+      }
+    ],
+    "picture": {
+      "caption": "Four numbered walls stand between rooms. Only one of them gives the library the room it needs. The example works through them.",
+      "exhibit": {
+        "file": "exhibits/walls-lesson-library.svg",
+        "width": 700,
+        "height": 507,
+        "alt": "Plan of a library branch, 60 feet wide and 38 feet deep. A hall 6 feet wide runs from top to bottom, with an outside door at each end and a fire-rated wall on each side. Left of the hall, from top to bottom: study room, 24 by 12 feet; magazine room, 24 by 14 feet; craft room with sinks, 24 by 12 feet. Right of the hall, from top to bottom: computer room, 30 by 9 feet; homework room, 30 by 9 feet; staff room, 30 by 20 feet. Every room has its own door to the hall and a window in the outside wall. Wall 1, between the study room and the magazine room, only divides space. Wall 2, between the magazine room and the craft room, has pipes in it. Wall 3, between the computer room and the homework room, only divides space. Wall 4, between the homework room and the staff room, is a bearing wall. Sizes are inside the rooms, and the thickness of the walls is ignored."
+      }
+    },
+    "example": {
+      "situation": "The library branch in the drawing wants a story room for families. It needs at least 560 square feet, and at least 18 feet in each direction for a wide circle of cushions. The staff room must stay. The budget covers no structural work and no moving of pipes, and the fire-rated walls stay. Which wall comes out?",
+      "steps": [
+        {
+          "do": "Write the need: 560 square feet, 18 feet each way. The staff room stays.",
+          "why": "Every pair of rooms will be tested against the same list."
+        },
+        {
+          "do": "Read the key. Wall 2 has pipes, wall 4 is a bearing wall, and the hall walls are fire-rated.",
+          "why": "The budget and the brief rule all of them out. Walls 1 and 3 only divide space."
+        },
+        {
+          "do": "Wall 3: computer room 30 × 9 = 270, homework room 30 × 9 = 270. Together 540 square feet.",
+          "why": "The need is 560. It is only 20 short, but short is short."
+        },
+        {
+          "do": "Wall 1: study room 24 × 12 = 288, magazine room 24 × 14 = 336. Together 624 square feet.",
+          "why": "This passes the area test, with 64 square feet to spare."
+        },
+        {
+          "do": "Check the shape: 24 feet wide, and 12 + 14 = 26 feet long.",
+          "why": "Both are more than 18 feet, and the room is a plain rectangle."
+        },
+        {
+          "do": "Check the neighbors. Every room that stays has its own door to the hall.",
+          "why": "Nobody has to cross the story room to reach another room or to leave."
+        }
+      ],
+      "result": "Take out wall 1 and nothing else. Mark it with a dashed line, and ask an architect or engineer to confirm it before demolition. Tell the client that the study room and the magazine room are the price of the story room, so their uses need a new place."
+    },
+    "tryIt": {
+      "problem": "A toy maker wants one large workshop for wooden trains. It needs at least 800 square feet. Five rooms stand in one line, from the front of the building to the back. Every room is 24 feet wide. Their lengths are:\n\n- Painting: 8 feet\n- Gluing: 10 feet\n- Sewing: 12 feet\n- Packing: 14 feet\n- Office: 10 feet\n\nWall 1 stands between Painting and Gluing, wall 2 between Gluing and Sewing, wall 3 between Sewing and Packing, and wall 4 between Packing and Office. Walls 1, 2 and 3 only divide space. Wall 4 is a bearing wall, and the lease allows no structural work. Each room has its own door to a side corridor. Sizes are inside the rooms, and you can ignore the thickness of the walls. Which walls come out?",
+      "hints": [
+        "Work out the area of each room. Which two rooms are the largest neighbors, and do they reach the need?",
+        "If two rooms are not enough, how many walls must go to join three?",
+        "There are three ways to pick three rooms in a row. Test each one for area, and then for the wall types."
+      ],
+      "solution": [
+        "**Areas:** Painting 24 × 8 = 192. Gluing 24 × 10 = 240. Sewing 24 × 12 = 288. Packing 24 × 14 = 336. Office 24 × 10 = 240.",
+        "**Two rooms:** the largest pair is Sewing and Packing, 288 + 336 = 624. That is not enough, so three rooms must join.",
+        "**Painting, Gluing and Sewing:** 192 + 240 + 288 = 720. Too small.",
+        "**Gluing, Sewing and Packing:** 240 + 288 + 336 = 864. Enough, and walls 2 and 3 only divide space.",
+        "**Sewing, Packing and Office:** 288 + 336 + 240 = 864. Enough, but wall 4 is a bearing wall and the lease rules it out.",
+        "**Test:** the new room is 24 feet by 36 feet, one rectangle. Painting and Office keep their own doors."
+      ],
+      "answer": "Walls 2 and 3 come out. They join Gluing, Sewing and Packing into 864 square feet. Wall 1 could go too, but the client does not need it, and Painting would be lost."
+    },
+    "exam": {
+      "tested": "You may be given a plan with a key and a client's need, and asked which wall or walls to remove. You may also be asked for the area of the joined room, or for the problem with someone else's proposal.",
+      "clues": [
+        "\"At least\" with square feet: add up the rooms before you look at the walls.",
+        "\"Clear width\" or \"in each direction\": check the shape as well as the area.",
+        "\"No structural work\" or \"pipes stay\": mark those walls as staying when you read the key, before you add up rooms.",
+        "\"Remains\" or \"stays in use\": check that room's door and its path."
+      ],
+      "trap": "Choosing the pair of rooms with the largest total. It may cross a wall that must stay, be too narrow, or cut off the room next door.",
+      "memorize": "The five steps: need, key, rooms, walls, test.",
+      "lookUp": "Nothing here needs a code table. Take room sizes and wall types from the plan and its key, and take limits from the question."
+    },
+    "takeaways": [
+      "Work out which rooms must join before you choose a wall.",
+      "Take out the fewest walls that give the space, and leave the ones that the key or the client rules out.",
+      "Test the shape of the new room, and then the doors and paths of the rooms that stay."
+    ],
+    "simpler": "Think of an ice cube tray. You want one big block of ice, so you cut away the thin plastic between some of the cups.\n\nFirst you decide how big the block must be. Then you count cups: two next to each other, or three? Now you know which strips of plastic to cut. A strip at the other end of the tray does nothing for you, however easy it is to cut.\n\nSome strips keep the tray stiff, so you leave those alone. If the block you want lies across one of them, choose other cups.\n\nBefore you cut, look at the shape. Three cups in a row give a long bar. Three cups around a corner give a hook, and a hook will not fit in a round glass.",
+    "another": {
+      "situation": "A physiotherapy clinic wants a larger exercise room, with at least 530 square feet and one straight walking lane 26 feet long. The present room is 18 feet from east to west and 20 feet from north to south. An office lies to the north, 18 feet wide and 10 feet deep. A waiting area lies to the east, 10 feet wide and 20 feet deep, with its own door to the entrance hall. Both walls only divide space, and both spaces can be given up. Beyond the waiting area is a counseling room. Its only door opens into the waiting area, and private talks go on there all day. Sketch it: exercise room in the middle, office above, waiting area to the right, counseling to the right of that. Which wall comes out?",
+      "steps": [
+        {
+          "do": "Add up the north side: 18 × 20 = 360, and 18 × 10 = 180. Together 540 square feet.",
+          "why": "The need is 530, so this passes."
+        },
+        {
+          "do": "Add up the east side: 360, and 10 × 20 = 200. Together 560 square feet.",
+          "why": "This passes too, so area alone cannot decide."
+        },
+        {
+          "do": "Check the lane. North gives a room 20 + 10 = 30 feet long. East gives one 18 + 10 = 28 feet long.",
+          "why": "Both have room for 26 feet in a straight line."
+        },
+        {
+          "do": "Look at the rooms that stay. With the east wall gone, everyone going to counseling would cross the exercise room.",
+          "why": "That is not private, and people would walk across the lane. The north side leaves counseling as it is."
+        },
+        {
+          "do": "Ask whether both walls should go.",
+          "why": "The need is met with one. Two would give an L-shaped room and lose a second room for no reason."
+        }
+      ],
+      "result": "Take out the north wall, after an architect or engineer has confirmed it. The east side offers 20 more square feet, but it spoils a room that nobody asked to change. When two joins pass on area and shape, the rooms that stay can decide."
+    },
+    "checkQuestionIds": [
+      "SP-4001",
+      "SP-4002",
+      "SP-4003"
+    ],
+    "laterCheckIds": [
+      "SP-4004",
+      "SP-4005",
+      "SP-4006"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1016.2, item 3",
+        "statement": "A path to an exit may not go through a room that can be locked so that people cannot get out.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-31",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Types of Fire-Resistance-Rated Partitions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Demolition Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1016.2, printed page 10-31",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

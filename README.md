@@ -2,7 +2,7 @@
 
 An offline Windows 10/11 study app for the NCIDQ Interior Design Fundamentals Exam (IDFX). No account, no telemetry, no network access.
 
-**Status: stage 4 of 6.** Sixty-nine short lessons (51 passed review, 18 corrected and held), a 30-question diagnostic, practice, weak spots, flashcards, the mistake log, and the Today dashboard and weekly plan work. Practice uses only questions checked against a named source. The questions for mock exams are written but kept apart until mock exams arrive in stage 5, along with the code tools. The 38 stage 2 samples were never verified, so the app no longer shows them.
+**Status: stage 5 of 6, partly done.** Mock exams work. Code Lab, Plan Reading and Code Lookup do not exist yet. Seventy short lessons (52 passed review, 18 corrected and held), a 30-question diagnostic, practice, weak spots, flashcards, the mistake log, and the Today dashboard and weekly plan work. Practice uses only questions checked against a named source. Mock questions appear first in a mock exam. One that you miss can come back in Mistakes. The 38 stage 2 samples were never verified, so the app no longer shows them.
 
 Not affiliated with CIDQ. No question here is, or claims to be, a real exam item.
 
@@ -10,11 +10,19 @@ Not affiliated with CIDQ. No question here is, or claims to be, a real exam item
 
 1. On GitHub, open **Actions**, then the latest **Windows build** run.
 2. Under **Artifacts**, download **IDFX-Coach-Windows** and unzip it.
-3. Run `IDFX-Coach-Setup-0.6.0.exe`. It installs for your Windows user only.
+3. Run `IDFX-Coach-Setup-0.7.0.exe`. It installs for your Windows user only.
 
 The installer is not code-signed, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**, only if you downloaded it from this repository.
 
 Your progress is stored in `%APPDATA%\IDFX Coach\progress.db`. Uninstalling the app keeps that file.
+
+## Mock exams
+
+There are enough questions for three exams without a repeat. Each has 115 questions, 100 of them scored in the exact blueprint shares, and 3 hours. You see no answers until the end. A break locks every question that you have opened and the clock keeps running, which follows CIDQ's published rules. Leaving the exam stops the clock, unlike the real one, so the result says how often you left. Closing the app counts as leaving. If the app or the computer crashes, you continue where you were.
+
+The result is a share of right answers. It is not a scaled score and not a prediction. The real exam supplies some code text on screen; this app does not do that yet.
+
+**Which walls come out?** on the Practice screen trains one skill: reading a floor plan to find the walls to remove. Every plan is original.
 
 ## Report or edit a question
 
@@ -34,6 +42,7 @@ Needs Node.js 22 or later.
 | `npm run build` then `npm run test:study` | Drive the study features: schedule, diagnostic, lesson and check, mistake log, flashcards, weak spots, restart |
 | `npm run build` then `npm run test:tour` | Open all nine-part lessons and try every glossary word, picture, button and link |
 | `npm run build` then `npm run test:lessons` | Nine-part lesson: glossary words, simpler text, hints, flag, quick check, later check on another day |
+| `npm run build` then `npm run test:mock` | Sit a mock exam: all question types, flags, calculator, crash, break, leaving, results, time running out |
 | `npm run build` then `npm run test:faults` | Locked progress file, midnight, stray keys, focus |
 | `npm run dist:win` | Build the Windows installer (run on Windows) |
 
@@ -41,6 +50,7 @@ Needs Node.js 22 or later.
 
 - `config/exam.json`: exam format, blueprint weights and tasks
 - `content/`: questions, scenarios and drawings, separate from app code
+- `content/mock-clashes.json`: groups of questions that must not share a mock exam, because one helps to answer another
 - `schemas/`: the rules content must pass
 - `src/core`: scoring and session logic; `src/main`: database and window; `src/renderer`: screens
 - `docs/stage-1/`: [source report](docs/stage-1/source-report.md), [architecture](docs/stage-1/architecture.md), wireframes

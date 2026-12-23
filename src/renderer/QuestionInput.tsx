@@ -59,7 +59,7 @@ export function QuestionInput({ question: q, item, src, locked, onChange }: Prop
       <ExhibitImage exhibit={e} src={src}>{e.targets!.map(t =>
         <button key={t.id} type="button" className={`zone${roomy(e, t) ? ' see' : ''}${mark(t.id === q.answer.targetId, t.id === r.targetId)}`} style={at(e, t)} aria-pressed={r.targetId === t.id} aria-label={t.label + (word(t) && `, ${word(t).toLowerCase()}`)} disabled={locked}
           onClick={() => onChange({ targetId: t.id })}><span aria-hidden="true">{t.id}</span></button>)}<Tags e={e} word={word} /></ExhibitImage>
-      <p className="say" role="status">{graded ? (item.correct ? `Right: ${label(r.targetId)}.` : `You chose ${label(r.targetId)}. Right answer: ${label(q.answer.targetId)}.`)
+      <p className="say" role="status">{graded ? (item.correct ? `Right: ${label(r.targetId)}.` : !r.targetId ? `You did not answer. Right answer: ${label(q.answer.targetId)}.` : `You chose ${label(r.targetId)}. Right answer: ${label(q.answer.targetId)}.`)
         : r.targetId ? `${label(r.targetId)} selected.` : 'Select one zone. With the keyboard, press Tab to move and Enter to select.'}</p></>
   }
 

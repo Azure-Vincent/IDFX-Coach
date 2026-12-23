@@ -47,7 +47,7 @@ There is one lesson for each blueprint task. Fifteen are verified against their 
 | Life-cycle cost | PD.2, FF.1 | FF.1.5 |
 | Human factors | PR.3, SP.1, FF.2 | PR.3.2 (idea), SP.1.7 and FF.2.3 (use) |
 
-## 2. Lesson map: 69 lessons
+## 2. Lesson map: 70 lessons
 
 Each lesson has one main idea and takes 5 to 10 minutes. The share of lessons follows the exam weights.
 
@@ -56,7 +56,7 @@ Each lesson has one main idea and takes 5 to 10 minutes. The share of lessons fo
 | Existing Conditions | 14% | 9 | 13% |
 | Pre-Design | 15% | 11 | 16% |
 | Programming | 16% | 11 | 16% |
-| Space Planning | 19% | 13 | 19% |
+| Space Planning | 19% | 14 | 20% |
 | Preliminary FF&E and Finishes | 16% | 11 | 16% |
 | Schematics | 20% | 14 | 20% |
 
@@ -121,6 +121,7 @@ Each lesson has one main idea and takes 5 to 10 minutes. The share of lessons fo
 | SP.1.7 | Clearances for real bodies | Leave space for the person as well as the furniture | PR.3.2 |
 | SP.1.8 | Accessible routes and turning space | One term can have two sizes, depending on the standard | SP.1.7, PD.1.4 |
 | SP.1.9 | Compare two test fits | Judge layouts by the same criteria | SP.1.4, SP.1.5 |
+| SP.1.10 | Which walls come out? | Find the rooms that must join, then remove only the walls between them that can go | SP.1.1, EC.2.1 |
 | SP.2.1 | Choose drawings that carry the intent | Each drawing answers one kind of question | |
 | SP.2.2 | Graphic standards | Line, symbol and scale mean the same to everyone | SP.2.1 |
 | SP.2.3 | Read a reflected ceiling plan | The ceiling is drawn as if seen in a mirror on the floor | SP.2.2 |
@@ -163,8 +164,8 @@ Each lesson has one main idea and takes 5 to 10 minutes. The share of lessons fo
 
 ## 3. How big this is
 
-- 69 lessons at about 9 minutes each is roughly 10 hours of reading and practice.
-- Each lesson has 3 quick-check questions and 3 different questions for the later day. That is 414 questions, 6 of them already written for the pilot. The 48 existing check questions are reused where they fit.
+- 70 lessons at about 9 minutes each is roughly 10 hours of reading and practice.
+- Each lesson has 3 quick-check questions and 3 different questions for the later day. That is 420 questions, 6 of them already written for the pilot. The 48 existing check questions are reused where they fit.
 - The old lesson for a task stays in the app until all of its replacements pass review.
 
 ## 4. Known gaps before writing starts

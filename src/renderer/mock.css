@@ -1,0 +1,27 @@
+/* MockRun.tsx, Calculator.tsx and views/MockView.tsx */
+.app.solo{grid-template-columns:minmax(0,1fr)}.solo .alert{left:0}
+.sitting .top .time{margin-left:auto;min-width:6.5rem;color:var(--ink);font-weight:600}.sitting .top button{margin-left:0}
+/* The same bar as in practice, with the way back on one side and the way on at the other. */
+.send.turn{display:flex;flex-wrap:wrap;gap:var(--s3)}.send.turn .primary{margin:0 0 0 auto;min-width:9rem}
+.flagger[aria-pressed=true]{background:var(--tint);border-color:var(--accent);font-weight:600}
+
+.grid{list-style:none;padding:0;max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(4.75rem,1fr));gap:var(--s2)}.grid li+li{margin:0}
+.grid button{width:100%;padding:.4rem .25rem;line-height:1.35;font-variant-numeric:tabular-nums}.grid button span:not(.sr){display:block;font-size:var(--t-small);color:var(--soft)}.grid .given-answer:enabled{background:var(--tint);border-color:var(--accent)}.grid .given-answer:enabled span{color:var(--ink)}
+
+.ask{width:min(92vw,32rem);padding:var(--s5)}.ask .actions{margin-top:var(--s5)}
+.calculator{position:fixed;z-index:3;right:var(--edge-space);top:calc(var(--bar) + var(--s3));width:16.5rem;padding:var(--s3);background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);box-shadow:0 6px 24px rgb(0 0 0/.2)}
+.calculator output{display:block;text-align:right;font-size:var(--t-lead);font-variant-numeric:tabular-nums;padding:var(--s2) var(--s3);margin-bottom:var(--s2);border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);overflow:hidden}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s1);margin-bottom:var(--s2)}.keys button{padding:.4rem 0}.keys .wide{grid-column:span 2}.keys [aria-pressed=true]{background:var(--tint);border-color:var(--accent)}
+
+.mock .review{list-style:none;padding:0;max-width:none}.mock .review li+li{margin:0}
+.review .row{display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;gap:var(--s3);width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:var(--s3) var(--s2)}
+.review .text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.next-steps{list-style:none;padding:0}
+
+@media(max-width:1120px){.practice.sitting .top{display:flex;padding-block:.55rem}.sitting .top .time{margin-left:auto}}
+@media(max-width:800px),(max-height:520px){
+  .practice.sitting .top{gap:var(--s1) var(--s2)}.sitting .top .count{flex:1 1 auto}.sitting .top .time{min-width:0}
+  .send.turn{padding-block:var(--s3) var(--s5)}.send.turn .primary{margin-top:0}
+  .calculator{top:auto;bottom:var(--s3);right:var(--s3);max-height:calc(100vh - 2*var(--s3));overflow:auto}
+}
+.sitting .show{margin-top:var(--s5)}

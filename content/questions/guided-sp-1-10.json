@@ -1,0 +1,432 @@
+[
+  {
+    "id": "SP-4001",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A sign language school wants one classroom of at least 500 square feet, made from smaller rooms. The designer has written down the need and has read the key to see what each wall does. What should the designer do NEXT?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add up neighboring rooms to see which ones reach 500 square feet",
+        "rationale": "The rooms come before the walls, because they show which walls are worth removing."
+      },
+      {
+        "id": "b",
+        "text": "Mark every wall that only divides space, and plan to remove them all",
+        "rationale": "Being able to go is not a reason to go. Each extra wall costs money and loses a room."
+      },
+      {
+        "id": "c",
+        "text": "Pick the shortest wall on the plan, because it will cost the least",
+        "rationale": "A short wall may join two rooms that are still too small together."
+      },
+      {
+        "id": "d",
+        "text": "Sketch the desks and the screen, and see which walls are in the way",
+        "rationale": "The layout comes later. Nobody knows yet where the room will be."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The need and the wall types are known, so the next step is to find the rooms. Multiply length by width for each one, add up neighbors, and compare with 500 square feet. The rooms then tell you which walls matter. If you choose a wall first, you can pay for demolition and still miss the area.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4002",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "hot_spot",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "An upholstery school needs one teaching room of at least 550 square feet. Only one wall may come out. The budget covers no structural work and no moving of pipes, and the fire-rated walls must stay. Which wall should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-lesson-upholstery.svg",
+      "width": 700,
+      "height": 507,
+      "alt": "Plan, 60 feet wide and 38 feet deep. A corridor 6 feet wide runs from left to right through the middle, with an outside door at each end and a fire-rated wall on each side. Above it, from left to right: Room 1, 14 by 18 feet; Room 2, 14 by 18 feet; Room 3, 16 by 18 feet; Room 4, 16 by 18 feet. Below it, from left to right: Room 5, 18 by 14 feet; Room 6, 22 by 14 feet; Room 7, 20 by 14 feet. The walls between Rooms 1 and 2, Rooms 2 and 3, and Rooms 6 and 7 only divide space. The wall between Rooms 3 and 4 is a bearing wall. The wall between Rooms 5 and 6 has pipes in it. Every room has a door to the corridor and a window. Sizes are inside the rooms, and the thickness of the walls is ignored.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Wall between Rooms 1 and 2",
+          "shape": {
+            "x": 167,
+            "y": 66,
+            "w": 46,
+            "h": 60
+          },
+          "rationale": "Rooms 1 and 2 give 252 + 252 = 504 square feet. That is 46 short."
+        },
+        {
+          "id": "B",
+          "label": "Wall between Rooms 2 and 3",
+          "shape": {
+            "x": 307,
+            "y": 66,
+            "w": 46,
+            "h": 60
+          },
+          "rationale": "Rooms 2 and 3 give 252 + 288 = 540 square feet. That is close, but 10 short."
+        },
+        {
+          "id": "C",
+          "label": "Wall between Rooms 3 and 4",
+          "shape": {
+            "x": 467,
+            "y": 66,
+            "w": 46,
+            "h": 60
+          },
+          "rationale": "Rooms 3 and 4 give 576 square feet, but this is a bearing wall and the budget covers no structural work."
+        },
+        {
+          "id": "D",
+          "label": "Wall between Rooms 5 and 6",
+          "shape": {
+            "x": 207,
+            "y": 304,
+            "w": 46,
+            "h": 60
+          },
+          "rationale": "Rooms 5 and 6 give 560 square feet, but this wall has pipes and the budget does not cover moving them."
+        },
+        {
+          "id": "E",
+          "label": "Wall between Rooms 6 and 7",
+          "shape": {
+            "x": 427,
+            "y": 304,
+            "w": 46,
+            "h": 60
+          },
+          "rationale": "Rooms 6 and 7 give 308 + 280 = 588 square feet, and this wall only divides space."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "E"
+    },
+    "explanation": "Rooms 6 and 7 give 22 × 14 + 20 × 14 = 308 + 280 = 588 square feet, and the wall between them only divides space. Rooms 5 and 6 (560) and Rooms 3 and 4 (576) are also large enough, but one wall has pipes and the other is a bearing wall. Rooms 1 and 2 (504) and Rooms 2 and 3 (540) fall short. Rooms 1 to 5 keep their own doors. An architect or engineer still confirms the wall before demolition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4003",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A drum school wants to turn two rooms into one. The players sit in a ring. With space to walk behind the chairs, the ring needs a clear circle 22 feet across. The room also needs at least 500 square feet. The pipes and the fire-rated walls must stay. Which wall is the BEST one to take out?",
+    "exhibit": {
+      "file": "exhibits/walls-lesson-drums.svg",
+      "width": 700,
+      "height": 540,
+      "alt": "Plan, 60 feet wide and 44 feet deep. A corridor 6 feet wide runs from left to right, with an outside door at each end and a fire-rated wall on each side. Above it, from left to right: toilets, 20 by 22 feet; Room 1, 16 by 22 feet; Room 2, 14 by 22 feet; Room 3, 10 by 22 feet. Below it, from left to right: Room 4, 18 by 16 feet; Room 5, 20 by 16 feet; Room 6, 22 by 16 feet. The wall between the toilets and Room 1 has pipes in it. Wall 1, between Rooms 1 and 2, has pipes in it. Wall 2, between Rooms 2 and 3, only divides space. Wall 3, between Rooms 4 and 5, only divides space. Wall 4, between Rooms 5 and 6, only divides space. Every room has a door to the corridor. There are no windows. Sizes are inside the rooms, and the thickness of the walls is ignored."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Wall 1",
+        "rationale": "Rooms 1 and 2 give 30 by 22 feet, or 660 square feet, but this wall has pipes and they must stay."
+      },
+      {
+        "id": "b",
+        "text": "Wall 2",
+        "rationale": "Rooms 2 and 3 give 24 by 22 feet, or 528 square feet. The area and the circle both fit."
+      },
+      {
+        "id": "c",
+        "text": "Wall 3",
+        "rationale": "Rooms 4 and 5 give 608 square feet, but the room is only 16 feet deep."
+      },
+      {
+        "id": "d",
+        "text": "Wall 4",
+        "rationale": "Rooms 5 and 6 give the most area, 672 square feet, but the room is only 16 feet deep."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Rooms 2 and 3 give the smallest total of the four choices, 308 + 220 = 528 square feet. But the new room is 24 feet by 22 feet, so the circle fits. Rooms 5 and 6 give 672 square feet and Rooms 4 and 5 give 608, but both joined rooms are only 16 feet deep. Wall 1 has pipes in it. Once the area is enough, extra area cannot make up for the wrong shape. An architect or engineer still confirms the wall before demolition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4004",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "wall_removal",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A juggling school will take out the dashed wall to join Rooms 1 and 2. It wants one rectangular floor mat, with its sides parallel to the walls. The mat may run right up to the walls. No other wall changes. What is the area of the largest mat that fits in the joined room?",
+    "exhibit": {
+      "file": "exhibits/walls-lesson-juggling.svg",
+      "width": 700,
+      "height": 427,
+      "alt": "Plan, 60 feet wide and 30 feet deep. A corridor 6 feet wide runs along the bottom, with an outside door at each end. The wall between the corridor and the rooms is fire-rated. Above the corridor, from left to right: office, 12 by 24 feet; Room 1, 18 feet wide and 24 feet deep; then Room 2 with a store below it; then Room 3, 16 by 24 feet. Room 2 is 14 feet wide and 16 feet deep, and its top wall lines up with the top wall of Room 1. The store is 14 feet wide and 8 feet deep, between Room 2 and the corridor. The wall between Room 1 and Room 2, 16 feet long, is dashed: it will come out. The wall between Room 1 and the store stays, and so does the wall between Room 2 and the store. Both only divide space. The wall on the right side of Room 2 and the store is a bearing wall. Today the only door of Room 2 is in the dashed wall. The office, Room 1, the store and Room 3 have doors to the corridor. The office and Rooms 1, 2 and 3 have a window in the top wall. Sizes are inside the rooms, and the thickness of the walls is ignored."
+    },
+    "answer": {
+      "value": 512,
+      "unit": "square feet",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "explanation": "Room 2 is only 16 feet deep, and Room 1 is 24 feet deep, so the joined room is L-shaped. A mat across both rooms can be 18 + 14 = 32 feet long, but only 16 feet deep: 512 square feet. A mat in Room 1 alone is 18 × 24 = 432 square feet, which is smaller. The total floor area, 432 + 224 = 656 square feet, is the wrong answer because no single rectangle can cover it.",
+    "steps": [
+      "Across both rooms: 18 + 14 = 32 feet long. The depth is limited by Room 2: 16 feet.",
+      "32 × 16 = 512 square feet.",
+      "Room 1 alone: 18 × 24 = 432 square feet.",
+      "512 is larger than 432, so the largest mat is 512 square feet."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4005",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A lace workshop needs one workroom of at least 700 square feet. Ten people will do fine handwork there all day, so the room must have windows. The lease allows no structural work and no moving of pipes, and the fire-rated walls stay. Which two walls should come out?",
+    "exhibit": {
+      "file": "exhibits/walls-lesson-lace.svg",
+      "width": 700,
+      "height": 547,
+      "alt": "Plan, 60 feet wide and 42 feet deep. A corridor 6 feet wide runs from left to right through the middle, with an outside door at each end and a fire-rated wall on each side. Above it, all 18 feet deep and each with a window, from left to right: Room 1, 20 feet wide; Room 2, 16 feet wide; Room 3, 14 feet wide; Room 4, 10 feet wide. Below it, all 18 feet deep and without windows, from left to right: Room 5, 18 feet wide; Room 6, 16 feet wide; Room 7, 14 feet wide; Room 8, 12 feet wide. Wall 1, between Rooms 1 and 2, is a bearing wall. Wall 2, between Rooms 2 and 3, only divides space. Wall 3, between Rooms 3 and 4, only divides space. Wall 4, between Rooms 5 and 6, only divides space. Wall 5, between Rooms 6 and 7, only divides space. Wall 6, between Rooms 7 and 8, has pipes in it. Every room has a door to the corridor. Sizes are inside the rooms, and the thickness of the walls is ignored."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Walls 1 and 2",
+        "rationale": "They give 900 square feet with windows, but wall 1 is a bearing wall and the lease allows no structural work."
+      },
+      {
+        "id": "b",
+        "text": "Walls 1 and 3",
+        "rationale": "These walls do not join one room. They leave two rooms, of 648 and 432 square feet, and wall 1 is a bearing wall."
+      },
+      {
+        "id": "c",
+        "text": "Walls 2 and 3",
+        "rationale": "Rooms 2, 3 and 4 give 720 square feet with windows, and both walls only divide space."
+      },
+      {
+        "id": "d",
+        "text": "Walls 4 and 5",
+        "rationale": "Rooms 5, 6 and 7 give 864 square feet, but they have no windows."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "No two neighboring rooms reach 700 square feet, so three must join. Walls 2 and 3 join Rooms 2, 3 and 4: 288 + 252 + 180 = 720 square feet, with windows along the top. Walls 4 and 5 give more area, but on the side without windows. People who do close work all day should have the window side. Walls 1 and 2 cross a bearing wall, and walls 1 and 3 leave two separate rooms. An architect or engineer still confirms both walls before demolition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SP-4006",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "wall_removal",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A language exam center needs one exam room of at least 600 square feet. During an exam, nobody may walk through it. Staff go in and out of Records all day. No structural work is allowed, and the fire-rated walls stay. A colleague proposes to take out wall 1. What is the BEST reply?",
+    "exhibit": {
+      "file": "exhibits/walls-lesson-exams.svg",
+      "width": 700,
+      "height": 540,
+      "alt": "Plan, 60 feet wide and 44 feet deep. Top row, all 22 feet deep, from left to right: Records, 10 feet wide; Room 1, 16 feet wide; Room 2, 14 feet wide; Room 3, 20 feet wide. Below Records is a stair, 10 by 22 feet. A corridor 6 feet wide runs from the stair to an outside door on the right, below Rooms 1, 2 and 3. It does not touch Records. Below the corridor, all 16 feet deep, from left to right: Room 4, 12 feet wide; Room 5, 20 feet wide; Room 6, 18 feet wide. Records has one door, and it opens from Room 1. Rooms 1 to 6 each have a door to the corridor. Wall 1, between Rooms 1 and 2, only divides space. Wall 2, between Rooms 2 and 3, is a bearing wall. Wall 3, between Rooms 4 and 5, only divides space. Wall 4, between Rooms 5 and 6, only divides space. The wall between Records and Room 1 also only divides space. The corridor walls and the stair walls are fire-rated. Every room has a window. Sizes are inside the rooms, and the thickness of the walls is ignored."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Agree, and take out wall 1",
+        "rationale": "The area is enough at 660 square feet, but the only way to Records would cross the exam room."
+      },
+      {
+        "id": "b",
+        "text": "Take out wall 2 instead",
+        "rationale": "Rooms 2 and 3 give 748 square feet, but this is a bearing wall and no structural work is allowed."
+      },
+      {
+        "id": "c",
+        "text": "Take out wall 3 instead",
+        "rationale": "Rooms 4 and 5 give 512 square feet, which is 88 short."
+      },
+      {
+        "id": "d",
+        "text": "Take out wall 4 instead",
+        "rationale": "Rooms 5 and 6 give 608 square feet, and no other room depends on them."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Wall 1 gives 352 + 308 = 660 square feet and only divides space, so it looks right. But the only door of Records opens into Room 1. Staff would walk through the exam room all day. Wall 4 joins Rooms 5 and 6: 320 + 288 = 608 square feet, enough, and Records keeps its path through Room 1. Wall 2 is a bearing wall. Wall 3 gives only 192 + 320 = 512 square feet. An architect or engineer still confirms the wall before demolition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

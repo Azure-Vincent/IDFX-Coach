@@ -47,7 +47,7 @@ One SQLite file in your Windows user profile, separate from content so updates n
 | `mistakes` | cause (concept gap, misread, calculation, code lookup, time) and the days you later got it right |
 | `cards` | FSRS state for each flashcard |
 | `lesson_progress` | position, completion, check results |
-| `exams`, `exam_items` | mock state saved on every action: order, answers, flags, time left, locked items |
+| `mocks` | one row for each mock exam, saved on every action: order, answers, flags, time left, locked items |
 | `plan` | weekly tasks and reading pages |
 | `content_edits`, `problem_reports` | your corrections, kept apart from the originals |
 
@@ -58,12 +58,12 @@ Editing a verified question returns it to `needs_review`. Backup writes one file
 - **Priority** = area weight x (1 - mastery) x time since practice, with an extra push for confident mistakes. This drives "Study this next".
 - **Mastery** counts recent answers more, and harder questions more. Below 10 answers in an area, it shows "not enough data".
 - **Readiness** is a range with its basis, for example "62-74% correct on 180 unseen questions". It never becomes a predicted scaled score, because CIDQ's conversion is not published.
-- **Mock weighting**: the 100 scored items follow the weights exactly (14/15/16/19/16/20). The 15 unscored items are then drawn at random from the rest.
+- **Mock weighting**: the 100 scored items follow the weights exactly (14/15/16/19/16/20). The 15 unscored items are then drawn from the rest. The app makes many random drafts and keeps one where no question gives away another (`content/mock-clashes.json`).
 
 | Questions | EC | PD | PR | SP | FF | SC | Total |
 |---|---|---|---|---|---|---|---|
-| Reserved for three mocks | 48 | 52 | 55 | 66 | 55 | 69 | 345 |
-| Practice only | 16 | 17 | 19 | 22 | 18 | 23 | 115 |
+| Reserved for three mocks | 48 | 52 | 55 | 75 | 55 | 69 | 354 |
+| Practice only | 16 | 17 | 19 | 34 | 18 | 23 | 127 |
 
 ## Known risks
 

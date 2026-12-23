@@ -34,9 +34,10 @@ describe('mastery', () => {
     const hard = bank.map(x => x.task === 'EC.2' ? { ...x, difficulty: 3 as const } : x)
     expect(area('EC', data([...times(5, i => a(`EC.1-0${i}`, false)), ...times(5, i => a(`EC.2-0${i}`, true))], hard)).mastery).toBeCloseTo(0.6)
   })
-  it('ignores removed, unverified and mock questions', () => {
+  it('counts mock exam answers, and ignores removed and unverified questions', () => {
     const list = times(10, i => a(`EC.1-0${i}`, true))
-    for (const change of [{ status: 'needs_review' }, { pool: 'mock' }] as Partial<Question>[]) expect(area('EC', data(list, bank.map(x => ({ ...x, ...change })))).answers).toBe(0)
+    const count = (change: Partial<Question>) => area('EC', data(list, bank.map(x => ({ ...x, ...change })))).answers
+    expect(count({ status: 'needs_review' })).toBe(0); expect(count({ pool: 'mock' })).toBe(10)
     expect(area('EC', data(list, [])).answers).toBe(0)
   })
   it('compares the last 14 days with the 14 before, with 5 answers in each', () => {

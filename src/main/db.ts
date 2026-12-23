@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-import type { Attempt, CardState, Cause, History, LessonProgress, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
+import type { Attempt, CardState, Cause, History, LessonProgress, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
 import { localDay } from '../core/dates'
 import type { Override } from '../core/edits'
 import { grade } from '../core/grade'
@@ -25,7 +25,8 @@ const MIGRATIONS = [`
   `DELETE FROM sessions WHERE mode = 'samples';
   CREATE TABLE reports (question_id TEXT PRIMARY KEY, kind TEXT NOT NULL, note TEXT NOT NULL, at TEXT NOT NULL) STRICT;
   CREATE TABLE edits (question_id TEXT PRIMARY KEY, base INTEGER NOT NULL, n INTEGER NOT NULL, data TEXT NOT NULL) STRICT;`,
-  `CREATE TABLE lesson_flags (lesson_id TEXT PRIMARY KEY, at TEXT NOT NULL) STRICT;`]
+  `CREATE TABLE lesson_flags (lesson_id TEXT PRIMARY KEY, at TEXT NOT NULL) STRICT;`,
+  `CREATE TABLE mocks (id TEXT PRIMARY KEY, data TEXT NOT NULL, saved_at TEXT NOT NULL, finished_at TEXT) STRICT;`]
 
 
 /** Text size as page zoom, kept to the range the layout supports */
@@ -86,6 +87,31 @@ export class Store {
     return this.history()
   }
 
+  openMock(): MockExam | undefined {
+    const row = this.db.prepare('SELECT data FROM mocks WHERE finished_at IS NULL ORDER BY saved_at DESC LIMIT 1').get() as { data: string } | undefined
+    return row && JSON.parse(row.data)
+  }
+  /** A finished exam is never written over, so a late save cannot open it again. */
+  saveMock(e: MockExam) {
+    this.db.prepare(`INSERT INTO mocks VALUES (?, ?, ?, NULL)
+      ON CONFLICT (id) DO UPDATE SET data = excluded.data, saved_at = excluded.saved_at WHERE finished_at IS NULL`).run(e.id, JSON.stringify(e), new Date().toISOString())
+  }
+  /** Stores a graded exam, and an attempt for each answered question, as one unit. An unanswered question is no evidence about a topic, so it is not an attempt. */
+  finishMock(e: MockExam, questions: Map<string, Question>): History {
+    const at = e.finishedAt!, day = localDay(new Date(at))
+    this.db.exec('BEGIN')
+    try {
+      this.saveMock(e)
+      if (this.db.prepare('UPDATE mocks SET finished_at = ? WHERE id = ? AND finished_at IS NULL').run(at, e.id).changes) {
+        const add = this.db.prepare(`INSERT OR IGNORE INTO attempts (session_id, question_id, revision, area, mode, response, correct, confidence, seconds, at, day)
+          VALUES (?,?,?,?,'mock',?,?,'',?,?,?)`)
+        for (const i of e.items) if (i.answered) add.run(e.id, i.questionId, i.revision, questions.get(i.questionId)!.area, JSON.stringify(i.response), i.correct ? 1 : 0, Math.round(i.seconds), at, day)
+      }
+      this.db.exec('COMMIT')
+    } catch (x) { this.db.exec('ROLLBACK'); throw x }
+    return this.history()
+  }
+
   setCause(questionId: string, cause: Cause | null): History {
     if (cause) this.db.prepare('INSERT OR REPLACE INTO causes VALUES (?, ?)').run(questionId, cause)
     else this.db.prepare('DELETE FROM causes WHERE question_id = ?').run(questionId)
@@ -132,13 +158,14 @@ export class Store {
     const attempts = all<Omit<Attempt, 'correct'> & { correct: number }>(
       "SELECT question_id questionId, area, mode, correct, confidence, seconds, at, day FROM attempts WHERE mode <> 'samples' ORDER BY id")
     return {
-      attempts: attempts.map(a => ({ ...a, correct: !!a.correct })),
+      attempts: attempts.map(a => ({ ...a, correct: !!a.correct, confidence: a.confidence || undefined })),
       causes: Object.fromEntries(all<{ q: string; cause: Cause }>('SELECT question_id q, cause FROM causes').map(r => [r.q, r.cause])),
       cards: Object.fromEntries(all<CardState>('SELECT card_id cardId, due, state, reviews, lapses FROM cards').map(c => [c.cardId, c])),
       cardReviews: all('SELECT card_id cardId, rating, at, day FROM card_reviews ORDER BY id'),
       lessons: Object.fromEntries(all<{ lessonId: string; revision: number; readAt: string | null }>('SELECT lesson_id lessonId, revision, read_at readAt FROM lesson_progress')
         .map(l => [l.lessonId, { lessonId: l.lessonId, revision: l.revision, ...(l.readAt && { readAt: l.readAt }) } satisfies LessonProgress])),
-      confused: Object.fromEntries(all<{ id: string; at: string }>('SELECT lesson_id id, at FROM lesson_flags').map(r => [r.id, r.at]))
+      confused: Object.fromEntries(all<{ id: string; at: string }>('SELECT lesson_id id, at FROM lesson_flags').map(r => [r.id, r.at])),
+      mocks: all<{ data: string }>('SELECT data FROM mocks WHERE finished_at IS NOT NULL ORDER BY finished_at').map(r => JSON.parse(r.data))
     }
   }
 }
