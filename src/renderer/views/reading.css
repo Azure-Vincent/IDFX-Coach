@@ -1,0 +1,4 @@
+/* ReadingView.tsx, Plan Reading */
+.kinds{list-style:none;padding:0;max-width:var(--column)}
+.kinds li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s3) var(--s5);margin:0;padding:var(--s4) 0;border-bottom:1px solid var(--line)}
+.kinds div{flex:1 1 18rem}.kinds h3{margin:0}.kinds p{margin:0}.kinds button{min-width:12rem}

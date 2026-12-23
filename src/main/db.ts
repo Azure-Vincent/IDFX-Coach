@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-import type { Attempt, CardState, Cause, History, LessonProgress, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
+import type { Attempt, CardState, Cause, Drill, History, LessonProgress, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
 import { localDay } from '../core/dates'
 import type { Override } from '../core/edits'
 import { grade } from '../core/grade'
@@ -26,7 +26,8 @@ const MIGRATIONS = [`
   CREATE TABLE reports (question_id TEXT PRIMARY KEY, kind TEXT NOT NULL, note TEXT NOT NULL, at TEXT NOT NULL) STRICT;
   CREATE TABLE edits (question_id TEXT PRIMARY KEY, base INTEGER NOT NULL, n INTEGER NOT NULL, data TEXT NOT NULL) STRICT;`,
   `CREATE TABLE lesson_flags (lesson_id TEXT PRIMARY KEY, at TEXT NOT NULL) STRICT;`,
-  `CREATE TABLE mocks (id TEXT PRIMARY KEY, data TEXT NOT NULL, saved_at TEXT NOT NULL, finished_at TEXT) STRICT;`]
+  `CREATE TABLE mocks (id TEXT PRIMARY KEY, data TEXT NOT NULL, saved_at TEXT NOT NULL, finished_at TEXT) STRICT;`,
+  `CREATE TABLE drills (id INTEGER PRIMARY KEY, kind TEXT NOT NULL, item TEXT NOT NULL, correct INTEGER NOT NULL, seconds INTEGER NOT NULL, at TEXT NOT NULL, day TEXT NOT NULL) STRICT;`]
 
 
 /** Text size as page zoom, kept to the range the layout supports */
@@ -112,6 +113,11 @@ export class Store {
     return this.history()
   }
 
+  saveDrill(d: Pick<Drill, 'kind' | 'item' | 'correct' | 'seconds'>): History {
+    const now = new Date()
+    this.db.prepare('INSERT INTO drills (kind, item, correct, seconds, at, day) VALUES (?, ?, ?, ?, ?, ?)').run(d.kind, d.item, d.correct ? 1 : 0, Math.round(d.seconds), now.toISOString(), localDay(now))
+    return this.history()
+  }
   setCause(questionId: string, cause: Cause | null): History {
     if (cause) this.db.prepare('INSERT OR REPLACE INTO causes VALUES (?, ?)').run(questionId, cause)
     else this.db.prepare('DELETE FROM causes WHERE question_id = ?').run(questionId)
@@ -165,7 +171,8 @@ export class Store {
       lessons: Object.fromEntries(all<{ lessonId: string; revision: number; readAt: string | null }>('SELECT lesson_id lessonId, revision, read_at readAt FROM lesson_progress')
         .map(l => [l.lessonId, { lessonId: l.lessonId, revision: l.revision, ...(l.readAt && { readAt: l.readAt }) } satisfies LessonProgress])),
       confused: Object.fromEntries(all<{ id: string; at: string }>('SELECT lesson_id id, at FROM lesson_flags').map(r => [r.id, r.at])),
-      mocks: all<{ data: string }>('SELECT data FROM mocks WHERE finished_at IS NOT NULL ORDER BY finished_at').map(r => JSON.parse(r.data))
+      mocks: all<{ data: string }>('SELECT data FROM mocks WHERE finished_at IS NOT NULL ORDER BY finished_at').map(r => JSON.parse(r.data)),
+      drills: all<Omit<Drill, 'correct'> & { correct: number }>('SELECT kind, item, correct, seconds, at, day FROM drills ORDER BY id').map(r => ({ ...r, correct: !!r.correct }))
     }
   }
 }

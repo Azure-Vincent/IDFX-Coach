@@ -73,3 +73,11 @@ it('keeps an open mock exam, records it once at the end, and never opens it agai
   // An unanswered question says nothing about a topic, so it is no attempt.
   expect(store.history().attempts).toMatchObject([{ questionId: 'PR-0001', mode: 'mock', correct: true, confidence: undefined }])
 })
+it('keeps Code Lab and Code Lookup results, also in a file from before they existed', () => {
+  store.saveSession('practice', session()); store.submit(session(), question); store.close()
+  const old = new DatabaseSync(file()); old.exec('DROP TABLE drills; PRAGMA user_version = 5'); old.close()
+  store = new Store(file()); expect(store.history().drills).toEqual([]); expect(store.history().attempts.length).toBe(1)
+  store.saveDrill({ kind: 'lookup', item: 'CL-001', correct: true, seconds: 12.4 }); store.saveDrill({ kind: 'lab', item: 'load', correct: false, seconds: 30 })
+  store.close(); store = new Store(file())
+  expect(store.history().drills).toMatchObject([{ kind: 'lookup', item: 'CL-001', correct: true, seconds: 12 }, { kind: 'lab', item: 'load', correct: false }])
+})

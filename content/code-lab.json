@@ -1,0 +1,587 @@
+{
+ "refs": {
+  "factors": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "Table 1004.5",
+   "statement": "The square feet of floor for each person depend on what people do in the space, not on the occupancy group. Each factor is marked net or gross.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-3",
+   "confirmedOn": "2026-12-23"
+  },
+  "divide": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1004.5",
+   "statement": "The load may not be less than the floor area divided by the factor.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-3",
+   "confirmedOn": "2026-12-23"
+  },
+  "area": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "202, floor area",
+   "statement": "Gross area counts everything inside the outside walls, closets and corridors too, apart from shafts and courts. Net area counts only the space people really occupy.",
+   "confirmedIn": "2021 IBC, first printing, p. 2-14",
+   "confirmedOn": "2026-12-23"
+  },
+  "oneExit": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1006.2.1 and Table 1006.2.1",
+   "statement": "A space needs a second way out when its people or its common path pass the table's limit: 49 people in A, B, E, F and M, 29 in S.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-5 to 10-6",
+   "confirmedOn": "2026-12-23"
+  },
+  "threeExits": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1006.2.1.1",
+   "statement": "A space for 501 to 1,000 people needs three ways out. More than 1,000 people need four.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-5",
+   "confirmedOn": "2026-12-23"
+  },
+  "storyExits": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "Table 1006.3.3",
+   "statement": "A story with up to 500 people needs two exits, with 501 to 1,000 three, and with more than 1,000 four. Some small stories may have one.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-7",
+   "confirmedOn": "2026-12-23"
+  },
+  "stairCapacity": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1005.3.1",
+   "statement": "Stairs: 0.3 inch for each person, or 0.2 inch with sprinklers and an emergency voice/alarm system. Groups H and I-2 stay at 0.3.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-4",
+   "confirmedOn": "2026-12-23"
+  },
+  "otherCapacity": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1005.3.2",
+   "statement": "Doors, corridors and other level parts: 0.2 inch for each person, or 0.15 inch with sprinklers and an emergency voice/alarm system. Groups H and I-2 stay at 0.2.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-4",
+   "confirmedOn": "2026-12-23"
+  },
+  "loseOne": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1005.5",
+   "statement": "If any one exit is lost, at least half of the required capacity must be left.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-5",
+   "confirmedOn": "2026-12-23"
+  },
+  "doorWidth": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1010.1.1",
+   "statement": "An egress door opening is at least 32 inches clear, from the face of the open door to the stop. In a pair, one leaf alone must give 32 inches.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-13",
+   "confirmedOn": "2026-12-23"
+  },
+  "stairWidth": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1011.2",
+   "statement": "An egress stair is at least 44 inches wide, or 36 inches where it serves fewer than 50 people.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-22",
+   "confirmedOn": "2026-12-23"
+  },
+  "corridorWidth": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "Table 1020.3",
+   "statement": "A corridor is at least 44 inches wide in most uses, 36 inches where it serves fewer than 50 people, and 72 inches in a Group E school where it serves 100 or more.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-34",
+   "confirmedOn": "2026-12-23"
+  },
+  "apart": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1007.1.1",
+   "statement": "Two required ways out are at least one-half of the longest diagonal apart, or one-third where the building has sprinklers throughout.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-8",
+   "confirmedOn": "2026-12-23"
+  },
+  "ceiling": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1208.2",
+   "statement": "Ceilings are at least 7 ft 6 in. high in occupiable rooms and corridors, and 7 ft in bathrooms, toilet rooms, kitchens, storage rooms and laundry rooms. Sloped ceilings and some beams have their own rules.",
+   "confirmedIn": "2021 IBC, first printing, p. 12-5",
+   "confirmedOn": "2026-12-23"
+  },
+  "circleNew": {
+   "code": "ICC A117.1",
+   "edition": "2017",
+   "section": "304.3.1.1",
+   "statement": "New buildings: the turning circle is at least 67 inches across. Knee and toe space under a fixture may cover at most 10 inches of it.",
+   "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+   "confirmedOn": "2026-12-23"
+  },
+  "circleOld": {
+   "code": "ICC A117.1",
+   "edition": "2017",
+   "section": "304.3.1.2",
+   "statement": "Existing buildings: the turning circle is at least 60 inches across.",
+   "confirmedIn": "ICC sample pages, printed p. 10, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+   "confirmedOn": "2026-12-23"
+  },
+  "floorNew": {
+   "code": "ICC A117.1",
+   "edition": "2017",
+   "section": "305.3.1",
+   "statement": "New buildings: a clear floor space is at least 30 by 52 inches.",
+   "confirmedIn": "ICC sample pages, printed p. 12, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+   "confirmedOn": "2026-12-23"
+  },
+  "floorOld": {
+   "code": "ICC A117.1",
+   "edition": "2017",
+   "section": "305.3.2",
+   "statement": "Existing buildings: a clear floor space is at least 30 by 48 inches.",
+   "confirmedIn": "ICC sample pages, printed p. 12, https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+   "confirmedOn": "2026-12-23"
+  },
+  "finishTable": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "Table 803.13",
+   "statement": "The least class for walls and ceilings depends on the occupancy group, the place in the building and the sprinklers.",
+   "confirmedIn": "2021 IBC, first printing, p. 8-3",
+   "confirmedOn": "2026-12-23"
+  },
+  "classes": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "803.1.2",
+   "statement": "Class A has a flame spread index of 0 to 25, Class B 26 to 75 and Class C 76 to 200. The smoke-developed index may not pass 450 in any class.",
+   "confirmedIn": "2021 IBC, first printing, p. 8-1",
+   "confirmedOn": "2026-12-23"
+  },
+  "mainExit": {
+   "code": "IBC",
+   "edition": "2021",
+   "section": "1030.2",
+   "statement": "In a gathering room for more than 300 people that has a main exit, the main exit takes at least half of them. Without a clear main exit, the ways out are spread around the room.",
+   "confirmedIn": "2021 IBC, first printing, p. 10-43",
+   "confirmedOn": "2026-12-23"
+  }
+ },
+ "skills": [
+  {
+   "id": "occupancy",
+   "title": "Classify the occupancy",
+   "lesson": "L-EC.3.2",
+   "refs": []
+  },
+  {
+   "id": "load",
+   "title": "Find the occupant load",
+   "lesson": "L-EC.3.3",
+   "refs": [
+    "factors",
+    "area",
+    "divide"
+   ]
+  },
+  {
+   "id": "egress",
+   "title": "Size the way out",
+   "lesson": "L-SC.2.3",
+   "refs": [
+    "oneExit",
+    "threeExits",
+    "storyExits",
+    "stairCapacity",
+    "otherCapacity",
+    "loseOne",
+    "doorWidth",
+    "stairWidth",
+    "mainExit"
+   ]
+  },
+  {
+   "id": "clearance",
+   "title": "Check a clearance",
+   "lesson": "L-SP.1.8",
+   "refs": [
+    "circleNew",
+    "circleOld",
+    "floorNew",
+    "floorOld",
+    "corridorWidth",
+    "otherCapacity",
+    "apart",
+    "ceiling"
+   ]
+  },
+  {
+   "id": "finish",
+   "title": "Choose a finish class",
+   "lesson": "L-FF.1.1",
+   "refs": [
+    "finishTable",
+    "classes"
+   ]
+  }
+ ],
+ "uses": [
+  {
+   "id": "restaurant",
+   "label": "Restaurant dining, tables and chairs",
+   "factor": 15,
+   "basis": "net",
+   "min": 600,
+   "max": 4000
+  },
+  {
+   "id": "lecture",
+   "label": "Lecture hall, loose chairs only",
+   "factor": 7,
+   "basis": "net",
+   "min": 500,
+   "max": 4000
+  },
+  {
+   "id": "standing",
+   "label": "Standing space, such as a queue",
+   "factor": 5,
+   "basis": "net",
+   "min": 100,
+   "max": 900
+  },
+  {
+   "id": "gallery",
+   "label": "Museum gallery",
+   "factor": 30,
+   "basis": "net",
+   "min": 900,
+   "max": 6000
+  },
+  {
+   "id": "classroom",
+   "label": "Classroom",
+   "factor": 20,
+   "basis": "net",
+   "min": 500,
+   "max": 1400
+  },
+  {
+   "id": "workshop",
+   "label": "School shop or lab for a trade",
+   "factor": 50,
+   "basis": "net",
+   "min": 800,
+   "max": 3000
+  },
+  {
+   "id": "daycare",
+   "label": "Day care room",
+   "factor": 35,
+   "basis": "net",
+   "min": 500,
+   "max": 2500
+  },
+  {
+   "id": "reading",
+   "label": "Library reading room",
+   "factor": 50,
+   "basis": "net",
+   "min": 900,
+   "max": 5000
+  },
+  {
+   "id": "stage",
+   "label": "Stage or platform",
+   "factor": 15,
+   "basis": "net",
+   "min": 200,
+   "max": 1500
+  },
+  {
+   "id": "office",
+   "label": "Offices",
+   "factor": 150,
+   "basis": "gross",
+   "min": 1500,
+   "max": 20000
+  },
+  {
+   "id": "shop",
+   "label": "Shop sales floor",
+   "factor": 60,
+   "basis": "gross",
+   "min": 900,
+   "max": 15000
+  },
+  {
+   "id": "exercise",
+   "label": "Exercise room",
+   "factor": 50,
+   "basis": "gross",
+   "min": 800,
+   "max": 5000
+  },
+  {
+   "id": "locker",
+   "label": "Locker room",
+   "factor": 50,
+   "basis": "gross",
+   "min": 300,
+   "max": 1800
+  },
+  {
+   "id": "kitchen",
+   "label": "Commercial kitchen",
+   "factor": 200,
+   "basis": "gross",
+   "min": 400,
+   "max": 3000
+  },
+  {
+   "id": "clinic",
+   "label": "Outpatient clinic",
+   "factor": 100,
+   "basis": "gross",
+   "min": 1200,
+   "max": 9000
+  },
+  {
+   "id": "stock",
+   "label": "Stockroom of a shop",
+   "factor": 300,
+   "basis": "gross",
+   "min": 600,
+   "max": 6000
+  },
+  {
+   "id": "warehouse",
+   "label": "Warehouse",
+   "factor": 500,
+   "basis": "gross",
+   "min": 4000,
+   "max": 40000
+  }
+ ],
+ "egress": {
+  "oneExitMax": {
+   "A": 49,
+   "B": 49,
+   "E": 49,
+   "F": 49,
+   "M": 49,
+   "S": 29
+  },
+  "twoExitsMax": 500,
+  "threeExitsMax": 1000,
+  "perPerson": {
+   "stair": {
+    "usual": 0.3,
+    "reduced": 0.2
+   },
+   "door": {
+    "usual": 0.2,
+    "reduced": 0.15
+   }
+  },
+  "least": {
+   "door": 32,
+   "stair": 44
+  },
+  "mainExitAbove": 300
+ },
+ "clearance": {
+  "turning": {
+   "new": 67,
+   "old": 60
+  },
+  "floor": {
+   "new": 52,
+   "old": 48
+  },
+  "corridor": {
+   "usual": 44,
+   "few": 36,
+   "fewBelow": 50,
+   "school": 72,
+   "schoolFrom": 100
+  },
+  "apart": {
+   "usual": 2,
+   "sprinklers": 3
+  },
+  "ceiling": {
+   "usual": 90,
+   "service": 84
+  }
+ },
+ "finish": {
+  "groups": [
+   {
+    "id": "A-2",
+    "label": "Group A-2, a restaurant for more than 300 people",
+    "sprinklers": [
+     "B",
+     "B",
+     "C"
+    ],
+    "none": [
+     "A",
+     "A",
+     "B"
+    ],
+    "note": "With 300 people or fewer, a room without sprinklers may drop to Class C."
+   },
+   {
+    "id": "A-3",
+    "label": "Group A-3, a library",
+    "sprinklers": [
+     "B",
+     "B",
+     "C"
+    ],
+    "none": [
+     "A",
+     "A",
+     "C"
+    ]
+   },
+   {
+    "id": "B",
+    "label": "Group B, offices",
+    "sprinklers": [
+     "B",
+     "C",
+     "C"
+    ],
+    "none": [
+     "A",
+     "B",
+     "C"
+    ],
+    "note": "Corridors of ambulatory care facilities, also Group B, need Class B or better."
+   },
+   {
+    "id": "E",
+    "label": "Group E, a school",
+    "sprinklers": [
+     "B",
+     "C",
+     "C"
+    ],
+    "none": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "M",
+    "label": "Group M, a department store",
+    "sprinklers": [
+     "B",
+     "C",
+     "C"
+    ],
+    "none": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "F-1",
+    "label": "Group F-1, a furniture factory",
+    "sprinklers": [
+     "C",
+     "C",
+     "C"
+    ],
+    "none": [
+     "B",
+     "C",
+     "C"
+    ]
+   },
+   {
+    "id": "I-1",
+    "label": "Group I-1, an assisted living home",
+    "sprinklers": [
+     "B",
+     "C",
+     "C"
+    ],
+    "none": [
+     "A",
+     "B",
+     "B"
+    ]
+   },
+   {
+    "id": "I-2",
+    "label": "Group I-2, a hospital",
+    "sprinklers": [
+     "B",
+     "B",
+     "B"
+    ],
+    "none": [
+     "A",
+     "A",
+     "B"
+    ],
+    "note": "With sprinklers, administrative spaces and rooms for four people or fewer may use Class C. Here the room is a ward for more than four."
+   },
+   {
+    "id": "R-1",
+    "label": "Group R-1, a hotel",
+    "sprinklers": [
+     "B",
+     "C",
+     "C"
+    ],
+    "none": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "R-2",
+    "label": "Group R-2, apartments",
+    "sprinklers": [
+     "C",
+     "C",
+     "C"
+    ],
+    "none": [
+     "B",
+     "B",
+     "C"
+    ]
+   },
+   {
+    "id": "S-1",
+    "label": "Group S-1, a furniture warehouse",
+    "sprinklers": [
+     "C",
+     "C",
+     "C"
+    ],
+    "none": [
+     "B",
+     "B",
+     "C"
+    ]
+   }
+  ],
+  "flameMax": {
+   "A": 25,
+   "B": 75,
+   "C": 200
+  },
+  "smokeMax": 450
+ }
+}

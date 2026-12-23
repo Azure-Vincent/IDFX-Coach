@@ -57,9 +57,14 @@
     },
     "topic": {
       "enum": [
-        "wall_removal"
+        "wall_removal",
+        "read_plans",
+        "read_symbols",
+        "read_scales",
+        "read_matrices",
+        "read_diagrams"
       ],
-      "description": "A theme that runs across tasks. Each mock exam gets its share of every topic, and the topic can be practiced alone"
+      "description": "A theme that runs across tasks and can be practiced alone. The read_ topics are the Plan Reading screen. Each mock exam gets its share of every topic that its own questions have"
     },
     "difficulty": {
       "enum": [

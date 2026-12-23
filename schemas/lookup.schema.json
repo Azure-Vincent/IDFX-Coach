@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "idfx-coach/lookup.schema.json",
+  "title": "Code Lookup task",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "revision",
+    "prompt",
+    "book",
+    "section",
+    "why",
+    "words",
+    "near",
+    "sources",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CL-[0-9]{3}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 20,
+      "description": "A design situation and what the learner must find. It never names the code, chapter or section, and never states a code value"
+    },
+    "book": {
+      "enum": [
+        "IBC",
+        "IRC",
+        "IPC",
+        "A117.1"
+      ]
+    },
+    "section": {
+      "type": "string",
+      "description": "A section id in content/code-outline.json"
+    },
+    "why": {
+      "type": "string",
+      "minLength": 20
+    },
+    "words": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "string"
+      },
+      "description": "Words worth searching for in the text"
+    },
+    "near": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "description": "Tempting wrong sections, and what each is really for",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "book",
+          "section",
+          "why"
+        ],
+        "properties": {
+          "book": {
+            "enum": [
+              "IBC",
+              "IRC",
+              "IPC",
+              "A117.1"
+            ]
+          },
+          "section": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string",
+            "minLength": 15
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "question.schema.json#/$defs/source"
+      }
+    },
+    "status": {
+      "enum": [
+        "needs_review",
+        "verified",
+        "retired"
+      ]
+    }
+  }
+}

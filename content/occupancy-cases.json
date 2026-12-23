@@ -1,0 +1,1646 @@
+[
+  {
+    "id": "OC-01",
+    "revision": 1,
+    "text": "A wine-tasting bar is the only use in its own tenant space. Guests sit at small tables and drink. The occupant load of the whole space, staff included, is {n}.",
+    "number": {
+      "label": "Occupant load of the whole tenant space",
+      "min": 28,
+      "max": 95
+    },
+    "bands": [
+      {
+        "upTo": 49,
+        "group": "B",
+        "steps": [
+          "People gather here to drink. The code calls gathering \"assembly\" (Group A), because a crowd in a room it does not know well is slow to get out.",
+          "The exits must be planned for a certain count of people, the occupant load. Here it is {n}, for the whole tenant space.",
+          "A small crowd leaves more easily. So a gathering use that fills its own tenant space moves out of Group A when the load is under 50.",
+          "{n} is under 50, so the bar is Group B, the business group."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.1",
+            "statement": "A gathering use that fills a whole building or tenant space is Group B when its occupant load is under 50.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (occupant load)",
+            "statement": "The exits are designed for this count of people.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-22",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Group B covers office, professional and service work.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "A-2",
+        "steps": [
+          "People gather here to drink. The code calls gathering \"assembly\" (Group A), because a crowd in a room it does not know well is slow to get out.",
+          "The exits must be planned for a certain count of people, the occupant load. The small-space rule needs a load under 50.",
+          "The load here is {n}. That is not under 50, so the bar stays in Group A.",
+          "Eating and drinking have their own assembly group. Tables get in the way and guests may have had alcohol. The bar is Group A-2."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.1",
+            "statement": "A gathering use that fills a whole building or tenant space is Group B when its occupant load is under 50.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (occupant load)",
+            "statement": "The exits are designed for this count of people.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-22",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.3",
+            "statement": "Group A-2 is for gathering to eat or drink. Bars and restaurants are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.1.1, 202 (occupant load), 304.1, 303.3; printed pages 2-22, 3-1, 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-02",
+    "revision": 1,
+    "text": "An open-air grandstand stands beside a college lacrosse field. It has no roof and no walls. The occupant load of the grandstand is {n}, and people use it only to watch matches.",
+    "number": {
+      "label": "Occupant load of the grandstand",
+      "min": 250,
+      "max": 9000
+    },
+    "bands": [
+      {
+        "group": "A-5",
+        "steps": [
+          "People gather to watch sports, so this is an assembly use (Group A).",
+          "The next question is indoors or outdoors, not how many. Smoke and heat outdoors rise away and do not fill a room. The crowd is still the main risk.",
+          "Both a stand for 250 people and a stand for 9,000 are outdoors. So {n} changes the exits, but not the group.",
+          "Watching an outdoor activity is Group A-5. Group A-4 is for indoor sports with spectator seats."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.6",
+            "statement": "Group A-5 is for taking part in or watching outdoor activities. Grandstands are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.5",
+            "statement": "Group A-4 is for watching indoor sports from spectator seats. Skating rinks are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.6, 303.5; printed page 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-03",
+    "revision": 1,
+    "text": "The head office of an insurance company (Group B) has one presentation room with loose chairs in rows. Only the company uses it, and it takes up a small part of the floor. The room measures {n} square feet. At every size in this exercise, its occupant load is more than 50.",
+    "number": {
+      "label": "Floor area of the presentation room, in square feet",
+      "min": 500,
+      "max": 1300
+    },
+    "bands": [
+      {
+        "upTo": 749,
+        "group": "B",
+        "steps": [
+          "People gather in this room to listen, so it looks like assembly (Group A). But it only serves the office. The code calls such a room \"accessory\" to the main use.",
+          "An accessory gathering room can stay out of Group A in two ways: a load under 50 people, or an area under 750 square feet. One of the two is enough.",
+          "The load is over 50, so the first way fails. The area is {n} square feet, which is under 750, so the second way works.",
+          "The room does not become assembly. It stays with the office in Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.2",
+            "statement": "A gathering room that serves another use is not Group A if its occupant load is under 50, or if its area is under 750 square feet. Either one is enough.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Group B covers office, professional and service work.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "A-3",
+        "steps": [
+          "People gather in this room to listen, so it looks like assembly (Group A). But it only serves the office. The code calls such a room \"accessory\" to the main use.",
+          "An accessory gathering room can stay out of Group A in two ways: a load under 50 people, or an area under 750 square feet.",
+          "The load is over 50, and {n} square feet is not under 750. Both ways fail, so the room is assembly.",
+          "Listening to a talk is what people do in a lecture hall. That use is Group A-3."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.2",
+            "statement": "A gathering room that serves another use is not Group A if its occupant load is under 50, or if its area is under 750 square feet. Either one is enough.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.4",
+            "statement": "Group A-3 covers worship, recreation and the gathering uses that no other A group names. Lecture halls and museums are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.1.2, 304.1, 303.4; printed pages 3-1, 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-04",
+    "revision": 1,
+    "text": "An assisted living home has {n} residents. They live there day and night. Staff supervise them and help them bathe, dress and take medicine, but give no medical care. Some residents need a spoken reminder to leave in an emergency. The home is designed under the building code (IBC), not the residential code.",
+    "number": {
+      "label": "Residents receiving care, not counting staff",
+      "min": 3,
+      "max": 34
+    },
+    "bands": [
+      {
+        "upTo": 5,
+        "group": "R-3",
+        "steps": [
+          "The residents need help with daily tasks. The code calls this \"custodial care\". It is not medical care.",
+          "The risk is that people are asleep, and some leave slowly or need a reminder. More residents means more people for the staff to alert.",
+          "Count the residents, not the staff. {n} residents is five or fewer, about the size of a household.",
+          "A care home this small is Group R-3, the group that also holds small houses."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.2.4",
+            "statement": "A home where five people or fewer receive custodial care is Group R-3. The residential code is another route if the home has the required sprinklers.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-8",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (custodial care)",
+            "statement": "Custodial care is help with everyday tasks such as bathing, cooking and taking medicine.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-7",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "upTo": 16,
+        "group": "R-4",
+        "steps": [
+          "The residents need help with daily tasks. The code calls this \"custodial care\". It is not medical care.",
+          "The risk is that people are asleep, and some leave slowly or need a reminder. More residents means more people for the staff to alert.",
+          "Count the residents, not the staff. {n} is more than 5 but not more than 16.",
+          "A supervised care home of this middle size, where people live day and night, is Group R-4."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.5",
+            "statement": "Group R-4 is for 6 to 16 people, not counting staff, who live under supervision around the clock and receive custodial care.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (custodial care)",
+            "statement": "Custodial care is help with everyday tasks such as bathing, cooking and taking medicine.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-7",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "I-1",
+        "steps": [
+          "The residents need help with daily tasks. The code calls this \"custodial care\". It is not medical care.",
+          "The risk is that people are asleep, and some leave slowly or need a reminder. More residents means more people for the staff to alert.",
+          "Count the residents, not the staff. {n} is more than 16, so the home is too large for the residential care group, R-4.",
+          "The home moves to the institutional groups. Custodial care day and night for more than 16 people is Group I-1."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.2",
+            "statement": "Group I-1 is for more than 16 people, not counting staff, who live under supervision around the clock and receive custodial care.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-8",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (custodial care)",
+            "statement": "Custodial care is help with everyday tasks such as bathing, cooking and taking medicine.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-7",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.2.4, 202 (custodial care), 310.5, 308.2; printed pages 2-7, 3-8, 3-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-05",
+    "revision": 1,
+    "text": "A software company fills a whole building with desks and small meeting rooms. No room has an occupant load of 50 or more. The occupant load of the building is {n}.",
+    "number": {
+      "label": "Occupant load of the whole building",
+      "min": 60,
+      "max": 2600
+    },
+    "bands": [
+      {
+        "group": "B",
+        "steps": [
+          "People do office work here. They are awake, they know the building, and they are spread over many rooms.",
+          "The number tempts you to choose assembly (Group A). But assembly means that people come together to eat, worship, watch or play. Working at desks is not gathering.",
+          "The limit of 50 people sorts gathering uses. It does not turn an office into Group A. So {n} does not change the group.",
+          "Office work is Group B, in a small building or a large one."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Group B covers office, professional and service work.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 304.1; printed page 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-06",
+    "revision": 1,
+    "text": "An accounting firm's office (Group B) sets aside one room where staff members' children are looked after during the working day. There are {n} children, all aged 3 to 5. Nobody stays overnight.",
+    "number": {
+      "label": "Children in care",
+      "min": 3,
+      "max": 24
+    },
+    "bands": [
+      {
+        "upTo": 5,
+        "group": "B",
+        "steps": [
+          "Caregivers look after young children here for part of the day. That is day care.",
+          "Young children need an adult to lead them out. The more children there are, the harder that is.",
+          "The code sets the line at five children. {n} is five or fewer, so the room does not get a group of its own.",
+          "It takes the group of the main use around it. The firm is an office, so the room is Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "305.2.2",
+            "statement": "Day care for five children or fewer takes the group of the main use around it.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-3",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Group B covers office, professional and service work.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "E",
+        "steps": [
+          "Caregivers look after young children here for part of the day. That is day care.",
+          "Young children need an adult to lead them out. The code sets the line at five children, and {n} is more than five.",
+          "Now check the ages. All the children are older than 2 1/2, so they can usually walk and follow directions.",
+          "Day care for more than five children of this age is Group E, the same group as a school."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "305.2",
+            "statement": "Day care for more than five children older than 2 1/2, for less than 24 hours a day, is Group E.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-3",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 305.2.2, 304.1, 305.2; printed pages 3-2, 3-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-07",
+    "revision": 1,
+    "text": "A skating rink is indoors and has rows of seats for spectators. It hosts ice hockey matches and nothing else. The occupant load of the building is {n}.",
+    "number": {
+      "label": "Occupant load of the whole building",
+      "min": 300,
+      "max": 5200
+    },
+    "bands": [
+      {
+        "group": "A-4",
+        "steps": [
+          "People gather here to watch a sport, so this is an assembly use (Group A).",
+          "A crowd in a closed building must find the exits before smoke reaches it. Rows of seats make that slower.",
+          "The group depends on two facts: the rink is indoors, and it has seats for spectators. Every number here is far above the 50-person line for small gathering places, so {n} does not change the group.",
+          "Indoor sport with spectator seats is Group A-4."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.5",
+            "statement": "Group A-4 is for watching indoor sports from spectator seats. Skating rinks are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.1",
+            "statement": "A gathering use that fills a whole building or tenant space is Group B when its occupant load is under 50.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.5, 303.1.1; printed pages 3-1, 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-08",
+    "revision": 1,
+    "text": "An infant care center looks after {n} children during the day. All of them are 2 1/2 years old or younger. Every care room is on the ground floor, at the level where people walk out of the building, and has its own exit door to the outside.",
+    "number": {
+      "label": "Children in care",
+      "min": 60,
+      "max": 160
+    },
+    "bands": [
+      {
+        "upTo": 100,
+        "group": "E",
+        "steps": [
+          "Babies and toddlers cannot leave on their own. Adults must carry or lead them, so this day care normally belongs in Group I-4, an institutional group.",
+          "The code makes an exception when leaving is very easy. Each care room must be on the level where people walk out, and must have its own door to the outside.",
+          "The exception also has a size limit of 100 children. {n} is not more than 100, and the doors meet the rule.",
+          "All the conditions are met, so the center is Group E."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5.1",
+            "statement": "Day care for 6 to 100 children aged 2 1/2 or younger is Group E if every care room is on the level of exit discharge and has its own exit door to the outside.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (exit discharge, level of)",
+            "statement": "This is the story where an exit ends and the way to the street begins.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-10",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "I-4",
+        "steps": [
+          "Babies and toddlers cannot leave on their own. Adults must carry or lead them.",
+          "The code makes an exception when each care room has its own door to the outside at ground level. Such a center can be Group E.",
+          "But the exception stops at 100 children. {n} is more than 100, so good doors are not enough.",
+          "Day care for more than five people who need this help is Group I-4."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5",
+            "statement": "Group I-4 is for more than five people of any age who receive custodial care for less than 24 hours a day, away from home and from people who are not their relatives.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5.1",
+            "statement": "Day care for 6 to 100 children aged 2 1/2 or younger is Group E if every care room is on the level of exit discharge and has its own exit door to the outside.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.5.1, 202 (exit discharge, level of), 308.5; printed pages 2-10, 3-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-09",
+    "revision": 1,
+    "text": "A boarding house rents beds by the night to people on cycling tours. Nobody may stay longer than two weeks. Guests share the bathrooms and the kitchen. No family lives in the building. It has {n} occupants in all. It is designed under the building code (IBC).",
+    "number": {
+      "label": "Total occupants of the building",
+      "min": 6,
+      "max": 42
+    },
+    "bands": [
+      {
+        "upTo": 10,
+        "group": "R-3",
+        "steps": [
+          "Strangers sleep here. Sleeping people notice a fire late.",
+          "Next, look at the length of stay. The code calls a stay of 30 days or less \"transient\". These guests are transient, so they do not know the way out well.",
+          "A boarding house offers paid lodging that is not one family's home. For transient guests, the line is 10 occupants. {n} is 10 or fewer.",
+          "The building is small enough for Group R-3."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.4",
+            "statement": "A transient boarding house with 10 occupants or fewer is Group R-3.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (transient)",
+            "statement": "Transient means that a person stays for 30 days or less.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-30",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (boarding house)",
+            "statement": "A boarding house offers paid lodging and is not lived in as one family's home.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-3",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "R-1",
+        "steps": [
+          "Strangers sleep here. Sleeping people notice a fire late.",
+          "Next, look at the length of stay. The code calls a stay of 30 days or less \"transient\". These guests are transient, so they do not know the way out well.",
+          "A boarding house offers paid lodging that is not one family's home. For transient guests, the line is 10 occupants. {n} is more than 10.",
+          "The building is Group R-1, the same group as a hotel."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.2",
+            "statement": "A transient boarding house with more than 10 occupants is Group R-1.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (transient)",
+            "statement": "Transient means that a person stays for 30 days or less.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-30",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (boarding house)",
+            "statement": "A boarding house offers paid lodging and is not lived in as one family's home.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-3",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 310.4, 202 (transient), 202 (boarding house), 310.2; printed pages 2-3, 2-30, 3-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-10",
+    "revision": 1,
+    "text": "A college classroom building teaches adults who have finished high school. Every classroom has an occupant load under 50, and the building has no larger rooms. The occupant load of the whole building is {n}.",
+    "number": {
+      "label": "Occupant load of the whole building",
+      "min": 90,
+      "max": 1500
+    },
+    "bands": [
+      {
+        "group": "B",
+        "steps": [
+          "People learn here, so Group E may come to mind. But Group E stops at the 12th grade.",
+          "These students are adults. They can leave without being led, as office workers can.",
+          "The number does not matter here. Each classroom is under 50 people, so no room becomes assembly (Group A). The total of {n} is spread over many rooms.",
+          "Teaching students past the 12th grade is Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Teaching students who are past the 12th grade is a Group B use.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "305.1",
+            "statement": "Group E covers teaching through the 12th grade when six or more people are there at one time.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-3",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.2",
+            "statement": "A gathering room that serves another use is not Group A if its occupant load is under 50, or if its area is under 750 square feet. Either one is enough.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 304.1, 305.1, 303.1.2; printed pages 3-1, 3-2, 3-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-11",
+    "revision": 1,
+    "text": "A company cooks and packs meals for home delivery. The kitchen fills its own building of {n} square feet. It serves no restaurant or cafeteria, and customers never come in.",
+    "number": {
+      "label": "Floor area of the kitchen building, in square feet",
+      "min": 1200,
+      "max": 6400
+    },
+    "bands": [
+      {
+        "upTo": 2500,
+        "group": "B",
+        "steps": [
+          "Workers cook food here, but nobody comes to eat. So this is not a restaurant, and Group A-2 does not fit.",
+          "The risk is the cooking: heat, grease and packing material. A larger kitchen has more of all three.",
+          "The code draws the line for this kind of kitchen at 2,500 square feet. {n} square feet does not go over it.",
+          "A small commercial kitchen that is not tied to a dining place is Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "A commercial kitchen that is not tied to a dining place is Group B up to and including 2,500 square feet.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "F-1",
+        "steps": [
+          "Workers cook food here, but nobody comes to eat. So this is not a restaurant, and Group A-2 does not fit.",
+          "The risk is the cooking: heat, grease and packing material. A larger kitchen has more of all three.",
+          "The code draws the line for this kind of kitchen at 2,500 square feet. {n} square feet goes over it.",
+          "At this size, the kitchen works like a food factory. It is Group F-1, moderate-hazard factory."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "306.2",
+            "statement": "A commercial kitchen that is not tied to a dining place is Group F-1 when it is larger than 2,500 square feet.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-3",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 304.1, 306.2; printed pages 3-2, 3-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-12",
+    "revision": 1,
+    "text": "A shop sells pans, plates and small kitchen tools to the public. With its own stockroom at the back, it covers {n} square feet. It has no cafe.",
+    "number": {
+      "label": "Floor area of the shop, in square feet",
+      "min": 2200,
+      "max": 95000
+    },
+    "bands": [
+      {
+        "group": "M",
+        "steps": [
+          "The public walks in, looks at goods and buys them. That is a mercantile use.",
+          "The risk is a mix of visitors who do not know the building and shelves full of goods. This is true in a small shop and in a large one.",
+          "The definition sets no lower or upper size. So {n} square feet affects how the building is built, but not the group.",
+          "The stockroom only serves the shop, so it takes the same group. The whole shop is Group M."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "309.1",
+            "statement": "Group M is for showing and selling goods where the public can come in, with the stock that this needs.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "311.1.1",
+            "statement": "A storage room that serves another use takes the group of that use.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-11",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 309.1, 311.1.1; printed pages 3-9, 3-11",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-13",
+    "revision": 1,
+    "text": "A nursing home has {n} patients. Nurses give them medical care day and night. None of the patients could get out of the building without help. The home is designed under the building code (IBC), not the residential code.",
+    "number": {
+      "label": "Patients receiving care, not counting staff",
+      "min": 3,
+      "max": 60
+    },
+    "bands": [
+      {
+        "upTo": 5,
+        "group": "R-3",
+        "steps": [
+          "Nurses give medical care here, and the patients stay day and night.",
+          "The patients cannot get out alone. The code calls this \"incapable of self-preservation\". Staff must move each one, so the number of patients matters.",
+          "{n} patients is five or fewer. The code treats a place this small like a house, even though the care is medical.",
+          "It is Group R-3."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.3.2",
+            "statement": "A place where five people or fewer receive medical care is Group R-3. The residential code is another route if the place has the required sprinklers.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (incapable of self-preservation)",
+            "statement": "These are people who cannot respond to an emergency on their own because of age, a limitation, dependency or treatment.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-18",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (medical care)",
+            "statement": "Medical care includes nursing, medical or surgical treatment, and psychiatric care.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-20",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "I-2",
+        "steps": [
+          "Nurses give medical care here, and the patients stay day and night.",
+          "The patients cannot get out alone. The code calls this \"incapable of self-preservation\". Staff must move each one, so the number of patients matters.",
+          "The line is five patients, and {n} is more than five.",
+          "Medical care day and night for more than five people who cannot save themselves is Group I-2. Hospitals are in the same group."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.3",
+            "statement": "Group I-2 is for medical care around the clock for more than five people who cannot save themselves. Nursing homes are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-8",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (incapable of self-preservation)",
+            "statement": "These are people who cannot respond to an emergency on their own because of age, a limitation, dependency or treatment.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-18",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (medical care)",
+            "statement": "Medical care includes nursing, medical or surgical treatment, and psychiatric care.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-20",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.3.2, 202 (incapable of self-preservation), 202 (medical care), 308.3; printed pages 2-18, 2-20, 3-8, 3-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-14",
+    "revision": 1,
+    "text": "A high school has its own auditorium. Only the school uses it, for student plays and morning meetings. The occupant load of the auditorium is {n}.",
+    "number": {
+      "label": "Occupant load of the auditorium",
+      "min": 120,
+      "max": 850
+    },
+    "bands": [
+      {
+        "group": "E",
+        "steps": [
+          "Students gather here to watch and listen. In a separate building, this would be a theater or a lecture hall in Group A.",
+          "Now ask whom the room serves. It belongs to a school that teaches through the 12th grade, which is Group E.",
+          "The code does not give a school's own gathering rooms a separate group. This rule has no limit on people, so {n} does not change the answer.",
+          "The auditorium is part of the school, so it is Group E."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.3",
+            "statement": "A gathering room that belongs to a Group E school is not classified as a separate occupancy.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "305.1",
+            "statement": "Group E covers teaching through the 12th grade when six or more people are there at one time.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-3",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.1.3, 305.1; printed pages 3-1, 3-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-15",
+    "revision": 1,
+    "text": "A bank's head office (Group B) has a museum room about the history of money. It serves only the bank's staff and clients and takes up a small part of the building. The room is larger than 750 square feet. Its occupant load is {n}.",
+    "number": {
+      "label": "Occupant load of the museum room",
+      "min": 28,
+      "max": 96
+    },
+    "bands": [
+      {
+        "upTo": 49,
+        "group": "B",
+        "steps": [
+          "People gather in this room to look at a display. On its own, a museum is assembly (Group A).",
+          "But this room is \"accessory\", which means that it only serves the main use, the bank. Such a room can stay out of Group A in two ways: a load under 50 people, or an area under 750 square feet.",
+          "The room is too large for the second way. But {n} people is under 50, and one way is enough.",
+          "The room does not become assembly. It stays with the offices in Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.2",
+            "statement": "A gathering room that serves another use is not Group A if its occupant load is under 50, or if its area is under 750 square feet. Either one is enough.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Group B covers office, professional and service work.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "A-3",
+        "steps": [
+          "People gather in this room to look at a display. On its own, a museum is assembly (Group A).",
+          "This room is \"accessory\", which means that it only serves the main use, the bank. Such a room can stay out of Group A in two ways: a load under 50 people, or an area under 750 square feet.",
+          "The room is larger than 750 square feet, and {n} people is not under 50. Both ways fail, so the room is assembly.",
+          "Museums are in Group A-3."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.2",
+            "statement": "A gathering room that serves another use is not Group A if its occupant load is under 50, or if its area is under 750 square feet. Either one is enough.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.4",
+            "statement": "Group A-3 covers worship, recreation and the gathering uses that no other A group names. Lecture halls and museums are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.1.2, 304.1, 303.4; printed pages 3-1, 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-16",
+    "revision": 1,
+    "text": "A public parking garage has {n} parking spaces. Drivers park and leave. Nobody repairs or refuels cars there.",
+    "number": {
+      "label": "Parking spaces",
+      "min": 45,
+      "max": 1200
+    },
+    "bands": [
+      {
+        "group": "S-2",
+        "steps": [
+          "The building stores cars, so it is a storage use (Group S). Few people are inside, and they do not stay long.",
+          "Storage has two groups. S-1 is moderate hazard and S-2 is low hazard. What you store, and what you do with it, decides between them. The count does not.",
+          "The code names public parking garages as low hazard. It gives no limit on spaces, so {n} does not change the group.",
+          "The garage is Group S-2. A garage that repairs cars would be a different case."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "311.3",
+            "statement": "Public parking garages are Group S-2, whether open or enclosed.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-11",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 311.3; printed page 3-11",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-17",
+    "revision": 1,
+    "text": "A day program looks after {n} older adults with memory loss while their families are at work. It uses one suite in the offices of a social service agency (Group B). Staff help the adults eat and use the toilet. Staff give no medical care, are not relatives of the adults, and send everyone home each evening.",
+    "number": {
+      "label": "Adults in care, not counting staff",
+      "min": 3,
+      "max": 28
+    },
+    "bands": [
+      {
+        "upTo": 5,
+        "group": "B",
+        "steps": [
+          "The staff help with daily tasks for part of the day. The code calls this help \"custodial care\".",
+          "Adults with memory loss may not understand an alarm. Staff must guide them out, so the number of people in care matters.",
+          "The line is five people. {n} is five or fewer, so the program does not get a group of its own.",
+          "It takes the group of the main use around it. The agency is an office, so the suite is Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5.3",
+            "statement": "Day care for five people or fewer takes the group of the main use around it.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (custodial care)",
+            "statement": "Custodial care is help with everyday tasks such as bathing, cooking and taking medicine.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-7",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "304.1",
+            "statement": "Group B covers office, professional and service work.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "I-4",
+        "steps": [
+          "The staff help with daily tasks for part of the day. The code calls this help \"custodial care\".",
+          "Adults with memory loss may not understand an alarm. Staff must guide them out, so the number of people in care matters.",
+          "The line is five people, and {n} is more than five.",
+          "Everyone goes home each evening, so this is day care and not a care home. Day care for more than five adults is Group I-4."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5",
+            "statement": "Group I-4 is for more than five people of any age who receive custodial care for less than 24 hours a day, away from home and from people who are not their relatives.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (custodial care)",
+            "statement": "Custodial care is help with everyday tasks such as bathing, cooking and taking medicine.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-7",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.5.3, 202 (custodial care), 304.1, 308.5; printed pages 2-7, 3-2, 3-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-18",
+    "revision": 1,
+    "text": "A roadside motel has {n} guest rooms. Each room has its own bathroom. Travelers stay for a few nights.",
+    "number": {
+      "label": "Guest rooms",
+      "min": 14,
+      "max": 230
+    },
+    "bands": [
+      {
+        "group": "R-1",
+        "steps": [
+          "People sleep here, and sleeping people notice a fire late.",
+          "They stay for a few nights. The code calls a stay of 30 days or less \"transient\". Transient guests do not know the way out well.",
+          "The limit of 10 people that you may remember is for boarding houses and buildings with shared bathrooms or kitchens. The code's entry for motels has no such limit, so {n} rooms does not change the group.",
+          "A motel with transient guests is Group R-1."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.2",
+            "statement": "Transient motels and hotels are Group R-1. The entry gives no lower limit for them.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (transient)",
+            "statement": "Transient means that a person stays for 30 days or less.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-30",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 310.2, 202 (transient); printed pages 2-30, 3-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-19",
+    "revision": 1,
+    "text": "A warehouse stores bottled drinks for a distributor. The drinks are in small glass bottles, packed in cartons, and all have the same strength: {n} percent alcohol. There are no large tanks or barrels, and nobody makes or sells drinks there.",
+    "number": {
+      "label": "Alcohol in the drinks, in percent",
+      "min": 4,
+      "max": 45
+    },
+    "bands": [
+      {
+        "upTo": 16,
+        "group": "S-2",
+        "steps": [
+          "The building only holds goods, so it is a storage use (Group S). Few people are inside. The goods are the risk.",
+          "Storage has two groups. S-1 is moderate hazard and S-2 is low hazard. For drinks, the alcohol content decides, because strong alcohol burns.",
+          "The line is 16 percent. {n} percent does not go over it, so the drinks count as low hazard.",
+          "The warehouse is Group S-2."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "311.3",
+            "statement": "Storing drinks with up to and including 16 percent alcohol is Group S-2.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-11",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "S-1",
+        "steps": [
+          "The building only holds goods, so it is a storage use (Group S). Few people are inside. The goods are the risk.",
+          "Storage has two groups. S-1 is moderate hazard and S-2 is low hazard. For drinks, the alcohol content decides, because strong alcohol burns.",
+          "The line is 16 percent, and {n} percent is over it.",
+          "The warehouse is Group S-1. It does not go to the high-hazard group (H), because the distributor keeps only small bottles and no bulk storage."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "311.2",
+            "statement": "Storing drinks with more than 16 percent alcohol is Group S-1.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-11",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "307.1.1",
+            "statement": "A distributor of alcoholic drinks with no bulk storage is not placed in Group H, the high-hazard group.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-4",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 311.3, 311.2, 307.1.1; printed pages 3-4, 3-11",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-20",
+    "revision": 1,
+    "text": "A shared house rents bedrooms to musicians on one-year leases. The residents are not a family. They share the kitchen and the bathrooms. Nobody receives care. The house has {n} residents in all. It is designed under the building code (IBC).",
+    "number": {
+      "label": "Residents of the house",
+      "min": 8,
+      "max": 40
+    },
+    "bands": [
+      {
+        "upTo": 16,
+        "group": "R-3",
+        "steps": [
+          "People sleep here, and sleeping people notice a fire late. But they live here for a year, so they know the way out.",
+          "The residents have their own bedrooms but share the kitchen and bathrooms. The code calls this \"congregate living\".",
+          "For people who stay longer than 30 days, the line is 16 occupants. {n} is 16 or fewer.",
+          "The house is Group R-3."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.4",
+            "statement": "Nontransient congregate living with 16 occupants or fewer is Group R-3.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (congregate living facilities)",
+            "statement": "These buildings have sleeping units, and the residents share a kitchen, bathrooms or both.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-6",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (transient)",
+            "statement": "Transient means that a person stays for 30 days or less.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-30",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "R-2",
+        "steps": [
+          "People sleep here, and sleeping people notice a fire late. But they live here for a year, so they know the way out.",
+          "The residents have their own bedrooms but share the kitchen and bathrooms. The code calls this \"congregate living\".",
+          "For people who stay longer than 30 days, the line is 16 occupants. {n} is more than 16.",
+          "The house is Group R-2, the same group as an apartment building."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.3",
+            "statement": "Nontransient congregate living with more than 16 occupants is Group R-2.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (congregate living facilities)",
+            "statement": "These buildings have sleeping units, and the residents share a kitchen, bathrooms or both.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-6",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (transient)",
+            "statement": "Transient means that a person stays for 30 days or less.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-30",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 310.4, 202 (congregate living facilities), 202 (transient), 310.3; printed pages 2-6, 2-30, 3-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-21",
+    "revision": 1,
+    "text": "A factory makes ceramic sinks from clay and fires them in electric kilns. Packing uses very little material that burns. {n} people work there.",
+    "number": {
+      "label": "Workers in the factory",
+      "min": 12,
+      "max": 280
+    },
+    "bands": [
+      {
+        "group": "F-2",
+        "steps": [
+          "Workers make a product here, so this is a factory use (Group F).",
+          "Factories have two groups. F-1 is moderate hazard and F-2 is low hazard. The question is whether the product and the process add much fuel to a fire.",
+          "Fired clay does not burn, and the packing adds little. The number of workers is not part of this test, so {n} does not change the group.",
+          "Making ceramic products is Group F-2."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "306.3",
+            "statement": "Group F-2 is for making products that do not burn, by a process with no major fire hazard. Ceramic products are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-4",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 306.3; printed page 3-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-22",
+    "revision": 1,
+    "text": "A four-story building contains {n} apartments and nothing else. Each apartment is a complete home with its own kitchen and bathroom. The tenants live there year after year.",
+    "number": {
+      "label": "Apartments in the building",
+      "min": 2,
+      "max": 14
+    },
+    "bands": [
+      {
+        "upTo": 2,
+        "group": "R-3",
+        "steps": [
+          "People sleep here, but they live here long term, so they know the way out.",
+          "Each apartment is a complete home. The code calls it a \"dwelling unit\". More units means more households that depend on the same building.",
+          "Here you count the homes, not the people. The line is two dwelling units, and {n} does not go over it.",
+          "The building is Group R-3. A low two-family house could use the residential code, but this building has four stories."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.4",
+            "statement": "A building with one or two dwelling units, where people live long term, is Group R-3.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (dwelling unit)",
+            "statement": "A dwelling unit is a complete home, with its own places to live, sleep, eat, cook and wash.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "101.2",
+            "statement": "The residential code can replace the building code only for some small houses, and detached two-family houses must have three stories or fewer to qualify.",
+            "confirmedIn": "2021 IBC, first printing, p. 1-1",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "R-2",
+        "steps": [
+          "People sleep here, but they live here long term, so they know the way out.",
+          "Each apartment is a complete home. The code calls it a \"dwelling unit\". More units means more households that depend on the same building.",
+          "Here you count the homes, not the people. The line is two dwelling units, and {n} is more than two.",
+          "The building is Group R-2, the group for apartment buildings."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "310.3",
+            "statement": "A building with more than two dwelling units, where people live long term, is Group R-2.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-10",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (dwelling unit)",
+            "statement": "A dwelling unit is a complete home, with its own places to live, sleep, eat, cook and wash.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-9",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 310.4, 202 (dwelling unit), 101.2, 310.3; printed pages 1-1, 2-9, 3-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-23",
+    "revision": 1,
+    "text": "A day nursery on the third floor of an office building looks after {n} children. All of them are 2 1/2 years old or younger. The care rooms open onto a corridor that leads to the stairs. Nobody stays overnight.",
+    "number": {
+      "label": "Children in care",
+      "min": 12,
+      "max": 140
+    },
+    "bands": [
+      {
+        "group": "I-4",
+        "steps": [
+          "Babies and toddlers cannot leave on their own. Adults must carry them, here down two stories of stairs.",
+          "The code lets a center for up to 100 such children be Group E when leaving is easy. Every care room must be on the level where people walk out, with its own door to the outside.",
+          "These rooms are on the third floor and have no such doors. The exception fails for any number of children, so {n} does not change the group.",
+          "Day care for more than five children of this age, without that exception, is Group I-4."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5",
+            "statement": "Group I-4 is for more than five people of any age who receive custodial care for less than 24 hours a day, away from home and from people who are not their relatives.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "308.5.1",
+            "statement": "Day care for 6 to 100 children aged 2 1/2 or younger is Group E if every care room is on the level of exit discharge and has its own exit door to the outside.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-9",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (exit discharge, level of)",
+            "statement": "This is the story where an exit ends and the way to the street begins.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-10",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.5, 308.5.1, 202 (exit discharge, level of); printed pages 2-10, 3-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "OC-24",
+    "revision": 1,
+    "text": "A small theater is the only use in its own tenant space. The audience sits in fixed seats and watches plays. The occupant load of the whole space, with actors and staff, is {n}. No food or drink is sold.",
+    "number": {
+      "label": "Occupant load of the whole tenant space",
+      "min": 30,
+      "max": 170
+    },
+    "bands": [
+      {
+        "upTo": 49,
+        "group": "B",
+        "steps": [
+          "People gather here to watch a play, so this looks like assembly (Group A).",
+          "An audience sits close together in low light. The more people there are, the longer it takes to empty the rows.",
+          "A gathering use that fills its own tenant space moves out of Group A when the occupant load is under 50. The occupant load is the count that the exits are planned for. Here it is {n}.",
+          "{n} is under 50, so this theater is Group B."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.1",
+            "statement": "A gathering use that fills a whole building or tenant space is Group B when its occupant load is under 50.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (occupant load)",
+            "statement": "The exits are designed for this count of people.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-22",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "group": "A-1",
+        "steps": [
+          "People gather here to watch a play, so this looks like assembly (Group A).",
+          "An audience sits close together in low light. The more people there are, the longer it takes to empty the rows.",
+          "The small-space rule needs an occupant load under 50. The occupant load is the count that the exits are planned for. Here it is {n}, so the rule does not help.",
+          "Watching plays, music or films, usually from fixed seats, is Group A-1."
+        ],
+        "codeRefs": [
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.1.1",
+            "statement": "A gathering use that fills a whole building or tenant space is Group B when its occupant load is under 50.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-1",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "202 (occupant load)",
+            "statement": "The exits are designed for this count of people.",
+            "confirmedIn": "2021 IBC, first printing, p. 2-22",
+            "confirmedOn": "2026-12-23"
+          },
+          {
+            "code": "IBC",
+            "edition": "2021",
+            "section": "303.2",
+            "statement": "Group A-1 is for watching plays, music or films, usually from fixed seats. Theaters are on its list.",
+            "confirmedIn": "2021 IBC, first printing, p. 3-2",
+            "confirmedOn": "2026-12-23"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.1.1, 202 (occupant load), 303.2; printed pages 2-22, 3-1, 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  }
+]

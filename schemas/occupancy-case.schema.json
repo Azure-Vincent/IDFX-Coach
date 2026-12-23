@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "idfx-coach/occupancy-case.schema.json",
+  "title": "Code Lab occupancy case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "revision",
+    "text",
+    "number",
+    "bands",
+    "sources",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^OC-[0-9]{2}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\{n\\}",
+      "description": "The use, with {n} where the number goes"
+    },
+    "number": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "min",
+        "max"
+      ],
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "min": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max": {
+          "type": "integer"
+        }
+      }
+    },
+    "bands": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "description": "In order. A band covers the numbers up to and including upTo. The last has none",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "group",
+          "steps",
+          "codeRefs"
+        ],
+        "properties": {
+          "upTo": {
+            "type": "integer"
+          },
+          "group": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": {
+              "type": "string"
+            }
+          },
+          "codeRefs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "question.schema.json#/$defs/codeRef"
+            }
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "question.schema.json#/$defs/source"
+      }
+    },
+    "status": {
+      "enum": [
+        "needs_review",
+        "verified",
+        "retired"
+      ]
+    }
+  }
+}

@@ -59,6 +59,9 @@ Editing a verified question returns it to `needs_review`. Backup writes one file
 - **Mastery** counts recent answers more, and harder questions more. Below 10 answers in an area, it shows "not enough data".
 - **Readiness** is a range with its basis, for example "62-74% correct on 180 unseen questions". It never becomes a predicted scaled score, because CIDQ's conversion is not published.
 - **Mock weighting**: the 100 scored items follow the weights exactly (14/15/16/19/16/20). The 15 unscored items are then drawn from the rest. The app makes many random drafts and keeps one where no question gives away another (`content/mock-clashes.json`).
+- **Code Lab** (`src/core/lab.ts`): each skill turns a set of numbers into a problem, its answers and its steps. The values come from `content/code-lab.json`, and a skill stays locked while one of them is unconfirmed. Results go to the `drills` table and never change mastery.
+- **Code Lookup** (`src/core/lookup.ts`): a round of 8 takes missed tasks first, then new ones, then the oldest. Results also go to `drills`.
+- **Plan Reading** (`src/core/topics.ts`): ordinary practice questions with a `read_` topic, in their own session.
 
 | Questions | EC | PD | PR | SP | FF | SC | Total |
 |---|---|---|---|---|---|---|---|

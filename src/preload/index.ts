@@ -8,6 +8,7 @@ const api: Api = {
   saveSettings: s => ipcRenderer.invoke('saveSettings', s),
   saveMock: e => ipcRenderer.invoke('saveMock', e),
   finishMock: e => ipcRenderer.invoke('finishMock', e),
+  saveDrill: d => ipcRenderer.invoke('saveDrill', d),
   setCause: (id, cause) => ipcRenderer.invoke('setCause', id, cause),
   reportQuestion: (id, r) => ipcRenderer.invoke('reportQuestion', id, r),
   editQuestion: (id, e) => ipcRenderer.invoke('editQuestion', id, e),

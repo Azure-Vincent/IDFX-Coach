@@ -7,13 +7,17 @@ export interface Exhibit { file: string; alt: string; width: number; height: num
 export interface Source { id: 'CG' | 'PPI' | 'IBC' | 'WEB'; title: string; page?: string; edition?: string; url?: string; openedOn?: string }
 export interface CodeRef { code: string; edition: string; section: string; statement: string; confirmedIn?: string; confirmedOn?: string }
 
+/** wall_removal is on the Practice screen. The read_ topics make up Plan Reading. */
+export type Topic = 'wall_removal' | ReadingTopic
+export type ReadingTopic = 'read_plans' | 'read_symbols' | 'read_scales' | 'read_matrices' | 'read_diagrams'
+
 export interface Question {
   id: string; revision: number; area: AreaId; task: string; type: QuestionType; vignetteId?: string
   difficulty: 1 | 2 | 3; skill: 'recall' | 'apply' | 'judge'
   /** later_check: kept for a lesson's check on a later day, and shown nowhere before it */
   pool: 'practice' | 'lesson_check' | 'later_check' | 'diagnostic' | 'mock'
   /** A theme that runs across tasks and can be practiced alone */
-  topic?: 'wall_removal'
+  topic?: Topic
   stem: string; exhibit?: Exhibit
   options?: { id: string; text: string; rationale: string }[]
   answer: { optionId?: string; targetId?: string; value?: number; unit?: string; tolerance?: number; rounding?: string; placements?: Record<string, string> }
@@ -32,8 +36,8 @@ export interface Vignette { id: string; title: string; scenario: string[]; exhib
 export interface Response { optionId?: string; targetId?: string; text?: string; placements?: Record<string, string> }
 
 export interface SessionItem { questionId: string; revision: number; optionOrder?: string[]; response: Response; confidence?: Confidence; seconds: number; correct?: boolean }
-/** practice: filtered. weak: adaptive. mistakes: due re-tests. lesson: a lesson's three checks. diagnostic: 30 questions in exam proportion. */
-export type Mode = 'practice' | 'weak' | 'mistakes' | 'lesson' | 'diagnostic'
+/** practice: filtered. weak: adaptive. mistakes: due re-tests. lesson: a lesson's three checks. diagnostic: 30 questions in exam proportion. reading: Plan Reading. */
+export type Mode = 'practice' | 'weak' | 'mistakes' | 'lesson' | 'diagnostic' | 'reading'
 export interface PracticeSession { id: string; mode: Mode; lessonId?: string; startedAt: string; index: number; items: SessionItem[] }
 
 /** One question of a mock exam. After a break, viewed ones are locked. `answered` and `correct` are set at the end. */
@@ -103,8 +107,31 @@ export interface History {
   confused: Record<string, string>
   /** Finished mock exams, oldest first */
   mocks: MockExam[]
+  /** Code Lab problems and Code Lookup tasks, oldest first. They never count toward mastery, which rests on verified questions. */
+  drills: Drill[]
 }
-export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; /** The open mock exam */ mock?: MockExam; /** Mock questions that give each other away, so they never share an exam */ clashes: string[][]; version: string }
+/** One checked Code Lab problem (`item` is the skill) or Code Lookup task (`item` is its id) */
+export interface Drill { kind: 'lab' | 'lookup'; item: string; correct: boolean; seconds: number; at: string; day: string }
+
+export type LabSkillId = 'occupancy' | 'load' | 'egress' | 'clearance' | 'finish'
+/** content/code-lab.json: every code value that Code Lab uses, with where each was confirmed */
+export interface LabData {
+  refs: Record<string, CodeRef>
+  skills: { id: LabSkillId; title: string; lesson: string; refs: string[] }[]
+  uses: { id: string; label: string; factor: number; basis: 'net' | 'gross'; min: number; max: number }[]
+  egress: { oneExitMax: Record<string, number>; twoExitsMax: number; threeExitsMax: number; mainExitAbove: number; perPerson: Record<'stair' | 'door', { usual: number; reduced: number }>; least: Record<'stair' | 'door', number> }
+  clearance: { turning: { new: number; old: number }; floor: { new: number; old: number }; corridor: { usual: number; few: number; fewBelow: number; school: number; schoolFrom: number }; apart: { usual: number; sprinklers: number }; ceiling: { usual: number; service: number } }
+  finish: { groups: { id: string; label: string; sprinklers: FinishClass[]; none: FinishClass[]; note?: string }[]; flameMax: Record<FinishClass, number>; smokeMax: number }
+}
+export type FinishClass = 'A' | 'B' | 'C'
+/** A use with a number in it. The number can change the group. */
+export interface OccupancyCase { id: string; revision: number; text: string; number: { label: string; min: number; max: number }; bands: { upTo?: number; group: string; steps: string[]; codeRefs: CodeRef[] }[]; sources: Source[]; status: Question['status'] }
+
+export type BookId = 'IBC' | 'IRC' | 'IPC' | 'A117.1'
+/** content/code-outline.json: the chapters and sections that CIDQ lists for the exam */
+export interface CodeBook { id: BookId; name: string; edition: string; url: string; chapters: { id: string; title: string; url?: string; sections: { id: string; title: string }[] }[] }
+export interface LookupTask { id: string; revision: number; prompt: string; book: BookId; section: string; why: string; words: string[]; near: { book: BookId; section: string; why: string }[]; sources: Source[]; status: Question['status'] }
+export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; /** The open mock exam */ mock?: MockExam; /** Mock questions that give each other away, so they never share an exam */ clashes: string[][]; lab: LabData; cases: OccupancyCase[]; books: CodeBook[]; lookups: LookupTask[]; version: string }
 export interface Filters { areas: AreaId[]; types: (QuestionType | 'vignette')[]; difficulty: number[]; count: number }
 
 export interface Api {
@@ -114,6 +141,8 @@ export interface Api {
   saveMock(e: MockExam): Promise<void>
   /** Grades and records an exam. Doing it twice records it once. */
   finishMock(e: MockExam): Promise<History>
+  /** Records one checked Code Lab problem or Code Lookup task */
+  saveDrill(d: Pick<Drill, 'kind' | 'item' | 'correct' | 'seconds'>): Promise<History>
   setCause(questionId: string, cause: Cause | null): Promise<History>
   reviewCard(card: CardState, rating: Rating): Promise<History>
   markLessonRead(lessonId: string, revision: number, read: boolean): Promise<History>

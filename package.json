@@ -1,6 +1,6 @@
 {
   "name": "idfx-coach",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "description": "Offline study app for the NCIDQ Interior Design Fundamentals Exam",
   "author": "IDFX Coach",
   "private": true,
@@ -16,6 +16,7 @@
     "test:lessons": "node scripts/app-test-lessons.mjs",
     "test:tour": "node scripts/app-test-tour.mjs",
     "test:mock": "node scripts/app-test-mock.mjs",
+    "test:code": "node scripts/app-test-code.mjs",
     "test:faults": "node scripts/app-test-faults.mjs",
     "dist:win": "npm run build && electron-builder --win --publish never && node scripts/check-package.mjs"
   },

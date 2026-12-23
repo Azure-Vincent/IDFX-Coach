@@ -30,6 +30,8 @@ jobs:
         run: npm run test:tour -- "release/win-unpacked/IDFX Coach.exe"
       - name: Sit a mock exam in the packaged app
         run: npm run test:mock -- "release/win-unpacked/IDFX Coach.exe"
+      - name: Use Code Lab, Code Lookup and Plan Reading in the packaged app
+        run: npm run test:code -- "release/win-unpacked/IDFX Coach.exe"
       - name: Test faults in the packaged app
         run: npm run test:faults -- "release/win-unpacked/IDFX Coach.exe"
       - uses: actions/upload-artifact@v4

@@ -1,0 +1,1391 @@
+[
+  {
+    "id": "CL-001",
+    "revision": 1,
+    "prompt": "A hotel's new restaurant is ready, but its private dining room is still under construction. The owner wants to start serving guests in the finished part next week. Find what the city must issue before guests may use only that part.",
+    "book": "IBC",
+    "section": "111",
+    "why": "Opening for use is a question for the building department, so start in the administration chapter. The section on the certificate that allows a building to be used also covers use before all the work is done.",
+    "words": [
+      "temporary",
+      "occupied"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "110",
+        "why": "This covers the site visits during and after the work. A passed visit leads to the approval to open, but it is not that approval."
+      },
+      {
+        "book": "IBC",
+        "section": "105",
+        "why": "This covers permission to do the construction work. The owner already has that and now needs permission to use the space."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 1-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-002",
+    "revision": 1,
+    "prompt": "A client is fitting out a strip-mall unit as a hair salon, with a self-service laundry next door. You must label the use of each space on the code summary sheet. Find the use group that lists both.",
+    "book": "IBC",
+    "section": "304",
+    "why": "Naming a use sends you to the chapter that sorts buildings by use. Both are service businesses, so read the list of examples for the group that also holds offices and banks.",
+    "words": [
+      "barber",
+      "laundries"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "309",
+        "why": "This group is for places that display and sell goods. A salon and a laundry mainly sell a service."
+      },
+      {
+        "book": "IBC",
+        "section": "302",
+        "why": "This gives the general rules for sorting a building by use. The lists of example businesses are in the separate group sections."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 3-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-003",
+    "revision": 1,
+    "prompt": "A nonprofit will care for 30 older adults with memory loss in a storefront center. They arrive in the morning, need staff help all day, and go home each night. Find the use group for this center.",
+    "book": "IBC",
+    "section": "308",
+    "why": "The question is how to sort the use, so go to the chapter on use groups. The people depend on care from staff, which points to the group for care settings, including care that lasts only part of the day.",
+    "words": [
+      "custodial care",
+      "day care"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "310",
+        "why": "This group is for places where people sleep, including some small supervised homes. Nobody sleeps at this center."
+      },
+      {
+        "book": "IBC",
+        "section": "304",
+        "why": "This group covers offices, clinics and service businesses. All-day personal care by staff is sorted elsewhere."
+      },
+      {
+        "book": "IBC",
+        "section": "422",
+        "why": "This gives extra building rules for clinics where treatment leaves patients unable to escape alone. It does not name the group for a day center."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 3-8 to 3-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-004",
+    "revision": 1,
+    "prompt": "A university is planning a five-story residence hall where students live for the whole school year. Your drawings must state its use group and subgroup. Find where this building is listed.",
+    "book": "IBC",
+    "section": "310",
+    "why": "Sorting a building by use starts in the chapter on use groups. The students sleep there, so look at the group for sleeping and living, then compare long stays with short stays.",
+    "words": [
+      "dormitories",
+      "permanent in nature"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "305",
+        "why": "This group is for teaching children through high school. A building where college students sleep is not listed there."
+      },
+      {
+        "book": "IBC",
+        "section": "308",
+        "why": "This group is for people who need care or are held under security. The students live independently."
+      },
+      {
+        "book": "IBC",
+        "section": "420",
+        "why": "This gives extra building rules for places where people live and sleep. It applies after you have named the group."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 3-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-005",
+    "revision": 1,
+    "prompt": "An office building has a skylit court that rises through five open floors. The client wants glass walls, not solid ones, between the court and the offices around it. Find what must separate the court from those offices, and when glass is allowed.",
+    "book": "IBC",
+    "section": "404",
+    "why": "This is a special building feature, so go to the chapter with extra rules for special uses and spaces. The section on tall open courts has its own rule for the walls around them.",
+    "words": [
+      "atrium",
+      "glass wall"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "712",
+        "why": "This lists the ways a floor opening may be allowed at all. For a court like this it sends you on to the special rules."
+      },
+      {
+        "book": "IBC",
+        "section": "716",
+        "why": "This covers rated doors, windows and glass in rated walls in general. The special glass wall option for this court is elsewhere."
+      },
+      {
+        "book": "IBC",
+        "section": "1019",
+        "why": "This covers open stairs that people use on the way to an exit. It does not set the walls around the whole court."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 4-8 to 4-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-006",
+    "revision": 1,
+    "prompt": "A furniture showroom has a very high ceiling. The owner wants to add a raised partial floor inside the room, open to the sales area below. Find how large it may be before it stops counting as part of the level below.",
+    "book": "IBC",
+    "section": "505",
+    "why": "The size and number of floors belong to the chapter on general building heights and areas. Look there for the section on partial floors inside a room and its limit on area.",
+    "words": [
+      "mezzanine",
+      "aggregate area"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "504",
+        "why": "This limits how tall a building may be and how many floors it may have. It does not say when a partial floor is left out of that count."
+      },
+      {
+        "book": "IBC",
+        "section": "506",
+        "why": "This sets how large each full floor of the building may be. The size of a partial floor within one room has its own rule."
+      },
+      {
+        "book": "IBC",
+        "section": "1015",
+        "why": "This covers the protective barrier at the open edge of the raised floor. It does not limit the size of that floor."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 5-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-007",
+    "revision": 1,
+    "prompt": "You are laying out a new three-story apartment building. The wall between two neighbors' living rooms needs a fire rating. Find that rating for this type of wall, and how far up the wall must run.",
+    "book": "IBC",
+    "section": "708",
+    "why": "Fire-rated walls are in the chapter on fire and smoke protection. That chapter has one section per wall type, and the type used between homes in one building lists them in its opening scope.",
+    "words": [
+      "separating dwelling",
+      "continuity"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "707",
+        "why": "This covers a stronger type of rated wall, used around exit stairs and between some uses. The usual wall between apartments is not in its list."
+      },
+      {
+        "book": "IBC",
+        "section": "420",
+        "why": "This says that homes in one building need a rated wall between them. It then sends you to another section for the rating and the height of that wall."
+      },
+      {
+        "book": "IBC",
+        "section": "1206",
+        "why": "This covers how well the same wall blocks noise. It gives no fire rating."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 7-13 to 7-14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-008",
+    "revision": 1,
+    "prompt": "An office remodel adds new copper pipes and electrical conduit that run through an existing fire-rated wall. The contractor asks how to close the gaps around them. Find the rules for sealing these holes.",
+    "book": "IBC",
+    "section": "714",
+    "why": "The hole weakens a rated wall, so go to the chapter on fire and smoke protection. Then find the section for items such as pipes, tubes and conduit that pass through a wall.",
+    "words": [
+      "annular space",
+      "firestop"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "717",
+        "why": "This covers air ducts and grilles, and the dampers inside them. Pipes and conduit are handled in another section."
+      },
+      {
+        "book": "IBC",
+        "section": "715",
+        "why": "This covers the long gaps where two building parts meet. It is not about a hole made for a pipe."
+      },
+      {
+        "book": "IBC",
+        "section": "718",
+        "why": "This covers cutting off hidden spaces inside walls and floors. It is not the main rule for a pipe through a rated wall."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 7-20 to 7-21",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-009",
+    "revision": 1,
+    "prompt": "A clinic manager wants a larger viewing window in the door between an exam area and a fire-rated hallway. The door itself must keep its fire label. Find what kind of glass that door may have.",
+    "book": "IBC",
+    "section": "716",
+    "why": "The door closes an opening in a rated wall, so look in the chapter on fire and smoke protection. The section on rated doors, windows and shutters also covers the glass in them.",
+    "words": [
+      "glazing in fire door",
+      "labeled"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1010",
+        "why": "This covers how doors on the way out work: their size, swing, locks and hardware. It does not rate the glass for fire."
+      },
+      {
+        "book": "IBC",
+        "section": "2406",
+        "why": "This covers glass that people could walk or fall into. It deals with injury, not with keeping a fire label."
+      },
+      {
+        "book": "IBC",
+        "section": "708",
+        "why": "This covers the rated hallway wall. For openings in that wall it sends you to another section."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 7-24 to 7-30",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-010",
+    "revision": 1,
+    "prompt": "A wood-framed inn is getting dropped soffits above its guest room closets. The hollow stud walls connect with the empty space inside the soffits. Find where solid blocking must cut off these hidden paths so fire cannot travel through them.",
+    "book": "IBC",
+    "section": "718",
+    "why": "The aim is to stop fire inside the construction, so go to the fire and smoke protection chapter. The hidden voids in walls, floors and soffits have their own section there.",
+    "words": [
+      "fireblocking",
+      "soffits"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "714",
+        "why": "This covers sealing around pipes and similar items that pass through walls and floors. No such item is involved here."
+      },
+      {
+        "book": "IBC",
+        "section": "715",
+        "why": "This covers gaps where rated building parts meet. It is not about hollow framing that links a wall to a soffit."
+      },
+      {
+        "book": "IBC",
+        "section": "712",
+        "why": "This covers openings that link one floor level to another. The voids here are hidden inside the construction of one room."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 7-37 to 7-38",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-011",
+    "revision": 1,
+    "prompt": "A law firm wants stained wood panels on the walls of its reception area and on the hallway that leads to the exit stair. You must check the panels' flame spread rating. Find the class that each space needs.",
+    "book": "IBC",
+    "section": "803",
+    "why": "Surface materials point to the interior finishes chapter. Panels that cover whole walls count as a finish and not as decoration, so use the section on walls and ceilings and its table by building use.",
+    "words": [
+      "flame spread index",
+      "Class A"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "806",
+        "why": "This covers trim and items hung as decoration, such as curtains. Panels that cover a wall are sent back to the wall finish rules."
+      },
+      {
+        "book": "IBC",
+        "section": "804",
+        "why": "This covers materials used on the floor, which are tested in a different way."
+      },
+      {
+        "book": "IBC",
+        "section": "802",
+        "why": "This gives a short overview and points to the detailed sections. It has no table of classes by room."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 8-1 to 8-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-012",
+    "revision": 1,
+    "prompt": "A nursing home wants new carpet in the hallways that residents use to reach the exits. The sales rep sends a test report on how the carpet resists fire. Find which test class the hallway carpet must meet.",
+    "book": "IBC",
+    "section": "804",
+    "why": "Fire testing of a surface material belongs to the interior finishes chapter. Carpet is walked on, so use the section for floors and look for the rule on hallways and stairs.",
+    "words": [
+      "critical radiant flux",
+      "carpet-type"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "803",
+        "why": "This covers materials on walls and ceilings, with different tests and classes. It would apply to carpet only if it were put on a wall."
+      },
+      {
+        "book": "A117.1",
+        "section": "302",
+        "why": "This is about whether a floor is firm and safe to walk or roll on. It does not deal with fire tests."
+      },
+      {
+        "book": "IBC",
+        "section": "805",
+        "why": "This covers wood and other burnable materials built into floors of buildings with noncombustible structure. It gives no class for carpet."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 8-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-013",
+    "revision": 1,
+    "prompt": "A hotel ballroom will have large fabric banners and swags hung from its ceiling and walls. The event team asks how much fabric is allowed and what fire test it needs. Find the rule.",
+    "book": "IBC",
+    "section": "806",
+    "why": "Fabric in a room is part of the interior finishes chapter. These pieces hang loose and are not glued to a surface, so go to the section for decoration and not the one for wall finishes.",
+    "words": [
+      "fabric hangings",
+      "suspended"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "803",
+        "why": "This covers materials fixed to walls and ceilings, including glued fabric. Loose hanging fabric is treated as decoration."
+      },
+      {
+        "book": "IBC",
+        "section": "410",
+        "why": "This covers performance stages and their own curtain and scenery. The banners here hang in a ballroom."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 8-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-014",
+    "revision": 1,
+    "prompt": "A call center will get a new hung ceiling with a metal grid and lay-in sound-absorbing tiles. The specification writer needs the installation standards that the grid must follow. Find where they are named.",
+    "book": "IBC",
+    "section": "808",
+    "why": "A ceiling product inside a room points to the interior finishes chapter. Most of that chapter covers how surfaces burn, but one short section covers how this kind of grid is built and installed.",
+    "words": [
+      "suspension systems",
+      "lay-in panel"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "803",
+        "why": "This covers how the exposed ceiling surface behaves in a fire. It does not name the installation standards for the metal grid."
+      },
+      {
+        "book": "IBC",
+        "section": "1206",
+        "why": "This covers noise that passes between homes or guest rooms. It is not about installing a ceiling grid."
+      },
+      {
+        "book": "IBC",
+        "section": "720",
+        "why": "This covers insulation used to block heat or sound. The tile grid has its own section."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 8-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-015",
+    "revision": 1,
+    "prompt": "You are marking red wall cabinets for hand-held fire equipment on a large office plan. The client asks how far a worker may have to walk to reach one. Find the rule for spacing them.",
+    "book": "IBC",
+    "section": "906",
+    "why": "Equipment that fights a fire is in the fire protection systems chapter. The units are picked up by hand, so choose the section on portable units and find its rules on size and spacing.",
+    "words": [
+      "portable",
+      "distance of travel"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "903",
+        "why": "This covers the overhead water system that works by itself. It does not space hand-held units."
+      },
+      {
+        "book": "IBC",
+        "section": "1017",
+        "why": "This limits how far people walk to reach an exit. The walk to fire equipment is a separate rule."
+      },
+      {
+        "book": "IBC",
+        "section": "907",
+        "why": "This covers devices that detect a fire and warn people. They do not put it out."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 9-14 to 9-16",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-016",
+    "revision": 1,
+    "prompt": "A new community theater will have red wall-mounted boxes that people pull to warn everyone of a fire. The electrician asks where on the exit path these boxes must go. Find the rule for placing them.",
+    "book": "IBC",
+    "section": "907",
+    "why": "The pull boxes are part of a building system for fire safety, so start in the fire protection systems chapter. Choose the section on detecting a fire and sounding a warning, then its part on devices that start the signal.",
+    "words": [
+      "manual fire alarm boxes",
+      "initiating devices"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "917",
+        "why": "This covers when a large college campus must study the need for a system that sends emergency messages. It does not place fire pull boxes."
+      },
+      {
+        "book": "IBC",
+        "section": "911",
+        "why": "This covers the room where firefighters control a large building's systems. It is not about devices along the exits."
+      },
+      {
+        "book": "A117.1",
+        "section": "309",
+        "why": "This covers how easy a control is to use. It does not say where on the exit path a pull box must be."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 9-16 and 9-24",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-017",
+    "revision": 1,
+    "prompt": "A small hotel wants a gas fireplace in each guest room. The owner worries about an invisible, odorless gas building up while guests sleep. Find whether each room needs a device that senses it, and where the device goes.",
+    "book": "IBC",
+    "section": "915",
+    "why": "The gas from burning fuel is carbon monoxide, and a sensor for it is a life safety device. Look in the fire protection systems chapter for the section on that gas alone.",
+    "words": [
+      "carbon monoxide",
+      "fuel-burning"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "916",
+        "why": "This covers sensors for other dangerous gases in certain special spaces. It is not the rule for gas from fireplaces."
+      },
+      {
+        "book": "IBC",
+        "section": "907",
+        "why": "This covers devices that sense smoke and heat and warn of a fire. This gas has its own section."
+      },
+      {
+        "book": "IRC",
+        "section": "R315",
+        "why": "This covers the same hazard in houses. A hotel is not a house, so that code does not apply."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 9-40 to 9-41",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-018",
+    "revision": 1,
+    "prompt": "A brewery taproom has loose tables, a standing bar and a small shop. Before you size any doors, you must work out how many people to plan for in each area. Find the method and the table for this count.",
+    "book": "IBC",
+    "section": "1004",
+    "why": "The count is the first step in planning the way out, so go to the egress chapter. Its early section on the number of people gives a floor area per person for each kind of use.",
+    "words": [
+      "occupant load factor",
+      "without fixed seating"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1005",
+        "why": "This turns the number of people into door and stair width. You need the count before you can use it."
+      },
+      {
+        "book": "IBC",
+        "section": "1006",
+        "why": "This turns the number of people into a number of ways out. It does not tell you how to count them."
+      },
+      {
+        "book": "IBC",
+        "section": "303",
+        "why": "This tells you the use group for places where people gather. It does not give floor area per person."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 10-2 to 10-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-019",
+    "revision": 1,
+    "prompt": "A law office wants a large training room with only one door. You know how many people the room will hold and how far they walk inside it. Find whether one way out is enough.",
+    "book": "IBC",
+    "section": "1006",
+    "why": "A room's ways out are in the egress chapter. The question is how many, so choose the section that sets the count from the number of people and the walk inside the room.",
+    "words": [
+      "common path",
+      "two exits"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1007",
+        "why": "This sets how far apart two doors must be. First you must know that two are needed."
+      },
+      {
+        "book": "IBC",
+        "section": "1004",
+        "why": "This tells you how many people to count in the room. You already have that number."
+      },
+      {
+        "book": "IBC",
+        "section": "1005",
+        "why": "This sets how wide the way out must be, not how many ways out you need."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 10-5 to 10-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-020",
+    "revision": 1,
+    "prompt": "A hotel meeting room needs two doors to the hallway. The client wants both next to each other so the far wall stays free for a screen. Find how far apart the two doors must be.",
+    "book": "IBC",
+    "section": "1007",
+    "why": "Doors for getting out are in the egress chapter. The number is already settled, so choose the section on how those doors are arranged and spaced.",
+    "words": [
+      "diagonal dimension",
+      "distance apart"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1006",
+        "why": "This tells you whether the room needs one door, two or more. It does not space them."
+      },
+      {
+        "book": "IBC",
+        "section": "1010",
+        "why": "This covers each door itself, such as its width, swing and hardware. It does not set the distance between two doors."
+      },
+      {
+        "book": "IBC",
+        "section": "1017",
+        "why": "This limits the walk from a point in the building to an exit. It is not the distance between two doors."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-021",
+    "revision": 1,
+    "prompt": "A crowded music club has a pair of swinging doors to the street. The owner has specified ordinary lever latches. Find whether the doors need a push bar that opens under the pressure of a crowd.",
+    "book": "IBC",
+    "section": "1010",
+    "why": "The doors are on the way out, so go to the egress chapter. The push bar is a kind of latch hardware, which is covered in the section on doors and gates.",
+    "words": [
+      "panic",
+      "hardware"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1005",
+        "why": "This covers how wide the doors must be for the number of people. It does not choose the hardware."
+      },
+      {
+        "book": "A117.1",
+        "section": "404",
+        "why": "This covers doors that people with disabilities can use, such as easy handles. It does not say when a crowd needs a push bar."
+      },
+      {
+        "book": "IBC",
+        "section": "716",
+        "why": "This covers doors that hold back fire and carry a label. The question here is about crowds getting out."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 10-16 to 10-17",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-022",
+    "revision": 1,
+    "prompt": "An architect has sketched a floating stair for a public library, with open gaps between the steps. The client loves the light look. Find whether the backs of the steps may stay open.",
+    "book": "IBC",
+    "section": "1011",
+    "why": "The stair is part of the way out, so use the egress chapter. The shape of each step is in the section on stairs, under the rules for treads and risers.",
+    "words": [
+      "solid risers",
+      "nosing"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1023",
+        "why": "This covers the rated enclosure around an exit stair. For the steps themselves you need the general stair section."
+      },
+      {
+        "book": "IBC",
+        "section": "1015",
+        "why": "This covers gaps in the barrier along the open side of a stair. The gaps between steps are a stair rule."
+      },
+      {
+        "book": "IRC",
+        "section": "R311",
+        "why": "This covers stairs in houses. A public library is not a house."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 10-22 to 10-23",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-023",
+    "revision": 1,
+    "prompt": "A hotel hallway already has lit signs above the doors to the stairs. A consultant says guest floors also need signs near the floor, where they show under smoke. Find that rule.",
+    "book": "IBC",
+    "section": "1013",
+    "why": "Signs that lead people out belong to the egress chapter. Go to the section on those signs and look for the extra rule that names hotels.",
+    "words": [
+      "low-level",
+      "guest rooms"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1025",
+        "why": "This covers glowing strips on steps and landings in exit stairs of some tall buildings. It is not the rule for signs in a hotel hallway."
+      },
+      {
+        "book": "IBC",
+        "section": "1008",
+        "why": "This covers light on the floor along the way out. It does not cover signs."
+      },
+      {
+        "book": "IBC",
+        "section": "1112",
+        "why": "This covers signs that point out accessible features. It does not add low signs on guest floors."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 10-27",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-024",
+    "revision": 1,
+    "prompt": "A museum plans a very wide entrance stair with rails along both side walls. The project manager asks whether another rail is needed in the middle. Find how far a person on the stair may be from a rail.",
+    "book": "IBC",
+    "section": "1014",
+    "why": "The stair is part of the way out, so start in the egress chapter. The question is about the rails people hold and where they go, so use the section on those rails and not the one on stairs.",
+    "words": [
+      "intermediate handrails",
+      "monumental"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1011",
+        "why": "This covers the stair itself and says that rails are needed. The details of the rails are in a separate section."
+      },
+      {
+        "book": "IBC",
+        "section": "1015",
+        "why": "This covers barriers that stop falls from an open edge. A rail to hold in the middle of a stair is different."
+      },
+      {
+        "book": "A117.1",
+        "section": "505",
+        "why": "This covers the shape and position of a rail that people can grip. It does not decide whether a wide stair needs one in the middle."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 10-28 to 10-29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-025",
+    "revision": 1,
+    "prompt": "A college library has an open reading balcony that looks down on the lobby. The designer wants a low barrier along the edge to keep the view. Find how high that barrier must be.",
+    "book": "IBC",
+    "section": "1015",
+    "why": "A barrier at a drop is found in the egress chapter, even when the edge is not on a stair. Look for the section on the barriers that stop falls, then its rule on height.",
+    "words": [
+      "open-sided walking surfaces",
+      "guards"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1014",
+        "why": "This covers rails that people hold on stairs and ramps. The barrier at an open edge has another job."
+      },
+      {
+        "book": "IBC",
+        "section": "2407",
+        "why": "This covers the glass itself when a barrier is made of glass. It does not set the height."
+      },
+      {
+        "book": "IBC",
+        "section": "505",
+        "why": "This covers the size and openness of a partial floor. It caps the height of walls that may close it in, but it does not set the height of a safety barrier."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 10-29",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-026",
+    "revision": 1,
+    "prompt": "On a large office floor, some desks will sit in a far corner. You trace the route from that corner, around the furniture, to the nearest enclosed stair. Find the longest route the code allows.",
+    "book": "IBC",
+    "section": "1017",
+    "why": "The route to a way out is in the egress chapter. You measure from the farthest point to an exit, so use the section that limits this distance by building use.",
+    "words": [
+      "most remote point",
+      "natural and unobstructed"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1006",
+        "why": "This limits only the first part of the route, before a person has a choice of two ways. The whole route has its own limit."
+      },
+      {
+        "book": "IBC",
+        "section": "1007",
+        "why": "This sets the distance between two doors or stairs, not the walk to reach one."
+      },
+      {
+        "book": "IBC",
+        "section": "1016",
+        "why": "This covers which rooms the route may pass through. It does not limit the length."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 10-31 to 10-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-027",
+    "revision": 1,
+    "prompt": "A tenant plan leaves a hallway that runs past the last exit door and stops at a blank wall. People could walk in and have to turn back. Find how long that closed end may be.",
+    "book": "IBC",
+    "section": "1020",
+    "why": "A hallway on the way out is covered in the egress chapter. The closed end is a feature of the hallway, so use the hallway section and look for its limit on length.",
+    "words": [
+      "dead ends",
+      "dead-end"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1017",
+        "why": "This limits the whole walk to an exit. The closed end of a hallway has its own limit."
+      },
+      {
+        "book": "IBC",
+        "section": "1006",
+        "why": "This limits the walk before a person has two choices of route. It does not limit a closed hallway end."
+      },
+      {
+        "book": "IBC",
+        "section": "1018",
+        "why": "This covers paths between furniture and displays. A hallway has walls and a section of its own."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 10-34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-028",
+    "revision": 1,
+    "prompt": "A performing arts center will have long rows of fixed seats. The owner wants to add a few seats to each row. Find how the clear space between rows must change as the rows get longer.",
+    "book": "IBC",
+    "section": "1030",
+    "why": "Moving out of the rows is part of leaving the building, so use the egress chapter. Theaters have a special section near the end of it that covers aisles and the space between seat rows.",
+    "words": [
+      "aisle accessways",
+      "seating in rows"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1018",
+        "why": "This covers paths in stores, offices and other spaces. For theaters it sends you to the special section."
+      },
+      {
+        "book": "IBC",
+        "section": "1109",
+        "why": "This sets how many wheelchair places a theater needs. It does not set the space between rows."
+      },
+      {
+        "book": "IBC",
+        "section": "303",
+        "why": "This names the use group for a theater. It gives no layout rules for seats."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 10-47",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-029",
+    "revision": 1,
+    "prompt": "A new hotel will have several kinds of guest rooms, with some offering roll-in showers. The owner asks how many rooms must be designed for guests who use wheelchairs. Find that number.",
+    "book": "IBC",
+    "section": "1108",
+    "why": "The question is how many, not how big, so use the building code's accessibility chapter. Rooms where people sleep have their own section there, with a table for hotels.",
+    "words": [
+      "accessible units",
+      "roll-in showers"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "1102",
+        "why": "This tells you how to design a guest room of this type. It does not tell you how many the hotel needs."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "This covers shared features such as toilets, counters and lockers. The number of guest rooms is set in another section."
+      },
+      {
+        "book": "IBC",
+        "section": "310",
+        "why": "This names the use group for a hotel. It does not count accessible rooms."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 11-7 to 11-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-030",
+    "revision": 1,
+    "prompt": "A cinema is planning a new hall with fixed seats. The operator asks how many open places the hall must keep for people who stay in their wheelchairs. Find the number for a hall of this size.",
+    "book": "IBC",
+    "section": "1109",
+    "why": "How many accessible places are needed is a question for the building code's accessibility chapter. A cinema is a special use, and that section has a table based on the number of seats.",
+    "words": [
+      "wheelchair spaces",
+      "capacity of seating"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "802",
+        "why": "This tells you the size and position of each place. It does not tell you how many the hall needs."
+      },
+      {
+        "book": "IBC",
+        "section": "1030",
+        "why": "This covers aisles and rows so that people can get out. It does not set the number of wheelchair places."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "This covers features found in many buildings, such as counters and built-in tables. Theater seating is covered elsewhere."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-031",
+    "revision": 1,
+    "prompt": "A clothing store will have two groups of booths where shoppers try on clothes. The owner asks how many of the booths a shopper in a wheelchair must be able to use. Find the rule for that number.",
+    "book": "IBC",
+    "section": "1110",
+    "why": "The question asks how many, so go to the building code's accessibility chapter. Booths like these are a common feature of a building, and the section on other features lists them.",
+    "words": [
+      "fitting rooms",
+      "each cluster"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "803",
+        "why": "This tells you the size and fittings of an accessible booth. It does not say how many the store needs."
+      },
+      {
+        "book": "IBC",
+        "section": "1109",
+        "why": "This covers a few special uses, such as theaters, storage units and courts. Store booths are not in it."
+      },
+      {
+        "book": "IBC",
+        "section": "1108",
+        "why": "This counts accessible homes and rooms for sleeping. A booth in a store is neither."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-15",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-032",
+    "revision": 1,
+    "prompt": "Guests in a new hotel should not hear the television in the next room or footsteps from above. The owner asks what sound ratings the walls and floors between rooms must meet. Find them.",
+    "book": "IBC",
+    "section": "1206",
+    "why": "Comfort inside a room points to the interior environment chapter. The section on noise covers walls and floors between places where people live or sleep.",
+    "words": [
+      "sound transmission class",
+      "impact insulation"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1207",
+        "why": "This covers noise and echo in school classrooms. It does not cover walls between hotel rooms."
+      },
+      {
+        "book": "IBC",
+        "section": "720",
+        "why": "This covers insulation products and how they burn. It gives no sound rating for a wall."
+      },
+      {
+        "book": "IBC",
+        "section": "708",
+        "why": "This covers the fire rating of the same wall. Its noise rating is in another chapter."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 12-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-033",
+    "revision": 1,
+    "prompt": "A developer wants very small bedrooms in a six-story apartment building. You need to check the floor area and width of each one. Find the smallest room the code allows.",
+    "book": "IBC",
+    "section": "1208",
+    "why": "The size of a room is a question for the interior environment chapter. Its section on dimensions covers width, height and floor area for rooms where people live.",
+    "words": [
+      "net floor area",
+      "habitable"
+    ],
+    "near": [
+      {
+        "book": "IRC",
+        "section": "R304",
+        "why": "This covers room sizes in houses. A six-story apartment building falls under the building code."
+      },
+      {
+        "book": "IBC",
+        "section": "506",
+        "why": "This limits the floor area of the whole building. It does not limit how small a room may be."
+      },
+      {
+        "book": "IBC",
+        "section": "1004",
+        "why": "This gives floor area per person so that you can count people. It does not set the smallest bedroom."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 12-5 to 12-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-034",
+    "revision": 1,
+    "prompt": "A visitor center wants the floor material in its public restrooms to turn up the wall as a base. The cleaning staff want surfaces that do not soak up water. Find what the floor and base must be like, and how high the base must reach.",
+    "book": "IBC",
+    "section": "1210",
+    "why": "Surfaces that must stay clean and dry are in the interior environment chapter, not the one on how finishes burn. Go to the section on restrooms and look for floors and wall bases.",
+    "words": [
+      "nonabsorbent",
+      "wall bases"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "804",
+        "why": "This covers how floor materials react to fire. It does not ask whether they soak up water."
+      },
+      {
+        "book": "IBC",
+        "section": "806",
+        "why": "This covers the fire test for wall base as a type of trim. It is not about cleaning or water."
+      },
+      {
+        "book": "IPC",
+        "section": "405",
+        "why": "This covers how toilets, sinks and other fixtures are set in place. The floor finish around them is in the building code."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 12-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-035",
+    "revision": 1,
+    "prompt": "A hotel spa will have a large clear window beside a whirlpool and a glass panel next to the entry door. Someone could slip and fall into either one. Find which of these places need glass that breaks safely.",
+    "book": "IBC",
+    "section": "2406",
+    "why": "The material is glass, so go to the chapter on glass. The risk is a person hitting it, so choose the section that lists the hazardous places.",
+    "words": [
+      "hazardous location",
+      "wet surfaces"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "2407",
+        "why": "This covers glass used as a barrier or hand rail at a drop. The spa window and door panel are neither."
+      },
+      {
+        "book": "IRC",
+        "section": "R308",
+        "why": "This covers the same risk in houses. A hotel spa falls under the building code."
+      },
+      {
+        "book": "IBC",
+        "section": "2403",
+        "why": "This covers general rules for glass, such as its label and support. It does not list the risky places."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 24-4 to 24-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-036",
+    "revision": 1,
+    "prompt": "A new eight-story medical office building will have two passenger elevators. Paramedics must be able to bring a patient down lying flat. Find how large at least one elevator car must be for this.",
+    "book": "IBC",
+    "section": "3002",
+    "why": "The subject is elevators, so go to the chapter on elevators. The rule sits in the section on the shaft that the car runs in, which also covers signs at the call buttons.",
+    "words": [
+      "ambulance stretcher",
+      "star of life"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "407",
+        "why": "This covers the size and controls of a car for people with disabilities. It is not based on a patient lying flat."
+      },
+      {
+        "book": "IBC",
+        "section": "3001",
+        "why": "This gives the general scope and standards for elevators. It does not size the car for paramedics."
+      },
+      {
+        "book": "IBC",
+        "section": "3006",
+        "why": "This covers smoke protection at elevator doors and lobbies. It does not deal with the size of the car."
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "pp. 30-1 to 30-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  }
+]

@@ -1,0 +1,15 @@
+/* LabView.tsx, Code Lab */
+.lab-skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.25rem,1fr));gap:var(--s2);max-width:var(--column);margin:var(--s5) 0 var(--s6)}
+.lab-skills button{text-align:left;padding:var(--s3);line-height:1.4;align-content:start}
+.lab-skills b,.lab-skills span{display:block}.lab-skills span{font-size:var(--t-small);color:var(--soft)}
+.lab-skills button[aria-pressed=true]{background:var(--tint);border-color:var(--accent);box-shadow:inset 0 -3px 0 var(--accent)}
+.lab-skills button[aria-pressed=true] span,.lab-skills button:hover span{color:var(--ink)}
+.bench{max-width:var(--column)}
+.lab-case{font-size:var(--t-lead);line-height:1.5}
+.lab-fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:var(--s4) var(--s5);margin-bottom:var(--s5)}
+.lab-fields .field{margin:0;max-width:none}.lab-fields select{width:100%}.lab-fields input{width:7.5rem}
+.lab-fields .small,.lab-fields strong{display:block;margin-top:var(--s1)}
+.lab-answer{background:var(--panel);border-radius:var(--radius);padding:var(--s5);margin:var(--s5) 0}.lab-answer input,.lab-answer select{background:var(--bg)}
+.lab-answer [role=status]{margin:var(--s3) 0 0;min-height:1.6em}.lab-answer [role=status]:empty{min-height:0;margin:0}
+.worked li .small{display:block}.worked ol{max-width:var(--measure)}.worked li+li{margin-top:var(--s3)}.worked summary{width:fit-content;min-height:1.75rem;color:var(--accent)}.worked details{margin-bottom:var(--s4)}
+.bench .calculator{max-width:calc(100vw - 2rem)}

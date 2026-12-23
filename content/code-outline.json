@@ -1,0 +1,1051 @@
+[
+ {
+  "id": "IBC",
+  "name": "International Building Code",
+  "edition": "2021",
+  "url": "https://codes.iccsafe.org/content/IBC2021P2",
+  "chapters": [
+   {
+    "id": "1",
+    "title": "Scope and Administration",
+    "url": "https://codes.iccsafe.org/content/IBC2021P1/chapter-1-scope-and-administration",
+    "sections": [
+     {
+      "id": "104",
+      "title": "Duties and Powers of Building Official"
+     },
+     {
+      "id": "105",
+      "title": "Permits"
+     },
+     {
+      "id": "106",
+      "title": "Floor and Roof Design Loads"
+     },
+     {
+      "id": "107",
+      "title": "Construction Documents"
+     },
+     {
+      "id": "109",
+      "title": "Fees"
+     },
+     {
+      "id": "110",
+      "title": "Inspections"
+     },
+     {
+      "id": "111",
+      "title": "Certificate of Occupancy"
+     },
+     {
+      "id": "112",
+      "title": "Service Utilities"
+     },
+     {
+      "id": "115",
+      "title": "Stop Work Order"
+     }
+    ]
+   },
+   {
+    "id": "2",
+    "title": "Definitions",
+    "sections": []
+   },
+   {
+    "id": "3",
+    "title": "Occupancy Classification and Use",
+    "url": "https://codes.iccsafe.org/content/IBC2021P1/chapter-3-occupancy-classification-and-use",
+    "sections": [
+     {
+      "id": "302",
+      "title": "Occupancy Classification and Use Designation"
+     },
+     {
+      "id": "303",
+      "title": "Assembly Group A"
+     },
+     {
+      "id": "304",
+      "title": "Business Group B"
+     },
+     {
+      "id": "305",
+      "title": "Educational Group E"
+     },
+     {
+      "id": "306",
+      "title": "Factory Group F"
+     },
+     {
+      "id": "308",
+      "title": "Institutional Group I"
+     },
+     {
+      "id": "309",
+      "title": "Mercantile Group M"
+     },
+     {
+      "id": "310",
+      "title": "Residential Group R"
+     },
+     {
+      "id": "311",
+      "title": "Storage Group S"
+     },
+     {
+      "id": "312",
+      "title": "Utility and Miscellaneous Group U"
+     }
+    ]
+   },
+   {
+    "id": "4",
+    "title": "Special Detailed Requirements Based on Occupancy and Use",
+    "sections": [
+     {
+      "id": "403",
+      "title": "High-Rise Buildings"
+     },
+     {
+      "id": "404",
+      "title": "Atriums"
+     },
+     {
+      "id": "407",
+      "title": "Group I-2"
+     },
+     {
+      "id": "410",
+      "title": "Stages, Platforms and Technical Production Areas"
+     },
+     {
+      "id": "420",
+      "title": "Groups I-1, R-1, R-2, R-3 and R-4"
+     },
+     {
+      "id": "422",
+      "title": "Ambulatory Care Facilities"
+     }
+    ]
+   },
+   {
+    "id": "5",
+    "title": "General Building Heights and Areas",
+    "url": "https://codes.iccsafe.org/content/IBC2021V2.0/chapter-5-general-building-heights-and-areas",
+    "sections": [
+     {
+      "id": "503",
+      "title": "General Building Height and Area Limitations"
+     },
+     {
+      "id": "504",
+      "title": "Building Height and Number of Stories"
+     },
+     {
+      "id": "505",
+      "title": "Mezzanines and Equipment Platforms"
+     },
+     {
+      "id": "506",
+      "title": "Building Area"
+     },
+     {
+      "id": "508",
+      "title": "Mixed Use and Occupancy"
+     },
+     {
+      "id": "509",
+      "title": "Incidental Uses"
+     }
+    ]
+   },
+   {
+    "id": "6",
+    "title": "Types of Construction",
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-6-types-of-construction",
+    "sections": [
+     {
+      "id": "602",
+      "title": "Construction Classification"
+     },
+     {
+      "id": "603",
+      "title": "Combustible Material in Types I and II Construction"
+     }
+    ]
+   },
+   {
+    "id": "7",
+    "title": "Fire and Smoke Protection Features",
+    "sections": [
+     {
+      "id": "706",
+      "title": "Fire Walls"
+     },
+     {
+      "id": "707",
+      "title": "Fire Barriers"
+     },
+     {
+      "id": "708",
+      "title": "Fire Partitions"
+     },
+     {
+      "id": "709",
+      "title": "Smoke Barriers"
+     },
+     {
+      "id": "710",
+      "title": "Smoke Partitions"
+     },
+     {
+      "id": "711",
+      "title": "Floor and Roof Assemblies"
+     },
+     {
+      "id": "712",
+      "title": "Vertical Openings"
+     },
+     {
+      "id": "713",
+      "title": "Shaft Enclosures"
+     },
+     {
+      "id": "714",
+      "title": "Penetrations"
+     },
+     {
+      "id": "715",
+      "title": "Joints and Voids"
+     },
+     {
+      "id": "716",
+      "title": "Opening Protectives"
+     },
+     {
+      "id": "717",
+      "title": "Ducts and Air Transfer Openings"
+     },
+     {
+      "id": "718",
+      "title": "Concealed Spaces"
+     },
+     {
+      "id": "719",
+      "title": "Fire-Resistance Requirements for Plaster"
+     },
+     {
+      "id": "720",
+      "title": "Thermal- and Sound-Insulating Materials"
+     },
+     {
+      "id": "721",
+      "title": "Prescriptive Fire Resistance"
+     }
+    ]
+   },
+   {
+    "id": "8",
+    "title": "Interior Finishes",
+    "url": "https://codes.iccsafe.org/content/IBC2021P1/chapter-8-interior-finishes",
+    "sections": [
+     {
+      "id": "801",
+      "title": "Scope"
+     },
+     {
+      "id": "802",
+      "title": "General"
+     },
+     {
+      "id": "803",
+      "title": "Wall and Ceiling Finishes"
+     },
+     {
+      "id": "804",
+      "title": "Interior Floor Finish"
+     },
+     {
+      "id": "805",
+      "title": "Combustible Materials in Types I and II Construction"
+     },
+     {
+      "id": "806",
+      "title": "Decorative Materials and Trim"
+     },
+     {
+      "id": "807",
+      "title": "Insulation"
+     },
+     {
+      "id": "808",
+      "title": "Acoustical Ceiling Systems"
+     }
+    ]
+   },
+   {
+    "id": "9",
+    "title": "Fire Protection and Life Safety Systems",
+    "sections": [
+     {
+      "id": "903",
+      "title": "Automatic Sprinkler Systems"
+     },
+     {
+      "id": "906",
+      "title": "Portable Fire Extinguishers"
+     },
+     {
+      "id": "907",
+      "title": "Fire Alarm and Detection Systems"
+     },
+     {
+      "id": "911",
+      "title": "Fire Command Center"
+     },
+     {
+      "id": "915",
+      "title": "Carbon Monoxide Detection"
+     },
+     {
+      "id": "916",
+      "title": "Gas Detection Systems"
+     },
+     {
+      "id": "917",
+      "title": "Mass Notification Systems"
+     }
+    ]
+   },
+   {
+    "id": "10",
+    "title": "Means of Egress",
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-10-means-of-egress",
+    "sections": [
+     {
+      "id": "1003",
+      "title": "General Means of Egress"
+     },
+     {
+      "id": "1004",
+      "title": "Occupant Load"
+     },
+     {
+      "id": "1005",
+      "title": "Means of Egress Sizing"
+     },
+     {
+      "id": "1006",
+      "title": "Number of Exits and Exit Access Doorways"
+     },
+     {
+      "id": "1007",
+      "title": "Exit and Exit Access Doorway Configuration"
+     },
+     {
+      "id": "1008",
+      "title": "Means of Egress Illumination"
+     },
+     {
+      "id": "1009",
+      "title": "Accessible Means of Egress"
+     },
+     {
+      "id": "1010",
+      "title": "Doors, Gates and Turnstiles"
+     },
+     {
+      "id": "1011",
+      "title": "Stairways"
+     },
+     {
+      "id": "1012",
+      "title": "Ramps"
+     },
+     {
+      "id": "1013",
+      "title": "Exit Signs"
+     },
+     {
+      "id": "1014",
+      "title": "Handrails"
+     },
+     {
+      "id": "1015",
+      "title": "Guards"
+     },
+     {
+      "id": "1016",
+      "title": "Exit Access"
+     },
+     {
+      "id": "1017",
+      "title": "Exit Access Travel Distance"
+     },
+     {
+      "id": "1018",
+      "title": "Aisles"
+     },
+     {
+      "id": "1019",
+      "title": "Exit Access Stairways and Ramps"
+     },
+     {
+      "id": "1020",
+      "title": "Corridors"
+     },
+     {
+      "id": "1022",
+      "title": "Exits"
+     },
+     {
+      "id": "1023",
+      "title": "Interior Exit Stairways and Ramps"
+     },
+     {
+      "id": "1024",
+      "title": "Exit Passageways"
+     },
+     {
+      "id": "1025",
+      "title": "Luminous Egress Path Markings"
+     },
+     {
+      "id": "1026",
+      "title": "Horizontal Exits"
+     },
+     {
+      "id": "1027",
+      "title": "Exterior Exit Stairways and Ramps"
+     },
+     {
+      "id": "1028",
+      "title": "Exit Discharge"
+     },
+     {
+      "id": "1029",
+      "title": "Egress Courts"
+     },
+     {
+      "id": "1030",
+      "title": "Assembly"
+     },
+     {
+      "id": "1031",
+      "title": "Emergency Escape and Rescue"
+     }
+    ]
+   },
+   {
+    "id": "11",
+    "title": "Accessibility",
+    "url": "https://codes.iccsafe.org/content/IBC2021V2.0/chapter-11-accessibility",
+    "sections": [
+     {
+      "id": "1101",
+      "title": "General"
+     },
+     {
+      "id": "1102",
+      "title": "Compliance"
+     },
+     {
+      "id": "1103",
+      "title": "Scoping Requirements"
+     },
+     {
+      "id": "1104",
+      "title": "Accessible Route"
+     },
+     {
+      "id": "1105",
+      "title": "Accessible Entrances"
+     },
+     {
+      "id": "1108",
+      "title": "Dwelling Units and Sleeping Units"
+     },
+     {
+      "id": "1109",
+      "title": "Special Occupancies"
+     },
+     {
+      "id": "1110",
+      "title": "Other Features and Facilities"
+     },
+     {
+      "id": "1112",
+      "title": "Signage"
+     }
+    ]
+   },
+   {
+    "id": "12",
+    "title": "Interior Environment",
+    "sections": [
+     {
+      "id": "1202",
+      "title": "Ventilation"
+     },
+     {
+      "id": "1203",
+      "title": "Temperature Control"
+     },
+     {
+      "id": "1204",
+      "title": "Lighting"
+     },
+     {
+      "id": "1206",
+      "title": "Sound Transmission"
+     },
+     {
+      "id": "1207",
+      "title": "Enhanced Classroom Acoustics"
+     },
+     {
+      "id": "1208",
+      "title": "Interior Space Dimensions"
+     },
+     {
+      "id": "1209",
+      "title": "Access to Unoccupied Spaces"
+     },
+     {
+      "id": "1210",
+      "title": "Toilet and Bathroom Requirements"
+     }
+    ]
+   },
+   {
+    "id": "24",
+    "title": "Glass and Glazing",
+    "url": "https://codes.iccsafe.org/content/IBC2021V2.0/chapter-24-glass-and-glazing",
+    "sections": [
+     {
+      "id": "2401",
+      "title": "General"
+     },
+     {
+      "id": "2402",
+      "title": "Glazing Replacement"
+     },
+     {
+      "id": "2403",
+      "title": "General Requirements for Glass"
+     },
+     {
+      "id": "2406",
+      "title": "Safety Glazing"
+     },
+     {
+      "id": "2407",
+      "title": "Glass in Handrails and Guards"
+     }
+    ]
+   },
+   {
+    "id": "30",
+    "title": "Elevators and Conveying Systems",
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-30-elevators-and-conveying-systems",
+    "sections": [
+     {
+      "id": "3001",
+      "title": "General"
+     },
+     {
+      "id": "3002",
+      "title": "Hoistway Enclosures"
+     },
+     {
+      "id": "3004",
+      "title": "Conveying Systems"
+     },
+     {
+      "id": "3005",
+      "title": "Machine Rooms"
+     },
+     {
+      "id": "3006",
+      "title": "Elevator Lobbies and Hoistway Opening Protection"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "IRC",
+  "name": "International Residential Code",
+  "edition": "2021",
+  "url": "https://codes.iccsafe.org/content/IRC2021P2",
+  "chapters": [
+   {
+    "id": "3",
+    "title": "Building Planning",
+    "sections": [
+     {
+      "id": "R303",
+      "title": "Light, Ventilation and Heating"
+     },
+     {
+      "id": "R304",
+      "title": "Minimum Room Areas"
+     },
+     {
+      "id": "R305",
+      "title": "Ceiling Height"
+     },
+     {
+      "id": "R306",
+      "title": "Sanitation"
+     },
+     {
+      "id": "R307",
+      "title": "Toilet, Bath and Shower Spaces"
+     },
+     {
+      "id": "R308",
+      "title": "Glazing"
+     },
+     {
+      "id": "R310",
+      "title": "Emergency Escape and Rescue Openings"
+     },
+     {
+      "id": "R311",
+      "title": "Means of Egress"
+     },
+     {
+      "id": "R314",
+      "title": "Smoke Alarms"
+     },
+     {
+      "id": "R315",
+      "title": "Carbon Monoxide Alarms"
+     }
+    ]
+   },
+   {
+    "id": "7",
+    "title": "Wall Covering",
+    "url": "https://codes.iccsafe.org/content/IRC2021P1/chapter-7-wall-covering",
+    "sections": [
+     {
+      "id": "R701",
+      "title": "General"
+     },
+     {
+      "id": "R702",
+      "title": "Interior Covering"
+     }
+    ]
+   },
+   {
+    "id": "10",
+    "title": "Chimneys and Fireplaces",
+    "sections": [
+     {
+      "id": "R1001",
+      "title": "Masonry Fireplaces"
+     }
+    ]
+   },
+   {
+    "id": "11",
+    "title": "Energy Efficiency",
+    "url": "https://codes.iccsafe.org/content/IRC2021P1/chapter-11-re-energy-efficiency",
+    "sections": [
+     {
+      "id": "N1101",
+      "title": "General"
+     },
+     {
+      "id": "N1102",
+      "title": "Building Thermal Envelope"
+     },
+     {
+      "id": "N1103",
+      "title": "Systems"
+     },
+     {
+      "id": "N1104",
+      "title": "Electrical Power and Lighting Systems"
+     }
+    ]
+   },
+   {
+    "id": "15",
+    "title": "Exhaust Systems",
+    "url": "https://codes.iccsafe.org/content/IRC2021P3/chapter-15-exhaust-systems",
+    "sections": [
+     {
+      "id": "M1501",
+      "title": "General"
+     },
+     {
+      "id": "M1502",
+      "title": "Clothes Dryer Exhaust"
+     },
+     {
+      "id": "M1505",
+      "title": "Mechanical Ventilation"
+     }
+    ]
+   },
+   {
+    "id": "27",
+    "title": "Plumbing Fixtures",
+    "sections": [
+     {
+      "id": "P2705",
+      "title": "Installation"
+     }
+    ]
+   },
+   {
+    "id": "39",
+    "title": "Power and Lighting Distribution",
+    "sections": [
+     {
+      "id": "E3901",
+      "title": "Receptacle Outlets"
+     },
+     {
+      "id": "E3902",
+      "title": "Ground-Fault and Arc-Fault Circuit-Interrupter Protection"
+     },
+     {
+      "id": "E3903",
+      "title": "Lighting Outlets"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "IPC",
+  "name": "International Plumbing Code",
+  "edition": "2021",
+  "url": "https://codes.iccsafe.org/content/IPC2021P1",
+  "chapters": [
+   {
+    "id": "4",
+    "title": "Fixtures, Faucets and Fixture Fittings",
+    "sections": [
+     {
+      "id": "402",
+      "title": "Fixture Materials"
+     },
+     {
+      "id": "403",
+      "title": "Minimum Plumbing Facilities"
+     },
+     {
+      "id": "404",
+      "title": "Accessible Plumbing Facilities"
+     },
+     {
+      "id": "405",
+      "title": "Installation of Fixtures"
+     },
+     {
+      "id": "407",
+      "title": "Bathtubs"
+     },
+     {
+      "id": "408",
+      "title": "Bidets"
+     },
+     {
+      "id": "409",
+      "title": "Dishwashing Machines"
+     },
+     {
+      "id": "410",
+      "title": "Drinking Fountains"
+     },
+     {
+      "id": "421",
+      "title": "Showers"
+     },
+     {
+      "id": "422",
+      "title": "Sinks"
+     },
+     {
+      "id": "423",
+      "title": "Specialty Plumbing Fixtures"
+     },
+     {
+      "id": "424",
+      "title": "Urinals"
+     },
+     {
+      "id": "425",
+      "title": "Water Closets"
+     },
+     {
+      "id": "426",
+      "title": "Whirlpool Bathtubs"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "A117.1",
+  "name": "ICC A117.1, Accessible and Usable Buildings and Facilities",
+  "edition": "2017",
+  "url": "https://codes.iccsafe.org/content/icca117-12017P4",
+  "chapters": [
+   {
+    "id": "3",
+    "title": "Building Blocks",
+    "url": "https://codes.iccsafe.org/content/icca117-12017P4/chapter-3-building-blocks",
+    "sections": [
+     {
+      "id": "301",
+      "title": "General"
+     },
+     {
+      "id": "302",
+      "title": "Floor Surfaces"
+     },
+     {
+      "id": "303",
+      "title": "Changes in Level"
+     },
+     {
+      "id": "304",
+      "title": "Turning Space"
+     },
+     {
+      "id": "305",
+      "title": "Clear Floor Space"
+     },
+     {
+      "id": "306",
+      "title": "Knee and Toe Clearance"
+     },
+     {
+      "id": "307",
+      "title": "Protruding Objects"
+     },
+     {
+      "id": "308",
+      "title": "Reach Ranges"
+     },
+     {
+      "id": "309",
+      "title": "Operable Parts"
+     }
+    ]
+   },
+   {
+    "id": "4",
+    "title": "Accessible Routes",
+    "sections": [
+     {
+      "id": "402",
+      "title": "Accessible Routes"
+     },
+     {
+      "id": "403",
+      "title": "Walking Surfaces"
+     },
+     {
+      "id": "404",
+      "title": "Doors and Doorways"
+     },
+     {
+      "id": "405",
+      "title": "Ramps"
+     },
+     {
+      "id": "407",
+      "title": "Elevators"
+     },
+     {
+      "id": "408",
+      "title": "Limited-Use/Limited-Application Elevators"
+     },
+     {
+      "id": "409",
+      "title": "Private Residence Elevators"
+     },
+     {
+      "id": "410",
+      "title": "Platform Lifts"
+     }
+    ]
+   },
+   {
+    "id": "5",
+    "title": "General Site and Building Elements",
+    "sections": [
+     {
+      "id": "501",
+      "title": "General"
+     },
+     {
+      "id": "505",
+      "title": "Handrails"
+     },
+     {
+      "id": "506",
+      "title": "Windows"
+     }
+    ]
+   },
+   {
+    "id": "6",
+    "title": "Plumbing Elements and Facilities",
+    "url": "https://codes.iccsafe.org/content/icca117-12017/chapter-6-plumbing-elements-and-facilities",
+    "sections": [
+     {
+      "id": "602",
+      "title": "Drinking Fountains and Bottle Filling Stations"
+     },
+     {
+      "id": "603",
+      "title": "Toilet and Bathing Rooms"
+     },
+     {
+      "id": "604",
+      "title": "Water Closets and Toilet Compartments"
+     },
+     {
+      "id": "605",
+      "title": "Urinals"
+     },
+     {
+      "id": "606",
+      "title": "Lavatories and Sinks"
+     },
+     {
+      "id": "607",
+      "title": "Bathtubs"
+     },
+     {
+      "id": "608",
+      "title": "Shower Compartments"
+     },
+     {
+      "id": "609",
+      "title": "Grab Bars"
+     },
+     {
+      "id": "610",
+      "title": "Seats"
+     },
+     {
+      "id": "611",
+      "title": "Washing Machines and Clothes Dryers"
+     },
+     {
+      "id": "612",
+      "title": "Saunas and Steam Rooms"
+     },
+     {
+      "id": "613",
+      "title": "Adult Changing Stations"
+     }
+    ]
+   },
+   {
+    "id": "7",
+    "title": "Communication Elements and Features",
+    "sections": [
+     {
+      "id": "701",
+      "title": "General"
+     },
+     {
+      "id": "703",
+      "title": "Signs"
+     }
+    ]
+   },
+   {
+    "id": "8",
+    "title": "Special Rooms and Spaces",
+    "sections": [
+     {
+      "id": "801",
+      "title": "General"
+     },
+     {
+      "id": "802",
+      "title": "Assembly Areas"
+     },
+     {
+      "id": "803",
+      "title": "Dressing, Fitting and Locker Rooms"
+     },
+     {
+      "id": "804",
+      "title": "Kitchens"
+     },
+     {
+      "id": "808",
+      "title": "Enhanced Acoustics for Classrooms"
+     }
+    ]
+   },
+   {
+    "id": "9",
+    "title": "Furnishings and Equipment",
+    "sections": [
+     {
+      "id": "902",
+      "title": "Dining Surfaces and Work Surfaces"
+     },
+     {
+      "id": "903",
+      "title": "Benches"
+     },
+     {
+      "id": "904",
+      "title": "Sales and Service Counters"
+     },
+     {
+      "id": "905",
+      "title": "Storage Facilities"
+     }
+    ]
+   },
+   {
+    "id": "11",
+    "title": "Dwelling Units and Sleeping Units",
+    "sections": [
+     {
+      "id": "1101",
+      "title": "General"
+     },
+     {
+      "id": "1102",
+      "title": "Accessible Units"
+     },
+     {
+      "id": "1103",
+      "title": "Type A Units"
+     },
+     {
+      "id": "1104",
+      "title": "Type B Units"
+     },
+     {
+      "id": "1105",
+      "title": "Type C (Visitable) Units"
+     },
+     {
+      "id": "1106",
+      "title": "Units with Communication Features"
+     }
+    ]
+   }
+  ]
+ }
+]

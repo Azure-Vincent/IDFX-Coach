@@ -72,6 +72,8 @@ export function MistakesView({ data, go, start, resume, onHistory }: ViewProps) 
     <section ref={list} className="log"><h2 tabIndex={-1}>Open mistakes</h2>
       <fieldset className="chips"><legend>Cause, with the number of open mistakes</legend>
         {filters.map(([id, label]) => <label key={id}><input type="radio" name="cause-filter" checked={cause === id} onChange={() => setCause(id)} /><span>{label} <b>{fits(id).length}</b></span></label>)}</fieldset>
+      {cause === 'lookup' && <p>To get faster at finding the right section, <button className="link" onClick={() => go('lookup')}>practice in Code Lookup</button>.</p>}
+      {cause === 'calculation' && <p>To repeat the code sums with new numbers, <button className="link" onClick={() => go('lab')}>use Code Lab</button>.</p>}
       <p className="field"><label htmlFor="mistake-area">Content area</label>
         <select id="mistake-area" value={area} onChange={e => setArea(e.target.value as AreaId | '')}>
           <option value="">All areas</option>{data.exam.areas.map(a => <option key={a.id} value={a.id}>{a.name}</option>)}</select></p>

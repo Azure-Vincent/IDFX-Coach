@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "CL-101",
+    "revision": 1,
+    "prompt": "An airport restroom already has the right number of stalls for travelers who use wheelchairs. You are now drawing one of those stalls. Find how wide and deep it must be.",
+    "book": "A117.1",
+    "section": "604",
+    "why": "The count is settled, so you need the size of an accessible item. That is A117.1. Go to the plumbing chapter, then the section on water closets and their compartments.",
+    "words": [
+      "compartment",
+      "wheelchair accessible",
+      "water closet"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says how many stalls must be accessible. It does not give their size."
+      },
+      {
+        "book": "IBC",
+        "section": "1210",
+        "why": "It covers washable finishes and privacy in restrooms, not the size of a wheelchair stall."
+      },
+      {
+        "book": "IPC",
+        "section": "403",
+        "why": "It sets how many toilets a building needs, not how big a stall is."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 604 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-604",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-13",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-102",
+    "revision": 1,
+    "prompt": "A 400-seat lecture hall has fixed seats. The team knows how many places to leave open for wheelchair users. Find how wide and deep each open place must be.",
+    "book": "A117.1",
+    "section": "802",
+    "why": "The number of places is known and the size is missing, so use A117.1. Lecture halls are in the chapter on special rooms, under assembly areas.",
+    "words": [
+      "wheelchair space",
+      "width",
+      "depth"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1109",
+        "why": "It gives the number of wheelchair places for the seat count and how to spread them out, not their size."
+      },
+      {
+        "book": "IBC",
+        "section": "1030",
+        "why": "It covers exits, aisles and rows in assembly rooms, not the size of a wheelchair place."
+      },
+      {
+        "book": "A117.1",
+        "section": "305",
+        "why": "It gives the basic floor area for one wheelchair at any element. Places in seating areas have their own section."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 802 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-802",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-9",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-103",
+    "revision": 1,
+    "prompt": "A hotel lobby will have a long stone check-in desk. One part of it must work for a guest seated in a wheelchair. Find how high and how long that part must be.",
+    "book": "A117.1",
+    "section": "904",
+    "why": "You need dimensions for an accessible item, so use A117.1. A check-in desk is built-in furnishing where staff serve the public, so look in the furnishings chapter under service counters.",
+    "words": [
+      "counter",
+      "sales and service",
+      "approach"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says at least some service counters must be accessible. It does not give the height or length."
+      },
+      {
+        "book": "A117.1",
+        "section": "902",
+        "why": "It covers tables and counters where people eat or work, not desks where staff serve guests."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 904 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-904",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "468",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-104",
+    "revision": 1,
+    "prompt": "A courthouse corridor will have a pair of water coolers, one for people standing and one for people in wheelchairs. Find how high the water outlet must be on each one.",
+    "book": "A117.1",
+    "section": "602",
+    "why": "The mix of two units is already decided. The height of an accessible fixture is an A117.1 question, in the plumbing chapter, under drinking fountains.",
+    "words": [
+      "drinking fountain",
+      "spout"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says a floor needs both types and in what share. It leaves the adult mounting heights to A117.1."
+      },
+      {
+        "book": "IPC",
+        "section": "410",
+        "why": "It covers the plumbing rules for drinking fountains and what may replace one, not accessible heights."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 602 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-602",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "329",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-105",
+    "revision": 1,
+    "prompt": "A clothing store has a row of try-on rooms, and one is set aside for shoppers with disabilities. The plan already shows enough space for a wheelchair to turn. Find what this kind of room must be fitted with, and whether its door may swing in.",
+    "book": "A117.1",
+    "section": "803",
+    "why": "The store knows which room is accessible and now needs its layout. That is A117.1, in the chapter on special rooms, under dressing and fitting rooms.",
+    "words": [
+      "fitting room",
+      "turning space",
+      "door swing"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It sets the share of fitting rooms that must be accessible, not how to lay one out."
+      },
+      {
+        "book": "A117.1",
+        "section": "304",
+        "why": "It gives the size of a turning space anywhere, which this plan already has. It does not list what a fitting room must contain."
+      },
+      {
+        "book": "A117.1",
+        "section": "903",
+        "why": "It covers the size and strength of an accessible bench, not the room around it."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 803 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-803",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-15",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-106",
+    "revision": 1,
+    "prompt": "You are fitting out classrooms in a new public school. The building official has confirmed that these rooms must have better listening conditions. Find the limits for echo and background noise that each room must meet.",
+    "book": "A117.1",
+    "section": "808",
+    "why": "Whether the rule applies is settled. The limits themselves are in A117.1, in the chapter on special rooms, under classroom acoustics.",
+    "words": [
+      "classroom",
+      "reverberation",
+      "background noise"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1207",
+        "why": "It says which classrooms need enhanced acoustics. It then points to A117.1 for the limits."
+      },
+      {
+        "book": "IBC",
+        "section": "1206",
+        "why": "It covers sound passing between homes or sleeping units, not listening conditions inside a classroom."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Significant Changes to the ICC/A117.1 2017 (International Code Council)",
+        "url": "https://www.iccsafe.org/wp-content/uploads/2017-ICC-A117-1-Update.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 12-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-107",
+    "revision": 1,
+    "prompt": "A clinic will have raised-letter and braille room labels beside its exam room doors. Find how high above the floor to mount them and on which side of the door.",
+    "book": "A117.1",
+    "section": "703",
+    "why": "You know which labels are needed and must place them. Placement of accessible items is in A117.1. Raised letters are in the communication chapter, under signs.",
+    "words": [
+      "tactile",
+      "braille",
+      "raised characters"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1112",
+        "why": "It says which rooms and features need accessible signs. It does not give the mounting height."
+      },
+      {
+        "book": "IBC",
+        "section": "1013",
+        "why": "It covers lighted exit signs that lead people out, not room labels."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 703 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-703",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-18",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-108",
+    "revision": 1,
+    "prompt": "An office break room has two facing runs of cabinets with a sink, a cooktop and a refrigerator. A worker who uses a wheelchair must be able to use it. Find how much open floor to leave between the two runs.",
+    "book": "A117.1",
+    "section": "804",
+    "why": "The question is about space for a wheelchair user, so use A117.1. The break room works as a kitchen, which has its own section in the chapter on special rooms.",
+    "words": [
+      "kitchen",
+      "clearance",
+      "kitchenette"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1208",
+        "why": "It gives a basic passage width for kitchens in general, not the clearance for a wheelchair user."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says kitchens in accessible spaces must be accessible. It does not give the floor clearance."
+      },
+      {
+        "book": "A117.1",
+        "section": "606",
+        "why": "It covers the sink itself, not the open floor between cabinets."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 804 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-804",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Significant Changes to the ICC/A117.1 2017 (International Code Council)",
+        "url": "https://www.iccsafe.org/wp-content/uploads/2017-ICC-A117-1-Update.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-109",
+    "revision": 1,
+    "prompt": "A theater restroom has a counter with several hand-washing basins. One basin must suit a person seated in a wheelchair. Find how high its rim may be and how to protect legs from the pipes below.",
+    "book": "A117.1",
+    "section": "606",
+    "why": "You need the height and details of an accessible fixture, so use A117.1. In the plumbing chapter, basins for hand washing are called lavatories.",
+    "words": [
+      "lavatory",
+      "rim",
+      "exposed pipes"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It sets how many basins must be accessible, not their height or pipe protection."
+      },
+      {
+        "book": "A117.1",
+        "section": "306",
+        "why": "It gives the open space for knees and toes under any element, not the rim height or pipe cover."
+      },
+      {
+        "book": "IPC",
+        "section": "405",
+        "why": "It covers how fixtures are set and spaced in general, not accessible basin heights."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 606 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-606",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "325",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-110",
+    "revision": 1,
+    "prompt": "In a library restroom, one wall mirror hangs over the basins and a full-length mirror hangs by the door. Find how low the bottom edge of each must be for a seated person.",
+    "book": "A117.1",
+    "section": "603",
+    "why": "This is a mounting height for an accessible item, so use A117.1. A mirror is not a plumbing fixture. It belongs with the rules for the toilet room as a whole.",
+    "words": [
+      "mirror",
+      "reflecting surface"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "606",
+        "why": "It covers the basin and its faucet, not the mirror above."
+      },
+      {
+        "book": "IBC",
+        "section": "1210",
+        "why": "It covers restroom finishes and privacy, not mirror height."
+      },
+      {
+        "book": "A117.1",
+        "section": "308",
+        "why": "It covers how far a person can reach to use something. Nobody has to reach a mirror."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 603 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-603",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-111",
+    "revision": 1,
+    "prompt": "A health club locker room will have a tiled bathing stall that a member can enter in a wheelchair, with no raised edge. Find the least inside size of that stall.",
+    "book": "A117.1",
+    "section": "608",
+    "why": "The stall is for a wheelchair user, so its size is in A117.1. Go to the plumbing chapter, then showers. The words to look for are roll-in.",
+    "words": [
+      "roll-in",
+      "shower compartment",
+      "threshold"
+    ],
+    "near": [
+      {
+        "book": "IPC",
+        "section": "421",
+        "why": "It gives the size and drainage of ordinary showers, not one that a wheelchair rolls into."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says when accessible bathing is needed. Its own shower sizes are for assisted bathing in care facilities, not a health club."
+      },
+      {
+        "book": "A117.1",
+        "section": "607",
+        "why": "It covers accessible bathtubs, not walk-in or roll-in stalls."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 608 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-608",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "332",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-112",
+    "revision": 1,
+    "prompt": "You are choosing the metal support rails for walls beside toilets and in showers across a hospital's public areas. Find how thick a rail may be and how much gap to leave behind it.",
+    "book": "A117.1",
+    "section": "609",
+    "why": "The question is about the rail itself, wherever it is used. A117.1 has one section for this in the plumbing chapter. The toilet and shower sections only place the rails.",
+    "words": [
+      "grab bar",
+      "cross section",
+      "diameter"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "604",
+        "why": "It says where the rails go around a toilet, then relies on the grab bar section for their thickness and gap."
+      },
+      {
+        "book": "A117.1",
+        "section": "505",
+        "why": "It covers handrails along stairs, ramps and walkways, not support rails in restrooms."
+      },
+      {
+        "book": "IBC",
+        "section": "1014",
+        "why": "It covers handrails on stairs and ramps used for egress."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 609 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-609",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-113",
+    "revision": 1,
+    "prompt": "A meeting room door opens toward a corridor, close to a side wall. A person in a wheelchair needs room beside the handle to pull it open. Find how much clear floor to leave there.",
+    "book": "A117.1",
+    "section": "404",
+    "why": "Floor space that a wheelchair user needs at a door is an A117.1 matter. A door is part of the route, so look in the accessible routes chapter.",
+    "words": [
+      "maneuvering clearance",
+      "latch side",
+      "pull"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1010",
+        "why": "It covers door width, swing, landings and locks for safe exit, not the wheelchair space beside the handle."
+      },
+      {
+        "book": "A117.1",
+        "section": "305",
+        "why": "It gives the basic floor area for one wheelchair. Doors need more, and it depends on the approach."
+      },
+      {
+        "book": "A117.1",
+        "section": "403",
+        "why": "It covers the width and slope of the walking route between doors."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 404 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-404",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-114",
+    "revision": 1,
+    "prompt": "You are placing thermostats and card readers on open walls in an office. People seated in wheelchairs must get a hand to them. Find the highest and lowest points allowed.",
+    "book": "A117.1",
+    "section": "308",
+    "why": "How high an accessible control may be is in A117.1. It applies to many items, so look in the building blocks chapter, under reach.",
+    "words": [
+      "reach range",
+      "forward reach",
+      "side reach"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "309",
+        "why": "It covers how a control works, such as the hand motion and force. It relies on the reach section for height."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says that controls in accessible spaces must be accessible, not how high to mount them."
+      },
+      {
+        "book": "A117.1",
+        "section": "307",
+        "why": "It limits how far wall items may stick out into a path, not how high a person can reach."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 308 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-308",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "347",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-115",
+    "revision": 1,
+    "prompt": "A public library will have built-in study desks. The planner has set how many must suit wheelchair users. Find how high the top of those desks may be.",
+    "book": "A117.1",
+    "section": "902",
+    "why": "The count is done, so you need a dimension from A117.1. A desk is a surface to work at, in the chapter on furnishings.",
+    "words": [
+      "work surface",
+      "height",
+      "knee"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It sets the share of built-in seats at tables and counters that must be accessible, not the desk height."
+      },
+      {
+        "book": "A117.1",
+        "section": "904",
+        "why": "It covers counters where staff serve the public, not desks where readers sit."
+      },
+      {
+        "book": "A117.1",
+        "section": "306",
+        "why": "It covers the open space for legs below any surface, not the height of the top."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, section 902 (U.S. Access Board)",
+        "url": "https://www.access-board.gov/ada/#ada-902",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "468",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 11-15",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-116",
+    "revision": 1,
+    "prompt": "A family is adding a bedroom in the basement of its one-family house. The room needs a window that a person can climb out of in a fire. Find how large the opening must be and how high its bottom edge may sit.",
+    "book": "IRC",
+    "section": "R310",
+    "why": "A one-family house sends you to the IRC. A window used to get out is in the building planning chapter, under emergency escape.",
+    "words": [
+      "net clear opening",
+      "sill height",
+      "escape"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1031",
+        "why": "It covers the same kind of window, but for buildings under the IBC, such as some apartment buildings."
+      },
+      {
+        "book": "IRC",
+        "section": "R311",
+        "why": "It covers doors, halls and stairs in the normal way out of a house, not windows."
+      },
+      {
+        "book": "IRC",
+        "section": "R303",
+        "why": "It covers window area for daylight and air, not for escape."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "554",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-117",
+    "revision": 1,
+    "prompt": "A couple is replacing the steep steps between the first and second floors of their detached house. Find how tall and how deep each step may be.",
+    "book": "IRC",
+    "section": "R311",
+    "why": "A detached house uses the IRC. Its steps are part of the way out, so look in the building planning chapter, under means of egress.",
+    "words": [
+      "riser",
+      "tread",
+      "stairway"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1011",
+        "why": "It covers stairs in buildings under the IBC. A detached house has its own rules in the IRC."
+      },
+      {
+        "book": "IRC",
+        "section": "R310",
+        "why": "It covers windows and other openings used for emergency escape, not the stairs."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "554",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-118",
+    "revision": 1,
+    "prompt": "The owners of a one-family house want to turn their low basement into a playroom. Large ducts run below the joists. Find how much headroom the finished room must keep.",
+    "book": "IRC",
+    "section": "R305",
+    "why": "A one-family house uses the IRC. Room height is a planning matter, so go to the building planning chapter, then ceiling height.",
+    "words": [
+      "ceiling height",
+      "basement",
+      "habitable"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1208",
+        "why": "It sets room sizes and ceiling heights for buildings under the IBC, not for this house."
+      },
+      {
+        "book": "IRC",
+        "section": "R304",
+        "why": "It sets the least floor area and width of rooms in a house, not the height."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "553",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-119",
+    "revision": 1,
+    "prompt": "The living room of a new detached house has only one outside wall. The owners want daylight and fresh air from windows alone. Find how much window area the room needs.",
+    "book": "IRC",
+    "section": "R303",
+    "why": "A detached house uses the IRC. Daylight and fresh air are planned together in the building planning chapter, in one section.",
+    "words": [
+      "natural light",
+      "glazing",
+      "openable area"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1204",
+        "why": "It covers daylight and electric light in buildings under the IBC, not a detached house."
+      },
+      {
+        "book": "IRC",
+        "section": "M1505",
+        "why": "It covers fans and ducts that move air in a house. This room relies on windows."
+      },
+      {
+        "book": "IRC",
+        "section": "R308",
+        "why": "It covers where glass in a house must be the safe type, not how much window a room needs."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "557-558",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-120",
+    "revision": 1,
+    "prompt": "A one-family house is getting two more bedrooms upstairs. The electrician asks where to put the ceiling devices that warn sleepers of a fire. Find which rooms and halls need one.",
+    "book": "IRC",
+    "section": "R314",
+    "why": "A one-family house uses the IRC. The warning devices are smoke alarms, which have their own section in the building planning chapter.",
+    "words": [
+      "smoke alarm",
+      "sleeping room",
+      "interconnected"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "907",
+        "why": "It covers fire alarm systems and smoke alarms in buildings under the IBC, not this house."
+      },
+      {
+        "book": "IRC",
+        "section": "R315",
+        "why": "It covers alarms for carbon monoxide, a gas from fuel-burning equipment and cars. It does not cover fire warning."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "555-556",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-121",
+    "revision": 1,
+    "prompt": "A client is redoing the main bath in a one-family house. The tub will sit below a large window, and the shower will have a clear door. Find whether each pane must be a type that breaks safely.",
+    "book": "IRC",
+    "section": "R308",
+    "why": "A one-family house uses the IRC. The question is about glass, which the building planning chapter covers under glazing.",
+    "words": [
+      "glazing",
+      "hazardous location",
+      "safety glazing"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "2406",
+        "why": "It covers safety glass in buildings under the IBC, not in this house."
+      },
+      {
+        "book": "IRC",
+        "section": "R307",
+        "why": "It covers space around fixtures and wet wall surfaces in a house bath, not the type of glass."
+      },
+      {
+        "book": "IRC",
+        "section": "R303",
+        "why": "It covers how much window a room needs for light and air, not how the glass breaks."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "561",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-122",
+    "revision": 1,
+    "prompt": "The owners of a one-family house want to move the laundry to an inside closet. The hot, damp air from the tumbler must still get outdoors. Find how long the pipe run to the outside wall may be.",
+    "book": "IRC",
+    "section": "M1502",
+    "why": "A one-family house uses the IRC. Air leaving the house is in the exhaust systems chapter, where the clothes dryer has its own section.",
+    "words": [
+      "dryer exhaust",
+      "duct length"
+    ],
+    "near": [
+      {
+        "book": "IRC",
+        "section": "M1505",
+        "why": "It covers fans and whole-house air for kitchens, baths and living spaces, not the dryer."
+      },
+      {
+        "book": "IRC",
+        "section": "M1501",
+        "why": "It gives general rules for exhaust air. The dryer run has its own section."
+      },
+      {
+        "book": "A117.1",
+        "section": "611",
+        "why": "It covers the floor space and controls that let wheelchair users work laundry machines, not the duct."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "558",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-123",
+    "revision": 1,
+    "prompt": "You are laying out the kitchen counters in a new one-family house. The owners use many small appliances. Find how far apart the plug-in points along the counter may be.",
+    "book": "IRC",
+    "section": "E3901",
+    "why": "A one-family house uses the IRC, which has its own electrical chapters. Plug-in points are receptacle outlets, in the chapter on power and lighting distribution.",
+    "words": [
+      "receptacle",
+      "countertop",
+      "spacing"
+    ],
+    "near": [
+      {
+        "book": "IRC",
+        "section": "E3902",
+        "why": "It says which outlets need shock and fire protection, not how far apart they are."
+      },
+      {
+        "book": "IRC",
+        "section": "E3903",
+        "why": "It covers where lights and their switches are needed, not plug-in points."
+      },
+      {
+        "book": "A117.1",
+        "section": "309",
+        "why": "It covers whether a person with a disability can use an outlet or control, not the spacing."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "560",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-124",
+    "revision": 1,
+    "prompt": "A 300-seat restaurant is planned in an empty shell. The owner asks how much space to set aside for restrooms. First, find how many toilets and basins the restaurant needs for its guests and staff.",
+    "book": "IPC",
+    "section": "403",
+    "why": "This asks how many fixtures a building needs. That count is in the IPC, in the fixtures chapter, under minimum facilities.",
+    "words": [
+      "minimum number",
+      "fixtures",
+      "occupancy"
+    ],
+    "near": [
+      {
+        "book": "IBC",
+        "section": "1210",
+        "why": "It covers restroom finishes and privacy. For the fixture count it sends you to Chapter 29."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It says how many of the provided fixtures must be accessible, not how many to provide."
+      },
+      {
+        "book": "A117.1",
+        "section": "603",
+        "why": "It covers the layout of an accessible restroom, not the number of fixtures."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "314-315",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "2021 International Building Code",
+        "edition": "2021",
+        "page": "p. 12-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-125",
+    "revision": 1,
+    "prompt": "An office restroom has one accessible stall, and its layout is done. You are now placing the toilets in the ordinary stalls. Find how far the middle of each toilet must be from the side partition.",
+    "book": "IPC",
+    "section": "405",
+    "why": "These are ordinary stalls, so A117.1 does not set the spacing. The IPC does, in the fixtures chapter, under how fixtures are installed.",
+    "words": [
+      "centerline",
+      "water closet",
+      "partition"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "604",
+        "why": "It places the toilet in wheelchair and ambulatory stalls. These stalls are neither."
+      },
+      {
+        "book": "IPC",
+        "section": "425",
+        "why": "It covers the toilet itself, such as its type and seat, not its distance from a partition."
+      },
+      {
+        "book": "IBC",
+        "section": "1210",
+        "why": "It says toilets need a private compartment and washable finishes, not where the toilet sits."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "323",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-126",
+    "revision": 1,
+    "prompt": "A small restaurant is required to have a place where guests can get a drink of water. The owner would rather serve free glasses of water at the table. Find whether that is allowed instead of the wall-mounted fixture.",
+    "book": "IPC",
+    "section": "410",
+    "why": "The question is what may replace a plumbing fixture. That is in the IPC, in the fixtures chapter. The fixture is a drinking fountain, which has its own section.",
+    "words": [
+      "drinking fountain",
+      "substitution",
+      "water dispenser"
+    ],
+    "near": [
+      {
+        "book": "IPC",
+        "section": "403",
+        "why": "It gives the number of fixtures each use needs. What may take the place of a drinking fountain is in that fixture's own section."
+      },
+      {
+        "book": "IBC",
+        "section": "1110",
+        "why": "It covers the mix of standing and wheelchair units once fountains are provided."
+      },
+      {
+        "book": "A117.1",
+        "section": "602",
+        "why": "It covers the height and floor space of accessible fountains, not whether you need one."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "328",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-127",
+    "revision": 1,
+    "prompt": "A sports arena wants shorter lines in the men's restrooms. The architect plans to trade some toilets for wall-hung fixtures that men use standing up. Find what share of the required toilets may be traded.",
+    "book": "IPC",
+    "section": "424",
+    "why": "Trading one plumbing fixture for another is an IPC question. In the fixtures chapter, go to the section for the fixture that takes the toilet's place.",
+    "words": [
+      "urinal",
+      "substituted",
+      "water closets"
+    ],
+    "near": [
+      {
+        "book": "IPC",
+        "section": "403",
+        "why": "It gives the number of toilets the arena needs before any trade."
+      },
+      {
+        "book": "A117.1",
+        "section": "605",
+        "why": "It covers the height and floor space of an accessible urinal, not how many may replace toilets."
+      },
+      {
+        "book": "IBC",
+        "section": "1210",
+        "why": "It covers the privacy screens beside urinals, not the trade."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "324",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "CL-128",
+    "revision": 1,
+    "prompt": "A factory is adding ordinary bathing stalls for workers who get dirty on the job. The accessible stall is already drawn. Find the least floor size for each of the other stalls.",
+    "book": "IPC",
+    "section": "421",
+    "why": "These stalls are not the accessible one, so leave A117.1. A factory is not a house, so leave the IRC. The IPC covers ordinary showers in the fixtures chapter.",
+    "words": [
+      "shower compartment",
+      "floor area",
+      "minimum dimension"
+    ],
+    "near": [
+      {
+        "book": "A117.1",
+        "section": "608",
+        "why": "It gives sizes for transfer and roll-in showers. The accessible stall is already drawn."
+      },
+      {
+        "book": "IRC",
+        "section": "R307",
+        "why": "It covers bath and shower spaces in houses, not in a factory."
+      },
+      {
+        "book": "IBC",
+        "section": "1210",
+        "why": "It covers the water-resistant wall finish in showers, not their floor size."
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "CIDQ, Exam Codes (table of contents)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "332",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  }
+]

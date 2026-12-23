@@ -128,6 +128,32 @@ for (const { x: c, f } of cards) {
   if (!okCard(c)) { okCard.errors.forEach(e => err(`${e.instancePath} ${e.message}`)); continue }
   if (tasks.get(c.task) !== c.area || !c.id.startsWith(`FC-${c.task}-`)) err('area, task and id do not match')
 }
+// Code Lookup, Code Lab and the contents list they share
+const books = read('content/code-outline.json'), hasSection = (book, id) => books.find(b => b.id === book)?.chapters.some(c => c.sections.some(s => s.id === id))
+const okLookup = ajv.compile(read('schemas/lookup.schema.json')), okCase = ajv.compile(read('schemas/occupancy-case.schema.json'))
+const lookups = load('lookup'), cases = read('content/occupancy-cases.json'), sections = new Set()
+for (const { x: t, f } of lookups) {
+  const err = m => { if (f.includes(only)) errors.push(`${f} ${t.id}: ${m}`) }
+  if (ids.has(t.id)) err('duplicate id'); ids.add(t.id)
+  if (!okLookup(t)) { okLookup.errors.forEach(e => err(`${e.instancePath} ${e.message}`)); continue }
+  for (const x of [t, ...t.near]) if (!hasSection(x.book, x.section)) err(`${x.book} ${x.section} is not on the contents list`)
+  if (t.near.some(n => n.book === t.book && n.section === t.section)) err('the right section is also listed as a near miss')
+  if (sections.has(t.book + t.section)) err(`${t.book} ${t.section} is used twice`); sections.add(t.book + t.section)
+  if (/\b(IBC|IRC|IPC|A117)|\bsection \d/i.test(t.prompt)) err('the prompt names a code or section')
+}
+for (const c of cases) {
+  const err = m => { if ('occupancy-cases'.includes(only)) errors.push(`occupancy-cases ${c.id}: ${m}`) }
+  if (ids.has(c.id)) err('duplicate id'); ids.add(c.id)
+  if (!okCase(c)) { okCase.errors.forEach(e => err(`${e.instancePath} ${e.message}`)); continue }
+  const tops = c.bands.slice(0, -1).map(b => b.upTo)
+  if (c.bands.at(-1).upTo !== undefined || [c.number.min - 1, ...tops, c.number.max].some((x, i, l) => i && !(x > l[i - 1]))) err('bands must rise, stay inside the range, and end with one that has no upTo')
+}
+const lab = read('content/code-lab.json')
+for (const s of lab.skills) {
+  if (!lessons.some(l => l.x.id === s.lesson)) errors.push(`code-lab ${s.id}: unknown lesson ${s.lesson}`)
+  for (const r of s.refs) if (!lab.refs[r]) errors.push(`code-lab ${s.id}: unknown reference ${r}`); else if (!lab.refs[r].confirmedOn) warnings.push(`code-lab ${s.id} stays locked: ${r} is not confirmed`)
+}
+for (const u of [...books.flatMap(b => [b.url, ...b.chapters.flatMap(c => c.url ?? [])])]) if (!u.startsWith('https://codes.iccsafe.org/content/')) errors.push(`code-outline: ${u} is not the publisher's viewer`)
 if (!only) for (const [t] of tasks) if (!lessons.some(l => l.x.task === t)) warnings.push(`no lesson for ${t}`)
 // Across the bank, the right answer should not usually be the longest option.
 const mc = questions.map(q => q.x).filter(q => q.type === 'multiple_choice' && q.options)
@@ -136,6 +162,7 @@ if (mc.length >= 10 && longest / mc.length > 0.4) warnings.push(`right answer is
 
 const count = key => Object.entries(Object.groupBy(questions.map(q => q.x), key)).map(([k, v]) => `${k} ${v.length}`).join(', ')
 console.log(`${questions.length} questions, ${vignettes.length} vignettes, ${lessons.length} lessons (${lessons.filter(l => l.x.status === 'verified').length} verified), ${cards.length} flashcards (${cards.filter(c => c.x.status === 'verified').length} verified)`)
+console.log(`${lookups.length} lookup tasks (${lookups.filter(t => t.x.status === 'verified').length} verified), ${cases.length} occupancy cases (${cases.filter(c => c.status === 'verified').length} verified)`)
 console.log(`Area: ${count(q => q.area)}\nType: ${count(q => q.vignetteId ? 'vignette' : q.type)}\nStatus: ${count(q => q.status)}`)
 warnings.forEach(w => console.log('WARN ', w)); errors.forEach(e => console.log('ERROR', e))
 process.exit(errors.length ? 1 : 0)

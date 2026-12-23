@@ -2,7 +2,7 @@ import { app, BrowserWindow, dialog, ipcMain, Menu, session, shell } from 'elect
 import { closeSync, existsSync, openSync, readdirSync, readFileSync, readSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, GlossaryTerm, Lesson, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
+import type { Bootstrap, CardState, Cause, CodeBook, Drill, ExamConfig, Flashcard, GlossaryTerm, LabData, Lesson, LookupTask, MockExam, Mode, OccupancyCase, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
 import { applyOverride, editError, REPORTS } from '../core/edits'
 import { finish, refit } from '../core/mock'
 import { reconcile } from '../core/session'
@@ -34,9 +34,12 @@ function start() {
   const glossary = json<GlossaryTerm[]>(join(root, 'content', 'glossary.json'))
   const clashes = json<string[][]>(join(root, 'content', 'mock-clashes.json'))
   const flashcards = all<Flashcard>('flashcards')
+  const lab = json<LabData>(join(root, 'content', 'code-lab.json')), cases = json<OccupancyCase[]>(join(root, 'content', 'occupancy-cases.json'))
+  const books = json<CodeBook[]>(join(root, 'content', 'code-outline.json')), lookups = all<LookupTask>('lookup')
   const exhibits = Object.fromEntries(readdirSync(join(root, 'content', 'exhibits')).filter(f => f.endsWith('.svg')).map(f =>
     [`exhibits/${f}`, `data:image/svg+xml;base64,${readFileSync(join(root, 'content', 'exhibits', f)).toString('base64')}`]))
-  const links = new Set([...originals.values(), ...lessons, ...flashcards].flatMap(x => [...x.sources.map(s => s.url), ...('codeRefs' in x ? x.codeRefs ?? [] : []).map(c => c.confirmedIn)]))
+  const links = new Set([...originals.values(), ...lessons, ...flashcards, ...cases, ...lookups].flatMap(x => [...x.sources.map(s => s.url), ...('codeRefs' in x ? x.codeRefs ?? [] : []).map(c => c.confirmedIn)]))
+  for (const b of books) for (const u of [b.url, ...b.chapters.map(c => c.url)]) links.add(u)
   store = new Store(join(app.getPath('userData'), 'progress.db'))
   // The questions with the learner's own reports and edits in place
   const own = store.overrides(), byId = new Map([...originals].map(([id, q]) => [id, applyOverride(q, own.get(id))]))
@@ -54,7 +57,7 @@ function start() {
 
   const mock = () => { const e = store.openMock(); return e && refit(e, byId) }
 
-  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), mock: mock(), clashes, version: app.getVersion() }))
+  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), mock: mock(), clashes, lab, cases, books, lookups, version: app.getVersion() }))
   ipcMain.handle('saveSession', (_e, mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
   ipcMain.handle('submit', (_e, s: PracticeSession) => {
     const q = byId.get(s.items[s.index]?.questionId ?? '')
@@ -66,6 +69,10 @@ function start() {
   ipcMain.handle('saveSettings', (_e, s: Settings) => {
     // The new text size shows at once, even when the save has to be tried again.
     win?.webContents.setZoomFactor(scale(s.textScale)); store.saveSettings(s)
+  })
+  ipcMain.handle('saveDrill', (_e, d: Drill) => {
+    if (!(d.kind === 'lab' ? lab.skills : lookups).some(x => x.id === d.item)) throw new Error('Unknown item')
+    return store.saveDrill({ kind: d.kind, item: d.item, correct: d.correct === true, seconds: Math.max(0, Number(d.seconds) || 0) })
   })
   ipcMain.handle('setCause', (_e, id: string, cause: Cause | null) => store.setCause(id, cause))
   ipcMain.handle('reportQuestion', (_e, id: string, r: Pick<QuestionReport, 'kind' | 'note'> | null) => change(id, () => {
