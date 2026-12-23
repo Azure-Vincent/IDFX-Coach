@@ -230,7 +230,7 @@
       "targets": [
         {
           "id": "1",
-          "label": "Prop workshop",
+          "label": "1: Prop workshop",
           "shape": {
             "x": 43,
             "y": 153,
@@ -241,7 +241,7 @@
         },
         {
           "id": "2",
-          "label": "Kitchen",
+          "label": "2: Kitchen",
           "shape": {
             "x": 223,
             "y": 33,
@@ -252,7 +252,7 @@
         },
         {
           "id": "3",
-          "label": "Lounge",
+          "label": "3: Lounge",
           "shape": {
             "x": 483,
             "y": 153,
@@ -263,7 +263,7 @@
         },
         {
           "id": "4",
-          "label": "Costume storage",
+          "label": "4: Costume storage",
           "shape": {
             "x": 223,
             "y": 353,

@@ -90,7 +90,7 @@
       "targets": [
         {
           "id": "1",
-          "label": "Wall between the reading room and the linen room",
+          "label": "Wall 1, between the reading room and the linen room",
           "shape": {
             "x": 339.9,
             "y": 131.5,
@@ -101,7 +101,7 @@
         },
         {
           "id": "2",
-          "label": "Wall between the reading room and the luggage room",
+          "label": "Wall 2, between the reading room and the luggage room",
           "shape": {
             "x": 458.4,
             "y": 214.5,
@@ -112,7 +112,7 @@
         },
         {
           "id": "3",
-          "label": "Wall between the reading room and the lobby",
+          "label": "Wall 3, between the reading room and the lobby",
           "shape": {
             "x": 363.6,
             "y": 297.4,
@@ -123,7 +123,7 @@
         },
         {
           "id": "4",
-          "label": "Wall between the reading room and the business center",
+          "label": "Wall 4, between the reading room and the business center",
           "shape": {
             "x": 221.3,
             "y": 214.5,
@@ -299,7 +299,7 @@
       "targets": [
         {
           "id": "1",
-          "label": "Wall between the workshop and the records room",
+          "label": "Wall 1, between the workshop and the records room",
           "shape": {
             "x": 350.7,
             "y": 134.1,
@@ -310,7 +310,7 @@
         },
         {
           "id": "2",
-          "label": "Wall between the workshop and the plaster room",
+          "label": "Wall 2, between the workshop and the plaster room",
           "shape": {
             "x": 471.8,
             "y": 300.6,
@@ -321,7 +321,7 @@
         },
         {
           "id": "3",
-          "label": "Wall between the workshop and the hall",
+          "label": "Wall 3, between the workshop and the hall",
           "shape": {
             "x": 350.7,
             "y": 406.5,
@@ -332,7 +332,7 @@
         },
         {
           "id": "4",
-          "label": "Wall between the workshop and the store",
+          "label": "Wall 4, between the workshop and the store",
           "shape": {
             "x": 169.1,
             "y": 300.6,

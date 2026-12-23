@@ -54,6 +54,8 @@ for (const { x: q, f } of questions) {
     if (n.length && Math.max(...n) > 25) warn('an option is over 25 words')
   }
   if (q.type === 'hot_spot' && !q.exhibit.targets.some(t => t.id === q.answer.targetId)) err('answer is not a target')
+  // The number on the drawing must be in the spoken name, for people who use a screen reader or voice control.
+  if (q.type === 'hot_spot') for (const t of q.exhibit.targets) if (/^\d+$/.test(t.id) && !new RegExp(`\\b${t.id}\\b`).test(t.label)) err(`target ${t.id}: its label lacks the number`)
   if (q.type === 'drag_place') {
     const want = Object.entries(q.answer.placements)
     if (new Set(want.map(w => w[1])).size !== want.length) err('two items share a target')
