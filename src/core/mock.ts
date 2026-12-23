@@ -58,7 +58,7 @@ function draft(exam: ExamConfig, questions: Question[], past: MockExam[], clashe
     for (const k of keys) enemies.set(k, new Set([...(enemies.get(k) ?? []), ...keys.filter(x => x !== k)]))
   }
 
-  const ahead = Math.min(MAX_AHEAD, Math.max(1, examsLeft(exam, questions, past)))
+  const full = examsLeft(exam, questions, past), ahead = Math.min(MAX_AHEAD, Math.max(1, full))
   const areas = exam.areas.map(a => {
     const units = [...byKey.values()].filter(u => u.questions[0]!.area === a.id)
     const size = (l: Unit[]) => l.reduce((n, u) => n + u.questions.length, 0)
@@ -70,6 +70,8 @@ function draft(exam: ExamConfig, questions: Question[], past: MockExam[], clashe
 
   const chosen = new Map<string, Unit>()
   const clear = (u: Unit) => ![...(enemies.get(u.key) ?? [])].some(k => chosen.has(k))
+  // Once questions repeat anyway, there are plenty, so one that clashes is passed over.
+  let choosy = !full
   /** Takes n units spread evenly along the list. A unit that clashes gives way to its nearest neighbor. */
   const take = (list: Unit[], n: number) => {
     const left = [...list], start = random()
@@ -78,21 +80,25 @@ function draft(exam: ExamConfig, questions: Question[], past: MockExam[], clashe
     for (const want of at) {
       const from = list.indexOf(want)
       const near = left.filter(u => !chosen.has(u.key)).sort((a, b) => Math.abs(list.indexOf(a) - from) - Math.abs(list.indexOf(b) - from))
-      const u = near.find(clear) ?? near[0]
+      const u = near.find(clear) ?? (choosy ? undefined : near[0])
       if (u) { chosen.set(u.key, u); left.splice(left.indexOf(u), 1); got++ }
     }
     return got
   }
+  // In that case scenarios go first, because a single question is easier to pass over than a whole scenario.
+  if (choosy) for (const a of areas) {
+    const l = shuffle(a.units.filter(u => u.questions.length > 1), random).sort((x, y) => x.seen - y.seen), u = l.find(clear) ?? l[0]
+    if (u) chosen.set(u.key, u)
+  }
   const scored = new Set<string>()
   for (const [i, a] of areas.entries()) {
-    let need = a.weight + share[i]!
-    const before = new Set(chosen.keys())
+    let need = a.weight + share[i]! - [...chosen.values()].filter(u => a.units.includes(u)).reduce((n, u) => n + u.questions.length, 0)
     const tiers = [...new Set(a.units.map(u => u.seen))].sort((x, y) => x - y)
     // Unseen first, then what was shown longest ago.
     for (const [t, seen] of tiers.entries()) {
       const tier = a.units.filter(u => u.seen === seen), scenarios = tier.filter(u => u.questions.length > 1), single = tier.filter(u => u.questions.length === 1)
       const some = (l: Unit[]) => l.length ? Math.max(1, Math.round(l.length / (t ? 1 : ahead))) : 0
-      if (!t || scenarios.length && ![...chosen.values()].some(u => u.questions.length > 1 && u.questions[0]!.area === a.id)) {
+      if (!choosy && (!t || scenarios.length && ![...chosen.values()].some(u => u.questions.length > 1 && u.questions[0]!.area === a.id))) {
         for (const u of shuffle(scenarios, random).sort((x, y) => Number(clear(y)) - Number(clear(x))).slice(0, t ? 1 : some(scenarios))) if (u.questions.length <= need) { chosen.set(u.key, u); need -= u.questions.length }
       }
       for (const topic of new Set(single.flatMap(u => u.questions[0]!.topic ?? []))) {
@@ -104,8 +110,13 @@ function draft(exam: ExamConfig, questions: Question[], past: MockExam[], clashe
       if (need) need -= take(rest(single), need)
       if (!need) break
     }
+    if (need && choosy) {
+      choosy = false
+      need -= take(a.units.filter(u => u.questions.length === 1 && !chosen.has(u.key)).sort((x, y) => x.seen - y.seen), need)
+      choosy = true
+    }
     if (need) return null
-    const mine = [...chosen.values()].filter(u => !before.has(u.key))
+    const mine = [...chosen.values()].filter(u => a.units.includes(u))
     // The questions that do not count are single ones, picked at random.
     const free = new Set(shuffle(mine.filter(u => u.questions.length === 1), random).slice(0, share[i]!).map(u => u.key))
     for (const u of mine) if (!free.has(u.key)) u.questions.forEach(q => scored.add(q.id))

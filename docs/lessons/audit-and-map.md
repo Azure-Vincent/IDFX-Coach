@@ -222,6 +222,7 @@ The Beginner was an AI. It is only a rough test, and it does not prove that real
 | SP.1.7 Clearances for real bodies | 4 | 3 | 3 | Held |
 | SP.1.8 Accessible routes and turning space | 4 | 5 | 4 | Passed |
 | SP.1.9 Compare two test fits | 4 | 5 | 5 | Passed |
+| SP.1.10 Which walls come out? | 4 | 4 | 4 | Passed |
 | SP.2.1 Choose drawings that carry the intent | 3 | 4 | 4 | Held |
 | SP.2.2 Graphic standards | 5 | 4 | 5 | Passed |
 | SP.2.3 Read a reflected ceiling plan | 4 | 5 | 5 | Passed |

@@ -26,7 +26,7 @@
       },
       {
         "heading": "Step 2: Read the key",
-        "markdown": "The key tells you what each wall does. Never guess from how thick the line looks.\n\n- **[[bearing-wall|Bearing wall]]:** it carries weight. Opening it takes an engineer, a new beam and money.\n- **Wall with pipes:** the pipes must move first.\n- **[[fire-resistance-rating|Fire-rated]] wall:** it is built to hold back fire for a set time. The rating must not be lost.\n- **[[nonbearing-partition|Nonbearing partition]]:** it does not hold up the building. If it also has no pipes and no fire rating, it only divides space, and it is the first choice to remove.\n- **Wall shared with another tenant:** the space beyond it is not your client's, so leave it alone.\n\nOne wall can do two jobs, so check for each. Bearing, pipe and fire-rated walls are hard to change, but not always impossible. Look for the sentence that rules them out, such as \"no structural work.\""
+        "markdown": "The key tells you what each wall does. Never guess from how thick the line looks.\n\n- **[[bearing-wall|Bearing wall]]:** it carries weight. Opening it takes an engineer, a new beam and money.\n- **Wall with pipes:** moving the pipes adds cost.\n- **[[fire-resistance-rating|Fire-rated]] wall:** it is built to hold back fire for a set time. The rating must not be lost.\n- **[[nonbearing-partition|Nonbearing partition]]:** it does not hold up the building. If it also has no pipes and no fire rating, it only divides space, and it is the first choice to remove.\n- **Wall shared with another tenant:** the space beyond it is not your client's, so leave it alone.\n\nOne wall can do two jobs, so check for each. Bearing, pipe and fire-rated walls are hard to change, but not always impossible. Look for the sentence that rules them out, such as \"no structural work.\""
       },
       {
         "heading": "Step 3: Find the rooms that must join",
@@ -226,6 +226,15 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lesson alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
   }
 ]
