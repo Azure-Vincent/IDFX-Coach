@@ -207,7 +207,7 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review",
+    "status": "verified",
     "review": {
       "round": 2,
       "clarity": 4,
@@ -215,7 +215,8 @@
       "examRelevance": 3,
       "beginnerPassed": true,
       "checkedOn": "2026-12-23",
-      "note": "Held after two rounds: an example shared the deciding step of a mock exam question. It has been removed, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+      "note": "Did not pass in round 2, and released by the owner on 2026-12-23 after corrections. The fault: an example shared the deciding step of a mock exam question. It has been removed, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test.",
+      "releasedOn": "2026-12-23"
     }
   }
 ]

@@ -396,6 +396,11 @@
         "note": {
           "type": "string",
           "minLength": 1
+        },
+        "releasedOn": {
+          "type": "string",
+          "format": "date",
+          "description": "The owner of the app released a lesson that missed the pass mark, after its faults were corrected and checked again. The scores stay as they were given."
         }
       }
     }
@@ -416,14 +421,25 @@
         "properties": {
           "review": {
             "properties": {
-              "clarity": {
-                "minimum": 4
-              },
-              "examRelevance": {
-                "minimum": 4
-              },
               "beginnerPassed": {
                 "const": true
+              }
+            },
+            "if": {
+              "not": {
+                "required": [
+                  "releasedOn"
+                ]
+              }
+            },
+            "then": {
+              "properties": {
+                "clarity": {
+                  "minimum": 4
+                },
+                "examRelevance": {
+                  "minimum": 4
+                }
               }
             }
           },

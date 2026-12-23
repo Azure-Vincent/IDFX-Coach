@@ -50,7 +50,12 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
+    }
   },
   {
     "id": "EC-5302",
@@ -168,7 +173,12 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
+    }
   },
   {
     "id": "EC-5303",
@@ -221,7 +231,12 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
+    }
   },
   {
     "id": "EC-5304",
@@ -310,7 +325,12 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
+    }
   },
   {
     "id": "EC-5305",
@@ -357,7 +377,12 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
+    }
   },
   {
     "id": "EC-5306",
@@ -441,6 +466,11 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
+    }
   }
 ]

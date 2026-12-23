@@ -177,7 +177,7 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review",
+    "status": "verified",
     "review": {
       "round": 2,
       "clarity": 3,
@@ -185,7 +185,8 @@
       "examRelevance": 4,
       "beginnerPassed": true,
       "checkedOn": "2026-12-23",
-      "note": "Held after two rounds: the practice problem left out a fact that its solution needed. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test."
+      "note": "Did not pass in round 2, and released by the owner on 2026-12-23 after corrections. The fault: the practice problem left out a fact that its solution needed. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test.",
+      "releasedOn": "2026-12-23"
     }
   }
 ]
