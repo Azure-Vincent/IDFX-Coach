@@ -1,0 +1,264 @@
+[
+  {
+    "id": "L-SC.2.3",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "How many exits, and how far apart?",
+    "minutes": 11,
+    "why": "A trivia bar holds 90 people. The plan shows two doors to the street, side by side, so the designer writes \"two exits\" and moves on. Then a table near the doors catches fire. Both doors are lost at the same moment, and 90 people have nowhere to go. The plan had two doors, but in a fire it had none.",
+    "bigIdea": "Two exits help only if one fire cannot block both.",
+    "newTerms": [],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.1.4",
+        "reason": "It gives the number of people, which decides how many ways out you need."
+      },
+      {
+        "lessonId": "L-SP.1.4",
+        "reason": "It explains the common path of travel, the second reason for a second way out."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "When one way out is not enough",
+        "markdown": "A room needs a second way out if **either** of these goes over its limit in Table 1006.2.1 of the 2021 IBC:\n\n- the **number of people**\n- the **[[common-path-of-travel|common path of travel]]**, which is how far people walk before they can choose between two ways out.\n\nThe common path limit depends on the use and the sprinklers. For business it is 100 feet with NFPA 13 sprinklers, and 75 feet without them if there are more than 30 people. With 30 people or fewer, it is 100 feet. L-SP.1.4 works through it.\n\nNFPA 13 is a standard for sprinkler systems. NFPA 13R is a separate one for residential buildings, such as apartments and hotels, of up to four stories.\n\nThe limit for people depends on the use too:\n\n- 49: assembly, business, educational, factory and mercantile\n- 29: storage\n- 20: apartments and houses\n- 10: hotels and institutional uses.\n\nMore people need more ways out. A space for 501 to 1,000 people needs three, and one for more than 1,000 needs four. A whole story needs at least two exits, apart from some small, low stories."
+      },
+      {
+        "heading": "How far apart",
+        "markdown": "Find the longest straight line across the area that the doors serve. In a rectangle, it is the corner-to-corner diagonal. Two required doors must be at least **half** that length apart, in a straight line. You may measure from any point in one doorway to any point in the other. Our drawings use the middle.\n\nIf approved sprinklers (NFPA 13 or 13R) cover the **whole building**, the distance drops to **one-third**. Sprinklers slow a fire down, so it is less likely to reach both doors.\n\nIf you need three or more, at least two must pass this test. The others must be a reasonable distance away, so that one blocked exit leaves the others open."
+      },
+      {
+        "heading": "Exit stairs joined by a corridor",
+        "markdown": "There is one more way to measure. If a corridor with a one-hour fire rating joins two exit stairs, measure along the corridor and not in a straight line. The rated walls protect people as they go from one stair to the other."
+      },
+      {
+        "heading": "The way out must stay a way out",
+        "markdown": "A second door does not count if it leads into trouble. The way out may not pass through:\n\n- a room that someone can lock against the people leaving\n- a kitchen, storage room or closet. There are a few exceptions, such as a kitchen inside the same home.\n\nIt may pass through another adjoining room only if one room serves the other, and the path through it is clear.\n\nDoors matter too. In an assembly or school room for 50 or more people, a door that latches or locks needs **panic hardware**. This is a bar that opens the door when people push it. There are a few exceptions."
+      }
+    ],
+    "picture": {
+      "caption": "The dashed line shows the size of the room. The solid line shows how far apart the doors are.",
+      "exhibit": {
+        "file": "exhibits/guided-sc23-diagonal.svg",
+        "width": 580,
+        "height": 440,
+        "alt": "Plan of a classroom, 40 feet by 30 feet, for 60 people. A dashed line from corner to corner is labeled diagonal 50 feet. Door 1 and door 2 are both in the bottom wall. A line between their centers is labeled 18 feet apart."
+      }
+    },
+    "example": {
+      "situation": "A martial arts supply shop has a classroom, 40 feet by 30 feet. The occupant load is 60, and the use is business. The building has no sprinklers. The drawing shows two doors, both to the same street, 18 feet apart. Are two doors needed, and are they far enough apart?",
+      "steps": [
+        {
+          "do": "Compare the people with the limit: 60 is more than 49.",
+          "why": "The room needs two ways out. You do not have to check the common path to know this."
+        },
+        {
+          "do": "Find the diagonal: √(40² + 30²) = √2,500 = 50 feet.",
+          "why": "It is the longest straight line in the room, so it shows how large the room is."
+        },
+        {
+          "do": "Take half: 50 ÷ 2 = 25 feet.",
+          "why": "There are no sprinklers, so one-third is not allowed."
+        },
+        {
+          "do": "Compare: 18 feet is less than 25 feet.",
+          "why": "The doors are too close. One fire near the bottom wall could block both."
+        },
+        {
+          "do": "Move door 2 along the wall until the doors are 27 feet apart.",
+          "why": "It passes with a little to spare, so a small change on site does not break the rule."
+        }
+      ],
+      "result": "The room needs two doors, and 18 feet apart is not enough. At 27 feet, they pass. If the whole building had approved sprinklers, one-third of 50 is about 16.7 feet, and the first plan would pass."
+    },
+    "tryIt": {
+      "problem": "An origami center has an L-shaped hall on the ground floor, with folding tables for 115 people. The use is assembly. The building has no sprinklers. The longest straight line across the hall is 76 feet. Door 1 opens to a corridor. The designer has three places for door 2, and each opens to another part of that corridor.\n\n- **Place A:** people walk 50 feet from door 1 to get there, around the inner corner of the L. In a straight line it is 36 feet.\n- **Place B:** it is 41 feet from door 1 in a straight line.\n- **Place C:** it is 28 feet from door 1 in a straight line.\n\nWhich place works?",
+      "hints": [
+        "Is a second door needed? Compare the people with the limit.",
+        "The hall is not a rectangle. Which line stands for its size?",
+        "What do you take of that line when a building has no sprinklers?",
+        "Place A has two distances. Which one does the rule use?"
+      ],
+      "solution": [
+        "**Number.** 115 is more than 49, so two ways out are needed. It is less than 501, so two are enough.",
+        "**Size.** The longest straight line across the hall is 76 feet. In an L-shape it plays the part of the diagonal.",
+        "**Distance.** There are no sprinklers, so use one-half: 76 ÷ 2 = 38 feet.",
+        "**Place A** is 36 feet away in a straight line, so it is too close. The walk of 50 feet does not count here.",
+        "**Place B** is 41 feet away, and it leads to the corridor. It works.",
+        "**Place C** is 28 feet away. It would pass only with one-third."
+      ],
+      "answer": "Place B works. The doors must be at least 38 feet apart in a straight line. Place A fails because the walk around the corner does not count, and place C is too close."
+    },
+    "exam": {
+      "tested": "You may get a plan with sizes and an occupant load, and be asked how many exits it needs or where the second one can go. You may be asked for the least distance between two exits.",
+      "clues": [
+        "\"throughout\": the sprinklers cover the whole building, so one-third may be used.",
+        "\"nonsprinklered\": use one-half.",
+        "\"storage\", \"kitchen\" or \"lockable\": check whether that way out counts.",
+        "\"rated corridor\" between exit stairs: measure along it."
+      ],
+      "trap": "Using one-third because there are some sprinklers. They must cover the whole building, not one room or one floor.",
+      "memorize": "The order: count the people, find the number of exits, find the diagonal, take half or one-third, then check where each door leads.",
+      "lookUp": "The limits for people and common path (Table 1006.2.1), the number of exits (1006), the distance apart (1007) and rooms in the way (1016). CIDQ says that these chapters of the 2021 IBC are supplied, but without images. So practice drawing the diagonal yourself."
+    },
+    "takeaways": [
+      "A room needs a second way out if the people or the common path go over the limit.",
+      "Two exits must be at least half the diagonal apart, or one-third if approved sprinklers cover the whole building.",
+      "A way out through a storage room, a kitchen or a room that can be locked does not count."
+    ],
+    "simpler": "Think of a rabbit's burrow. A clever rabbit digs two holes. If both holes are under the same bush, one fox can watch both of them. The second hole was wasted work.\n\nSo the rabbit digs the second hole far away, on the other side of the hill. How far? A large burrow needs more distance than a small one. That is why the rule uses the diagonal: it is the size of the burrow.\n\nThe rabbit also checks where the second hole comes out. If it opens into the badger's den, it is no escape.\n\nCount the holes. Measure between them. Look where they lead.",
+    "another": {
+      "situation": "One floor of a clinic measures 120 feet by 90 feet. Its use is business, and it has no sprinklers. It needs two exits. A one-hour corridor runs around the elevator core and joins the two exit stairs. The stair doors are 60 feet apart in a straight line, and 108 feet apart along the corridor. The owner wants to remove part of the corridor wall to make an open waiting area.",
+      "steps": [
+        {
+          "do": "Find the diagonal: √(120² + 90²) = 150 feet. Half is 75 feet.",
+          "why": "There are no sprinklers, so use one-half."
+        },
+        {
+          "do": "Check the plan as it is now: 108 feet along the corridor is more than 75.",
+          "why": "The one-hour corridor joins the two stairs, so you may measure along it."
+        },
+        {
+          "do": "Check the owner's idea: without the rated wall, measure in a straight line. 60 feet is less than 75.",
+          "why": "The special way of measuring depends on the rated corridor. When it goes, the straight line counts again."
+        },
+        {
+          "do": "Find a place for the waiting area that leaves the rated corridor whole.",
+          "why": "You cannot move a stair to suit a waiting room, but you can move the waiting room."
+        }
+      ],
+      "result": "The floor passes today only because of the corridor. Removing its wall would make the two stairs too close together, although nobody had moved them."
+    },
+    "editionNote": "The Codes Guidebook (page 200) says that NFPA codes measure the distance between exits to the edge of the doors. The 2021 IBC allows any point along the width of the doorway, so follow the code that applies to the project.",
+    "checkQuestionIds": [
+      "SC-5301",
+      "SC-5302",
+      "SC-5303"
+    ],
+    "laterCheckIds": [
+      "SC-5304",
+      "SC-5305",
+      "SC-5306"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1006.2.1 and Table 1006.2.1",
+        "statement": "Two exits or exit access doorways are needed where the occupant load or the common path of egress travel exceeds the table: 49 people in A, B, E, F, M and U, 29 in S, 20 in R-2, R-3 and R-4, 10 in I and R-1. A space for 501 to 1,000 needs three, more than 1,000 needs four",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5 to 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.3.3",
+        "statement": "A story with 1 to 500 occupants needs two exits, 501 to 1,000 three, more than 1,000 four",
+        "confirmedIn": "2021 IBC, first printing, p. 10-7",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1",
+        "statement": "Two required exits or exit access doorways are at least one-half of the maximum overall diagonal apart, in a straight line; one-third where the building is sprinklered throughout to 903.3.1.1 or 903.3.1.2; exit stairs joined by a 1-hour corridor are measured along the corridor",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.2",
+        "statement": "Where three or more exits are needed, at least two meet 1007.1.1 and the others are a reasonable distance apart",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1016.2",
+        "statement": "Egress may pass through an adjoining room only where it is accessory and the path is discernible, and not through a room that can be locked, a kitchen, storage room or closet, with listed exceptions",
+        "confirmedIn": "2021 IBC, first printing, p. 10-31",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1010.2.9",
+        "statement": "Swinging doors serving rooms or spaces with 50 or more people in Group A or E have no latch or lock other than panic or fire exit hardware, with listed exceptions",
+        "confirmedIn": "2021 IBC, first printing, p. 10-16 to 10-17",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "903.3.1.1 and 903.3.1.2",
+        "statement": "Full sprinkler systems follow NFPA 13. NFPA 13R is permitted in Group R buildings of four stories or fewer above grade plane, with a limit of 30 ft on the height of the highest floor and other conditions",
+        "confirmedIn": "2021 IBC, first printing, p. 9-6 to 9-7",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1006.2.1 and 1007.1 to 1007.1.2, Tables 1006.2.1 and 1006.3.3, printed pages 10-5 to 10-8",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1016.2, printed page 10-31",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "184-191",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "200",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1010.2.9, printed pages 10-16 to 10-17",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 903.3.1.1 and 903.3.1.2, printed pages 9-6 to 9-7",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "279 and 293",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

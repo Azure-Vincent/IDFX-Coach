@@ -1,0 +1,203 @@
+[
+  {
+    "id": "L-SC.1.4",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "title": "Wayfinding at decision points",
+    "minutes": 9,
+    "why": "A county permit hall gets forty complaints a month from lost visitors. The manager orders thirty new signs. Complaints stay the same, because most of the signs hang along straight corridors where nobody had a question. The two confusing corners are as bare as before, and the money is gone.",
+    "bigIdea": "Put help in the places where people have to choose, and make the building itself do most of the helping.",
+    "newTerms": [
+      "decision-point",
+      "landmark"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.1.5",
+        "reason": "It explains wayfinding: the cues that help people find their way. Here you use it on a plan."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Walk the route as a stranger",
+        "markdown": "Staff know the building too well to see its problems. So take the plan and pretend that you have never been inside. Trace the route from each entrance to each main destination. Include elevators and stairs.\n\nMark every place where a visitor could go more than one way. Each one is a [[decision-point]]. Corridor junctions, lobbies and elevator doors are the usual ones. Between them, people need little more than a clear path."
+      },
+      {
+        "heading": "Ask three questions at each point",
+        "markdown": "1. What does a first-time visitor want to know here?\n2. What can they see from here, at the height of their eyes?\n3. What tells them which way to go?\n\nIf nothing answers the third question, you have found a gap. Fix these gaps before you add anything elsewhere."
+      },
+      {
+        "heading": "Use the building first, and signs last",
+        "markdown": "This is a useful order for your tools.\n\n- **The layout.** Can people see the destination, or a clear path to it? Moving a wall or opening a view may remove the question.\n- **A [[landmark]].** This is a feature people remember and use to give directions, such as a large mural by the elevators. It must be different from everything near it, or it marks nothing.\n- **Light, color and flooring.** A brighter junction or a new floor finish says that something changes here.\n- **Signs.** They confirm the route and name the choices.\n\nWhy this order? A sign can explain a confusing layout, but it cannot repair one. Some visitors also cannot read the sign, or do not notice it."
+      },
+      {
+        "heading": "Give only what the next step needs",
+        "markdown": "People forget long directions once they turn the first corner. At each point, tell them enough to reach the next one. On a long stretch, repeat the cue so that they know they are still right.\n\nUse one name for each place. If the letter says \"Imaging\" and the sign says \"X-ray\", a visitor may think they are different places."
+      },
+      {
+        "heading": "Check the way back",
+        "markdown": "People leave as well as arrive, and a junction looks different from the other side. Trace each route in reverse, back to the entrance they used. Exit signs do another job: they mark the way out in an emergency."
+      }
+    ],
+    "picture": {
+      "caption": "The three numbered points are the only places on this route where a visitor must choose.",
+      "exhibit": {
+        "file": "exhibits/guided-sc14-route.svg",
+        "width": 700,
+        "height": 370,
+        "alt": "Plan of a floor. A route goes from the lobby, along a corridor to the right, then down a second corridor to Advising. Three numbered points are marked on it. Point 1 is where the lobby door meets the corridor. Point 2 is where a side corridor crosses. Point 3 is where another side corridor crosses, and the route turns into it toward Advising. At each point there is more than one way to go. Between the points the corridor is straight."
+      }
+    },
+    "example": {
+      "situation": "On a college floor, new students arrive in the lobby and look for Advising. The route is the one in the drawing above. All corridors have the same gray carpet and white walls. A sign in the middle of the long corridor says \"Advising\". Students still end up in the classrooms. What do you change?",
+      "steps": [
+        {
+          "do": "Trace the route and mark the points: 1 at the lobby door, 2 at the side corridor, 3 at the turn to Advising.",
+          "why": "These are the only places where a student has to choose."
+        },
+        {
+          "do": "Stand at each point. At 1 there are two directions, and nothing helps. At 2 and 3 the corridors look alike.",
+          "why": "These are the gaps, and they explain why students guess."
+        },
+        {
+          "do": "Look at the existing sign. It hangs between points 2 and 3.",
+          "why": "The path is straight there, so it answers a question that nobody asked. It could confirm the route, but it cannot guide a turn."
+        },
+        {
+          "do": "At point 3, hang a large metal sculpture well above head height, and light it brightly.",
+          "why": "It can be seen from far away, so it pulls people past the side corridor at point 2."
+        },
+        {
+          "do": "Move the sign to point 1 and add an arrow. Put one at point 3 with the same word, \"Advising\", and an arrow.",
+          "why": "Each sign now stands where a choice is made, and the name matches the students' letters."
+        },
+        {
+          "do": "Walk back from Advising to the lobby and check the same three points.",
+          "why": "The sculpture can be seen from both corridors, so it marks the turn for students who leave as well."
+        }
+      ],
+      "result": "Two signs, one sculpture and better light at the turn do more than a row of signs would. The layout stays, because the route is short once people know where to turn."
+    },
+    "tryIt": {
+      "problem": "A marine supply store fills an old warehouse. Customers enter at the front. One wide aisle runs to the back wall. Halfway along it, a cross aisle leads left to Ropes and right to Engines. At the back wall, the main aisle splits: left to the Service desk, right to the loading door. All shelves are the same height and color. The owner has money for two cues. The plan is a wall map beside the front door, and a sign over the main aisle, 20 feet inside the door. The cross aisle is much farther in.\n\nWhere are the decision points? Are the owner's two places good ones? What would you put where?",
+      "hints": [
+        "Start at the front door and walk. Where could a customer go more than one way?",
+        "At the owner's two places, does the customer have a choice to make?",
+        "Which kind of cue can be seen from far down an aisle? Which kind can name several directions?"
+      ],
+      "solution": [
+        "**Decision points.** There are two: the cross aisle, and the split at the back wall. At the back wall, a customer can go left or right, and nothing shows which way leads to Service.",
+        "**The owner's places.** At the front door there is only one aisle to take. Between the door and the cross aisle there is no choice either.",
+        "**Cross aisle.** Hang a sign that names all three directions: Ropes to the left, Engines to the right, Service straight ahead.",
+        "**Back wall.** Make a landmark on the left side, where the way to Service begins, such as a brightly lit boat hull with the word \"Service\" on it. Customers see it from far down the aisle and walk toward it.",
+        "**Way back.** From Service, customers should see the main aisle. Check that nothing blocks it."
+      ],
+      "answer": "The decision points are the cross aisle and the back wall. Move both cues there: a sign with three directions at the cross aisle, and a lit landmark with the word \"Service\" at the back wall, on the left, where the way to Service begins."
+    },
+    "exam": {
+      "tested": "You may be given a plan and asked where a cue is needed most. You may also be asked which change would help lost visitors, or why the existing signs do not work.",
+      "clues": [
+        "\"first-time visitor\": forget what the staff know.",
+        "\"intersection\" or \"elevator lobby\": a likely decision point.",
+        "\"visitors still get lost\": look at where the cues are, not how many there are.",
+        "\"returning\" or \"leaving\": trace the route in reverse."
+      ],
+      "trap": "Adding signs along a straight path. More signs do not help if none stands where people choose.",
+      "memorize": "A useful order of tools: layout, landmark, light and finish, then signs. Give each decision point what the next step needs.",
+      "lookUp": "How to plan a clear route is not in the code text supplied with the exam. That text has rules for exit signs, and for directional signs to accessible entrances and restrooms."
+    },
+    "takeaways": [
+      "Trace the route as a stranger and mark each place where you could go more than one way.",
+      "Fix the layout and add landmarks before you add signs.",
+      "Check the way back as well as the way in."
+    ],
+    "simpler": "Think of giving a friend directions to your home. You do not describe every step. You say, \"Go straight until you see the blue church, then turn left.\"\n\nYou left out the straight part, because nothing can go wrong there. You named the church, because it is easy to spot and stands where the turn is.\n\nA building should give directions the same way. It should stay quiet on the straight parts. It should offer something easy to spot at each turn. And your friend must get home again too, so the church has to be visible from the other side.",
+    "another": {
+      "situation": "On one floor of an assisted living home, the elevator opens onto a square hall with four identical corridors. Residents often walk into the wrong one. The manager suggests bigger room numbers on the doors.",
+      "steps": [
+        {
+          "do": "Find the decision point: the elevator hall.",
+          "why": "Residents go wrong there, long before they reach a door."
+        },
+        {
+          "do": "Test the manager's idea. Room numbers are inside the corridors.",
+          "why": "They tell people that they have arrived. They cannot help someone choose among four corridors."
+        },
+        {
+          "do": "Give each corridor its own landmark at the entrance, such as a quilt, a clock, a birdcage or a painted boat.",
+          "why": "Things from daily life are easier to remember than numbers. \"I live past the clock.\""
+        },
+        {
+          "do": "Place each one so that it can be seen from the elevator, and also when residents come back along the corridor.",
+          "why": "The same landmark then works in both directions."
+        }
+      ],
+      "result": "Four different landmarks at one decision point solve a problem that larger numbers on forty doors would not."
+    },
+    "checkQuestionIds": [
+      "SC-4401",
+      "SC-4402",
+      "SC-4403"
+    ],
+    "laterCheckIds": [
+      "SC-4404",
+      "SC-4405",
+      "SC-4406"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 20, 23 and 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 10 and 72"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-21 to 1-22"
+      },
+      {
+        "id": "WEB",
+        "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities (Defense Health Agency, 2022)",
+        "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf",
+        "openedOn": "2026-12-23",
+        "page": "page 10"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 3,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the solution of the practice problem did not follow the lesson's own definition of a decision point, and a sign in the example had no arrow. Both were corrected. A third check asked for two more changes to the wording of the signs, and these have been made. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

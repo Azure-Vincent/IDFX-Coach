@@ -1,0 +1,228 @@
+[
+  {
+    "id": "L-SC.1.5",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "title": "Plan the signs",
+    "minutes": 10,
+    "why": "A dental school opens a new clinic. At the first junction hangs one big sign with fourteen names, three arrows and a list of rules. Patients stand in front of it, block the corridor, and then ask a student. The school pays for the sign twice: once to make it, and once to take it down.",
+    "bigIdea": "Give each sign one job, and put it where someone needs that job done.",
+    "newTerms": [
+      "informational-sign",
+      "directional-sign",
+      "identification-sign",
+      "regulatory-sign",
+      "tactile-sign"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SC.1.4",
+        "reason": "It shows how to find the decision points. This lesson plans the signs that go there."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Four jobs, four kinds of sign",
+        "markdown": "Follow a visitor through a building. The question changes on the way, and so does the sign.\n\n- **\"What is here?\"** An [[informational-sign]] gives the overview, such as a directory or a map.\n- **\"Which way?\"** A [[directional-sign]] points to a place, usually with an arrow.\n- **\"Is this it?\"** An [[identification-sign]] names the place where it stands.\n- **\"May I?\"** A [[regulatory-sign]] gives a rule or a safety message, such as \"Staff only\".\n\nA sign that tries to do all four jobs does none well."
+      },
+      {
+        "heading": "Put each one where its question comes up",
+        "markdown": "Directories belong at the main entrance and at elevators, beside the flow of people and not in it. Directional signs belong at decision points, facing the people who walk toward them. Identification signs belong at the door. Regulatory signs belong where the rule starts."
+      },
+      {
+        "heading": "Keep each message short",
+        "markdown": "One federal sign guide for medical buildings says that people read about four to eight messages on a directional sign and then stop. So list the places that most visitors want, and leave out the rest. If there are too many, use two signs, one for each direction.\n\nGroup the names that share an arrow. In a directory, list departments by name in alphabetical order. A new visitor knows the name and not the floor."
+      },
+      {
+        "heading": "Make it readable for more people",
+        "markdown": "Use plain letters, strong contrast and a size that suits the distance. Add a symbol where it is widely known, together with the word.\n\nThe 2010 ADA Standards ask different things of different signs. A sign with the main name or number of a permanent room, such as \"Restroom\" or \"Room 214\", needs raised letters and braille. This is a [[tactile-sign]]. It goes on the wall beside the door, normally on the latch side (the side with the handle), where people can find it by touch. The raised letters stand between 48 and 60 inches above the floor, measured to the line under the letters. The 2021 International Building Code (IBC) also requires tactile signs for restrooms.\n\nSigns that give directions, information or rules must be easy to read by eye, but they do not have to be tactile. Building directories, company names and signs posted for seven days or less are exempt from both sets of rules."
+      },
+      {
+        "heading": "Write the plan down",
+        "markdown": "Sign designers record three things: where each sign goes, what it says, and what type it is. That list shows gaps and repeats before anything is made. Check it against the ceiling and lighting plans too, so that no sign hides an exit sign or blocks a sprinkler."
+      }
+    ],
+    "picture": {
+      "caption": "Each kind of sign answers one question, at the place where that question comes up.",
+      "exhibit": {
+        "file": "exhibits/guided-sc15-signs.svg",
+        "width": 700,
+        "height": 280,
+        "alt": "Four signs along a visitor's route. At the entrance is a directory that lists Clinic A on floor 2, labeled informational. Where paths split is a sign with Clinic A and an arrow, labeled directional. At the door is a sign with Clinic A and room 214, labeled identification. Where a rule applies is a sign that says staff only, labeled regulatory."
+      }
+    },
+    "example": {
+      "situation": "An immigrant services center has one floor. Visitors enter a lobby, then reach a junction. Intake, Legal Help and Language Classes are to the left. The Job Center is to the right. Each has its own door. A staff corridor starts beside the Job Center. Many visitors read little English. The director asks for \"one big sign that explains everything\". What do you plan?",
+      "steps": [
+        {
+          "do": "List the visitors' questions along the route.",
+          "why": "Each question needs its own kind of sign, in its own place."
+        },
+        {
+          "do": "Lobby: an informational sign with the four services in alphabetical order, each with a symbol.",
+          "why": "It answers \"What is here?\" once, before visitors move. The symbols help people who read little English."
+        },
+        {
+          "do": "Junction: directional signs. Group three names under one left arrow, and one name under a right arrow.",
+          "why": "This is the decision point. There are four names in all, so people can read them quickly."
+        },
+        {
+          "do": "Beside each door: an identification sign with the same symbol. Below it, the same name in raised letters and braille.",
+          "why": "It answers \"Is this it?\" It names a permanent room, and no other sign at the door does, so the 2010 ADA Standards require it to be tactile."
+        },
+        {
+          "do": "Staff corridor: a regulatory sign, \"Staff only\".",
+          "why": "The rule belongs where someone might walk in, and not in the lobby."
+        },
+        {
+          "do": "Check that every name is the same on all the signs and on the appointment letters.",
+          "why": "Two names for one place look like two places."
+        }
+      ],
+      "result": "One big sign becomes a small family of signs. Each is short, and the same four names and symbols repeat from the lobby to the door."
+    },
+    "tryIt": {
+      "problem": "A trade union hall has a lobby, an elevator and three floors. The board's sign list has four items.\n\n1. A sign beside the elevator on floor 1: all 22 offices, sorted by floor.\n2. A sign at the corridor junction on floor 2 that says \"Training Room\", with no arrow.\n3. A flat printed sign on the face of the restroom door that says \"Restroom\". It is the only sign there.\n4. A sign in the lobby that says \"Authorized members only\", for a records room on floor 3.\n\nWhat is wrong with each one? What would you change?",
+      "hints": [
+        "Decide what job each sign should do, then check whether it stands where that question comes up.",
+        "For item 1, think of a visitor who knows a name and nothing else.",
+        "For item 3, how would a person who cannot see find this sign and read it?"
+      ],
+      "solution": [
+        "**Item 1** is an informational sign in a good place. But a visitor who knows a name must search three lists. Sort it by name.",
+        "**Item 2** is at a decision point, so its job is directional. Without an arrow, it seems to say \"This is the Training Room.\" Add the arrow.",
+        "**Item 3** names a permanent room, so the 2010 ADA Standards require raised letters and braille. Put it on the wall beside the door. The Standards allow a sign on the door itself only in one special case.",
+        "**Item 4** is a rule in the wrong place. Move it to the door of the records room."
+      ],
+      "answer": "Sort the directory by name. Add an arrow to the junction sign. Make the restroom sign tactile and put it beside the door. Move the rule to the records room."
+    },
+    "exam": {
+      "tested": "You may be asked which kind of sign suits a place, where a sign should go, or which sign must be tactile. You may also be asked to find the mistake in a sign plan.",
+      "clues": [
+        "\"directory\" or \"you are here\": informational.",
+        "\"arrow\" or \"junction\": directional.",
+        "\"room number\" or \"restroom\": identification, and tactile.",
+        "\"no\", \"only\" or \"danger\": regulatory."
+      ],
+      "trap": "Making every sign tactile, or none. The rule depends on what the sign says. The name of a permanent room must be tactile. A direction does not have to be.",
+      "memorize": "The four kinds of sign and the question that each one answers. Permanent rooms need tactile signs beside the door.",
+      "lookUp": "IBC Section 1112, Signage, is in the code text supplied with the exam. It requires raised letters and braille on restroom signs, and sends you to ICC A117.1 for the details. The exam lists the 2017 edition of A117.1. Its numbers can differ from the 2010 ADA Standards, so read the text that you are given."
+    },
+    "takeaways": [
+      "Each sign has one job: overview, direction, name or rule.",
+      "Put the sign where the question comes up, and keep it short.",
+      "Signs that name permanent rooms need raised letters and braille."
+    ],
+    "simpler": "Imagine four helpers in a big store. One stands at the entrance with a map. One stands at the corner and points. One stands at each shelf and says its name. One stands at the stockroom and says, \"Sorry, staff only.\"\n\nEach says one sentence. Nobody has to remember much, because the next helper is never far away.\n\nNow put all four in one spot, talking together. You would hear noise and learn nothing.\n\nSigns are those helpers. Give each one a sentence and a place to stand. For the helper at the door, add letters that fingers can read.",
+    "another": {
+      "situation": "A lodge rents out holiday cabins. Guests arrive after dark at a small check-in building with one room, one counter and a restroom. The owner wants a directory, a map wall and six directional signs inside.",
+      "steps": [
+        {
+          "do": "Walk the route. The counter faces the door, and the restroom door can be seen from the counter.",
+          "why": "There is no decision point indoors, so directional signs would answer nothing."
+        },
+        {
+          "do": "Remove the directory and the indoor arrows.",
+          "why": "One room does not need an overview. Extra signs hide the ones that matter."
+        },
+        {
+          "do": "Keep one tactile sign beside the restroom door.",
+          "why": "It names a permanent room, so it needs raised letters and braille."
+        },
+        {
+          "do": "Use the money for one lit map outside the door, where paths to the cabins split.",
+          "why": "That is where guests ask, \"Which way?\" The question comes up in the dark, so light it."
+        }
+      ],
+      "result": "Here the plan has fewer signs than the owner asked for. A good sign plan follows the visitor's questions, even when most of them come up outdoors."
+    },
+    "checkQuestionIds": [
+      "SC-4501",
+      "SC-4502",
+      "SC-4503"
+    ],
+    "laterCheckIds": [
+      "SC-4504",
+      "SC-4505",
+      "SC-4506"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1112.2",
+        "statement": "Signs that identify toilet rooms and bathing rooms have visual characters, raised characters and braille that comply with ICC A117.1",
+        "confirmedIn": "2021 IBC, first printing, p. 11-18",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-2 to 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 55 to 56 and 72 to 73"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 7: Signs (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 20"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 2010 (US Access Board)",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23",
+        "page": "sections 216.1 to 216.3 and 703.4"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1112.2, printed page 11-18",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building codes and standards for the NCIDQ exams (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23",
+        "page": "pages 5 and 7"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

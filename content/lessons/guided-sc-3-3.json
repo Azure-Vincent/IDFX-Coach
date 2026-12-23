@@ -1,0 +1,205 @@
+[
+  {
+    "id": "L-SC.3.3",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "title": "Choose tools and present honestly",
+    "minutes": 9,
+    "why": "A sushi counter was drawn in a program that only one person in the office knew. The images were lovely. Then the architect asked for the plan, and could not open the file. The whole project was drawn again, by hand on top of a printout. The program was not bad. Nobody had asked what would happen after the pretty image.",
+    "bigIdea": "Pick a tool by its next job, and say clearly what is not decided.",
+    "newTerms": [
+      "building-information-model",
+      "rendering"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SC.3.2",
+        "reason": "It explains how much detail to show. This lesson is about the tool that makes it, and the words that go with it."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Four questions before you choose a tool",
+        "markdown": "1. **What must come out of it?** A quick idea, a plan with sizes, a list of doors, or an image?\n2. **Who works on it next?** Can they open the file and change it?\n3. **How often will it change?** A drawing that changes twenty times needs a tool that makes changes easy.\n4. **Does it pay off?** A powerful tool takes time to set up. A small job may never earn that time back."
+      },
+      {
+        "heading": "Kinds of tools",
+        "markdown": "- **Hand sketch:** fast, and good for thinking together at a table.\n- **Two-dimensional drafting:** exact plans and sections, each drawn on its own.\n- **Three-dimensional model:** form and views from any point.\n- **[[building-information-model|Building information model]] (BIM):** one shared model whose doors and walls also carry data. Move a door once, and the plan and the door list both change. It is most useful when many people share a project that changes often.\n- **[[rendering|Rendering]] and virtual reality:** how a place could look and feel.\n- **Analysis:** calculated answers, for example about light, heat or sound."
+      },
+      {
+        "heading": "An image is not a proof",
+        "markdown": "A rendering shows what somebody chose to show. It does not prove that the room is cool enough or quiet enough. If the client asks \"Will it be?\", use a calculation or a test. If the client asks \"What could it look like?\", use an image."
+      },
+      {
+        "heading": "Say what is not decided",
+        "markdown": "Put three kinds of label on the page itself, because images get passed on without you:\n\n- **Approved:** the client has agreed.\n- **Being decided:** options are open.\n- **Assumed or not chosen:** you filled a gap, and it may change.\n\nIf the client has not seen an idea, show it to them before the page goes out. Give the date and the purpose of the drawing. Say so if a size was not measured."
+      },
+      {
+        "heading": "Help everyone to follow",
+        "markdown": "Begin with the goals that the client approved, and show how the scheme meets them. Use few images and large, clear labels. Do not let color alone carry a meaning. Say aloud what each image shows, so that people who cannot see it well can take part."
+      }
+    ],
+    "picture": {
+      "caption": "The labels stay with the image, even when the designer is not in the room.",
+      "exhibit": {
+        "file": "exhibits/guided-sc33-labels.svg",
+        "width": 700,
+        "height": 332,
+        "alt": "A presentation page with a view of a shop interior. A line under it says: drawn for the meeting on layout, not a final design. Three labels point into the view. Not chosen yet: lights, position only. Approved: counter and shelf positions. Being decided: wood floor, two samples under review."
+      }
+    },
+    "example": {
+      "situation": "A sailmaker rents a high loft and wants workrooms and a shop. You have three jobs. Tomorrow you will talk about ideas with the owner. After that, an architect and two engineers will work with you for ten months, with many changes. The loft is under a flat metal roof, and the owner also asks, \"Will it get too hot to work there in July?\" Your colleague wants to do all of this with one rendering program.",
+      "steps": [
+        {
+          "do": "Tomorrow: hand sketches on a print of the empty plan.",
+          "why": "You need to think together. Ideas can change while you talk."
+        },
+        {
+          "do": "Ten months with a team: a building information model, if all partners can use it.",
+          "why": "Many people and many changes make shared work valuable. Ask the partners about their programs before you start."
+        },
+        {
+          "do": "Heat: ask the engineers for a calculation for July.",
+          "why": "The question is \"will it get too hot?\" An image cannot answer it."
+        },
+        {
+          "do": "Finished rendering: later, when the form is approved.",
+          "why": "It answers \"what could it look like?\" A quick view may help earlier, if it is labeled as an idea."
+        },
+        {
+          "do": "Write the date and \"ideas for discussion\" on the first sketches.",
+          "why": "The owner may show them to others. The label goes with the page."
+        }
+      ],
+      "result": "Three jobs and three tools. No tool is the best one in general. Each is right for the work that comes next."
+    },
+    "tryIt": {
+      "problem": "A hat shop owner will take one page to a meeting with the landlord. You will not be there. The page shows a view of the shop. These are the facts:\n\n- The owner approved the positions of the counter and the mirrors.\n- Two kinds of floor are still being compared. The view shows one of them.\n- Nobody has measured the ceiling height. You guessed 10 feet.\n- The big round window display is your own idea. The owner has not seen it yet.\n\nWhat do you write on the page? Which fact do you deal with before the page leaves your office?",
+      "hints": [
+        "Sort the facts into approved, being decided, and assumed.",
+        "Which of these would surprise the owner in front of the landlord?",
+        "The landlord may keep the page. What should it say if nobody explains it?"
+      ],
+      "solution": [
+        "**Approved:** counter and mirrors.",
+        "**Being decided:** the floor. Write \"one of two options\".",
+        "**Assumed:** ceiling height. Write \"10 feet assumed, not measured\".",
+        "**Window display:** show it to the owner first. If the owner does not agree, take it out of the view.",
+        "**Whole page:** add the date and the purpose, such as \"for discussion with the landlord\"."
+      ],
+      "answer": "Label the counter and mirrors as approved, the floor as one of two options, and the ceiling height as assumed. Before the page leaves, ask the owner about the window display."
+    },
+    "exam": {
+      "tested": "You may be asked which kind of tool suits a task, what a building information model adds, or how to show a design that is only partly decided.",
+      "clues": [
+        "\"many consultants\" or \"many changes\": a shared model may pay off.",
+        "\"one small room\" or \"this afternoon\": a simple tool may be enough.",
+        "\"will it be cool enough\" or \"quiet enough\": look for a calculation or test.",
+        "\"the client will send it to others\": put the labels on the page."
+      ],
+      "trap": "Choosing the newest or most detailed tool because it impresses people. Ask what the next step needs.",
+      "memorize": "The four questions for choosing a tool, and the three labels: approved, being decided, assumed.",
+      "lookUp": "Nothing for this lesson is in the code text supplied with the exam. It is a matter of judgment."
+    },
+    "takeaways": [
+      "Choose a tool by what must come out of it and who works on it next.",
+      "An image can show a look. It cannot prove that something works.",
+      "Write on the page what is approved, what is open and what is assumed."
+    ],
+    "simpler": "Think of moving a sofa. For one sofa and one street, you ask two friends. For a whole house, you hire a truck. A truck for one cushion is a waste, and two friends for a whole house will take a week. The job decides.\n\nNow think of selling the sofa online. You take a nice photo in good light. That is fine. But the left leg is loose, and the photo does not show it. If you write \"left leg needs repair\", the buyer trusts you. If you say nothing, the buyer finds out at the door.\n\nDesign works like this. Pick the right helper for the job. Then tell people about the loose leg.",
+    "another": {
+      "situation": "A family is turning a bedroom into a sewing room for a grandparent. A cousin offers to show it with a virtual reality headset. The grandparent tried one last year and felt sick. The view also shows a sewing table that the family has not bought.",
+      "steps": [
+        {
+          "do": "Ask what the family has to decide: where the table goes, and how high it should be.",
+          "why": "Both can be tested without a headset."
+        },
+        {
+          "do": "Offer another way: a large plan on paper, and somebody who reads it aloud with them.",
+          "why": "The person who will use the room must be able to take part."
+        },
+        {
+          "do": "Test the height with a table from the kitchen and some books.",
+          "why": "A body gives a better answer about height than an image."
+        },
+        {
+          "do": "If the others use the headset, tell them that the table is only an example.",
+          "why": "A clear picture can look like a decision."
+        }
+      ],
+      "result": "The headset is fun for the cousins. The paper plan and the kitchen table give the grandparent a real voice in the choice."
+    },
+    "checkQuestionIds": [
+      "SC-6301",
+      "SC-6302",
+      "SC-6303"
+    ],
+    "laterCheckIds": [
+      "SC-6304",
+      "SC-6305",
+      "SC-6306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024 (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building Information Modeling Scope of Services and Requirements for Architects and Engineers (NASA, 2017; canceled)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-23",
+        "page": "sections 2.2.2 and 2.2.5"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 4.10"
+      },
+      {
+        "id": "WEB",
+        "title": "The 7 Principles (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

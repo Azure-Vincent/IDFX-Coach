@@ -1,0 +1,532 @@
+[
+  {
+    "id": "SC-5501",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A stair wall is marked \"2 hours\" on the drawing, and the stair door is marked \"90 minutes.\" The contractor thinks that one of the numbers is an error. What do you say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Change the door to 2 hours, because a door must equal its wall",
+        "rationale": "The code pairs a two-hour stair wall with a 90-minute door. A longer rating is not required."
+      },
+      {
+        "id": "b",
+        "text": "Change the wall to 90 minutes, because the door is the weak point",
+        "rationale": "You would lower the protection that the stair needs. The wall must stay at two hours."
+      },
+      {
+        "id": "c",
+        "text": "Both are right, because walls and doors have different ratings and tests",
+        "rationale": "Right. The wall has a fire-resistance rating and the door has a fire protection rating. The code pairs the two."
+      },
+      {
+        "id": "d",
+        "text": "Both are right, because the lower number shows the time to leave the stair",
+        "rationale": "These times come from fire tests. They do not say how long people need."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Do not expect the same number. Look for the pair in Table 716.1(2). A two-hour stair wall goes with a door of one and a half hours.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 716.1(2)",
+        "statement": "Door ratings: 1 1/2 hours in 2-hour stairs and fire barriers, 1 hour in 1-hour exit stairs and shafts, 3/4 hour in other 1-hour fire barriers, 1/3 hour in 1-hour and 1/2-hour corridor walls",
+        "confirmedIn": "2021 IBC, first printing, p. 7-25 to 7-26",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 716.1(2) and section 716.2, printed pages 7-25 to 7-30",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5502",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A student residence has NFPA 13 sprinklers. Give each door the least rating that the 2021 IBC allows for its wall.",
+    "exhibit": {
+      "file": "exhibits/guided-sc25-doors.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Door 1: In a bedroom-floor corridor wall. The wall is half an hour. Door 2: Between the dining hall and the bedrooms, two uses that must be separated. The wall is one hour. Door 3: In the stair that connects three floors. The wall is one hour. Door 4: In the tower stair that connects six floors. The wall is two hours.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Door 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Corridor walls of one hour or half an hour take 20-minute doors."
+        },
+        {
+          "id": "2",
+          "label": "Door 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A one-hour wall between two uses takes a 45-minute door."
+        },
+        {
+          "id": "3",
+          "label": "Door 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A one-hour exit stair takes a 60-minute door, more than other one-hour walls."
+        },
+        {
+          "id": "4",
+          "label": "Door 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A two-hour stair wall takes a 90-minute door."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "60 minutes"
+        },
+        {
+          "id": "b",
+          "label": "20 minutes"
+        },
+        {
+          "id": "c",
+          "label": "90 minutes"
+        },
+        {
+          "id": "d",
+          "label": "45 minutes"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "3",
+        "b": "1",
+        "c": "4",
+        "d": "2"
+      }
+    },
+    "explanation": "Ask what the wall is for, then how many hours it has. Doors 2 and 3 are both in one-hour walls, but the stair needs more.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 716.1(2)",
+        "statement": "Door ratings: 1 1/2 hours in 2-hour stairs and fire barriers, 1 hour in 1-hour exit stairs and shafts, 3/4 hour in other 1-hour fire barriers, 1/3 hour in 1-hour and 1/2-hour corridor walls",
+        "confirmedIn": "2021 IBC, first printing, p. 7-25 to 7-26",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 716.1(2) and section 716.2, printed pages 7-25 to 7-30",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5503",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A firm of architects rents half a floor in a building without sprinklers. The corridor inside the suite serves 24 people. The architects want one side of it in ordinary safety glass, from floor to ceiling. The landlord says, \"Corridor walls must always be one-hour.\"\n\nWho is right about the fire rating?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The landlord, because every corridor on a way out needs a one-hour wall",
+        "rationale": "Many corridors do not need a rating. It depends on the use, the people and the sprinklers."
+      },
+      {
+        "id": "b",
+        "text": "The landlord, because there are no sprinklers in the building",
+        "rationale": "Without sprinklers, an office corridor needs one hour only when it serves more than 30 people."
+      },
+      {
+        "id": "c",
+        "text": "The architects, because glass walls are never counted as corridor walls",
+        "rationale": "Glass can be a corridor wall. In a rated corridor it would have to be rated glass."
+      },
+      {
+        "id": "d",
+        "text": "The architects, because this corridor serves no more than 30 people",
+        "rationale": "Right. For a business use, the rating starts above 30 people, so this corridor does not need one."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Look up the corridor by its use, its number of people and the sprinklers. A business corridor for 24 people needs no rating. If more people come later, the answer may change.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1020.2",
+        "statement": "Corridors: A, B, E, F, M, S and U serving more than 30 need 1 hour without sprinklers and none with NFPA 13, and none in a Group B space that needs only one means of egress (exception 4); R serving more than 10 needs 1/2 hour with NFPA 13 or 13R",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1020.2 and section 1023.2, printed pages 10-34 and 10-36",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5504",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A clockmaker's shop shares a wall with an apartment. The wall must be a one-hour fire barrier. Which line of the drawing notes must change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Door in this wall: 45-minute, with its label.\"",
+        "rationale": "A one-hour wall between two uses takes a 45-minute door, so this line is right."
+      },
+      {
+        "id": "b",
+        "text": "\"Wall runs from floor to ceiling tiles.\"",
+        "rationale": "Right. A fire barrier must continue above the ceiling, as far as the floor or roof overhead."
+      },
+      {
+        "id": "c",
+        "text": "\"Door closes by itself and latches.\"",
+        "rationale": "A fire door has to do both, so this line is right."
+      },
+      {
+        "id": "d",
+        "text": "\"No other openings in this wall.\"",
+        "rationale": "Fewer openings make the wall easier to protect. Nothing here breaks a rule."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Follow the wall upward. If it stops at the ceiling tiles, fire can pass through the space above them, whatever the door can do.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "707.5 and 708.4",
+        "statement": "A fire barrier runs from the floor to the underside of the floor or roof deck above, through concealed spaces such as above a suspended ceiling. A fire partition, such as a rated corridor wall, may instead stop at a floor/ceiling or roof/ceiling assembly with at least its own rating",
+        "confirmedIn": "2021 IBC, first printing, p. 7-12 to 7-14",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 716.1(2)",
+        "statement": "Door ratings: 1 1/2 hours in 2-hour stairs and fire barriers, 1 hour in 1-hour exit stairs and shafts, 3/4 hour in other 1-hour fire barriers, 1/3 hour in 1-hour and 1/2-hour corridor walls",
+        "confirmedIn": "2021 IBC, first printing, p. 7-25 to 7-26",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "716.2.6 and 716.2.9",
+        "statement": "Fire doors latch, are self- or automatic-closing, and carry a label",
+        "confirmedIn": "2021 IBC, first printing, p. 7-27 to 7-30",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 707.5, 707.6 and 708, printed pages 7-12 to 7-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 716.1(2) and section 716.2, printed pages 7-25 to 7-30",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5505",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A building with NFPA 13 sprinklers throughout holds a visitor center, offices and hotel floors. Place the least fire-resistance rating that the 2021 IBC asks for on each wall.",
+    "exhibit": {
+      "file": "exhibits/guided-sc25-walls.svg",
+      "width": 700,
+      "height": 328,
+      "alt": "Four boxes, each with a description and an empty space for a label. Wall 1: Office corridor that serves 60 people. Wall 2: Hotel corridor that serves 40 people. Wall 3: Exit stair that connects three stories. Wall 4: Exit stair that connects six stories.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Wall 1",
+          "shape": {
+            "x": 35,
+            "y": 96,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "For a business use, NFPA 13 sprinklers throughout remove the corridor rating."
+        },
+        {
+          "id": "2",
+          "label": "Wall 2",
+          "shape": {
+            "x": 375,
+            "y": 96,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A hotel floor with more than 10 people keeps half an hour, even with sprinklers."
+        },
+        {
+          "id": "3",
+          "label": "Wall 3",
+          "shape": {
+            "x": 35,
+            "y": 250,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Fewer than four stories: one hour."
+        },
+        {
+          "id": "4",
+          "label": "Wall 4",
+          "shape": {
+            "x": 375,
+            "y": 250,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Four stories or more: two hours."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "2 hours"
+        },
+        {
+          "id": "b",
+          "label": "1 hour"
+        },
+        {
+          "id": "c",
+          "label": "Half an hour"
+        },
+        {
+          "id": "d",
+          "label": "No rating"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "3",
+        "c": "2",
+        "d": "1"
+      }
+    },
+    "explanation": "Sprinklers change the corridor ratings. They do not change the stair ratings in this rule, which depend on the number of stories.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1023.2",
+        "statement": "Interior exit stairs need 2-hour enclosures where they connect four or more stories and 1-hour enclosures where they connect fewer",
+        "confirmedIn": "2021 IBC, first printing, p. 10-36",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1020.2",
+        "statement": "Corridors: A, B, E, F, M, S and U serving more than 30 need 1 hour without sprinklers and none with NFPA 13, and none in a Group B space that needs only one means of egress (exception 4); R serving more than 10 needs 1/2 hour with NFPA 13 or 13R",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1020.2 and section 1023.2, printed pages 10-34 and 10-36",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5506",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A credit bureau has a corridor that serves 28 people, in a building without sprinklers. Its walls have no rating. The bureau now adds a training room, and the corridor will serve 52 people.\n\nWhat does the change mean for the corridor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its walls now need one hour, and its doors need 20 minutes",
+        "rationale": "Right. More than 30 people now use it. The new number changes every answer that was based on the old one."
+      },
+      {
+        "id": "b",
+        "text": "Nothing changes, because the use of the suite is still business",
+        "rationale": "The use is the same, but the number of people has gone above the limit of 30."
+      },
+      {
+        "id": "c",
+        "text": "Only the doors change, because people pass through the doors",
+        "rationale": "A rated door in a wall without a rating protects very little. The wall comes first."
+      },
+      {
+        "id": "d",
+        "text": "Its walls now need two hours, because there are over 50 people",
+        "rationale": "For corridors, the table does not go up to two hours. The two-hour rule you know is for exit stairs that connect four or more stories."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Go back to the first answer that the news touches: the number of people. Then work forward. Above 30 people without sprinklers, a business corridor needs one-hour walls, and those walls take 20-minute doors.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1020.2",
+        "statement": "Corridors: A, B, E, F, M, S and U serving more than 30 need 1 hour without sprinklers and none with NFPA 13, and none in a Group B space that needs only one means of egress (exception 4); R serving more than 10 needs 1/2 hour with NFPA 13 or 13R",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 716.1(2)",
+        "statement": "Door ratings: 1 1/2 hours in 2-hour stairs and fire barriers, 1 hour in 1-hour exit stairs and shafts, 3/4 hour in other 1-hour fire barriers, 1/3 hour in 1-hour and 1/2-hour corridor walls",
+        "confirmedIn": "2021 IBC, first printing, p. 7-25 to 7-26",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1020.2 and section 1023.2, printed pages 10-34 and 10-36",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 716.1(2) and section 716.2, printed pages 7-25 to 7-30",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

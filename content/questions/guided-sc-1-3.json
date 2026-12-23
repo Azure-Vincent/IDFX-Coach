@@ -1,0 +1,539 @@
+[
+  {
+    "id": "SC-4301",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The designer of a poetry reading room wants to know what each change will do. Place the likely effect on each one.",
+    "exhibit": {
+      "file": "exhibits/guided-sc13-effects.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Change 1: Paint a high white ceiling dark brown. Change 2: Paint the far end wall of a long room deep red. Change 3: Paint dark walls in a pale, cool color. Change 4: Swap the only lamp for soft light off the ceiling.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Change 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Dark ceilings tend to seem lower than light ones."
+        },
+        {
+          "id": "2",
+          "label": "Change 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A strong, warm color makes the end wall seem to come forward."
+        },
+        {
+          "id": "3",
+          "label": "Change 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Light, cool colors tend to open a space up."
+        },
+        {
+          "id": "4",
+          "label": "Change 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Indirect light is spread by the surface it bounces from, so shadows soften."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Room seems larger"
+        },
+        {
+          "id": "b",
+          "label": "Ceiling seems lower"
+        },
+        {
+          "id": "c",
+          "label": "Shadows fade"
+        },
+        {
+          "id": "d",
+          "label": "Room seems shorter"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "3",
+        "b": "1",
+        "c": "4",
+        "d": "2"
+      }
+    },
+    "explanation": "Color and light change what people see, not the size of the room. Dark and warm bring surfaces closer. Light and cool push them away. Bounced light is even and soft.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 2.2, 4.8 to 4.9 and 5.32"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4302",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A bootmaker's customers wait ten minutes in a booth while their boots are stretched. It has tall, dark panels on all four sides and a dark ceiling. They say, \"We feel shut in.\" Which change deals with the cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buy a wider chair with softer arms, so that customers have more room to sit",
+        "rationale": "A better chair does not change the panels, the ceiling or the light around it."
+      },
+      {
+        "id": "b",
+        "text": "Hang a thick curtain in the doorway, so that the booth is quieter to wait in",
+        "rationale": "The curtain closes the last opening, so the booth feels even smaller."
+      },
+      {
+        "id": "c",
+        "text": "Cut two panels to shoulder height, and paint the booth in a light color",
+        "rationale": "Right. Lower edges and a light color both open the booth, and two tall sides still give a back."
+      },
+      {
+        "id": "d",
+        "text": "Choose a smaller lamp with a darker shade, so that the light is more relaxed",
+        "rationale": "A small pool of light makes a place seem smaller, and it is too small already."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "\"Shut in\" points to too much enclosure and to dark color. Open some of the edges and lighten the rest. Keep enough of a back for people to feel settled.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 2.2, 4.8 to 4.9 and 5.32"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4303",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A hammam wants guests to feel calm and sheltered in its long entry passage. The passage has a white ceiling 13 feet high and bright, even light. It is also the way out. Which proposal helps most and is allowed by the 2021 IBC?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lower the ceiling to 7 feet and use warm wall lights",
+        "rationale": "It would feel sheltered, but 7 feet is below the minimum of 7 feet 6 inches for the way out."
+      },
+      {
+        "id": "b",
+        "text": "Lower the ceiling to 8 feet and use warm wall lights",
+        "rationale": "Right. Height and light both say \"sheltered\", and 8 feet is above the minimum."
+      },
+      {
+        "id": "c",
+        "text": "Keep the ceiling white and add thin vertical wall strips",
+        "rationale": "Pale color and vertical lines make a tall passage feel even taller."
+      },
+      {
+        "id": "d",
+        "text": "Keep the ceiling and add stronger cool lights along it",
+        "rationale": "Bright, even light on a high ceiling makes the passage feel more open."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A lower ceiling and low, warm light make people feel sheltered. The ceiling along the way out must still be at least 7 feet 6 inches high.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1003.2",
+        "statement": "The ceiling along a means of egress is at least 7 ft 6 in. above the finished floor, with listed exceptions such as certain sloped ceilings, dwelling units and allowed projections",
+        "confirmedIn": "2021 IBC, first printing, p. 10-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 2.2, 4.8 to 4.9 and 5.32"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1003.2, printed page 10-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4304",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "The section shows four places in a whisky library. Two old friends want a long, quiet talk. Which place has been designed for that?",
+    "exhibit": {
+      "file": "exhibits/guided-sc13-library.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Section through a library bar with four seating places. A: 16-foot ceiling, beside a glass wall, bright even light. B: 8-foot ceiling, on the path to the hall, dim light. C: 16-foot ceiling, beside the bar, bright even light. D: 8-foot ceiling, in an alcove with walls on three sides, dim light from one lamp.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Place A",
+          "shape": {
+            "x": 81,
+            "y": 242,
+            "w": 68,
+            "h": 52
+          },
+          "rationale": "The height, the glass and the even light all make this place open and public."
+        },
+        {
+          "id": "B",
+          "label": "Place B",
+          "shape": {
+            "x": 231,
+            "y": 242,
+            "w": 68,
+            "h": 52
+          },
+          "rationale": "It is low and dim, but people walk past all evening. It has no edge to claim."
+        },
+        {
+          "id": "C",
+          "label": "Place C",
+          "shape": {
+            "x": 371,
+            "y": 242,
+            "w": 68,
+            "h": 52
+          },
+          "rationale": "The bar brings noise and people, and the tall ceiling adds to the public feel."
+        },
+        {
+          "id": "D",
+          "label": "Place D",
+          "shape": {
+            "x": 581,
+            "y": 242,
+            "w": 68,
+            "h": 52
+          },
+          "rationale": "Low ceiling, solid sides and one lamp all say the same thing: this place is private."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Check height, edges and light together. Only place D is low, enclosed on three sides and softly lit. Place B shares two of these signals, but it lies on the path to the hall.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 2.2, 4.8 to 4.9 and 5.32"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4305",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "An allergy clinic has a hallway with dark walls, a dark ceiling and heavy fabric panels. Patients say it feels cramped. The clinic can afford one change this year. Which one should you try first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Replace the floor with a brighter, smoother material",
+        "rationale": "The floor is one surface of four. The dark ceiling and textured walls still press in."
+      },
+      {
+        "id": "b",
+        "text": "Hang framed pictures along both walls of the hallway",
+        "rationale": "More objects on the walls add detail near the body and make the hallway busier."
+      },
+      {
+        "id": "c",
+        "text": "Move the lights closer together",
+        "rationale": "The surfaces absorb the light, so more fixtures would have a limited effect."
+      },
+      {
+        "id": "d",
+        "text": "Paint the walls and ceiling a light, cool color",
+        "rationale": "Right. It changes the largest dark surfaces and makes both the width and height seem greater."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Look for the change that treats most of the cause. The dark walls and ceiling close the space in, and paint can reverse both.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 2.2, 4.8 to 4.9 and 5.32"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4306",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "An embroidery school approved one need for its nook: \"Two students can talk quietly for half an hour.\" The nook has a low ceiling, tall seats and a warm lamp. Students use it every day as planned. A new director wants a high white ceiling and bright light there, \"to match the workshop.\"\n\nWhat is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the nook, and show how it serves the need that the school approved",
+        "rationale": "Right. Each part of the nook supports a quiet talk, and the school approved that need."
+      },
+      {
+        "id": "b",
+        "text": "Make the change, because a school should have the same look in every room",
+        "rationale": "The workshop and the nook have different jobs. The same look would work against one of them."
+      },
+      {
+        "id": "c",
+        "text": "Make the ceiling high and white, but keep the lamp and the tall seats",
+        "rationale": "The height would now say \"open\" while the light says \"stay\". The signals would disagree."
+      },
+      {
+        "id": "d",
+        "text": "Remove the approved need from the list, because the director is new",
+        "rationale": "A new person does not cancel an approved need. If it has changed, the school has to agree on it."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Judge the request against the approved need, and not against a taste. The low ceiling, the tall seats and the warm light all help people to stay and talk.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

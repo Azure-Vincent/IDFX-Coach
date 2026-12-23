@@ -1,0 +1,474 @@
+[
+  {
+    "id": "SC-4201",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The drawing shows a cheese shop wall as customers see it from the door. Which principle is the main problem?",
+    "exhibit": {
+      "file": "exhibits/guided-sc12-cheese.svg",
+      "width": 700,
+      "height": 300,
+      "alt": "Drawing of a shop wall seen from the door. The left half holds five tall stacks of dark crates side by side. The right half is empty except for one low pale basket near the far end."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Rhythm",
+        "rationale": "The five stacks repeat evenly, so the pattern is clear where it exists."
+      },
+      {
+        "id": "b",
+        "text": "Proportion",
+        "rationale": "Proportion is about how the parts of one thing suit each other. Nothing here shows a stack with badly sized parts."
+      },
+      {
+        "id": "c",
+        "text": "Balance",
+        "rationale": "Right. The tall, dark stacks on the left far outweigh the one low, pale basket on the right."
+      },
+      {
+        "id": "d",
+        "text": "Harmony",
+        "rationale": "The question is where the weight sits. Shared color or shape would not stop the wall from leaning left."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Compare the two sides. Size, darkness and number all add visual weight, and all of it is on the left.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 4.4 to 4.6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4202",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A designer writes down what four people said about views of an eyeglass shop. Place the principle to look at first on each comment.",
+    "exhibit": {
+      "file": "exhibits/guided-sc12-symptoms.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Comment 1: \"Every display is lit like a star. I don't know where to look.\" Comment 2: \"The bench seems made for giants. My feet don't touch the floor.\" Comment 3: \"The chairs, shelves and lamps seem to come from four different shops.\" Comment 4: \"The hanging lamps go long, short, long, long, middle, short. I can't find the pattern.\"",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Comment 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Many features compete, so none of them leads."
+        },
+        {
+          "id": "2",
+          "label": "Comment 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The bench is being compared with a person's body."
+        },
+        {
+          "id": "3",
+          "label": "Comment 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The pieces share nothing that ties them together."
+        },
+        {
+          "id": "4",
+          "label": "Comment 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Repeated things need a pattern that the eye can follow."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Emphasis"
+        },
+        {
+          "id": "b",
+          "label": "Scale"
+        },
+        {
+          "id": "c",
+          "label": "Rhythm"
+        },
+        {
+          "id": "d",
+          "label": "Harmony"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "1",
+        "b": "2",
+        "c": "4",
+        "d": "3"
+      }
+    },
+    "explanation": "Turn each comment into something you can see: too many leaders, a wrong size beside a person, nothing in common, or a broken pattern. Each one points to a different principle.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 4.4 to 4.6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4203",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A chocolate shop has twelve equal shelves in a row, with equal boxes and equal light on each. The goal is for customers to notice the flavor of the month first. Now nobody sees it. Which change should you try first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add four more shelves of the same kind, with the new flavor on all of them",
+        "rationale": "The row gets longer, and still no place in it is different from the others."
+      },
+      {
+        "id": "b",
+        "text": "Paint the whole wall behind the shelves in a bright color",
+        "rationale": "Every shelf gains the same brightness, so none of them leads."
+      },
+      {
+        "id": "c",
+        "text": "Put a small bright card on every one of the twelve shelves",
+        "rationale": "Twelve equal cards make twelve equal calls for attention."
+      },
+      {
+        "id": "d",
+        "text": "Turn one shelf into a larger, brighter niche, and leave the others alone",
+        "rationale": "Right. One break in an even row draws the eye, and the calm shelves around it help."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Here nothing leads, because everything is the same. Emphasis needs a difference between the main thing and the rest, so change one place only.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4204",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A stamp dealers' lounge has four problems. The designer may make one change for each. Place the best change on each problem.",
+    "exhibit": {
+      "file": "exhibits/guided-sc12-changes.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Problem 1: The room is one shade of beige from floor to ceiling. Members call it lifeless. Problem 2: Two sofas and a dark cabinet crowd the left side. The right side has a stool. Problem 3: The coat hooks, table lamps and door handles look unrelated. Problem 4: Four wall displays are equally large and bright.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Problem 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Nothing differs from anything else, so the view is flat."
+        },
+        {
+          "id": "2",
+          "label": "Problem 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The heavy things are all on one side."
+        },
+        {
+          "id": "3",
+          "label": "Problem 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "One shared feature is enough to make different pieces belong together."
+        },
+        {
+          "id": "4",
+          "label": "Problem 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Equal features compete, so give one of them the lead."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Move weight to the other side"
+        },
+        {
+          "id": "b",
+          "label": "Give them one shared finish"
+        },
+        {
+          "id": "c",
+          "label": "Let one lead and dim the rest"
+        },
+        {
+          "id": "d",
+          "label": "Add contrast in a few places"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "1"
+      }
+    },
+    "explanation": "Name the principle first: contrast, balance, harmony, emphasis. Then choose the change that treats that cause and leaves the rest alone.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 4.4 to 4.6"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4205",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A wedding cake studio's showroom felt dull. The designer changed the wall color, the rug, the lights and the chairs at the same time. It now feels busy. What is the most useful next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bring everything back, then make one change and look again",
+        "rationale": "Right. One change at a time shows which one adds life and which one adds noise."
+      },
+      {
+        "id": "b",
+        "text": "Choose a calmer wall color, because walls are the largest surface",
+        "rationale": "The wall may not be the cause. This is a guess that adds a fifth change."
+      },
+      {
+        "id": "c",
+        "text": "Add one large feature so the eye has a place to rest",
+        "rationale": "A busy room gains another strong thing, and you still do not know the cause."
+      },
+      {
+        "id": "d",
+        "text": "Ask the owner which of the four new things they like the most",
+        "rationale": "A favorite is worth knowing, but it does not tell you which change made the room busy."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "After four changes together, nobody can say which one caused the result. Go back to the known state and test one change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4206",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A bookkeeping firm agreed two needs for its lobby: visitors find the desk at once, and two people can talk without being overheard. A partner says the lobby is \"boring\".\n\nWhich proposal should you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Open the talking corner to the lobby, so that people add life to the view",
+        "rationale": "It adds interest, but it breaks the need for private talk."
+      },
+      {
+        "id": "b",
+        "text": "Cover the wall facing the desk with a bold mural",
+        "rationale": "It adds contrast in the wrong place. Visitors would look at the mural and not at the desk."
+      },
+      {
+        "id": "c",
+        "text": "Leave the lobby alone, because \"boring\" is not an agreed need",
+        "rationale": "A dull view has a cause that you can treat. You can add contrast without breaking a need."
+      },
+      {
+        "id": "d",
+        "text": "Give the wall behind the desk a strong color, and leave the rest quiet",
+        "rationale": "Right. It adds contrast, points visitors to the desk, and leaves the private corner alone."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The complaint points to contrast. The agreed needs tell you where to put it. A strong wall behind the desk answers both.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-41 to 1-42"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

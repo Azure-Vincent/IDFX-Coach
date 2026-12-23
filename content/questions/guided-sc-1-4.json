@@ -1,0 +1,427 @@
+[
+  {
+    "id": "SC-4401",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "In a courthouse annex, a designer marks the decision points on the plan. Which place should be marked?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A long hallway with offices behind closed staff doors",
+        "rationale": "It is one clear path. A visitor walks on without choosing."
+      },
+      {
+        "id": "b",
+        "text": "The seating area where visitors wait to be called",
+        "rationale": "People have arrived here. The next choice comes when they leave it."
+      },
+      {
+        "id": "c",
+        "text": "The elevator lobby where three corridors begin",
+        "rationale": "Right. A visitor who steps out must choose one of three directions."
+      },
+      {
+        "id": "d",
+        "text": "The stretch of corridor that has the best light",
+        "rationale": "Good light helps people to see a cue, but it does not create a choice."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A decision point is a place where a person could go more than one way. Straight paths and places of arrival do not count.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 20, 23 and 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 10 and 72"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-4402",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You trace a first-time visitor's route through a dialysis center, starting at the entrance. Select the first decision point on the route.",
+    "exhibit": {
+      "file": "exhibits/guided-sc14-dialysis.svg",
+      "width": 700,
+      "height": 380,
+      "alt": "Plan of a small center. The entrance at the left leads into one straight corridor with no public doors. At its right end the corridor meets a second corridor in a T. Going up leads to Treatment. Going down leads to Pharmacy. Place A is just inside the entrance. Place B is halfway along the straight corridor. Place C is where the corridors meet, on the wall that people walk toward. Place D is beside the Treatment door.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Place A",
+          "shape": {
+            "x": 70,
+            "y": 162,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "There is one corridor to take here. A visitor has no choice to make yet."
+        },
+        {
+          "id": "B",
+          "label": "Place B",
+          "shape": {
+            "x": 240,
+            "y": 162,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "The path is straight, so visitors do not need help here."
+        },
+        {
+          "id": "C",
+          "label": "Place C",
+          "shape": {
+            "x": 496,
+            "y": 172,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "Here the visitor must turn left or right, and nothing tells them which way."
+        },
+        {
+          "id": "D",
+          "label": "Place D",
+          "shape": {
+            "x": 496,
+            "y": 60,
+            "w": 40,
+            "h": 36
+          },
+          "rationale": "A visitor who has come this far has already made the right choice."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Walk in from the entrance. The corridor is straight, with no public doors, until it meets the second one. There the visitor must turn left or right.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 20, 23 and 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 10 and 72"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-4403",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "At the entrance of a car ferry terminal, one board explains the whole route to the Claims office: five turns in six lines of text. Visitors read it, make the first two turns and then wander. Which change should come first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Print the six lines in larger letters, so that they can be read from the door",
+        "rationale": "People can read the lines now. What they cannot do is remember all of them."
+      },
+      {
+        "id": "b",
+        "text": "At each turn, show only the next step toward \"Claims\"",
+        "rationale": "Right. Each cue has to last only as far as the next one, so nobody has to remember five turns."
+      },
+      {
+        "id": "c",
+        "text": "Hang a second copy of the board halfway along the route",
+        "rationale": "Visitors would again have to learn the rest of the route by heart."
+      },
+      {
+        "id": "d",
+        "text": "Add a photograph of the Claims office to the board",
+        "rationale": "People would know the place when they reach it, but they would still not find it."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The board stands at one decision point and tries to answer five. Give people only what the next step needs, at the place where they need it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 20, 23 and 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 10 and 72"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-4404",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "In an insect museum, visitors leave the lobby to find the film theater. Many end up at the beetle hall. Select the place where they go wrong.",
+    "exhibit": {
+      "file": "exhibits/guided-sc14-insects.svg",
+      "width": 700,
+      "height": 400,
+      "alt": "Plan of an insect museum. The lobby is at the upper left. Its door is at the left end of a long corridor, which runs to the right along the bottom. A short side corridor runs up from the long corridor, between the lobby and the beetle hall, and then right to the film theater door. The beetle hall door is farther along the long corridor. Place A is beside the theater door. Place B is on the lower wall of the long corridor, opposite the opening of the side corridor. Place C is at the far right end of the long corridor. Place D is just outside the lobby door.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Place A",
+          "shape": {
+            "x": 480,
+            "y": 92,
+            "w": 44,
+            "h": 32
+          },
+          "rationale": "Visitors who get this far have found the theater."
+        },
+        {
+          "id": "B",
+          "label": "Place B",
+          "shape": {
+            "x": 268,
+            "y": 262,
+            "w": 44,
+            "h": 32
+          },
+          "rationale": "Right. Here a visitor can go straight on or turn into the side corridor, and nothing says which."
+        },
+        {
+          "id": "C",
+          "label": "Place C",
+          "shape": {
+            "x": 630,
+            "y": 244,
+            "w": 44,
+            "h": 32
+          },
+          "rationale": "Visitors notice the mistake here, but they made it earlier."
+        },
+        {
+          "id": "D",
+          "label": "Place D",
+          "shape": {
+            "x": 33,
+            "y": 244,
+            "w": 44,
+            "h": 32
+          },
+          "rationale": "The corridor starts here and leads one way, so there is no choice yet."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Follow the route from the lobby. The side corridor to the theater opens on the left, and nothing marks it. Visitors who walk straight on reach the beetle hall. The mistake happens at the junction, before they notice it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 20, 23 and 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 10 and 72"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-4405",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "At a driving test center, the corridor to the test desk starts behind a tall leaflet rack. A sign on the wall beyond the rack names the desk correctly. People walk past the corridor without seeing it. What should you do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hang a larger sign with the same name on the same wall",
+        "rationale": "The rack hides the wall as well as the corridor, so a larger sign would be hidden too."
+      },
+      {
+        "id": "b",
+        "text": "Add bright lights along the corridor behind the rack",
+        "rationale": "More light helps only if people can see into the corridor."
+      },
+      {
+        "id": "c",
+        "text": "Put a map of the center on top of the leaflet rack",
+        "rationale": "It asks people to study a map because the building hides the way."
+      },
+      {
+        "id": "d",
+        "text": "Move the rack, so that people see into the corridor",
+        "rationale": "Right. Open the view first. Then the path and the sign that is already there can do their work."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The layout comes before signs. Moving one rack costs little and removes the question. Another sign would only explain a blocked view.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "VA wayfinding technology report (US Department of Veterans Affairs, 2014)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/wayfinding_report_2014.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 20, 23 and 25"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-4406",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A bank's operations floor has one long corridor with a turn at the far end. New staff walk past the turn. The corridor has pale walls and even light from end to end.\n\nYou may change only one thing. Which change uses what you know about how people read a space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paint the whole corridor in a strong, warm color",
+        "rationale": "The corridor would still look the same from end to end, so the turn stays hidden."
+      },
+      {
+        "id": "b",
+        "text": "Use a deep color and brighter light at the turn only",
+        "rationale": "Right. The one place that differs draws the eye, and it is where people must choose."
+      },
+      {
+        "id": "c",
+        "text": "Lower the ceiling along the full length of the corridor",
+        "rationale": "The corridor would feel smaller, but nothing would mark the turn."
+      },
+      {
+        "id": "d",
+        "text": "Hang a row of matching pictures from one end to the other",
+        "rationale": "A regular row leads people straight on, past the turn."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A difference in light and color gets noticed. Placed at the decision point, it tells people that something happens there. Spread evenly, it says nothing.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-6"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 10 and 72"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Emphasis and Focus",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

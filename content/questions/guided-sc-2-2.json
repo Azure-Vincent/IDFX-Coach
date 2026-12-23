@@ -1,0 +1,437 @@
+[
+  {
+    "id": "SC-5201",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A locksmith school has collected four documents. Decide what kind each one is.",
+    "exhibit": {
+      "file": "exhibits/guided-sc22-kinds.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Document 1: Passed by Congress. It applies in every state. Document 2: A private group wrote it. The city voted to enforce it last spring. Document 3: It tells a laboratory how to test a door. The city's rules refer to it by number. Document 4: Experts describe good classrooms. No rule or contract mentions it.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Document 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It applies everywhere, whatever a city has adopted."
+        },
+        {
+          "id": "2",
+          "label": "Document 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It gets its legal force from the city's vote."
+        },
+        {
+          "id": "3",
+          "label": "Document 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It describes a test, and it counts because the rules call for it."
+        },
+        {
+          "id": "4",
+          "label": "Document 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is advice. Nobody can make the school follow it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Guideline"
+        },
+        {
+          "id": "b",
+          "label": "Standard"
+        },
+        {
+          "id": "c",
+          "label": "Adopted code"
+        },
+        {
+          "id": "d",
+          "label": "Federal law"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "3",
+        "c": "2",
+        "d": "1"
+      }
+    },
+    "explanation": "Look for the source of its power: a legislature, a local vote, a reference in the code, or nothing at all.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-5202",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You check a doorway in an upholstery workshop. Two sections of the 2021 IBC give different widths for it. Neither section is more specific than the other. Which width do you follow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The one that is printed first, because it is the main rule",
+        "rationale": "The order of the sections does not decide which one counts."
+      },
+      {
+        "id": "b",
+        "text": "The smaller one, because both widths are printed in the code",
+        "rationale": "Both sections apply, and the smaller width would break one of them."
+      },
+      {
+        "id": "c",
+        "text": "The larger one, because the most restrictive section governs",
+        "rationale": "Right. The code itself says so. For a doorway, the larger width is the more restrictive one."
+      },
+      {
+        "id": "d",
+        "text": "The one that the owner prefers, because the code gives a choice",
+        "rationale": "The code does not give a choice here. It says which section governs."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "First look for a specific rule, because it beats a general one. If that does not settle it, the most restrictive section governs. Both steps are in Section 102.1.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.1",
+        "statement": "A specific requirement applies over a general one. Where sections of the code differ in a specific case, the most restrictive governs",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 102.1, 102.2 and 102.4, printed page 1-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-5203",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "The city has approved the plans for a podcast school. The owner says, \"Good, so nobody can say that we don't meet the ADA.\" What is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"That is right. The city checks every rule that applies to the building.\"",
+        "rationale": "City officials check the rules that the city has adopted. The ADA is a federal law that they do not enforce."
+      },
+      {
+        "id": "b",
+        "text": "\"The city checked its own codes. The ADA is separate, so we check that too.\"",
+        "rationale": "Right. The approval does not settle the federal law. The owner and design team remain responsible."
+      },
+      {
+        "id": "c",
+        "text": "\"The ADA is for government buildings, so it does not apply to a private school.\"",
+        "rationale": "The ADA covers private businesses that serve the public. Buildings with federal money have a law of their own."
+      },
+      {
+        "id": "d",
+        "text": "\"We are safe, because the ADA is a guideline and not a legal requirement.\"",
+        "rationale": "It is a federal law, not advice."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Ask who enforces each document. The city enforces what it adopted. The ADA applies as well, whatever the permit says.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "498-503",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-5204",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "While rebuilding a hotel lobby, you need four kinds of help. Place the organization on the need that it serves best.",
+    "exhibit": {
+      "file": "exhibits/guided-sc22-names.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Need 1: A method for measuring how flame spreads over a wall panel. Need 2: A label that shows a fire door was tested by a laboratory. Need 3: A performance standard for the desk chairs in the back office. Need 4: The building code that the city has adopted.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Need 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It writes test methods, such as the one for surface burning."
+        },
+        {
+          "id": "2",
+          "label": "Need 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It tests products and lists them, as well as writing standards."
+        },
+        {
+          "id": "3",
+          "label": "Need 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is the trade group for business and institutional furniture."
+        },
+        {
+          "id": "4",
+          "label": "Need 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It publishes the International Building Code."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "UL"
+        },
+        {
+          "id": "b",
+          "label": "BIFMA"
+        },
+        {
+          "id": "c",
+          "label": "ICC"
+        },
+        {
+          "id": "d",
+          "label": "ASTM"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "2",
+        "b": "3",
+        "c": "4",
+        "d": "1"
+      }
+    },
+    "explanation": "Match the job: test methods, testing and labels, furniture, and codes.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23-32",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "483",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-5205",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "For a kosher bakery, you find two rules in the 2021 IBC. One covers all storage rooms. Another covers storage rooms next to a kitchen, and it asks for something different. Your room is next to a kitchen. What do you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow the rule for all storage rooms, because it covers more buildings",
+        "rationale": "A general rule gives way when the code has a specific rule for the case."
+      },
+      {
+        "id": "b",
+        "text": "Follow whichever rule is easier to build, and explain the choice in a note",
+        "rationale": "A note cannot replace a requirement that applies to the room."
+      },
+      {
+        "id": "c",
+        "text": "Ask the owner to choose, because the code allows both",
+        "rationale": "The code does not offer a choice here. It says which rule applies."
+      },
+      {
+        "id": "d",
+        "text": "Follow the rule for rooms next to a kitchen, because it is the specific one",
+        "rationale": "Right. In the 2021 IBC, a specific requirement applies over a general one."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The rule that describes your exact case applies. The two rules in this question are invented, but the way to choose between them is in Section 102.1.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.1",
+        "statement": "A specific requirement applies over a general one. Where sections of the code differ in a specific case, the most restrictive governs",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 102.1, 102.2 and 102.4, printed page 1-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "SC-5206",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "You are halfway through the exits for a museum of model boats. A colleague tells you that the city adopted a green building guide as a local law last month, and that it covers projects like yours.\n\nWhat should you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Carry on, because a green building guide is voluntary",
+        "rationale": "It was voluntary until the city adopted it. Now it binds projects in that city."
+      },
+      {
+        "id": "b",
+        "text": "Finish the exits, then see if the guide affects the finishes",
+        "rationale": "You do not know what it covers. It may change answers that you have already given."
+      },
+      {
+        "id": "c",
+        "text": "Add it to the list of rules, then check which answers it changes",
+        "rationale": "Right. It belongs to the first question of the review, so go back there and work forward."
+      },
+      {
+        "id": "d",
+        "text": "Replace the building code with the guide, because the guide is newer",
+        "rationale": "Adopting one document does not cancel another. Both apply."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Adoption turned a guideline into a rule. \"Which rules?\" is the first question, so reopen it. Then check each later answer that the new rule touches.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23-32",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "498-503",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

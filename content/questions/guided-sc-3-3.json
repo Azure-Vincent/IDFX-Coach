@@ -1,0 +1,445 @@
+[
+  {
+    "id": "SC-6301",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A pen shop chain asks what a building information model has that a set of line drawings does not. What is the best answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its walls and doors carry data, and the drawings come from one shared model",
+        "rationale": "Right. A door in the model can hold its size, material and rating, and the plans and lists use the same door."
+      },
+      {
+        "id": "b",
+        "text": "Its images are so exact that nobody needs to check the drawings any more",
+        "rationale": "People put the information in, so errors can still happen. Checking is still needed."
+      },
+      {
+        "id": "c",
+        "text": "Its plans are drawn by hand first and then scanned, so that they look more personal",
+        "rationale": "This describes a scanned drawing. A model is built from objects."
+      },
+      {
+        "id": "d",
+        "text": "Its colors and materials are final, so that the client cannot change them later",
+        "rationale": "A model can change at any time. The tool does not decide what is approved."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The word \"information\" is the key. The objects know what they are, and the plans, sections and lists come from the same model.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6302",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A drum school has four needs. Place the kind of tool that suits each one best.",
+    "exhibit": {
+      "file": "exhibits/guided-sc33-tools.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Need 1: Think through three ideas with the owner at a table this afternoon. Need 2: Work with five other firms for a year and keep plans and door lists the same. Need 3: Find out if the drums will be too loud in the room next door. Need 4: Let the owner look around inside the concept, as if standing there.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Need 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is fast, and everyone can join in."
+        },
+        {
+          "id": "2",
+          "label": "Need 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "One shared model feeds the plans and the lists."
+        },
+        {
+          "id": "3",
+          "label": "Need 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The question needs a calculated answer."
+        },
+        {
+          "id": "4",
+          "label": "Need 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It gives a feeling of being in the room."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Hand sketch"
+        },
+        {
+          "id": "b",
+          "label": "Building information model"
+        },
+        {
+          "id": "c",
+          "label": "Virtual reality view"
+        },
+        {
+          "id": "d",
+          "label": "Sound analysis"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "1",
+        "b": "2",
+        "c": "4",
+        "d": "3"
+      }
+    },
+    "explanation": "Look at what must come out: a quick idea, shared information, a calculated answer or an impression.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service, 2024 (US General Services Administration)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%2010012024.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 25"
+      },
+      {
+        "id": "WEB",
+        "title": "Building Information Modeling Scope of Services and Requirements for Architects and Engineers (NASA, 2017; canceled)",
+        "url": "https://www.wbdg.org/api/documents/media/0e9fb657-e8dc-4234-855d-492996489dc6/file",
+        "openedOn": "2026-12-23",
+        "page": "sections 2.2.2 and 2.2.5"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6303",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "The view of a tattoo studio shows a carved wood ceiling. Nobody has asked what it costs. The owner likes the view and will send it to the bank tonight, without you.\n\nWhat should you do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Send it as it is, because the owner knows that it is not finished",
+        "rationale": "The bank does not know it. The image will speak without you."
+      },
+      {
+        "id": "b",
+        "text": "Add a label on the image: \"Ceiling is an idea only. Cost not checked.\"",
+        "rationale": "Right. The label goes to the bank together with the image, so nobody is misled."
+      },
+      {
+        "id": "c",
+        "text": "Explain the ceiling to the owner by phone, and send the image as it is",
+        "rationale": "The owner may forget to pass it on. The words must be on the page."
+      },
+      {
+        "id": "d",
+        "text": "Take the ceiling out of every drawing, because ideas confuse a bank",
+        "rationale": "You do not have to hide the idea. You have to say that it is one."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Images travel without the people who made them. Put the open points on the image itself.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 4.10"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6304",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "These are the facts about a terrarium shop. The owner approved the layout, and chose the oak floor last week. The street sign is still an idea, and nobody has asked the city about it. It is not drawn on this page. No lamp has been chosen. Select the caption that must be corrected.",
+    "exhibit": {
+      "file": "exhibits/guided-sc33-page.svg",
+      "width": 700,
+      "height": 405,
+      "alt": "A presentation page titled Terrarium shop: schematic design, with a view and a plan above four captions. Caption 1: \"Layout: approved by the owner.\" Caption 2: \"Street sign: allowed by the city.\" Caption 3: \"Floor: oak, approved by the owner.\" Caption 4: \"Lights: shown for position only.\"",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Caption 1",
+          "shape": {
+            "x": 40,
+            "y": 264,
+            "w": 300,
+            "h": 46
+          },
+          "rationale": "The owner has approved the layout, so the caption is true."
+        },
+        {
+          "id": "2",
+          "label": "Caption 2",
+          "shape": {
+            "x": 360,
+            "y": 264,
+            "w": 300,
+            "h": 46
+          },
+          "rationale": "Right. Nobody has asked the city yet, so the caption claims an approval that does not exist."
+        },
+        {
+          "id": "3",
+          "label": "Caption 3",
+          "shape": {
+            "x": 40,
+            "y": 322,
+            "w": 300,
+            "h": 46
+          },
+          "rationale": "The owner approved the oak floor last week, so the caption is true."
+        },
+        {
+          "id": "4",
+          "label": "Caption 4",
+          "shape": {
+            "x": 360,
+            "y": 322,
+            "w": 300,
+            "h": 46
+          },
+          "rationale": "No lamp has been chosen, and the caption says only what the drawing shows."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "Compare each caption with the facts. The city has not seen the sign, so \"allowed\" is not true. Write \"Street sign: idea, city not yet asked\" in its place.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 4.10"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6305",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A cobbler has one small room. You need a scaled plan for one local carpenter, and the work will be done in a week. The carpenter reads paper drawings only. A colleague says, \"Let's build a full information model. It is the modern way.\"\n\nWhat is the best choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The full model, because it can hold data about every part of the room",
+        "rationale": "Nobody will use the data. The time to set it up would not pay off."
+      },
+      {
+        "id": "b",
+        "text": "The full model, because the carpenter should learn to work with one",
+        "rationale": "The next user reads paper. The tool should suit that person."
+      },
+      {
+        "id": "c",
+        "text": "A plan with sizes on paper, because it gives the carpenter enough",
+        "rationale": "Right. It suits the size of the job and the person who works with it next."
+      },
+      {
+        "id": "d",
+        "text": "A color rendering, because the cobbler will enjoy looking at the room",
+        "rationale": "It may please the cobbler, but the carpenter cannot build from it."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Ask what must come out and who uses it next. Here it is a plan with sizes, for one person, for one week.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 23, Building Information Modeling",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, perspective drawings and models",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6306",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A guild of sundial makers will choose between two schemes for its showroom. Scheme A is a finished color image, and scheme B is a pencil sketch. In both, the visitor route is not decided. Two members will miss the meeting and get the pages by email.\n\nWhich plan is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave A in color and B in pencil, and say at the meeting that the route is open",
+        "rationale": "The two drawings are not equal, and the absent members never hear the open point."
+      },
+      {
+        "id": "b",
+        "text": "Finish B in color as well, and write on both pages that the route is settled",
+        "rationale": "The drawings are now equal, but the statement is not true."
+      },
+      {
+        "id": "c",
+        "text": "Send only A by email, and show B at the meeting if there is enough time",
+        "rationale": "Members cannot compare two schemes if they see only one of them."
+      },
+      {
+        "id": "d",
+        "text": "Draw A and B alike, and write on both pages that the visitor route is open",
+        "rationale": "Right. The comparison is fair, and people who miss the talk can still see what is open."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Two ideas come together: options drawn alike, and an honest label on the page itself. The label also reaches people who are not in the room.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, perspective drawings and models",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

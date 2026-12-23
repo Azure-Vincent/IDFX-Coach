@@ -1,0 +1,248 @@
+[
+  {
+    "id": "L-SC.2.1",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "Review in the right order",
+    "minutes": 9,
+    "why": "A toy repair cafe has a beautiful scheme with a glass wall along the corridor. The designer has priced the glass, chosen the floor and drawn the counter. Then the designer looks up how the code counts people at tables, and the number doubles. The exits, the corridor wall and the toilets all have to be worked out again. The glass is already ordered.",
+    "bigIdea": "Answer the questions that other answers depend on first.",
+    "newTerms": [
+      "construction-type",
+      "preliminary-review"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.3.1",
+        "reason": "It explains which codes apply to a project."
+      },
+      {
+        "lessonId": "L-EC.3.2",
+        "reason": "It explains how a space is classified by its use."
+      },
+      {
+        "lessonId": "L-EC.3.3",
+        "reason": "It explains how to work out the number of people."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Why order matters",
+        "markdown": "A code review is a chain. The use of a room helps to set the number of people. The number of people sets how many exits you need. The exits decide where the walls can go. If an early link changes, every link after it may change too.\n\nSo start with the facts that feed the most answers, and leave the details that nothing else depends on until the end."
+      },
+      {
+        "heading": "Six questions, in order",
+        "markdown": "1. **Which rules?** Find the codes and editions that this place has adopted, and any local changes.\n2. **What use, and how many people?** Find the occupancy, then the [[occupant-load]]. The code works out the load from the use and size of each room, not from a list of names.\n3. **What building?** Find the [[construction-type]], the size and whether sprinklers cover all of it.\n4. **Can everyone get out?** Check the number of exits, how far apart they are, how wide they are and how far people walk.\n5. **What holds back fire?** Find which walls need a rating, then choose doors and glass to suit.\n6. **What fills the space?** Check toilets, finishes and furniture.\n\nAt **every** step, ask whether people with disabilities can use what you have planned. If you leave that until the end, you may find that there is no room for a fix."
+      },
+      {
+        "heading": "Get the building facts early",
+        "markdown": "Question 3 is easy to skip, because these facts come from the landlord or an architect. Yet sprinklers change many later limits, such as how far people may walk before they have a choice of two ways. \"The building has sprinklers\" is not enough. Ask which floors and rooms they cover, and which standard they follow. Then ask whether the code requires them for your use."
+      },
+      {
+        "heading": "Use the sketch while it is still cheap",
+        "markdown": "Questions 1 to 4 belong in schematic design, the early phase, because they can move walls. Also check anything costly in question 5, such as fire-rated glass. Smaller details can wait for the next phase.\n\nIf something is unclear, ask for a [[preliminary-review]]. Bring your research and your own proposal. Write down what was agreed, and ask the [[code-official]] to confirm it."
+      },
+      {
+        "heading": "When something changes, go back to its link",
+        "markdown": "A late change does not mean that you must start over. Find the first question that it touches. Redo that answer, then check each one after it. Leave the earlier answers alone."
+      }
+    ],
+    "picture": {
+      "caption": "Each answer feeds the ones below it. Accessibility runs beside all six.",
+      "exhibit": {
+        "file": "exhibits/guided-sc21-order.svg",
+        "width": 700,
+        "height": 392,
+        "alt": "Six steps in a column, joined by downward arrows. 1, which rules: adopted codes, editions, local changes. 2, what use and how many people: occupancy, then occupant load. 3, what building: construction type, size, sprinklers. 4, can everyone get out: exits, their number, distance apart, width and walk. 5, what holds back fire: rated walls, then their doors and glass. 6, what fills the space: toilets, finishes, furniture. A tall box beside all six steps says: at every step, can people with disabilities use it?"
+      }
+    },
+    "example": {
+      "situation": "A school for pet groomers has a schematic plan that passed your own review: a business use, one large workroom, two offices. Then the owner adds a room with 60 loose chairs, \"so that the public can watch shows on Saturdays.\" The owner asks you to make the entrance door a little wider. Is that enough?",
+      "steps": [
+        {
+          "do": "Find the first question that the change touches: the use, in question 2.",
+          "why": "A room where 60 members of the public gather is not used like an office. Your first answer no longer fits."
+        },
+        {
+          "do": "Leave question 1 alone.",
+          "why": "The city and its adopted codes are the same. Do not repeat work that still holds."
+        },
+        {
+          "do": "Work out the use and the number of people again.",
+          "why": "Everything about the exits depends on these two answers."
+        },
+        {
+          "do": "Look at question 3 again: does this building suit the new use?",
+          "why": "The limits on size and height depend on the use as well as on the building."
+        },
+        {
+          "do": "Redo question 4: number of exits, distance apart, width and walk.",
+          "why": "A wider door treats one of four checks. The room may need a second way out."
+        },
+        {
+          "do": "Then check questions 5 and 6.",
+          "why": "A new use can also change the walls, the finishes and the number of toilets."
+        }
+      ],
+      "result": "Tell the owner that a wider door may not be enough. Show the chain: new use, more people, then exits, walls and toilets. Do questions 2 to 4 now, before anyone draws the new room in detail."
+    },
+    "tryIt": {
+      "problem": "A model train club will move into a former dentist's suite. The designer's file has these notes, in the order they were written.\n\n- **Monday:** chose the carpet and checked its fire test.\n- **Tuesday:** counted the people from the club's member list.\n- **Wednesday:** drew one exit door and gave it a width.\n- **Thursday:** found out that the city changed to a newer edition of the building code last month. The notes used the old one.\n- **Friday:** the landlord wrote that sprinklers cover the first floor only. The club is on the second floor.\n\nWhich piece of news do you deal with first? Put the work into the right order. Which note used a wrong method from the start?",
+      "hints": [
+        "Which of the six questions does each note belong to?",
+        "The news on Thursday and the news on Friday touch two different questions. Which one comes earlier in the chain?",
+        "Look at how the people were counted. Is a member list what the code uses?"
+      ],
+      "solution": [
+        "**First: Thursday's news.** It belongs to question 1. The edition can change any answer that follows.",
+        "**Next: use and people.** Classify the club's rooms and work out the occupant load. Do not use the member list.",
+        "**Then: Friday's news.** It belongs to question 3. The club's floor has no sprinklers. First ask whether the new use needs them. The 2021 IBC requires sprinklers for many assembly uses above the ground floor. If this use does not need them, use the limits for a building without sprinklers.",
+        "**Then: exits.** Find how many are needed, how far apart, how wide, and how far people walk.",
+        "**Last: walls, toilets and finishes.** The carpet may still be fine, but check it again under the new edition.",
+        "**Wrong from the start:** Tuesday's count. The code counts the people that the rooms could hold."
+      ],
+      "answer": "Deal with the code edition first, then use and people. Then ask whether the new use requires the sprinklers that this floor lacks. After that come the exits and the rest. The count from the member list was wrong from the start."
+    },
+    "exam": {
+      "tested": "You may be asked what to research first, or next. You may also be given a change to a project and asked which decisions must be checked again.",
+      "clues": [
+        "\"first\" or \"before\": find the answer that feeds the others.",
+        "\"the client has decided to add\": find the first question it touches.",
+        "\"partly sprinklered\": most higher limits need sprinklers throughout the building.",
+        "\"unclear\" or \"unusual\": ask for a preliminary review."
+      ],
+      "trap": "Choosing an answer because it is important. Finishes matter, but nothing depends on them, so they are seldom the first step.",
+      "memorize": "The order: rules, use and people, building, exits, rated walls, then toilets and finishes. Accessibility goes with every step.",
+      "lookUp": "Everything with a number. The order itself is not in the supplied code text. Learn it, so that you know which table to open next."
+    },
+    "takeaways": [
+      "Answer the questions that feed other answers first.",
+      "When something changes, go back to the first question that it touches, and work forward from there.",
+      "Ask about disabilities at every step, not at the end."
+    ],
+    "simpler": "Think of getting dressed for a trip. First you check where you are going. Then you check the weather. Then you choose shoes, and last of all the color of your scarf.\n\nIf you start with the scarf, you may find that you are going to the beach. The scarf was a nice choice, but it answered a question nobody needed yet.\n\nIf the weather changes, you do not cancel the trip. You go back to that point and change your shoes and your coat.\n\nA code review works like this. Ask first where you are and who is coming. Leave the scarf until the end.",
+    "another": {
+      "situation": "An insurance broker's suite was reviewed on the basis that the whole building has sprinklers. The plan is nearly finished. Then a report shows that the sprinklers never covered this wing. The owner will not add them. A partner says, \"We must begin again from zero.\"",
+      "steps": [
+        {
+          "do": "Find the question that the news touches: question 3, the building.",
+          "why": "The city, its codes and the way the firm works have not changed."
+        },
+        {
+          "do": "Keep the answers to questions 1 and 2.",
+          "why": "The use and the number of people do not depend on sprinklers."
+        },
+        {
+          "do": "Ask whether the use and size of this building need sprinklers throughout.",
+          "why": "If they do, the limits for a building without sprinklers are not a choice."
+        },
+        {
+          "do": "If they do not, check every answer in question 4 that used a limit for sprinklered buildings.",
+          "why": "Without sprinklers, exits may have to be farther apart, and the walks may have to be shorter."
+        },
+        {
+          "do": "Then check the walls and finishes.",
+          "why": "Some corridor walls and finishes need more protection where there are no sprinklers."
+        }
+      ],
+      "result": "You do not start from zero, and you do not carry on as if nothing had happened. You restart at question 3 and keep the first two answers."
+    },
+    "checkQuestionIds": [
+      "SC-5101",
+      "SC-5102",
+      "SC-5103"
+    ],
+    "laterCheckIds": [
+      "SC-5104",
+      "SC-5105",
+      "SC-5106"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "903.2.1.3",
+        "statement": "Group A-3 needs an automatic sprinkler system if the fire area is over 12,000 sq ft, holds 300 people or more, or is on a floor other than a level of exit discharge",
+        "confirmedIn": "2021 IBC, first printing, p. 9-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.1",
+        "statement": "A tenant space for assembly with fewer than 50 people is classified as Group B",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "514-515",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 903.2.1.3 and 303.1.1, printed pages 9-3 and 3-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 28, Coordination of Code Requirements",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6, and section 1007.1.1, printed page 10-8",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.5 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "id": "L-SC.2.2",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "Which document governs?",
+    "minutes": 10,
+    "why": "A sensory play studio is almost designed. Then the owner sends you four documents: the city's code, a test standard, a page about the Americans with Disabilities Act and a glossy design guide. They give four different aisle widths. If you follow the wrong one, you may lose the permit. If you follow the widest one by mistake, you may lose a play zone.",
+    "bigIdea": "Ask who can make you follow a document, and what it says about the others.",
+    "newTerms": [
+      "reference-standard"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SC.2.1",
+        "reason": "\"Which rules?\" is the first question of the review. This lesson answers it when documents disagree."
+      },
+      {
+        "lessonId": "L-EC.3.1",
+        "reason": "It explains how a place adopts a code."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Four kinds of document",
+        "markdown": "- A **law** comes from a legislature. One example is the Americans with Disabilities Act (ADA). It applies in every state, whatever the city has adopted.\n- A **code** is a set of building rules, such as the International Building Code (IBC). A private group writes it. It has legal force only where a city or state adopts it, sometimes with changes.\n- A **[[reference-standard|standard]]** gives a test method or detailed requirements. On its own it has no legal force. It gets that force when an adopted code calls for it. The ADA Standards are different in spite of their name: they are part of the federal rules, so you must follow them.\n- A **guideline** is advice. [[universal-design|Universal design]] is an example: it aims at everyone, but no code requires it. It binds you only if a client, a contract or a local rule says so."
+      },
+      {
+        "heading": "Know the names",
+        "markdown": "- **ICC** writes the IBC and the accessibility standard A117.1.\n- **NFPA** writes the Life Safety Code and many fire standards.\n- **ASTM** writes test methods.\n- **UL** writes standards, and also tests products and labels them.\n- **ANSI** writes none. It approves the process that others use.\n- **BIFMA** covers business furniture, and **ASHRAE** covers heating, cooling and energy.\n- **OSHA** is a federal agency that enforces safety for workers.\n\nThree more documents apply only to certain projects or questions:\n\n- The **Fair Housing Act** is a federal law against discrimination in housing. Its accessible design rules apply to new buildings with four or more homes.\n- The **Architectural Barriers Act** covers buildings that are built or altered with federal money, or leased by a federal agency. It has its own standards.\n- The **plumbing code** sets the number of toilets and sinks."
+      },
+      {
+        "heading": "When two of them disagree",
+        "markdown": "Work through these in order.\n\n1. **The code and a standard that it calls for:** follow the code. The standard has force only because the code lends it.\n2. **Two sections of the IBC:** a specific rule beats a general one. If sections still differ for the same case, the most restrictive one governs.\n3. **Two codes, or a code and a law:** both apply. Meeting the stricter one usually satisfies both. If two codes still conflict, ask the [[code-official]]. The official cannot excuse you from a federal law such as the ADA.\n4. **A guideline and a code:** meet the code first. Then the guideline is a choice for you and your client."
+      },
+      {
+        "heading": "Know who checks what",
+        "markdown": "The code official checks the codes that the place has adopted. The official does not check the ADA itself. So a permit does not prove that you meet the ADA. That duty stays with the owner and the design team.\n\nA label works in a similar way. It shows that a product passed a certain test. You must still check that it is the test your code asks for."
+      }
+    ],
+    "picture": {
+      "caption": "Read the last column first. It tells you whether a document binds you.",
+      "exhibit": {
+        "file": "exhibits/guided-sc22-documents.svg",
+        "width": 700,
+        "height": 312,
+        "alt": "A chart of four kinds of document. A law is passed by a legislature and must always be followed where it applies. A code is a set of rules that a city or state adopts, and must be followed once the place adopts it. A standard is a test method or detailed requirement, and must be followed when a code or law calls for it. A guideline is good practice, often from experts, and must be followed if a client, contract or local rule asks."
+      }
+    },
+    "example": {
+      "situation": "In the sensory play studio, one aisle serves three play zones. For this example, use these figures.\n\n- The city's adopted building code asks for at least 44 inches here.\n- A standard that the code calls for shows 42 inches for the same aisle.\n- The ADA Standards ask for at least 36 inches along an accessible route.\n- A design guide for sensory rooms suggests 60 inches.\n\nThe owner asks, \"Which one do we have to follow?\"",
+      "steps": [
+        {
+          "do": "Sort them: one adopted code, one standard, one federal law, one guideline.",
+          "why": "You need to know who can make you follow each one before you compare the numbers."
+        },
+        {
+          "do": "Compare the code with its own standard, and follow the code: 44 inches.",
+          "why": "The standard counts only because the code calls for it. You would follow the 44 even if the standard asked for 46."
+        },
+        {
+          "do": "Compare the code with the law. Both apply: 44 and 36.",
+          "why": "An aisle that is 44 inches wide meets both."
+        },
+        {
+          "do": "Look at the guide: 60 inches.",
+          "why": "Nobody requires it, but it may be good for children who need more space around them."
+        },
+        {
+          "do": "Ask the owner to choose between 44 and 60, and show what the extra 16 inches costs.",
+          "why": "Above the minimum it is a design decision, so the project goals decide."
+        }
+      ],
+      "result": "The aisle must be at least 44 inches wide. Anything wider is a choice. Record why you chose it, and which document set the minimum."
+    },
+    "tryIt": {
+      "problem": "You are designing a gift shop for a planetarium. Four papers are on your desk.\n\n1. The city's adopted building code. It asks for a flame test on wall panels, and names the test standard.\n2. A standard for projection screens. The code, the contract and the client's rules never mention it.\n3. A trade group's guide, \"Better Dome Shops\". It suggests dark ceilings.\n4. A note from the owner: \"The city approved our plan, so the ADA is taken care of.\"\n\nWhich papers must you follow? What gives the flame test its force? What do you say to the owner?",
+      "hints": [
+        "For each paper, ask who could make you follow it.",
+        "A standard has no force on its own. Which of the two standards here has something behind it?",
+        "Who checks the ADA, and who does not?"
+      ],
+      "solution": [
+        "**Paper 1** must be followed. The city adopted the code, and the code calls for the flame test. So the test standard has force too.",
+        "**Paper 2** has no force here, because nothing calls for it. You may still use it if it helps the project.",
+        "**Paper 3** is a guideline. Use its ideas if they suit the goals.",
+        "**Paper 4** is a mistake. Local officials check the adopted code and not the ADA itself. They cannot excuse anyone from the federal law."
+      ],
+      "answer": "Follow the adopted code and the flame test that it calls for. Treat the screen standard and the guide as advice. Tell the owner that a city approval does not settle the ADA, so the design has to be checked against it separately."
+    },
+    "exam": {
+      "tested": "You may be given two documents that disagree and asked which one to follow. You may also be asked what a standard, a code or an organization does.",
+      "clues": [
+        "\"adopted\": it has legal force in that place.",
+        "\"recommends\" or \"suggests\": a guideline.",
+        "\"referenced in the code\": part of the code, as far as the reference goes.",
+        "\"more restrictive\": likely when two rules both apply."
+      ],
+      "trap": "Saying \"the strictest always wins\". A code beats the standard it calls for, even when the standard is stricter. In the IBC, a specific rule beats a general one.",
+      "memorize": "What each kind of document is, what the main organizations do, and that a permit does not prove you meet the ADA.",
+      "lookUp": "The code text itself. CIDQ, the group that runs the exam, says it supplies parts of the 2021 IBC and other codes with the questions. The rules on conflicts are in IBC Section 102, which is not on its published list, so learn them."
+    },
+    "takeaways": [
+      "Ask who can make you follow a document.",
+      "A standard has force only where a code or law calls for it. If they conflict, follow the code.",
+      "A building permit does not prove that a design meets the ADA."
+    ],
+    "simpler": "Imagine renting a room in a shared house.\n\nThe country has laws. They apply in every house, and your landlord cannot cancel them.\n\nThe house has rules that the landlord has signed. In this house, you must follow them.\n\nOne rule says, \"Clean the oven as described in the yellow booklet.\" Now the booklet matters. Without that rule, it would be a booklet on a shelf. If the rule and the booklet disagree, the signed rule counts.\n\nA friend also tells you, \"Always buy fresh flowers.\" That is nice advice, and nobody can evict you for ignoring it.\n\nLaw, house rule, booklet, friend. Ask which one is talking.",
+    "another": {
+      "situation": "A couple is redoing the kitchen of their own apartment. Three papers are on the table.\n\n- The city's adopted building code\n- The \"Good Neighbor Guide\" of the apartment building. It asks for a cork layer under hard floors.\n- A magazine article that says every kitchen needs two sinks\n\nOne partner says, \"A guide and an article are only advice, so we can skip both.\"",
+      "steps": [
+        {
+          "do": "Start with the code. The city adopted it, so it must be followed.",
+          "why": "No agreement between neighbors can take it away."
+        },
+        {
+          "do": "Look for anything that gives the guide force. The purchase contract says, \"Owners will follow the Good Neighbor Guide.\"",
+          "why": "This is how contracts work, not a building rule. If you sign a promise to follow a guide, you have to keep it."
+        },
+        {
+          "do": "Do the same for the article. Nothing refers to it.",
+          "why": "It is an idea. The couple may like two sinks, but nobody can ask for them."
+        },
+        {
+          "do": "Check the floor against both papers that count: the code and the guide.",
+          "why": "The contract may ask for more than the code. It cannot allow less."
+        }
+      ],
+      "result": "The code and the guide must be followed, and the second sink is a choice. The word \"guide\" on the cover did not settle it. The contract did."
+    },
+    "checkQuestionIds": [
+      "SC-5201",
+      "SC-5202",
+      "SC-5203"
+    ],
+    "laterCheckIds": [
+      "SC-5204",
+      "SC-5205",
+      "SC-5206"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.1",
+        "statement": "A specific requirement applies over a general one. Where sections of the code differ in a specific case, the most restrictive governs",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.4 and 102.4.1",
+        "statement": "A referenced code or standard is part of the code to the extent of the reference. Where the two conflict, the code applies",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23-32",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "43-44",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "312-313",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "35",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51-52",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "483",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "498-503",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 102.1, 102.2 and 102.4, printed page 1-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building codes and standards for the NCIDQ exams (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23",
+        "page": "pages 1 and 6"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 2902.1, printed page 29-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to Disability Rights Laws (US Department of Justice, ADA.gov)",
+        "url": "https://www.ada.gov/resources/disability-rights-guide/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the lesson described the Fair Housing Act too narrowly. It has been corrected, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

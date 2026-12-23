@@ -1,0 +1,181 @@
+[
+  {
+    "id": "L-SC.1.2",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "title": "Use the principles to fix a scheme",
+    "minutes": 9,
+    "why": "You show the owner of a lamp shop a scheme for the sales floor. The owner says, \"Something is off.\" You change the wall color, the shelves and the ceiling, all at once. Now it is off in a new way, and you cannot tell which change did it. You have used up part of the fee.",
+    "bigIdea": "Name what is wrong, change the one thing that causes it, then look again.",
+    "newTerms": [
+      "visual-weight",
+      "harmony",
+      "contrast",
+      "proportion",
+      "rhythm"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.3.2",
+        "reason": "It explains the elements and principles of design. Here you use them to repair a scheme."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Describe before you judge",
+        "markdown": "\"Something is off\" is a feeling. Before you can fix it, turn it into something you can point at. Finish this sentence: \"When I look at this view, my eye...\" Perhaps it jumps around, or slides to one side, or gets bored.\n\nLook at a view from where a person will stand, and not only at the plan. A plan can seem balanced while the room does not, because height, color and light do not show on it."
+      },
+      {
+        "heading": "Match the symptom to a principle",
+        "markdown": "- **\"My eye jumps around.\"** Several things compete. The problem is **[[emphasis]]**: one feature should lead and the others support it.\n- **\"It leans to one side.\"** The problem is **[[balance]]**. Compare the [[visual-weight]] on each side, which means how strongly things pull the eye. Large, dark, bright or richly textured things feel heavier.\n- **\"The pieces do not belong together.\"** The problem is **[[harmony]]**. Nothing is shared, such as a color, a shape or a material.\n- **\"It is dull.\"** There is too little **[[contrast]]** or variety.\n- **\"That piece looks too big for the room.\"** The problem is **[[scale]]** if you are comparing it with a person or the room. It is **[[proportion]]** if its own parts do not suit each other. A room that seems too long for its width also has a proportion problem.\n- **\"It is choppy.\"** The problem is **[[rhythm]]**. Repeated things are spaced or sized with no clear pattern."
+      },
+      {
+        "heading": "Change the cause, and only that",
+        "markdown": "Pick the smallest change that treats the cause. Change it and leave everything else alone. If the view improves, you know why, and you can explain it to the client. If you change five things, you learn nothing from the result.\n\nOften the best fix takes something away. When everything is emphasized, adding a stronger feature gives you one more thing that shouts. Quiet the others instead."
+      },
+      {
+        "heading": "Check what the change did to the rest",
+        "markdown": "The principles work together, so a fix in one place can cause trouble in another. A strong new color gives emphasis, and it may also upset the balance. Look at the whole view once more. Then check the approved goals, because a pretty fix that breaks a goal is not a fix."
+      },
+      {
+        "heading": "Remember that these are guides",
+        "markdown": "There is no formula for good balance or proportion. Designers judge by eye. A rule may also be broken on purpose, such as a giant lamp meant to surprise. The question is whether the effect serves the [[design-concept]]."
+      }
+    ],
+    "picture": {
+      "caption": "The same wall before and after one change. The desk and the wall stay as they were.",
+      "exhibit": {
+        "file": "exhibits/guided-sc12-lead.svg",
+        "width": 700,
+        "height": 310,
+        "alt": "Two drawings of the same wall behind a desk. Before: three posters of equal size stand in a row, and none stands out. After: one large poster, marked as the leader, is centered above the desk, with one much smaller poster on each side."
+      }
+    },
+    "example": {
+      "situation": "The front room of a travel agency has three posters behind the desk. All are the same size and equally bright. The approved concept is \"one great journey\". The owner says, \"People come in and look everywhere except at the desk.\" What do you change?",
+      "steps": [
+        {
+          "do": "Describe the view from the door: \"My eye jumps between three posters and never settles.\"",
+          "why": "You turn the complaint into something you can see."
+        },
+        {
+          "do": "Name the principle: emphasis. Nothing leads, because the three posters are equal.",
+          "why": "The color and the furniture are not the cause, so you can leave them alone."
+        },
+        {
+          "do": "Choose one change: let one poster lead. Make it large and center it over the desk. Make the other two much smaller.",
+          "why": "All three posters change size, but it is one idea. Size and a central place both make a thing lead, so the eye lands on the desk."
+        },
+        {
+          "do": "Look again. Small posters on each side keep the wall balanced.",
+          "why": "You check that the new emphasis did not tip the view to one side."
+        },
+        {
+          "do": "Test it against the concept, \"one great journey\".",
+          "why": "One leading picture also tells the approved story better than three equal ones."
+        }
+      ],
+      "result": "Keep the desk, colors and lighting. Change only the sizes and positions of the posters. You can tell the owner exactly what was wrong and why the new wall works."
+    },
+    "tryIt": {
+      "problem": "A hiking society shows five display boards on one long wall of its map room. The boards are the same size, color and material, and all hang at the same height. The row is centered on the wall. The gaps between the boards are 10, 30, 14 and 26 inches. The secretary says, \"The wall stutters. Should we repaint all the boards?\"\n\nWhat is the problem? Is the secretary's idea a good fix? What one change would you try first?",
+      "hints": [
+        "Turn \"stutters\" into a principle. Which one is about things that repeat?",
+        "List what the five boards already share. Would new paint change what is wrong?",
+        "Leave the first and the last board where they are. What could you do with the three between them?"
+      ],
+      "solution": [
+        "**Problem.** Rhythm. Five equal boards should make a pattern, but the gaps between them follow none.",
+        "**The secretary's idea.** The boards already share a color and a material, so harmony is not the problem. Paint would leave the gaps as they are.",
+        "**One change.** Make the gaps equal. Together they are 10 + 30 + 14 + 26 = 80 inches, and 80 divided by 4 is 20 inches each.",
+        "**Look again.** The first and last boards have not moved, so the row is still centered and balanced."
+      ],
+      "answer": "The problem is rhythm, not color. Leave the boards as they are and hang them with four equal gaps of 20 inches. An uneven pattern can work too, but the eye must be able to follow it."
+    },
+    "exam": {
+      "tested": "You may be shown a view or given a complaint, and asked which principle it involves. You may also be asked for the change that would fix it best.",
+      "clues": [
+        "\"competes\" or \"nowhere to look\": emphasis.",
+        "\"heavy on one side\": balance.",
+        "\"unrelated\" or \"does not belong\": harmony.",
+        "\"too large for the person or the room\": scale.",
+        "\"its parts do not suit each other\": proportion."
+      ],
+      "trap": "Fixing a view that has too much in it by adding a stronger feature. Quiet the things that compete.",
+      "memorize": "The principles, a plain symptom for each, and the difference between scale and proportion.",
+      "lookUp": "The principles are not in the code text supplied with the exam. For more on each one, go back to L-PD.3.2."
+    },
+    "takeaways": [
+      "Describe the view first, then name the principle.",
+      "Change one cause at a time, so you know what worked.",
+      "When everything shouts, quiet the rest and let one thing lead."
+    ],
+    "simpler": "Imagine a soup that tastes wrong. A poor cook throws in salt, lemon, cream and pepper together. If it gets better, the cook cannot say why. If it gets worse, there is no way back.\n\nA good cook tastes first and finds the word: too sour. Then the cook adds one thing, tastes again, and stops when it is right.\n\nA room is the same. Find the word for what is wrong. Is it lopsided? Is it noisy? Is it flat? Each word points to a different jar on the shelf. Use one jar, then taste again. Sometimes the best move is to take something out.",
+    "another": {
+      "situation": "A family's dining room has a long table for ten and a tiny pendant light above it. Each piece is handsome, and the wood and metal match. The parents say, \"It looks silly, and we don't know why.\"",
+      "steps": [
+        {
+          "do": "Describe it: \"The light looks lost above the table.\"",
+          "why": "You are now comparing the size of two things."
+        },
+        {
+          "do": "Rule out what works. The materials match, so harmony is fine. The light hangs in the center, so balance is fine.",
+          "why": "Naming what is right protects it from being changed."
+        },
+        {
+          "do": "Name the principle: scale. The light is too small beside the table and the people around it.",
+          "why": "The parts of the light suit each other, so its own proportion is not the problem."
+        },
+        {
+          "do": "Change one thing: a larger light in the same metal, or a row of three.",
+          "why": "The size changes while the materials that already match stay."
+        }
+      ],
+      "result": "Replace only the light. The first example had too many equal things. This one has a single thing of the wrong size, so the fix is different."
+    },
+    "checkQuestionIds": [
+      "SC-4201",
+      "SC-4202",
+      "SC-4203"
+    ],
+    "laterCheckIds": [
+      "SC-4204",
+      "SC-4205",
+      "SC-4206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 3, Balance; Harmony and Unity; Rhythm; Emphasis and Focus; Contrast and Variety; Proportion",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 4.4 to 4.6"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 4,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

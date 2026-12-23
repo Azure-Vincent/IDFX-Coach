@@ -1,0 +1,484 @@
+[
+  {
+    "id": "SC-5601",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "You review a passport office from its floor plan alone. Which of these can the plan NOT tell you?",
+    "options": [
+      {
+        "id": "a",
+        "text": "How wide the path is between the counter and the chairs",
+        "rationale": "A plan shows widths. Measure it, and remember the people in the chairs."
+      },
+      {
+        "id": "b",
+        "text": "How many doors a visitor passes on the way to the counter",
+        "rationale": "Doors show on a plan, so you can count them."
+      },
+      {
+        "id": "c",
+        "text": "How long the counter is, and where visitors come up to it",
+        "rationale": "The length and the approach can be read from the plan."
+      },
+      {
+        "id": "d",
+        "text": "How high above the floor the bottom of a wall shelf is",
+        "rationale": "Right. You need a section, an elevation or a note to find this height."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A plan looks down from above. Heights disappear, so check them separately. A shelf at the wrong height can be a hazard for a person who uses a cane.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 3: Protruding Objects (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-protruding-objects/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5602",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The drawing shows four objects on the wall of a pharmacy corridor, seen from the side. Under the 2010 ADA Standards, select the object that is a hazard.",
+    "exhibit": {
+      "file": "exhibits/guided-sc26-objects.svg",
+      "width": 700,
+      "height": 330,
+      "alt": "Side views of four objects on a corridor wall. Object 1, notice frame: bottom edge 45 inches above the floor, sticks out 3 inches. Object 2, magazine rack: bottom edge 24 inches above the floor, sticks out 16 inches. Object 3, medicine cabinet: bottom edge 40 inches above the floor, sticks out 10 inches. Object 4, sign on a bracket: bottom edge 82 inches above the floor, sticks out 24 inches.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Object 1",
+          "shape": {
+            "x": 16,
+            "y": 52,
+            "w": 154,
+            "h": 242
+          },
+          "rationale": "Its edge is in the range from 27 to 80 inches, but it sticks out only 3 inches. The limit is 4."
+        },
+        {
+          "id": "2",
+          "label": "Object 2",
+          "shape": {
+            "x": 186,
+            "y": 52,
+            "w": 154,
+            "h": 242
+          },
+          "rationale": "It sticks out 16 inches, but its bottom edge is at 24 inches, so a cane can find it."
+        },
+        {
+          "id": "3",
+          "label": "Object 3",
+          "shape": {
+            "x": 356,
+            "y": 52,
+            "w": 154,
+            "h": 242
+          },
+          "rationale": "Right. Its edge is at 40 inches and it sticks out 10 inches. A cane passes under it."
+        },
+        {
+          "id": "4",
+          "label": "Object 4",
+          "shape": {
+            "x": 526,
+            "y": 52,
+            "w": 154,
+            "h": 242
+          },
+          "rationale": "It hangs 82 inches above the floor, so people can walk under it."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Check two numbers: the height of the bottom edge and how far the object sticks out. Between 27 and 80 inches, the limit is 4 inches. Only object 3 is in that range and sticks out more.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "307.2 and 307.4",
+        "statement": "Objects with leading edges more than 27 in. and up to 80 in. above the floor stick out 4 in. at most into a circulation path (handrails 4 1/2 in.). Headroom is at least 80 in.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 3: Protruding Objects (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-protruding-objects/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 2010 (US Access Board)",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23",
+        "page": "sections 302, 303, 307, 403.5.1 and 904.4"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5603",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A clothing alterations shop has a counter 42 inches high. The owner wants to keep it, because the tailor stands to work.\n\nWhich change serves all customers best and meets the 2010 ADA Standards?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the counter, and give a clipboard to customers who cannot reach it",
+        "rationale": "They get less than the others. They still have no surface for a dress or a bag."
+      },
+      {
+        "id": "b",
+        "text": "Lower a part of it to 36 inches or less, at least 36 inches long",
+        "rationale": "Right. It is part of the same counter, and customers who sit or stand can use it."
+      },
+      {
+        "id": "c",
+        "text": "Add a small table in the back room, 30 inches high, for these customers",
+        "rationale": "It sends some people to another place. The service should be at the counter."
+      },
+      {
+        "id": "d",
+        "text": "Keep the counter, and add a step so that shorter customers can reach it",
+        "rationale": "A step does not help a person in a wheelchair, and it is a tripping hazard."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The standard asks for a lower part of the counter. It also gives everyone the same service in the same place, and the tailor keeps the high part.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "904.4",
+        "statement": "A service counter has a part at least 36 in. long and at most 36 in. high for a parallel approach, or at least 30 in. long and at most 36 in. high with knee and toe space for a forward approach",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 2010 (US Access Board)",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23",
+        "page": "sections 302, 303, 307, 403.5.1 and 904.4"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 13, 41 and 80 to 85"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5604",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A nature center has four spots to review under the 2010 ADA Standards. Choose what each one needs.",
+    "exhibit": {
+      "file": "exhibits/guided-sc26-levels.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Spot 1: Wood meets stone with an edge of ¼ inch. Spot 2: Tile meets carpet with an edge of ⅜ inch. Spot 3: A viewing platform is 6 inches above the floor. Spot 4: A model owl hangs 74 inches above the path.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Spot 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "An edge of up to ¼ inch may be straight."
+        },
+        {
+          "id": "2",
+          "label": "Spot 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Between ¼ and ½ inch, the edge has to be sloped."
+        },
+        {
+          "id": "3",
+          "label": "Spot 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "More than ½ inch needs a ramp."
+        },
+        {
+          "id": "4",
+          "label": "Spot 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Headroom must be at least 80 inches."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "No change"
+        },
+        {
+          "id": "b",
+          "label": "Sloped edge"
+        },
+        {
+          "id": "c",
+          "label": "Raise it"
+        },
+        {
+          "id": "d",
+          "label": "Ramp"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "1",
+        "b": "2",
+        "c": "4",
+        "d": "3"
+      }
+    },
+    "explanation": "For floors, use the three sizes: up to ¼ inch, up to ½ inch, and more. For things above the path, look for 80 inches.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "303.2 to 303.4",
+        "statement": "A change in level up to 1/4 in. may be vertical. Between 1/4 and 1/2 in. it is beveled, not steeper than 1:2. Above 1/2 in. it is ramped",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "307.2 and 307.4",
+        "statement": "Objects with leading edges more than 27 in. and up to 80 in. above the floor stick out 4 in. at most into a circulation path (handrails 4 1/2 in.). Headroom is at least 80 in.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 2010 (US Access Board)",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23",
+        "page": "sections 302, 303, 307, 403.5.1 and 904.4"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5605",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A credit counselor's waiting room meets all the accessibility numbers. A survey says that some clients find it loud and stressful, and that the chairs do not suit every body.\n\nWhich scheme helps the most people?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sign that asks for silence, and one large chair beside the front desk",
+        "rationale": "A sign does not change a hard, loud room. The one large chair puts its user on display."
+      },
+      {
+        "id": "b",
+        "text": "A louder music system to cover the noise, and new chairs of a single type",
+        "rationale": "More sound makes it worse for people who are sensitive to noise or have hearing loss."
+      },
+      {
+        "id": "c",
+        "text": "A quiet corner with soft surfaces, and a choice of several kinds of chair",
+        "rationale": "Right. People can choose their place and their seat, and nobody is singled out."
+      },
+      {
+        "id": "d",
+        "text": "No change to the room, because it already meets the accessibility numbers",
+        "rationale": "The numbers are a minimum. The survey shows that the room does not work for some clients."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Look for choice. A calm place and a mix of seats help people with different bodies, senses and moods, without a special request.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 13, 41 and 80 to 85"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5606",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A planting-pot shop will have wet floors around its potting tables. The owner shows you a trade group's style guide. It recommends polished stone in shops like this. The supplier says that this stone becomes slippery when wet.\n\nWhat do you advise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose a floor that resists slipping when wet, as the ADA rule asks",
+        "rationale": "Right. The guide is advice. The federal standard asks for a slip-resistant floor."
+      },
+      {
+        "id": "b",
+        "text": "Choose the polished stone, because the guide was written by experts",
+        "rationale": "Expert advice does not replace a legal requirement, and people could fall."
+      },
+      {
+        "id": "c",
+        "text": "Choose the polished stone, and put a warning sign beside each wet table",
+        "rationale": "A sign leaves the hazard where it is. Some people will not see it or cannot read it."
+      },
+      {
+        "id": "d",
+        "text": "Choose the polished stone, and cover the wet areas with loose floor mats",
+        "rationale": "Loose mats can slide, and their edges trip people. You would add a second hazard."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Ask two questions. Which document can make you follow it? And does the idea remove the hazard? A slip-resistant floor meets the standard and removes the cause.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "302.1",
+        "statement": "Floor surfaces are stable, firm and slip resistant",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 2010 (US Access Board)",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23",
+        "page": "sections 302, 303, 307, 403.5.1 and 904.4"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 13, 41 and 80 to 85"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23-25",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

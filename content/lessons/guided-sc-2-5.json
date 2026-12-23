@@ -1,0 +1,267 @@
+[
+  {
+    "id": "L-SC.2.5",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "Walls and doors that hold back fire",
+    "minutes": 12,
+    "why": "A law office builds a one-hour wall around its archive. Then somebody chooses an ordinary glass door for it, because it looks elegant. In a fire, the wall would do its job. The door would not, so the wall was money spent for nothing.",
+    "bigIdea": "A rated wall works only if its doors and glass are rated too, and if it has no gap.",
+    "newTerms": [
+      "fire-protection-rating",
+      "fire-barrier"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SC.2.3",
+        "reason": "It explains why exits must stay usable. Rated walls protect them."
+      },
+      {
+        "lessonId": "L-EC.2.2",
+        "reason": "It explains the type of construction, which affects some of these ratings."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Two words that sound alike",
+        "markdown": "A wall has a **[[fire-resistance-rating]]**. A door or window has a **[[fire-protection-rating]]**. Both are times from a fire test, given in hours or minutes. The two numbers for one place are often different. A 90-minute door in a two-hour stair wall is correct, because the code pairs them. One reason is that furniture and other things that burn stand against walls, and seldom against a door."
+      },
+      {
+        "heading": "Where a scheme often needs rated walls",
+        "markdown": "These are common cases in the 2021 IBC, not a full list.\n\n- **Exit stairs:** two hours if the stair connects four or more stories, one hour if fewer. Count basements.\n- **Corridors:** for offices, shops, schools and assembly, one hour if they serve more than 30 people. NFPA 13 sprinklers throughout remove this rating. A small office suite that needs only one way out is also an exception. Apartment and hotel floors must have sprinklers, and their corridors still need half an hour if they serve more than 10 people.\n- **Between uses:** some pairs need a separation. Homes and shops are one pair: one hour with NFPA 13 sprinklers, two without.\n- **Rooms with more risk:** a laundry room over 100 square feet needs one hour **or** sprinklers in most buildings."
+      },
+      {
+        "heading": "Match the door to the wall",
+        "markdown": "- Two-hour stair wall: 90-minute door\n- One-hour stair wall: 60-minute door\n- One-hour wall between two uses: 45-minute door\n- Corridor wall of one hour or half an hour: 20-minute door\n\nSo \"one-hour wall\" is not enough to choose a door. You must also know what the wall is for."
+      },
+      {
+        "heading": "Keep it closed and complete",
+        "markdown": "A fire door is tested as a set, with its frame and hardware. It carries a label. It must latch, and close by itself. A wedge defeats all of that. If a door has to stay open, use a holder that lets go when smoke is detected.\n\nThe wall counts too. A [[fire-barrier]], such as a stair wall or a wall between uses, runs from the floor to the floor or roof above. It does not stop at the ceiling tiles. A rated corridor wall may stop at a ceiling in some cases. One is where the ceiling and the floor above it are rated together for at least as long as the wall.\n\nOrdinary glass in a rated wall is a hole in it. Rated glass exists, but the code limits where it can go and how large it can be. Check that before you draw a glass wall."
+      }
+    ],
+    "picture": {
+      "caption": "A wall that stops at the ceiling leaves a path for fire and smoke that nobody sees from the room.",
+      "exhibit": {
+        "file": "exhibits/guided-sc25-wall.svg",
+        "width": 680,
+        "height": 340,
+        "alt": "Two sections through a wall between two rooms. On the left, the wall stops at the ceiling tiles, and an arrow shows fire and smoke passing over it into the next room. On the right, the wall runs through the ceiling to the floor above, and the arrow stops at the wall."
+      }
+    },
+    "example": {
+      "situation": "A three-story building has a hardware store on the ground floor and apartments on the two floors above. NFPA 13 sprinklers cover the whole building. Two exit stairs connect all three floors. The corridor on each apartment floor serves 24 people. The builder has a good price for 20-minute doors and wants to use them everywhere. Where can they go?",
+      "steps": [
+        {
+          "do": "Stair walls: each stair connects three stories, so its walls need one hour.",
+          "why": "Two hours start at four stories."
+        },
+        {
+          "do": "Stair doors: a one-hour stair needs 60-minute doors.",
+          "why": "The 20-minute door is not allowed here. The stairs are the way out for everybody upstairs."
+        },
+        {
+          "do": "Store and apartments: with NFPA 13 sprinklers, the separation is one hour. A door in such a wall needs 45 minutes.",
+          "why": "The code treats shops and homes as a pair that needs separating. The floor between them needs the rating as well."
+        },
+        {
+          "do": "Apartment corridor: 24 people is more than 10, and there are sprinklers. The walls need half an hour.",
+          "why": "Sleeping people react more slowly, so homes get a rating even with sprinklers."
+        },
+        {
+          "do": "Corridor doors: 20 minutes.",
+          "why": "Here the builder's doors are right, as long as they have the label, the latch and the closer."
+        }
+      ],
+      "result": "The 20-minute doors can go only in the apartment corridors. The stairs need 60-minute doors, and any door between the store and the apartments needs 45 minutes."
+    },
+    "tryIt": {
+      "problem": "A dental office takes a floor in a five-story building without sprinklers. The corridor serves 60 people, and two exit stairs connect all five stories. Here is the contractor's list.\n\n1. Office doors to the corridor: 20-minute, with label, latch and closer.\n2. Stair door on this floor: 60-minute, with label, latch and closer.\n3. A window of ordinary glass from the waiting room to the corridor.\n4. The stair door without its closer, because \"it squeaks all day\".\n\nWhich items are correct? What would you change?",
+      "hints": [
+        "Is the corridor wall rated? Look at the number of people and the sprinklers.",
+        "How many stories does each stair connect? What does that mean for the wall, and then for the door?",
+        "What does ordinary glass do to a rated wall?"
+      ],
+      "solution": [
+        "**Item 1.** The corridor serves more than 30 people and there are no sprinklers. The walls need one hour and the doors 20 minutes. Correct.",
+        "**Item 2.** Each stair connects five stories, so its walls need two hours. The door must be 90-minute.",
+        "**Item 3.** Not allowed. Use rated glass that the code accepts for a one-hour corridor wall, or leave the window out.",
+        "**Item 4.** Not allowed. A fire door has to close by itself. Have the closer repaired or replaced. If the door must stand open in the day, a holder that lets go when smoke is detected is another possibility."
+      ],
+      "answer": "Only item 1 is correct. The stair door must be 90-minute. The window needs rated glass or must go, and the closer stays."
+    },
+    "exam": {
+      "tested": "You may be asked which door fits a given wall, whether a wall needs a rating, or which part of a detail breaks the protection.",
+      "clues": [
+        "\"connects four stories\": a two-hour stair, so a 90-minute door.",
+        "\"serving 28 occupants\" of an office corridor: not above 30, so no corridor rating.",
+        "\"suspended ceiling\": check whether the wall continues above it.",
+        "\"held open\": look for a release by smoke detection."
+      ],
+      "trap": "Giving the door the same number as the wall. Look the pair up. It depends on the purpose of the wall as well as on its hours.",
+      "memorize": "The order: what the wall is for, its rating, then the door and glass. Also the four parts of a fire door: label, frame, latch and closer.",
+      "lookUp": "All the numbers. Door ratings are in Table 716.1(2), corridors in Table 1020.2, exit stairs in Section 1023.2 and separated uses in Table 508.4. CIDQ lists these chapters as supplied."
+    },
+    "takeaways": [
+      "The door rating depends on what the wall is for, as well as on its hours.",
+      "A fire door needs its label, latch and closer, and nobody may wedge it open.",
+      "A fire barrier must run to the floor or roof above, not only to the ceiling."
+    ],
+    "simpler": "Imagine carrying water in a bucket. The bucket is made of thick steel. Then someone drills a small hole in the side. It does not matter how thick the steel is. The water leaves through the hole.\n\nA rated wall is the bucket. A plain glass door is a hole. A wedge under the fire door is a hole. A gap above the ceiling is a hole that nobody can see from the room.\n\nSo do not only ask, \"How strong is the wall?\" Walk along it and look for holes. Look at the doors, at the glass, and above the ceiling. The weakest place decides how long the wall holds.",
+    "another": {
+      "situation": "An old climbing gym on one floor has no sprinklers. The owner wants a laundry room of 140 square feet for towels. The manager asks for an opening without a door, so that staff can roll towel bins in and out.",
+      "steps": [
+        {
+          "do": "Check the room: laundry rooms over 100 square feet are on the list of rooms with more risk.",
+          "why": "Dryers, lint and piles of cloth can start and feed a fire."
+        },
+        {
+          "do": "Look at the two choices: one-hour walls, or sprinklers for the room.",
+          "why": "The code lets you choose here. In a hospital you could not."
+        },
+        {
+          "do": "With one-hour walls, plan a rated door that closes by itself.",
+          "why": "An open doorway is a hole in the wall."
+        },
+        {
+          "do": "With sprinklers, plan walls that resist smoke, and still plan a door that closes.",
+          "why": "Sprinklers fight the fire, but smoke can still move into the gym."
+        },
+        {
+          "do": "Offer a wider door that the bins can push open and that closes by itself.",
+          "why": "The bins get through, and the opening is closed again after each trip."
+        }
+      ],
+      "result": "Whichever way the gym chooses, the door stays. The extra width gives the manager what the bins need."
+    },
+    "checkQuestionIds": [
+      "SC-5501",
+      "SC-5502",
+      "SC-5503"
+    ],
+    "laterCheckIds": [
+      "SC-5504",
+      "SC-5505",
+      "SC-5506"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1023.2",
+        "statement": "Interior exit stairs need 2-hour enclosures where they connect four or more stories and 1-hour enclosures where they connect fewer",
+        "confirmedIn": "2021 IBC, first printing, p. 10-36",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1020.2",
+        "statement": "Corridors: A, B, E, F, M, S and U serving more than 30 need 1 hour without sprinklers and none with NFPA 13, and none in a Group B space that needs only one means of egress (exception 4); R serving more than 10 needs 1/2 hour with NFPA 13 or 13R",
+        "confirmedIn": "2021 IBC, first printing, p. 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 508.4",
+        "statement": "Between R and A, E, B, F-1, M or S-1: 1 hour with NFPA 13 sprinklers, 2 hours without",
+        "confirmedIn": "2021 IBC, first printing, p. 5-13",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 509.1 and 509.4.2",
+        "statement": "Laundry rooms over 100 sq ft need 1 hour or sprinklers outside Group I-2; with sprinklers alone, walls resist smoke and doors close by themselves or on smoke detection",
+        "confirmedIn": "2021 IBC, first printing, p. 5-14 to 5-15",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 716.1(2)",
+        "statement": "Door ratings: 1 1/2 hours in 2-hour stairs and fire barriers, 1 hour in 1-hour exit stairs and shafts, 3/4 hour in other 1-hour fire barriers, 1/3 hour in 1-hour and 1/2-hour corridor walls",
+        "confirmedIn": "2021 IBC, first printing, p. 7-25 to 7-26",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "707.5 and 708.4",
+        "statement": "A fire barrier runs from the floor to the underside of the floor or roof deck above, through concealed spaces such as above a suspended ceiling. A fire partition, such as a rated corridor wall, may instead stop at a floor/ceiling or roof/ceiling assembly with at least its own rating",
+        "confirmedIn": "2021 IBC, first printing, p. 7-12 to 7-14",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "716.2.6 and 716.2.9",
+        "statement": "Fire doors latch, are self- or automatic-closing, and carry a label",
+        "confirmedIn": "2021 IBC, first printing, p. 7-27 to 7-30",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 707.5, 707.6 and 708, printed pages 7-12 to 7-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 716.1(2) and section 716.2, printed pages 7-25 to 7-30",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Tables 508.4 and 509.1, printed pages 5-13 to 5-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1020.2 and section 1023.2, printed pages 10-34 and 10-36",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "224-228",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "242-243",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "247-253",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

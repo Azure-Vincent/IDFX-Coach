@@ -1,0 +1,204 @@
+[
+  {
+    "id": "L-SC.1.3",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "title": "How people read a space",
+    "minutes": 9,
+    "why": "An astronomy club builds a new lobby with a tall ceiling, white walls and even, bright light. Members walk in and keep their voices low. Nobody sits down. They ask for \"cozier sofas,\" and the club buys them. The sofas stay empty, because the furniture was never the problem.",
+    "bigIdea": "The height, the edges and the light of a space shape how it feels. Check them before you blame the furniture.",
+    "newTerms": [
+      "enclosure"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SC.1.2",
+        "reason": "It shows how to name one problem and change its cause."
+      },
+      {
+        "lessonId": "L-PD.3.3",
+        "reason": "It explains how color behaves. Here color is one of several tools."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Read the ceiling first",
+        "markdown": "People measure a room against their own bodies. A ceiling near head height makes a space seem small and close. A high one makes it seem large and more public. Even a modest change in height can mark out a place or lead people in a direction.\n\nWe also compare one space with the last one. A tall hall can seem taller when you enter it through a low space. So you can make a room feel larger by treating what comes before it.\n\nKeep the limits in mind. In the 2021 International Building Code (IBC), ceilings along the way out must be at least 7 feet 6 inches high, with some exceptions."
+      },
+      {
+        "heading": "Then read the edges",
+        "markdown": "Walls, screens, tall seats and level changes all create [[enclosure]]. It is a matter of degree. A half-height bookcase marks an edge, but it does not stop sound.\n\nPeople like to claim a place and to choose how close others come. With a solid back and a clear edge, a seat is often easier to claim. A chair in the middle of a wide floor has neither. But too much enclosure can feel confining, so think about how long people stay, and whether they came to meet others."
+      },
+      {
+        "heading": "Then read the light",
+        "markdown": "Light can shape a space as well as show it.\n\n- **Direct light** makes highlights and shadows, and it can make a space look smaller or more intimate. Shield it: give the lamp a shade or cover that hides the bulb.\n- **Indirect light** bounces off a surface first. It is soft and relaxed, but dull if it is the only light."
+      },
+      {
+        "heading": "Use color and texture to adjust",
+        "markdown": "These change how large a space *seems*. They do not change its size.\n\n- Light, cool colors open a space up. Dark, warm ones close it in.\n- A dark ceiling seems lower, and a light one seems higher.\n- Put a deep, warm color on the far wall, and a long room seems shorter.\n- Heavy texture makes surfaces seem closer.\n\nThese are tendencies, not laws. People from different places and backgrounds respond in different ways."
+      },
+      {
+        "heading": "Make the signals agree",
+        "markdown": "Each sense tells people what sort of place this is. If a quiet reading corner has a flashing sign above it, the signals conflict. So ask what people should do there. Then set height, edges, light, color and sound to give the same message."
+      }
+    ],
+    "picture": {
+      "caption": "A section shows what a plan hides. The lower ceiling marks the place to stop.",
+      "exhibit": {
+        "file": "exhibits/guided-sc13-bay.svg",
+        "width": 700,
+        "height": 310,
+        "alt": "Section across the corridor of the mediation center. On the left, a person walks in the corridor under a 10-foot ceiling. On the right, a bay opens off the corridor. Its ceiling is lower, at 8 feet. A person sits there on a bench against the back wall, beside a small wall light."
+      }
+    },
+    "example": {
+      "situation": "A mediation center helps people settle disputes. A corridor 60 feet long leads to its meeting rooms. It has a 10-foot ceiling, pale walls, a bright white end wall and one row of even ceiling lights. Visitors say, \"I am tense before I even sit down.\" The center wants them calm before they sit down together. The corridor width and ceiling height meet the code. What do you change?",
+      "steps": [
+        {
+          "do": "Name what visitors should feel and do: arrive calm, and pause if they need to.",
+          "why": "The goal decides which signals are wrong. In a train station, a fast, clear corridor would be right."
+        },
+        {
+          "do": "Read the space. The height is fine. Nothing marks a place along the way, and the light is the same from end to end.",
+          "why": "Such a long, even walk gives people nothing to look at and nowhere to stop."
+        },
+        {
+          "do": "Hang a large painting on the end wall and light it.",
+          "why": "People walk toward something, and the walk no longer looks endless."
+        },
+        {
+          "do": "Form two bays with a bench, beyond the required width. Lower the ceiling to 8 feet over each and light it from the side.",
+          "why": "A small change in height marks a place to stop. At 8 feet, the ceiling is still above the 7 foot 6 inch minimum."
+        },
+        {
+          "do": "Add sound-absorbing panels in the bays.",
+          "why": "A place that looks calm but echoes would send two different messages."
+        }
+      ],
+      "result": "The corridor keeps its length and its width. It now reads as a short walk with two places to pause. You changed the ceiling, the light and the sound, so that they all say one thing."
+    },
+    "tryIt": {
+      "problem": "A mushroom growers' cooperative has a tasting nook at one end of a large hall. The hall has a 16-foot ceiling and bright, even light. A gallery, which is a raised walkway, runs along one side wall, and its underside is 9 feet above the floor. The nook stands in the open, far from that wall, with four chairs and a table. Visitors taste standing up and leave in two minutes. The growers want them to sit and talk for twenty minutes. The nook is not on the way out.\n\nA member suggests painting the hall ceiling white. Would that help? Name three changes that would, one each for the height, the edges and the light.",
+      "hints": [
+        "What does a white ceiling do to the height that people feel? Is that the direction you want?",
+        "Sit in one of the four chairs in your mind. What is behind you? What is above you?",
+        "The light is the same everywhere. What sort of light makes a place look smaller and more intimate?"
+      ],
+      "solution": [
+        "**The white ceiling.** It would make a tall hall seem taller. The nook needs the opposite.",
+        "**Height.** Move the nook under the gallery. There it has a 9-foot ceiling, and nothing new has to be built overhead.",
+        "**Edges.** Put high-backed seats against the side wall. People get a solid back and still see the hall.",
+        "**Light.** Hang a shielded fixture low over the table, and keep it separate from the hall lighting."
+      ],
+      "answer": "No, a white ceiling would push the space the wrong way. Move the nook under the gallery, put the seats against the wall, and light the table directly. Then every signal says \"stay\"."
+    },
+    "exam": {
+      "tested": "You may be asked how to make a space feel larger, smaller, calmer or more private. You may also be given a plan or section and asked which place would suit an activity.",
+      "clues": [
+        "\"intimate\" or \"cozy\": lower, more enclosed, direct shielded light.",
+        "\"open\" or \"spacious\": higher, fewer edges, light and cool colors.",
+        "\"seems\" or \"appears\": color, light and texture can do it.",
+        "\"echoes\" or \"noisy\": check whether sound fights the look."
+      ],
+      "trap": "Changing the furniture when the height, the edges or the light is the cause.",
+      "memorize": "What height, edges, light, color and texture each tend to do, and in which direction.",
+      "lookUp": "The minimum ceiling height along the way out, in IBC Section 1003.2. It is in the chapter on the way out, which the code calls means of egress. Read its exceptions too. How a space feels is not in the code text."
+    },
+    "takeaways": [
+      "Read a space in order: height, edges, light. Then look at the furniture.",
+      "Color, light and texture change how big a space seems, not how big it is.",
+      "Make every signal say the same thing, sound included."
+    ],
+    "simpler": "Watch where people sit in a park. Few choose the middle of the lawn. They sit under a tree, against a wall, or beside a hedge.\n\nThe tree gives them a roof. The wall gives them a back. The hedge gives them an edge. They can still see everyone, and nobody can come up behind them.\n\nIndoors, you make the tree, the wall and the hedge yourself. A lowered ceiling is the tree. A high-backed bench is the wall. A row of plants is the hedge.\n\nFor a parade you want the open lawn instead. So first ask what people have come to do, and then decide how much shelter to give them.",
+    "another": {
+      "situation": "A bedroom in a converted loft has a 14-foot ceiling, white on every surface. The owner sleeps badly and says the room feels \"like a gallery.\" The ceiling cannot be lowered. The owner thinks a bigger bed would fill the space.",
+      "steps": [
+        {
+          "do": "Read the space. It is tall, evenly bright and has no edges near the bed.",
+          "why": "A larger bed leaves all three as they are."
+        },
+        {
+          "do": "Paint the ceiling a deeper color, and bring that color down to about 9 feet on the walls.",
+          "why": "A dark ceiling seems lower. The real height does not change."
+        },
+        {
+          "do": "Put a tall, padded headboard behind the bed.",
+          "why": "It gives a solid back and an edge close to the body. It also softens sound."
+        },
+        {
+          "do": "Replace the bright ceiling lights with shielded lamps beside the bed.",
+          "why": "Small pools of light make a large room seem smaller at night."
+        }
+      ],
+      "result": "The room is still 14 feet high, but it no longer feels that way. When you cannot move a surface, change how people see it."
+    },
+    "checkQuestionIds": [
+      "SC-4301",
+      "SC-4302",
+      "SC-4303"
+    ],
+    "laterCheckIds": [
+      "SC-4304",
+      "SC-4305",
+      "SC-4306"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1003.2",
+        "statement": "The ceiling along a means of egress is at least 7 ft 6 in. above the finished floor, with listed exceptions such as certain sloped ceilings, dwelling units and allowed projections",
+        "confirmedIn": "2021 IBC, first printing, p. 10-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Components of Interior Design; Lighting and Color",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 2, Effect of Color on Spatial Perception; Texture; Scale",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 1, Cue Inconsistency and Cooperation of the Senses; Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 2.2, 4.8 to 4.9 and 5.32"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1003.2, printed page 10-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

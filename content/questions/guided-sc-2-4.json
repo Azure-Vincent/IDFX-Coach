@@ -1,0 +1,413 @@
+[
+  {
+    "id": "SC-5401",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "You are checking the travel distance in a map archive. Which line do you measure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The straight line from the farthest point to the nearest exit",
+        "rationale": "People cannot walk through shelves and walls, so this line is too short."
+      },
+      {
+        "id": "b",
+        "text": "The walking path from the farthest point to the nearest exit",
+        "rationale": "Right. Follow the path that people can use, around everything that stands in the way."
+      },
+      {
+        "id": "c",
+        "text": "The walking path from the middle of the room to the nearest exit",
+        "rationale": "People at the farthest point are the ones at risk, so start there."
+      },
+      {
+        "id": "d",
+        "text": "The walking path from the first exit to the second one",
+        "rationale": "This tells you about the exits and nothing about the walk to reach one."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The rule protects the person who is worst placed. Begin at the farthest point and measure the walk that this person really has.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1017.2 and 1017.3",
+        "statement": "Exit access travel distance: A, E, F-1, M and S-1 200 ft without sprinklers and 250 ft with; R 250 ft with NFPA 13 or 13R, and 200 ft only for R-3 and R-4 with NFPA 13D; B 200 and 300 (300 needs 903.3.1.1). Measured from the most remote point along the natural, unobstructed path to the entrance of the nearest exit, open stairs included",
+        "confirmedIn": "2021 IBC, first printing, p. 10-32",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1017.2 and section 1017.3, printed page 10-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5402",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A mahjong parlor on a second floor has an occupant load of 200. Two stairs share the people equally. The building has sprinklers throughout and an emergency voice alarm. What is the least width that each stair may have?",
+    "answer": {
+      "value": 44,
+      "unit": "inches",
+      "rounding": "a whole number",
+      "tolerance": 0
+    },
+    "explanation": "With sprinklers and a voice alarm, the factor for stairs is 0.2 inches. The sum gives 20 inches for each stair. But a stair that serves 50 people or more must be at least 44 inches wide, and the larger number decides.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.3.1 and 1005.3.2",
+        "statement": "Required capacity is occupant load times 0.3 in. for stairs and 0.2 in. for other parts; 0.2 and 0.15 only with sprinklers to 903.3.1.1 or 903.3.1.2 and an emergency voice/alarm system, and not in Groups H and I-2",
+        "confirmedIn": "2021 IBC, first printing, p. 10-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1010.1.1, 1011.2 and Table 1020.3",
+        "statement": "Least widths: door opening 32 in. clear; stair 44 in., or 36 in. where it serves fewer than 50; corridor 44 in. in general, 36 in. where it serves fewer than 50, wider for some school and health care corridors",
+        "confirmedIn": "2021 IBC, first printing, p. 10-13, 10-22, 10-34",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.3 to 1005.5, printed pages 10-4 to 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1010.1.1 and 1011.2 and Table 1020.3, printed pages 10-13, 10-22 and 10-34",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "steps": [
+      "200 × 0.2 = 40 inches for both stairs together",
+      "40 ÷ 2 = 20 inches for each stair",
+      "The least width of a stair for 50 people or more is 44 inches",
+      "44 is larger than 20, so each stair needs 44 inches"
+    ],
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5403",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A language lab is a business use in a building without sprinklers. Its two doors are wide enough. From the farthest desk, the walk to the nearest door is 225 feet, along one long aisle.\n\nWhich change solves the problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Make both doors 12 inches wider, so that people get through faster",
+        "rationale": "The doors already pass. The walk to them would still be 225 feet."
+      },
+      {
+        "id": "b",
+        "text": "Take out some desks, so that fewer people have to use the doors",
+        "rationale": "Fewer people need less width. The person at the farthest desk still walks 225 feet."
+      },
+      {
+        "id": "c",
+        "text": "Add exit signs along the aisle, so that nobody hesitates on the way",
+        "rationale": "Signs help people to find the exit, but they do not bring it closer."
+      },
+      {
+        "id": "d",
+        "text": "Add an exit near the far end, so that the walk drops below 200 feet",
+        "rationale": "Right. The limit is 200 feet here, and only a nearer exit or a shorter path can meet it."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Width passes and distance fails, so the cure must shorten the walk. For a business without sprinklers, the limit is 200 feet.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1017.2 and 1017.3",
+        "statement": "Exit access travel distance: A, E, F-1, M and S-1 200 ft without sprinklers and 250 ft with; R 250 ft with NFPA 13 or 13R, and 200 ft only for R-3 and R-4 with NFPA 13D; B 200 and 300 (300 needs 903.3.1.1). Measured from the most remote point along the natural, unobstructed path to the entrance of the nearest exit, open stairs included",
+        "confirmedIn": "2021 IBC, first printing, p. 10-32",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1017.2 and section 1017.3, printed page 10-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5404",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A textile outlet is a mercantile use. NFPA 13 sprinklers cover the whole building. Fixed racks, not drawn, leave only the aisles that the lines follow. The lines show the walk from four points to the nearest exit. Check the travel distance only. Select the point from which the walk is too long.",
+    "exhibit": {
+      "file": "exhibits/guided-sc24-outlet.svg",
+      "width": 700,
+      "height": 480,
+      "alt": "Plan of a textile store, 240 by 160 feet, with three exits in the bottom wall. A block of fitting rooms and offices stands against the right wall. Fixed racks, not drawn, leave only the aisles that the lines follow. A line shows the walk from each of four points to its nearest exit. Point A, top left: 22 feet and 150 feet to exit 1. Point B, top middle: 125, 42 and 15 feet to exit 1. Point C, top right, above the fitting rooms: 115, 135, 17 and 10 feet to exit 2. Point D, right, below the fitting rooms: 55 feet to exit 3.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Point A",
+          "shape": {
+            "x": 34.8,
+            "y": 37.5,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "22 + 150 = 172 feet to exit 1. It is under 250 feet."
+        },
+        {
+          "id": "B",
+          "label": "Point B",
+          "shape": {
+            "x": 213.2,
+            "y": 63.0,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "125 + 42 + 15 = 182 feet to exit 1. It is under 250 feet."
+        },
+        {
+          "id": "C",
+          "label": "Point C",
+          "shape": {
+            "x": 621.2,
+            "y": 50.2,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "Right. 115 + 135 + 17 + 10 = 277 feet, because the racks and fitting rooms block the direct way."
+        },
+        {
+          "id": "D",
+          "label": "Point D",
+          "shape": {
+            "x": 608.5,
+            "y": 279.8,
+            "w": 36,
+            "h": 36
+          },
+          "rationale": "55 feet straight down to exit 3. It is under 250 feet."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "With sprinklers throughout, the limit for a mercantile use is 250 feet. Add the parts of each walk. Only the walk from point C is longer, at 277 feet.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1017.2 and 1017.3",
+        "statement": "Exit access travel distance: A, E, F-1, M and S-1 200 ft without sprinklers and 250 ft with; R 250 ft with NFPA 13 or 13R, and 200 ft only for R-3 and R-4 with NFPA 13D; B 200 and 300 (300 needs 903.3.1.1). Measured from the most remote point along the natural, unobstructed path to the entrance of the nearest exit, open stairs included",
+        "confirmedIn": "2021 IBC, first printing, p. 10-32",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1017.2 and section 1017.3, printed page 10-32",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5405",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A debate society has a hall on the ground floor for 380 people. The building has sprinklers, but no emergency voice alarm. How much clear width do all the exit doors need together?",
+    "answer": {
+      "value": 76,
+      "unit": "inches",
+      "rounding": "a whole number",
+      "tolerance": 0
+    },
+    "explanation": "Doors use 0.2 inches per person: 380 × 0.2 = 76 inches. The smaller factor of 0.15 would give 57, but it needs a voice alarm as well as sprinklers.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.3.1 and 1005.3.2",
+        "statement": "Required capacity is occupant load times 0.3 in. for stairs and 0.2 in. for other parts; 0.2 and 0.15 only with sprinklers to 903.3.1.1 or 903.3.1.2 and an emergency voice/alarm system, and not in Groups H and I-2",
+        "confirmedIn": "2021 IBC, first printing, p. 10-4",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.3 to 1005.5, printed pages 10-4 to 10-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "steps": [
+      "Doors use 0.2 inches per person",
+      "No voice alarm, so the smaller factor is not allowed",
+      "380 × 0.2 = 76 inches"
+    ],
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5406",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A tool library will hold 160 people in one hall on the ground floor. It has one door, 34 inches clear. The owner says, \"160 people need 32 inches, and we have 34. So one door is enough.\"\n\nWhat is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sum is right, but more than 49 people need two ways out, set well apart",
+        "rationale": "Right. Capacity is one test. The number of exits and the distance between them are others."
+      },
+      {
+        "id": "b",
+        "text": "The sum is right, and so is the owner, because the door is wide enough",
+        "rationale": "The door can carry the people, but if a fire blocks it, nobody gets out."
+      },
+      {
+        "id": "c",
+        "text": "The sum is wrong, because doors need 0.3 inches for each person",
+        "rationale": "0.3 is the factor for stairs. The owner used the right one for doors."
+      },
+      {
+        "id": "d",
+        "text": "The sum is right, but the door must be 44 inches wide for this many people",
+        "rationale": "44 inches is the least width for many corridors and stairs, not for a door."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "160 × 0.2 = 32 inches, so the sum is correct. But the last lesson's test comes first: count the people, then find the number of exits and how far apart they must be.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.3.1 and 1005.3.2",
+        "statement": "Required capacity is occupant load times 0.3 in. for stairs and 0.2 in. for other parts; 0.2 and 0.15 only with sprinklers to 903.3.1.1 or 903.3.1.2 and an emergency voice/alarm system, and not in Groups H and I-2",
+        "confirmedIn": "2021 IBC, first printing, p. 10-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "More than 49 people in an A, B, E, F or M space need two exits or exit access doorways",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.3 to 1005.5, printed pages 10-4 to 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

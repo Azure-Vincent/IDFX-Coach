@@ -1,0 +1,442 @@
+[
+  {
+    "id": "SC-5301",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "You are planning a meeting room in a fishing lodge. Which two facts tell you whether the 2021 IBC asks for a second way out of the room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of people, and how far they walk before they have a choice",
+        "rationale": "Right. If either one goes over its limit in the table, the room needs a second way out."
+      },
+      {
+        "id": "b",
+        "text": "The floor area of the room, and the number of doors that it already has",
+        "rationale": "Area helps you to find the number of people, but the table does not use it. Existing doors show what there is, not what is needed."
+      },
+      {
+        "id": "c",
+        "text": "The width of the first door, and the direction in which it opens",
+        "rationale": "A wide door serves more people, but it is still one door that one fire can block."
+      },
+      {
+        "id": "d",
+        "text": "The height of the room, and how quickly smoke would fill it",
+        "rationale": "It sounds sensible, but the table for the number of exits does not use it."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "There are two separate reasons for a second way out: too many people, or too long a walk with only one choice. Check both.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1006.2.1 and Table 1006.2.1",
+        "statement": "Two exits or exit access doorways are needed where the occupant load or the common path of egress travel exceeds the table: 49 people in A, B, E, F, M and U, 29 in S, 20 in R-2, R-3 and R-4, 10 in I and R-1. A space for 501 to 1,000 needs three, more than 1,000 needs four",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5 to 10-6",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1006.2.1 and 1007.1 to 1007.1.2, Tables 1006.2.1 and 1006.3.3, printed pages 10-5 to 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5302",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A backgammon hall, set with tables and chairs, is a rectangle, 108 feet by 45 feet, with an occupant load of 324. NFPA 13 sprinklers cover the whole building. Two exits are required. What is the least distance allowed between them, in a straight line?",
+    "answer": {
+      "value": 39,
+      "unit": "feet",
+      "rounding": "a whole number",
+      "tolerance": 0
+    },
+    "explanation": "The diagonal is 117 feet. With approved sprinklers in the whole building, the exits must be at least one-third of it apart: 39 feet. Half would be 58.5 feet, which applies without those sprinklers.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1",
+        "statement": "Two required exits or exit access doorways are at least one-half of the maximum overall diagonal apart, in a straight line; one-third where the building is sprinklered throughout to 903.3.1.1 or 903.3.1.2; exit stairs joined by a 1-hour corridor are measured along the corridor",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1006.2.1 and 1007.1 to 1007.1.2, Tables 1006.2.1 and 1006.3.3, printed pages 10-5 to 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "steps": [
+      "Diagonal: √(108² + 45²) = √13,689 = 117 feet",
+      "Whole building has NFPA 13 sprinklers, so use one-third",
+      "117 ÷ 3 = 39 feet"
+    ],
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5303",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "These four rooms in a quilting guild hall are used for classes for adults. Treat them as business use. There are no sprinklers. Select the room whose doors must change.",
+    "exhibit": {
+      "file": "exhibits/guided-sc23-rooms.svg",
+      "width": 700,
+      "height": 600,
+      "alt": "Plans of four separate rooms. Room 1 is 44 by 33 feet, for 73 people, with two doors 34 feet apart. Room 2 is 24 by 18 feet, for 22 people, with one door. Room 3 is 52 by 39 feet, for 102 people, with two doors 28 feet apart. Room 4 is 42 by 40 feet, for 84 people, with two doors 31 feet apart.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Room 1",
+          "shape": {
+            "x": 78.0,
+            "y": 83.6,
+            "w": 211.2,
+            "h": 158.4
+          },
+          "rationale": "The diagonal is 55 feet and the doors are 34 feet apart. Half is 27.5, so it passes."
+        },
+        {
+          "id": "2",
+          "label": "Room 2",
+          "shape": {
+            "x": 456.0,
+            "y": 155.6,
+            "w": 115.19999999999999,
+            "h": 86.39999999999999
+          },
+          "rationale": "22 people are fewer than 50, and the walk to the door is short. One door is enough."
+        },
+        {
+          "id": "3",
+          "label": "Room 3",
+          "shape": {
+            "x": 58.8,
+            "y": 344.8,
+            "w": 249.6,
+            "h": 187.2
+          },
+          "rationale": "Right. The diagonal is 65 feet, so the doors need 32.5 feet. They have only 28."
+        },
+        {
+          "id": "4",
+          "label": "Room 4",
+          "shape": {
+            "x": 412.8,
+            "y": 340.0,
+            "w": 201.6,
+            "h": 192.0
+          },
+          "rationale": "The diagonal is 58 feet and the doors are 31 feet apart. Half is 29, so it passes."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Room 3 has 102 people, so it needs two ways out. Its diagonal is √(52² + 39²) = 65 feet and half of that is 32.5 feet, but its doors are 28 feet apart.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1006.2.1 and Table 1006.2.1",
+        "statement": "Two exits or exit access doorways are needed where the occupant load or the common path of egress travel exceeds the table: 49 people in A, B, E, F, M and U, 29 in S, 20 in R-2, R-3 and R-4, 10 in I and R-1. A space for 501 to 1,000 needs three, more than 1,000 needs four",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5 to 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1",
+        "statement": "Two required exits or exit access doorways are at least one-half of the maximum overall diagonal apart, in a straight line; one-third where the building is sprinklered throughout to 903.3.1.1 or 903.3.1.2; exit stairs joined by a 1-hour corridor are measured along the corridor",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1006.2.1 and 1007.1 to 1007.1.2, Tables 1006.2.1 and 1006.3.3, printed pages 10-5 to 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5304",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A magicians' society needs a second way out of its show room. Every room around it has its own door to the outside, and all the new doors would be far enough from door 1. Select the room that the second way out can go through.",
+    "exhibit": {
+      "file": "exhibits/guided-sc23-routes.svg",
+      "width": 700,
+      "height": 500,
+      "alt": "Plan of a show room for 75 people, with a room on each side. Door 1 is at the lower right and leads to the entrance. Left: a prop workshop that can be locked. Above: a kitchen. Right: a lounge for show guests, with a clear path to the outside. Below: costume storage. Each of the four rooms has a door from the show room and another door to the outside. The corners of the plan belong to neighbors.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Prop workshop",
+          "shape": {
+            "x": 43,
+            "y": 153,
+            "w": 174,
+            "h": 194
+          },
+          "rationale": "Someone can lock this room, so the way out can fail when it is needed."
+        },
+        {
+          "id": "2",
+          "label": "Kitchen",
+          "shape": {
+            "x": 223,
+            "y": 33,
+            "w": 254,
+            "h": 114
+          },
+          "rationale": "The way out may not pass through a kitchen here."
+        },
+        {
+          "id": "3",
+          "label": "Lounge",
+          "shape": {
+            "x": 483,
+            "y": 153,
+            "w": 174,
+            "h": 194
+          },
+          "rationale": "Right. The lounge serves the show room, and the path through it to the outside is clear."
+        },
+        {
+          "id": "4",
+          "label": "Costume storage",
+          "shape": {
+            "x": 223,
+            "y": 353,
+            "w": 144,
+            "h": 114
+          },
+          "rationale": "The way out may not pass through a storage room."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Distance is one test. The other is where the door leads. Storage rooms, kitchens and rooms that can be locked do not count. A room that serves the show room, with a clear path, does.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1016.2",
+        "statement": "Egress may pass through an adjoining room only where it is accessory and the path is discernible, and not through a room that can be locked, a kitchen, storage room or closet, with listed exceptions",
+        "confirmedIn": "2021 IBC, first printing, p. 10-31",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1016.2, printed page 10-31",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5305",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "One floor of a co-working building is open plan. Its diagonal is 120 feet, and it needs two exits. Its two exit stairs are 48 feet apart in a straight line. A report says that this floor has NFPA 13 sprinklers, but the two floors below have none.\n\nIs the distance between the stairs enough?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, because one-third of the diagonal is 40 feet, and the floor has sprinklers",
+        "rationale": "One-third applies only where the sprinklers cover the whole building."
+      },
+      {
+        "id": "b",
+        "text": "Yes, because any two separate exit stairs count as far enough apart",
+        "rationale": "The code sets a distance. Two stairs side by side could be blocked by one fire."
+      },
+      {
+        "id": "c",
+        "text": "No, because half the diagonal is 60 feet, and two floors have no sprinklers",
+        "rationale": "Right. The smaller distance is not allowed here, so 48 feet is too short."
+      },
+      {
+        "id": "d",
+        "text": "No, because the stairs must be as far apart as the full diagonal of the floor",
+        "rationale": "The rule asks for half of the diagonal, not all of it."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Ask what the sprinklers cover before you use a limit that depends on them. Two floors have none, so the building is not covered throughout. Half of 120 feet is 60 feet.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1",
+        "statement": "Two required exits or exit access doorways are at least one-half of the maximum overall diagonal apart, in a straight line; one-third where the building is sprinklered throughout to 903.3.1.1 or 903.3.1.2; exit stairs joined by a 1-hour corridor are measured along the corridor",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1006.2.1 and 1007.1 to 1007.1.2, Tables 1006.2.1 and 1006.3.3, printed pages 10-5 to 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5306",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A sign language school for adults has two classrooms side by side, for 44 people each. Each is 24 feet by 36 feet and has one door. The owner wants a folding wall between them, so that they can become one room of 48 by 36 feet for 88 people. The building has no sprinklers.\n\nWhere should the two doors go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Next to each other at the folding wall, so that both groups can find them",
+        "rationale": "One fire near the folding wall would block both doors."
+      },
+      {
+        "id": "b",
+        "text": "At least 30 feet apart, measured across the two rooms together",
+        "rationale": "Right. The open room has a diagonal of 60 feet, so half is 30 feet."
+      },
+      {
+        "id": "c",
+        "text": "At least 20 feet apart, because the rooms have two doors between them",
+        "rationale": "20 feet is one-third of the diagonal. It needs sprinklers in the whole building."
+      },
+      {
+        "id": "d",
+        "text": "Anywhere, because each classroom has fewer than 50 people",
+        "rationale": "It is true only while the wall is closed. Open, the room holds 88 people."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Check the room in its largest form. 88 people need two ways out, and the diagonal of 48 by 36 feet is 60 feet. Half of it is 30 feet.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1006.2.1 and Table 1006.2.1",
+        "statement": "Two exits or exit access doorways are needed where the occupant load or the common path of egress travel exceeds the table: 49 people in A, B, E, F, M and U, 29 in S, 20 in R-2, R-3 and R-4, 10 in I and R-1. A space for 501 to 1,000 needs three, more than 1,000 needs four",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5 to 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1007.1.1",
+        "statement": "Two required exits or exit access doorways are at least one-half of the maximum overall diagonal apart, in a straight line; one-third where the building is sprinklered throughout to 903.3.1.1 or 903.3.1.2; exit stairs joined by a 1-hour corridor are measured along the corridor",
+        "confirmedIn": "2021 IBC, first printing, p. 10-8",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1006.2.1 and 1007.1 to 1007.1.2, Tables 1006.2.1 and 1006.3.3, printed pages 10-5 to 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

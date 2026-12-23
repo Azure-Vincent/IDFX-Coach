@@ -1,0 +1,559 @@
+[
+  {
+    "id": "SC-5101",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A travel bookshop will add an event room. You are about to work out how wide its exit doors must be. Which earlier answer does this step depend on?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The fire test rating of the carpet in the event room",
+        "rationale": "Finishes come later, and door width does not depend on them."
+      },
+      {
+        "id": "b",
+        "text": "The number of toilets that the shop must provide",
+        "rationale": "Toilets also depend on the number of people, but they do not set the door width."
+      },
+      {
+        "id": "c",
+        "text": "The number of people that the code counts for the room",
+        "rationale": "Right. The width must serve the people who leave through the doors, so you need the number first."
+      },
+      {
+        "id": "d",
+        "text": "The type of glass in the wall between the shop and the room",
+        "rationale": "Glass belongs to the later question about what holds back fire."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Work out who must get out before you decide how. The occupant load comes from the use and size of the room, and the exit checks are based on it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5102",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A piano showroom with a small recital room is starting a code review. Put these four tasks in order. Place the first task on box 1.",
+    "exhibit": {
+      "file": "exhibits/guided-sc21-steps.svg",
+      "width": 700,
+      "height": 328,
+      "alt": "Four numbered boxes, each with an empty space for a task. Box 1: Do this first. Box 2: Do this second. Box 3: Do this third. Box 4: Do this last.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1",
+          "shape": {
+            "x": 35,
+            "y": 96,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The codes and editions decide which tables you open for everything else."
+        },
+        {
+          "id": "2",
+          "label": "Box 2",
+          "shape": {
+            "x": 375,
+            "y": 96,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The use of each room decides how its people are counted, and so what the exits must do."
+        },
+        {
+          "id": "3",
+          "label": "Box 3",
+          "shape": {
+            "x": 35,
+            "y": 250,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The exits serve the people, and the use of the room decides how those are counted."
+        },
+        {
+          "id": "4",
+          "label": "Box 4",
+          "shape": {
+            "x": 375,
+            "y": 250,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "You need to know where the exits and their walls are before you choose their doors."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Choose rated doors"
+        },
+        {
+          "id": "b",
+          "label": "Classify each use"
+        },
+        {
+          "id": "c",
+          "label": "Find the adopted codes"
+        },
+        {
+          "id": "d",
+          "label": "Size the exits"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "2",
+        "c": "1",
+        "d": "3"
+      }
+    },
+    "explanation": "Each task needs the one before it: the rules, then the use, then the exits, then the doors in the walls that protect them.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5103",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "You have checked the plan of a cooking supply shop where 90 people may gather for demonstrations. Now the owner wants to replace the two doors to the street with one very wide door. The use, the seats and the building stay the same. What should you check again first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The use of the shop, and the number of people it can hold",
+        "rationale": "Neither has changed. A different door does not alter what people do there or how much space they have."
+      },
+      {
+        "id": "b",
+        "text": "The number of exits, and the distance between them",
+        "rationale": "Right. One door, however wide, is one way out. This is the first link that the change touches."
+      },
+      {
+        "id": "c",
+        "text": "The codes that the city has adopted for this project",
+        "rationale": "The project changed and the city did not. The first question still has the same answer."
+      },
+      {
+        "id": "d",
+        "text": "The rating of the glass in the new door and its wall",
+        "rationale": "It may matter, but it comes later. First ask whether one door is enough."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Find the first link that the change touches. The rules, the use, the people and the building are the same. The exits are not, so start there and work forward.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5104",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A stained glass studio is on the third floor. The landlord says, \"I think there are sprinklers, at least in the lobby.\" You are about to lay out the exits. What is the best next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the limits for a building with sprinklers, as the lobby has them",
+        "rationale": "Sprinklers in one lobby do not earn limits that ask for a system throughout the building."
+      },
+      {
+        "id": "b",
+        "text": "Lay out the exits and add a note that sprinklers must be confirmed",
+        "rationale": "The layout may have to change completely. The note does not reduce that risk."
+      },
+      {
+        "id": "c",
+        "text": "Leave the exits to the contractor, who will see the pipes on site",
+        "rationale": "By then the walls are built. The answer is needed while the plan can still move."
+      },
+      {
+        "id": "d",
+        "text": "Find out what the system covers and which standard it follows",
+        "rationale": "Right. Several exit limits depend on this fact, so settle it before you draw."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Sprinklers belong to the third question, and the exits to the fourth. An unsure answer early in the chain makes every later answer unsure.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "514-515",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 903.2.1.3 and 303.1.1, printed pages 9-3 and 3-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 28, Coordination of Code Requirements",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6, and section 1007.1.1, printed page 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5105",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "Four pieces of news arrive while a tile showroom is being designed. For each one, place the first part of the code review that must be opened again.",
+    "exhibit": {
+      "file": "exhibits/guided-sc21-news.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. News 1: The site turns out to lie in the next town, which has its own building code. News 2: The stock room will become a classroom for home repair courses. News 3: The sprinklers do not cover the back half of the building. News 4: A new pipe makes the only route to one exit 8 inches narrower.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "News 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Another town may have adopted another code or edition, and made its own changes."
+        },
+        {
+          "id": "2",
+          "label": "News 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A class brings a new activity and a new number of people."
+        },
+        {
+          "id": "3",
+          "label": "News 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "This changes the limits, but not the use or the number of people."
+        },
+        {
+          "id": "4",
+          "label": "News 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The number of people is the same. Only the width of the way out has changed."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Exits"
+        },
+        {
+          "id": "b",
+          "label": "Adopted rules"
+        },
+        {
+          "id": "c",
+          "label": "Building facts"
+        },
+        {
+          "id": "d",
+          "label": "Use and people"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "1",
+        "c": "3",
+        "d": "2"
+      }
+    },
+    "explanation": "Ask which link in the chain each piece of news touches first. Everything before that link stays, and everything after it gets checked.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "139-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "514-515",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 903.2.1.3 and 303.1.1, printed pages 9-3 and 3-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 28, Coordination of Code Requirements",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6, and section 1007.1.1, printed page 10-8",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-5106",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A harp maker has two schemes for a workshop with a concert room. The owner prefers scheme A. It meets all the agreed goals, but it has one way out. Scheme B meets most of the goals and has two. Nobody has worked out how many people the concert room could hold.\n\nWhat should you do before the owner chooses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Work out the people and exits for both schemes, then compare them again",
+        "rationale": "Right. A scheme that cannot be approved is not a real choice, so test both on the same points."
+      },
+      {
+        "id": "b",
+        "text": "Let the owner choose scheme A, and look at the exits in the next phase",
+        "rationale": "If the room needs two exits, the approved scheme has to be drawn again."
+      },
+      {
+        "id": "c",
+        "text": "Recommend scheme B, because two ways out are always safer than one",
+        "rationale": "It may be true, but nobody has checked how many exits are needed, or whether B places them well."
+      },
+      {
+        "id": "d",
+        "text": "Ask the code official which of the two schemes the owner should build",
+        "rationale": "An official can confirm how the code applies. Choosing the design is your task and the owner's."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Judge both options on the same agreed points. Meeting the code is one of them. The number of people and exits can move walls, so check them before the choice.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "113-114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "499-503",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 903.2.1.3 and 303.1.1, printed pages 9-3 and 3-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

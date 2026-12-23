@@ -1,0 +1,263 @@
+[
+  {
+    "id": "L-SC.2.6",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "Accessibility and hazards in a scheme",
+    "minutes": 10,
+    "why": "A bus museum cafe looks perfect in plan. The aisles are wide, and the spaces where a wheelchair turns are large enough. On opening day, a visitor who is blind walks into a display case that sticks out at chest height. Another trips on a brass strip between two floors. The noise sends a family with an anxious child back outside. The plan showed none of this.",
+    "bigIdea": "A plan shows widths. Ask separately about heights, floors, sound and air.",
+    "newTerms": [
+      "protruding-object"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.1.8",
+        "reason": "It gives the space for turning and for doors. Here you look for what a floor plan does not show."
+      },
+      {
+        "lessonId": "L-PD.1.4",
+        "reason": "It explains universal design, which goes further than the legal minimum."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Walk through the plan",
+        "markdown": "Most problems in this lesson are cheap to fix on paper and expensive to fix later. So take an imaginary walk through your scheme, and ask four questions on the way. The numbers below are from the 2010 ADA Standards.\n\nStart with the path itself. It must be at least **36 inches** wide when people and chairs are in place."
+      },
+      {
+        "heading": "1. What is at body height?",
+        "markdown": "A person who is blind may use a cane to find things near the floor. The cane passes under a cabinet that hangs on a wall. Such a [[protruding-object]] is a danger.\n\nIf its edge is more than 27 and up to 80 inches above the floor, it may stick out only **4 inches** into the path. To fix it, set it into the wall, lower its edge to 27 inches or less, or put a panel below it that a cane can find. Headroom must be at least **80 inches**.\n\nLook at counters too. For someone who pulls up beside it, a service counter needs a part at least 36 inches long and no higher than 36 inches."
+      },
+      {
+        "heading": "2. What is under the feet?",
+        "markdown": "Where two floors meet, look at the height of the edge.\n\n- Up to ¼ inch: it may be a straight edge.\n- More than ¼ and up to ½ inch: slope the edge.\n- More than ½ inch: you need a ramp.\n\nA floor must be firm, stable and slip resistant. Think of water at the door and near sinks. Avoid loose mats, which can slide and trip people. A floor that contrasts with the wall helps people with low vision to see the shape of the room."
+      },
+      {
+        "heading": "3. What can people hear and breathe?",
+        "markdown": "Hard surfaces make a noisy room. That is hard for people with hearing loss, and for many people with cognitive or mental health difficulties. Offer a quieter place, away from the entrance and machines. Paints, glues and some furniture can give off [[vocs]], which may harm health. Choose low-emitting products and plan ventilation."
+      },
+      {
+        "heading": "4. Who has a choice?",
+        "markdown": "Offer different seats: some with arms, some wider, some with space beside them for a wheelchair. Put them among the others, so that nobody feels singled out. Keep each row in one style, because a mixed row can confuse people with low vision. A single restroom marked for everyone serves a parent with a child, a person with a helper, and people of any gender.\n\nMuch of this is [[universal-design]], so no code asks for all of it. The legal minimum comes first."
+      }
+    ],
+    "picture": {
+      "caption": "The cane finds what is near the floor. A panel below the cabinet turns a hidden hazard into one that the cane can find.",
+      "exhibit": {
+        "file": "exhibits/guided-sc26-cane.svg",
+        "width": 620,
+        "height": 310,
+        "alt": "Two side views of a wall cabinet above a floor. The cabinet is 12 inches deep and its bottom edge is 44 inches above the floor. On the left, a cane sweeps the floor and passes under the cabinet. On the right, a panel fills the space under the cabinet down to the floor, and the cane touches the panel."
+      }
+    },
+    "example": {
+      "situation": "A county library plans a maker room. The sketch shows a main path 48 inches wide between two workbenches. The finish notes say \"tool cabinets on the corridor wall, bottom edge 44 inches, 12 inches deep\" and \"service counter 42 inches high.\" The two floors, tile and carpet, meet with an edge of ⅜ inch.",
+      "steps": [
+        {
+          "do": "Check the path as it will be used. People on stools take up 14 inches of it: 48 − 14 = 34 inches.",
+          "why": "An accessible route needs 36 inches. The drawing leaves out the people. Move the benches apart by 2 inches or more. The building code may ask for more if many people leave this way."
+        },
+        {
+          "do": "Check the cabinets: 44 inches is between 27 and 80, and 12 inches is more than 4.",
+          "why": "A cane would pass under them. Set them into the wall, or put a panel below them."
+        },
+        {
+          "do": "Check the counter: 42 inches is more than 36.",
+          "why": "People who sit cannot use it well. Lower a part at least 36 inches long."
+        },
+        {
+          "do": "Check the floor edge: ⅜ inch is more than ¼ and less than ½.",
+          "why": "It needs a sloped edge. A straight one can catch a foot or a small wheel."
+        },
+        {
+          "do": "Ask about sound and air: saws, glue and hard walls are planned.",
+          "why": "Add surfaces that absorb sound, ventilation for the glue, and a quiet table outside the room."
+        }
+      ],
+      "result": "The sketch had enough width on paper and still had four problems with the ADA Standards. You found them by asking about use, height and floors. Sound and air came next, as good practice."
+    },
+    "tryIt": {
+      "problem": "Review this sketch for a genealogy center, where people study old family records.\n\n- The path between the study tables is 40 inches wide, with all the chairs in use.\n- A brochure rack hangs in the hall. Its bottom edge is 34 inches above the floor, and it is 9 inches deep.\n- A brass strip between wood and carpet is ⅝ inch high.\n- The help desk is 36 inches high for its whole length of 8 feet.\n- All the seats are heavy benches in one loud, open hall.\n\nWhich items must change under the 2010 ADA Standards? Which one is a good change that the numbers in this lesson do not ask for?",
+      "hints": [
+        "For the rack, compare two numbers: the height of its edge, and how far it sticks out.",
+        "For the strip, find which of the three sizes it belongs to.",
+        "Is there an item that breaks no number, but still leaves some visitors out?"
+      ],
+      "solution": [
+        "**Path:** 40 inches is more than 36, with the chairs in use. It passes.",
+        "**Rack:** its edge is between 27 and 80 inches, and it sticks out 9 inches. It must change.",
+        "**Strip:** ⅝ inch is more than ½, so a sloped edge is not enough. Bring the two floors to the same level, or use a ramp.",
+        "**Help desk:** no part is higher than 36 inches, and it is long enough. It passes.",
+        "**Seats and noise:** none of our numbers is broken. Offer some chairs with arms, a wider seat and a quiet corner."
+      ],
+      "answer": "The rack and the brass strip must change. A mix of seats and a quiet corner is a good change that goes further than those numbers."
+    },
+    "exam": {
+      "tested": "You may get a sketch, a section or a list of finishes and be asked for the hazard, or for the best way to remove it. You may also be asked which scheme serves the most people.",
+      "clues": [
+        "A height between 27 and 80 inches: check how far the object sticks out.",
+        "\"between two floor finishes\": check the edge.",
+        "\"wet\", \"entrance\" or \"kitchen\": think of slipping.",
+        "\"overwhelmed\" or \"hard to hear\": think of sound and a quiet place."
+      ],
+      "trap": "Adding a warning sign or a bright color instead of removing the hazard. A person who is blind will not see the sign.",
+      "memorize": "The four questions: body height, floor, sound and air, choice. The numbers 4, 27 and 80 inches for objects, and ¼ and ½ inch for floor edges.",
+      "lookUp": "CIDQ says that it supplies parts of the A117.1 accessibility standard, 2017 edition. Its numbers can differ from the ADA values here. In new buildings, for example, it asks for larger turning spaces (see L-SP.1.8). Use the text you are given."
+    },
+    "takeaways": [
+      "A plan hides heights, floor edges, sound and air. Ask about each one.",
+      "Between 27 and 80 inches above the floor, an object may stick out only 4 inches.",
+      "Remove a hazard first. A warning is not a cure."
+    ],
+    "simpler": "Try this in your own home. Walk through a room with your eyes closed and your hands down. Go slowly. What do you hit first? It is often not a wall. It is the open cabinet door, the shelf corner or the edge of the rug.\n\nNow sit on a low chair. What can you reach? Which counter is at your chin?\n\nThen stand still and listen. Which noise would tire you after three hours?\n\nA floor plan is a view from the ceiling. Nobody lives there. These small tests bring you back to the floor, where people walk, sit, reach and listen.",
+    "another": {
+      "situation": "A pottery school's plan meets every number in this lesson. The four sinks are the same: 34 inches high, at the far end of the room. The only tables stand beside the kiln fan, which runs all day. The owner says, \"We meet the numbers, so we are done.\" Then a trial class shows that tall students bend over the sinks, and that two students go home with headaches.",
+      "steps": [
+        {
+          "do": "Agree about the numbers, and then ask who struggles in the trial class.",
+          "why": "The minimum is met. The behavior shows that the room still does not work for some people."
+        },
+        {
+          "do": "Raise two of the four sinks for people who stand. Leave two at 34 inches.",
+          "why": "Students can choose the height that suits their body, and people who sit still have two sinks."
+        },
+        {
+          "do": "Move one table to a corner away from the fan, and put a sound-absorbing screen beside it.",
+          "why": "People who are sensitive to noise, or who hear badly, get a calmer place to work."
+        },
+        {
+          "do": "Ask for a quieter fan, and check that it takes the kiln fumes outside.",
+          "why": "Treat the source of the noise and the air as well as the place where people sit."
+        }
+      ],
+      "result": "The room has the same number of sinks and tables. Now students can choose a height and a level of noise, and nobody has to ask for special treatment."
+    },
+    "checkQuestionIds": [
+      "SC-5601",
+      "SC-5602",
+      "SC-5603"
+    ],
+    "laterCheckIds": [
+      "SC-5604",
+      "SC-5605",
+      "SC-5606"
+    ],
+    "codeRefs": [
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "403.5.1",
+        "statement": "An accessible route is at least 36 in. wide",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "307.2 and 307.4",
+        "statement": "Objects with leading edges more than 27 in. and up to 80 in. above the floor stick out 4 in. at most into a circulation path (handrails 4 1/2 in.). Headroom is at least 80 in.",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "303.2 to 303.4",
+        "statement": "A change in level up to 1/4 in. may be vertical. Between 1/4 and 1/2 in. it is beveled, not steeper than 1:2. Above 1/2 in. it is ramped",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "904.4",
+        "statement": "A service counter has a part at least 36 in. long and at most 36 in. high for a parallel approach, or at least 30 in. long and at most 36 in. high with knee and toe space for a forward approach",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "ADA Standards for Accessible Design",
+        "edition": "2010",
+        "section": "302.1",
+        "statement": "Floor surfaces are stable, firm and slip resistant",
+        "confirmedIn": "https://www.access-board.gov/ada/",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 3: Protruding Objects (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-protruding-objects/",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 2010 (US Access Board)",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23",
+        "page": "sections 302, 303, 307, 403.5.1 and 904.4"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9 to 13, 41 and 80 to 85"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "51",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "318-319",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Volatile Organic Compounds' Impact on Indoor Air Quality (US EPA)",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, complete series, Booklet 6 (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-23",
+        "page": "Booklet 6, printed pages 14 to 15"
+      },
+      {
+        "id": "WEB",
+        "title": "ICC A117.1-2017, Accessible and Usable Buildings and Facilities, publisher's sample pages (International Code Council)",
+        "url": "https://shop.iccsafe.org/media/wysiwyg/material/9033S17-Sample.pdf",
+        "openedOn": "2026-12-23",
+        "page": "section 304, printed pages 10 to 11"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

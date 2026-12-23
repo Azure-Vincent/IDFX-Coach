@@ -1,0 +1,242 @@
+[
+  {
+    "id": "L-SC.2.4",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.2",
+    "title": "How wide, and how far to walk?",
+    "minutes": 12,
+    "why": "A bingo hall for 400 people has two very wide doors, far more than the code asks for. The owner is proud of them. But the players in the back corner walk 270 feet around tables, a stage and a snack bar to reach the nearest one. The hall has sprinklers, and even so the limit is 250 feet. It passes the first test and fails the second, and wider doors will not help.",
+    "bigIdea": "Width and distance are two separate tests. Passing one tells you nothing about the other.",
+    "newTerms": [
+      "clear-width",
+      "travel-distance"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SC.2.3",
+        "reason": "It decides how many exits you need and how far apart. Now you check whether they are wide and near enough."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Test one: width",
+        "markdown": "If the ways out are too narrow, people wait in a line while the fire grows. So each person adds a little to the [[clear-width|clear width]] that you need. Multiply the occupant load by:\n\n- **0.3 inches** for stairs\n- **0.2 inches** for doors, corridors and other level parts.\n\nStairs need more because people move more slowly on them. The 2021 IBC allows smaller factors, 0.2 for stairs and 0.15 for the rest, only if a building has **both** approved sprinklers and an emergency voice alarm. They are not allowed in hospitals and similar care (I-2) or in high-hazard uses (H).\n\nThe sum gives the total for all exits together. Then share it out. If any one exit is lost, the others must still give at least half of the total."
+      },
+      {
+        "heading": "Then compare with the smallest size",
+        "markdown": "Each part also has a least width, however few people use it.\n\n- **Door:** 32 inches clear.\n- **Stair:** 44 inches, or 36 if it serves fewer than 50 people. Without sprinklers, a stair on an accessible way out needs 48 inches between its handrails.\n- **Corridor:** 44 inches in most cases, or 36 if it serves fewer than 50. Some school and health care corridors must be wider, so check the table.\n\nUse the **larger** of the two answers.\n\nWithout sprinklers, many exit stairs from upper floors also need an **area of refuge**. This is a protected place where people who cannot use the stairs wait for help."
+      },
+      {
+        "heading": "Test two: distance",
+        "markdown": "[[travel-distance|Travel distance]] asks how far people walk before they reach an exit. An exit is a door to the outside, or a door into a protected exit stair. Start at the farthest point. Follow the path that people can walk, around walls and furniture, to the nearest exit. An open stair is not an exit, so count the walk on the stair too.\n\nThe limits in Table 1017.2 include:\n\n- **Assembly, educational and mercantile:** 200 feet without sprinklers, 250 with them.\n- **Apartments and hotels:** 250 feet. They need sprinklers.\n- **Business:** 200 feet without, 300 with.\n\nOther uses have their own rows. \"With\" means approved sprinklers throughout the building. For business, they must follow NFPA 13."
+      },
+      {
+        "heading": "Match the cure to the problem",
+        "markdown": "Too narrow? Add width, or add an exit. Too far? Shorten the path, or put an exit closer. A wider door does not make the walk any shorter."
+      }
+    ],
+    "picture": {
+      "caption": "The thick line is the walk that counts: 80 + 110 + 45 + 5 = 240 feet. The straight line does not count.",
+      "exhibit": {
+        "file": "exhibits/guided-sc24-walk.svg",
+        "width": 700,
+        "height": 450,
+        "alt": "Plan of an open office for 320 people, with two exit stairs in the top wall. A block of meeting rooms runs from the middle to the right wall. From a desk in the lower right corner, a thick line shows the walk: 80 feet to the left, 110 feet up past the meeting rooms, 45 feet right, and 5 feet up to stair 2. A dashed straight line from the desk to stair 2 is 120 feet. Rows of desks, not drawn, leave no shorter way to stair 2 than the thick line."
+      }
+    },
+    "example": {
+      "situation": "The drawing shows an office floor where people take phone calls. The use is business, and the occupant load is 320. There are no sprinklers. There are two exit stairs, each 60 inches wide, and each stair door is 34 inches clear. A new block of meeting rooms is planned. Rows of desks, not drawn, fill the rest of the floor. They leave no shorter way from the farthest desk to stair 2 than the thick line. Does the floor pass both tests?",
+      "steps": [
+        {
+          "do": "Doors: 320 × 0.2 = 64 inches in total. The plan has 2 × 34 = 68.",
+          "why": "The doors pass the capacity test. Each one is also wider than the least 32 inches."
+        },
+        {
+          "do": "Stairs: 320 × 0.3 = 96 inches in total. The plan has 2 × 60 = 120.",
+          "why": "The stairs pass, and each is wider than the least 44 inches. Handrails take a few inches on each side of the 60, and each stair still leaves the 48 inches that an accessible way out needs here."
+        },
+        {
+          "do": "Take one stair away: 60 inches are left. Half of 96 is 48.",
+          "why": "The remaining stair still gives at least half. The same check works for the doors: 34 is more than 32."
+        },
+        {
+          "do": "Walk from the farthest desk: 80 + 110 + 45 + 5 = 240 feet.",
+          "why": "Measure the real path along the aisles, not the straight line of 120 feet."
+        },
+        {
+          "do": "Compare: 240 is more than 200 feet.",
+          "why": "The floor fails the distance test, although the stairs and doors are wide enough."
+        },
+        {
+          "do": "Split the meeting rooms, so that an aisle leads straight up to stair 2: 35 + 115 = 150 feet.",
+          "why": "Now the walk is shorter. The aisle also gives people in that corner a second way to go, which the common path rule needs (see the last lesson)."
+        }
+      ],
+      "result": "The widths pass and the distance fails. The cure is an aisle through the meeting rooms, and not a wider stair."
+    },
+    "tryIt": {
+      "problem": "A domino club has one large room on the ground floor for 220 players. The use is assembly, and there are no sprinklers. Two doors lead straight outside. Door A is 34 inches clear and door B is 30 inches clear. From the farthest table, a player walks 60 feet along the wall, 95 feet across the room and 55 feet to the nearest door.\n\nCheck the width and the distance. What would you change?",
+      "hints": [
+        "For the width, which factor do you use for doors?",
+        "After the total, look at each door by itself. What is the least clear width?",
+        "Add the parts of the walk. Which limit applies to assembly without sprinklers?"
+      ],
+      "solution": [
+        "**Total width.** 220 × 0.2 = 44 inches. The doors give 34 + 30 = 64, which is enough.",
+        "**Lose one door.** Half of 44 is 22 inches. Either door gives more than that.",
+        "**Each door.** Door B is 30 inches clear, and the least is 32. It fails.",
+        "**Distance.** 60 + 95 + 55 = 210 feet. The limit is 200, so it fails.",
+        "**Changes.** Replace door B with one that is at least 32 inches clear. Open a more direct aisle between the tables, so that the walk is 200 feet or less. A new exit nearer to the farthest table would also work."
+      ],
+      "answer": "The total width is enough, but door B is too narrow by itself. The walk of 210 feet is too long. Fit a wider door B and open a more direct aisle."
+    },
+    "exam": {
+      "tested": "You may need to calculate the width for a number of people, or decide if a walk is too long. You may get a plan that passes one test and fails the other.",
+      "clues": [
+        "\"stair\": use 0.3. \"Door\" or \"corridor\": use 0.2.",
+        "\"voice alarm\": it matters only together with approved sprinklers.",
+        "\"least width\": compare your sum with the smallest size allowed.",
+        "\"most remote point\": the travel distance starts there."
+      ],
+      "trap": "Giving the result of the multiplication as the answer. If it is smaller than the least width for a door or stair, the least width is the answer.",
+      "memorize": "The order: multiply, share between the exits, take one away, compare with the least width. Then walk the path.",
+      "lookUp": "The factors (Section 1005.3), the least widths (1010, 1011 and 1020) and the travel distances (Table 1017.2). They are in the 2021 IBC text that CIDQ says it supplies."
+    },
+    "takeaways": [
+      "Use 0.3 inches per person for stairs and 0.2 for doors and corridors.",
+      "Compare your sum with the least width, and use the larger one.",
+      "Measure travel distance along the real path to the nearest exit."
+    ],
+    "simpler": "Think of emptying a bathtub. A wide drain empties it faster. That is width.\n\nNow think of a toy boat at the far end of the tub. It has to float all the way to the drain. A wider drain does not bring the drain any closer. That is distance.\n\nYou need both. A wide drain in the wrong place leaves the boat with a long trip. A near drain that is too small leaves everyone waiting.\n\nSo ask two questions. Can all the people get through at once? And how long is the trip for the person who is farthest away? Answer them one at a time.",
+    "another": {
+      "situation": "A two-story bookshop has 48 people upstairs. The use is mercantile, and NFPA 13 sprinklers cover the building. Two open stairs lead down to the sales floor. From the farthest shelf upstairs, a customer walks 90 feet to a stair, 22 feet along the stair, and 95 feet to the nearest street door.",
+      "steps": [
+        {
+          "do": "Decide where the exit is: it is the nearest street door.",
+          "why": "The stairs are open, with no protected enclosure. People are still walking toward an exit while they are on them."
+        },
+        {
+          "do": "Add the whole walk: 90 + 22 + 95 = 207 feet.",
+          "why": "If you stop at the top of the stair, you leave out more than half of the walk."
+        },
+        {
+          "do": "Compare: 207 is less than 250 feet.",
+          "why": "The limit with sprinklers applies, because they cover the whole building."
+        },
+        {
+          "do": "Check the stairs: 48 × 0.3 = 14.4 inches, but the least width is 36 inches.",
+          "why": "Even if one stair took everybody, the sum is only 14.4. They serve fewer than 50 people, so the least width decides."
+        }
+      ],
+      "result": "The shop passes, thanks to the sprinklers. Without them the limit is 200 feet, and one of the exits would have to be closer."
+    },
+    "editionNote": "The Codes Guidebook (page 204) starts the walk 1 foot from the wall and keeps 1 foot from corners. The 2021 IBC sets no such allowance. It says to follow the natural path from the most remote point.",
+    "checkQuestionIds": [
+      "SC-5401",
+      "SC-5402",
+      "SC-5403"
+    ],
+    "laterCheckIds": [
+      "SC-5404",
+      "SC-5405",
+      "SC-5406"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.3.1 and 1005.3.2",
+        "statement": "Required capacity is occupant load times 0.3 in. for stairs and 0.2 in. for other parts; 0.2 and 0.15 only with sprinklers to 903.3.1.1 or 903.3.1.2 and an emergency voice/alarm system, and not in Groups H and I-2",
+        "confirmedIn": "2021 IBC, first printing, p. 10-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.5",
+        "statement": "Losing any one exit may not leave less than 50 percent of the required capacity or width",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1010.1.1, 1011.2 and Table 1020.3",
+        "statement": "Least widths: door opening 32 in. clear; stair 44 in., or 36 in. where it serves fewer than 50; corridor 44 in. in general, 36 in. where it serves fewer than 50, wider for some school and health care corridors",
+        "confirmedIn": "2021 IBC, first printing, p. 10-13, 10-22, 10-34",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1017.2 and 1017.3",
+        "statement": "Exit access travel distance: A, E, F-1, M and S-1 200 ft without sprinklers and 250 ft with; R 250 ft with NFPA 13 or 13R, and 200 ft only for R-3 and R-4 with NFPA 13D; B 200 and 300 (300 needs 903.3.1.1). Measured from the most remote point along the natural, unobstructed path to the entrance of the nearest exit, open stairs included",
+        "confirmedIn": "2021 IBC, first printing, p. 10-32",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1009.3.2 and 1009.3.3",
+        "statement": "Stairs on an accessible means of egress are at least 48 in. clear between handrails and have or reach an area of refuge; neither is required in buildings sprinklered throughout to 903.3.1.1 or 903.3.1.2, among other exceptions",
+        "confirmedIn": "2021 IBC, first printing, p. 10-10",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.3 to 1005.5, printed pages 10-4 to 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1010.1.1 and 1011.2 and Table 1020.3, printed pages 10-13, 10-22 and 10-34",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1017.2 and section 1017.3, printed page 10-32",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "184-198",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "201-206",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1009.3.2 and 1009.3.3, printed page 10-10",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

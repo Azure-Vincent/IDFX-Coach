@@ -1,0 +1,501 @@
+[
+  {
+    "id": "SC-4501",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "At a corridor junction in an orthopedic clinic, a new sign will say \"Casting Room\" with an arrow to the left. What kind of sign is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An identification sign, because it names a room",
+        "rationale": "It names a room that is somewhere else. An identification sign stands at the room itself."
+      },
+      {
+        "id": "b",
+        "text": "An informational sign, because it tells patients what is here",
+        "rationale": "It covers one destination. Informational signs give an overview, like a directory."
+      },
+      {
+        "id": "c",
+        "text": "A directional sign, because it points to another place",
+        "rationale": "Right. The arrow tells patients how to reach a room from here."
+      },
+      {
+        "id": "d",
+        "text": "A regulatory sign, because patients must follow it",
+        "rationale": "It gives help and not a rule. Patients may walk any way they like."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Ask what question the sign answers. \"Which way to casting?\" is a question about direction.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-2 to 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 55 to 56 and 72 to 73"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4502",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A public maker space has ordered four signs. Read each one and decide what job it does. Place the kind of sign on each.",
+    "exhibit": {
+      "file": "exhibits/guided-sc15-kinds.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Sign 1: \"Clay, floor 1. Metal, floor 2. Print, floor 1. Wood, floor 2.\" It will hang inside the front door. Sign 2: \"Metal, past the kiln room.\" It will hang where the corridor splits. Sign 3: \"Metal Studio.\" It will hang on the wall beside a door. Sign 4: \"Eye protection beyond this point.\" It will hang at a gate.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Sign 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It gives the overview of the whole building and points nowhere."
+        },
+        {
+          "id": "2",
+          "label": "Sign 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It tells people how to reach a place that is somewhere else."
+        },
+        {
+          "id": "3",
+          "label": "Sign 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It names the place where it hangs."
+        },
+        {
+          "id": "4",
+          "label": "Sign 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It gives a safety rule, at the place where the rule starts."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Regulatory"
+        },
+        {
+          "id": "b",
+          "label": "Identification"
+        },
+        {
+          "id": "c",
+          "label": "Directional"
+        },
+        {
+          "id": "d",
+          "label": "Informational"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "3",
+        "c": "2",
+        "d": "1"
+      }
+    },
+    "explanation": "Ask which question each sign answers: What is here? Which way? Is this it? May I? The word \"Metal\" is on three signs, but each one does a different job.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-2 to 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 55 to 56 and 72 to 73"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4503",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A dance school's costume store has four signs. Which one does the most to help a first-time visitor who has reached the only junction and must turn left or right?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A directory of all 30 rooms in the building, sorted by floor",
+        "rationale": "It is an overview in the wrong place. The visitor must read 30 lines to find one turn."
+      },
+      {
+        "id": "b",
+        "text": "Three names under a left arrow and two under a right arrow",
+        "rationale": "Right. It is short, it groups the names by direction, and it answers the question at the junction."
+      },
+      {
+        "id": "c",
+        "text": "A sign with \"Costumes\" in large raised letters and braille",
+        "rationale": "That suits the store's own door. At the junction it seems to say that the store is here."
+      },
+      {
+        "id": "d",
+        "text": "A sign with twelve names, each with its own arrow, in random order",
+        "rationale": "Twelve messages are more than most people read, and separate arrows make it harder."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "At a junction the visitor needs a direction and little else. A few names grouped under each arrow can be read while walking.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-2 to 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 55 to 56 and 72 to 73"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4504",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A sign list for a bus company's offices has four mistakes. Place the best correction on each one.",
+    "exhibit": {
+      "file": "exhibits/guided-sc15-mistakes.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Entry 1: Junction, floor 1: \"Payroll\". No arrow. Payroll is around the corner. Entry 2: Restroom: flat printed letters on the wall beside the door. Entry 3: Junction, floor 2: 17 places on one sign. Entry 4: Lobby: \"No entry\". The rule is for a repair pit two corridors away.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Entry 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Without an arrow, the sign seems to say that this is Payroll."
+        },
+        {
+          "id": "2",
+          "label": "Entry 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It names a permanent room, so it needs raised letters and braille."
+        },
+        {
+          "id": "3",
+          "label": "Entry 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "People stop reading long before 17 names."
+        },
+        {
+          "id": "4",
+          "label": "Entry 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A rule belongs where it applies. In the lobby it would confuse everyone."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Add an arrow"
+        },
+        {
+          "id": "b",
+          "label": "Cut the list"
+        },
+        {
+          "id": "c",
+          "label": "Move it"
+        },
+        {
+          "id": "d",
+          "label": "Make it tactile"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "1",
+        "b": "3",
+        "c": "4",
+        "d": "2"
+      }
+    },
+    "explanation": "Check each entry for its job, its place and its length. The first lacks a direction, the second cannot be read by touch, the third is too long, and the fourth stands in the wrong place.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-2 to 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (Centre for Excellence in Universal Design, Ireland)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 55 to 56 and 72 to 73"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 7: Signs (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4505",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "later_check",
+    "stem": "A legal aid center plans four signs. Under the 2010 ADA Standards, which one may be flat print, with no raised letters and no braille?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Interview Rooms\", with an arrow, at the corridor corner",
+        "rationale": "Right. It gives a direction. It must be easy to read by eye, but it does not have to be tactile."
+      },
+      {
+        "id": "b",
+        "text": "\"Room 12\", the only sign on the wall beside that room",
+        "rationale": "A room number names a permanent room, so people must be able to read it by touch."
+      },
+      {
+        "id": "c",
+        "text": "\"Women's Restroom\", on the wall beside the restroom door",
+        "rationale": "A restroom is a permanent room, so the sign with its name must be tactile."
+      },
+      {
+        "id": "d",
+        "text": "\"Law Library\", the only sign beside the library door",
+        "rationale": "It is the only name of a permanent room, so it needs raised letters and braille."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The test is what the sign says. The name or number of a permanent room must be tactile. A direction to a place somewhere else does not.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 7: Signs (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-7-signs/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4506",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A fish auction hall has a visitor gallery upstairs. Good arrows lead visitors to the stairs and the elevator, and both reach the same landing. There they see two doors that look the same. One leads to the gallery and one to the auction office. Many open the wrong door.\n\nThe team can make one change. Which one is best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A directory of the whole building on the upstairs landing",
+        "rationale": "It lists every room. Visitors would still not know which of the two doors is which."
+      },
+      {
+        "id": "b",
+        "text": "A second arrow on the ground floor",
+        "rationale": "Visitors already find the way up. The mistake happens on the landing."
+      },
+      {
+        "id": "c",
+        "text": "A \"Staff only\" sign inside the auction office",
+        "rationale": "People would read the rule after they had opened the wrong door."
+      },
+      {
+        "id": "d",
+        "text": "A \"Visitor Gallery\" sign on the wall beside its door",
+        "rationale": "Right. An identification sign names the place at the point where visitors must choose."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "First find the decision point: the landing with two doors. Then choose the kind of sign. Visitors have arrived, so they need the name of the place and not another arrow.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 11, Signage and Wayfinding",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-2 to 9-2-8"
+      },
+      {
+        "id": "WEB",
+        "title": "VA Signage Design Guide, Section 9, Interior Signs (US Department of Veterans Affairs)",
+        "url": "https://www.wbdg.org/FFC/VA/VASIGN/signage09_2021.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 9-2-1 to 9-2-2"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

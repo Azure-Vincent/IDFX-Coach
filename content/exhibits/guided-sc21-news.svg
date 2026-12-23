@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="370" fill="#fff"/>
+<rect x="20" y="20" width="320" height="155" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="48" font-weight="600" font-size="16">News 1</text>
+<text x="35" y="69">The site turns out to lie in the next</text>
+<text x="35" y="90">town, which has its own building code.</text>
+<rect x="35" y="117" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="20" width="320" height="155" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="375" y="48" font-weight="600" font-size="16">News 2</text>
+<text x="375" y="69">The stock room will become a classroom</text>
+<text x="375" y="90">for home repair courses.</text>
+<rect x="375" y="117" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="195" width="320" height="155" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="223" font-weight="600" font-size="16">News 3</text>
+<text x="35" y="244">The sprinklers do not cover the back</text>
+<text x="35" y="265">half of the building.</text>
+<rect x="35" y="292" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="195" width="320" height="155" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="375" y="223" font-weight="600" font-size="16">News 4</text>
+<text x="375" y="244">A new pipe makes the only route to one</text>
+<text x="375" y="265">exit 8 inches narrower.</text>
+<rect x="375" y="292" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

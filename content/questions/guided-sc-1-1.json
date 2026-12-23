@@ -1,0 +1,408 @@
+[
+  {
+    "id": "SC-4101",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "You are writing criteria for a new perfume counter. The goals are approved, but no layout has been drawn. Which line works as a criterion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Uses a curved glass counter with lit shelves below",
+        "rationale": "This names a solution. Other layouts could meet the goal, and this line would reject them unseen."
+      },
+      {
+        "id": "b",
+        "text": "Looks more elegant than every other counter in the store",
+        "rationale": "Nobody can check this on a drawing. Two people could look at one scheme and disagree."
+      },
+      {
+        "id": "c",
+        "text": "Matches the counter that the manager saw in a magazine",
+        "rationale": "This is a preference for one picture. No goal is given that it would serve."
+      },
+      {
+        "id": "d",
+        "text": "Lets two customers test scents without crowding",
+        "rationale": "Right. It comes from how the counter must work, it can be checked on a plan, and it leaves the design open."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A criterion comes from a goal, can be checked, and does not name the answer. Only the line about two customers does all three.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-41 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4102",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "An eye clinic approved these criteria for its check-in area. Needs: patients can sit while they give details, and two employees can work at the desk together. Want: daylight at the desk.\n\n- **Plan A:** desk by the window with a place for one employee, and a chair in front.\n- **Plan B:** long desk away from the window with two places, and a chair at each.\n- **Plan C:** high counter by the window with two places, where patients stand.\n- **Plan D:** two screens by the window where patients sit and type, with no desk.\n\nWhich plan should you develop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plan A",
+        "rationale": "Patients can sit and there is daylight, but only one employee can work there."
+      },
+      {
+        "id": "b",
+        "text": "Plan B",
+        "rationale": "Right. Patients sit, and two employees work side by side. It misses only the daylight, which is a want."
+      },
+      {
+        "id": "c",
+        "text": "Plan C",
+        "rationale": "Two employees fit and there is daylight, but patients have to stand."
+      },
+      {
+        "id": "d",
+        "text": "Plan D",
+        "rationale": "Patients sit in daylight, but there is no desk where two employees can work."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Check the needs first. Only plan B has seats for patients and places for two employees. You can then look for a way to bring it more daylight.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-41 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4103",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A blood donation center is planning a new hall. In a meeting, four things are said. One of them was approved as a test for every plan. Place the right label on each statement.",
+    "exhibit": {
+      "file": "exhibits/guided-sc11-meeting.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Statement 1: \"First-time donors should always know what happens next, so that they come back.\" Statement 2: \"Each step can be seen from the step before it.\" Statement 3: \"I would paint it orange. It cheers me up.\" Statement 4: \"Put a snack bar in the middle of the hall.\"",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Statement 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is a result with a reason, and it does not say how to reach it."
+        },
+        {
+          "id": "2",
+          "label": "Statement 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "You can check it on any plan, and it does not name a design. So this is the approved test."
+        },
+        {
+          "id": "3",
+          "label": "Statement 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It gives a taste, and no reason that serves the donors."
+        },
+        {
+          "id": "4",
+          "label": "Statement 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It names a thing to build. Ask what it is for before you accept or refuse it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Proposed solution"
+        },
+        {
+          "id": "b",
+          "label": "Goal"
+        },
+        {
+          "id": "c",
+          "label": "Personal preference"
+        },
+        {
+          "id": "d",
+          "label": "Agreed criterion"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "1",
+        "c": "3",
+        "d": "2"
+      }
+    },
+    "explanation": "Ask of each one: is it a result, a test, a taste or a thing? The result is the goal. The test comes from it. A taste or a thing needs one more question: \"What would that do for the donors?\"",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-41 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4104",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A beekeepers' association approved five criteria, and you presented three schemes. Scheme 2 meets all five. Then the chair says, \"We forgot something. Older members need seats with a view of the demonstrations.\" What should you do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the five criteria, because they were approved before the schemes were shown",
+        "rationale": "A real need has come up. Holding to an incomplete list would give the members the wrong room."
+      },
+      {
+        "id": "b",
+        "text": "Add seats to scheme 2 and present it again as the final choice",
+        "rationale": "This assumes scheme 2 is still best. Another scheme may meet the new point far better."
+      },
+      {
+        "id": "c",
+        "text": "Get the new point approved as a criterion, then check all three schemes again",
+        "rationale": "Right. The list can grow, but each scheme must be tested against the same list."
+      },
+      {
+        "id": "d",
+        "text": "Set the three schemes aside and begin the design again",
+        "rationale": "One new criterion does not make the earlier work useless. Test it before you throw it away."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A late comment can uncover a real need. Approve it, then apply it to every scheme, so the comparison stays fair.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-41 to 1-45"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (US Army Corps of Engineers, 1997)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed page 4.10"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4105",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A tax preparer asked for a glass wall between the office and the waiting area. The reason is now clear: \"I want to see when someone arrives.\" An approved need says, \"Papers on the desk stay private.\" Which proposal serves both best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A full glass wall, because it is what the client asked for",
+        "rationale": "It shows who arrives, but it also shows the papers to everyone who waits."
+      },
+      {
+        "id": "b",
+        "text": "A solid wall and door, because privacy is the approved need",
+        "rationale": "The papers are private, but the preparer cannot see who arrives."
+      },
+      {
+        "id": "c",
+        "text": "A narrow window beside the door, placed away from the desk",
+        "rationale": "Right. It shows who arrives, and people who wait cannot see the desk."
+      },
+      {
+        "id": "d",
+        "text": "A full glass wall, with a rule that papers go into a drawer",
+        "rationale": "The design fails its need and asks the client to make up for it every day."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A requested feature is one possible solution. Once you know the reason, look for a form that serves the reason and the approved need together.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-4106",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A rowing museum's shop has two needs: one person can run it, and a tour group can pass through. It has two wants: old oars on display, and a reading table.\n\nScheme X meets both wants and one need. Scheme Y meets both needs and no wants. The director prefers X. What is the best advice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Develop Y, and look for places where the oars or table could fit",
+        "rationale": "Right. Y can be improved. X fails something that the shop must do."
+      },
+      {
+        "id": "b",
+        "text": "Develop X, because it meets three of the four points and Y meets two",
+        "rationale": "Counting treats a want as equal to a need. X still leaves the shop unable to work."
+      },
+      {
+        "id": "c",
+        "text": "Develop X, because the director will use the shop and should decide",
+        "rationale": "The director approved the needs. Remind them of the list before the preference wins."
+      },
+      {
+        "id": "d",
+        "text": "Draw a third scheme, because neither X nor Y meets all four criteria",
+        "rationale": "No scheme is perfect at this stage. Y is a sound base, so improve it first."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Needs come before wants, so the count of points does not decide it. Choose the scheme that works, then add the wants that it can carry.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-41 to 1-45"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

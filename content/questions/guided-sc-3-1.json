@@ -1,0 +1,444 @@
+[
+  {
+    "id": "SC-6101",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "You show the owners of a crossword cafe a perspective drawing of their new room. Which of these can they NOT get from it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An idea of what a guest sees on coming in",
+        "rationale": "This is what a perspective does best, if you place the viewpoint at the door."
+      },
+      {
+        "id": "b",
+        "text": "A sense of how the lights and furniture look together",
+        "rationale": "A perspective shows things together, as the eye sees them from one place."
+      },
+      {
+        "id": "c",
+        "text": "The exact width of the aisle, measured with a ruler",
+        "rationale": "Right. Sizes shrink with distance in a perspective, so you cannot measure from it."
+      },
+      {
+        "id": "d",
+        "text": "A feeling for how high the shelves are beside a person",
+        "rationale": "With a figure in the view, people can judge this quite well."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A perspective looks real because distant things are drawn smaller. That is also why you cannot measure from it. Use a plan for the width.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (US National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-23",
+        "page": "sections 3.3.10 to 3.3.12"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6102",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "The maker of a line of globes asks, \"What will customers see when they step through the door of my showroom?\" Select the view that answers the question.",
+    "exhibit": {
+      "file": "exhibits/guided-sc31-globe.svg",
+      "width": 700,
+      "height": 505,
+      "alt": "Four drawings of the same showroom, which has a tall shelf unit on the left and a counter at the back right. View 1 is seen from straight above. View 2 is a flat cut from the side that shows heights, with a standing person. View 3 is drawn from one point at eye level at the front, and its lines draw together toward the back. View 4 is seen from a high corner, and its parallel lines stay parallel.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "View 1",
+          "shape": {
+            "x": 22,
+            "y": 22,
+            "w": 316,
+            "h": 221
+          },
+          "rationale": "It shows the shop from above. No customer ever sees it like this."
+        },
+        {
+          "id": "2",
+          "label": "View 2",
+          "shape": {
+            "x": 362,
+            "y": 22,
+            "w": 316,
+            "h": 221
+          },
+          "rationale": "It shows the heights, but it is a cut through the room and not a view from the door."
+        },
+        {
+          "id": "3",
+          "label": "View 3",
+          "shape": {
+            "x": 22,
+            "y": 262,
+            "w": 316,
+            "h": 221
+          },
+          "rationale": "Right. It is drawn from one point at eye level, and the lines draw together in the distance."
+        },
+        {
+          "id": "4",
+          "label": "View 4",
+          "shape": {
+            "x": 362,
+            "y": 262,
+            "w": 316,
+            "h": 221
+          },
+          "rationale": "It shows the whole arrangement from a high corner, with parallel lines. A customer at the door has another view."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "The question is about what a person sees from one place. A perspective at eye level, from the door, answers it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6103",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A harmonica repair shop cannot decide between a clear glass screen and a screen of wood slats in front of its workbench. The worry is that people on the sidewalk may not notice the work through the slats. You have two hours before the meeting.\n\nWhat should you bring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A floor plan that gives the exact length and place of each screen",
+        "rationale": "On the plan, both screens are a thin line. It does not show what people see through them."
+      },
+      {
+        "id": "b",
+        "text": "Two quick sketches from the sidewalk, one with each kind of screen",
+        "rationale": "Right. Both show what a person outside sees, and the owner can compare them."
+      },
+      {
+        "id": "c",
+        "text": "One detailed color image from the workbench, with the glass screen",
+        "rationale": "It shows one of the two choices, and from the wrong side."
+      },
+      {
+        "id": "d",
+        "text": "A written list of the good and bad points of both kinds of screen",
+        "rationale": "Words do not show how much of the work people can see. That is the question."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The question comes up on the sidewalk, and it compares two choices. Two simple sketches from that place let the owner judge both.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6104",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "While planning a bagel shop, you list the limits of four ways to show it. Place each way beside its limit.",
+    "exhibit": {
+      "file": "exhibits/guided-sc31-limits.svg",
+      "width": 700,
+      "height": 412,
+      "alt": "Four boxes, each with a description and an empty space for a label. Limit 1: It shows widths and routes, but no heights. Limit 2: It looks real from one place, but nobody can measure it. Limit 3: You can measure along its three main directions, but nobody sees a room this way. Limit 4: People can test it with their bodies, but it needs space and time to build.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Limit 1",
+          "shape": {
+            "x": 35,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "You look straight down, so heights disappear."
+        },
+        {
+          "id": "2",
+          "label": "Limit 2",
+          "shape": {
+            "x": 375,
+            "y": 138,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Things get smaller with distance, so there is no single scale."
+        },
+        {
+          "id": "3",
+          "label": "Limit 3",
+          "shape": {
+            "x": 35,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Parallel lines stay parallel. That is useful, but it is not how eyes work."
+        },
+        {
+          "id": "4",
+          "label": "Limit 4",
+          "shape": {
+            "x": 375,
+            "y": 334,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is worth the effort for the one place that matters most."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Plan"
+        },
+        {
+          "id": "b",
+          "label": "Axonometric"
+        },
+        {
+          "id": "c",
+          "label": "Full-size mockup"
+        },
+        {
+          "id": "d",
+          "label": "Perspective"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "1",
+        "b": "3",
+        "c": "4",
+        "d": "2"
+      }
+    },
+    "explanation": "Every view leaves something out. Knowing the limit tells you when to choose another one.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (US National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-23",
+        "page": "sections 3.3.10 to 3.3.12"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6105",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "Two partners will open a button shop. One is 5 feet tall and asks if they will reach the top drawers. The other asks if two customers can pass each other in the aisle.\n\nWhich pair of drawings settles both questions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A perspective from the door, and a board with samples of the finishes",
+        "rationale": "Neither one can be measured, so both questions stay open."
+      },
+      {
+        "id": "b",
+        "text": "An axonometric of the shop, and a second one from the other side",
+        "rationale": "They show the arrangement, but there is no person to judge reach or passing."
+      },
+      {
+        "id": "c",
+        "text": "A plan of the ceiling with its lights, and a plan of the floor finishes",
+        "rationale": "Both are plans for other subjects. They show no drawer heights and no people."
+      },
+      {
+        "id": "d",
+        "text": "A section with a 5-foot figure, and a plan with two people in the aisle",
+        "rationale": "Right. The section answers the question about height, and the plan answers the one about width."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Split the request. Reach is about height, so use a section with the real person in it. Passing is about width, so use a plan with people drawn to scale. An axonometric could be measured, but it shows no person reaching or passing.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6106",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A ticket agency has a corridor with a brochure shelf on the wall. On the plan, the corridor is wide enough. You are worried about visitors who are blind and use a cane.\n\nWhich drawing do you need next, and why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A section, to show how high the shelf hangs and how far it sticks out",
+        "rationale": "Right. The danger depends on these two sizes, and the plan does not show the height."
+      },
+      {
+        "id": "b",
+        "text": "A perspective, to show how the shelf looks to visitors as they enter the corridor",
+        "rationale": "It shows what a sighted person sees. It does not give you the two sizes."
+      },
+      {
+        "id": "c",
+        "text": "A larger plan, to show the width of the corridor and the shelf in more detail",
+        "rationale": "A larger plan still shows no heights."
+      },
+      {
+        "id": "d",
+        "text": "A color rendering, to show whether the shelf contrasts with the wall behind it",
+        "rationale": "Contrast helps people with low vision, but a person who is blind needs a safe shape."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A cane finds things near the floor. A shelf that hangs higher and sticks out too far is a hazard. A section shows both sizes at once.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guide to the ADA Standards, Chapter 3: Protruding Objects (US Access Board)",
+        "url": "https://www.access-board.gov/ada/guides/chapter-3-protruding-objects/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "L-SC.3.1",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "title": "Match the view to the decision",
+    "minutes": 9,
+    "why": "A saddle maker asks for \"something nice to look at\" before the meeting. The designer spends three days on a glowing color image of the shop. At the meeting, the saddle maker has one question: \"Can I lift a saddle onto the top rack?\" The image cannot answer it. A ten-minute section with a person in it could have.",
+    "bigIdea": "First ask what must be decided. Then draw the view that answers it.",
+    "newTerms": [
+      "axonometric-drawing",
+      "perspective-drawing",
+      "study-model"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-SP.2.1",
+        "reason": "It explains what a plan and an elevation can show. Here you choose between more kinds of view."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Start with the decision",
+        "markdown": "Before you draw anything, finish this sentence: \"After seeing this, the client can decide ___.\" If you cannot fill the gap, you are not ready to draw.\n\nThen ask who will look at it. A contractor reads a plan quickly. Many clients do not, and they may be too polite to tell you."
+      },
+      {
+        "heading": "What each view does well",
+        "markdown": "- **Plan:** widths, routes and what sits next to what. It shows no heights. Draw a straight line from a person's eye to a thing. If the line crosses a wall or tall shelf, the person may not see it. This is a **line of sight**.\n- **[[section|Section]] or elevation:** heights. A section cuts through the room and shows what is above what. An elevation looks straight at one wall. Add a person, so that everyone can judge reach and headroom.\n- **[[axonometric-drawing|Axonometric]]:** the whole arrangement in three dimensions. Parallel lines stay parallel. You can still measure, but only along the three main directions. Nobody ever sees a room this way.\n- **[[perspective-drawing|Perspective]]:** what a person sees from one place. Lines that run away from you seem to meet at a **vanishing point**. It feels real, but you cannot measure from it.\n- **[[study-model|Study model]]:** a rough, small model of the space. It is quick to change, so it helps you to test the form. You can also use it to explain a space to a client.\n- **Sample board:** real pieces of the materials. It shows color and texture better than any picture can.\n- **Full-size mockup:** what a body feels. Can I turn, reach and sit here? It needs space and time, so save it for the part that matters most."
+      },
+      {
+        "heading": "Choose the viewpoint with care",
+        "markdown": "A perspective shows one place only, so choose the place where the question comes up. Use the eye height of the person who will be there. That may be a seated person or a child.\n\nShow the part that worries the client. If you show only the best corner, you may get a yes that does not last."
+      },
+      {
+        "heading": "Draw enough, and no more",
+        "markdown": "Several quick sketches from different points often tell more than one finished image. They are also easier to change. Two sketches side by side help even more, because people find it easier to compare than to judge one thing alone."
+      }
+    ],
+    "picture": {
+      "caption": "One shop, four views. Read the question under each title.",
+      "exhibit": {
+        "file": "exhibits/guided-sc31-views.svg",
+        "width": 700,
+        "height": 560,
+        "alt": "The same small shop with a counter and a shelf unit, drawn in four ways. Plan, seen from above: how wide, how far? Section, a cut seen from the side with a standing person: how high, what is above what? Axonometric, seen from a high corner with parallel lines: how do the parts fit together? Perspective, seen from the entrance with lines that meet in the distance: what will it look like from here?"
+      }
+    },
+    "example": {
+      "situation": "A beekeeping supplier is planning a shop. The next meeting has to settle three questions.\n\n1. Can a customer with a wide cart pass between the shelves?\n2. Can customers reach the top shelf?\n3. Will the shop feel like a dark tunnel when you come in?\n\nYou have one day. The owner asks for \"one big color picture of everything.\"",
+      "steps": [
+        {
+          "do": "Take the questions one at a time.",
+          "why": "One picture cannot answer three different kinds of question."
+        },
+        {
+          "do": "Cart: use the plan. Draw the cart to scale in the narrowest place.",
+          "why": "This is about width, and a plan shows widths."
+        },
+        {
+          "do": "Top shelf: draw a section, with a short adult and a tall adult beside the shelf.",
+          "why": "This is about height. The people turn a number into something everyone can judge."
+        },
+        {
+          "do": "Tunnel: draw two quick perspectives from the front door, one with high shelves and one with low ones.",
+          "why": "This is about how it feels on entering. The question comes up at the door, so stand there."
+        },
+        {
+          "do": "Leave out the colors, and tell the owner why.",
+          "why": "Color is not on the list for this meeting. It would take the day and pull attention away."
+        }
+      ],
+      "result": "You bring a plan, a section and two sketches. Each one ends with a decision. The big color picture can come later, when the shelves are settled."
+    },
+    "tryIt": {
+      "problem": "A vinyl record shop will have a listening corner under a stair. Three people have to agree.\n\n- The **owner** asks whether tall customers will hit their heads.\n- The **manager** asks whether staff at the counter can see the corner.\n- The **investor** asks what the shop will feel like from the street.\n\nWhich view do you make for each person, and where do you place yourself or a figure in it?",
+      "hints": [
+        "For each person, decide if the question is about width, height or feeling.",
+        "For the manager, two things matter: walls or shelves in the way on the plan, and their height.",
+        "For the investor, where would a person stand to have this view?"
+      ],
+      "solution": [
+        "**Owner:** a section through the stair and the corner, with a tall figure standing under the lowest point.",
+        "**Manager:** start with the plan and draw a line of sight from the counter. If the line crosses a shelf, add a section to see whether a person can look over it. A perspective from the counter can also show this, if the shelves are drawn at their true height.",
+        "**Investor:** a perspective at the eye height of someone on the sidewalk, looking in."
+      ],
+      "answer": "A section with a tall figure for the owner, a plan with a line of sight for the manager, and a street-level perspective for the investor."
+    },
+    "exam": {
+      "tested": "You may be given a question from a client and asked which drawing or model answers it best. You may also be asked where to place the viewpoint.",
+      "clues": [
+        "\"will it fit\" or \"how wide\": a plan.",
+        "\"reach\", \"see over\" or \"headroom\": a section.",
+        "\"what will it feel like\": a perspective from where the person stands.",
+        "\"try it\" or \"test\": a full-size mockup."
+      ],
+      "trap": "Choosing the most impressive image. The best view is the one that settles the question, even if it is a pencil sketch.",
+      "memorize": "What each view shows and what it cannot show. A perspective cannot be measured, and a plan has no heights.",
+      "lookUp": "Nothing for this lesson is in the code text supplied with the exam. It is a matter of judgment."
+    },
+    "takeaways": [
+      "Name the decision before you draw.",
+      "Plans show widths, sections show heights, and perspectives show how a place looks from one point.",
+      "Put the viewpoint where the question comes up, and show the doubtful part."
+    ],
+    "simpler": "Imagine asking a friend about a used car. \"Will it fit in my garage?\" You need a tape measure. \"Does it pull well up a hill?\" You need a test drive. \"What will my neighbors think of the color?\" You need a photo.\n\nA photo does not tell you if it fits. A tape measure does not tell you how it drives. None of these answers is better than the others. Each one belongs to a question.\n\nDrawings work the same way. Listen for the question first. Is it about size, about height, about feeling, or about use? Then pick your tool. A small answer to the right question beats a beautiful answer to the wrong one.",
+    "another": {
+      "situation": "Your client's parents are moving in, and the bathroom will be rebuilt. One parent is 6 feet 3 inches tall and the other is 5 feet. They ask, \"Will we both see our faces in the mirror?\" The client wants to see a color rendering.",
+      "steps": [
+        {
+          "do": "Name the decision: how high the mirror hangs, and how tall it is.",
+          "why": "It is about two heights. A color image from one place does not give them."
+        },
+        {
+          "do": "Leave the plan aside. It shows the mirror as a thin line.",
+          "why": "A plan has no heights, so it cannot help here."
+        },
+        {
+          "do": "Draw the wall straight on, as an elevation, with both people beside it.",
+          "why": "Now everyone can compare the mirror with two real heights."
+        },
+        {
+          "do": "Move the mirror on the drawing until both faces fit.",
+          "why": "One line is quick to change, and the parents can watch."
+        }
+      ],
+      "result": "The parents see that a taller mirror serves both of them. After that, a rendering or samples can help them to choose the look."
+    },
+    "checkQuestionIds": [
+      "SC-6101",
+      "SC-6102",
+      "SC-6103"
+    ],
+    "laterCheckIds": [
+      "SC-6104",
+      "SC-6105",
+      "SC-6106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, sections, axonometric and perspective drawings and models",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "HALS Guidelines for Drawings (US National Park Service)",
+        "url": "https://www.nps.gov/subjects/heritagedocumentation/upload/HALS-Guidelines-Measured-Drawings_508.pdf",
+        "openedOn": "2026-12-23",
+        "page": "sections 3.3.10 to 3.3.12"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, Communicating Recommendations for Materials and Furnishings",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

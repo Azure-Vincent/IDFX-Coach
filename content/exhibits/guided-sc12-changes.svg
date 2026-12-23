@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 412" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="412" fill="#fff"/>
+<rect x="20" y="20" width="320" height="176" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="48" font-weight="600" font-size="16">Problem 1</text>
+<text x="35" y="69">The room is one shade of beige from</text>
+<text x="35" y="90">floor to ceiling. Members call it</text>
+<text x="35" y="111">lifeless.</text>
+<rect x="35" y="138" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="20" width="320" height="176" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="375" y="48" font-weight="600" font-size="16">Problem 2</text>
+<text x="375" y="69">Two sofas and a dark cabinet crowd the</text>
+<text x="375" y="90">left side. The right side has a stool.</text>
+<rect x="375" y="138" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="216" width="320" height="176" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="35" y="244" font-weight="600" font-size="16">Problem 3</text>
+<text x="35" y="265">The coat hooks, table lamps and door</text>
+<text x="35" y="286">handles look unrelated.</text>
+<rect x="35" y="334" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="216" width="320" height="176" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="375" y="244" font-weight="600" font-size="16">Problem 4</text>
+<text x="375" y="265">Four wall displays are equally large</text>
+<text x="375" y="286">and bright.</text>
+<rect x="375" y="334" width="290" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

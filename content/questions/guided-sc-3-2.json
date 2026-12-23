@@ -1,0 +1,482 @@
+[
+  {
+    "id": "SC-6201",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The plan of a podiatry office is still open. Why might you show it as blocks, without colors or furniture styles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It proves that the designer has not spent too many hours on it yet",
+        "rationale": "The hours are not the point. The drawing should guide the talk."
+      },
+      {
+        "id": "b",
+        "text": "It keeps the talk on the plan and shows that changes are welcome",
+        "rationale": "Right. People talk about what they see, and a rough drawing invites comments."
+      },
+      {
+        "id": "c",
+        "text": "It gives the contractor the information needed to start building",
+        "rationale": "Blocks are far too rough for building. That needs detailed drawings."
+      },
+      {
+        "id": "d",
+        "text": "It hides problems with the plan until the client has approved it",
+        "rationale": "Hiding a problem breaks trust. Blocks should make the main question clearer."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The level of detail tells people what is open. Blocks say that the arrangement can still change.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 22, perspective drawings and models",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6202",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You will have four meetings with a pickle maker about a new shop. Place the best thing to show at each meeting.",
+    "exhibit": {
+      "file": "exhibits/guided-sc32-meetings.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Meeting 1: Decide where the counter, the shelves and the barrels go. Meeting 2: Choose one of two layouts. Meeting 3: Decide on the height and shape of the shelves and the ceiling. Meeting 4: Decide on the tile, the wood and the light.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Meeting 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The question is the arrangement, so leave out the rest."
+        },
+        {
+          "id": "2",
+          "label": "Meeting 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The same view and finish make the comparison fair."
+        },
+        {
+          "id": "3",
+          "label": "Meeting 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "Gray shapes show form and keep color out of the talk."
+        },
+        {
+          "id": "4",
+          "label": "Meeting 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "The form is settled, so now real materials help."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Material samples"
+        },
+        {
+          "id": "b",
+          "label": "Gray model"
+        },
+        {
+          "id": "c",
+          "label": "Two equal sketches"
+        },
+        {
+          "id": "d",
+          "label": "Labeled blocks"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "4",
+        "b": "3",
+        "c": "2",
+        "d": "1"
+      }
+    },
+    "explanation": "Read what each meeting must decide: arrangement, choice, form, look. Add only the detail that this decision needs.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6203",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A dumpling cafe has two layout options, drawn in the same view and the same style. The notes on sheet 1 say, \"bright, easy to find, room for a line.\" The notes on sheet 2 say, \"small storage, long walk to the sink.\" The owner says, \"The first one sounds much better.\"\n\nWhat should you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Accept option 1, because the owner has read both sheets and gave a clear answer",
+        "rationale": "The owner compared the notes. You do not know yet which layout is better."
+      },
+      {
+        "id": "b",
+        "text": "Drop option 2, because its own notes say that it has two serious problems",
+        "rationale": "Option 1 may have weak points too. Its sheet does not mention any."
+      },
+      {
+        "id": "c",
+        "text": "Take the notes off both sheets, and ask the owner to choose by the look alone",
+        "rationale": "The look alone does not show how well each layout works."
+      },
+      {
+        "id": "d",
+        "text": "Write the strong and weak points on both sheets, and ask the owner again",
+        "rationale": "Right. With the same kinds of notes, the difference that is left is the layout."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A fair comparison changes only one thing: the layout. Here one sheet praises and the other one warns, so the owner is comparing words.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6204",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A sauna showroom is at the block-plan stage. For each detail, decide what to do with it now.",
+    "exhibit": {
+      "file": "exhibits/guided-sc32-now.svg",
+      "width": 700,
+      "height": 370,
+      "alt": "Four boxes, each with a description and an empty space for a label. Detail 1: The sauna on display is 9 feet high, and the ceiling may be too low. Detail 2: The owner sends photos of towels and lamps. Detail 3: An approved goal says: \"It is quiet as soon as you enter.\" Detail 4: The owner agreed yesterday to put the entrance on the left.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Detail 1",
+          "shape": {
+            "x": 35,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is large and fixed, and it could change the plan."
+        },
+        {
+          "id": "2",
+          "label": "Detail 2",
+          "shape": {
+            "x": 375,
+            "y": 117,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "It is useful, but it does not affect the arrangement."
+        },
+        {
+          "id": "3",
+          "label": "Detail 3",
+          "shape": {
+            "x": 35,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "A goal is there to judge the options, and layouts are the options now."
+        },
+        {
+          "id": "4",
+          "label": "Detail 4",
+          "shape": {
+            "x": 375,
+            "y": 292,
+            "w": 290,
+            "h": 44
+          },
+          "rationale": "An approval is worth little if nobody can find it later."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "a",
+          "label": "Study it now"
+        },
+        {
+          "id": "b",
+          "label": "Test each layout with it"
+        },
+        {
+          "id": "c",
+          "label": "Save it for the look step"
+        },
+        {
+          "id": "d",
+          "label": "Write it down as settled"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "a": "1",
+        "b": "3",
+        "c": "2",
+        "d": "4"
+      }
+    },
+    "explanation": "Ask of each detail: can it change the plan, does it help to judge the plan, or can it wait?",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 28, Coordination of Code Requirements",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6205",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A nail salon's plan and form are approved. At the next meeting the owner must choose the floor, the wall color and the lights. The designer brings the same gray model as last time, \"to keep it open.\"\n\nWhat is the problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The model has too little detail, so the owner cannot judge the look",
+        "rationale": "Right. The step has changed, and the drawings must grow with it. Now samples and color help."
+      },
+      {
+        "id": "b",
+        "text": "The model has too much detail, so the owner will only talk about form",
+        "rationale": "The form is approved. What is missing is material, color and light."
+      },
+      {
+        "id": "c",
+        "text": "The model should be drawn by hand, because gray models look unfinished",
+        "rationale": "How it was made does not matter. What it shows does."
+      },
+      {
+        "id": "d",
+        "text": "The model should show several new layouts, so that the owner has a real choice",
+        "rationale": "The layout is approved. New ones would reopen it without a reason."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Too little detail is a mistake too. When the question is about the look, show the real materials and light.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Interior Design Manual (US Department of Veterans Affairs, 2008)",
+        "url": "https://www.wbdg.org/FFC/VA/VADEMAN/ARCHIVES/dmidhonh_2008.pdf",
+        "openedOn": "2026-12-23",
+        "page": "printed pages 1-42 to 1-45"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SC-6206",
+    "revision": 1,
+    "area": "SC",
+    "task": "SC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "You are at the block-plan stage for an ambulance station's meeting room. The chief wants a glass wall to a corridor that must have a one-hour fire rating.\n\nWhen should you look into the glass?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the last step, together with the other materials and colors",
+        "rationale": "The code limits where rated glass can go. If the idea fails, the plan may have to change."
+      },
+      {
+        "id": "b",
+        "text": "After the owner approves the plan, so that the talk stays on the layout",
+        "rationale": "The owner would approve a plan that depends on an answer you do not have."
+      },
+      {
+        "id": "c",
+        "text": "Now, because the code may limit the glass and so change the plan",
+        "rationale": "Right. This detail can move walls and cost a lot, so it cannot wait."
+      },
+      {
+        "id": "d",
+        "text": "Never, because the glass supplier will choose a suitable product",
+        "rationale": "The supplier can help with products. You must know if the idea works in this wall."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Most materials wait until the look step. This one is tied to the fire rating of the corridor, so it can change the plan. Check it early, and keep the rest rough.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th",
+        "page": "ch. 28, Coordination of Code Requirements",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 716.1(3), printed page 7-27",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]
