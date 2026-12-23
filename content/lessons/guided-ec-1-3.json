@@ -1,0 +1,230 @@
+[
+  {
+    "id": "L-EC.1.3",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "title": "Is this use allowed here?",
+    "minutes": 9,
+    "why": "A reptile adoption shop signs a lease for a former insurance office and orders its sign. Then the city says that animals may not be kept overnight in that part of town. The rent is due every month, and the shop cannot open.",
+    "bigIdea": "Before you design, ask two offices two questions: may this use be here, and is this space safe for it?",
+    "newTerms": [
+      "zoning",
+      "by-right",
+      "variance",
+      "change-of-use",
+      "certificate-of-occupancy"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.1.1",
+        "reason": "The rules for a site and its earlier use are part of the site inventory."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A city sorts its land",
+        "markdown": "Few people want a metal shop beside a bedroom window. So most cities divide their land into districts and set rules for each one. This is [[zoning]].\n\nZoning rules cover the kind of use, the height and size of buildings, and parking. They also set the **setback**, which is how far a building must stay from the lot line.\n\nEvery city writes its own rules. What is fine in one town may be banned in the next."
+      },
+      {
+        "heading": "Three answers you may get",
+        "markdown": "Look up the exact use in the rules for that district.\n\n- **Allowed [[by-right|by right]]:** the use fits the rules, so it needs no special approval.\n- **Allowed with special approval:** the owner must apply first. This takes time, and the answer can be no.\n- **Not allowed:** look for another place.\n\nIf the rules do not name your use, do not guess. Ask the zoning office.\n\nWhat if a rule, such as the setback, is a real hardship on one odd lot? The owner can apply for a [[variance]], which is permission to depart from the rule. Neighbors can often object at a public hearing."
+      },
+      {
+        "heading": "A new use can wake up the building code",
+        "markdown": "A quiet shop becomes a crowded restaurant. The walls are the same, but the danger is not. More people must get out in a fire.\n\nThis is a [[change-of-use]]: the purpose of a space, or how busy it is, changes. The building code calls it a **change of occupancy** when the new use needs more safety than the building has now. The space must then typically meet the current code for the new use. That can mean another way out, more toilets or a step-free entrance. The rest of the building can often stay as it is.\n\nThe code official must also issue a [[certificate-of-occupancy]] before the new use may start."
+      },
+      {
+        "heading": "Two offices, two answers",
+        "markdown": "The zoning office asks whether the use may be on this land. The [[code-official]] asks whether the space is safe for it. A yes from one is not a yes from the other. Some uses need a third office. A restaurant, for example, usually needs the health department.\n\nAsk before the lease is signed. After that, a \"no\" is far more expensive. If the client cannot wait, the lease should let them leave if the answer is no."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec13-two-checks.svg",
+        "alt": "Two boxes side by side. The zoning office asks: may this use be on this lot? It checks the kind of use, the distance from the lot line, height and size, and parking. The code official asks: is this space safe for this use? They check ways out, fire safety, access for disabled people, toilets and fresh air. An arrow between the boxes says that a yes from the zoning office is not a yes from the code official.",
+        "width": 700,
+        "height": 340
+      },
+      "caption": "The same project goes through both checks. Passing one tells you nothing about the other."
+    },
+    "example": {
+      "situation": "A hot sauce maker wants to rent a former gift shop. They would cook in a 900 square foot back room, sell bottles in front, and ship the rest to 30 grocery stores. The rules for this district are made up for this lesson:\n\n- Shops: by right.\n- Food made and sold on site, with up to 1,000 square feet for making it: by right.\n- Food made for sale elsewhere: special approval.",
+      "steps": [
+        {
+          "do": "Split the project into its uses: selling in front, making sauce for the shop, making sauce for other stores.",
+          "why": "The word \"shop\" covers only a part of what will happen here."
+        },
+        {
+          "do": "Look up selling: by right.",
+          "why": "Shops need no special approval in this district."
+        },
+        {
+          "do": "Look up making sauce for this shop: 900 square feet is under the limit of 1,000. By right.",
+          "why": "The limit is on the area for making food, so compare that area only."
+        },
+        {
+          "do": "Look up shipping to 30 stores: special approval.",
+          "why": "One use that needs approval is enough to hold up the whole plan."
+        },
+        {
+          "do": "Ask the code official about the move from gift shop to cooking.",
+          "why": "The purpose changes. The space may need more fire safety, fresh air and other work."
+        },
+        {
+          "do": "Ask the health department as well.",
+          "why": "Food production often has its own rules and its own review."
+        }
+      ],
+      "result": "Tell the owner before they sign. They can open with sales in the shop only, or wait for special approval to ship. In both cases, the code official and the health department still have to agree."
+    },
+    "tryIt": {
+      "problem": "A table-tennis club wants a former card shop of 2,400 square feet, with 9 parking spaces. The town's rules, made up for this exercise, say:\n\n- Sports clubs up to 3,000 square feet: by right. Larger clubs: special approval.\n- Parking: 1 space for each 200 square feet.\n\nThe owner says, \"We are allowed by right, so we can start to build.\" Is the kind of use allowed? Does the site meet the parking rule? Which other question is still open, and who answers it?",
+      "hints": [
+        "Compare the size of the club with the limit for sports clubs.",
+        "Divide the floor area by the area for one parking space. Compare the answer with 9.",
+        "A card shop becomes a sports club. What changed, besides the sign on the door?"
+      ],
+      "solution": [
+        "**Use:** 2,400 is less than 3,000, so the club is allowed by right.",
+        "**Parking:** 2,400 ÷ 200 = 12 spaces needed. The site has 9, so it is 3 short.",
+        "**What to do:** ask the zoning office what is possible. A variance is one route, but it needs a real hardship, and the answer can be no.",
+        "**Still open:** a shop becomes a place for sport. The purpose and the activity change, so ask the code official what the building needs.",
+        "**If you stopped after the first step,** you checked the kind of use but not the other zoning rules."
+      ],
+      "answer": "The use is allowed by right, but the site is 3 parking spaces short. The change of use is still open, and the code official has to answer that. Building should wait."
+    },
+    "exam": {
+      "tested": "You may get a few zoning rules, a map or a client's plan. You may be asked whether the use is allowed, which office to contact, or what to do first.",
+      "clues": [
+        "\"Former\": the use is changing, so think of the building code too.",
+        "\"By right\": no special approval, but other rules still apply.",
+        "\"Before signing\": think about what must be checked first.",
+        "\"Hardship\" or an odd lot: think of a variance."
+      ],
+      "trap": "Treating a yes from the zoning office as permission to build. Zoning says nothing about ways out or fire safety.",
+      "memorize": "Zoning asks about the use on the land. The building code asks about safety in the space. A change in purpose or activity can bring in the current code.",
+      "lookUp": "Local zoning rules. No one can know them by heart. Read any rules you are given, with their limits and units."
+    },
+    "takeaways": [
+      "Check the zoning rules for the exact use before anyone signs or draws.",
+      "\"By right\" means no special approval. Setbacks, height and parking still count.",
+      "A new purpose or a busier use can bring in the current building code."
+    ],
+    "simpler": "Think of a school lunchroom. One rule says who may sit at which table. That is like zoning. It is about the place.\n\nAnother rule says how many may sit there, and that the door must stay clear. That is like the building code. It is about safety.\n\nYou may be allowed at the table and still break the second rule by bringing 20 friends. One yes does not cover both.\n\nNow a quiet reading table becomes the party table. Same table, new activity. The teacher will look at the safety rules again. A building works the same way when a quiet shop becomes a busy restaurant.",
+    "another": {
+      "situation": "A hair stylist wants to work from the garage at home. The garage stands 7 feet from the side lot line. The stylist would like to make it 4 feet wider on that side. The town's rules, made up here, allow a one-chair salon at home by right. They also ask for a side setback of at least 5 feet. Will the plan work?",
+      "steps": [
+        {
+          "do": "Look up the use: a one-chair salon at home is allowed by right.",
+          "why": "The first zoning question has a clear yes."
+        },
+        {
+          "do": "Work out the new distance to the lot line: 7 - 4 = 3 feet.",
+          "why": "The addition moves the wall closer to the neighbor."
+        },
+        {
+          "do": "Compare with the setback: 3 feet is less than 5 feet.",
+          "why": "The use is allowed, but the wider building breaks another zoning rule."
+        },
+        {
+          "do": "Try the salon inside the garage as it stands. If it fits, leave the walls where they are.",
+          "why": "A variance needs a real hardship. A wish for more room is a weak reason when the garage already works."
+        },
+        {
+          "do": "Ask the code official about turning a garage into a salon.",
+          "why": "The purpose changes from cars to customers."
+        }
+      ],
+      "result": "The salon can go ahead as a use, but not the wider garage. Plan it inside the walls that are there, and ask the code official what a garage needs before customers may come in."
+    },
+    "checkQuestionIds": [
+      "EC-4301",
+      "EC-4302",
+      "EC-4303"
+    ],
+    "laterCheckIds": [
+      "EC-4304",
+      "EC-4305",
+      "EC-4306"
+    ],
+    "editionNote": "The words \"change of occupancy\" and \"certificate of occupancy\" come from the 2021 IBC, the edition the exam uses. How far an existing building must be upgraded is set in a separate code for existing buildings, where the city or state has adopted one.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "It is a change of occupancy when the occupancy classification, the purpose or the level of activity changes and the code asks for more safety than the building now has.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-5",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "111.1",
+        "statement": "A building may not be used, or its occupancy changed, until the building official has issued a certificate of occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 1-9",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, pages 4-8 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, change of occupancy, printed page 2-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 111.1, printed page 1-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 4, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

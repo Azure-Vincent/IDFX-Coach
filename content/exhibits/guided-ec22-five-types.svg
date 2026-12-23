@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 404" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="404" fill="#fff"/>
+<text x="350" y="30" text-anchor="middle" font-size="17" font-weight="600">The five construction types</text>
+<rect x="20" y="48" width="660" height="54" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="20" y="48" width="90" height="54" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<text x="65" y="82" text-anchor="middle" font-size="20" font-weight="600" fill="#fff">I</text>
+<text x="130" y="81" text-anchor="start" font-weight="600">Noncombustible</text>
+<text x="410" y="81" text-anchor="start">Highest hours of protection</text>
+<rect x="20" y="110" width="660" height="54" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="20" y="110" width="90" height="54" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<text x="65" y="144" text-anchor="middle" font-size="20" font-weight="600" fill="#fff">II</text>
+<text x="130" y="143" text-anchor="start" font-weight="600">Noncombustible</text>
+<text x="410" y="143" text-anchor="start">Lower hours, or none</text>
+<rect x="20" y="172" width="660" height="54" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="20" y="172" width="90" height="54" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<text x="65" y="206" text-anchor="middle" font-size="20" font-weight="600" fill="#fff">III</text>
+<text x="130" y="205" text-anchor="start" font-weight="600">Outside walls noncombustible</text>
+<text x="410" y="205" text-anchor="start">Inside: any permitted material</text>
+<rect x="20" y="234" width="660" height="54" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="20" y="234" width="90" height="54" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<text x="65" y="268" text-anchor="middle" font-size="20" font-weight="600" fill="#fff">IV</text>
+<text x="130" y="267" text-anchor="start" font-weight="600">Heavy timber or mass timber</text>
+<text x="410" y="267" text-anchor="start">Large pieces burn slowly</text>
+<rect x="20" y="296" width="660" height="54" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="20" y="296" width="90" height="54" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<text x="65" y="330" text-anchor="middle" font-size="20" font-weight="600" fill="#fff">V</text>
+<text x="130" y="329" text-anchor="start" font-weight="600">Any permitted material</text>
+<text x="410" y="329" text-anchor="start">Often a light wood frame</text>
+<text x="350" y="384" text-anchor="middle">After the number, A means more hours of protection than B.</text>
+</svg>

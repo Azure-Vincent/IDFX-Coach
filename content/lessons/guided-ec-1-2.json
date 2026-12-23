@@ -1,0 +1,195 @@
+[
+  {
+    "id": "L-EC.1.2",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "title": "What the sun and climate do to each side",
+    "minutes": 9,
+    "why": "An employment agency puts its front desk beside a big window that faces west. By 5 pm in September, the low sun shines straight into the staff's eyes, and they tape cardboard over the glass. The room was not badly designed. It was on the wrong side of the building.",
+    "bigIdea": "The side a window faces decides when the sun comes in, how much heat it brings and how even the light is.",
+    "newTerms": [
+      "solar-orientation",
+      "microclimate"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.1.1",
+        "reason": "The direction of each side and what stands next to it are facts from the site inventory."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Each side has its own sun",
+        "markdown": "Stand in one spot from morning to evening. The sun rises roughly in the east, is highest at midday and sets roughly in the west. Early and late, it is low and shines almost straight into a window.\n\nSo each side of a building gets different light. The direction a side faces is its [[solar-orientation]]. In most of the United States, the midday sun stands to the south.\n\n- **East:** low sun in the morning.\n- **South:** high sun in summer, low sun in winter.\n- **West:** low sun late in the day.\n- **North:** mostly soft, even light, with little direct sun."
+      },
+      {
+        "heading": "Low sun is the hard one",
+        "markdown": "A roof edge or shelf above a window is an **overhang**. It blocks high sun, as a hat brim shades your eyes. That is why south windows are easier to shade. In winter, the low sun still slips under it and warms the room.\n\nLow morning or evening sun goes under the brim. East and west windows need more than an overhang, such as upright panels called **fins**, or less glass. Without help they bring heat and **glare**, which is light so bright that it hurts to look or to read a screen."
+      },
+      {
+        "heading": "Stop heat outside, soften light inside",
+        "markdown": "Blinds inside a room can cut glare. They do little against heat, because the sun has already come through the glass. Shades outside stop the heat first.\n\nDirect sun also fades fabric and paper. Keep displays and stored goods out of it."
+      },
+      {
+        "heading": "Climate and neighbors change the answer",
+        "markdown": "In a cold place, winter sun through south windows is a gift. In a hot place, shade comes first. So ask about the climate before you call sun good or bad.\n\nThen look at this one lot. Its own mix of sun, wind and shade is its [[microclimate]]. A tall building or a tree can block sun that you expected."
+      },
+      {
+        "heading": "Read the arrow first",
+        "markdown": "North is not always at the top of a drawing. Find the north arrow first, and call that side north. Then go around the building clockwise: north, east, south, west. On paper, you can also turn the page until the arrow points up."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec12-four-sides.svg",
+        "alt": "A building seen from above, with north at the top and windows on all four sides. North side: mostly soft, even light, little direct sun. East side: low sun in the morning, hard to shade. South side: high sun in summer and low sun in winter, easy to shade with an overhang. West side: low sun late in the day, hard to shade.",
+        "width": 700,
+        "height": 384
+      },
+      "caption": "What each side gets in most of the United States. Turn this picture in your mind to match the north arrow on your drawing."
+    },
+    "example": {
+      "situation": "A picture framing shop moves into a small building with windows on all four sides. Summers are hot. On the plan, the north arrow points to the left. Which side should each of these four uses take?\n\n- A bench where staff match colors.\n- A coffee corner for staff at 8 am.\n- A sales counter used all day.\n- Storage for colored mat board, which is thick paper.",
+      "steps": [
+        {
+          "do": "Name the sides. Start at the left, where the arrow points, and go clockwise. Left is north, top is east, right is south and bottom is west.",
+          "why": "A mistake here ruins every later step."
+        },
+        {
+          "do": "Put the color bench on the north side, at the left.",
+          "why": "Matching colors needs light that stays even all day."
+        },
+        {
+          "do": "Put the coffee corner on the east side, at the top.",
+          "why": "Morning sun is pleasant at 8 am, and the corner is empty for most of the day."
+        },
+        {
+          "do": "Put the sales counter on the south side, at the right, with an overhang outside.",
+          "why": "The overhang blocks the high summer sun and leaves the view open."
+        },
+        {
+          "do": "Put the storage on the west side, at the bottom, and cover that window.",
+          "why": "Nobody works there in the low late-day sun. The cover matters, because sun fades colored paper."
+        }
+      ],
+      "result": "Each use gets the side whose light and heat it can live with. The side with harsh late sun goes to the room without people. If the shop were in a cold place, the sunny south side would be even more welcome."
+    },
+    "tryIt": {
+      "problem": "A small-town newspaper is moving to a building in a place with long, cold winters. On the plan, the north arrow points down. A three-story brick wall stands very close to the right side and keeps it dim all day. The other sides are open.\n\nName the direction of each side. Then place these four uses, one on each side:\n\n- Editors who work at screens from 9 am to 6 pm.\n- A mail room where nobody stays longer than a few minutes.\n- A visitors' lounge used around midday.\n- A room for old printed papers.",
+      "hints": [
+        "Start at the bottom, where the arrow points. Go clockwise and say: north, east, south, west.",
+        "Which use wants even light all day? Which one would enjoy low winter sun at midday?",
+        "Which side gets almost no sun, and which use would like that? Which use can live with any light?"
+      ],
+      "solution": [
+        "**Directions.** North is the bottom, so the top is south. The left side is east and the right side is west.",
+        "**Editors: north, at the bottom.** They need even light with little glare all day. The dim west side would also avoid glare, but it gives editors too little daylight for a whole working day.",
+        "**Mail room: east, on the left.** Low morning sun can be harsh here, but nobody works in this room for long.",
+        "**Lounge: south, at the top.** In a long winter, low midday sun warms the room.",
+        "**Old papers: west, on the right.** The brick wall blocks the sun there. That protects paper, which fades in sunlight. Cover the window as well."
+      ],
+      "answer": "Bottom (north): editors. Left (east): mail room. Top (south): lounge. Right (west): old papers. Without the brick wall, the west side would get harsh late sun."
+    },
+    "exam": {
+      "tested": "You may get a plan with a north arrow and be asked where a room belongs, which window causes a problem, or which shade fits a window.",
+      "clues": [
+        "A north arrow that does not point up.",
+        "A time of day, such as \"at 5 pm\" or \"in the morning.\"",
+        "\"Heat\" points to shade outside. \"Glare\" may also be solved inside.",
+        "A tall neighbor or trees: some sun may never arrive."
+      ],
+      "trap": "Calling the south side the worst because it gets the most sun. High summer sun is easy to block with an overhang. Low sun on the east and west is harder.",
+      "memorize": "East is morning, west is late day, south is easy to shade, and north is even. This holds for most of the United States. South of the equator, north and south trade places.",
+      "lookUp": "There is no table to look up here. Read the arrow, the neighbors and the hours of use."
+    },
+    "takeaways": [
+      "Find the north arrow before you name any side.",
+      "Low sun from the east and west is harder to shade than high sun from the south.",
+      "Match each room to its side by the hours of use, the climate and what stands next door."
+    ],
+    "simpler": "Hold a flashlight above a cup, then beside it. When the light comes from above, a small piece of cardboard over the cup keeps it dark. When the light comes from the side, the cardboard above does nothing. You need a wall.\n\nThe sun does the same to a house. At midday in summer, it shines from high up. A small roof over the window is enough. In the morning and late in the day, it shines from the side, right into the room.\n\nSo ask two questions about any room. When will people be in it? Where will the sun be at that time?",
+    "another": {
+      "situation": "A nurse works at night and sleeps from 8 am to 3 pm. The town has hot summers. Two apartments are free. In the first, the bedroom faces north and the living room faces west. In the second, the bedroom faces east and the living room faces north. Which one do you suggest?",
+      "steps": [
+        {
+          "do": "Write down the hours: sleep from 8 am to 3 pm, living room from 3 pm to 9 pm.",
+          "why": "The rooms are used at unusual times, so the usual advice may not fit."
+        },
+        {
+          "do": "Check the bedrooms. East gets low morning sun during sleep. North gets little direct sun.",
+          "why": "The first apartment is better for sleeping."
+        },
+        {
+          "do": "Check the living rooms. West gets low sun and heat from late afternoon on. North does not.",
+          "why": "The second apartment is better for the evening."
+        },
+        {
+          "do": "Look for a fix for each weak point. The west room could get shades outside. The east bedroom would need the same, and thick curtains.",
+          "why": "Both can be improved. Sleep is the need that matters most to this client."
+        }
+      ],
+      "result": "Suggest the first apartment, if the building allows shades outside the west window. If it does not, tell the nurse that the living room will be hot on summer evenings. The best side depends on the person's day."
+    },
+    "checkQuestionIds": [
+      "EC-4201",
+      "EC-4202",
+      "EC-4203"
+    ],
+    "laterCheckIds": [
+      "EC-4204",
+      "EC-4205",
+      "EC-4206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation, Field Survey",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, page 51 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 3, Building Siting, pages 39-42 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Consumer Guide to Passive Solar Home Design (U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 4, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 384" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="384" fill="#fff"/>
+<rect x="230" y="120" width="240" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<text x="350" y="190" text-anchor="middle" font-size="16" font-weight="600">Building</text>
+<text x="350" y="213" text-anchor="middle" font-size="14">seen from above</text>
+<path d="M270 120H430" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M270 120H430" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M270 270H430" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M270 270H430" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M230 150V240" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M230 150V240" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M470 150V240" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M470 150V240" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<text x="350" y="36" text-anchor="middle" font-size="17" font-weight="600">North</text>
+<text x="350" y="60" text-anchor="middle" font-size="14">Mostly soft, even light.</text>
+<text x="350" y="80" text-anchor="middle" font-size="14">Little direct sun.</text>
+<text x="585" y="150" text-anchor="middle" font-size="17" font-weight="600">East</text>
+<text x="585" y="175" text-anchor="middle" font-size="14">Low sun in the morning.</text>
+<text x="585" y="195" text-anchor="middle" font-size="14">Hard to shade.</text>
+<text x="115" y="150" text-anchor="middle" font-size="17" font-weight="600">West</text>
+<text x="115" y="175" text-anchor="middle" font-size="14">Low sun late in the day.</text>
+<text x="115" y="195" text-anchor="middle" font-size="14">Hard to shade.</text>
+<text x="350" y="318" text-anchor="middle" font-size="17" font-weight="600">South</text>
+<text x="350" y="342" text-anchor="middle" font-size="14">High sun in summer, low sun in winter.</text>
+<text x="350" y="362" text-anchor="middle" font-size="14">Easy to shade with an overhang.</text>
+<circle cx="588" cy="240" r="11" fill="#cfe5e1" stroke="#0f5c56" stroke-width="2"/>
+<path d="M603 240L609 240M573 240L567 240M588 255L588 261M588 225L588 219M598.5 250.5L602.7 254.7M577.5 250.5L573.3 254.7M598.5 229.5L602.7 225.3M577.5 229.5L573.3 225.3" fill="none" stroke="#0f5c56" stroke-width="2"/>
+<circle cx="112" cy="240" r="11" fill="#cfe5e1" stroke="#0f5c56" stroke-width="2"/>
+<path d="M127 240L133 240M97 240L91 240M112 255L112 261M112 225L112 219M122.5 250.5L126.7 254.7M101.5 250.5L97.3 254.7M122.5 229.5L126.7 225.3M101.5 229.5L97.3 225.3" fill="none" stroke="#0f5c56" stroke-width="2"/>
+<circle cx="170" cy="340" r="11" fill="#cfe5e1" stroke="#0f5c56" stroke-width="2"/>
+<path d="M185 340L191 340M155 340L149 340M170 355L170 361M170 325L170 319M180.5 350.5L184.7 354.7M159.5 350.5L155.3 354.7M180.5 329.5L184.7 325.3M159.5 329.5L155.3 325.3" fill="none" stroke="#0f5c56" stroke-width="2"/>
+<path d="M660 67L660 23M668 35L660 23L652 35" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="660" y="88" text-anchor="middle" font-weight="600">N</text>
+</svg>

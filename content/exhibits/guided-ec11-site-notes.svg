@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="200" y="110" width="300" height="200" fill="#cfe5e1" stroke="#1d2624" stroke-width="5"/>
+<text x="350" y="190" text-anchor="middle" font-size="16" font-weight="600">Empty building</text>
+<text x="350" y="213" text-anchor="middle">One open floor</text>
+<text x="350" y="236" text-anchor="middle">Machine shop, 1950 to 1990</text>
+<rect x="200" y="14" width="300" height="62" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="40" text-anchor="middle" font-weight="600">Tire shop</text>
+<text x="350" y="62" text-anchor="middle" font-size="14">Loud tools, 8 am to 5 pm</text>
+<rect x="536" y="110" width="54" height="200" fill="#e3e7e5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="632" y="190" text-anchor="middle" font-weight="600">Alley</text>
+<text x="632" y="212" text-anchor="middle" font-size="14">Trucks,</text>
+<text x="632" y="231" text-anchor="middle" font-size="14">6 to 8 am</text>
+<rect x="18" y="110" width="146" height="200" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="91" y="196" text-anchor="middle" font-weight="600">Park</text>
+<text x="91" y="219" text-anchor="middle" font-size="14">Trees, quiet</text>
+<circle cx="50" cy="145" r="16" fill="#e3e7e5" stroke="#7b8984" stroke-width="1.5"/>
+<circle cx="120" cy="150" r="16" fill="#e3e7e5" stroke="#7b8984" stroke-width="1.5"/>
+<circle cx="60" cy="270" r="16" fill="#e3e7e5" stroke="#7b8984" stroke-width="1.5"/>
+<circle cx="125" cy="272" r="16" fill="#e3e7e5" stroke="#7b8984" stroke-width="1.5"/>
+<rect y="346" width="700" height="54" fill="#e3e7e5"/>
+<text x="120" y="379" text-anchor="middle" font-weight="600">Street</text>
+<rect x="400" y="354" width="130" height="34" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="465" y="376" text-anchor="middle" font-size="14">Bus stop</text>
+<path d="M350 310V328" fill="none" stroke="#0f5c56" stroke-width="6"/>
+<text x="350" y="302" text-anchor="middle" font-size="14">Door</text>
+<path d="M660 72V28M650 42L660 26L670 42" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="660" y="92" text-anchor="middle" font-weight="600">N</text>
+</svg>

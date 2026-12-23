@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 416" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="416" fill="#fff"/>
+<rect x="30" y="30" width="640" height="300" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M460 33V210M460 262V327" fill="none" stroke="#1d2624" stroke-width="11"/>
+<rect x="122" y="172" width="16" height="16" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="232" y="172" width="16" height="16" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="342" y="172" width="16" height="16" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<path d="M240 33V110H33" fill="none" stroke="#7b8984" stroke-width="2.5" stroke-dasharray="9 5"/>
+<rect x="535" y="215" width="132" height="112" fill="#cfe5e1" stroke="#1d2624" stroke-width="3"/>
+<text x="601" y="265" text-anchor="middle" font-weight="600">Toilets</text>
+<text x="601" y="287" text-anchor="middle" font-size="14">Water pipes</text>
+<text x="135" y="68" text-anchor="middle" font-size="14">Old office</text>
+<text x="135" y="88" text-anchor="middle" font-size="14">stud walls</text>
+<text x="240" y="220" text-anchor="middle" font-size="14">Steel columns</text>
+<text x="565" y="90" text-anchor="middle" font-weight="600">Back room</text>
+<text x="565" y="114" text-anchor="middle" font-size="14">Roof joists</text>
+<text x="565" y="133" text-anchor="middle" font-size="14">end on the</text>
+<text x="565" y="152" text-anchor="middle" font-size="14">block wall</text>
+<path d="M518 128H472M480 121L470 128L480 135" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+<text x="240" y="275" text-anchor="middle" font-weight="600">Shop floor</text>
+<path d="M110 330H390" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M110 330H390" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<text x="250" y="360" text-anchor="middle" font-size="14">Front windows</text>
+<path d="M30 392H70" fill="none" stroke="#1d2624" stroke-width="8"/>
+<text x="80" y="397" text-anchor="start" font-size="14">Stays</text>
+<rect x="160" y="380" width="40" height="22" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="210" y="397" text-anchor="start" font-size="14">Costly to move</text>
+<path d="M340 392H380" fill="none" stroke="#7b8984" stroke-width="2.5" stroke-dasharray="9 5"/>
+<text x="390" y="397" text-anchor="start" font-size="14">Can go</text>
+</svg>

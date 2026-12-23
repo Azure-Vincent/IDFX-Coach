@@ -1,0 +1,392 @@
+[
+  {
+    "id": "L-EC.2.2",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "title": "What the building is made of",
+    "minutes": 11,
+    "why": "An owner buys a one-story wood barn of 12,000 square feet for a barbecue restaurant. The code official says that a light, unprotected wood building of this size is too large for a restaurant, unless sprinklers go in throughout. Nobody had planned for that cost.",
+    "bigIdea": "How a building is made sets how tall, how large and how busy it may be.",
+    "newTerms": [
+      "noncombustible",
+      "fire-resistance-rating",
+      "construction-type"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.2.1",
+        "reason": "You need to know the parts of a building, such as columns and bearing walls, before you ask what they are made of."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Two questions about every part",
+        "markdown": "Put a log and a steel rod in a campfire. The log burns. The steel does not, but it gets soft and bends. So ask two questions about each main part of a building.\n\n- **Does it burn?** A material that does not is [[noncombustible]]: steel, brick, concrete.\n- **How long does it hold in a fire?** That is its [[fire-resistance-rating]], in hours. Two hours means it passed a test. It does not mean fireproof."
+      },
+      {
+        "heading": "Five types and two letters",
+        "markdown": "The 2021 International Building Code (IBC) puts every building into one of five groups, by its materials and hours. The group is the [[construction-type]].\n\nTypes I and II are noncombustible. Type III has noncombustible outside walls, but the inside may be wood. Type IV uses **mass timber**: large pieces of wood, solid or built up from smaller ones. **Heavy timber** is the oldest form. It was first made of solid wood. Large pieces char on the outside and burn slowly. Type V may use any material the code allows, including ordinary wood.\n\nThe letter shows the protection. In Type IIA, the steel frame needs a 1 hour rating. In Type IIB it needs none. **A does not mean sprinklers.** Sprinklers do not change the type."
+      },
+      {
+        "heading": "Why the type limits the use",
+        "markdown": "Hundreds of people high up in a building need a lot of time to get out. A light wood frame may not give them that time. So the code sets three limits: **height in feet, number of stories, and area**.\n\nTo find them, you need the construction type, the kind of use, and whether there are sprinklers throughout. The kind of use is a letter, such as B for offices, M for stores and A-2 for restaurants. Lesson L-EC.3.2 explains the letters.\n\nCheck each limit on its own. Passing two of three is not enough. Sprinklers often raise the limits, because they slow a fire while people leave."
+      },
+      {
+        "heading": "The weakest part decides",
+        "markdown": "A building must meet **every** requirement of its type. If one main part fails, the whole building drops to a lower type. It may then be too tall or too large for its use.\n\nThis is why interior work matters. A hole through a rated floor, or a column with its cover cut away, can weaken the whole building.\n\nA wall that carries nothing can have a rating too. The walls around an exit stair, for example, often have to keep fire and smoke out while people leave. So ask two things before you remove a wall: does it carry weight, and does it have a fire rating?\n\nIn Types I and II, new walls should be noncombustible too. The code lists exceptions, such as many nonbearing walls of **fire-retardant-treated wood**, which is wood treated to burn slowly."
+      },
+      {
+        "heading": "Finding the type",
+        "markdown": "Start with the original drawings. Then ask the architect, an engineer or the [[code-official]]. Never name the type from a photo."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec22-five-types.svg",
+        "alt": "A list of the five construction types. Type I: noncombustible, highest hours of protection. Type II: noncombustible, lower hours or none. Type III: outside walls noncombustible, inside any permitted material. Type IV: heavy timber or mass timber, large pieces burn slowly. Type V: any permitted material, often a light wood frame. A note says that after the number, A means more hours of protection than B.",
+        "width": 700,
+        "height": 404
+      },
+      "caption": "The five types in short. The code gives the full rules and exact hours."
+    },
+    "example": {
+      "situation": "A land surveying firm plans a new office with three stories, 38 feet high and 8,000 square feet on each story. It will have a light wood frame, Type VB, and no sprinklers. The 2021 IBC gives these limits for offices of two or more stories. All areas are for one story:\n\n- **Type VB, no sprinklers:** 40 feet, 2 stories, 9,000 square feet.\n- **Type VB, sprinklers:** 60 feet, 3 stories, 27,000 square feet.\n- **Type VA, no sprinklers:** 50 feet, 3 stories, 18,000 square feet.",
+      "steps": [
+        {
+          "do": "Name the three things you need: Type VB, offices, no sprinklers.",
+          "why": "They tell you which line to read."
+        },
+        {
+          "do": "Check the height: 38 feet is under 40. It passes.",
+          "why": "One limit at a time."
+        },
+        {
+          "do": "Check the area: 8,000 square feet is under 9,000. It passes.",
+          "why": "It would be easy to stop here, with two passes."
+        },
+        {
+          "do": "Check the stories: 3 is more than 2. It fails.",
+          "why": "The limits are separate. One failure stops the plan."
+        },
+        {
+          "do": "Try sprinklers throughout with Type VB: 60 feet, 3 stories, 27,000 square feet. All three pass.",
+          "why": "Sprinklers raise the limits. The type stays VB."
+        },
+        {
+          "do": "Try Type VA without sprinklers: 50 feet, 3 stories, 18,000 square feet. All three pass.",
+          "why": "More protection for the frame also raises the limits."
+        }
+      ],
+      "result": "The plan does not work as drawn. The owner can add sprinklers throughout, protect the structure to reach Type VA, or drop one story. This choice belongs at the very start, because it changes the cost of the whole building."
+    },
+    "tryIt": {
+      "problem": "An outdoor gear store plans a new two-story building. It will be 30 feet high, with 5,500 square feet on each story and no sprinklers. The 2021 IBC gives these limits for stores without sprinklers:\n\n- **Type VB:** 40 feet, 1 story, 9,000 square feet for each story.\n- **Type IIIB:** 55 feet, 2 stories, 12,500 square feet for each story.\n\nWill Type VB work? Which limit decides? Would Type IIIB work, and what would be different about the building?",
+      "hints": [
+        "Check height, stories and area one by one.",
+        "Did any limit fail? One is enough.",
+        "Think back to the five types. What must the outside walls of a Type III building be made of?"
+      ],
+      "solution": [
+        "**Type VB, height:** 30 is under 40. Pass.",
+        "**Type VB, area:** 5,500 is under 9,000. Pass.",
+        "**Type VB, stories:** 2 is more than 1. Fail. So Type VB does not work here.",
+        "**Type IIIB:** 30 is under 55, 2 stories are allowed, and 5,500 is under 12,500. All pass.",
+        "**The difference:** Type III needs noncombustible outside walls, such as brick or concrete. The inside may still be wood. One more fact, not in the lesson: outside walls that carry weight also need a 2 hour rating, even in Type IIIB."
+      ],
+      "answer": "Type VB fails because of the number of stories. Type IIIB passes all three limits, but its outside walls must be noncombustible."
+    },
+    "exam": {
+      "tested": "You may get a few limits and a building, and be asked if the building fits or what would make it fit. You may also be asked what a type or its letter means, or how interior work affects it.",
+      "clues": [
+        "A number and a letter, such as IIIB: a construction type.",
+        "\"Throughout\": sprinklers count for these limits only if the whole building has them.",
+        "\"Steel\" with nothing around it: it does not burn, but it may have no rating.",
+        "\"Cut,\" \"drill\" or \"remove\" near a rated part: the type may be at risk."
+      ],
+      "trap": "Reading A as \"has sprinklers.\" The letter is about the protection of the building's parts. Sprinklers are a separate question.",
+      "memorize": "The five types in one line each, what A and B mean, and the three separate limits.",
+      "lookUp": "The hours in IBC Table 601, and the limits in Tables 504.3 (height), 504.4 (stories) and 506.2 (area). First pick the use, then the sprinkler row, then the type. The tables have more rules for special cases, and other parts of the code may ask for sprinklers anyway."
+    },
+    "takeaways": [
+      "The construction type comes from the materials and the hours of protection. A means more protection than B.",
+      "Height, stories and area are three separate limits. All three must pass.",
+      "One weak part can lower the type of the whole building, so ask before you cut."
+    ],
+    "simpler": "Imagine three boxes for storing your things: a paper bag, a wooden crate and a metal safe. You would not put the same things in each. Old magazines can go in the bag. For anything that matters a lot, you want the safe.\n\nBuildings work in a similar way. Some are light and burn easily. Some are strong and hold for hours. The code asks how many people will be inside, how high up they will be, and how much floor there is. Then it says which kind of box is good enough.\n\nPutting in sprinklers is like keeping a bucket of water beside the crate. It is still a crate. But now you may trust it with more.\n\nThe letter A or B is something else. A means that the box itself has a thicker fire blanket around it.",
+    "another": {
+      "situation": "A postcard publisher wants to rent a two-story loft with bare steel beams. The broker says, \"It is all steel, so it is fireproof. Build your walls from any wood you like.\" The original drawings show no protection on the steel. What do you tell the publisher?",
+      "steps": [
+        {
+          "do": "Ask the first question: does steel burn? No.",
+          "why": "Steel is noncombustible, so the broker is half right."
+        },
+        {
+          "do": "Ask the second question: how long does it hold? Bare steel loses strength when it gets hot.",
+          "why": "No protection usually means no rating in hours."
+        },
+        {
+          "do": "Think about the type. Steel with no rating suggests Type IIB, if the outside walls and floors are noncombustible too.",
+          "why": "Type IIA would need 1 hour of protection on the frame."
+        },
+        {
+          "do": "Confirm it with the architect or the code official.",
+          "why": "A guess from beams alone is not enough. Wood floors would point to another type."
+        },
+        {
+          "do": "Answer the wall question: do not use plain wood by default.",
+          "why": "In Type II, new walls should be noncombustible. The code allows treated wood in many nonbearing walls."
+        }
+      ],
+      "result": "The loft may be fine for the publisher. But it is not fireproof, and plain wood walls are not a free choice. Confirm the type first, then plan metal studs or an exception that the code lists."
+    },
+    "checkQuestionIds": [
+      "EC-5201",
+      "EC-5202",
+      "EC-5203"
+    ],
+    "laterCheckIds": [
+      "EC-5204",
+      "EC-5205",
+      "EC-5206"
+    ],
+    "editionNote": "All values are from the 2021 IBC, the edition the exam uses. They are the table values before any increase for open space around the building. The barn in the opening story is too large even with the biggest increase. The code also allows some treated wood framing inside the outside walls of Type III buildings. The guidebook's short summary gives one height for all Type V buildings. The code gives different heights for VA and VB, so the code's values are used here.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202, mass timber",
+        "statement": "Type IV elements of solid, built-up, panelized or engineered wood that meet the code's minimum sizes.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-20",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1023.2",
+        "statement": "Walls around interior exit stairs are fire barriers. They need 2 hours if the stair connects four stories or more, and 1 hour if it connects fewer.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-36",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "503.1",
+        "statement": "Height, number of stories and area are limited by construction type and occupancy, and each limit is applied on its own.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "602.1 to 602.3 and Table 601",
+        "statement": "A building is one of five types. Types I and II use noncombustible elements except where the code allows others. Type III has noncombustible exterior walls. Table 601 gives the hours for each element.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 601",
+        "statement": "The primary structural frame needs 1 hour in Type IIA and 0 hours in Type IIB.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 601",
+        "statement": "Exterior bearing walls need 2 hours in Type IIIB and 0 hours in Type VB. Interior nonbearing walls need 0 hours by this table, but other sections can ask for a rating.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "506.2.1, 506.3 and Table 506.3.3",
+        "statement": "The area limit applies to each story. Open space around a building can add up to 75 percent of the value without sprinklers. For the barn: 6,000 + 0.75 × 6,000 = 10,500 square feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-6 and 5-9",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "602.4.4",
+        "statement": "Type IV-HT has noncombustible exterior walls and an interior of solid wood, laminated heavy timber or structural composite lumber.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "602.5 and 603.1",
+        "statement": "Type V elements may be of any permitted material. Types I and II allow listed combustible items, such as fire-retardant-treated wood in many nonbearing partitions.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-5",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 504.3",
+        "statement": "Group B and M height without and with sprinklers: Type IIIB 55 and 75 feet, Type VA 50 and 70 feet, Type VB 40 and 60 feet.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 504.4",
+        "statement": "Stories without and with sprinklers. Group B: Type VA 3 and 4, Type VB 2 and 3. Group M: Type IIIB 2 and 3, Type VB 1 and 2.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 506.2",
+        "statement": "Group B area in square feet, two or more stories, without and with sprinklers: Type VA 18,000 and 54,000, Type VB 9,000 and 27,000.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-7",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 506.2",
+        "statement": "Group M area in square feet. Without sprinklers: Type IIIB 12,500, Type VA 14,000, Type VB 9,000. With sprinklers, one story: Type VA 56,000, Type VB 36,000. With sprinklers, two or more stories: Type VA 42,000, Type VB 27,000.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-8",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Tables 504.4 and 506.2",
+        "statement": "A one-story Group A-2 building of Type VB: 6,000 square feet without sprinklers and 24,000 with them.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-4 and 5-7",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "118-119",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "124-127",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "138-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 503.1, printed page 5-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 504.3, printed page 5-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 504.4, printed page 5-4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 506.2.1 and 506.3, printed pages 5-6 and 5-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 506.2, printed pages 5-7 to 5-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 602.1 to 602.3 and Table 601, printed page 6-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 602.4.4, printed page 6-4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 602.5 and 603.1, printed page 6-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, mass timber, printed page 2-20",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1023.2, printed page 10-36",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 3, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

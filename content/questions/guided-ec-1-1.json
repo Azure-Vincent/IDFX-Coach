@@ -1,0 +1,432 @@
+[
+  {
+    "id": "EC-4101",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A lace museum is considering a corner building. The project lead asks you to begin with a site inventory. What should you hand in?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ranking of the sides of the building from best to worst for a museum",
+        "rationale": "That is analysis. It judges the sides before the facts behind the ranking are written down."
+      },
+      {
+        "id": "b",
+        "text": "A first layout that shows where the galleries and the shop could go",
+        "rationale": "That is design. It comes after the facts have been collected and compared with the needs."
+      },
+      {
+        "id": "c",
+        "text": "A record of the features and limits that exist on and around the site",
+        "rationale": "This is an inventory: facts only, ready to be compared with what the museum needs."
+      },
+      {
+        "id": "d",
+        "text": "A list of repairs and changes the owner should make before the opening",
+        "rationale": "That is a set of decisions. It assumes you already know what the facts mean."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An inventory is a record of what exists: features, limits and hours. Meaning comes in the next step, the analysis. A layout, a ranking or a list of fixes all depend on facts that nobody has collected yet.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis and Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 3, Building Siting, pages 38-41 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4102",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A mosaic studio may move into an old building. You wrote four notes on your visit and want to file each one in the right group. Place each note.",
+    "exhibit": {
+      "file": "exhibits/guided-ec11-note-groups.svg",
+      "alt": "Four boxes. Getting there: how people and goods arrive. Comfort: sun, wind, noise, views. The building: what stands here now. The past: what was here before. Each box has one empty space.",
+      "width": 700,
+      "height": 322,
+      "targets": [
+        {
+          "id": "arrive",
+          "label": "Getting there box",
+          "shape": {
+            "x": 55,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "The truck space tells you how clay, glass and other goods can arrive."
+        },
+        {
+          "id": "comfort",
+          "label": "Comfort box",
+          "shape": {
+            "x": 395,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "What people see from the windows belongs here, good or bad."
+        },
+        {
+          "id": "building",
+          "label": "The building box",
+          "shape": {
+            "x": 55,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "The stain shows the condition of the building that stands here today."
+        },
+        {
+          "id": "past",
+          "label": "The past box",
+          "shape": {
+            "x": 395,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "An earlier use is history, even when nothing of it can be seen now."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "dyeworks",
+          "label": "A dye works until 1948"
+        },
+        {
+          "id": "stain",
+          "label": "Water stain on the ceiling"
+        },
+        {
+          "id": "truck",
+          "label": "Truck space in the side lane"
+        },
+        {
+          "id": "view",
+          "label": "The view is a brick wall"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "truck": "arrive",
+        "view": "comfort",
+        "stain": "building",
+        "dyeworks": "past"
+      }
+    },
+    "explanation": "Each group asks a different question. How do people and goods arrive? What will people see, hear and feel? What stands here now? What was here before? Sorting notes this way shows quickly which group still has no facts in it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis and Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 3, Building Siting, pages 38-41 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4103",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "An umbrella repair shop will be open from 4 pm to 9 pm. Your teammate's report on a possible space has four lines. Which line should be changed before the report is used to choose the space?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"The front window faces the sidewalk and is 9 feet wide.\"",
+        "rationale": "This is a fact that anyone can measure. It holds at any hour."
+      },
+      {
+        "id": "b",
+        "text": "\"At noon, the sidewalk in front of the shop looked badly lit.\"",
+        "rationale": "This is a judgment made at the wrong hour. The shop needs facts about the light from 4 pm to 9 pm."
+      },
+      {
+        "id": "c",
+        "text": "\"The tram stops at the corner, about 150 feet from the door.\"",
+        "rationale": "This is a fact about getting there, with a distance that can be checked."
+      },
+      {
+        "id": "d",
+        "text": "\"The last tenant sold used cameras here from 1998 to 2019.\"",
+        "rationale": "This is a fact about the past, with dates. It gives no reason to doubt the space."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A good line in an inventory can be checked by someone else and says when it was true. \"Badly lit\" is an opinion, and it was formed at noon, hours before the shop opens. Write what was seen, and look again in the evening. The other lines can be checked by anyone and hold at any hour.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis and Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4104",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A stroke recovery center will fill this one-story building. It is open from 9 am to 3 pm. In one room, patients rest in chairs by the window. That room must be quiet, and the window must give them something pleasant to look at. Based on your notes, which room should it be?",
+    "exhibit": {
+      "file": "exhibits/guided-ec11-later-rooms.svg",
+      "alt": "Plan of a one-story building with four empty rooms, north at the top. Each room has one window. The north window faces a pond with willow trees, with a concrete mixing yard behind it that is loud from 7 am to 1 pm. The west side has a rose garden, quiet all day, but a solid fence 8 feet high stands between it and the window. The east window faces a blank brick wall 6 feet away, quiet all day. The south window faces a small courtyard with two old trees and a bench, quiet all day.",
+      "width": 700,
+      "height": 400,
+      "targets": [
+        {
+          "id": "A",
+          "label": "North room, facing the pond",
+          "shape": {
+            "x": 290,
+            "y": 140,
+            "w": 120,
+            "h": 42
+          },
+          "rationale": "The view is lovely, but the yard is loud for most of the opening hours."
+        },
+        {
+          "id": "D",
+          "label": "West room, on the side of the rose garden",
+          "shape": {
+            "x": 240,
+            "y": 199,
+            "w": 100,
+            "h": 42
+          },
+          "rationale": "It is quiet, but people at the window see a fence and no roses."
+        },
+        {
+          "id": "B",
+          "label": "East room, facing the brick wall",
+          "shape": {
+            "x": 360,
+            "y": 199,
+            "w": 100,
+            "h": 42
+          },
+          "rationale": "It is quiet, but there is nothing pleasant to look at."
+        },
+        {
+          "id": "C",
+          "label": "South room, facing the courtyard",
+          "shape": {
+            "x": 290,
+            "y": 259,
+            "w": 120,
+            "h": 42
+          },
+          "rationale": "It is quiet all day, and the window looks out on trees."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Check each side twice: what can people hear from 9 am to 3 pm, and what can they see? The pond is the prettiest feature, but the yard behind it is loud until 1 pm. The rose garden is quiet, but the fence hides it from the window. The brick wall is quiet and dull. The small courtyard sounds modest, yet it is the only side that passes both checks.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis and Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4105",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A client wants to open a roller-skating rink with as little change to the building as possible. The rink needs one large open floor and a high ceiling. Four empty buildings are for sale, and none has been changed since it was built. Which one should you visit first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A former hotel, because it was planned to receive the public",
+        "rationale": "Hotels do receive the public, but most of the floor is small rooms along corridors."
+      },
+      {
+        "id": "b",
+        "text": "A former apartment house, because its rooms are easy to combine",
+        "rationale": "Many walls would have to go, and some may be holding up the floors above."
+      },
+      {
+        "id": "c",
+        "text": "A former hospital wing, because its corridors are extra wide",
+        "rationale": "Wide corridors do not make one large open floor. The wards and rooms would have to go."
+      },
+      {
+        "id": "d",
+        "text": "A former factory, because its floors were built open and high",
+        "rationale": "Open floors and high ceilings are typical of factories, so this one probably needs the least change."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The use a building was designed for hints at what is inside. Factories often have generous ceiling heights and open floors. Hotels, apartments and hospital wings are made of many small rooms along corridors, so a rink would mean removing most of the inside. The visit still has to confirm the column spacing and the condition.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4106",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A basket makers' guild compares four places for its workshop. All four cost the same and fit its needs. Most members would travel there every day. The guild asks you which location does the least harm to the environment. What do you answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A new building with solar panels in an open field, with parking for 60 cars",
+        "rationale": "The panels help, but the field, the new roads and the large parking lot all add harm."
+      },
+      {
+        "id": "b",
+        "text": "An empty bank beside a tram stop, with its streets and pipes already there",
+        "rationale": "It reuses a building and lets members come without a car."
+      },
+      {
+        "id": "c",
+        "text": "An empty barn 12 miles outside the town, reached only by car",
+        "rationale": "It reuses a building, but every member has to drive there every day."
+      },
+      {
+        "id": "d",
+        "text": "A new building in a wood beside a tram stop, where the trees would be cut",
+        "rationale": "The tram helps, but trees are lost and everything has to be built new."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Look at two effects of a location: how people travel, and how much must be built new. The empty bank does well on both. Members can come by tram, and the building, streets and pipes are there already. The barn saves a building but adds a car trip for every member. The new buildings use more land and materials, and a big parking lot sends dirty rainwater into streams.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Location and Green Building (EPA)",
+        "url": "https://www.epa.gov/smartgrowth/location-and-green-building",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 3, Building Siting, page 44 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch3.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

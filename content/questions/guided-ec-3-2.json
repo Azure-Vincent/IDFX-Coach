@@ -1,0 +1,596 @@
+[
+  {
+    "id": "EC-6201",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "You are starting the code summary for a museum of vintage signs. Which three facts do you need first, to find its occupancy classification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The owner, the opening hours and the type of lease",
+        "rationale": "None of these shows how people use the space or what puts them at risk."
+      },
+      {
+        "id": "b",
+        "text": "The construction type, the height and the number of stories",
+        "rationale": "These set limits for the building later. They do not name the use."
+      },
+      {
+        "id": "c",
+        "text": "The activity, the number of people and the hazards",
+        "rationale": "These are the three questions behind the ten groups."
+      },
+      {
+        "id": "d",
+        "text": "The floor area, the finishes and the number of parking spaces",
+        "rationale": "Area helps to work out the number of people, but the other two do not help."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The classification follows the people and the danger: what they do, how many they are and what could harm them. The owner, the rent and the finishes do not change the group. The size of the building matters later, when you check its limits.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "302.1",
+        "statement": "There are ten occupancy groups. A use that the code does not name goes in the group it is most like in fire safety and hazard.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61-64",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 302.1 and 303.1, printed page 3-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-6202",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A boot company owns five buildings, and their names say little about their use. The 2021 IBC puts each one in a different group.\n\n- **Boot Academy:** adults learn to stitch leather in evening courses.\n- **Boot Lab:** 40 workers make boots on machines.\n- **Boot Club:** anyone may walk in, try on boots and buy them.\n- **Boot Barn:** guests sleep in small rooms, a night or two at a time.\n- **Boot Gallery:** boxes of boots wait there until shops order them.\n\nPlace each building in its group.",
+    "exhibit": {
+      "file": "exhibits/guided-ec32-five-doors.svg",
+      "alt": "Five boxes, each with one empty space, labeled Group B, Group F, Group M, Group R and Group S.",
+      "width": 700,
+      "height": 282,
+      "targets": [
+        {
+          "id": "B",
+          "label": "Group B box",
+          "shape": {
+            "x": 32,
+            "y": 72,
+            "w": 176,
+            "h": 46
+          },
+          "rationale": "Skill training for adults is listed under business."
+        },
+        {
+          "id": "F",
+          "label": "Group F box",
+          "shape": {
+            "x": 262,
+            "y": 72,
+            "w": 176,
+            "h": 46
+          },
+          "rationale": "Making boots is factory work."
+        },
+        {
+          "id": "M",
+          "label": "Group M box",
+          "shape": {
+            "x": 492,
+            "y": 72,
+            "w": 176,
+            "h": 46
+          },
+          "rationale": "Goods are displayed and sold to the public."
+        },
+        {
+          "id": "R",
+          "label": "Group R box",
+          "shape": {
+            "x": 147,
+            "y": 202,
+            "w": 176,
+            "h": 46
+          },
+          "rationale": "Guests sleep here."
+        },
+        {
+          "id": "S",
+          "label": "Group S box",
+          "shape": {
+            "x": 377,
+            "y": 202,
+            "w": 176,
+            "h": 46
+          },
+          "rationale": "The building only keeps goods."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "club",
+          "label": "Boot Club"
+        },
+        {
+          "id": "barn",
+          "label": "Boot Barn"
+        },
+        {
+          "id": "lab",
+          "label": "Boot Lab"
+        },
+        {
+          "id": "academy",
+          "label": "Boot Academy"
+        },
+        {
+          "id": "gallery",
+          "label": "Boot Gallery"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "club": "M",
+        "lab": "F",
+        "gallery": "S",
+        "academy": "B",
+        "barn": "R"
+      }
+    },
+    "explanation": "Read the activity and ignore the name. Skill training for adults is Group B, although \"academy\" sounds like a school. Making boots is Group F, and selling them to the public is Group M. Guests sleep in the Boot Barn, so it is Group R. Nobody looks at the boots in the Boot Gallery. They are only stored there, so it is Group S.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "304.1",
+        "statement": "Group B covers offices, professional and service uses, and skill training outside a school.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "306.2 and 306.3",
+        "statement": "Factories are F-1 for moderate hazard and F-2 for low hazard.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-3 and 3-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "309.1",
+        "statement": "Group M covers the display and sale of goods in a place open to the public.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-9",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "311.1 and 311.1.1",
+        "statement": "Storage is Group S. A storage room that is accessory to another occupancy is part of that occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-11",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61-64",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.2 to 304.1, printed page 3-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 305.1 to 306.2, printed page 3-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.5 and 309.1, printed page 3-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 310.1, printed page 3-10",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 311.1 to 311.2, printed page 3-11",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-6203",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A lamp maker's workshop is Group F-1. Beside it is a storeroom for lampshades, used only for the lamps made there. A teammate's code summary calls the storeroom Group S-1 and the building a mixed occupancy. What should you change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "List the storeroom as part of the F-1 workshop, with one group in all",
+        "rationale": "The storeroom only serves the workshop, so it takes the same group."
+      },
+      {
+        "id": "b",
+        "text": "Keep S-1 for the storeroom, but call it an accessory occupancy",
+        "rationale": "An accessory occupancy has its own group. This room has none of its own."
+      },
+      {
+        "id": "c",
+        "text": "Keep S-1 for the storeroom, and add a fire-rated wall around it",
+        "rationale": "The wall would answer a mixed occupancy that does not exist here."
+      },
+      {
+        "id": "d",
+        "text": "List the storeroom as Group U, because nobody works in it all day",
+        "rationale": "Group U is for small buildings such as sheds. It is not a class for quiet rooms."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "In the 2021 IBC, a storage room that only serves another use is part of that use. The storeroom serves only this workshop, so it is F-1 as well. That leaves one group, so there is no mixed occupancy and no accessory percentage to work out.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "311.1 and 311.1.1",
+        "statement": "Storage is Group S. A storage room that is accessory to another occupancy is part of that occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-11",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 311.1 to 311.2, printed page 3-11",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 305.1 to 306.2, printed page 3-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-6204",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A shipping company's office floor (Group B) includes a room where the staff play table games together. The room has 900 square feet and a code count of 42 people. It serves only this office. How does the 2021 IBC treat the room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "As Group A, because the room is larger than 750 square feet",
+        "rationale": "Size is one of two tests, and the room needs to pass only one. The count of 42 does it."
+      },
+      {
+        "id": "b",
+        "text": "As Group B, because a count under 50 people is enough by itself",
+        "rationale": "A room with fewer than 50 people passes, even if it is larger than 750 square feet."
+      },
+      {
+        "id": "c",
+        "text": "As Group A, because any room for games is a place of recreation",
+        "rationale": "The activity is a kind of assembly, but a small room inside another use has its own rule."
+      },
+      {
+        "id": "d",
+        "text": "As Group B, because a room inside an office can never be Group A",
+        "rationale": "With 50 people or more in this room of 900 square feet, it would be Group A."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Playing games together is a kind of assembly, so check the two small room tests. The code count is 42, which is fewer than 50. The size is 900 square feet, which is more than 750. One of the two tests is enough, so the room is Group B or part of the office use. If the count rose to 50 or more, it would pass neither test, and Group A would apply.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.2",
+        "statement": "An accessory assembly room with fewer than 50 people, or with less than 750 square feet, is Group B or part of the main occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 302.1 and 303.1, printed page 3-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-6205",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A comic book store (Group M) fills one story. Four small rooms open directly off the sales floor. Together they take 9 percent of the story, and the code official accepts all four as accessory uses. Under the 2021 IBC, which one must still have a fire-rated separation from the store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The room where adults take evening drawing lessons",
+        "rationale": "This is a Group B use, and an accessory room of this kind needs no separation."
+      },
+      {
+        "id": "b",
+        "text": "The office where the staff order stock and pay bills",
+        "rationale": "An accessory office needs no separation from the store it serves."
+      },
+      {
+        "id": "c",
+        "text": "The guest room where visiting artists stay overnight",
+        "rationale": "Sleeping rooms are an exception to the rule for accessory uses."
+      },
+      {
+        "id": "d",
+        "text": "The workshop where the staff print posters to sell",
+        "rationale": "It makes things, but the small workshop is not a high hazard use."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Accessory uses in most cases need no fire-rated wall between them and the main use. Rooms for sleeping are an exception, because people who are asleep notice a fire late. The guest room therefore needs rated walls between it and the store, even though it is small. The other three rooms can open to the sales floor without a separation for their use.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "508.2",
+        "statement": "Accessory occupancies together may take up to 10 percent of the floor area of their story. They must also stay within the area limit without sprinklers for their own group. In most cases no separation is required.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-12",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "508.2.4 and 420.2",
+        "statement": "Accessory uses usually need no separation from the main use. Sleeping units are an exception: walls between them and other uses beside them must be fire partitions.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-12 and 4-42",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 508.2 and 508.3, printed page 5-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 420.1 to 420.3, printed page 4-42; section 708.3, printed page 7-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "90-91",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-6206",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A swim school wants to put a pool in a former appliance store. There will be no seats for spectators. The code count is 70 people. The owner says, \"The store was open to the public, and so are we. So nothing changes.\" The city uses the 2021 IBC. What is the best answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The owner is right, because both places are open to the public",
+        "rationale": "The code looks at what people do in the space, and not only at who may come in."
+      },
+      {
+        "id": "b",
+        "text": "The owner is right, because the pool has no seats for spectators",
+        "rationale": "That choice separates A-3 from A-4. It does not turn a pool into a store."
+      },
+      {
+        "id": "c",
+        "text": "The space becomes Group E, so ask the school board for a review",
+        "rationale": "A swim school is recreation and training. It is not a school through 12th grade."
+      },
+      {
+        "id": "d",
+        "text": "The space becomes Group A-3, so ask the code official what must change",
+        "rationale": "The group changes from M to A-3, which is probably a change of occupancy."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Being open to the public does not decide the group. A store is Group M, because people come to buy goods. The IBC lists indoor pools without spectator seating under Group A-3, and with 70 people the small space rule does not help. So the classification changes, and the code will probably ask for more safety. Ask the code official before the lease is signed.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.2 to 303.6",
+        "statement": "Assembly groups: A-1 performing arts and film, A-2 food and drink, A-3 worship, recreation and other uses, A-4 indoor sports with spectators, A-5 outdoor events.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.1",
+        "statement": "An assembly building or tenant space with an occupant load of less than 50 is Group B.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "309.1",
+        "statement": "Group M covers the display and sale of goods in a place open to the public.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-9",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "A change in occupancy classification is a change of occupancy when the code asks for more safety than the building now has.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 302.1 and 303.1, printed page 3-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.2 to 304.1, printed page 3-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.5 and 309.1, printed page 3-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, change of occupancy, printed page 2-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

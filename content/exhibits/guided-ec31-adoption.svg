@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 346" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="346" fill="#fff"/>
+<text x="350" y="28" text-anchor="middle" font-size="16" font-weight="600">From a book on a shelf to a rule on your project</text>
+<rect x="20" y="50" width="190" height="130" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="115" y="86" text-anchor="middle" font-size="16" font-weight="600">Model code</text>
+<text x="115" y="114" text-anchor="middle" font-size="14">Written by an</text>
+<text x="115" y="134" text-anchor="middle" font-size="14">outside group</text>
+<rect x="255" y="50" width="190" height="130" fill="#cfe5e1" stroke="#0f5c56" stroke-width="3"/>
+<text x="350" y="86" text-anchor="middle" font-size="16" font-weight="600">Adoption</text>
+<text x="350" y="114" text-anchor="middle" font-size="14">City or state picks an</text>
+<text x="350" y="134" text-anchor="middle" font-size="14">edition, may change it</text>
+<rect x="490" y="50" width="190" height="130" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="585" y="86" text-anchor="middle" font-size="16" font-weight="600">Your project</text>
+<text x="585" y="114" text-anchor="middle" font-size="14">The adopted version</text>
+<text x="585" y="134" text-anchor="middle" font-size="14">is the rule here</text>
+<path d="M213 115H250M242 108L251 115L242 122M448 115H485M477 108L486 115L477 122" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="20" y="226" width="190" height="100" fill="#fff" stroke="#7b8984" stroke-width="2"/>
+<text x="115" y="262" text-anchor="middle" font-size="16" font-weight="600">Standard</text>
+<text x="115" y="290" text-anchor="middle" font-size="14">Detailed how-to</text>
+<path d="M115 224V188M108 196L115 187L122 196" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<text x="130" y="201" text-anchor="start" font-size="14">The code refers to the standard,</text>
+<text x="130" y="219" text-anchor="start" font-size="14">so it comes along.</text>
+<rect x="490" y="226" width="190" height="100" fill="#fff" stroke="#7b8984" stroke-width="2"/>
+<text x="585" y="262" text-anchor="middle" font-size="16" font-weight="600">Federal law</text>
+<text x="585" y="290" text-anchor="middle" font-size="14">Applies in every state</text>
+<path d="M585 224V188M578 196L585 187L592 196" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="340" fill="#fff"/>
+<rect x="20" y="50" width="310" height="270" fill="#cfe5e1" stroke="#1d2624" stroke-width="3"/>
+<rect x="370" y="50" width="310" height="270" fill="#f4f6f5" stroke="#1d2624" stroke-width="3"/>
+<text x="350" y="28" text-anchor="middle" font-size="17" font-weight="600">One project, two separate checks</text>
+<text x="175" y="84" text-anchor="middle" font-size="17" font-weight="600">Zoning office</text>
+<text x="175" y="110" text-anchor="middle">May this use be on this lot?</text>
+<text x="525" y="84" text-anchor="middle" font-size="17" font-weight="600">Code official</text>
+<text x="525" y="110" text-anchor="middle">Is this space safe for this use?</text>
+<text x="60" y="150" text-anchor="start">•  Kind of use</text>
+<text x="60" y="186" text-anchor="start">•  Distance from the lot line</text>
+<text x="60" y="222" text-anchor="start">•  Height and size</text>
+<text x="60" y="258" text-anchor="start">•  Parking</text>
+<text x="410" y="150" text-anchor="start">•  Ways out</text>
+<text x="410" y="186" text-anchor="start">•  Fire safety</text>
+<text x="410" y="222" text-anchor="start">•  Access for disabled people</text>
+<text x="410" y="258" text-anchor="start">•  Toilets and fresh air</text>
+<text x="175" y="302" text-anchor="middle" font-weight="600">A yes here</text>
+<text x="525" y="302" text-anchor="middle" font-weight="600">is not a yes here</text>
+<path d="M222 297H434M422 290L436 297L422 304" fill="none" stroke="#0f5c56" stroke-width="2.5"/>
+</svg>

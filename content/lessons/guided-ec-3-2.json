@@ -1,0 +1,386 @@
+[
+  {
+    "id": "L-EC.3.2",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "title": "Occupancy: what people do sets the rules",
+    "minutes": 11,
+    "why": "A client leases \"a studio\" that used to be an office. Then you learn the plan: magic shows for 80 guests, four nights a week. In the code, that is a theater crowd and not an office. The space may need more ways out, sprinklers and more toilets, and the lease is already signed.",
+    "bigIdea": "The code sorts a space by what people do there, how many they are and how much danger they face, and not by its name.",
+    "newTerms": [
+      "occupancy-classification",
+      "accessory-occupancy",
+      "mixed-occupancy"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.3.1",
+        "reason": "You need to know which code your city or state has adopted before you use its groups."
+      },
+      {
+        "lessonId": "L-EC.1.3",
+        "reason": "A move from one group to another is often a change of use."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "The name on the door tells you little",
+        "markdown": "A \"studio\" can be a desk and a lamp. It can also be a hall full of guests. The two are not equally safe, so the code does not ask for the name. It asks three questions.\n\n- **What do people do here?** Eat, work, sleep, buy, store?\n- **How many are there?** More people need more ways out.\n- **What makes it dangerous?** People may be asleep, very young or ill. Goods may burn fast.\n\nThe answer is the [[occupancy-classification]], a letter that opens the right set of rules."
+      },
+      {
+        "heading": "Ten groups",
+        "markdown": "The 2021 International Building Code (IBC) has ten groups, shown in the drawing. Some have numbers for finer steps. Group A, for assembly, covers people who gather. A-1 is for shows and films, A-2 for food and drink, and A-3 for worship, recreation and most other gatherings. A-4 is indoor sports with spectators, and A-5 is outdoor events.\n\nIs your use not named? Choose the group that is most like it in fire danger, and ask the [[code-official]] to confirm."
+      },
+      {
+        "heading": "The number can change the letter",
+        "markdown": "A small gathering is less risky than a large one. So an assembly space with **fewer than 50 people** is Group B if it is the whole tenant space.\n\nInside a larger use, an assembly room does not count as Group A if it has fewer than 50 people **or** less than 750 square feet. It is then Group B or part of the main use.\n\n\"People\" means the number the code works out, the [[occupant-load]]. Lesson L-EC.3.3 shows how."
+      },
+      {
+        "heading": "Several uses in one building",
+        "markdown": "Classify each part by itself. A storeroom that only serves the shop is part of the shop.\n\nIs another use small, and does it support the main one? Then it may be an [[accessory-occupancy]]. All accessory uses together may take up to **10 percent** of the floor area of their story. The small use still follows the rules of its own group, but in most cases it needs no fire-rated wall around it. High hazard uses and rooms for sleeping are exceptions. Each small use must also stay within the area limit for its own group in a building without sprinklers. Lesson L-EC.2.2 shows such limits.\n\nIf the smaller uses are larger than that, you have a [[mixed-occupancy]]. You have two choices:\n\n- **Separate the parts**, with fire-rated construction where the code's table asks for it. Some pairs of groups need no such wall. But without one, the strictest fire protection rules of the groups still cover both parts.\n- **Leave them unseparated.** Then the strictest fire protection rules and size limits among the groups cover the whole area. Other rules, such as those for exits, still follow each part's own group. High hazard uses and rooms for sleeping still need their walls."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec32-ten-groups.svg",
+        "alt": "The ten occupancy groups. A, assembly: crowds at shows, meals and worship. B, business: offices and services. E, education: through 12th grade. F, factory: making things. H, high hazard: dangerous materials. I, institutional: people who need care. M, mercantile: selling goods. R, residential: people who sleep there. S, storage: keeping things. U, utility: sheds and small garages. Groups A, I and R are shaded, with a note that they often need extra care because of crowds, people who cannot leave alone, and sleep.",
+        "width": 700,
+        "height": 400
+      },
+      "caption": "A first guide to the ten groups. The code gives lists, numbers and exceptions for each."
+    },
+    "example": {
+      "situation": "A bead shop fills the only story of a building, 5,000 square feet in all. The sales floor has 4,300 square feet. A room of 400 square feet is for jewelry classes, with a code count of 24 people. A storeroom of 300 square feet holds goods for the shop. How do you classify it, under the 2021 IBC?",
+      "steps": [
+        {
+          "do": "Start with the main use: selling goods to the public. That is Group M.",
+          "why": "It fills most of the floor and is the reason people come."
+        },
+        {
+          "do": "Look at the class room: adults learn a skill. That is Group B.",
+          "why": "Skill training outside a school is listed under Group B. With 24 people, it is far below 50 as well."
+        },
+        {
+          "do": "Look at the storeroom: part of Group M.",
+          "why": "It serves only the shop, so it is not a use of its own."
+        },
+        {
+          "do": "Test the class room as an accessory use: 400 ÷ 5,000 = 8 percent.",
+          "why": "That is within 10 percent, and far under the area limit for Group B. The storeroom does not count, because it belongs to the shop."
+        },
+        {
+          "do": "Decide: Group M, with an accessory Group B.",
+          "why": "No fire-rated wall is needed between them because of the two uses."
+        },
+        {
+          "do": "Write it in the code summary, and ask the code official to confirm.",
+          "why": "Every later step uses these letters, starting with the number of people."
+        }
+      ],
+      "result": "The answer is \"Group M, with an accessory class room in Group B.\" If the classes grow to 600 square feet, that is 12 percent, and the building becomes a mixed occupancy. The code's table asks for no fire-rated wall between a shop and a Group B room. But the size limits must then be checked for both groups, and the stricter fire protection rules cover both. Now you are ready to work out the number of people."
+    },
+    "tryIt": {
+      "problem": "A crossword publisher owns a one-story building of 12,000 square feet:\n\n- 9,900 square feet of offices for the publisher.\n- 600 square feet with chairs, where the staff meet visiting puzzle writers. The code count is 35 people.\n- 1,500 square feet rented to another company, which stores wood tables and chairs for parties there. The 2021 IBC lists stored furniture under S-1, moderate hazard.\n\nThe code's table asks for no fire-rated wall between Groups B and S-1.\n\nThe owner says, \"It is nearly all offices, so it is one group.\" Classify each part. Can the storage be an accessory use? What follows from your answer?",
+      "hints": [
+        "Ask of each part: what do people do here, and whom does it serve?",
+        "Compare the meeting room with 50 people and with 750 square feet.",
+        "What percent of the story is the storage? Does it support the offices?"
+      ],
+      "solution": [
+        "**Offices:** Group B, the main use.",
+        "**Meeting room:** 35 people is fewer than 50, so it does not count as Group A. It is Group B, like the offices.",
+        "**Storage:** Group S-1. It serves another company, so it is not part of the offices.",
+        "**Accessory test:** 1,500 ÷ 12,000 = 12.5 percent, over the limit of 10. The storage also does not support the offices.",
+        "**So:** it is a mixed occupancy, B and S-1. No fire-rated wall is needed between these two groups. But the building must be checked against the size limits for both, and the stricter fire protection rules cover both parts."
+      ],
+      "answer": "B for the offices and the meeting room, and S-1 for the storage. The storage is not accessory, so the building is a mixed occupancy."
+    },
+    "exam": {
+      "tested": "You may get a short description and be asked for the group. You may also be asked whether a small room is accessory, or what changes when the number of people changes.",
+      "clues": [
+        "The verb: sell, make, store, sleep, teach, eat, watch.",
+        "\"Fewer than 50\" or \"750 square feet\": the small room rules.",
+        "\"10 percent\": the accessory limit, for one story.",
+        "Ages of children, and whether people can leave without help."
+      ],
+      "trap": "Going by the name. A cooking school for adults is not Group E, and a radio station with an audience is not only Group B.",
+      "memorize": "The ten letters, the three questions, and the numbers 50, 750 and 10 percent.",
+      "lookUp": "The lists and exceptions in IBC Chapter 3. Look up day care, care homes and factories every time, because small facts change the group. Accessory uses must also stay under an area limit for their own group. The rules for several uses are in section 508."
+    },
+    "takeaways": [
+      "Classify by what people do, how many they are and how much danger they face.",
+      "An assembly space with fewer than 50 people is usually not Group A.",
+      "Up to 10 percent of the story can be accessory. Beyond that, plan a mixed occupancy."
+    ],
+    "simpler": "Picture a big hall. On Monday, five people read there. On Tuesday, 200 people dance. On Wednesday, it holds boxes. On Thursday, children sleep there on mats.\n\nIt is the same hall every day. But if a fire started, which day would worry you most? The boxes need no way out. The five readers can walk to the door. The 200 dancers would crowd it. The sleeping children would not even know.\n\nThat is why the code gives each kind of day its own letter. The letter does not describe the hall. It describes the people, what they are doing and what could go wrong.",
+    "another": {
+      "situation": "A church rents out rooms on its ground floor on weekdays. A group will care for 14 children there, all younger than 2. The pastor says, \"The church is Group A-3, so the rooms are too.\" The city uses the 2021 IBC. Is the pastor right?",
+      "steps": [
+        {
+          "do": "Name the activity: day care, on weekdays, and not during worship.",
+          "why": "If parents were next door at a service, the rooms would stay part of the church. Here they are not."
+        },
+        {
+          "do": "Check the number: 14 children is more than 5.",
+          "why": "With five or fewer, the rooms would also stay part of the main use."
+        },
+        {
+          "do": "Think about the danger. Children this young cannot leave alone.",
+          "why": "That is why the starting point is Group I-4, for day care."
+        },
+        {
+          "do": "Look for the exception. Do the rooms have doors straight to the outside, on the level where people exit?",
+          "why": "If every room does, children aged 2 1/2 or less (up to 100 of them) can be classed as Group E."
+        },
+        {
+          "do": "Ask the code official, with a sketch of the doors.",
+          "why": "The doors decide between I-4 and E. Either way, it is not A-3."
+        }
+      ],
+      "result": "The pastor is not right for weekdays. The rooms are I-4, or E if each one has its own exit door to the outside. The building is the same. The people and the hours are different."
+    },
+    "checkQuestionIds": [
+      "EC-6201",
+      "EC-6202",
+      "EC-6203"
+    ],
+    "laterCheckIds": [
+      "EC-6204",
+      "EC-6205",
+      "EC-6206"
+    ],
+    "editionNote": "The groups and numbers are from the 2021 IBC, the edition the exam uses. If you also study from the Codes Guidebook, note three differences. The guidebook asks for both fewer than 50 people and less than 750 square feet, while the code needs only one of them. It says less than 10 percent, while the code allows up to 10 percent. It also applies the strictest rules of every kind to parts that are not separated. The code does this for fire protection and size limits, with extra rules for some high-rise buildings and hospitals. This lesson follows the code.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "302.1",
+        "statement": "There are ten occupancy groups. A use that the code does not name goes in the group it is most like in fire safety and hazard.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.1",
+        "statement": "An assembly building or tenant space with an occupant load of less than 50 is Group B.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.1.2",
+        "statement": "An accessory assembly room with fewer than 50 people, or with less than 750 square feet, is Group B or part of the main occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "303.2 to 303.6",
+        "statement": "Assembly groups: A-1 performing arts and film, A-2 food and drink, A-3 worship, recreation and other uses, A-4 indoor sports with spectators, A-5 outdoor events.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "304.1",
+        "statement": "Group B covers offices, professional and service uses, and skill training outside a school.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "305.1 and 305.2",
+        "statement": "Group E covers six or more people at one time for education through 12th grade, and day care for more than five children older than 2 1/2.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "306.2 and 306.3",
+        "statement": "Factories are F-1 for moderate hazard and F-2 for low hazard.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-3 and 3-4",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "308.5",
+        "statement": "Day care for more than five people is Group I-4. It can be Group E for up to 100 children aged 2 1/2 or less, if their rooms are on the exit level and each has an exit door to the outside.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-9",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "308.5.2",
+        "statement": "Day care rooms in a place of worship, used during religious functions, are part of the main occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-9",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "309.1",
+        "statement": "Group M covers the display and sale of goods in a place open to the public.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-9",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "311.1 and 311.1.1",
+        "statement": "Storage is Group S. A storage room that is accessory to another occupancy is part of that occupancy.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-11",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "311.2",
+        "statement": "Stored furniture is listed under Group S-1, moderate-hazard storage.",
+        "confirmedIn": "2021 IBC, first printing, p. 3-11",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "508.2",
+        "statement": "Accessory occupancies together may take up to 10 percent of the floor area of their story. They must also stay within the area limit without sprinklers for their own group. In most cases no separation is required.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-12",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "508.1, 508.3 and 508.4",
+        "statement": "Each part of a building is classified on its own. Separated parts follow Table 508.4, and the strictest Chapter 9 rules apply to all parts that no fire barrier separates (508.4.1). In a nonseparated area, the strictest Chapter 9 fire protection rules and the strictest height, story and area limits of the groups apply to the whole area. Groups H-2 to H-5 and sleeping units still need their separations there (508.3.3).",
+        "confirmedIn": "2021 IBC, first printing, p. 5-12",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 508.4",
+        "statement": "Hours of separation between occupancy groups. No separation is asked for between Groups B, F-1, M and S-1, with or without sprinklers. Other pairs may need one or more hours.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-13",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61-64",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "90-91",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "92-93",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 302.1 and 303.1, printed page 3-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 303.2 to 304.1, printed page 3-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 305.1 to 306.2, printed page 3-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 306.3 and 307.1, printed page 3-4",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 308.5 and 309.1, printed page 3-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 310.1, printed page 3-10",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 311.1 to 311.2, printed page 3-11",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 312.1, printed page 3-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 508.2 and 508.3, printed page 5-12",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 508.4.4 and Table 508.4, printed page 5-13",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

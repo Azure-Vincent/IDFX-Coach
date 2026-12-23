@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 310" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="310" fill="#fff"/>
+<text x="350" y="28" text-anchor="middle" font-size="16" font-weight="600">Offices (Group B): largest area for each story, in square feet</text>
+<rect x="20" y="44" width="660" height="250" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<path d="M20 94H680" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M20 160H680M20 228H680" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<path d="M320 44V294M500 44V294" fill="none" stroke="#7b8984" stroke-width="1.5"/>
+<text x="410" y="75" text-anchor="middle" font-weight="600">Type IIIB</text>
+<text x="590" y="75" text-anchor="middle" font-weight="600">Type VA</text>
+<text x="36" y="132" text-anchor="start" font-weight="600">No sprinklers</text>
+<text x="36" y="199" text-anchor="start" font-weight="600">Sprinklers, one story</text>
+<text x="36" y="266" text-anchor="start" font-weight="600">Sprinklers, two or more stories</text>
+<text x="365" y="132" text-anchor="middle" font-size="16">19,000</text>
+<text x="365" y="199" text-anchor="middle" font-size="16">76,000</text>
+<text x="365" y="266" text-anchor="middle" font-size="16">57,000</text>
+<text x="545" y="132" text-anchor="middle" font-size="16">18,000</text>
+<text x="545" y="199" text-anchor="middle" font-size="16">72,000</text>
+<text x="545" y="266" text-anchor="middle" font-size="16">54,000</text>
+</svg>

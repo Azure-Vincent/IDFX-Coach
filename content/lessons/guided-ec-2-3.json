@@ -1,0 +1,231 @@
+[
+  {
+    "id": "L-EC.2.3",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "title": "Suspect, stop, test",
+    "minutes": 9,
+    "why": "A crew grinds old glue off the floor of a former shoe repair shop. The next day, someone asks what was in it. Nobody knows. Work stops, the shop next door closes, and the owner pays for testing and cleaning that nobody had planned.",
+    "bigIdea": "If an old material might be dangerous, treat it as dangerous until a trained person has tested it.",
+    "newTerms": [
+      "asbestos",
+      "lead-based-paint",
+      "pcbs",
+      "accredited-asbestos-inspector"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.2.1",
+        "reason": "You need to know which walls, floors and ceilings you plan to change. Those are the ones to check."
+      },
+      {
+        "lessonId": "L-EC.2.2",
+        "reason": "A coating on steel may be part of the building's fire protection. That lesson explains why this matters."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "You cannot tell by looking",
+        "markdown": "You find a mushroom in the woods. It looks fine. You still do not eat it until someone who knows mushrooms has checked it.\n\nOld building materials are the same. The dangerous ones look normal. So you do not say \"it is safe\" or \"it is dangerous.\" You say, \"I suspect it, so nobody touches it until it is tested.\""
+      },
+      {
+        "heading": "What to suspect",
+        "markdown": "- **[[asbestos|Asbestos]]** is a fiber. Look for old vinyl floor tile and its glue, textured ceilings, sprayed coatings on steel, wall patching, pipe wrap and shingles. Age is only a hint. No year proves that a material is free of it.\n- **[[lead-based-paint|Lead-based paint]]** was banned in 1978 for homes, child care centers and preschools. Old paint in other buildings is suspect too.\n- **[[pcbs|PCBs]]** are chemicals in some old paint, window sealant (caulk) and fluorescent lights. In a light, suspect the **ballast**, the part that controls the lamp. Buildings from about 1950 to 1979 are the concern.\n- **Radon** is a gas. You cannot see or smell it. It seeps in from the soil, so test rooms on and below the ground level.\n- **Mold** grows where materials stay damp."
+      },
+      {
+        "heading": "Why you stop",
+        "markdown": "Asbestos in good condition, left alone, is not likely to harm anyone. The danger starts when someone cuts, sands, drills or scrapes it. That sets fibers free, and people breathe them in. Work on old paint makes lead dust in the same way.\n\nSo compare the suspects with your plan. **Which ones will the work touch?** Those come first."
+      },
+      {
+        "heading": "Who tests, and who decides",
+        "markdown": "A trained person, such as an [[accredited-asbestos-inspector]], takes the samples and a laboratory tests them. You do not take them yourself. A careless sample can release the very fibers you fear. It is also wise to use one firm for testing and another for removal, so that nobody profits from a bad result.\n\nBefore a renovation in most business and public buildings, federal rules ask for a thorough asbestos inspection. State rules may ask for more."
+      },
+      {
+        "heading": "What can happen next",
+        "markdown": "Removal is only one answer. Sound asbestos that the work will not touch can often stay, if it is recorded and watched. It can also be sealed or covered. If the plan must disturb it, trained workers repair or remove it first.\n\nTwo cases differ. Radon needs a test in every case, because nothing shows. Mold needs the water stopped first, or it will come back."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec23-four-steps.svg",
+        "alt": "Four steps in a row. Step 1, suspect: old material that fits a known risk. Step 2, stop, shown with a stronger border: do not cut, sand, drill or scrape. Step 3, test: a trained person takes the samples. Step 4, decide: leave it, cover it, or have it removed. A note says that the designer does steps 1 and 2, and trained people do step 3 and any work in step 4.",
+        "width": 700,
+        "height": 224
+      },
+      "caption": "The order matters. Most of the harm comes from skipping step 2."
+    },
+    "example": {
+      "situation": "A dental office from 1965 will become a flower shop. The plan is to take up the old vinyl floor tiles, hang plant hooks from the textured ceiling, and wash the walls. Behind a closed panel, an old hot water pipe is wrapped in white material. The crew is booked for next week. What do you do?",
+      "steps": [
+        {
+          "do": "List the suspects: floor tiles and their glue, the ceiling texture and the pipe wrap. Add the old wall paint.",
+          "why": "The first three often held asbestos. Paint from 1965 may contain lead."
+        },
+        {
+          "do": "Compare them with the plan. The floor and the ceiling will be disturbed. The pipe wrap will not.",
+          "why": "Taking up tiles and drilling for hooks could release fibers. The closed panel stays closed."
+        },
+        {
+          "do": "Tell the client and the contractor in writing: no work on the floor or the ceiling yet.",
+          "why": "A stop only works if everyone who holds a tool knows about it."
+        },
+        {
+          "do": "Advise the client to hire an accredited inspector.",
+          "why": "This is a renovation in a commercial building, so an inspection is required, not only wise."
+        },
+        {
+          "do": "Think ahead for both results.",
+          "why": "The tiles may be covered or removed, and each way has its own cost and time."
+        },
+        {
+          "do": "Mark the pipe wrap on the drawings as suspect.",
+          "why": "The next person who opens the panel needs to know."
+        }
+      ],
+      "result": "The floor and ceiling work waits. Washing the walls can go on if the paint is sound and is not scraped. The client learns now, and not in the middle of the job, that testing needs time and money."
+    },
+    "tryIt": {
+      "problem": "A branch library from 1971 is getting a quick refresh. The list says:\n\n- Take out the original fluorescent lights.\n- Lay a new loose carpet over old vinyl floor tiles that are in good condition.\n- Cut a new opening in a wall with old patching compound.\n- Scrape and repaint the original wood bookshelves.\n\nThree of these jobs could disturb a suspect material. Which ones are they, and what do you suspect in each? Which job disturbs nothing, and what should you still write down?",
+      "hints": [
+        "Think of the years from 1950 to 1979. What might sit inside an old light?",
+        "Cutting makes dust. What may be in the patching compound?",
+        "The shelves are as old as the building. What does scraping do to old paint?"
+      ],
+      "solution": [
+        "**Lights:** the ballasts may contain PCBs. Have a trained person check them before anyone takes them out.",
+        "**Wall opening:** the patching compound may contain asbestos. The inspector tests it before the cut.",
+        "**Bookshelves:** paint from 1971 may contain lead, and scraping turns it into dust. Test the paint first.",
+        "**Carpet:** it disturbs nothing, if nobody sands, glues or drills the old tiles. Still record the tiles as suspect."
+      ],
+      "answer": "The lights (PCBs), the wall opening (asbestos) and the bookshelves (lead) must wait. The loose carpet can go ahead, with the tiles recorded as suspect."
+    },
+    "exam": {
+      "tested": "You may get a building date, a survey note or a contractor's question. You may be asked what to suspect, what to do first, or who does the next step.",
+      "clues": [
+        "A date before 1980, together with floor tile, texture, wrap or old paint.",
+        "\"Sand,\" \"scrape,\" \"drill\" or \"demolish\": the material will be disturbed.",
+        "\"Good condition\" and \"will not be touched\": leaving it may be right.",
+        "\"First\": stop, then test. Removal comes later, if at all."
+      ],
+      "trap": "Choosing \"remove all of it\" as the safest answer. Bad or needless removal can put more fibers in the air than leaving sound material alone.",
+      "memorize": "Suspect, stop, test, decide. Know the main places for each hazard, and that the designer never takes samples.",
+      "lookUp": "State and local rules, and the current pages of the Environmental Protection Agency (EPA). For each material, write down its date, its condition and what the work will do to it."
+    },
+    "takeaways": [
+      "You cannot see these dangers. Treat a suspect as dangerous until it is tested.",
+      "Compare every suspect with your plan. What the work will disturb comes first.",
+      "Trained people test and remove. Sound material may stay if nobody disturbs it."
+    ],
+    "simpler": "A dog is asleep on the path. You do not know if it bites. What do you do?\n\nYou do not poke it to find out. You also do not need to send for a truck to take every dog in town away. You stop. You ask someone who knows this dog. Then you walk around it, or its owner moves it.\n\nOld materials are like that dog. Asleep, most of them harm nobody. Sanding, cutting and drilling wake them up. So your job is to notice the dog, stop everyone from poking it, and call the right person.",
+    "another": {
+      "situation": "A translation bureau rents a building from 2006. The new staff exercise room will be in a dry, clean space below street level. The client says, \"This building is too new for hidden dangers.\" What do you say?",
+      "steps": [
+        {
+          "do": "Notice the place: the room is below street level, so it touches the soil.",
+          "why": "Most hazards in this lesson sit in old materials. Radon comes from the soil, so a recent date does not rule it out."
+        },
+        {
+          "do": "Do not let the dry, clean room reassure you.",
+          "why": "You cannot see, taste or smell radon. Only a test can find it."
+        },
+        {
+          "do": "Advise a radon test before the layout is fixed.",
+          "why": "A high level can be brought down, but that work may need space and money."
+        }
+      ],
+      "result": "The plan can go on while the test runs. If the level is high, a specialist brings it down before staff use the room. This time there was no old material at all, only a place."
+    },
+    "checkQuestionIds": [
+      "EC-5301",
+      "EC-5302",
+      "EC-5303"
+    ],
+    "laterCheckIds": [
+      "EC-5304",
+      "EC-5305",
+      "EC-5306"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Overview of the Asbestos National Emission Standards for Hazardous Air Pollutants (EPA)",
+        "url": "https://www.epa.gov/asbestos/overview-asbestos-national-emission-standards-hazardous-air-pollutants-neshap",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Information for Owners and Managers of Buildings that Contain Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/information-owners-and-managers-buildings-contain-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Lead Renovation, Repair and Painting Program (EPA)",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Polychlorinated Biphenyls (PCBs) in Building Materials (EPA)",
+        "url": "https://www.epa.gov/pcbs/polychlorinated-biphenyls-pcbs-building-materials",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Mold Remediation in Schools and Commercial Buildings Guide, Chapter 1 (EPA)",
+        "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Radon in Schools (EPA)",
+        "url": "https://www.epa.gov/radon/radon-schools",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation, Field Survey",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Hazardous Material Mitigation, Asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "544",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 4,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the second example gave away a mock exam question. The example has been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

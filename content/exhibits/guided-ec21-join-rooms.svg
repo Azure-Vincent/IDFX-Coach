@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 416" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="416" fill="#fff"/>
+<rect x="30" y="30" width="640" height="330" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<rect x="283" y="137" width="134" height="116" fill="#fff" stroke="#1d2624" stroke-width="12"/>
+<text x="350" y="190" text-anchor="middle" font-size="14">Stair and</text>
+<text x="350" y="209" text-anchor="middle" font-size="14">elevator</text>
+<path d="M280 195H33" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M420 195H667" fill="none" stroke="#7b8984" stroke-width="14"/>
+<path d="M420 195H667" fill="none" stroke="#e3e7e5" stroke-width="10"/>
+<path d="M350 131V33" fill="none" stroke="#1d2624" stroke-width="11" stroke-dasharray="14 4"/>
+<path d="M350 259V357" fill="none" stroke="#1d2624" stroke-width="12"/>
+<text x="190" y="110" text-anchor="middle" font-weight="600">Room 1</text>
+<text x="510" y="110" text-anchor="middle" font-weight="600">Room 2</text>
+<text x="190" y="300" text-anchor="middle" font-weight="600">Room 4</text>
+<text x="510" y="300" text-anchor="middle" font-weight="600">Room 3</text>
+<path d="M30 392H64" fill="none" stroke="#1d2624" stroke-width="12"/>
+<text x="72" y="397" text-anchor="start" font-size="14">Concrete</text>
+<path d="M150 392H184" fill="none" stroke="#1d2624" stroke-width="11" stroke-dasharray="14 4"/>
+<text x="192" y="397" text-anchor="start" font-size="14">Brick, beams end on it</text>
+<path d="M356 392H390" fill="none" stroke="#7b8984" stroke-width="14"/>
+<path d="M356 392H390" fill="none" stroke="#e3e7e5" stroke-width="10"/>
+<text x="398" y="397" text-anchor="start" font-size="14">Studs with pipes</text>
+<path d="M528 392H562" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="570" y="397" text-anchor="start" font-size="14">Studs, no pipes</text>
+</svg>

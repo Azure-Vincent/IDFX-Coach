@@ -1,0 +1,503 @@
+[
+  {
+    "id": "EC-5201",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A tour guide school is about to buy a small building. The seller's papers say \"Type IIA.\" What does the letter A tell the school?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The building has sprinklers on every floor",
+        "rationale": "Sprinklers are a separate question. They do not set the letter."
+      },
+      {
+        "id": "b",
+        "text": "The main parts of the building have more fire protection than in Type IIB",
+        "rationale": "This is what A means: rated parts, where B asks for less or none."
+      },
+      {
+        "id": "c",
+        "text": "The building may be used by assembly groups, such as a lecture audience",
+        "rationale": "Group A is a kind of use. The A in a construction type is something else."
+      },
+      {
+        "id": "d",
+        "text": "The building was inspected and passed in the last year",
+        "rationale": "The letter describes how the building is made. It is not a grade from an inspection."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The number tells you about the materials, and the letter tells you about protection. In Type IIA, the main parts need fire-resistance ratings that Type IIB does not ask for. The letter says nothing about sprinklers, the kind of use or the last inspection. The school has to ask about those separately.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 601",
+        "statement": "The primary structural frame needs 1 hour in Type IIA and 0 hours in Type IIB.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 602.1 to 602.3 and Table 601, printed page 6-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5202",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A weather forecasting firm plans a new two-story office of Type IIIB. Sprinklers will cover the whole building. The drawing shows area limits for each story from the 2021 IBC. Which value is the limit for this office, before any increase for open space around it?",
+    "exhibit": {
+      "file": "exhibits/guided-ec22-area-values.svg",
+      "alt": "Chart titled Offices, Group B: largest area for each story, in square feet. Without sprinklers: Type IIIB 19,000 and Type VA 18,000. With sprinklers, one story: Type IIIB 76,000 and Type VA 72,000. With sprinklers, two or more stories: Type IIIB 57,000 and Type VA 54,000. There is a place to mark beside each value.",
+      "width": 700,
+      "height": 310,
+      "targets": [
+        {
+          "id": "A",
+          "label": "19,000: no sprinklers, Type IIIB",
+          "shape": {
+            "x": 430,
+            "y": 102,
+            "w": 56,
+            "h": 50
+          },
+          "rationale": "The type is right, but this office has sprinklers throughout."
+        },
+        {
+          "id": "B",
+          "label": "18,000: no sprinklers, Type VA",
+          "shape": {
+            "x": 610,
+            "y": 102,
+            "w": 56,
+            "h": 50
+          },
+          "rationale": "This office has sprinklers, and its type is IIIB."
+        },
+        {
+          "id": "C",
+          "label": "76,000: sprinklers, one story, Type IIIB",
+          "shape": {
+            "x": 430,
+            "y": 169,
+            "w": 56,
+            "h": 50
+          },
+          "rationale": "The type is right, but this row is for one story."
+        },
+        {
+          "id": "D",
+          "label": "72,000: sprinklers, one story, Type VA",
+          "shape": {
+            "x": 610,
+            "y": 169,
+            "w": 56,
+            "h": 50
+          },
+          "rationale": "The office has two stories and is Type IIIB."
+        },
+        {
+          "id": "E",
+          "label": "57,000: sprinklers, two or more stories, Type IIIB",
+          "shape": {
+            "x": 430,
+            "y": 236,
+            "w": 56,
+            "h": 50
+          },
+          "rationale": "The use, the sprinklers, the two stories and the type all match."
+        },
+        {
+          "id": "F",
+          "label": "54,000: sprinklers, two or more stories, Type VA",
+          "shape": {
+            "x": 610,
+            "y": 236,
+            "w": 56,
+            "h": 50
+          },
+          "rationale": "The row is right, but the office is Type IIIB."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "E"
+    },
+    "explanation": "Read four things in order: the use, the sprinklers, the stories and the type. The chart is for offices. This one has sprinklers and two stories, so use the bottom row. The type is IIIB, so use the left column: 57,000 square feet for each story. The value of 76,000 is for a building of one story. The value of 54,000 is for Type VA.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 506.2",
+        "statement": "Group B area in square feet, without sprinklers, with sprinklers and one story, with sprinklers and two or more stories: Type IIIB 19,000, 76,000 and 57,000. Type VA 18,000, 72,000 and 54,000.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-7",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 506.2, printed pages 5-7 to 5-9",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "138-140",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5203",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "The landlord of a Type VB building has just added sprinklers throughout for a new kayak shop. He writes to the tenant, \"With the sprinklers, the building is now Type VA, so the shop can grow.\" What is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "He is right about the type, so use the Type VA limits from now on",
+        "rationale": "Type VA needs rated parts. Sprinklers do not add a rating to the frame."
+      },
+      {
+        "id": "b",
+        "text": "He is wrong about the type, so the limits stay exactly as they were",
+        "rationale": "The type stays the same, but sprinklers usually raise the limits for it."
+      },
+      {
+        "id": "c",
+        "text": "He is right about the type, but only the area limit changes with it",
+        "rationale": "The type did not change. Sprinklers can affect height and stories as well."
+      },
+      {
+        "id": "d",
+        "text": "He is wrong about the type, but the limits for Type VB may be higher now",
+        "rationale": "The parts did not change. The rows for sprinklered buildings now apply."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The type comes from the materials and the ratings of the building's parts. Sprinklers change neither, so the building is still Type VB. But the landlord has a point: for many uses, the limits for sprinklered buildings are higher. The shop may be able to grow, using the Type VB limits with sprinklers.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "503.1",
+        "statement": "Height, number of stories and area are limited by construction type and occupancy, and each limit is applied on its own.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "138-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 503.1, printed page 5-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5204",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A costume rental company is fitting out a floor in a Type IIIB building. The contractor says, \"The outside walls must not burn, so no wood is allowed inside either.\" The new inside walls hold nothing up and need no fire rating. What do you reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "He is right, so every new inside wall needs metal studs",
+        "rationale": "That rule fits Types I and II. In Type III, the inside may be wood."
+      },
+      {
+        "id": "b",
+        "text": "Wood studs are allowed inside only if the building has sprinklers",
+        "rationale": "Sprinklers can raise the size limits. They do not decide what these studs are made of."
+      },
+      {
+        "id": "c",
+        "text": "Wood studs are allowed inside, because the rule covers only the outside walls",
+        "rationale": "This is Type III: noncombustible outside, any permitted material inside."
+      },
+      {
+        "id": "d",
+        "text": "Wood studs are allowed inside only in walls with a 1 hour rating",
+        "rationale": "These walls need no rating, and the type does not add one for them."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The contractor is right about the outside walls. In Type III, they must be noncombustible. But the rule stops there: the parts inside may be of any material the code allows, and that includes ordinary wood. Sprinklers do not change the type, and these walls need no rating. In Type I or II the contractor would have a point, because there the inside is meant to be noncombustible too.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "602.1 to 602.3 and Table 601",
+        "statement": "A building is one of five types. Types I and II use noncombustible elements except where the code allows others. Type III has noncombustible exterior walls. Table 601 gives the hours for each element.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 601",
+        "statement": "Exterior bearing walls need 2 hours in Type IIIB and 0 hours in Type VB. Interior nonbearing walls need 0 hours by this table, but other sections can ask for a rating.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 602.1 to 602.3 and Table 601, printed page 6-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "124-127",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5205",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A piano tuners' guild owns a two-story steel building that was approved as Type IIA. During a repair, the fire protection around one main floor beam was cut away and never replaced. Everything else is unchanged. In the 2021 IBC, the frame needs a 1 hour rating in Type IIA and none in Type IIB. What does the bare beam mean for the building?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing changes, because steel does not burn",
+        "rationale": "Steel does not burn, but it loses strength when hot. That is why the rating is required."
+      },
+      {
+        "id": "b",
+        "text": "Only the room under the beam is affected, because the other beams are covered",
+        "rationale": "The type belongs to the whole building, not to one room."
+      },
+      {
+        "id": "c",
+        "text": "The whole building may drop to Type IIB until the protection is replaced",
+        "rationale": "It no longer meets every requirement of Type IIA, and the weakest part decides."
+      },
+      {
+        "id": "d",
+        "text": "The whole building becomes Type V, because its protection is not complete",
+        "rationale": "Type V is about materials that may burn. Here the frame is still steel."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A building has to meet every requirement of its type. One main beam without protection is enough to fail Type IIA. The building may then count as Type IIB, with lower limits on size and height. Replacing the protection solves the problem. Until then, the guild should talk to the code official.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 601",
+        "statement": "The primary structural frame needs 1 hour in Type IIA and 0 hours in Type IIB.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 602.1 to 602.3 and Table 601, printed page 6-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5206",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A recruitment office wants a bright entrance. The client points to a thin wall beside the main exit stair. \"The engineer confirmed that it is not a bearing wall,\" they say. \"So please take it out.\" What should you do before you change the plan?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove it, because an engineer has confirmed that it carries no weight",
+        "rationale": "That settles the structure, but not whether the wall protects the stair from fire."
+      },
+      {
+        "id": "b",
+        "text": "Find out whether the wall has a fire rating, because it stands beside an exit stair",
+        "rationale": "A nonbearing wall can still protect the way out, so this has to be checked first."
+      },
+      {
+        "id": "c",
+        "text": "Remove it, and hang a heavy curtain there to slow down smoke",
+        "rationale": "A curtain does not replace a rated wall, and nobody has checked the rating yet."
+      },
+      {
+        "id": "d",
+        "text": "Ask a second engineer to confirm that the wall is not a bearing wall",
+        "rationale": "The structure is already settled. The open question is fire protection."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Sorting a building into fixed and flexible parts takes two checks. The engineer answered the first: the wall holds nothing up. The second is still open: it may be there to keep fire and smoke out of the stair. A wall can do that job without being a bearing wall. Look for a rating on the drawings, and ask the code official.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1023.2",
+        "statement": "Walls around interior exit stairs are fire barriers. They need 2 hours if the stair connects four stories or more, and 1 hour if it connects fewer.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-36",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1023.2, printed page 10-36",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

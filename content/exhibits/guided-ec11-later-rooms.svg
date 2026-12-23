@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="230" y="130" width="240" height="180" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<path d="M230 190H470M230 250H470M350 190V250" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M310 130H390" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M310 130H390" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M310 310H390" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M310 310H390" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M230 200V240" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M230 200V240" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M470 200V240" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M470 200V240" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<text x="350" y="34" text-anchor="middle" font-weight="600">Pond with willow trees</text>
+<text x="350" y="56" text-anchor="middle" font-size="14">Concrete mixing yard behind it,</text>
+<text x="350" y="76" text-anchor="middle" font-size="14">loud from 7 am to 1 pm</text>
+<text x="115" y="176" text-anchor="middle" font-weight="600">Rose garden</text>
+<text x="115" y="198" text-anchor="middle" font-size="14">Quiet all day. A solid fence</text>
+<text x="115" y="218" text-anchor="middle" font-size="14">8 feet high stands</text>
+<text x="115" y="238" text-anchor="middle" font-size="14">between it and the window</text>
+<text x="585" y="176" text-anchor="middle" font-weight="600">Blank brick wall</text>
+<text x="585" y="198" text-anchor="middle" font-size="14">6 feet from the window.</text>
+<text x="585" y="218" text-anchor="middle" font-size="14">Quiet all day</text>
+<text x="350" y="340" text-anchor="middle" font-weight="600">Small courtyard</text>
+<text x="350" y="362" text-anchor="middle" font-size="14">Two old trees and a bench.</text>
+<text x="350" y="382" text-anchor="middle" font-size="14">Quiet all day</text>
+<path d="M650 60V20M641 33L650 18L659 33" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="650" y="78" text-anchor="middle" font-size="14" font-weight="600">N</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 322" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="322" fill="#fff"/>
+<rect x="20" y="20" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="180" y="50" text-anchor="middle" font-size="17" font-weight="600">Allowed by right</text>
+<text x="180" y="74" text-anchor="middle" font-size="14">No special approval needed</text>
+<rect x="55" y="92" width="250" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="20" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="520" y="50" text-anchor="middle" font-size="17" font-weight="600">Needs special approval</text>
+<text x="520" y="74" text-anchor="middle" font-size="14">The owner must apply first</text>
+<rect x="395" y="92" width="250" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="170" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="180" y="200" text-anchor="middle" font-size="17" font-weight="600">Not allowed</text>
+<text x="180" y="224" text-anchor="middle" font-size="14">Look for another place</text>
+<rect x="55" y="242" width="250" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="170" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="520" y="200" text-anchor="middle" font-size="17" font-weight="600">Rules do not say</text>
+<text x="520" y="224" text-anchor="middle" font-size="14">Ask the zoning office</text>
+<rect x="395" y="242" width="250" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

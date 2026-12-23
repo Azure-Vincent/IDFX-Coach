@@ -1,0 +1,502 @@
+[
+  {
+    "id": "EC-6101",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A sales page for a conference chair says, \"This chair follows an ANSI standard.\" What is ANSI's part in such a standard?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It tests each chair and gives the maker a permit to sell it",
+        "rationale": "ANSI's part is the process behind the standard. The label does not show that this chair was tested."
+      },
+      {
+        "id": "b",
+        "text": "It runs the process that other groups use to agree on standards",
+        "rationale": "This is its main job: a fair way for others to develop and approve standards."
+      },
+      {
+        "id": "c",
+        "text": "It writes the fire rules that every city has to put into its code",
+        "rationale": "Cities choose what to adopt, and ANSI does not write the fire rules."
+      },
+      {
+        "id": "d",
+        "text": "It checks the drawings of public buildings before they are approved",
+        "rationale": "The local code department reviews drawings."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "ANSI does not write standards. It sets up a fair process, with votes and comments, that other groups use to write theirs. So the label tells you how a standard came about.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "26-27",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-6102",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A dental hygiene college is planning a training clinic. Your team has four questions and four documents. Place the document that has the detail for each question.",
+    "exhibit": {
+      "file": "exhibits/guided-ec31-documents.svg",
+      "alt": "Four boxes, each with one empty space. Wiring and outlets in the training clinic. Sprinkler pipes and heads in the corridor ceiling. Details of an accessible toilet, such as clear space and reach. Getting people out safely in new and existing buildings.",
+      "width": 700,
+      "height": 322,
+      "targets": [
+        {
+          "id": "wire",
+          "label": "Wiring and outlets box",
+          "shape": {
+            "x": 55,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "NFPA 70 is the National Electrical Code."
+        },
+        {
+          "id": "spr",
+          "label": "Sprinkler pipes and heads box",
+          "shape": {
+            "x": 395,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "NFPA 13 covers the installation of sprinkler systems."
+        },
+        {
+          "id": "wc",
+          "label": "Details of an accessible toilet box",
+          "shape": {
+            "x": 55,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "ICC A117.1 gives the details of accessible design."
+        },
+        {
+          "id": "out",
+          "label": "Getting people out safely box",
+          "shape": {
+            "x": 395,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "NFPA 101 is the Life Safety Code."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "n101",
+          "label": "NFPA 101"
+        },
+        {
+          "id": "a117",
+          "label": "ICC A117.1"
+        },
+        {
+          "id": "n70",
+          "label": "NFPA 70"
+        },
+        {
+          "id": "n13",
+          "label": "NFPA 13"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "n70": "wire",
+        "n13": "spr",
+        "a117": "wc",
+        "n101": "out"
+      }
+    },
+    "explanation": "NFPA 70 is the National Electrical Code, so it covers wiring and outlets. NFPA 13 is about installing sprinklers. ICC A117.1 gives the detailed dimensions for accessible design. NFPA 101, the Life Safety Code, is about getting people out safely in new and existing buildings. In each case, first check that your jurisdiction has adopted the document or a code that refers to it.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "2701.1",
+        "statement": "Electrical work follows NFPA 70 along with this chapter.",
+        "confirmedIn": "2021 IBC, first printing, p. 27-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "903.3.1.1",
+        "statement": "Sprinkler systems of this kind are installed to NFPA 13, with listed exceptions.",
+        "confirmedIn": "2021 IBC, first printing, p. 9-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1102.1",
+        "statement": "Buildings are made accessible to this code and ICC A117.1.",
+        "confirmedIn": "2021 IBC, first printing, p. 11-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "14-15",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "17",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "26-27",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 2701.1, printed page 27-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 903.3.1.1, printed page 9-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1102.1, printed page 11-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-6103",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "You are planning a deli in a city that enforces the 2018 IBC. Your office library has only the 2021 IBC. A colleague says, \"Use ours. Newer rules are safer, so nobody can object.\" What is the best answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the 2021 edition, because a newer code always asks for more",
+        "rationale": "New editions also relax some rules or add new choices, so a newer code can allow what the city does not."
+      },
+      {
+        "id": "b",
+        "text": "Use the 2021 edition, and name it on the drawings so the city can see it",
+        "rationale": "Naming the wrong edition does not make it the adopted one."
+      },
+      {
+        "id": "c",
+        "text": "Use whichever edition is stricter on each point, and note it on the drawings",
+        "rationale": "The city enforces one edition, and you would still miss its own amendments."
+      },
+      {
+        "id": "d",
+        "text": "Use the 2018 edition, and ask the city for its local amendments",
+        "rationale": "The adopted edition counts, together with the changes the city has made."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The adopted edition is the law in that city. A newer edition may be stricter on one point and more relaxed on another, so it is not automatically the safe choice. Get the 2018 text and ask the code department for its local amendments. If a newer rule would help the design, ask the code official first.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492-494",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "91",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "126",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-6104",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A ski rental shop needs fire extinguishers. The adopted building code says to select and install them to NFPA 10. A supplier says, \"I follow the latest NFPA 10. It came out after your code did.\" Which edition of NFPA 10 applies to the shop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The latest edition, because a standard updates itself in every code",
+        "rationale": "The city adopted a certain text, and a new book does not change it."
+      },
+      {
+        "id": "b",
+        "text": "Any edition, because the code gives NFPA 10 by name without a date",
+        "rationale": "The text may leave out the date, but the code's list of standards gives it."
+      },
+      {
+        "id": "c",
+        "text": "The edition in the adopted code's list of standards",
+        "rationale": "The code names the edition, unless the city has changed it."
+      },
+      {
+        "id": "d",
+        "text": "No edition, because a standard has no force of its own",
+        "rationale": "It has no force alone, but here the adopted code refers to it."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "NFPA 10 counts here because the adopted code refers to it. The code has a list of its referenced standards, and that list names the edition of each one. So look there, and check whether the city has changed it. A newer edition does not replace the listed one by itself.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.4 and 102.4.1",
+        "statement": "A referenced standard is part of the code as far as the code refers to it. Where the two conflict, the code applies.",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "906.2",
+        "statement": "Portable fire extinguishers are chosen and installed to NFPA 10.",
+        "confirmedIn": "2021 IBC, first printing, p. 9-14",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "26",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 102.1, 102.2 and 102.4, printed page 1-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 906.2, printed page 9-14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-6105",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A day surgery center has twelve changing rooms. In this made-up case, the city's building code asks for one that works for people with disabilities. The Americans with Disabilities Act (ADA) asks for two. The plan has one. The code official says, \"We check only our own code, and the plan passes.\" What should you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plan two accessible changing rooms, because that meets both rules",
+        "rationale": "Both rules apply, and the stricter one satisfies the other as well."
+      },
+      {
+        "id": "b",
+        "text": "Keep one accessible changing room, because the code official has passed the plan",
+        "rationale": "The official checked the city's code. That check says nothing about the ADA."
+      },
+      {
+        "id": "c",
+        "text": "Keep one accessible changing room, unless the city decides to adopt the ADA",
+        "rationale": "Federal law applies in every state. A city does not have to adopt it."
+      },
+      {
+        "id": "d",
+        "text": "Plan two accessible changing rooms, but only if the client asks for them",
+        "rationale": "The second room is a legal requirement in this case, not a choice for the client."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The code official is right about the city's code. But the ADA is federal law. It applies here too, although the city does not check it. When two rules both apply, the plan has to meet both, and two accessible rooms do that. The numbers here are made up, so look up the real ones on a project.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "39-40",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "14-15",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-6106",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A travel guide publisher plans a new two-story office of Type VB construction without sprinklers. In the 2021 IBC, this type and use may have 2 stories without sprinklers. The city has adopted the 2021 IBC, with an amendment: \"Type VB buildings without sprinklers may have 1 story.\" Height and area are within their limits. What do you tell the client?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The plan works, because the IBC table allows 2 stories for this type",
+        "rationale": "The table was changed by the amendment, and the amended rule counts here."
+      },
+      {
+        "id": "b",
+        "text": "The plan does not work here, because the city's amendment allows only 1 story",
+        "rationale": "The amendment is part of the adopted code, so 2 stories are too many."
+      },
+      {
+        "id": "c",
+        "text": "The plan works, because its height and area are both within the limits",
+        "rationale": "Height, stories and area are separate limits, and stories fails."
+      },
+      {
+        "id": "d",
+        "text": "The plan does not work anywhere, because Type VB may never have 2 stories",
+        "rationale": "Without the amendment, the IBC would allow 2 stories for this use."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The city adopted the IBC together with its amendment, so the amended limit is the law there: 1 story. The number of stories is a separate limit, so passing height and area does not help. The design has to change. Two possible ways are sprinklers throughout or another construction type. Check what the city allows for each.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 504.4",
+        "statement": "A Group B building of Type VB without sprinklers may have 2 stories.",
+        "confirmedIn": "2021 IBC, first printing, p. 5-4",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492-494",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "138-140",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 504.4, printed page 5-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

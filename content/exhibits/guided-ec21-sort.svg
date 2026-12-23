@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 322" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="322" fill="#fff"/>
+<rect x="20" y="20" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="180" y="50" text-anchor="middle" font-size="17" font-weight="600">Plan around it</text>
+<text x="180" y="74" text-anchor="middle" font-size="14">It stays where it is</text>
+<rect x="45" y="92" width="270" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="20" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="520" y="50" text-anchor="middle" font-size="17" font-weight="600">Can be removed</text>
+<text x="520" y="74" text-anchor="middle" font-size="14">No structure, no history</text>
+<rect x="385" y="92" width="270" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="170" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="180" y="200" text-anchor="middle" font-size="17" font-weight="600">Ask a structural engineer</text>
+<text x="180" y="224" text-anchor="middle" font-size="14">It may hold the building up</text>
+<rect x="45" y="242" width="270" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="170" width="320" height="132" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="520" y="200" text-anchor="middle" font-size="17" font-weight="600">Ask a preservation specialist</text>
+<text x="520" y="224" text-anchor="middle" font-size="14">It may be worth keeping</text>
+<rect x="385" y="242" width="270" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

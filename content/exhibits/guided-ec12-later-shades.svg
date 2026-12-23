@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="380" fill="#fff"/>
+<rect x="250" y="130" width="200" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<text x="350" y="200" text-anchor="middle" font-weight="600">Records</text>
+<text x="350" y="222" text-anchor="middle" font-weight="600">annex</text>
+<path d="M280 130H420" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M280 130H420" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M280 280H420" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M280 280H420" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M250 160V250" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M250 160V250" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M450 160V250" fill="none" stroke="#fff" stroke-width="9"/>
+<path d="M450 160V250" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="245" y="60" width="210" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="245" y="306" width="210" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="10" y="183" width="210" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="480" y="183" width="210" height="44" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M655 308L655 352M647 340L655 352L663 340" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="655" y="298" text-anchor="middle" font-weight="600">N</text>
+</svg>

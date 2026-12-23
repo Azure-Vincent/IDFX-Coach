@@ -1,0 +1,446 @@
+[
+  {
+    "id": "EC-5301",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A laundromat has a rough, sprayed ceiling from the 1960s. The owner asks you, \"Does it contain asbestos?\" What is the right way to find out?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare the texture with photos of ceilings that contained asbestos",
+        "rationale": "Dangerous and harmless ceilings can look the same."
+      },
+      {
+        "id": "b",
+        "text": "Check the year, since every sprayed ceiling from the 1960s contains it",
+        "rationale": "The year is a good reason to suspect it. It is not proof."
+      },
+      {
+        "id": "c",
+        "text": "Scrape off a little yourself, and send it to a laboratory in a bag",
+        "rationale": "Scraping can release fibers. Sampling is work for a trained person."
+      },
+      {
+        "id": "d",
+        "text": "Have a trained inspector take a sample, and have a laboratory test it",
+        "rationale": "This is the only step here that gives an answer without adding danger."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Nobody can see asbestos in a ceiling. A trained person takes a small sample with the right protection, and a laboratory tests it. The date helps you to suspect the ceiling, but it proves nothing. Taking a sample yourself could release fibers.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-5302",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "You are surveying a county health office from 1961. The drawing shows four things from your notes. For each one, place the hazard you should suspect first.",
+    "exhibit": {
+      "file": "exhibits/guided-ec23-clues.svg",
+      "alt": "Four boxes, each with one empty space. Crumbling wrap on a hot water pipe. Chipped paint on an old stair rail. Original ballast, leaking, in a fluorescent light. Nothing to see or smell in a playroom below street level.",
+      "width": 700,
+      "height": 322,
+      "targets": [
+        {
+          "id": "pipe",
+          "label": "Crumbling pipe wrap box",
+          "shape": {
+            "x": 55,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "Old pipe wrap often contained asbestos."
+        },
+        {
+          "id": "paint",
+          "label": "Chipped paint box",
+          "shape": {
+            "x": 395,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "Paint in a building from 1961 may contain lead."
+        },
+        {
+          "id": "light",
+          "label": "Leaking light ballast box",
+          "shape": {
+            "x": 55,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "Old fluorescent ballasts may contain PCBs."
+        },
+        {
+          "id": "gas",
+          "label": "Playroom with no sign box",
+          "shape": {
+            "x": 395,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "Radon seeps in from the soil and gives no sign, so a low room needs a test."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "radon",
+          "label": "Radon"
+        },
+        {
+          "id": "asbestos",
+          "label": "Asbestos"
+        },
+        {
+          "id": "pcbs",
+          "label": "PCBs"
+        },
+        {
+          "id": "lead",
+          "label": "Lead"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "asbestos": "pipe",
+        "lead": "paint",
+        "pcbs": "light",
+        "radon": "gas"
+      }
+    },
+    "explanation": "Match the material with the hazard. Pipe wrap is a known place for asbestos. Paint this old may contain lead. Fluorescent lights from 1950 to 1979 may hold PCBs in the ballast, the part that controls the lamp. The playroom shows nothing at all, but it is below street level, and radon gives no sign. Each one is only a suspicion until it is tested.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Lead Renovation, Repair and Painting Program (EPA)",
+        "url": "https://www.epa.gov/lead/lead-renovation-repair-and-painting-program",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Polychlorinated Biphenyls (PCBs) in Building Materials (EPA)",
+        "url": "https://www.epa.gov/pcbs/polychlorinated-biphenyls-pcbs-building-materials",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Radon in Schools (EPA)",
+        "url": "https://www.epa.gov/radon/radon-schools",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-5303",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "An inspector's test shows that the vinyl floor tiles in a future dog bakery contain asbestos. The tiles are flat, sound and firmly attached. The owner wants a new look and has a small budget. What do you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sand the tiles lightly, and paint them in the new color",
+        "rationale": "Sanding is one of the worst things to do to these tiles."
+      },
+      {
+        "id": "b",
+        "text": "Lay a floating floor over them, without glue or nails, and record what is underneath",
+        "rationale": "Sound tiles can stay under a floor that is not fixed to them."
+      },
+      {
+        "id": "c",
+        "text": "Ask the bakery's own staff to lift the tiles after closing time",
+        "rationale": "Lifting them can release fibers, and the staff are not trained for it."
+      },
+      {
+        "id": "d",
+        "text": "Strip off the old wax with a power brush, and keep the tiles",
+        "rationale": "Rough brushes and power strippers can also release fibers."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The tiles are in good condition, and a floating floor does not disturb them. That makes it a sound and cheaper choice. The record matters, because the next owner may want to take the floor up. Sanding or buffing would release fibers. Trained removal is allowed but costs more, and here nothing makes it necessary.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Information for Owners and Managers of Buildings that Contain Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/information-owners-and-managers-buildings-contain-asbestos",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-5304",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "An eye clinic from 1968 is being renovated. The drawing shows one room from the side, with the planned work. Nothing has been tested. At which place must work wait for a test, because the plan itself would disturb a suspect material?",
+    "exhibit": {
+      "file": "exhibits/guided-ec23-clinic-section.svg",
+      "alt": "Side view of one room from 1968. The ceiling has a texture from 1968, and new lights will be cut in. At the right end, a pipe with old wrap runs inside a wall box that stays closed. The floor has vinyl tile from 1968 in sound condition, with a new rug laid loose on top. A glass cabinet on wheels, from 2019, stands free on the floor and will be rolled out.",
+      "width": 700,
+      "height": 360,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Textured ceiling, where new lights will be cut in",
+          "shape": {
+            "x": 290,
+            "y": 78,
+            "w": 60,
+            "h": 40
+          },
+          "rationale": "It is a suspect material, and cutting would release dust from it."
+        },
+        {
+          "id": "B",
+          "label": "Pipe with old wrap, in a wall box that stays closed",
+          "shape": {
+            "x": 610,
+            "y": 216,
+            "w": 54,
+            "h": 40
+          },
+          "rationale": "The wrap is suspect, but the work will not touch it."
+        },
+        {
+          "id": "C",
+          "label": "Vinyl floor tile under a loose rug",
+          "shape": {
+            "x": 290,
+            "y": 254,
+            "w": 60,
+            "h": 40
+          },
+          "rationale": "The tile is suspect, but it is sound and a loose rug does not disturb it."
+        },
+        {
+          "id": "D",
+          "label": "Glass cabinet on wheels, from 2019",
+          "shape": {
+            "x": 503,
+            "y": 232,
+            "w": 50,
+            "h": 40
+          },
+          "rationale": "It will go, but it is new, and rolling it out disturbs neither the ceiling nor the tile."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "Ask two questions at each place. Is it a suspect? Will the work disturb it? The textured ceiling is suspect, and new lights will be cut into it, so both answers are yes. The floor tile is suspect, but the loose rug leaves it alone. The pipe wrap is suspect, but its box stays closed. The glass cabinet is new and stands free, so rolling it out disturbs nothing old.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Overview of the Asbestos National Emission Standards for Hazardous Air Pollutants (EPA)",
+        "url": "https://www.epa.gov/asbestos/overview-asbestos-national-emission-standards-hazardous-air-pollutants-neshap",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-5305",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A canoe club wants to turn its basement into a meeting room. Mold covers the lower part of one wall. After each heavy rain, water comes in there. The club asks you to choose a tough new wall finish. What should happen first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paint the wall with a product that promises to resist mold",
+        "rationale": "The wall would stay wet behind the paint, and mold can return."
+      },
+      {
+        "id": "b",
+        "text": "Cover the wall with panels, and leave a gap for air behind them",
+        "rationale": "The panels hide the mold, and water still comes in after rain."
+      },
+      {
+        "id": "c",
+        "text": "Find and stop the water, then clean up the mold and dry the wall",
+        "rationale": "Without water, mold cannot keep growing. The finish comes after that."
+      },
+      {
+        "id": "d",
+        "text": "Clean off the mold with bleach, then put up the new finish at once",
+        "rationale": "The mold is gone for a while, but the next heavy rain brings it back."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Mold needs water. As long as rain comes in, it will grow again, behind any finish. So the order is: stop the water, clean up the mold and dry the wall, and only then choose the finish. A tough finish on a wet wall hides the problem and can trap the damp.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Mold Remediation in Schools and Commercial Buildings Guide, Chapter 1 (EPA)",
+        "url": "https://www.epa.gov/mold/mold-remediation-schools-and-commercial-buildings-guide-chapter-1",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "EC-5306",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A math school is taking over an office building from 1957. The building is approved as Type IIA, and a main steel beam has a thick sprayed coating. The school wants to hang screens from this beam, so the installer plans to scrape off some of the coating and bolt on brackets. What is the best next step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have the coating tested for asbestos, and ask the architect about the beam's fire rating",
+        "rationale": "The coating may be a hazard and a protection at the same time, so both checks come first."
+      },
+      {
+        "id": "b",
+        "text": "Have the coating tested for asbestos, and scrape it off if the test finds none",
+        "rationale": "A clean test does not answer the second question: the coating may be giving the beam its fire rating."
+      },
+      {
+        "id": "c",
+        "text": "Ask the architect about the beam's fire rating, and scrape the coating off if the architect agrees",
+        "rationale": "The rating is only one question. The coating may still contain asbestos."
+      },
+      {
+        "id": "d",
+        "text": "Scrape off only a small area for each bracket, because steel does not burn",
+        "rationale": "Even a small area can release fibers, and bare steel loses strength when it gets hot."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "One coating raises two questions. It is old and sprayed on, so it may contain asbestos, and scraping would set fibers free. It may also be the fire protection of the beam, and in Type IIA the frame needs a rating. A clean test settles only the first question, and the architect's answer settles only the second. So nobody scrapes until both are answered.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 601",
+        "statement": "The primary structural frame needs 1 hour in Type IIA and 0 hours in Type IIB.",
+        "confirmedIn": "2021 IBC, first printing, p. 6-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 10, Hazardous Material Mitigation, Asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Learn About Asbestos (EPA)",
+        "url": "https://www.epa.gov/asbestos/learn-about-asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Overview of the Asbestos National Emission Standards for Hazardous Air Pollutants (EPA)",
+        "url": "https://www.epa.gov/asbestos/overview-asbestos-national-emission-standards-hazardous-air-pollutants-neshap",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 602.1 and 602.2 and Table 601, printed page 6-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "121-123",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

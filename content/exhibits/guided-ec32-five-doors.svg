@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 282" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="282" fill="#fff"/>
+<rect x="20" y="20" width="200" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="120" y="54" text-anchor="middle" font-size="17" font-weight="600">Group B</text>
+<rect x="32" y="72" width="176" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="250" y="20" width="200" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="54" text-anchor="middle" font-size="17" font-weight="600">Group F</text>
+<rect x="262" y="72" width="176" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="480" y="20" width="200" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="580" y="54" text-anchor="middle" font-size="17" font-weight="600">Group M</text>
+<rect x="492" y="72" width="176" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="135" y="150" width="200" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="235" y="184" text-anchor="middle" font-size="17" font-weight="600">Group R</text>
+<rect x="147" y="202" width="176" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="365" y="150" width="200" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="465" y="184" text-anchor="middle" font-size="17" font-weight="600">Group S</text>
+<rect x="377" y="202" width="176" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

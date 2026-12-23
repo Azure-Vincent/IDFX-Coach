@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 404" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="404" fill="#fff"/>
+<rect x="20" y="56" width="200" height="250" fill="#fff" stroke="#7b8984" stroke-width="2"/>
+<rect x="250" y="56" width="200" height="250" fill="#f4f6f5" stroke="#7b8984" stroke-width="2"/>
+<rect x="480" y="56" width="200" height="250" fill="#e3e7e5" stroke="#7b8984" stroke-width="2"/>
+<text x="120" y="24" text-anchor="middle" font-weight="600">District R</text>
+<text x="120" y="44" text-anchor="middle" font-size="14">Homes</text>
+<text x="350" y="24" text-anchor="middle" font-weight="600">District C</text>
+<text x="350" y="44" text-anchor="middle" font-size="14">Shops</text>
+<text x="580" y="24" text-anchor="middle" font-weight="600">District M</text>
+<text x="580" y="44" text-anchor="middle" font-size="14">Mixed use</text>
+<rect x="60" y="196" width="120" height="80" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="120" y="188" text-anchor="middle" font-size="14" font-weight="600">Lot A</text>
+<rect x="290" y="196" width="120" height="80" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="188" text-anchor="middle" font-size="14" font-weight="600">Lot B</text>
+<rect x="520" y="196" width="120" height="80" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="580" y="188" text-anchor="middle" font-size="14" font-weight="600">Lot C</text>
+<rect x="520" y="84" width="120" height="80" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="580" y="76" text-anchor="middle" font-size="14" font-weight="600">Lot D</text>
+<rect x="0" y="320" width="700" height="44" fill="#e3e7e5" stroke="none" stroke-width="0"/>
+<text x="80" y="348" text-anchor="middle" font-size="14" font-weight="600">Main street</text>
+<rect x="143" y="328" width="84" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="185" y="347" text-anchor="middle" font-size="14">Bus stop</text>
+<rect x="308" y="328" width="84" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="350" y="347" text-anchor="middle" font-size="14">Bus stop</text>
+<rect x="538" y="328" width="84" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="580" y="347" text-anchor="middle" font-size="14">Bus stop</text>
+<text x="350" y="392" text-anchor="middle" font-size="14">Not to scale. Lot D is a 25 minute walk from any bus stop.</text>
+</svg>

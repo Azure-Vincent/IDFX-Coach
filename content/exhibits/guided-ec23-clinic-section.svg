@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="360" fill="#fff"/>
+<rect x="30" y="60" width="640" height="280" fill="#fff" stroke="#1d2624" stroke-width="5"/>
+<path d="M30 306H670" fill="none" stroke="#1d2624" stroke-width="3"/>
+<rect x="424" y="214" width="72" height="80" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<path d="M424 241H496M424 268H496" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="434" cy="299" r="5" fill="#1d2624"/>
+<circle cx="486" cy="299" r="5" fill="#1d2624"/>
+<path d="M560 60V306" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M600 60V306" fill="none" stroke="#7b8984" stroke-width="12"/>
+<text x="350" y="34" text-anchor="middle" font-size="16" font-weight="600">Side view of one room, 1968</text>
+<text x="50" y="92" text-anchor="start" font-size="14">Textured ceiling, 1968.</text>
+<text x="50" y="112" text-anchor="start" font-size="14">New lights will be cut in.</text>
+<text x="410" y="150" text-anchor="start" font-size="14">Glass cabinet on</text>
+<text x="410" y="170" text-anchor="start" font-size="14">wheels, 2019.</text>
+<text x="410" y="190" text-anchor="start" font-size="14">Will be rolled out.</text>
+<text x="50" y="270" text-anchor="start" font-size="14">New rug, laid loose on top.</text>
+<text x="50" y="290" text-anchor="start" font-size="14">Vinyl floor tile, 1968, sound.</text>
+<text x="640" y="92" text-anchor="middle" font-size="14">Pipe</text>
+<text x="640" y="110" text-anchor="middle" font-size="14">wrap,</text>
+<text x="640" y="128" text-anchor="middle" font-size="14">old.</text>
+<text x="640" y="160" text-anchor="middle" font-size="14">Box</text>
+<text x="640" y="178" text-anchor="middle" font-size="14">stays</text>
+<text x="640" y="196" text-anchor="middle" font-size="14">closed.</text>
+<text x="200" y="328" text-anchor="middle" font-size="14">Concrete floor</text>
+</svg>

@@ -1,0 +1,433 @@
+[
+  {
+    "id": "EC-4201",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A rowboat rental office has a large window facing east. The owner thinks a deep roof edge above the glass will keep out the early sun. Why is that not enough?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Early sun is mostly heat, and only a blind inside the room stops heat",
+        "rationale": "Shades outside are better at stopping heat. A blind inside mainly cuts glare."
+      },
+      {
+        "id": "b",
+        "text": "Early sun comes from the north side, so it reaches the glass at an angle",
+        "rationale": "The sun rises roughly in the east, so this window faces it."
+      },
+      {
+        "id": "c",
+        "text": "Early sun is low, so it shines under the roof edge into the room",
+        "rationale": "Low sun reaches the glass almost straight on, below the edge."
+      },
+      {
+        "id": "d",
+        "text": "Early sun is weak, so a roof edge has nothing useful to block",
+        "rationale": "Low sun can bring strong glare and heat, which is why these windows need care."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An overhang works like a hat brim: it stops sun from above. Early and late in the day, the sun is low, so it reaches an east or west window almost straight on. Upright fins, or less glass, do more on those sides.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4202",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A census office has screens all over its open floor. In July, from 5 pm to 7 pm, low sun makes the screens hard to read. Check the arrow and what stands outside. Which window should get outside shading first?",
+    "exhibit": {
+      "file": "exhibits/guided-ec12-check-windows.svg",
+      "alt": "Plan of an open office with screens. The north arrow points to the right side of the page. There are five windows: two along the top wall, one in the bottom wall, one in the left wall and one in the right wall. A 20-story apartment tower stands close outside the right-hand window of the top wall. Nothing stands outside the other windows.",
+      "width": 700,
+      "height": 400,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Top wall, left-hand window",
+          "shape": {
+            "x": 200,
+            "y": 132,
+            "w": 80,
+            "h": 36
+          },
+          "rationale": "The top wall faces west, and nothing blocks the low sun here."
+        },
+        {
+          "id": "B",
+          "label": "Top wall, right-hand window",
+          "shape": {
+            "x": 430,
+            "y": 132,
+            "w": 80,
+            "h": 36
+          },
+          "rationale": "This window also faces west, but the tower blocks the low sun."
+        },
+        {
+          "id": "C",
+          "label": "Bottom wall window",
+          "shape": {
+            "x": 310,
+            "y": 312,
+            "w": 80,
+            "h": 36
+          },
+          "rationale": "The bottom wall faces east. Its low sun comes in the morning."
+        },
+        {
+          "id": "D",
+          "label": "Left wall window",
+          "shape": {
+            "x": 132,
+            "y": 215,
+            "w": 40,
+            "h": 50
+          },
+          "rationale": "The left wall faces south. From 5 pm to 7 pm in July, the sun is in the west."
+        },
+        {
+          "id": "E",
+          "label": "Right wall window",
+          "shape": {
+            "x": 528,
+            "y": 215,
+            "w": 40,
+            "h": 50
+          },
+          "rationale": "The right wall faces north, which gets mostly soft, even light."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "The arrow points right, so the right side is north, the bottom is east, the left is south and the top is west. The July sun is in the west from 5 pm to 7 pm, so only the top windows matter. The tower stands right in front of one of them and blocks the low sun. That leaves the window at the top left.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, page 51 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4203",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "The fitting room of a hat maker has one wide window facing south. It overheats in summer. The owner wants to keep the view and the welcome winter sun, and can pay for one change. Which would you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dark blind inside, which staff can lower on hot days",
+        "rationale": "The sun has already come through the glass, so most of the heat stays. The view is lost too."
+      },
+      {
+        "id": "b",
+        "text": "A dark film on the glass, which works every day of the year",
+        "rationale": "It would also cut the winter sun that the owner wants to keep."
+      },
+      {
+        "id": "c",
+        "text": "A row of upright fins outside, set close together",
+        "rationale": "Fins help against low sun from the side. They would also narrow the view."
+      },
+      {
+        "id": "d",
+        "text": "A fixed overhang outside, sized for the high summer sun",
+        "rationale": "It stops high sun before the glass and leaves the view and the winter sun."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The problem is heat from high summer sun on a south window. An overhang outside stops that sun before it reaches the glass, and lets in the low winter sun. A blind inside acts after the heat is in the room. Dark film works all year, so it also cuts the winter sun. Fins stop low sun from the side, which is not the problem here.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Consumer Guide to Passive Solar Home Design (U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4204",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A ski town is planning a bus waiting room for the winter season. It will be used mostly from 10 am to 2 pm. The lot is open on all sides, and the town wants free warmth from the sun. Where should the large window go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the south side, where the low midday sun can reach in",
+        "rationale": "The hours and the season both match. Winter sun from the south is low and warm."
+      },
+      {
+        "id": "b",
+        "text": "On the west side, where the sun is strongest in winter",
+        "rationale": "The west side gets the sun late in the day, after the busy hours."
+      },
+      {
+        "id": "c",
+        "text": "On the north side, where the light is even for waiting",
+        "rationale": "Even light helps with close work, but it brings little warmth."
+      },
+      {
+        "id": "d",
+        "text": "On the east side, where the sun arrives first in the day",
+        "rationale": "The east side has its best sun before 10 am, when few people wait."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "In winter, the midday sun is low and stands to the south, so a south window lets it deep into the room during the hours of use. The other sides miss those hours: east is early, west is late, and north gets little direct sun.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Consumer Guide to Passive Solar Home Design (U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4205",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A county records annex has the same window on each of its four sides. Nothing nearby blocks the sun. The town is hot from May to September. Check the arrow, then place one treatment outside each window.",
+    "exhibit": {
+      "file": "exhibits/guided-ec12-later-shades.svg",
+      "alt": "Plan of a small building with one window in each wall. The north arrow points to the bottom of the page. An empty space for a label sits outside each of the four windows: top, bottom, left and right.",
+      "width": 700,
+      "height": 380,
+      "targets": [
+        {
+          "id": "top",
+          "label": "Outside the top window",
+          "shape": {
+            "x": 245,
+            "y": 60,
+            "w": 210,
+            "h": 44
+          },
+          "rationale": "The top faces south. An overhang blocks the high summer sun."
+        },
+        {
+          "id": "bottom",
+          "label": "Outside the bottom window",
+          "shape": {
+            "x": 245,
+            "y": 306,
+            "w": 210,
+            "h": 44
+          },
+          "rationale": "The bottom faces north and gets mostly soft, even light."
+        },
+        {
+          "id": "left",
+          "label": "Outside the left window",
+          "shape": {
+            "x": 10,
+            "y": 183,
+            "w": 210,
+            "h": 44
+          },
+          "rationale": "The left faces east, so the low sun comes in the morning."
+        },
+        {
+          "id": "right",
+          "label": "Outside the right window",
+          "shape": {
+            "x": 480,
+            "y": 183,
+            "w": 210,
+            "h": 44
+          },
+          "rationale": "The right faces west, so the low sun comes late in the day."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "am",
+          "label": "Fins against morning sun"
+        },
+        {
+          "id": "none",
+          "label": "No outside shade needed"
+        },
+        {
+          "id": "over",
+          "label": "Overhang"
+        },
+        {
+          "id": "pm",
+          "label": "Fins against late-day sun"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "over": "top",
+        "none": "bottom",
+        "am": "left",
+        "pm": "right"
+      }
+    },
+    "explanation": "North points down, so the top faces south, the left faces east and the right faces west. High summer sun on the south is blocked by an overhang. East and west get low sun, at opposite ends of the day, so they need upright fins. The north window gets mostly soft light and can do without outside shading.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4206",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "You read this line in a site inventory for a wallpaper showroom: \"Visited December 10 at noon. The front room has soft, pleasant light.\" The front window faces west, with an open parking lot outside. The owner wants to hang paper samples beside it. What should you conclude?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The light is soft, so this wall is a safe place for the samples",
+        "rationale": "The visit was at noon, before the sun could reach a west window."
+      },
+      {
+        "id": "b",
+        "text": "Low sun will come in late in the day, so keep the samples elsewhere",
+        "rationale": "The direction tells you what the noon visit could not. Direct sun fades paper."
+      },
+      {
+        "id": "c",
+        "text": "The light will be brighter in summer, so hang blinds before June",
+        "rationale": "It guesses at a season and misses the time of day, which is the real problem here."
+      },
+      {
+        "id": "d",
+        "text": "The note is only an opinion, so leave the front room out of the study",
+        "rationale": "\"Pleasant\" is an opinion, but the date, hour and direction are useful facts."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The note is true, but only for one hour of one day. A west window gets its sun late in the day, and nothing in the parking lot blocks it. Direct sun fades paper, so the samples are at risk. A good inventory states the hour, and then you ask what happens at the other hours.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation, Field Survey",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

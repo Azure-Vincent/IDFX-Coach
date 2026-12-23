@@ -1,0 +1,482 @@
+[
+  {
+    "id": "EC-4301",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The zoning office tells the owner of a knife-sharpening shop that the use is allowed by right at the new address. What does this answer tell the owner?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The space already meets the building code for this kind of shop",
+        "rationale": "The zoning office does not check the space for safety. That is the code official's work."
+      },
+      {
+        "id": "b",
+        "text": "The shop may be on this land without any special zoning approval",
+        "rationale": "This is what \"by right\" means: the use fits the rules of the district."
+      },
+      {
+        "id": "c",
+        "text": "The shop may ignore the parking rule, because the use is approved",
+        "rationale": "The use is one zoning rule. Parking, height and setback rules still apply."
+      },
+      {
+        "id": "d",
+        "text": "The owner has been excused from one rule because of a hardship",
+        "rationale": "That describes a variance, which someone has to apply for."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "\"By right\" means that the use fits the zoning rules without a special approval. It is an answer about land use. It says nothing about safety inside the building, and the shop still has to meet the other zoning rules, such as parking and signs.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, pages 4-8 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4302",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "Four people want to rent the same corner shop. The district rules, made up for this exercise, say:\n\n- By right: shops, and snack counters without alcohol.\n- With special approval: places that serve alcohol.\n- Not allowed: vehicle repair and factories.\n\nNo other use is named. Place each idea.",
+    "exhibit": {
+      "file": "exhibits/guided-ec13-use-table.svg",
+      "alt": "Four boxes, each with one empty space. Allowed by right: no special approval needed. Needs special approval: the owner must apply first. Not allowed: look for another place. Rules do not say: ask the zoning office.",
+      "width": 700,
+      "height": 322,
+      "targets": [
+        {
+          "id": "right",
+          "label": "Allowed by right box",
+          "shape": {
+            "x": 55,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "The smoothie bar is a snack counter without alcohol."
+        },
+        {
+          "id": "special",
+          "label": "Needs special approval box",
+          "shape": {
+            "x": 395,
+            "y": 92,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "A wine cafe serves alcohol, whatever it calls itself."
+        },
+        {
+          "id": "no",
+          "label": "Not allowed box",
+          "shape": {
+            "x": 55,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "Brake repair is vehicle repair."
+        },
+        {
+          "id": "ask",
+          "label": "Rules do not say box",
+          "shape": {
+            "x": 395,
+            "y": 242,
+            "w": 250,
+            "h": 44
+          },
+          "rationale": "No use in the rules matches a drone racing hall."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "brakes",
+          "label": "Brake repair shop"
+        },
+        {
+          "id": "smoothie",
+          "label": "Smoothie bar, no alcohol"
+        },
+        {
+          "id": "drones",
+          "label": "Indoor drone racing hall"
+        },
+        {
+          "id": "wine",
+          "label": "Wine and cheese cafe"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "smoothie": "right",
+        "wine": "special",
+        "brakes": "no",
+        "drones": "ask"
+      }
+    },
+    "explanation": "Match what each business does with the words in the rules. The smoothie bar has \"bar\" in its name but serves no alcohol, so it is a snack counter. The wine cafe serves alcohol. Brake repair is vehicle repair. Nothing in the rules fits a drone racing hall, so guessing is risky. Ask the zoning office.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, pages 4-8 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4303",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "Four tenants are moving into spaces on one shopping strip. You have time for one call to the code official today. Which move most likely needs that call first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A bookkeeping firm moves into a former insurance office",
+        "rationale": "Both are offices with similar activity, so little changes for safety."
+      },
+      {
+        "id": "b",
+        "text": "A toy store moves into a former stationery store",
+        "rationale": "Both sell goods to the public in much the same way."
+      },
+      {
+        "id": "c",
+        "text": "A barber shop moves into a former nail salon",
+        "rationale": "Both offer personal care to a few customers at a time."
+      },
+      {
+        "id": "d",
+        "text": "An indoor dodgeball hall moves into a former fabric store",
+        "rationale": "Shopping becomes sport. The purpose and the activity both change, so the current code may ask for more."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask what changes for the people inside. In three of the moves, the purpose and the activity stay close to what they were. A fabric store that becomes a dodgeball hall has a new purpose: people run, sweat and gather there. That is a change of use, and the space may need more ways out, more toilets and other work.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "It is a change of occupancy when the occupancy classification, the purpose or the level of activity changes and the code asks for more safety than the building now has.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, change of occupancy, printed page 2-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4304",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A client will turn a former carpet store into a shuffleboard bar for 120 guests. The city's letter says that the use is allowed by right in this district. The client writes, \"Permission is done. Please order the bar counter.\" What should you do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Order the counter, since the city has already allowed this use",
+        "rationale": "Zoning allows the use on this land. Nobody has checked the space for safety yet."
+      },
+      {
+        "id": "b",
+        "text": "Apply for a variance, since a bar is busier than a store",
+        "rationale": "A variance is for a zoning rule that causes hardship. Here the use is allowed by right."
+      },
+      {
+        "id": "c",
+        "text": "Ask the code official what the new use will require of the space",
+        "rationale": "This is the open question, and the answer can change the plan."
+      },
+      {
+        "id": "d",
+        "text": "Ask the zoning office to confirm how many ways out are needed",
+        "rationale": "Ways out are a building code matter. This is the wrong office."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The letter answers the zoning question only. A quiet store becomes a bar with 120 guests, so the purpose and the activity both change. The code official may ask for more ways out, sprinklers or toilets, and each of these can change the plan. Ordering a counter now risks buying something that will not fit.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "It is a change of occupancy when the occupancy classification, the purpose or the level of activity changes and the code asks for more safety than the building now has.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "546",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, change of occupancy, printed page 2-5",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4305",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A karaoke lounge has found a space it loves. It earns most of its money between 10 pm and 2 am, and cannot survive without those hours. In this district, places with live or recorded music after 10 pm need special approval. The decision is seven weeks away. The landlord wants a signed three-year lease this week. What is the best advice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sign the lease now, and plan the opening for after the decision",
+        "rationale": "If the answer is no, the client pays for three years without a lounge."
+      },
+      {
+        "id": "b",
+        "text": "Sign only a lease that can be ended if the approval is refused",
+        "rationale": "The answer can be no, so the client needs a way out before being bound."
+      },
+      {
+        "id": "c",
+        "text": "Sign the lease now, and let the lounge close at 10 pm every night",
+        "rationale": "This avoids the rule but gives up the hours that keep the lounge alive."
+      },
+      {
+        "id": "d",
+        "text": "Sign nothing, and wait until the city changes its music rules",
+        "rationale": "A route to approval already exists, so there is no reason to wait for new rules."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Special approval can be refused, so the main risk is a lease for a space that cannot be used. The client should have the answer, or a way out of the lease, before being bound. Closing at 10 pm would remove the need for approval, but the lounge cannot live without the later hours. Signing and hoping leaves all the risk with the client.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, pages 4-8 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-4306",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A sewing cooperative needs a workshop. It must start work in one month, too soon for any special approval. Most of its members have no car. The town's rules, made up for this exercise, are:\n\n- District R: workshops not allowed.\n- District C: workshops with special approval.\n- District M: workshops by right.\n\nWhich lot fits best?",
+    "exhibit": {
+      "file": "exhibits/guided-ec13-zoning-map.svg",
+      "alt": "Town map with three districts side by side. District R, homes, has Lot A near a bus stop on the main street. District C, shops, has Lot B near a bus stop on the main street. District M, mixed use, has two lots: Lot C near a bus stop on the main street, and Lot D farther back. Notes say that the map is not to scale and that Lot D is a 25 minute walk from any bus stop.",
+      "width": 700,
+      "height": 404,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Lot A, District R",
+          "shape": {
+            "x": 75,
+            "y": 211,
+            "w": 90,
+            "h": 50
+          },
+          "rationale": "It is close to a bus stop, but workshops are not allowed in District R."
+        },
+        {
+          "id": "B",
+          "label": "Lot B, District C",
+          "shape": {
+            "x": 305,
+            "y": 211,
+            "w": 90,
+            "h": 50
+          },
+          "rationale": "It is close to a bus stop, but special approval would take too long."
+        },
+        {
+          "id": "C",
+          "label": "Lot C, District M",
+          "shape": {
+            "x": 535,
+            "y": 211,
+            "w": 90,
+            "h": 50
+          },
+          "rationale": "Workshops are allowed by right, and a bus stops in front."
+        },
+        {
+          "id": "D",
+          "label": "Lot D, District M",
+          "shape": {
+            "x": 535,
+            "y": 99,
+            "w": 90,
+            "h": 50
+          },
+          "rationale": "Workshops are allowed by right, but most members could not get there."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Two checks decide this. Zoning first: there is no time for special approval, so only District M works. That leaves Lots C and D. Then the site: most members have no car, and Lot D is a 25 minute walk from any bus stop. Lot C has a bus stop in front, so it passes both checks.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 7, Zoning and Building Use",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Essential Smart Growth Fixes for Urban and Suburban Zoning Codes, pages 4-8 (EPA)",
+        "url": "https://www.epa.gov/sites/default/files/2014-01/documents/2009_essential_fixes_0.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

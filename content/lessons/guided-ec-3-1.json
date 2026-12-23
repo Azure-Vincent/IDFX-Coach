@@ -1,0 +1,376 @@
+[
+  {
+    "id": "L-EC.3.1",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "title": "Which rules apply?",
+    "minutes": 10,
+    "why": "A nail bar chain gets a plan approved in one city and uses the same plan in the next. The second city sends it back. It uses another edition of the code and has added a rule of its own. The opening slips, and the rent is due anyway.",
+    "bigIdea": "A code counts only where a city, state or other authority has adopted it, so start every search with the address.",
+    "newTerms": [
+      "jurisdiction",
+      "model-code",
+      "code-amendment",
+      "reference-standard"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.1.3",
+        "reason": "It explains the difference between zoning and the building code, and what the code official does."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Rules have an address",
+        "markdown": "Each school has its own rules about phones. A rule in one school means nothing in the next. Building codes work the same way.\n\nThe International Building Code (IBC) is a [[model-code]]. An outside group writes it, and it has no force by itself. It becomes law when a city, county or state adopts it. That authority is the [[jurisdiction]].\n\nThe jurisdiction also picks the **edition**, which may not be the newest one. It can change the text as well. A local change is an [[code-amendment|amendment]]. So ask two things: which edition, and which amendments?"
+      },
+      {
+        "heading": "Codes and standards",
+        "markdown": "A code says what must be done. A **standard** gives the detail: how to build it, install it or test it.\n\nA standard has no force alone. It counts when an adopted code refers to it. Then it is a [[reference-standard]], and the code also names the edition to use. If the two disagree, the code wins."
+      },
+      {
+        "heading": "Names you will meet",
+        "markdown": "Two groups write most of them. The International Code Council (ICC) writes:\n\n- **IBC:** the building code.\n- **A117.1:** a standard with the details of accessible design.\n\nThe National Fire Protection Association (NFPA) writes:\n\n- **NFPA 101, Life Safety Code:** getting people out safely, in new and existing buildings.\n- **NFPA 70, National Electrical Code (NEC):** wiring.\n- **NFPA 13:** sprinklers.\n- **NFPA 10:** fire extinguishers.\n\nThe American National Standards Institute (**ANSI**) does not write standards. It sets a fair process, and others use it to write theirs."
+      },
+      {
+        "heading": "Federal law is different",
+        "markdown": "Some rules apply in every state. The best known is the Americans with Disabilities Act ([[ada|ADA]]). It protects people with disabilities from being shut out, for example by steps or narrow doors. No city has to adopt it. The local [[code-official]] does not enforce it, so a building permit does not prove that you meet it."
+      },
+      {
+        "heading": "When two rules meet",
+        "markdown": "A place may adopt both the IBC and the Life Safety Code. Then you must satisfy both. Where they differ, follow the stricter one, or work it out with the code official. This is about two adopted codes. Between a code and its own standard, the code wins.\n\nSome uses have more reviewers. Restaurants, day care centers and hospitals often answer to another agency too. Ask at the start."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec31-adoption.svg",
+        "alt": "Flow diagram. A model code, written by an outside group, leads to adoption, where a city or state picks an edition and may change it. Adoption leads to your project, where the adopted version is the rule. Below, a standard with detailed how-to points up to the model code, with the note: the code refers to the standard, so it comes along. Federal law, which applies in every state, points up directly to your project.",
+        "width": 700,
+        "height": 346
+      },
+      "caption": "Adoption is the step that gives a code its force. Federal law does not need it."
+    },
+    "example": {
+      "situation": "A bubble tea company is opening shops in two cities and wants one set of drawings. You call both code departments. The answers are made up for this lesson.\n\n- **City A** uses the 2018 IBC without changes.\n- **City B** uses the 2021 IBC, with an amendment that asks every food shop to have a second sink for staff.\n- The state has also adopted the Life Safety Code for all buildings.",
+      "steps": [
+        {
+          "do": "Write down each address and its jurisdiction.",
+          "why": "The place decides the rules. The company and its brand do not."
+        },
+        {
+          "do": "List the edition for each: 2018 in City A, 2021 in City B.",
+          "why": "The same section can ask for different things in two editions."
+        },
+        {
+          "do": "List the amendments: a second staff sink in City B only.",
+          "why": "This rule is in no book on your shelf. You find it only by asking."
+        },
+        {
+          "do": "Add the Life Safety Code to both lists.",
+          "why": "The state adopted it, so both shops must meet it as well as the building code."
+        },
+        {
+          "do": "Add the ADA to both lists.",
+          "why": "It is federal law, so it applies in both cities."
+        },
+        {
+          "do": "Ask whether the health department must review the plans.",
+          "why": "Food shops often have this extra step."
+        }
+      ],
+      "result": "One idea for the shop can serve both cities, but not one set of code notes. Make a short code list for each address. Then draw to the stricter rule wherever one design has to work in both."
+    },
+    "tryIt": {
+      "problem": "A town is adding an annex to its library. You collect these facts:\n\n- The town has adopted the 2018 IBC. A newer edition has been published.\n- The state has adopted the Life Safety Code for public buildings.\n- The adopted code says that accessible spaces must follow ICC A117.1. A builder says, \"That is only a standard, so we may choose whether to follow it.\"\n- The town clerk says, \"We never adopted the ADA, so skip it.\"\n\nWhich edition of the IBC do you use? Do you also use the Life Safety Code? Is the builder right? What do you tell the clerk?",
+      "hints": [
+        "What gives a code its force: its date, or its adoption?",
+        "Two codes can apply to the same building. Is there a reason to choose only one?",
+        "What gives a standard its force?"
+      ],
+      "solution": [
+        "**Edition:** the 2018 IBC, because the town adopted it. Ask for the town's amendments too.",
+        "**Life Safety Code:** yes, as well. Where the two differ, follow the stricter one or ask the code official.",
+        "**Builder:** no. A standard has no force alone, but the adopted code refers to this one. So it counts, in the edition that the code names.",
+        "**Clerk:** the ADA is federal law. It applies without a vote by the town."
+      ],
+      "answer": "Use the 2018 IBC with the town's amendments, and the Life Safety Code beside it. Tell the builder that A117.1 applies, because the adopted code refers to it. Tell the clerk that the ADA applies everywhere."
+    },
+    "exam": {
+      "tested": "You may be asked which document covers a subject, which edition or rule applies, who enforces it, or what to do when two rules disagree.",
+      "clues": [
+        "\"Adopted\": this version counts, even if it is old.",
+        "\"Newest edition\": ask if this place has adopted it.",
+        "\"Refers to\" or \"in accordance with\": a standard has become part of the code.",
+        "\"ANSI\": a process, not an author."
+      ],
+      "trap": "Choosing the newest book, or the strictest standard you can find, because it sounds safer. The first question is what this place has adopted.",
+      "memorize": "What each name is for: IBC, A117.1, NFPA 101, NFPA 70, NFPA 13, NFPA 10 and ANSI. Also: the code wins over its standard, and the ADA needs no adoption.",
+      "lookUp": "The adopted editions and amendments, from the code department of the place. For the exam, CIDQ, the group that runs it, names the editions. Its list has the 2021 IBC and ICC A117.1 from 2017."
+    },
+    "takeaways": [
+      "Start with the address: which codes, which editions and which local changes?",
+      "A standard counts when an adopted code refers to it.",
+      "If two adopted codes apply, meet both. Where they differ, follow the stricter one or ask the code official."
+    ],
+    "simpler": "Think of a recipe book. Anyone can print one. It does not make you cook anything.\n\nThen your school says, \"Our kitchen will use this book, the 2018 printing. On page 40, use less salt.\" Now the book is a rule, but only in that kitchen, only that printing, and with that change.\n\nOne recipe says, \"Make the dough as the baker's guide shows.\" So the cook needs that page of the guide too. The guide became part of the rule because the recipe sent you there.\n\nA cook in another town may use another book. Before you cook, ask which kitchen you are in.",
+    "another": {
+      "situation": "A harmonica school wants to split one large room into four practice rooms. The building has sprinklers throughout, and their heads hang in two rows below the ceiling. The manager asks you, \"Which rule covers the heads, and can you move them on your drawing?\" The city uses the 2021 IBC.",
+      "steps": [
+        {
+          "do": "Open the adopted code. For a sprinkler system like this one, the IBC sends you to NFPA 13.",
+          "why": "The IBC says when a building needs sprinklers. The standard has the detail of how to install them."
+        },
+        {
+          "do": "Find the edition of NFPA 13 in the code's list of standards, and ask the city about local changes.",
+          "why": "The list names one edition. The newest one may be different."
+        },
+        {
+          "do": "Draw the new walls, the lights and any tall cabinets.",
+          "why": "New walls can change where heads are needed, and how many. Tall furniture can block the water."
+        },
+        {
+          "do": "Give this drawing to the sprinkler designer, who sets the number and the places of the heads.",
+          "why": "The heads work together as one system. You still need the basics, so that you ask the right questions."
+        }
+      ],
+      "result": "The rule has two layers: the building code points to the standard. You plan the rooms, and the sprinkler designer makes sure that water reaches each one."
+    },
+    "checkQuestionIds": [
+      "EC-6101",
+      "EC-6102",
+      "EC-6103"
+    ],
+    "laterCheckIds": [
+      "EC-6104",
+      "EC-6105",
+      "EC-6106"
+    ],
+    "editionNote": "The exam uses the 2021 IBC. Your own city or state may use another edition or another code. The guidebook reports that the Life Safety Code is adopted widely in the United States, often beside a building code.",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "A jurisdiction is the governmental unit that has adopted the code.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-18",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.1",
+        "statement": "Where a general and a specific requirement conflict, the specific one applies. Where sections ask for different things, the most restrictive one governs.",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.2",
+        "statement": "The code does not cancel local, state or federal law.",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "102.4 and 102.4.1",
+        "statement": "A referenced standard is part of the code as far as the code refers to it. Where the two conflict, the code applies.",
+        "confirmedIn": "2021 IBC, first printing, p. 1-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "2701.1",
+        "statement": "Electrical work follows NFPA 70 along with this chapter.",
+        "confirmedIn": "2021 IBC, first printing, p. 27-1",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "906.2",
+        "statement": "Portable fire extinguishers are chosen and installed to NFPA 10.",
+        "confirmedIn": "2021 IBC, first printing, p. 9-14",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "903.3.1.1",
+        "statement": "Sprinkler systems of this kind are installed to NFPA 13, with listed exceptions.",
+        "confirmedIn": "2021 IBC, first printing, p. 9-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Chapter 35",
+        "statement": "The code's list of referenced standards names the 2019 edition of NFPA 13.",
+        "confirmedIn": "2021 IBC, first printing, p. 35-23",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1102.1",
+        "statement": "Buildings are made accessible to this code and ICC A117.1.",
+        "confirmedIn": "2021 IBC, first printing, p. 11-1",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "14-15",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "17",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "23",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "25",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "26-27",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "39-40",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "492-494",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "497-498",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 102.1, 102.2 and 102.4, printed page 1-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, jurisdiction, printed page 2-18",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 2701.1, printed page 27-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 906.2, printed page 9-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 903.3.1.1, printed page 9-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "chapter 35, NFPA, 13-19, printed page 35-23",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "303-304",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1102.1, printed page 11-1",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: two of its scenes overlapped mock exam questions. They have been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

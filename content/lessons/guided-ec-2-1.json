@@ -1,0 +1,242 @@
+[
+  {
+    "id": "L-EC.2.1",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "title": "What must stay and what can move",
+    "minutes": 9,
+    "why": "A wedding dress showroom wants one big room, so the plan takes out a short wall in the middle. On the second day of demolition, the workers find a roof beam resting on that wall. Work stops, an engineer is called, and the opening date is lost.",
+    "bigIdea": "Sort the building into what must stay, what costs a lot to move and what can go, and only then draw the plan.",
+    "newTerms": [
+      "bearing-wall",
+      "nonbearing-partition",
+      "primary-space",
+      "contextual-influences"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.1.1",
+        "reason": "The size, structure and history of the building come from your site inventory."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Start with what will not move",
+        "markdown": "Before you place furniture in a room, you look for the doors and the radiator. A building works the same way.\n\n**Columns** are the posts that hold the building up. **Beams** are the large level pieces that rest on them. **Joists** are smaller level pieces, set in rows, that carry a floor or roof. A [[bearing-wall]] also carries weight from above.\n\nLeave all of these in place in your first plan. An opening in a bearing wall needs a structural engineer, and it costs a lot. Plan around stairs, elevator shafts and the ways out too.\n\nIn tall buildings, the walls around the elevators and stairs are nearly always part of the structure."
+      },
+      {
+        "heading": "Then find what costs a lot",
+        "markdown": "Some things can move, but the price is high. Waste water runs downhill in sloped pipes. The farther away a sink is, the more height the slope needs, and there may be no room for it. So put sinks and toilets close to the pipes that are there. Ducts and heavy equipment are similar."
+      },
+      {
+        "heading": "What is left is flexible",
+        "markdown": "A [[nonbearing-partition]] only divides space. It is often built of **studs**, which are thin upright posts inside a light wall. It can often go, and so can loose furniture and many ceilings. Two warnings:\n\n- You cannot always tell a bearing wall by looking. In houses, stud walls can carry weight too. If beams or joists end on a wall, suspect it. If you are not sure, ask an architect or a structural engineer.\n- A wall that carries nothing may still be there to slow a fire. Lesson L-EC.2.2 explains this.\n\nFloors have limits too. Packed shelves or heavy machines need an engineer's check."
+      },
+      {
+        "heading": "Some things stay because they matter",
+        "markdown": "In a historic building, a [[primary-space]] tells the building's story. It is often a public or richly finished room, such as a lobby or a grand hall. You could remove its walls, but you should keep it. Plain rooms, such as storerooms, can usually change more. State and local rules may apply, so ask early."
+      },
+      {
+        "heading": "Look outside as well",
+        "markdown": "The people, the neighborhood and the local culture also shape a good plan. So do nearby buildings. These are [[contextual-influences]]. A quiet street, a farm town and a university district ask for different entrances, hours and materials."
+      }
+    ],
+    "picture": {
+      "exhibit": {
+        "file": "exhibits/guided-ec21-fixed-flexible.svg",
+        "alt": "Floor plan of a former supermarket. Heavy lines mark what stays: the outside walls, three steel columns in a row across the shop floor, and a block wall, with one doorway in it, between the shop floor and the back room. A note says that the roof joists end on the block wall. A shaded block marks what is costly to move: the toilets with water pipes, in the back room. A dashed line marks what can go: the stud walls of an old office in the upper left corner. Front windows run along the bottom.",
+        "width": 700,
+        "height": 416
+      },
+      "caption": "The former supermarket in the example, sorted into three groups before any planning starts."
+    },
+    "example": {
+      "situation": "A tourist information center is moving into the former supermarket in the drawing. The client wants an open visitor hall, a staff room with a sink, and a wide opening between the hall and the back room. What do you tell the client before you draw?",
+      "steps": [
+        {
+          "do": "Mark what stays: the outside walls, the three columns and the block wall.",
+          "why": "The roof joists end on the block wall, so it probably carries the roof."
+        },
+        {
+          "do": "Mark what is costly to move: the toilets and their pipes.",
+          "why": "New drains far from these pipes would cost a lot."
+        },
+        {
+          "do": "Mark what can go: the stud walls of the old office.",
+          "why": "The drawing shows no joists on them, and they only divide space. Have an architect or engineer confirm it before anyone cuts."
+        },
+        {
+          "do": "Put the staff room next to the toilets.",
+          "why": "The new sink can then use the pipes that are there."
+        },
+        {
+          "do": "Set the information counter in line with the columns.",
+          "why": "The columns then stand at the counter's edge, not in the path of visitors."
+        },
+        {
+          "do": "Ask a structural engineer about the wide opening.",
+          "why": "The wall may be opened only with a designed beam, and the client needs the price first."
+        }
+      ],
+      "result": "The hall opens up once the old office is gone. The staff room goes by the pipes. The wide opening is a question for the engineer, so the first plan should also work with the doorway that is there now."
+    },
+    "tryIt": {
+      "problem": "A podiatry clinic (foot care) is moving into a former hardware store. Your survey lists:\n\n- Two steel columns in the middle of the floor.\n- A brick wall on the left. The floor beams of the story above rest on it.\n- A thin stud wall around the old key-cutting corner. Nothing rests on it.\n- Toilets and pipes along the back wall.\n- A tile ceiling hung on wires.\n\nThe client wants two exam rooms with sinks, an open waiting room at the front, and a door through the brick wall into the shop next door. Sort the five items. Then say where the exam rooms go, and what you do about the door.",
+      "hints": [
+        "Which items hold something up?",
+        "Which item would be expensive to move because of sloped pipes?",
+        "A door is a small opening. Does that change who must approve it in a bearing wall? Could this wall also be there to slow a fire?"
+      ],
+      "solution": [
+        "**Stays:** the two columns and the brick wall. Beams rest on the brick wall, so it is a bearing wall.",
+        "**Costly to move:** the toilets and pipes at the back.",
+        "**Can go:** the thin stud wall and the hung ceiling.",
+        "**Exam rooms:** near the back wall, so the new sinks are close to the pipes. The front stays open for waiting.",
+        "**Door:** ask a structural engineer first. Even a small opening in a bearing wall needs support above it. Ask the code official too, because a wall between two shops may have a fire rating."
+      ],
+      "answer": "Columns and brick wall stay, pipes are costly, and the stud wall and ceiling can go. The exam rooms go near the back. The door has to wait for the structural engineer and the code official."
+    },
+    "exam": {
+      "tested": "You may get a plan or a survey list. You may be asked which part limits the design, which wall can go, where a wet room belongs, or who must be asked.",
+      "clues": [
+        "\"Joists,\" \"beams\" or \"rests on\": think of a bearing wall.",
+        "\"Sink,\" \"toilet\" or \"kitchen\": look for the pipes.",
+        "\"Archive,\" \"library\" or \"safe\": think of heavy floors.",
+        "\"Original lobby\" or \"historic\": think of a primary space."
+      ],
+      "trap": "Calling a wall flexible because it is short or thin. What rests on it matters, not its size.",
+      "memorize": "The three groups, and who to ask. Structure goes to the structural engineer. Historic rooms go to a preservation specialist and the state or local office.",
+      "lookUp": "Nothing needs looking up here. On a drawing, follow the beams and joists to the place where they end. That is where the support is."
+    },
+    "takeaways": [
+      "Sort first: what stays, what is costly to move, what can go.",
+      "If beams or joists end on a wall, ask a structural engineer before you plan to open it.",
+      "Keep wet rooms near the pipes, and keep the rooms that carry a building's history."
+    ],
+    "simpler": "Imagine you are changing the furniture on a ship. Some things are bolted down and keep the ship together. You do not touch them. Some things are joined to pipes. You could move them, but it is slow and expensive. The rest, such as chairs and curtains, you can move today.\n\nNow someone hands you a drawing of the ship. Do not start with the chairs. Start with the bolts. Mark them in thick pencil. Then mark the pipes. The white space that is left is where you can be free.\n\nIf you cannot tell whether something is bolted down, ask the person who built the ship. Do not pull and see what happens.",
+    "another": {
+      "situation": "A youth orchestra school is moving into a former courthouse, a listed historic building. The old courtroom has carved wood walls and a high ceiling. Behind it are eight plain offices. The street is quiet, with houses on both sides. The client wants to split the courtroom into four practice rooms. What do you suggest?",
+      "steps": [
+        {
+          "do": "Name the primary space: the courtroom.",
+          "why": "It is the room the building was made for, and its details tell that story. Splitting it would harm it."
+        },
+        {
+          "do": "Name the spaces that can change: the plain offices.",
+          "why": "They support the main room and have few special details."
+        },
+        {
+          "do": "Swap the plan: practice in the offices, and full rehearsals in the courtroom.",
+          "why": "The courtroom stays one large room, which suits a full orchestra."
+        },
+        {
+          "do": "Look at the street. Keep loud groups away from the walls that face the houses.",
+          "why": "The neighbors are a contextual influence. Evening rehearsals could disturb them."
+        },
+        {
+          "do": "Ask the state or local preservation office before the design goes further.",
+          "why": "The rules differ from place to place, and early advice saves redrawing."
+        }
+      ],
+      "result": "Nothing about the structure forced this answer. The courtroom stays whole because of what it means, and the quiet street shapes where the loud rooms go."
+    },
+    "checkQuestionIds": [
+      "EC-5101",
+      "EC-5102",
+      "EC-5103"
+    ],
+    "laterCheckIds": [
+      "EC-5104",
+      "EC-5105",
+      "EC-5106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Plumbing",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Social and Cultural Influences",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Preservation Brief 18: Rehabilitating Interiors in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-18-interiors.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "547",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 4, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

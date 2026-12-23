@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<text x="350" y="30" text-anchor="middle" font-size="17" font-weight="600">The ten occupancy groups: what do people do here?</text>
+<rect x="20" y="48" width="325" height="52" fill="#cfe5e1" stroke="#7b8984" stroke-width="1.5"/>
+<text x="50" y="82" text-anchor="middle" font-size="21" font-weight="600">A</text>
+<text x="80" y="71" text-anchor="start" font-weight="600">Assembly</text>
+<text x="80" y="90" text-anchor="start" font-size="14">crowds: shows, meals, worship</text>
+<rect x="355" y="48" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="385" y="82" text-anchor="middle" font-size="21" font-weight="600">B</text>
+<text x="415" y="71" text-anchor="start" font-weight="600">Business</text>
+<text x="415" y="90" text-anchor="start" font-size="14">offices and services</text>
+<rect x="20" y="110" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="50" y="144" text-anchor="middle" font-size="21" font-weight="600">E</text>
+<text x="80" y="133" text-anchor="start" font-weight="600">Education</text>
+<text x="80" y="152" text-anchor="start" font-size="14">through 12th grade</text>
+<rect x="355" y="110" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="385" y="144" text-anchor="middle" font-size="21" font-weight="600">F</text>
+<text x="415" y="133" text-anchor="start" font-weight="600">Factory</text>
+<text x="415" y="152" text-anchor="start" font-size="14">making things</text>
+<rect x="20" y="172" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="50" y="206" text-anchor="middle" font-size="21" font-weight="600">H</text>
+<text x="80" y="195" text-anchor="start" font-weight="600">High hazard</text>
+<text x="80" y="214" text-anchor="start" font-size="14">dangerous materials</text>
+<rect x="355" y="172" width="325" height="52" fill="#cfe5e1" stroke="#7b8984" stroke-width="1.5"/>
+<text x="385" y="206" text-anchor="middle" font-size="21" font-weight="600">I</text>
+<text x="415" y="195" text-anchor="start" font-weight="600">Institutional</text>
+<text x="415" y="214" text-anchor="start" font-size="14">people who need care</text>
+<rect x="20" y="234" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="50" y="268" text-anchor="middle" font-size="21" font-weight="600">M</text>
+<text x="80" y="257" text-anchor="start" font-weight="600">Mercantile</text>
+<text x="80" y="276" text-anchor="start" font-size="14">selling goods</text>
+<rect x="355" y="234" width="325" height="52" fill="#cfe5e1" stroke="#7b8984" stroke-width="1.5"/>
+<text x="385" y="268" text-anchor="middle" font-size="21" font-weight="600">R</text>
+<text x="415" y="257" text-anchor="start" font-weight="600">Residential</text>
+<text x="415" y="276" text-anchor="start" font-size="14">people who sleep there</text>
+<rect x="20" y="296" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="50" y="330" text-anchor="middle" font-size="21" font-weight="600">S</text>
+<text x="80" y="319" text-anchor="start" font-weight="600">Storage</text>
+<text x="80" y="338" text-anchor="start" font-size="14">keeping things</text>
+<rect x="355" y="296" width="325" height="52" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.5"/>
+<text x="385" y="330" text-anchor="middle" font-size="21" font-weight="600">U</text>
+<text x="415" y="319" text-anchor="start" font-weight="600">Utility</text>
+<text x="415" y="338" text-anchor="start" font-size="14">sheds, small garages</text>
+<text x="350" y="382" text-anchor="middle" font-size="14">Shaded groups often need extra care: crowds, people who cannot leave alone, sleep.</text>
+</svg>

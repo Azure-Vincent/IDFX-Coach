@@ -1,0 +1,456 @@
+[
+  {
+    "id": "EC-5101",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "An accounting firm is renting one floor of a high-rise tower. Before the first sketch, you mark what to plan around. Which of these is most likely to be part of the building's structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The metal stud walls between the old meeting rooms",
+        "rationale": "These divide space. In a building with a frame, they usually carry nothing."
+      },
+      {
+        "id": "b",
+        "text": "The hung ceiling, with its grid of metal and tiles",
+        "rationale": "It hangs from the floor above and carries only itself."
+      },
+      {
+        "id": "c",
+        "text": "The walls around the elevators and the stairs",
+        "rationale": "In tall buildings, these core walls are nearly always structural."
+      },
+      {
+        "id": "d",
+        "text": "The built-in shelves along the window wall",
+        "rationale": "They are fixed in place, but they do not support the building."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "In a high-rise, the walls of the core are nearly always structural, so only small openings are possible. Ceilings, stud partitions and built-in shelves divide or finish the space. They do not hold the building up.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5102",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A puzzle club is moving into an old town hall. Four items from your survey need a next step before planning starts. Place each one.",
+    "exhibit": {
+      "file": "exhibits/guided-ec21-sort.svg",
+      "alt": "Four boxes, each with one empty space. Plan around it: it stays where it is. Can be removed: no structure, no history. Ask a structural engineer: it may hold the building up. Ask a preservation specialist: it may be worth keeping.",
+      "width": 700,
+      "height": 322,
+      "targets": [
+        {
+          "id": "around",
+          "label": "Plan around it box",
+          "shape": {
+            "x": 45,
+            "y": 92,
+            "w": 270,
+            "h": 44
+          },
+          "rationale": "The elevator shaft runs through every floor and stays."
+        },
+        {
+          "id": "remove",
+          "label": "Can be removed box",
+          "shape": {
+            "x": 385,
+            "y": 92,
+            "w": 270,
+            "h": 44
+          },
+          "rationale": "A plain stud partition from 1995 has no load and no history."
+        },
+        {
+          "id": "engineer",
+          "label": "Ask a structural engineer box",
+          "shape": {
+            "x": 45,
+            "y": 242,
+            "w": 270,
+            "h": 44
+          },
+          "rationale": "Beams end on the brick wall, so an opening needs an engineer's design."
+        },
+        {
+          "id": "history",
+          "label": "Ask a preservation specialist box",
+          "shape": {
+            "x": 385,
+            "y": 242,
+            "w": 270,
+            "h": 44
+          },
+          "rationale": "A carved council hall is likely a primary space."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "chamber",
+          "label": "Divide the carved council hall"
+        },
+        {
+          "id": "shaft",
+          "label": "Elevator shaft"
+        },
+        {
+          "id": "brick",
+          "label": "Open the brick wall under beams"
+        },
+        {
+          "id": "stud",
+          "label": "Stud partition, 1995, no load"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "shaft": "around",
+        "stud": "remove",
+        "brick": "engineer",
+        "chamber": "history"
+      }
+    },
+    "explanation": "The elevator shaft is a fixed point, so the plan bends around it. The late stud partition carries nothing and has no history, so it can go. A new opening in a brick wall that holds beams is a question for a structural engineer. The carved council hall is a primary space, so dividing it needs preservation advice first.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5103",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A sheet-music archive wants to rent the upper floor of a small office building. It plans long rows of tall cabinets, packed with paper. The client asks you to fix the cabinet layout this week, so the order can go out. What is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Have a structural engineer check the floor, then set the layout",
+        "rationale": "The load may change the layout or rule out the floor, so this check comes first."
+      },
+      {
+        "id": "b",
+        "text": "Set the layout now, and ask for lower cabinets if the floor bends",
+        "rationale": "By then the order is out, and a floor should never be tested this way."
+      },
+      {
+        "id": "c",
+        "text": "Set the layout now, with every row placed along an outside wall",
+        "rationale": "This may help, but nobody knows yet what the floor can carry."
+      },
+      {
+        "id": "d",
+        "text": "Have the cabinet maker confirm that the cabinets are strong enough",
+        "rationale": "Strong cabinets say nothing about the floor below them."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Packed paper is very heavy, and an office floor may not have been designed for rows of it. The answer from the engineer can change where the rows go, or whether this floor works at all. So the check comes before the layout and before the order. Spreading or lowering the cabinets might help, but only the engineer can say by how much.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Due Diligence Site Investigation, Building Systems Coordination",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5104",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A staffing agency wants to join two neighboring rooms into one. Any two rooms that share a wall will do. Use the key below the plan. Which wall should you propose to take out, because it needs the least work?",
+    "exhibit": {
+      "file": "exhibits/guided-ec21-join-rooms.svg",
+      "alt": "Floor plan with four rooms around a central stair and elevator. The central walls are concrete. The wall between Room 1 and Room 2, at the top, is brick, and beams end on it. The wall between Room 2 and Room 3, on the right, is made of studs and holds pipes. The wall between Room 4 and Room 1, on the left, is made of studs and holds no pipes. The wall between Room 4 and Room 3, at the bottom, is concrete. A key explains the four wall symbols.",
+      "width": 700,
+      "height": 416,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Wall between Rooms 1 and 2, brick",
+          "shape": {
+            "x": 325,
+            "y": 50,
+            "w": 50,
+            "h": 60
+          },
+          "rationale": "Beams end on this wall, so it carries weight. An engineer would have to design the change."
+        },
+        {
+          "id": "D",
+          "label": "Wall between Rooms 1 and 4, studs without pipes",
+          "shape": {
+            "x": 110,
+            "y": 172,
+            "w": 90,
+            "h": 46
+          },
+          "rationale": "It only divides space and holds no pipes, so it needs the least work."
+        },
+        {
+          "id": "B",
+          "label": "Wall between Rooms 2 and 3, studs with pipes",
+          "shape": {
+            "x": 500,
+            "y": 172,
+            "w": 90,
+            "h": 46
+          },
+          "rationale": "The pipes inside would have to be moved, which is slow and costly."
+        },
+        {
+          "id": "C",
+          "label": "Wall between Rooms 3 and 4, concrete",
+          "shape": {
+            "x": 325,
+            "y": 282,
+            "w": 50,
+            "h": 60
+          },
+          "rationale": "This concrete wall continues the core around the stair and elevator, so it is probably structural."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Read the key. The concrete wall continues the core around the stair and elevator, so it is probably structural. Beams end on the brick wall, so it is a bearing wall. The wall with pipes can be moved only by moving the plumbing. The stud wall without pipes is the flexible one. Before anyone cuts, an architect still has to confirm that it has no load and no fire rating.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 12, Loadbearing Walls",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 13, Locating Plumbing Fixtures",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "129-130",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5105",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A health clinic will open in a small fishing port. Most patients will walk in from the docks, and many families there speak Portuguese at home. Which proposal shows the best use of contextual influences?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decorate the walls with anchors, ropes and pictures of old ships",
+        "rationale": "This borrows the look of the place but answers no need of the patients."
+      },
+      {
+        "id": "b",
+        "text": "Give the entry hooks and a tough floor, and make signs in two languages",
+        "rationale": "It answers how patients arrive and what they speak."
+      },
+      {
+        "id": "c",
+        "text": "Repeat the layout of a successful clinic from a large inland city",
+        "rationale": "That clinic was shaped by other people and another place."
+      },
+      {
+        "id": "d",
+        "text": "Choose a plain, neutral style that would suit a clinic in any town",
+        "rationale": "A style that ignores the place misses what makes these patients different."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Contextual influences are the local conditions that a design should answer: people, place, climate and culture. Patients from the docks may arrive wet and with gear, so a mat, hooks and a hard floor at the door help. Signs in two languages help families find their way. Anchors on the wall show the port but do not answer a need.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Site Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Social and Cultural Influences",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-5106",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A textile conservation workshop is moving into an old customs house, a listed historic building. The staff match thread colors all day and need soft, even daylight. The ornate entry hall faces south. A row of plain storerooms faces north, with stud partitions between them. The street side faces west. Where should the workshop go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In the entry hall, because it is the largest and brightest room",
+        "rationale": "It is a primary space, and south light changes through the day."
+      },
+      {
+        "id": "b",
+        "text": "In the street rooms, with thin curtains to soften the late sun",
+        "rationale": "West rooms get low sun late in the day, with glare and a risk of fading."
+      },
+      {
+        "id": "c",
+        "text": "In the entry hall, behind a glass wall that keeps the details visible",
+        "rationale": "It would still divide the most important historic room, and the light is wrong."
+      },
+      {
+        "id": "d",
+        "text": "In the storerooms, with some of the partitions between them removed",
+        "rationale": "North light is even, and these plain rooms can change the most."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Two ideas meet here. Even daylight points to the north side. The sorting shows that the north storerooms are also the flexible part: plain rooms with partitions that can probably come out. The entry hall is a primary space and should stay whole. West rooms get low sun late in the day, which brings glare and can fade textiles.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Identifying Primary and Secondary Interior Spaces in Historic Buildings (National Park Service)",
+        "url": "https://www.nps.gov/subjects/taxincentives/interiors-identifying-primary-secondary.htm",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Sustainable Design Guide, chapter 4, The Building Architectural Design, pages 56-60 (Los Alamos National Laboratory, U.S. Department of Energy)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

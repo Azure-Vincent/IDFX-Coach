@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 224" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="224" fill="#fff"/>
+<rect x="14" y="40" width="150" height="120" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="89" y="76" text-anchor="middle" font-size="17" font-weight="600">1  Suspect</text>
+<text x="89" y="108" text-anchor="middle" font-size="14">Old material that</text>
+<text x="89" y="128" text-anchor="middle" font-size="14">fits a known risk</text>
+<path d="M166 100H184M178 94L185 100L178 106" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="188" y="40" width="150" height="120" fill="#cfe5e1" stroke="#0f5c56" stroke-width="3"/>
+<text x="263" y="76" text-anchor="middle" font-size="17" font-weight="600">2  Stop</text>
+<text x="263" y="108" text-anchor="middle" font-size="14">Do not cut, sand,</text>
+<text x="263" y="128" text-anchor="middle" font-size="14">drill or scrape</text>
+<path d="M340 100H358M352 94L359 100L352 106" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="362" y="40" width="150" height="120" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="437" y="76" text-anchor="middle" font-size="17" font-weight="600">3  Test</text>
+<text x="437" y="108" text-anchor="middle" font-size="14">A trained person</text>
+<text x="437" y="128" text-anchor="middle" font-size="14">takes the samples</text>
+<path d="M514 100H532M526 94L533 100L526 106" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="536" y="40" width="150" height="120" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="611" y="76" text-anchor="middle" font-size="17" font-weight="600">4  Decide</text>
+<text x="611" y="108" text-anchor="middle" font-size="14">Leave it, cover it,</text>
+<text x="611" y="128" text-anchor="middle" font-size="14">or have it removed</text>
+<text x="350" y="200" text-anchor="middle">The designer does steps 1 and 2. Trained people do step 3 and any work in step 4.</text>
+</svg>
