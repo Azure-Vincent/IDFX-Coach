@@ -1,0 +1,282 @@
+[
+  {
+    "id": "L-EC.3.3",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.3",
+    "title": "Occupant load: how many people must the exits serve?",
+    "minutes": 10,
+    "why": "An owner wants to turn a shop into a board game cafe. \"We never have more than 40 people,\" the owner says, and the sketch shows one way out. The building code may count far more than 40. If you find that out after the lease is signed, the cafe may need a second exit that the space cannot give.",
+    "bigIdea": "The code plans for the number of people a space could hold, not the number you expect.",
+    "newTerms": [
+      "occupant-load",
+      "means-of-egress",
+      "occupant-load-factor",
+      "gross-floor-area",
+      "net-floor-area"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.3",
+        "reason": "It explains which code applies and how a space is classified. You need both before you count people."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Start with a full room",
+        "markdown": "Picture a room on its busiest day, with a fire alarm sounding. Everyone must get out quickly.\n\nSo the building code sets a number of people for each space, called the [[occupant-load]]. The whole way out to the street, called the [[means-of-egress]], is designed for that number. It also affects the number of toilets, so work it out before you draw the plan."
+      },
+      {
+        "heading": "Turn floor area into people",
+        "markdown": "People at tables need more floor than people standing at a concert. For each kind of use, the code sets an amount of floor per person. This is the [[occupant-load-factor]].\n\n**Floor area ÷ occupant load factor = occupant load**\n\nIn the 2021 International Building Code (IBC), the factor is 15 square feet for loose tables and chairs, and 7 for loose chairs alone. So 840 square feet holds 56 people at tables, or 120 in chairs.\n\nChoose the factor by **what people do in the space**, not by the kind of building. A staff gym on an office floor uses the factor for exercise rooms, not the one for business areas."
+      },
+      {
+        "heading": "Check the word after the number",
+        "markdown": "Most factors in the table are marked gross or net. Both factors above are net. The word tells you which area to divide:\n\n- [[gross-floor-area|Gross]] means you leave everything in. If the use is one room, take the whole room with its closets. If one use fills a whole suite, such as an office, take its corridors and toilets too.\n- [[net-floor-area|Net]] means you use only the floor people occupy. Take out spaces such as closets, corridors, stairs, toilet rooms and mechanical rooms. Take out built-in counters and shelving too. Loose furniture stays in.\n\nWhy take spaces out? Someone in the toilet room of a party room came from the party. Counting both rooms would count that person twice. A gross factor already allows for such spaces, so you leave them in."
+      },
+      {
+        "heading": "Add the people who share a way out",
+        "markdown": "Work out each use with its own factor. Then stand at the last door and ask who must come through it. If people from a back room must cross the front room to leave, the front door serves both groups. Add the two loads for that door."
+      },
+      {
+        "heading": "Compare the total with the exits",
+        "markdown": "In the 2021 IBC, a cafe, shop, office, gallery or small theater may have one way out for **up to 49 people**. The walk to the exit must also be short enough, which a later lesson covers. Above 49, it needs at least two. Some other uses have a lower limit."
+      },
+      {
+        "heading": "Know what changes the method",
+        "markdown": "- **Fixed seats:** count the seats. For a bench without arms, allow one person for each 18 inches. For a booth, allow 24 inches, measured along the backrest.\n- **One room, different uses at different times:** work out each use and plan for the largest number.\n- **A client who wants a lower number:** keep the calculated number, unless the [[code-official]], the person who enforces the code, approves the lower one.\n- **A floor area result with a fraction:** follow the question's instruction. Without one, round up, because the IBC says the load may not be less than the result. For leftover bench or booth length, the codes guidebook rounds down."
+      }
+    ],
+    "picture": {
+      "caption": "The same small suite, measured two ways. The factor tells you which one to use. Wall thickness is ignored to keep the numbers simple.",
+      "exhibit": {
+        "file": "exhibits/guided-ec33-gross-net.svg",
+        "width": 700,
+        "height": 400,
+        "alt": "Two copies of one suite plan. A main room of 700 square feet fills the lower part. Along the top are a closet of 100, toilets of 80 and an entry corridor of 120. In the left plan, marked gross, all four areas are shaded, and the area to divide is 1,000 square feet. In the right plan, marked net, only the main room is shaded, the other three are striped, and the area to divide is 700 square feet."
+      }
+    },
+    "example": {
+      "situation": "The board game cafe is a ground-floor suite. The game room measures 1,200 square feet inside its walls, including 150 square feet of closets. It will have loose tables and chairs, and no built-in counters. Behind it are a 400 square foot kitchen, which includes its own pantry, and a 300 square foot stock room. The only way out of all three is through the game room to one front door. The owner expects 40 people. What do you tell the owner?",
+      "steps": [
+        {
+          "do": "List what people do in each space: sit at tables, cook, store goods.",
+          "why": "Each activity has its own factor. The word \"cafe\" is not enough."
+        },
+        {
+          "do": "Find the factors in the 2021 IBC table: tables and chairs 15 net, commercial kitchens 200 gross, stock areas 300 gross.",
+          "why": "Write down the word as well as the number. You need it in the next step."
+        },
+        {
+          "do": "Choose the areas. Game room: 1,200 - 150 = 1,050 sq ft. Kitchen: 400 sq ft. Stock room: 300 sq ft.",
+          "why": "The game room factor is net, so the closets come out. The kitchen factor is gross, so the pantry stays in."
+        },
+        {
+          "do": "Divide. Game room: 1,050 ÷ 15 = 70. Kitchen: 400 ÷ 200 = 2. Stock room: 300 ÷ 300 = 1.",
+          "why": "One division for each use. Adding the areas first would mix factors that do not belong together."
+        },
+        {
+          "do": "Follow the way out and add: 70 + 2 + 1 = 73 people.",
+          "why": "Kitchen and stock room staff leave through the game room, so the front door must serve all of them."
+        },
+        {
+          "do": "Compare with the limit for one way out: 49 people.",
+          "why": "The owner's 40 would have seemed to fit. The number that counts is 73, so the sketch does not work."
+        }
+      ],
+      "result": "Tell the owner now, before the lease is signed: the code counts 73 people, so the cafe needs at least two ways out. Look for a place for a second exit in this suite. If there is none, the code official would have to approve a lower number, or the owner needs a different space."
+    },
+    "tryIt": {
+      "problem": "A birdwatching club is leasing a small ground-floor space. All of it is reached through a gallery that opens to the street.\n\n- **Gallery:** 600 square feet of open display floor, with no built-in cases. Factor for exhibit galleries: 30 net.\n- **Talk room:** 350 square feet inside its walls, including a 35 square foot closet. It has rows of loose chairs. Factor for loose chairs: 7 net.\n- **Office:** 300 square feet, including a 40 square foot supply closet. Factor for business areas: 150 gross.\n\nThe director says, \"Our talks draw about 25 people, so plan the way out for 25.\" How many people must the way out serve? Is one way out enough for the whole space? What do you say to the director?",
+      "hints": [
+        "Look at the word after each factor. What does it tell you to do with a closet?",
+        "Divide each room's area by its own factor. You should have three separate numbers of people.",
+        "Stand at the way out to the street. Who has to come through it? Then compare the total with the limit for one way out."
+      ],
+      "solution": [
+        "**Areas.** The talk room factor is net, so take out the closet: 350 - 35 = 315 sq ft. The office factor is gross, so keep all 300 sq ft. The gallery has nothing to take out: 600 sq ft.",
+        "**People.** Gallery: 600 ÷ 30 = 20. Talk room: 315 ÷ 7 = 45. Office: 300 ÷ 150 = 2.",
+        "**Way out.** Everyone leaves through the gallery: 20 + 45 + 2 = 67 people.",
+        "**Limit.** 67 is more than 49, so the space needs at least two ways out.",
+        "**If you got 72,** you left the closet in the talk room: 350 ÷ 7 = 50. If you got 45, you forgot the people in the gallery and the office."
+      ],
+      "answer": "The way out must serve 67 people, and one way out is not enough. Tell the director that the code counts what the rooms could hold. Planning for 25 would need the code official's approval."
+    },
+    "exam": {
+      "tested": "You may be given a small plan or room list, with the factors or the code text, and asked for a number. You may also be asked which area to use, which factor fits, or what the number means for the plan.",
+      "clues": [
+        "\"net\" or \"gross\": decide which area to divide.",
+        "\"loose\" or \"fixed\" seats: divide the area, or count the seats.",
+        "\"through\" another room: add the loads.",
+        "\"usually\" or \"expects\": the client's number, not the code's."
+      ],
+      "trap": "Treating every closet the same way. One suite can mix gross and net factors, so check the word again for each room.",
+      "memorize": "Area divided by factor, what gross and net leave in or out, and the rule to add people who share a way out. The limit of 49 for one way out is worth knowing too.",
+      "lookUp": "The factors, in IBC Table 1004.5, and the limits for one way out, in Table 1006.2.1. Both are in the means of egress chapter, Chapter 10. CIDQ, the group that runs the exam, says it supplies code text with the exam questions, but without images. Practice finding the right row and reading the word beside the number."
+    },
+    "takeaways": [
+      "The occupant load is the number of people the way out must serve. It is not the expected crowd.",
+      "Pick the factor by activity. Then let \"gross\" or \"net\" tell you which area to divide.",
+      "Add everyone who leaves by the same door, then check whether one way out is enough."
+    ],
+    "simpler": "Imagine filling a room with sticky notes, one for each person. Each note covers the patch of floor that person needs. Someone in a chair gets a small note. Someone at a table gets a bigger one.\n\nStick them down until the floor is full. Now count the notes. That is how many people the code thinks could be in the room, and that is how many must be able to get out.\n\nIt does not matter that the room is usually half empty. A fire could start on the one day it is full.\n\nOne thing to check first: which floor are you covering? Sometimes you cover only the part people use. That is net. Sometimes you cover everything, closets too. That is gross.",
+    "another": {
+      "situation": "A puppet theater has 36 fixed seats with arms, 2 wheelchair spaces, and 2 companion seats for the people who come with wheelchair users. Behind the seats is an open standing area of 60 square feet. The manager says the standing area is \"for a few latecomers\" and should not count. How many people must the way out serve?",
+      "steps": [
+        {
+          "do": "Count the fixed seats: 36.",
+          "why": "The seats cannot move, so they already show how many people can sit. No factor is needed."
+        },
+        {
+          "do": "Add the 2 wheelchair spaces and the 2 companion seats: 36 + 4 = 40.",
+          "why": "Each one holds a person who must also get out."
+        },
+        {
+          "do": "Work out the standing area: 60 ÷ 5 = 12 people.",
+          "why": "No fixed seats there, so you go back to area and factor. The 2021 IBC gives 5 net for standing space."
+        },
+        {
+          "do": "Add the two parts: 40 + 12 = 52 people.",
+          "why": "Both groups are in the same room and leave the same way."
+        }
+      ],
+      "result": "Plan for 52 people. The standing area matters: without it the theater would hold 40, but 52 is more than 49, so one way out is not enough. If the manager wants those 12 people left out, the design must make it impossible to stand there, or the code official must approve a lower number."
+    },
+    "editionNote": "All values here are from the 2021 IBC, the edition the exam uses. Older books may show 100 gross for business areas. The 2021 table gives 150 gross. When you divide floor area, the codes guidebook rounds up only a fraction above one half, but the wording of the 2021 IBC supports rounding up any fraction. A real project uses the edition its own city or state has adopted, with any local changes. Leaving built-in counters and shelving out of net area comes from the codes guidebook. The code's own list does not name them.",
+    "checkQuestionIds": [
+      "EC-3301",
+      "EC-3302",
+      "EC-3303"
+    ],
+    "laterCheckIds": [
+      "EC-3304",
+      "EC-3305",
+      "EC-3306"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.1",
+        "statement": "Exits are provided for the number of people found under section 1004.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.2.1",
+        "statement": "Where people leave through another space, the loads are added along the path.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Square feet for each person: tables and chairs 15 net, loose chairs only 7 net, standing 5 net, exhibit galleries 30 net, business areas 150 gross, commercial kitchens 200 gross, stock areas 300 gross.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.5",
+        "statement": "The load may not be less than the area divided by the factor. The actual number may be used in place of a higher calculated one only where the building official approves.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.6",
+        "statement": "Fixed seats are counted. Benches without arms count one person for each 18 inches, and booths one for each 24 inches along the backrest. Wheelchair spaces and companion seats count one each.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "A Group A, B or M space may have a single way out with up to 49 people, if the path of travel is also within its limit.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "Gross floor area takes nothing out for corridors, closets or interior walls. Net floor area is the area actually occupied.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-14",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99-107",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110-112",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "114",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "185",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.1 to 1004.6 and Table 1004.5, printed pages 10-2 and 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Exam Codes (CIDQ)",
+        "url": "https://www.cidq.org/wp-content/uploads/2025/10/Building-Codes-website-0925.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed: clarity 3.5, accuracy 3, exam relevance 3. After fixes, a new Beginner answered everything from the lesson alone, and the fact checker reported no unresolved errors. A few sentences were clarified after the Beginner read it; the fact checker read those again. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

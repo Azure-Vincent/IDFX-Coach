@@ -56,3 +56,7 @@ it('upgrades a stage 2 file without losing answers or the open session', () => {
   const s = new Store(join(dir, 'old.db'))
   expect(s.history().attempts).toHaveLength(1); expect(s.sessions().practice?.id).toBe('s1'); s.close()
 })
+it('flags a confusing lesson and clears the flag', () => {
+  store.flagLesson('L-EC.3.3', true); store.close(); store = new Store(file())
+  expect(store.history().confused['L-EC.3.3']).toBeTruthy(); expect(store.flagLesson('L-EC.3.3', false).confused).toEqual({})
+})

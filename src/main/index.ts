@@ -2,7 +2,7 @@ import { app, BrowserWindow, dialog, ipcMain, Menu, session, shell } from 'elect
 import { closeSync, existsSync, openSync, readdirSync, readFileSync, readSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, Lesson, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
+import type { Bootstrap, CardState, Cause, ExamConfig, Flashcard, GlossaryTerm, Lesson, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
 import { applyOverride, editError, REPORTS } from '../core/edits'
 import { reconcile } from '../core/session'
 import { scale, Store } from './db'
@@ -30,6 +30,7 @@ function start() {
   const originals = new Map(all<Question>('questions').map(q => [q.id, q]))
   const vignettes = all<Vignette>('vignettes')
   const lessons = all<Lesson>('lessons')
+  const glossary = json<GlossaryTerm[]>(join(root, 'content', 'glossary.json'))
   const flashcards = all<Flashcard>('flashcards')
   const exhibits = Object.fromEntries(readdirSync(join(root, 'content', 'exhibits')).filter(f => f.endsWith('.svg')).map(f =>
     [`exhibits/${f}`, `data:image/svg+xml;base64,${readFileSync(join(root, 'content', 'exhibits', f)).toString('base64')}`]))
@@ -49,7 +50,7 @@ function start() {
   // Fitted to the current questions when read. Nothing is written at start, so a locked file cannot stop the app from opening.
   const sessions = () => Object.fromEntries(Object.values(store.sessions()).flatMap(s => { const fit = reconcile(s, byId); return fit ? [[s.mode, fit]] : [] }))
 
-  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), version: app.getVersion() }))
+  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), version: app.getVersion() }))
   ipcMain.handle('saveSession', (_e, mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
   ipcMain.handle('submit', (_e, s: PracticeSession) => {
     const q = byId.get(s.items[s.index]?.questionId ?? '')
@@ -72,6 +73,7 @@ function start() {
   }))
   ipcMain.handle('reviewCard', (_e, c: CardState, r: Rating) => store.reviewCard(c, r))
   ipcMain.handle('markLessonRead', (_e, id: string, rev: number, read: boolean) => store.markLessonRead(id, rev, read))
+  ipcMain.handle('flagLesson', (_e, id: string, on: boolean) => store.flagLesson(id, on))
   ipcMain.handle('choosePdf', async () => {
     const r = await dialog.showOpenDialog(win!, { title: 'Choose your guidebook PDF', properties: ['openFile'], filters: [{ name: 'PDF', extensions: ['pdf'] }] })
     return r.filePaths[0] ?? null

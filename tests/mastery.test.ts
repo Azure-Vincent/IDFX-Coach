@@ -164,8 +164,7 @@ describe('study this next', () => {
   })
   it('skips tasks with nothing to study, and admits when there is nothing at all', () => {
     expect(next([lesson('EC.2'), lesson('SP.1', { status: 'retired' })], [])).toMatchObject({ kind: 'lesson', task: { task: 'EC.2' } })
-    // Lessons can be read before they are verified. The screen labels them.
-    expect(next([lesson('SP.1', { status: 'needs_review' })], [])).toMatchObject({ kind: 'lesson', task: { task: 'SP.1' } })
+    expect(next([lesson('SP.1', { status: 'needs_review' })], [])).toBeNull()
     expect(next([], [])).toBeNull()
   })
   it('lists unread lessons by priority', () =>

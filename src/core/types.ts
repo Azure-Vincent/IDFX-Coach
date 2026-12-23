@@ -10,7 +10,8 @@ export interface CodeRef { code: string; edition: string; section: string; state
 export interface Question {
   id: string; revision: number; area: AreaId; task: string; type: QuestionType; vignetteId?: string
   difficulty: 1 | 2 | 3; skill: 'recall' | 'apply' | 'judge'
-  pool: 'practice' | 'lesson_check' | 'diagnostic' | 'mock'
+  /** later_check: kept for a lesson's check on a later day, and shown nowhere before it */
+  pool: 'practice' | 'lesson_check' | 'later_check' | 'diagnostic' | 'mock'
   stem: string; exhibit?: Exhibit
   options?: { id: string; text: string; rationale: string }[]
   answer: { optionId?: string; targetId?: string; value?: number; unit?: string; tolerance?: number; rounding?: string; placements?: Record<string, string> }
@@ -44,13 +45,28 @@ export interface Settings {
   guidebookPath?: string; guidebookOffset: number
 }
 
-export interface Lesson {
+interface LessonBase {
   id: string; revision: number; area: AreaId; task: string; title: string; minutes: number
+  editionNote?: string; checkQuestionIds: string[]; codeRefs?: CodeRef[]; sources: Source[]; status: Question['status']
+}
+/** The first kind of lesson: one for each task. */
+export interface ClassicLesson extends LessonBase {
   body: { heading: string; markdown: string }[]; keyTerms: { term: string; meaning: string }[]
   workedExample: { situation: string; steps: string[]; result: string }
-  commonTrap: string; editionNote?: string; diagram?: Exhibit; checkQuestionIds: string[]
-  codeRefs?: CodeRef[]; sources: Source[]; status: Question['status']
+  commonTrap: string; diagram?: Exhibit
 }
+export interface ReasonedExample { situation: string; steps: { do: string; why: string }[]; result: string }
+/** One main idea in nine parts, as set out in docs/lessons/style-guide.md. */
+export interface GuidedLesson extends LessonBase {
+  why: string; bigIdea: string; newTerms: string[]; prerequisites: { lessonId: string; reason: string }[]
+  explain: { heading: string; markdown: string }[]; picture?: { exhibit: Exhibit; caption: string }
+  example: ReasonedExample; tryIt: { problem: string; hints: string[]; solution: string[]; answer: string }
+  exam: { tested: string; clues: string[]; trap: string; memorize: string; lookUp: string }
+  takeaways: string[]; simpler: string; another: ReasonedExample; laterCheckIds: string[]
+}
+export type Lesson = ClassicLesson | GuidedLesson
+export const isGuided = (l: Lesson): l is GuidedLesson => 'bigIdea' in l
+export interface GlossaryTerm { id: string; term: string; meaning: string; contrast?: string; sources: Source[]; status: 'needs_review' | 'verified' }
 export interface Flashcard { id: string; revision: number; area: AreaId; task: string; front: string; back: string; sources: Source[]; status: Question['status'] }
 
 export type Cause = 'concept' | 'misread' | 'calculation' | 'lookup' | 'time'
@@ -67,8 +83,10 @@ export interface History {
   causes: Record<string, Cause>
   cards: Record<string, CardState>; cardReviews: { cardId: string; rating: Rating; at: string; day: string }[]
   lessons: Record<string, LessonProgress>
+  /** When the learner said a lesson is still confusing, by lesson */
+  confused: Record<string, string>
 }
-export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; version: string }
+export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; version: string }
 export interface Filters { areas: AreaId[]; types: (QuestionType | 'vignette')[]; difficulty: number[]; count: number }
 
 export interface Api {
@@ -78,6 +96,8 @@ export interface Api {
   setCause(questionId: string, cause: Cause | null): Promise<History>
   reviewCard(card: CardState, rating: Rating): Promise<History>
   markLessonRead(lessonId: string, revision: number, read: boolean): Promise<History>
+  /** Flags a lesson as still confusing, or clears the flag */
+  flagLesson(lessonId: string, on: boolean): Promise<History>
   /** Records or clears (null) a problem report, and returns the question as it now stands. */
   reportQuestion(questionId: string, report: Pick<QuestionReport, 'kind' | 'note'> | null): Promise<Question>
   /** Saves the learner's own version, or restores the original (null), and returns the question as it now stands. */

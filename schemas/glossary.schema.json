@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "idfx-coach/glossary.schema.json",
+  "title": "Glossary entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "term",
+    "meaning",
+    "sources",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "term": {
+      "type": "string",
+      "minLength": 1
+    },
+    "meaning": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "question.schema.json#/$defs/source"
+      }
+    },
+    "status": {
+      "enum": [
+        "needs_review",
+        "verified"
+      ]
+    },
+    "contrast": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "if": {
+    "properties": {
+      "status": {
+        "const": "verified"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "sources": {
+        "minItems": 1
+      }
+    }
+  }
+}

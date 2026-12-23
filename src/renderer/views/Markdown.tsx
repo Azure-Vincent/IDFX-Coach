@@ -1,8 +1,10 @@
 import { Fragment } from 'react'
-import { type Inline, parseMarkdown } from '../../core/markdown'
+import { type Inline, parseInline, parseMarkdown } from '../../core/markdown'
+import { Term } from './Term'
 
 const inline = (list: Inline[]): React.ReactNode => list.map((x, i) => {
   if (typeof x === 'string') return <Fragment key={i}>{x}</Fragment>
+  if ('term' in x) return <Term key={i} id={x.term} text={x.text} />
   const Tag = x.style
   return <Tag key={i}>{inline(x.children)}</Tag>
 })
@@ -15,3 +17,6 @@ export function Markdown({ text }: { text: string }) {
     return b.type === 'ul' ? <ul key={i}>{items}</ul> : <ol key={i} start={b.start}>{items}</ol>
   })}</>
 }
+
+/** One line of lesson text, without a paragraph around it */
+export const InlineText = ({ text }: { text: string }) => <>{inline(parseInline(text))}</>

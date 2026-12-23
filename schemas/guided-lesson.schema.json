@@ -1,0 +1,449 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "idfx-coach/guided-lesson.schema.json",
+  "title": "Guided lesson",
+  "description": "The nine-part lesson described in docs/lessons/style-guide.md. Text fields use the lesson markdown subset, plus [[glossary-id]] or [[glossary-id|words shown]].",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "revision",
+    "area",
+    "task",
+    "title",
+    "minutes",
+    "why",
+    "bigIdea",
+    "newTerms",
+    "prerequisites",
+    "explain",
+    "example",
+    "tryIt",
+    "exam",
+    "takeaways",
+    "simpler",
+    "another",
+    "checkQuestionIds",
+    "laterCheckIds",
+    "sources",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^L-[A-Z]{2}\\.[0-9]+\\.[0-9]+$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "area": {
+      "enum": [
+        "EC",
+        "PD",
+        "PR",
+        "SP",
+        "FF",
+        "SC"
+      ]
+    },
+    "task": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}\\.[0-9]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "minutes": {
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 12
+    },
+    "why": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bigIdea": {
+      "type": "string",
+      "minLength": 1
+    },
+    "newTerms": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Glossary ids first taught here"
+    },
+    "prerequisites": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "lessonId",
+          "reason"
+        ],
+        "properties": {
+          "lessonId": {
+            "type": "string",
+            "pattern": "^L-[A-Z]{2}\\.[0-9]+(\\.[0-9]+)?$"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "explain": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "heading",
+          "markdown"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "minLength": 1
+          },
+          "markdown": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "maxItems": 6
+    },
+    "example": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "situation",
+        "steps",
+        "result"
+      ],
+      "properties": {
+        "situation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "do",
+              "why"
+            ],
+            "properties": {
+              "do": {
+                "type": "string",
+                "minLength": 1
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "maxItems": 6
+        },
+        "result": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "tryIt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "problem",
+        "hints",
+        "solution",
+        "answer"
+      ],
+      "properties": {
+        "problem": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hints": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 4
+        },
+        "solution": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 6
+        },
+        "answer": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "exam": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tested",
+        "clues",
+        "trap",
+        "memorize",
+        "lookUp"
+      ],
+      "properties": {
+        "tested": {
+          "type": "string",
+          "minLength": 1
+        },
+        "clues": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 5
+        },
+        "trap": {
+          "type": "string",
+          "minLength": 1
+        },
+        "memorize": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lookUp": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "takeaways": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "maxItems": 3
+    },
+    "simpler": {
+      "type": "string",
+      "minLength": 1
+    },
+    "another": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "situation",
+        "steps",
+        "result"
+      ],
+      "properties": {
+        "situation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "do",
+              "why"
+            ],
+            "properties": {
+              "do": {
+                "type": "string",
+                "minLength": 1
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "maxItems": 6
+        },
+        "result": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "checkQuestionIds": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}-[0-9]{4}$"
+      },
+      "maxItems": 3
+    },
+    "laterCheckIds": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}-[0-9]{4}$"
+      },
+      "maxItems": 3
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "question.schema.json#/$defs/source"
+      }
+    },
+    "status": {
+      "enum": [
+        "needs_review",
+        "verified",
+        "retired"
+      ]
+    },
+    "picture": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exhibit",
+        "caption"
+      ],
+      "properties": {
+        "exhibit": {
+          "$ref": "question.schema.json#/$defs/exhibit"
+        },
+        "caption": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "editionNote": {
+      "type": "string",
+      "minLength": 1
+    },
+    "codeRefs": {
+      "type": "array",
+      "items": {
+        "$ref": "question.schema.json#/$defs/codeRef"
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "round",
+        "clarity",
+        "accuracy",
+        "examRelevance",
+        "beginnerPassed",
+        "checkedOn",
+        "note"
+      ],
+      "properties": {
+        "round": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "clarity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "accuracy": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "examRelevance": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "beginnerPassed": {
+          "type": "boolean"
+        },
+        "checkedOn": {
+          "type": "string",
+          "format": "date"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "verified"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "review"
+        ],
+        "properties": {
+          "review": {
+            "properties": {
+              "clarity": {
+                "minimum": 4
+              },
+              "examRelevance": {
+                "minimum": 4
+              },
+              "beginnerPassed": {
+                "const": true
+              }
+            }
+          },
+          "sources": {
+            "items": {
+              "required": [
+                "openedOn"
+              ]
+            }
+          },
+          "codeRefs": {
+            "items": {
+              "required": [
+                "confirmedOn",
+                "confirmedIn"
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

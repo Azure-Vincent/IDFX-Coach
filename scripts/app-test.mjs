@@ -91,10 +91,10 @@ await run('Question test', async () => {
   await page.getByRole('checkbox', { name: 'Drag and place' }).check()
   await page.getByRole('button', { name: 'Start practice' }).click()
   await page.locator('.pan').evaluate(e => e.scrollIntoView({ block: 'end' }))
-  await page.locator('.token').first().dragTo(page.locator('.zone').nth(1))
-  assert.equal(await page.locator('.zone').nth(1).evaluate(e => e.classList.contains('filled')), true, 'mouse drag places an item')
-  await page.locator('.zone').nth(1).dragTo(page.locator('.zone').nth(0))
-  assert.equal(await page.locator('.zone').nth(0).evaluate(e => e.classList.contains('filled')), true, 'a placed item can be dragged on')
+  // Slow machines need a moment to redraw after a drop, so each drag waits for its result.
+  const filled = (i, why) => page.waitForFunction(n => document.querySelectorAll('.zone')[n].classList.contains('filled'), i, { timeout: 5000 }).catch(() => assert.fail(why))
+  await page.locator('.token').first().dragTo(page.locator('.zone').nth(1)); await filled(1, 'mouse drag places an item')
+  await page.locator('.zone').nth(1).dragTo(page.locator('.zone').nth(0)); await filled(0, 'a placed item can be dragged on')
 
   await page.getByRole('button', { name: 'Enlarge drawing' }).click(); await audit('enlarged drawing'); await shot('enlarged')
   await page.keyboard.press('Escape')

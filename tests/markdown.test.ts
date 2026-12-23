@@ -31,3 +31,7 @@ describe('blocks', () => {
   })
   it('returns nothing for empty text', () => expect(parseMarkdown(' \n')).toEqual([]))
 })
+it('reads glossary links, alone and inside other text', () => {
+  expect(parseInline('the [[net-area]] or **big** [[gross-area|Gross]].')).toEqual(['the ', { term: 'net-area' }, ' or ', { style: 'strong', children: ['big'] }, ' ', { term: 'gross-area', text: 'Gross' }, '.'])
+  expect(parseInline('[[Not a term]]')).toEqual(['[[Not a term]]'])
+})

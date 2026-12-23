@@ -1,10 +1,12 @@
 import { useRef, useState } from 'react'
-import { checkQuestions, checkResult, guidebookPages, lessonGroups, openCheck, readState } from '../../core/lessons'
+import { checkQuestions, checkResult, learning, lessonGroups, openCheck, readState } from '../../core/lessons'
 import { sessionOf } from '../../core/session'
-import { editionLabel } from '../../core/sources'
-import type { Lesson } from '../../core/types'
+import { localDay } from '../../core/dates'
+import { isGuided, type ClassicLesson, type GuidedLesson, type Lesson } from '../../core/types'
 import { ExhibitImage } from '../QuestionInput'
-import { pageLabel, type ViewProps } from '../view'
+import type { ViewProps } from '../view'
+import { GuidedPage } from './GuidedPage'
+import { CodeRefs, date, day, LessonSources } from './LessonParts'
 import { Markdown } from './Markdown'
 import './lessons.css'
 
@@ -13,16 +15,16 @@ export function LessonsView(props: ViewProps) {
   const groups = lessonGroups(data.lessons, data.exam)
   const all = groups.flatMap(g => g.lessons)
   const i = all.findIndex(l => l.id === param)
-  if (all[i]) return <LessonPage key={param} {...props} lesson={all[i]} before={all[i - 1]} after={all[i + 1]} />
+  const l = all[i], beside = { before: all[i - 1], after: all[i + 1] }
+  if (l) return isGuided(l) ? <GuidedPage key={param} {...props} {...beside} lesson={l} /> : <LessonPage key={param} {...props} {...beside} lesson={l} />
   return <LessonList {...props} groups={groups} />
 }
 
 const READ = { unread: 'Not read', read: 'Read', updated: 'Updated since you read it' }
-const date = (iso: string) => new Date(iso).toLocaleDateString(undefined, { dateStyle: 'medium' })
 
-type Term = Lesson['keyTerms'][number]
+type Term = ClassicLesson['keyTerms'][number]
 /** Puts each key term with the section that uses it: the one that names it, else the one that shares most of the words of the term and its meaning. */
-function termsBySection(l: Lesson): Term[][] {
+function termsBySection(l: ClassicLesson): Term[][] {
   const plain = (s: string) => s.toLowerCase().replaceAll('-', ' ')
   const texts = l.body.map(b => plain(`${b.heading} ${b.markdown}`))
   const out: Term[][] = l.body.map(() => [])
@@ -37,28 +39,17 @@ function termsBySection(l: Lesson): Term[][] {
   return out
 }
 
-/** One row for each source. Guidebook entries that differ only in their pages are joined. */
-function sourceRows(l: Lesson) {
-  const rows: (Lesson['sources'][number] & { pages: ReturnType<typeof guidebookPages> })[] = []
-  for (const s of l.sources) {
-    const pages = s.id === 'CG' ? guidebookPages(s.page) : []
-    const same = pages.length ? rows.find(r => r.pages.length && r.title === s.title && r.edition === s.edition && r.url === s.url) : undefined
-    if (same) same.pages.push(...pages.filter(p => !same.pages.some(x => x.label === p.label)))
-    else rows.push({ ...s, pages })
-  }
-  rows.forEach(r => r.pages.sort((a, b) => a.first - b.first))
-  return rows
-}
-
 function LessonList({ data, param, go, groups }: ViewProps & { groups: ReturnType<typeof lessonGroups> }) {
   const all = groups.flatMap(g => g.lessons)
   const read = all.filter(l => readState(l, data.history.lessons[l.id]) === 'read').length
   const passed = all.filter(l => checkResult(l, data.history.attempts).passed).length
-  const next = all.find(l => readState(l, data.history.lessons[l.id]) !== 'read')
+  const next = all.find(l => l.status === 'verified' && readState(l, data.history.lessons[l.id]) !== 'read')
+  const guided = all.filter(isGuided), today = localDay(new Date())
+  const stage = (l: GuidedLesson) => learning(l, data.history.attempts, today)
   return <div className="page lessons"><h1>Lessons</h1>
     {param && <p role="status">That lesson is no longer available. Choose another below.</p>}
     {all.length
-      ? <p>{read} of {all.length} read. {passed} of {all.length} checks with all three right. The percentages show how much of the exam each area makes up.</p>
+      ? <p>{read} of {all.length} read. {passed} of {all.length} checks with all three right. {guided.length > 0 && `${guided.filter(l => stage(l).stage === 'learned').length} of ${guided.length} new-style ${guided.length === 1 ? 'lesson' : 'lessons'} learned. `}The percentages show how much of the exam each area makes up.</p>
       : <p>No lessons are installed yet. They arrive with an app update. Until then, use Practice to try the sample questions.</p>}
     {next && <section className="resume" aria-labelledby="next-lesson"><h2 id="next-lesson">{read ? 'Next lesson' : 'First lesson'}</h2>
       <p>{next.title}, {next.minutes} min</p><button className="primary" onClick={() => go('lessons', next.id)}>{read ? 'Open the next lesson' : 'Open the first lesson'}</button></section>}
@@ -66,23 +57,21 @@ function LessonList({ data, param, go, groups }: ViewProps & { groups: ReturnTyp
       <h2 id={`area-${area.id}`}>{area.name} <span className="soft">{area.weight}% of the exam</span></h2>
       {lessons.length ? <ul>{lessons.map(l => {
         const c = checkResult(l, data.history.attempts)
-        const state = readState(l, data.history.lessons[l.id])
+        const state = readState(l, data.history.lessons[l.id]), s = isGuided(l) ? stage(l) : null
         return <li key={l.id}>
-          <div><button className="link" onClick={() => go('lessons', l.id)}>{l.title}</button>{l.status !== 'verified' && <span className="bad"> Unverified</span>}</div>
+          <div><button className="link" onClick={() => go('lessons', l.id)}>{l.title}</button>{l.status !== 'verified' && <span className="bad"> Unverified</span>}{data.history.confused[l.id] && <span className="soft"> Still confused</span>}</div>
           <span>{l.minutes} min</span>
           <span className={state === 'read' ? 'good' : state === 'updated' ? 'bad' : 'soft'}>{READ[state]}</span>
-          <span className={c.passed ? 'good' : 'soft'}>{openCheck(l, data.sessions.lesson) ? 'Check in progress' : checkQuestions(l, data.questions) || c.answered ? c.answered ? `Check: ${c.right} of ${c.total} right` : 'Check not taken' : 'Check awaiting review'}</span>
+          <span className={s ? s.stage === 'learned' || s.stage === 'due' ? 'good' : 'soft' : c.passed ? 'good' : 'soft'}>{openCheck(l, data.sessions.lesson) ? 'Check in progress' : s?.stage === 'learned' ? 'Learned' : s?.stage === 'due' ? 'Later check is ready' : s?.stage === 'waiting' ? `Check again from ${day(s.from)}` : checkQuestions(l, data.questions) || c.answered ? c.answered ? `Check: ${c.right} of ${c.total} right` : 'Check not taken' : 'Check awaiting review'}</span>
         </li>
       })}</ul> : <p className="soft">No lessons in this area yet.</p>}
     </section>)}
   </div>
 }
 
-function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, after }: ViewProps & { lesson: Lesson; before?: Lesson; after?: Lesson }) {
+function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, after }: ViewProps & { lesson: ClassicLesson; before?: Lesson; after?: Lesson }) {
   const [saved, setSaved] = useState('')
   const [failed, setFailed] = useState('')
-  // Which source the message belongs to, so it appears beside the button that was pressed.
-  const [pdf, setPdf] = useState<{ source: number; message: string } | null>(null)
   const checkHeading = useRef<HTMLHeadingElement>(null)
   const area = data.exam.areas.find(a => a.id === l.area)!
   const task = area.tasks.find(t => t.id === l.task)
@@ -98,12 +87,6 @@ function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, aft
     try { onHistory(await window.idfx.markLessonRead(l.id, l.revision, read)); setSaved(read ? 'Marked as read.' : 'Marked as unread.') }
     catch { setFailed('That was not saved. Another program may be using the progress file. Try again in a moment.') }
   }
-  const openPages = async (source: number, page: number) => {
-    setPdf(null)
-    const message = await window.idfx.openGuidebook(page).catch(() => 'The PDF could not be opened.')
-    if (message) setPdf({ source, message })
-  }
-
   const terms = termsBySection(l)
   const toCheck = () => { checkHeading.current?.scrollIntoView(); checkHeading.current?.focus({ preventScroll: true }) }
 
@@ -127,11 +110,7 @@ function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, aft
     <section><h2>Common trap</h2><Markdown text={l.commonTrap} /></section>
     {l.editionNote && <section><h2>Edition note</h2><Markdown text={l.editionNote} /></section>}
 
-    {!!l.codeRefs?.length && <section><h2>Code references</h2><ul className="rows">{l.codeRefs.map((c, i) => <li key={i}>
-      <b>{c.code} {c.edition}, {c.section}</b><br />{c.statement}{' '}
-      {c.confirmedOn ? <span className="good">Confirmed on {date(`${c.confirmedOn}T12:00`)}.</span> : <span className="bad">Not confirmed in this edition. Read the value from the code text itself.</span>}
-      {c.confirmedOn && c.confirmedIn?.startsWith('https://') && <> <button className="link" aria-label={`Open in browser: ${c.code} ${c.section}`} onClick={() => void window.idfx.openSource(c.confirmedIn!)}>Open in browser</button></>}
-    </li>)}</ul></section>}
+    <CodeRefs lesson={l} />
 
     <section className="resume"><h2 ref={checkHeading} tabIndex={-1}>Check yourself</h2>
       {!check ? <p>The check for this lesson is awaiting review, so it is not offered yet.</p> : <>
@@ -150,12 +129,6 @@ function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, aft
       {after && <button onClick={() => go('lessons', after.id)}>Next: {after.title}</button>}
     </section>}
 
-    <section><h2>Sources</h2><ul className="rows">{sourceRows(l).map((s, i) => <li key={i}>
-      {s.title}{s.edition && `, ${editionLabel(s.edition)}`}{s.page && !s.pages.length && `, ${pageLabel(s.page)}`}
-      {s.url?.startsWith('https://') && <> <button className="link" aria-label={`Open in browser: ${s.title}`} onClick={() => void window.idfx.openSource(s.url!)}>Open in browser</button></>}
-      {s.pages.length > 0 && <>
-        <div className="pages"><span>Open my PDF at</span>{s.pages.map(p => <button key={p.label} aria-label={`Open my PDF at p. ${p.label}`} onClick={() => void openPages(i, p.first)}>p. {p.label}</button>)}</div>
-        <div role="status" className="reply">{pdf?.source === i && <><span className="bad">{pdf.message}</span> <button className="link" onClick={() => go('settings')}>Go to Settings</button></>}</div></>}
-    </li>)}</ul></section>
+    <LessonSources lesson={l} go={go} />
   </div>
 }

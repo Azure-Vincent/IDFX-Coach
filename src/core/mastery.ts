@@ -179,7 +179,7 @@ export function pickWeak(data: Data, today: string, { count = 10, task, random =
 export const isRead = (history: Pick<History, 'lessons'>, l: Lesson) => !!history.lessons[l.id]?.readAt
 /** Verified lessons not read yet, in task priority order. */
 export function unreadLessons(lessons: Lesson[], history: Pick<History, 'lessons'>, priorities: TaskPriority[]): Lesson[] {
-  return priorities.flatMap(t => lessons.filter(l => l.task === t.task && l.status !== 'retired' && !isRead(history, l)))
+  return priorities.flatMap(t => lessons.filter(l => l.task === t.task && l.status === 'verified' && !isRead(history, l)))
 }
 
 export type Next = { kind: 'lesson'; task: TaskPriority; lesson: Lesson } | { kind: 'weak'; task: TaskPriority }

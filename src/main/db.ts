@@ -24,7 +24,8 @@ const MIGRATIONS = [`
   // The stage 2 samples are gone, so an open sample session has nowhere to return to.
   `DELETE FROM sessions WHERE mode = 'samples';
   CREATE TABLE reports (question_id TEXT PRIMARY KEY, kind TEXT NOT NULL, note TEXT NOT NULL, at TEXT NOT NULL) STRICT;
-  CREATE TABLE edits (question_id TEXT PRIMARY KEY, base INTEGER NOT NULL, n INTEGER NOT NULL, data TEXT NOT NULL) STRICT;`]
+  CREATE TABLE edits (question_id TEXT PRIMARY KEY, base INTEGER NOT NULL, n INTEGER NOT NULL, data TEXT NOT NULL) STRICT;`,
+  `CREATE TABLE lesson_flags (lesson_id TEXT PRIMARY KEY, at TEXT NOT NULL) STRICT;`]
 
 
 /** Text size as page zoom, kept to the range the layout supports */
@@ -120,6 +121,11 @@ export class Store {
     this.db.prepare('INSERT OR REPLACE INTO lesson_progress VALUES (?, ?, ?)').run(lessonId, revision, read ? new Date().toISOString() : null)
     return this.history()
   }
+  flagLesson(lessonId: string, on: boolean): History {
+    if (on) this.db.prepare('INSERT OR IGNORE INTO lesson_flags VALUES (?, ?)').run(lessonId, new Date().toISOString())
+    else this.db.prepare('DELETE FROM lesson_flags WHERE lesson_id = ?').run(lessonId)
+    return this.history()
+  }
 
   history(): History {
     const all = <T>(sql: string) => this.db.prepare(sql).all().map(r => ({ ...r })) as T[]
@@ -131,7 +137,8 @@ export class Store {
       cards: Object.fromEntries(all<CardState>('SELECT card_id cardId, due, state, reviews, lapses FROM cards').map(c => [c.cardId, c])),
       cardReviews: all('SELECT card_id cardId, rating, at, day FROM card_reviews ORDER BY id'),
       lessons: Object.fromEntries(all<{ lessonId: string; revision: number; readAt: string | null }>('SELECT lesson_id lessonId, revision, read_at readAt FROM lesson_progress')
-        .map(l => [l.lessonId, { lessonId: l.lessonId, revision: l.revision, ...(l.readAt && { readAt: l.readAt }) } satisfies LessonProgress]))
+        .map(l => [l.lessonId, { lessonId: l.lessonId, revision: l.revision, ...(l.readAt && { readAt: l.readAt }) } satisfies LessonProgress])),
+      confused: Object.fromEntries(all<{ id: string; at: string }>('SELECT lesson_id id, at FROM lesson_flags').map(r => [r.id, r.at]))
     }
   }
 }

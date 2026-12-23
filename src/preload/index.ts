@@ -11,6 +11,7 @@ const api: Api = {
   editQuestion: (id, e) => ipcRenderer.invoke('editQuestion', id, e),
   reviewCard: (c, r) => ipcRenderer.invoke('reviewCard', c, r),
   markLessonRead: (id, rev, read) => ipcRenderer.invoke('markLessonRead', id, rev, read),
+  flagLesson: (id, on) => ipcRenderer.invoke('flagLesson', id, on),
   choosePdf: () => ipcRenderer.invoke('choosePdf'),
   openGuidebook: p => ipcRenderer.invoke('openGuidebook', p),
   openSource: url => ipcRenderer.invoke('openSource', url)

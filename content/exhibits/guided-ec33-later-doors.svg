@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="430" fill="#fff"/>
+<rect y="392" width="700" height="38" fill="#e3e7e5"/><text x="385" y="417" text-anchor="middle" font-weight="600">Street</text>
+<rect x="676" y="30" width="24" height="362" fill="#e3e7e5"/><text transform="translate(693 300) rotate(-90)" text-anchor="middle" font-size="14">Parking lot</text>
+<rect x="30" y="30" width="620" height="342" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M328 30V372M442 30V372M30 215H328" stroke="#1d2624" stroke-width="5"/>
+<text x="170" y="110" text-anchor="middle" font-weight="600">Live studio</text>
+<text x="170" y="133" text-anchor="middle" >Load 32</text>
+<text x="170" y="285" text-anchor="middle" font-weight="600">Office</text>
+<text x="170" y="308" text-anchor="middle" >Load 3</text>
+<text x="385" y="190" text-anchor="middle" font-weight="600">Lobby</text>
+<text x="385" y="213" text-anchor="middle" >Load 10</text>
+<text x="545" y="190" text-anchor="middle" font-weight="600">Workshop</text>
+<text x="545" y="213" text-anchor="middle" >Load 40</text>
+<g stroke="#f4f6f5" stroke-width="10"><path d="M328 108V148M328 258V298M365 372H405M650 178V218"/></g>
+</svg>

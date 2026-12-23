@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef } from 'react'
+import { dueLessons } from '../../core/lessons'
 import { areaMastery, pace, readiness, reasons, studyNext, taskPriorities, unreadLessons, type AreaMastery } from '../../core/mastery'
 import { daysBetween, localDay } from '../../core/dates'
 import { FINAL_DAYS, MAX_WEEKS, buildPlan, isDate, type PlanItem, type PlanWeek } from '../../core/plan'
@@ -36,6 +37,7 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
     }
   }, [data.exam, data.questions, data.lessons, data.history, settings.testDate, settings.weeklyHours, today])
   const { next, plan } = v
+  const checks = useMemo(() => dueLessons(data.lessons, data.questions, data.history.attempts, today), [data.lessons, data.questions, data.history.attempts, today])
   const heading = useRef<HTMLHeadingElement>(null), planned = plan.status === 'ok', was = useRef(planned)
   // Setting or clearing the schedule swaps the form for the plan or back, so move focus to the section's heading.
   useEffect(() => { if (planned !== was.current) heading.current?.focus(); was.current = planned }, [planned])
@@ -85,6 +87,7 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
               : <button className="primary" onClick={() => go('weak', next.task.task)}>Practice this topic</button>}
           {dueCards !== undefined && <button className="link" onClick={() => go('cards')}>{dueCards} {dueCards === 1 ? 'flashcard' : 'flashcards'} to study</button>}
           {!!dueMistakes && <button className="link" onClick={() => go('mistakes')}>{dueMistakes} {dueMistakes === 1 ? 'mistake' : 'mistakes'} to re-test</button>}
+          {checks.length > 0 && <button className="link" onClick={() => go('lessons', checks.length === 1 ? checks[0]!.id : undefined)}>{checks.length} later {checks.length === 1 ? 'check' : 'checks'} ready</button>}
         </div>
       </section>
 

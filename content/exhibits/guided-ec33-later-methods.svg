@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="30" y="20" width="310" height="175" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="185" y="52" text-anchor="middle" font-size="17" font-weight="600">1  Main hall</text>
+<text x="185" y="78" text-anchor="middle" >Fixed armchairs, bolted in rows</text>
+<rect x="60" y="130" width="250" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="20" width="310" height="175" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="515" y="52" text-anchor="middle" font-size="17" font-weight="600">2  Balcony</text>
+<text x="515" y="78" text-anchor="middle" >Fixed benches with no arms</text>
+<rect x="390" y="130" width="250" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="30" y="210" width="310" height="175" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="185" y="242" text-anchor="middle" font-size="17" font-weight="600">3  Party room</text>
+<text x="185" y="268" text-anchor="middle" >Loose tables, one coat closet</text>
+<text x="185" y="292" text-anchor="middle" >Factor marked net</text>
+<rect x="60" y="320" width="250" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="360" y="210" width="310" height="175" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="515" y="242" text-anchor="middle" font-size="17" font-weight="600">4  Stock room</text>
+<text x="515" y="268" text-anchor="middle" >Shelving, one small closet</text>
+<text x="515" y="292" text-anchor="middle" >Factor marked gross</text>
+<rect x="390" y="320" width="250" height="46" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

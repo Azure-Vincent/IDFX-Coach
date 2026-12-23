@@ -699,7 +699,7 @@
       {
         "id": "d",
         "text": "Low-sheen carpet in a mid-tone color with a dark border strip",
-        "rationale": "The low sheen helps, but residents may see the dark strip as a step or a gap."
+        "rationale": "The low sheen helps, but residents may see the dark strip as the edge of a step."
       }
     ],
     "answer": {
@@ -715,7 +715,12 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Re-solved blind after the options changed, with the same answer; explanation and rationales checked against the cited section."
+    }
   },
   {
     "id": "PD-0402",

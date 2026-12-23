@@ -73,10 +73,11 @@
       "enum": [
         "practice",
         "lesson_check",
+        "later_check",
         "diagnostic",
         "mock"
       ],
-      "description": "mock items never appear outside a mock exam"
+      "description": "mock items never appear outside a mock exam. later_check items appear only in a lesson's check on a later day"
     },
     "stem": {
       "type": "string",

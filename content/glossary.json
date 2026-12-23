@@ -1,0 +1,848 @@
+[
+  {
+    "id": "accredited-asbestos-inspector",
+    "term": "Accredited asbestos inspector",
+    "meaning": "A trained professional who may assess conditions and sample suspected material.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "adjacency-matrix",
+    "term": "Adjacency matrix",
+    "meaning": "A grid that rates how spaces relate to one another, often with a reason for each rating.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "aging-in-place",
+    "term": "Aging in place",
+    "meaning": "Continuing to live in your own home as you get older and your needs change.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "allowance",
+    "term": "Allowance",
+    "meaning": "A stated sum held in the budget for an item that cannot be priced exactly yet.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "ambient-light",
+    "term": "Ambient light",
+    "meaning": "Soft, general light for moving around, seeing faces, and reading the shape of a room.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "analogous-scheme",
+    "term": "Analogous scheme",
+    "meaning": "A related color scheme built from neighboring hues on the color wheel.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "anthropometrics",
+    "term": "Anthropometrics",
+    "meaning": "Measurements of the human body, still and moving, used to size furniture and the space around it.",
+    "contrast": "Ergonomics uses these measurements to fit tasks and furniture to people.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "authority-having-jurisdiction",
+    "term": "Authority having jurisdiction (AHJ)",
+    "meaning": "The agency or official with the right to interpret and enforce the codes for a project.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "axonometric-drawing",
+    "term": "Axonometric drawing",
+    "meaning": "A three-dimensional view with parallel lines kept parallel, so it can be measured along its axes.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "bearing-wall",
+    "term": "Bearing wall",
+    "meaning": "A wall that is part of the structure and helps support the weight of the building.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "benchmarking",
+    "term": "Benchmarking",
+    "meaning": "Comparing a project with similar places to test its areas, ratios or features.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "block-diagram",
+    "term": "Block diagram",
+    "meaning": "Program areas drawn to scale as simple blocks inside the real floor outline to test fit and adjacency.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "brand-standards",
+    "term": "Brand standards",
+    "meaning": "A client's rules for how its identity appears, including logos, colors, type and signs.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "bubble-diagram",
+    "term": "Bubble diagram",
+    "meaning": "A drawing of spaces as loose shapes with lines for their relationships. It is not a floor plan.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "building-efficiency",
+    "term": "Building efficiency",
+    "meaning": "Usable area divided by gross area, shown as a percentage.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "building-information-model",
+    "term": "Building information model (BIM)",
+    "meaning": "A digital building whose elements carry data as well as shape.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "by-right",
+    "term": "By right",
+    "meaning": "Allowed under the zoning rules without rezoning or special discretionary approval.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "change-of-use",
+    "term": "Change of use",
+    "meaning": "A new purpose or level of activity in an existing building, which can bring in current code requirements.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "chroma",
+    "term": "Chroma",
+    "meaning": "The intensity of a color compared with a white area under the same light.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "clash-detection",
+    "term": "Clash detection",
+    "meaning": "Using a coordinated model to find building parts that overlap or invade a needed clearance.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "code-official",
+    "term": "Code official",
+    "meaning": "The person who enforces the building code for a city, county or state and approves projects under it. The code itself says \"building official\".",
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-4",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "common-path-of-travel",
+    "term": "Common path of travel",
+    "meaning": "The part of an exit route where a person can go only one way before reaching a choice of two.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "complementary-scheme",
+    "term": "Complementary scheme",
+    "meaning": "A contrasting color scheme built from two hues opposite each other on the color wheel.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "construction-type",
+    "term": "Construction type",
+    "meaning": "A code category, I through V, based on the materials and fire resistance of a building's main elements.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "contextual-influences",
+    "term": "Contextual influences",
+    "meaning": "Outside conditions a design must respond to, such as existing elements, region, regulations and culture.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "customer-s-own-material",
+    "term": "Customer's own material (COM)",
+    "meaning": "Fabric or other material the customer selects outside the furniture maker's own offering.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "dead-end-corridor",
+    "term": "Dead-end corridor",
+    "meaning": "A corridor with only one way out, where people may have to turn back.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "decision-criteria",
+    "term": "Decision criteria",
+    "meaning": "A short list of approved points that every design option is judged against.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "decision-point",
+    "term": "Decision point",
+    "meaning": "A place on a route, such as a corridor junction, where a person must choose a direction.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "demographics",
+    "term": "Demographics",
+    "meaning": "Facts about a population, such as age and number, that help identify who a project will serve.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "design-concept",
+    "term": "Design concept",
+    "meaning": "The central idea that answers the client's problem and guides later choices.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "design-intent",
+    "term": "Design intent",
+    "meaning": "What the design must achieve for its users, its expression and its upkeep over time.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "efficiency-factor",
+    "term": "Efficiency factor",
+    "meaning": "As used here, net area divided by the usable area of a suite. Divide net area by it to estimate usable area. It is not building efficiency, which compares usable area with gross area.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "emphasis",
+    "term": "Emphasis",
+    "meaning": "Making one feature lead and others support it, through position, light, shape or contrast.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "ergonomics",
+    "term": "Ergonomics",
+    "meaning": "Fitting tasks, furniture and surroundings to the people who use them.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "evidence-based-design",
+    "term": "Evidence-based design",
+    "meaning": "Basing design choices on the strongest findings available, checked for fit with the people being served.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "ff-e",
+    "term": "FF&E",
+    "meaning": "Furniture, fixtures and equipment. Broadly, the movable items needed to use a space, usually documented apart from the building work.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "finish-schedule",
+    "term": "Finish schedule",
+    "meaning": "A table that lists each room and its finishes, such as floor, base and walls.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "fire-resistance-rating",
+    "term": "Fire-resistance rating",
+    "meaning": "The hours an element or assembly is rated to resist fire. It does not mean fireproof.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "fixed-seating",
+    "term": "Fixed seating",
+    "meaning": "Seats that are fastened down or not easily moved, such as theater seats, pews and booths. Seats with arms are counted. Benches and booths are measured by length. The floor area is not divided.",
+    "contrast": "Loose chairs are not fixed seating, even in neat rows.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110-111",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.6, printed page 10-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "graphic-scale",
+    "term": "Graphic scale",
+    "meaning": "A drawn scale bar that stays accurate when the sheet is enlarged or reduced.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "gross-area",
+    "term": "Gross area (programming)",
+    "meaning": "The total area of a building, measured to the outside of its exterior walls.",
+    "contrast": "The building code measures gross floor area to the inside of the exterior walls.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "gross-floor-area",
+    "term": "Gross floor area",
+    "meaning": "In the building code, all the floor area inside the exterior walls, with nothing taken out for corridors, stairs, closets or interior walls. Shafts and open courts do not count.",
+    "contrast": "Net floor area leaves those spaces out.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103-104",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "hue-value-and-chroma",
+    "term": "Hue, value and chroma",
+    "meaning": "A color's family, its lightness or darkness, and its purity.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "human-factors",
+    "term": "Human factors",
+    "meaning": "The physical, mental and social characteristics of people that affect how they use a space or an item.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "informational-hierarchy",
+    "term": "Informational hierarchy",
+    "meaning": "Ranking content by importance and showing that rank through size, weight, contrast and position.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "interior-elevation",
+    "term": "Interior elevation",
+    "meaning": "A straight-on, scaled view of one wall and what is on it.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "jurisdiction",
+    "term": "Jurisdiction",
+    "meaning": "The city, county, state or other authority whose adopted codes control the project.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "landmark",
+    "term": "Landmark",
+    "meaning": "A memorable feature that people use to orient themselves and give directions.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "lc-50",
+    "term": "LC-50",
+    "meaning": "A rating of how poisonous a material's smoke is when it burns. The higher the value, the less poisonous the smoke.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "lead-time",
+    "term": "Lead time",
+    "meaning": "The time from placing an order to receiving the product.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "life-cycle-assessment",
+    "term": "Life cycle assessment (LCA)",
+    "meaning": "A study of a product's effects on the environment, from raw material to disposal or reuse.",
+    "contrast": "Life-cycle cost measures money.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "life-cycle-cost",
+    "term": "Life-cycle cost",
+    "meaning": "The total cost of buying, installing, running, maintaining and replacing something over a set period.",
+    "contrast": "A life cycle assessment (LCA) measures effects on the environment, not money.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "light-reflectance-value",
+    "term": "Light reflectance value (LRV)",
+    "meaning": "How much light a surface reflects, from 0 for black to 100 for white. Used to judge visual contrast between surfaces.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "line-weight",
+    "term": "Line weight",
+    "meaning": "The thickness of a line. Heavier lines show what is cut. Lighter lines show edges and patterns.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "live-load",
+    "term": "Live load",
+    "meaning": "Weight on a floor that is not part of the structure, such as people, furniture, books and equipment.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "long-lead-item",
+    "term": "Long-lead item",
+    "meaning": "As used here, an item that takes so long to arrive that it could control the opening date.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "market-analysis",
+    "term": "Market analysis",
+    "meaning": "A study of likely customers, their needs, and the competition for them.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "market-sector",
+    "term": "Market sector",
+    "meaning": "The kind of organization and use an interior serves, such as healthcare, office or residential. It shapes durability, users and measures of success.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "market-segment",
+    "term": "Market segment",
+    "meaning": "A smaller group within the market that shares needs or habits.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "massing-model",
+    "term": "Massing model",
+    "meaning": "A simple model that shows overall form without detailed materials.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "means-of-egress",
+    "term": "Means of egress",
+    "meaning": "The continuous, unobstructed way out from any occupied part of a building to a public way, such as a street. Its three parts are exit access, exit and exit discharge.",
+    "contrast": "An exit is only one part of it.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "144",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-20",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "microclimate",
+    "term": "Microclimate",
+    "meaning": "The particular sun, wind, and weather conditions at one site.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "millwork",
+    "term": "Millwork",
+    "meaning": "Built-in casework and similar shop-made work that becomes part of the building.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "net-area",
+    "term": "Net area (programming)",
+    "meaning": "The space inside the listed rooms and workstations, without the circulation that links them.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "net-floor-area",
+    "term": "Net floor area",
+    "meaning": "In the building code, only the floor area people actually occupy. Spaces such as corridors, stairs, toilet rooms, mechanical rooms and closets are left out.",
+    "contrast": "Gross floor area counts those spaces.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103-104",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "occupancy-classification",
+    "term": "Occupancy classification",
+    "meaning": "The code category for a building or space, based on what people do there, how many there are and what hazards are present.",
+    "contrast": "It names the kind of use. The occupant load is a number of people.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "61-62",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "occupant-load",
+    "term": "Occupant load",
+    "meaning": "The number of people a space or building must be able to let out safely. Exits are designed for this number.",
+    "contrast": "It is not the number of people you expect on a normal day.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.1, printed page 10-2",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "occupant-load-factor",
+    "term": "Occupant load factor",
+    "meaning": "The floor area the code allows for one person in a given use, in square feet.",
+    "contrast": "A smaller factor means a more crowded room, so it gives more people.",
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "101",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified"
+  },
+  {
+    "id": "off-gassing",
+    "term": "Off-gassing",
+    "meaning": "The release of chemicals, such as VOCs, from a product into the air during normal use.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "parti",
+    "term": "Parti",
+    "meaning": "A word designers use for the basic arrangement behind a design.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "perspective-drawing",
+    "term": "Perspective drawing",
+    "meaning": "A view from one position, with parallel lines meeting at a vanishing point. It looks real but cannot be scaled.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "post-occupancy-evaluation",
+    "term": "Post-occupancy evaluation",
+    "meaning": "A study after move-in that checks how well a space performs against its goals.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "preliminary-review",
+    "term": "Preliminary review",
+    "meaning": "An early meeting or exchange with code officials to confirm how the code applies before the design is developed.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "presentation-board",
+    "term": "Presentation board",
+    "meaning": "A labeled board that arranges finish samples and images to explain a design direction.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "primary-circulation",
+    "term": "Primary circulation",
+    "meaning": "The main path on a floor, shared by everyone going to the elevators and exits.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "primary-space",
+    "term": "Primary space",
+    "meaning": "A space essential to a historic building's character, often public or finely detailed.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "program-validation",
+    "term": "Program validation",
+    "meaning": "Testing a program's uses, areas, relationships and budget before design relies on them.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "programming",
+    "term": "Programming",
+    "meaning": "The work of finding out what a project must achieve and provide, done before design.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "qualitative-data",
+    "term": "Qualitative data",
+    "meaning": "Information about meaning, such as goals, values and opinions.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "quantitative-data",
+    "term": "Quantitative data",
+    "meaning": "Information that is counted or measured, such as staff numbers or room use.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "reference-standard",
+    "term": "Reference standard",
+    "meaning": "A document of test methods or requirements that becomes enforceable when an adopted code calls for it.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "reflected-ceiling-plan",
+    "term": "Reflected ceiling plan",
+    "meaning": "A plan of the ceiling that shows its layout, lights, exit signs, and similar items overhead.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "rendering",
+    "term": "Rendering",
+    "meaning": "A finished image of something not yet built, most often a color perspective.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "rentable-area",
+    "term": "Rentable area",
+    "meaning": "The area a tenant pays rent on: the space it occupies plus a share of the building's common areas.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "scale",
+    "term": "Scale",
+    "meaning": "The size of something compared with a known reference, often the human body.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "secondary-circulation",
+    "term": "Secondary circulation",
+    "meaning": "The smaller aisles that take a person from the main path to one desk or room.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "section",
+    "term": "Section",
+    "meaning": "A view made by cutting through a space vertically to show heights and vertical relationships.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "shop-drawings",
+    "term": "Shop drawings",
+    "meaning": "Detailed drawings of how a fabricated item will be made and attached, reviewed before fabrication.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "simultaneous-contrast",
+    "term": "Simultaneous contrast",
+    "meaning": "A change in how a color looks because of the color around it. A gray looks lighter on black than on white.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "single-attribute-label",
+    "term": "Single-attribute label",
+    "meaning": "A label that covers one environmental issue or one stage of a product's life.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "site-inventory",
+    "term": "Site inventory",
+    "meaning": "A record of the existing features and limits of a site, made before any design decision.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "solar-orientation",
+    "term": "Solar orientation",
+    "meaning": "The direction a building side or window faces relative to the path of the sun.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "stacking-diagram",
+    "term": "Stacking diagram",
+    "meaning": "A diagram that assigns groups or functions to floors and shows how they relate vertically.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "structural-bay",
+    "term": "Structural bay",
+    "meaning": "The area between columns. Its size influences where workstations and aisles can go.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "tactile-sign",
+    "term": "Tactile sign",
+    "meaning": "A sign with raised characters repeated in braille, used to identify permanent rooms.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "task-light",
+    "term": "Task light",
+    "meaning": "Light placed at the work itself, so the whole room does not need the higher level.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "turning-space",
+    "term": "Turning space",
+    "meaning": "Clear floor area, shaped as a circle or a T, that lets a wheelchair user turn around.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "universal-design",
+    "term": "Universal design",
+    "meaning": "Design meant to be usable by all people, whatever their age or ability, without separate versions. It is voluntary.",
+    "contrast": "Accessible design meets a legal minimum. Universal design goes further.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "vertical-circulation",
+    "term": "Vertical circulation",
+    "meaning": "Stairs, elevators and escalators that link floors and affect where functions are stacked.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "visioning",
+    "term": "Visioning",
+    "meaning": "A guided session that defines an organization's current state and the future it wants.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "vocs",
+    "term": "VOCs",
+    "meaning": "Volatile organic compounds: chemicals that some products give off as gases, which can affect indoor air and health.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "wayfinding",
+    "term": "Wayfinding",
+    "meaning": "The full set of cues, including layout, landmarks, finishes and signs, that helps people move through a place.",
+    "sources": [],
+    "status": "needs_review"
+  },
+  {
+    "id": "zoning",
+    "term": "Zoning",
+    "meaning": "Local law that controls how land is used and can set density, setbacks, height, and parking.",
+    "sources": [],
+    "status": "needs_review"
+  }
+]

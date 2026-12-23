@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<text x="175" y="36" text-anchor="middle" font-size="20" font-weight="600">Gross</text>
+<text x="175" y="62" text-anchor="middle" >Count all the floor inside</text>
+<text x="525" y="36" text-anchor="middle" font-size="20" font-weight="600">Net</text>
+<text x="525" y="62" text-anchor="middle" >Count only the floor people occupy</text>
+<rect x="25" y="85" width="300" height="78" fill="#cfe5e1"/><rect x="25" y="163" width="300" height="137" fill="#cfe5e1"/>
+<g stroke="#1d2624" stroke-width="4" fill="none"><path d="M25 163H60M90 163H150M180 163H250M285 163H325M125 85V163M205 85V163"/></g>
+<rect x="25" y="85" width="300" height="215" fill="none" stroke="#1d2624" stroke-width="7"/><path d="M325 105V140" stroke="#fff" stroke-width="9"/>
+<text x="75" y="120" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#cfe5e1" stroke-width="6">Closet</text>
+<text x="75" y="139" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#cfe5e1" stroke-width="6">100</text>
+<text x="165" y="120" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#cfe5e1" stroke-width="6">Toilets</text>
+<text x="165" y="139" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#cfe5e1" stroke-width="6">80</text>
+<text x="265" y="120" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#cfe5e1" stroke-width="6">Corridor</text>
+<text x="265" y="139" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#cfe5e1" stroke-width="6">120</text>
+<text x="175" y="228" text-anchor="middle" font-weight="600">Main room</text>
+<text x="175" y="250" text-anchor="middle" >700 sq ft</text>
+<rect x="375" y="85" width="300" height="78" fill="#fff"/><rect x="375" y="163" width="300" height="137" fill="#cfe5e1"/>
+<path d="M375 163L453 85M401 163L479 85M427 163L505 85M453 163L531 85M479 163L557 85M505 163L583 85M531 163L609 85M557 163L635 85M583 163L661 85M375 137L427 85M375 111L401 85M623 163L675 111M649 163L675 137" stroke="#b3bdb9" stroke-width="1.5"/>
+<g stroke="#1d2624" stroke-width="4" fill="none"><path d="M375 163H410M440 163H500M530 163H600M635 163H675M475 85V163M555 85V163"/></g>
+<rect x="375" y="85" width="300" height="215" fill="none" stroke="#1d2624" stroke-width="7"/><path d="M675 105V140" stroke="#fff" stroke-width="9"/>
+<text x="425" y="120" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="6">Closet</text>
+<text x="425" y="139" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="6">100</text>
+<text x="515" y="120" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="6">Toilets</text>
+<text x="515" y="139" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="6">80</text>
+<text x="615" y="120" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="6">Corridor</text>
+<text x="615" y="139" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="6">120</text>
+<text x="525" y="228" text-anchor="middle" font-weight="600">Main room</text>
+<text x="525" y="250" text-anchor="middle" >700 sq ft</text>
+<text x="175" y="336" text-anchor="middle" >700 + 100 + 80 + 120</text>
+<text x="175" y="366" text-anchor="middle" font-size="18" font-weight="600" fill="#0f5c56">Divide 1,000 sq ft</text>
+<text x="525" y="336" text-anchor="middle" >Leave out the striped areas</text>
+<text x="525" y="366" text-anchor="middle" font-size="18" font-weight="600" fill="#0f5c56">Divide 700 sq ft</text>
+</svg>

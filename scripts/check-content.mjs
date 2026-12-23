@@ -8,7 +8,7 @@ const only = process.argv[2] ?? ''
 const ajv = new Ajv({ allErrors: true, strict: false }); formats.default(ajv)
 const qs = read('schemas/question.schema.json'), vs = read('schemas/vignette.schema.json')
 vs.properties.exhibit.$ref = "question.schema.json#/$defs/exhibit"
-const okQuestion = ajv.compile(qs), okVignette = ajv.compile(vs), okLesson = ajv.compile(read('schemas/lesson.schema.json')), okCard = ajv.compile(read('schemas/flashcard.schema.json'))
+const okQuestion = ajv.compile(qs), okVignette = ajv.compile(vs), okLesson = ajv.compile(read('schemas/lesson.schema.json')), okCard = ajv.compile(read('schemas/flashcard.schema.json')), okGuided = ajv.compile(read('schemas/guided-lesson.schema.json')), okTerm = ajv.compile(read('schemas/glossary.schema.json'))
 const exam = read('config/exam.json')
 const tasks = new Map(exam.areas.flatMap(a => a.tasks.map(t => [t.id, a.id])))
 const errors = [], warnings = []
@@ -16,6 +16,7 @@ const load = dir => readdirSync(`content/${dir}`).filter(f => f.endsWith('.json'
 const questions = load('questions'), vignettes = load('vignettes'), lessons = load('lessons'), cards = load('flashcards')
 const ids = new Set()
 const words = s => s.split(/\s+/).length
+const strings = x => typeof x === 'string' ? [x] : Object.values(x).flatMap(strings)
 
 function exhibit(id, e, err) {
   if (!e) return
@@ -68,19 +69,48 @@ for (const { x: v, f } of vignettes) {
   if (n < exam.vignettes.questionsEach[0] || n > exam.vignettes.questionsEach[1]) err(`has ${n} questions, needs 3 to 5`)
 }
 const byId = new Map(questions.map(q => [q.x.id, q.x])), usedChecks = new Set()
+const glossary = new Map(read('content/glossary.json').map(t => [t.id, t]))
+for (const t of read('content/glossary.json')) {
+  if (!okTerm(t)) okTerm.errors.forEach(e => errors.push(`glossary ${t.id}: ${e.instancePath} ${e.message}`))
+  if (glossary.get(t.id) !== undefined && [...glossary.values()].filter(x => x.term === t.term).length > 1) errors.push(`glossary ${t.id}: two entries for "${t.term}"`)
+}
+if (glossary.size !== read('content/glossary.json').length) errors.push('glossary: duplicate id')
 for (const { x: l, f } of lessons) {
   const err = m => { if (f.includes(only)) errors.push(`${f} ${l.id}: ${m}`) }
+  const warn = m => { if (f.includes(only)) warnings.push(`${f} ${l.id}: ${m}`) }
+  const guided = 'bigIdea' in l, ok = guided ? okGuided : okLesson
   if (ids.has(l.id)) err('duplicate id'); ids.add(l.id)
-  if (!okLesson(l)) { okLesson.errors.forEach(e => err(`${e.instancePath} ${e.message}`)); continue }
-  if (tasks.get(l.task) !== l.area || l.id !== `L-${l.task}`) err('area, task and id do not match')
-  exhibit(l.id, l.diagram, err)
-  for (const b of l.body) if (/<[a-z/]|https?:|\]\(|^#|^\|/im.test(b.markdown)) err(`unsupported markdown in "${b.heading}"`)
-  for (const id of l.checkQuestionIds) {
+  if (!ok(l)) { ok.errors.forEach(e => err(`${e.instancePath} ${e.message}`)); continue }
+  if (tasks.get(l.task) !== l.area || (guided ? !l.id.startsWith(`L-${l.task}.`) : l.id !== `L-${l.task}`)) err('area, task and id do not match')
+  exhibit(l.id, guided ? l.picture?.exhibit : l.diagram, err)
+  const text = guided ? { why: l.why, explanation: l.explain.map(b => b.markdown).join('\n\n'), example: strings(l.example).join('\n'), another: strings(l.another).join('\n'), 'try it': strings(l.tryIt).join('\n'), exam: strings(l.exam).join('\n'), takeaways: l.takeaways.join('\n'), simpler: l.simpler }
+    : Object.fromEntries(l.body.map(b => [b.heading, b.markdown]))
+  for (const [part, t] of Object.entries(text)) if (/<[a-z/]|https?:|\]\(|^#|^\|/im.test(t)) err(`unsupported markdown in "${part}"`)
+  const check = (id, pool) => {
     const q = byId.get(id)
     if (!q) err(`check question ${id} not found`)
-    else if (q.pool !== 'lesson_check' || q.task !== l.task) err(`${id} is not a lesson_check question for ${l.task}`)
+    else if (q.pool !== pool || q.task !== l.task) err(`${id} is not a ${pool} question for ${l.task}`)
+    else if (guided && l.status === 'verified' && q.status !== 'verified') err(`${id} is not verified`)
     if (usedChecks.has(id)) err(`${id} is used twice`); usedChecks.add(id)
+    return q
   }
+  const quick = l.checkQuestionIds.map(id => check(id, 'lesson_check'))
+  if (!guided) continue
+  l.laterCheckIds.forEach(id => check(id, 'later_check'))
+  if (quick.every(Boolean)) {
+    if (new Set(quick.map(q => q.type)).size < 2) err('the quick check needs at least two question types')
+    if (['recall', 'apply', 'judge'].some(k => !quick.some(q => q.skill === k))) err('the quick check needs one recall, one apply and one judge question')
+  }
+  const linked = new Set(Object.values(text).flatMap(t => [...t.matchAll(/\[\[([^\]|]*)/g)].map(m => m[1])))
+  for (const t of new Set([...linked, ...l.newTerms])) {
+    if (!glossary.has(t)) err(`"${t}" is not in the glossary`)
+    else if (l.status === 'verified' && glossary.get(t).status !== 'verified') err(`glossary entry "${t}" is not verified`)
+  }
+  for (const t of l.newTerms) if (!text.explanation.includes(`[[${t}`)) err(`new term "${t}" is not linked in the explanation`)
+  for (const p of l.prerequisites) if (!lessons.some(x => x.x.id === p.lessonId)) err(`unknown lesson ${p.lessonId}`)
+  const n = words(text.explanation)
+  if (n > 520) warn(`explanation has ${n} words`)
+  for (const s of Object.values(text).join('\n').split(/(?<=[.!?]"?)\s+|\n/)) if (words(s) > 28) warn(`long sentence: "${s.slice(0, 60)}"`)
 }
 for (const { x: c, f } of cards) {
   const err = m => { if (f.includes(only)) errors.push(`${f} ${c.id}: ${m}`) }

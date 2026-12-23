@@ -1,11 +1,14 @@
-/** The small part of markdown that lessons may use: paragraphs, "- " and "1. " lists, **bold** and *italic*. Everything else stays plain text. */
-export type Inline = string | { style: 'strong' | 'em'; children: Inline[] }
+/** The small part of markdown that lessons may use: paragraphs, "- " and "1. " lists, **bold**, *italic*, and glossary links, [[id]] or [[id|words]]. Everything else stays plain text. */
+export type Inline = string | { style: 'strong' | 'em'; children: Inline[] } | { term: string; text?: string }
 export type Block = { type: 'p'; children: Inline[] } | { type: 'ul' | 'ol'; start: number; items: Inline[][] }
 
 // Asterisks count as marks only at the edge of a word, so 2 * 3 and 2*3*4 are left alone.
 const MARK = /\*\*(?=\S)(.+?)(?<=\S)\*\*(?!\*)|(?<![\w*])\*(?=[^\s*])((?:[^*]|\*\*[^*]+\*\*)+?)(?<=\S)\*(?![\w*])/
 
+const LINK = /\[\[([a-z0-9-]+)(?:\|([^\]|]+))?\]\]/
 export function parseInline(text: string): Inline[] {
+  const link = LINK.exec(text)
+  if (link) return [...parseInline(text.slice(0, link.index)), { term: link[1]!, ...(link[2] && { text: link[2] }) }, ...parseInline(text.slice(link.index + link[0].length))]
   const out: Inline[] = []
   for (let rest = text; rest;) {
     const m = MARK.exec(rest)
