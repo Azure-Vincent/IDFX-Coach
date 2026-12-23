@@ -1,4 +1,5 @@
 // Validates every lesson-bank file. Usage: node scripts/check-content.mjs [text to match in file names]
+// While lessons are being drafted, set DRAFT=folder of proposed glossary entries (*.json). Lessons not written yet then only warn.
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import Ajv from 'ajv/dist/2020.js'
 import formats from 'ajv-formats'
@@ -68,6 +69,7 @@ for (const { x: v, f } of vignettes) {
   const n = questions.filter(q => q.x.vignetteId === v.id).length
   if (n < exam.vignettes.questionsEach[0] || n > exam.vignettes.questionsEach[1]) err(`has ${n} questions, needs 3 to 5`)
 }
+const draft = process.env.DRAFT
 const byId = new Map(questions.map(q => [q.x.id, q.x])), usedChecks = new Set()
 const glossary = new Map(read('content/glossary.json').map(t => [t.id, t]))
 for (const t of read('content/glossary.json')) {
@@ -75,6 +77,11 @@ for (const t of read('content/glossary.json')) {
   if (glossary.get(t.id) !== undefined && [...glossary.values()].filter(x => x.term === t.term).length > 1) errors.push(`glossary ${t.id}: two entries for "${t.term}"`)
 }
 if (glossary.size !== read('content/glossary.json').length) errors.push('glossary: duplicate id')
+if (draft) for (const f of readdirSync(draft).filter(f => f.endsWith('.json'))) for (const t of read(`${draft}/${f}`)) {
+  if (f.includes(only) && !okTerm(t)) okTerm.errors.forEach(e => errors.push(`${f} ${t.id}: ${e.instancePath} ${e.message}`))
+  if (f.includes(only) && glossary.has(t.id)) errors.push(`${f} ${t.id}: already in the glossary or proposed in another file`)
+  glossary.set(t.id, t)
+}
 for (const { x: l, f } of lessons) {
   const err = m => { if (f.includes(only)) errors.push(`${f} ${l.id}: ${m}`) }
   const warn = m => { if (f.includes(only)) warnings.push(`${f} ${l.id}: ${m}`) }
@@ -107,7 +114,7 @@ for (const { x: l, f } of lessons) {
     else if (l.status === 'verified' && glossary.get(t).status !== 'verified') err(`glossary entry "${t}" is not verified`)
   }
   for (const t of l.newTerms) if (!text.explanation.includes(`[[${t}`)) err(`new term "${t}" is not linked in the explanation`)
-  for (const p of l.prerequisites) if (!lessons.some(x => x.x.id === p.lessonId)) err(`unknown lesson ${p.lessonId}`)
+  for (const p of l.prerequisites) if (!lessons.some(x => x.x.id === p.lessonId)) (draft ? warn : err)(`unknown lesson ${p.lessonId}`)
   const n = words(text.explanation)
   if (n > 520) warn(`explanation has ${n} words`)
   for (const s of Object.values(text).join('\n').split(/(?<=[.!?]"?)\s+|\n/)) if (words(s) > 28) warn(`long sentence: "${s.slice(0, 60)}"`)
