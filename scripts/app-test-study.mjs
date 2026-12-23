@@ -44,6 +44,7 @@ await run('Study test', async () => {
   await page.getByRole('heading', { name: lesson.title, level: 1 }).waitFor()
   await audit('lesson'); await shot('lesson')
   // The guidebook button explains itself when no PDF is linked
+  await page.getByText('Sources and pages to read').click()
   await page.getByRole('button', { name: /Open my PDF/ }).first().click()
   await page.getByText('Link your guidebook PDF in Settings first.').waitFor()
   await button('Mark as read').click(); await button('Mark as unread').waitFor()

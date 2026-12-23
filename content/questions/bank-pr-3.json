@@ -83,7 +83,7 @@
   "answer": {
    "optionId": "b"
   },
-  "explanation": "A food custom has to be understood as a whole sequence, not only as what is on the plate. These households said that storage, preparation, cooking and washing must all stay apart from meat. A complete zone in the same kitchen meets that need, and the crew still works together. The designer learned this by asking, which is safer than guessing what a group believes.",
+  "explanation": "A food custom has to be understood as a whole sequence, not only as what is on the plate. These households said that storage, preparation, cooking and washing must all stay apart from meat. The designer learned this by asking, which is safer than guessing what a group believes.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -137,7 +137,7 @@
   "answer": {
    "optionId": "d"
   },
-  "explanation": "The clue is how long people hold one posture. The height is right and the loads are light, but the crew stands almost still for about three hours. Ergonomic design should let people change position during a task. Stools that work at the present height, knee room, and a rail for resting one foot let each cook shift between sitting, leaning and standing.",
+  "explanation": "The clue is how long people hold one posture. The height is right and the loads are light, but the crew stands almost still for about three hours. Ergonomic design should let people change position during a task.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -249,7 +249,7 @@
   "answer": {
    "optionId": "c"
   },
-  "explanation": "Choose a comparison by who uses the place, how long they stay and what services it gives. The 28-room shelter matches on all of these. Its smaller size matters less, because the figure is stated per family and can be scaled. A building that matches in room count or owner can still hold the wrong mix of spaces.",
+  "explanation": "Choose a comparison by who uses the place, how long they stay and what services it gives. The 28-room shelter matches on all of these. Its smaller size matters less, because the figure is stated per family and can be scaled.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -408,7 +408,7 @@
   "answer": {
    "optionId": "a"
   },
-  "explanation": "Respect for a custom and respect for the people who cannot follow it to the letter can go together. Movable chairs at several places among the family groups let elders stay with their relatives and keep a choice of position. Seating that gathers all the elders in one place would solve the physical problem and create a social one.",
+  "explanation": "Respect for a custom and respect for the people who cannot follow it to the letter can go together. Seating that gathers all the elders in one place would solve the physical problem and create a social one.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -507,7 +507,7 @@
   "answer": {
    "targetId": "C"
   },
-  "explanation": "Treat the change of shoes as a line on the plan. Students step off the stone and onto the wood at the opening to the hall, so the shoes must come off right there. A bench and shelves beside the opening put the change on the line and leave the way in clear. Any place short of the line makes people walk on dirty stone in socks, and any place past it brings street shoes onto the clean floor.",
+  "explanation": "Treat the change of shoes as a line on the plan. Students step off the stone and onto the wood at the opening to the hall, so the shoes must come off right there. A bench and shelves beside the opening put the change on the line and leave the way in clear.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -572,7 +572,7 @@
   "answer": {
    "optionId": "c"
   },
-  "explanation": "Demographic facts help only when they describe the people who will use the place. The students at this school are chosen by the union and come from across the region, so the union's own records and applications are the closest picture. Data tied to the address describe neighbors who will never attend.",
+  "explanation": "Demographic facts help only when they describe the people who will use the place. The students at this school are chosen by the union and come from across the region, so the union's own records and applications are the closest picture.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -913,7 +913,7 @@
   "answer": {
    "optionId": "b"
   },
-  "explanation": "People who find it hard to learn new information depend on what they already know about a place. The green door, the fish tank and the piano are working landmarks. Finishes, light and furniture can be renewed around them in small steps. A better plan or clearer signs would still have to be learned, and that is the task these users find hardest.",
+  "explanation": "People who find it hard to learn new information depend on what they already know about a place. The green door, the fish tank and the piano are working landmarks. Finishes, light and furniture can be renewed around them in small steps.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1108,7 +1108,7 @@
    "rounding": "Enter a whole number of visitors.",
    "tolerance": 0
   },
-  "explanation": "Work from the right population to the busiest moment, one step at a time. Start with the age group the studio serves, not the whole town, and use its size in the opening year. Joining, visits per week and opening days give visitors per day. The busy-time share gives the number who need space at once. Sizing for all 220 members would be far too much, because they never come together.",
+  "explanation": "Work from the right population to the busiest moment, one step at a time. Start with the age group the studio serves, not the whole town, and use its size in the opening year. Sizing for all 220 members would be far too much, because they never come together.",
   "steps": [
    "Residents 65 and over at opening: 4,000 x 1.10 = 4,400",
    "Members: 4,400 x 0.05 = 220",
@@ -1244,7 +1244,7 @@
     "reach": "5"
    }
   },
-  "explanation": "Each part of a workstation answers to one part of the body. The seat follows the lower leg, so that feet rest on the floor. The work surface follows the elbow, the space below it must clear the thigh, the screen follows the eye, and the controls must fall within the arm's reach. Because people differ, each of these measurements is a range, and adjustable parts cover it best.",
+  "explanation": "Each part of a workstation answers to one part of the body. Because people differ, each body measurement is a range, and adjustable parts cover it best.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1384,7 +1384,7 @@
     "edge": "5"
    }
   },
-  "explanation": "Two people can both say that they could not hear and need different cures. Speech that blurs as a room fills points to reflected sound, so the surfaces need to absorb more. A steady hum that covers soft voices is background noise, so its source must be quieter. Seeing a face depends on light, telling one step from the next depends on contrast, and relief from too much sound and light depends on a place to withdraw.",
+  "explanation": "Two people can both say that they could not hear and need different cures. Speech that blurs as a room fills points to reflected sound, so the surfaces need to absorb more. A steady hum that covers soft voices is background noise, so its source must be quieter.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1489,7 +1489,7 @@
   "answer": {
    "targetId": "D"
   },
-  "explanation": "One touchpad must serve every resident, so both its height and the floor in front of it count. The middle height is within reach of someone seated, small or tall. The open floor lets a person come close from the front or the side. A good height is wasted if a planter or a corner keeps people away.",
+  "explanation": "One touchpad must serve every resident, so both its height and the floor in front of it count. The middle height is within reach of someone seated, small or tall. The open floor lets a person come close from the front or the side.",
   "usesCodeValue": false,
   "sources": [
    {

@@ -548,7 +548,7 @@
   "answer": {
    "targetId": "1"
   },
-  "explanation": "Position alone can create emphasis. The strongest position here is the end of the line that people face as they enter, where nothing competes with the stand. A place within a regular row is absorbed by the row, and a place beside the door is out of view.",
+  "explanation": "Position alone can create emphasis. The strongest position here is the end of the line that people face as they enter, where nothing competes with the stand.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -669,7 +669,7 @@
   "answer": {
    "optionId": "d"
   },
-  "explanation": "Visual weight comes from more than size. Dark, textured and detailed things look heavier than pale, plain ones. With the furniture fixed, the way to even out the wall is to add those qualities on the lighter side. Matching additions or a centered one leave the difference unchanged.",
+  "explanation": "Visual weight comes from more than size. Dark, textured and detailed things look heavier than pale, plain ones. With the furniture fixed, the way to even out the wall is to add those qualities on the lighter side.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -978,7 +978,7 @@
   "answer": {
    "targetId": "2"
   },
-  "explanation": "Compare values before hues. A difference between light and dark still shows when dim light weakens hue, and it helps people who cannot tell certain hues apart. A strong or opposite hue adds little if both colors are equally light. Three of these pairs have no value difference at all.",
+  "explanation": "Compare values before hues. A difference between light and dark still shows when dim light weakens hue, and it helps people who cannot tell certain hues apart. A strong or opposite hue adds little if both colors are equally light.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1045,7 +1045,7 @@
   "answer": {
    "optionId": "a"
   },
-  "explanation": "After a long look at one strong color, a person who turns to a white surface sees an afterimage in that color's complement. The complement of red is green. The clue is who sees the patches: a fault in the paint or the lamps would show to everyone, but only the workers who watch the belt are affected. Find the cause of a color complaint before changing a finish.",
+  "explanation": "After a long look at one strong color, a person who turns to a white surface sees an afterimage in that color's complement. The complement of red is green. The clue is who sees the patches: a fault in the paint or the lamps would show to everyone. Find the cause of a color complaint before changing a finish.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1443,7 +1443,7 @@
   "answer": {
    "optionId": "c"
   },
-  "explanation": "Seat position shapes how people relate. Corner seating keeps two people near each other without a barrier between them, and it suits conversation and shared work. Sitting across a table sets up two sides. The goal is learning by taking part, so the seats must bring both people to the same item.",
+  "explanation": "Seat position shapes how people relate. Corner seating keeps two people near each other without a barrier between them, and it suits conversation and shared work. Sitting across a table sets up two sides.",
   "usesCodeValue": false,
   "sources": [
    {

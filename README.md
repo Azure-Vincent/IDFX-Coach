@@ -10,7 +10,7 @@ Not affiliated with CIDQ. No question here is, or claims to be, a real exam item
 
 1. On GitHub, open **Actions**, then the latest **Windows build** run.
 2. Under **Artifacts**, download **IDFX-Coach-Windows** and unzip it.
-3. Run `IDFX-Coach-Setup-0.8.0.exe`. It installs for your Windows user only.
+3. Run `IDFX-Coach-Setup-0.8.1.exe`. It installs for your Windows user only.
 
 The installer is not code-signed, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**, only if you downloaded it from this repository.
 

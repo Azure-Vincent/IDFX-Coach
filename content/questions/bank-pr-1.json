@@ -581,7 +581,7 @@
         "ele": "D"
       }
     },
-    "explanation": "Work outward from the room list. Massage rooms are listed rooms. The aisles between them are not on the list, but they are inside the spa's own suite. Toilets shared by the tenants belong to nobody's suite, though everyone uses them. The elevator shaft is not floor space that a tenant can use, so it appears only in the gross area. Definitions vary between sources, so a program should state its own.",
+    "explanation": "Work outward from the room list. Definitions vary between sources, so a program should state its own.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -640,7 +640,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The definition decides what to subtract. Stairs, shafts, mechanical rooms, shared corridors, shared toilets and exterior walls lie outside the suites: 1,700 + 1,300 + 2,400 + 600 = 6,000. That leaves 18,000 usable square feet, and 18,000 / 24,000 = 75 percent. Aisles and closets inside the suites are already part of the usable area.",
+    "explanation": "The definition decides what to subtract. Stairs, shafts, mechanical rooms, shared corridors, shared toilets and exterior walls lie outside the suites: 1,700 + 1,300 + 2,400 + 600 = 6,000. That leaves 18,000 usable square feet, and 18,000 / 24,000 = 75 percent.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -796,7 +796,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "People leaving an inner room add to the number leaving the room they pass through. The main room must handle its own 48 people plus the 14 and 10 from the private rooms: 48 + 14 + 10 = 72. The packing staff leave another way, so they do not add to this room.",
+    "explanation": "People leaving an inner room add to the number leaving the room they pass through. The main room must handle its own 48 people plus the 14 and 10 from the private rooms: 48 + 14 + 10 = 72.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1038,7 +1038,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "All four rooms pass the area test, so shape decides. An 18-foot circle needs at least 18 clear feet in both directions with nothing in the middle. Only the 19 by 23 foot room offers that. The program should record the shape and clear size as well as the area.",
+    "explanation": "All four rooms pass the area test, so shape decides. An 18-foot circle needs at least 18 clear feet in both directions with nothing in the middle. The program should record the shape and clear size as well as the area.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1404,7 +1404,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "A shared room should be sized for the people who use it at once. The records show that most members are elsewhere at any given time, and that crews arrive in waves. The largest group in one room, plus what each person needs, is a direct measure of demand. Total membership is not.",
+    "explanation": "A shared room should be sized for the people who use it at once. The records show that most members are elsewhere at any given time, and that crews arrive in waves. The largest group in one room, plus what each person needs, is a direct measure of demand.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1464,7 +1464,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "A room name does not classify a space. The code looks at what people do there, how many take part and any unusual hazard. Outside events could change all three, so the program should describe them. The other entries help with furnishing, income or area.",
+    "explanation": "A room name does not classify a space. The code looks at what people do there, how many take part and any unusual hazard. Outside events could change all three, so the program should describe them.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1518,7 +1518,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Give the closest position to the link that cannot work any other way. Boats 34 feet long, carried by hand, need a straight path between their racks and the workshop several times a week. The other spaces need a route for people, and people can turn corners.",
+    "explanation": "Give the closest position to the link that cannot work any other way. Boats 34 feet long, carried by hand, need a straight path between their racks and the workshop several times a week.",
     "usesCodeValue": false,
     "sources": [
       {

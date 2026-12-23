@@ -15,7 +15,7 @@ await run('Tour', async () => {
     // Open everything that starts closed
     await exact('Explain it more simply').click(); await exact('Show another example').click()
     for (let i = 1; i <= l.tryIt.hints.length; i++) await page.getByRole('button', { name: `Show hint ${i} of` }).click()
-    await exact('Show the full solution').click(); await exact('Still confused').click()
+    await exact('Show the full solution').click(); await exact('Still confused').click(); await page.getByText('Sources and pages to read').click()
     // Every glossary word opens its own definition, inside the window
     const seen = await page.evaluate(async () => {
       const out = []

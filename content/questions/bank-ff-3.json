@@ -75,7 +75,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "Check a large piece as it will travel, not only as it will stand. On the dolly the cabinet is 82 + 6 = 88 inches high, and the mover needs 89 inches with the spare inch. The hall under the beam has only 86 inches. The gallery door looks like the tight spot because it is narrow, but its size is enough. Finding this before the order leaves time to ask for a cabinet that comes in sections or to choose a lower one.",
+    "explanation": "Check a large piece as it will travel, not only as it will stand. On the dolly the cabinet is 82 + 6 = 88 inches high, and the mover needs 89 inches with the spare inch. The hall under the beam has only 86 inches. Finding this before the order leaves time to ask for a cabinet that comes in sections or to choose a lower one.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -297,7 +297,7 @@
         "coffee": "5"
       }
     },
-    "explanation": "Equipment is feasible only where its services are. Place the most demanding piece first: only one place has power, water and a drain, so the ice maker must go there. The dryer needs the only exhaust duct. The coffee brewer then takes the other place with water. The snack machine and the trophy case, which need the least, fill what is left. Giving the ice maker's place to a simpler piece would leave the ice maker with nowhere to go.",
+    "explanation": "Equipment is feasible only where its services are. Place the most demanding piece first: only one place has power, water and a drain, so the ice maker must go there. Giving the ice maker's place to a simpler piece would leave the ice maker with nowhere to go.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -500,7 +500,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Compare furniture quotes by the cost of the pieces in place. Dealer 2 needs $44,900 + $4,600 = $49,500 to reach the same point that Dealer 1 reaches for $48,200. Freight, delivery into the building, assembly and removal of packing can turn the lower product price into the higher project cost.",
+    "explanation": "Compare furniture quotes by the cost of the pieces in place. Freight, delivery into the building, assembly and removal of packing can turn the lower product price into the higher project cost.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1100,7 +1100,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "A table's usable space depends on what is under it, not on the size of its top. The three limits work together, and one failure is enough to rule a table out. Table A fails on height, Table B on depth and Table C on width. Table D is the only one that clears all three, even though its opening is narrower than that of A or B. The Standards allow the knee space to become shallower as it rises, but that does not affect the choice here, because the space under Table D is 28 inches high for its full depth.",
+    "explanation": "A table's usable space depends on what is under it, not on the size of its top. The three limits work together, and one failure is enough to rule a table out. Table D is the only one that clears all three, even though its opening is narrower than that of A or B. The Standards allow the knee space to become shallower as it rises, but that does not affect the choice here, because the space under Table D is 28 inches high for its full depth.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -1382,7 +1382,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "A sofa has to pass three checks here: length, doorway and date. Unscrewing the legs of Alder makes it lower but not shorter. Birch looks compact, yet no side of it is under 34 inches. Dune is the easiest to carry but comes too late. Cedar is the only one that passes all three.",
+    "explanation": "A sofa has to pass three checks here: length, doorway and date. Unscrewing the legs of Alder makes it lower but not shorter. Birch looks compact, yet no side of it is under 34 inches.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1442,7 +1442,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "The chair has two groups of users. Guests need a padded seat for two hours, and two employees have to clear 96 chairs every night. Only the padded, light, stacking chair with a cart serves both. A chair that is chosen for the guests alone, or for the staff alone, fails the other group.",
+    "explanation": "The chair has two groups of users. Guests need a padded seat for two hours, and two employees have to clear 96 chairs every night. Only the padded, light, stacking chair with a cart serves both.",
     "usesCodeValue": false,
     "sources": [
       {

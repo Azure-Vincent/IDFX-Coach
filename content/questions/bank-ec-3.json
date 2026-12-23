@@ -260,7 +260,7 @@
     "answer": {
       "targetId": "1"
     },
-    "explanation": "Find each load with the factor for that room's use, then compare it with the limit. The classroom has 1,080 / 20 = 54 people, which is more than 49. The workshop is larger, but its factor gives only 30 people. Floor area alone does not decide how many ways out a room needs.",
+    "explanation": "Find each load with the factor for that room's use, then compare it with the limit. Floor area alone does not decide how many ways out a room needs.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -841,7 +841,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The occupant load comes from the area and use of the space, because staff numbers and tenants change over time. A lower number can be used only if the code official approves it, and the approval may limit how the space is used. Until then, plan with the calculated load.",
+    "explanation": "The occupant load comes from the area and use of the space, because staff numbers and tenants change over time. A lower number can be used only if the code official approves it, and the approval may limit how the space is used.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1120,7 +1120,7 @@
         "store": "5"
       }
     },
-    "explanation": "Classify by the activity and the people, not by the room name. Assembly for eating is A-2, and an exhibition crowd is A-3. The classroom is the trap. Group E stops at 12th grade, so a room this size for teaching adults is a business use. Selling goods to the public is Group M.",
+    "explanation": "Classify by the activity and the people, not by the room name. The classroom is the trap. Group E stops at 12th grade, so a room this size for teaching adults is a business use.",
     "usesCodeValue": true,
     "codeRefs": [
       {

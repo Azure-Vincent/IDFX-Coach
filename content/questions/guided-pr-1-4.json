@@ -177,7 +177,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Imagine each exit blocked in turn. What is left must still serve at least half of the required 300, which is 150. With 160 at each exit, either one alone still serves 160. The other designs have enough in total, but each one leans on its larger exit. Lose that, and fewer than 150 people are served.",
+    "explanation": "Imagine each exit blocked in turn. What is left must still serve at least half of the required 300, which is 150. The other designs have enough in total, but each one leans on its larger exit. Lose that, and fewer than 150 people are served.",
     "usesCodeValue": true,
     "codeRefs": [
       {

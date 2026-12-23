@@ -23,10 +23,6 @@
     ],
     "explain": [
       {
-        "heading": "One room, many experiences",
-        "markdown": "Think of a busy restaurant. You may enjoy the noise. The person beside you hears only a roar. Neither of you is wrong. A program that describes one kind of user leaves the others out."
-      },
-      {
         "heading": "Plan for the senses",
         "markdown": "- **Sound.** Background noise makes speech hard to follow, above all for people with hearing loss. Keep noisy rooms away from quiet ones, or put a lobby or store room between them. Soft surfaces absorb part of the sound.\n- **Light.** Some people follow speech by reading lips. So light the speaker's face, never set a window behind it, and keep the wall behind plain.\n- **Sight and touch.** Glare and weak contrast hide edges from people with low vision. A change of texture underfoot can mark a place.\n- **Too much at once.** Noise, light and crowds together can overwhelm some people, including some people with autism. Offer a quiet place that is easy to reach."
       },
@@ -94,14 +90,14 @@
       ],
       "trap": "Answering every need with a separate room at the back. It costs floor area and sends people away from everyone else, when one change to the main room may serve all.",
       "memorize": "Four ways a need changes a program: a space, an area, a link or a quality. A lactation room is not a bathroom.",
-      "lookUp": "Legal minimums for access come from the accessibility rules. For the rest, look for the cause of the problem in the question."
+      "lookUp": "Legal minimums for access, in the accessibility rules."
     },
     "takeaways": [
       "Ask how different people will hear, see and use the same room.",
       "Facts about a group give you questions. Only the people can give you answers.",
       "Turn each need into a space, an area, a link or a quality in the program."
     ],
-    "simpler": "Imagine you are cooking for ten guests whom you have never met.\n\nYou could cook what you like and hope. Or you could call and ask. One cannot eat nuts. One always brings two children. One finds loud music painful. It takes five minutes, and it changes the menu, the number of chairs and the playlist.\n\nMost of these changes suit everyone. Nobody misses the nuts. Only now and then do you need something special for one guest.\n\nThe worst moment to find out is when they are at the table. A plan for a building works the same way. Ask before you cook, and write down the answers.",
+    "simpler": "Imagine you are cooking for ten guests whom you have never met.\n\nYou could cook what you like and hope. Or you could call and ask. One cannot eat nuts. One always brings two children. One finds loud music painful. The answers change the menu, the number of chairs and the playlist.\n\nMost of these changes suit everyone. Nobody misses the nuts. Only now and then do you need something special for one guest.\n\nThe worst moment to find out is when they are at the table. A plan for a building works the same way. Ask before you cook, and write down the answers.",
     "another": {
       "situation": "A city gym has a wall of glass between the exercise floor and the lobby cafe. Few women from two nearby neighborhoods ever train there. The manager has read that \"their culture forbids exercise\" and wants to spend the money on something else. What do you do?",
       "steps": [
@@ -126,7 +122,7 @@
           "why": "A covered window is little help if people must first walk past the cafe."
         }
       ],
-      "result": "The program gains one quality and one link, and no new room. The gym also plans certain hours with the glass covered, open to everyone. The manager had a fact, that few women came, and had guessed the reason. Asking changed the project."
+      "result": "The program gains one quality and one link, and no new room. The gym also plans certain hours with the glass covered, open to everyone. The manager had a fact, that few women came, and had guessed the reason."
     },
     "checkQuestionIds": [
       "PR-6301",

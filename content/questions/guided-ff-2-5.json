@@ -234,7 +234,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "Add the whole row, not only the production time. The desk needs 15 weeks because its drawings must be made and approved first. The chairs have the longest production, but they need only 13 weeks in all.",
+    "explanation": "Add the whole row, not only the production time. The desk needs 15 weeks because its drawings must be made and approved first.",
     "usesCodeValue": false,
     "sources": [
       {

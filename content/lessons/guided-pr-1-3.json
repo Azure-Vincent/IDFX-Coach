@@ -20,23 +20,19 @@
     ],
     "explain": [
       {
-        "heading": "A number needs a reason",
-        "markdown": "If a used car costs $900, you ask why so little. An area deserves the same question. It may come from careful study, from an old lease or from a guess."
-      },
-      {
         "heading": "Find what sets the size",
-        "markdown": "Ask what fills the space.\n\n- **People:** multiply the number of people by an allowance for each.\n- **An object:** measure it, and add the floor needed to use and repair it.\n- **The activity itself:** a tennis court has a fixed size, whoever plays.\n\nSome spaces can also start as a share of another one, such as a kitchen from its dining room."
+        "markdown": "An area on the list may come from careful study, from an old lease or from a guess. To test it, ask what fills the space.\n\n- **People:** multiply the number of people by an allowance for each.\n- **An object:** measure it, and add the floor needed to use and repair it.\n- **The activity itself:** a tennis court has a fixed size, whoever plays.\n\nSome spaces can also start as a share of another one, such as a kitchen from its dining room."
       },
       {
         "heading": "Compare with real places and published figures",
         "markdown": "Comparing a project with similar ones is called [[benchmarking]]. Measure the client's present space, or visit two or three similar places. Ask what they would change.\n\nPublished allowances are starting points, not rules. Each comes from a source with its own kind of building in mind.\n\n- **Classroom:** 15 to 20 square feet for each student (an interior design reference manual).\n- **Office:** 100 to 250 square feet for each worker, from an open desk to a private office (the same manual).\n- **Meeting room:** 150 to 400 square feet for 6 to 20 people (a US environmental agency's manual).\n- **Waiting area:** 16 square feet for a standard seat and 25 for a wheelchair space, before the paths (a US military clinic guide).\n\nThe building code's [[occupant-load-factor]] is a different kind of number. It counts people for the exits. The codes guidebook uses it for a first rough minimum, but it does not show that the furniture fits. So do not size a room from it alone."
       },
       {
-        "heading": "Area is not the whole story",
+        "heading": "Note the shape, height and paths too",
         "markdown": "A room of 12 by 12 feet and one of 6 by 24 both have 144 square feet. A table for eight works only in the first. In the second, nobody can pass behind the chairs. So write three more facts beside the area:\n\n- **Shape:** the smallest clear length and width, such as 12 by 12 feet for that table.\n- **Height:** the clear height, such as for a tall machine.\n- **Paths:** any route that must cross the room, because nobody can work there."
       },
       {
-        "heading": "Test the total as well",
+        "heading": "Test the total with an efficiency factor",
         "markdown": "You can check the whole list with an [[efficiency-factor]]: the net area divided by all the area the tenant occupies. The same reference manual gives 0.75 to 0.80 for offices and 0.60 to 0.66 for schools. If an office's rooms add up to 3,000 square feet, expect about 3,000 ÷ 0.75 = 4,000 in all. With 0.80 it would be 3,750. A higher factor gives a smaller total.\n\nThis replaces the circulation factor. Use one or the other, never both. It is also not the building efficiency from the last lesson, which compares usable area with the whole building."
       },
       {

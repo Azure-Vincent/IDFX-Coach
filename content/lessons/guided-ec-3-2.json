@@ -25,15 +25,15 @@
     ],
     "explain": [
       {
-        "heading": "The name on the door tells you little",
+        "heading": "Classify by use, not by name",
         "markdown": "A \"studio\" can be a desk and a lamp. It can also be a hall full of guests. The two are not equally safe, so the code does not ask for the name. It asks three questions.\n\n- **What do people do here?** Eat, work, sleep, buy, store?\n- **How many are there?** More people need more ways out.\n- **What makes it dangerous?** People may be asleep, very young or ill. Goods may burn fast.\n\nThe answer is the [[occupancy-classification]], a letter that opens the right set of rules."
       },
       {
-        "heading": "Ten groups",
+        "heading": "The ten groups",
         "markdown": "The 2021 International Building Code (IBC) has ten groups, shown in the drawing. Some have numbers for finer steps. Group A, for assembly, covers people who gather. A-1 is for shows and films, A-2 for food and drink, and A-3 for worship, recreation and most other gatherings. A-4 is indoor sports with spectators, and A-5 is outdoor events.\n\nIs your use not named? Choose the group that is most like it in fire danger, and ask the [[code-official]] to confirm."
       },
       {
-        "heading": "The number can change the letter",
+        "heading": "Fewer than 50 people can change the group",
         "markdown": "A small gathering is less risky than a large one. So an assembly space with **fewer than 50 people** is Group B if it is the whole tenant space.\n\nInside a larger use, an assembly room does not count as Group A if it has fewer than 50 people **or** less than 750 square feet. It is then Group B or part of the main use.\n\n\"People\" means the number the code works out, the [[occupant-load]]. The lesson “Occupant load: how many people must the exits serve?” shows how."
       },
       {
@@ -78,7 +78,7 @@
           "why": "Every later step uses these letters, starting with the number of people."
         }
       ],
-      "result": "The answer is \"Group M, with an accessory class room in Group B.\" If the classes grow to 600 square feet, that is 12 percent, and the building becomes a mixed occupancy. The code's table asks for no fire-rated wall between a shop and a Group B room. But the size limits must then be checked for both groups, and the stricter fire protection rules cover both. Now you are ready to work out the number of people."
+      "result": "The answer is \"Group M, with an accessory class room in Group B.\" If the classes grow to 600 square feet, that is 12 percent, and the building becomes a mixed occupancy. The code's table asks for no fire-rated wall between a shop and a Group B room. But the size limits must then be checked for both groups, and the stricter fire protection rules cover both."
     },
     "tryIt": {
       "problem": "A crossword publisher owns a one-story building of 12,000 square feet:\n\n- 9,900 square feet of offices for the publisher.\n- 600 square feet with chairs, where the staff meet visiting puzzle writers. The code count is 35 people.\n- 1,500 square feet rented to another company, which stores wood tables and chairs for parties there. The 2021 IBC lists stored furniture under S-1, moderate hazard.\n\nThe code's table asks for no fire-rated wall between Groups B and S-1.\n\nThe owner says, \"It is nearly all offices, so it is one group.\" Classify each part. Can the storage be an accessory use? What follows from your answer?",
@@ -138,7 +138,7 @@
           "why": "The doors decide between I-4 and E. Either way, it is not A-3."
         }
       ],
-      "result": "The pastor is not right for weekdays. The rooms are I-4, or E if each one has its own exit door to the outside. The building is the same. The people and the hours are different."
+      "result": "The pastor is not right for weekdays. The rooms are I-4, or E if each one has its own exit door to the outside."
     },
     "checkQuestionIds": [
       "EC-6201",

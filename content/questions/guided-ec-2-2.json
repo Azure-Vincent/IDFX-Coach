@@ -34,7 +34,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The number tells you about the materials, and the letter tells you about protection. In Type IIA, the main parts need fire-resistance ratings that Type IIB does not ask for. The letter says nothing about sprinklers, the kind of use or the last inspection. The school has to ask about those separately.",
+    "explanation": "The number tells you about the materials, and the letter tells you about protection. In Type IIA, the main parts need fire-resistance ratings that Type IIB does not ask for. The letter says nothing about sprinklers, the kind of use or the last inspection.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -156,7 +156,7 @@
     "answer": {
       "targetId": "E"
     },
-    "explanation": "Read four things in order: the use, the sprinklers, the stories and the type. The chart is for offices. This one has sprinklers and two stories, so use the bottom row. The type is IIIB, so use the left column: 57,000 square feet for each story. The value of 76,000 is for a building of one story. The value of 54,000 is for Type VA.",
+    "explanation": "Read four things in order: the use, the sprinklers, the stories and the type. The chart is for offices. This one has sprinklers and two stories, so use the bottom row. The type is IIIB, so use the left column: 57,000 square feet for each story.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -303,7 +303,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "The contractor is right about the outside walls. In Type III, they must be noncombustible. But the rule stops there: the parts inside may be of any material the code allows, and that includes ordinary wood. Sprinklers do not change the type, and these walls need no rating. In Type I or II the contractor would have a point, because there the inside is meant to be noncombustible too.",
+    "explanation": "The contractor is right about the outside walls. In Type III, they must be noncombustible. But the rule stops there: the parts inside may be of any material the code allows, and that includes ordinary wood. In Type I or II the contractor would have a point, because there the inside is meant to be noncombustible too.",
     "usesCodeValue": true,
     "codeRefs": [
       {

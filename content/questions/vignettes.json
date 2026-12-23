@@ -184,7 +184,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "Sterilization is a support room used after every patient, so it belongs close to all the operatories, on the clinical side of the plan and away from waiting. It also needs under-slab piping, so it has to be in the part of the suite where trenching is allowed. Only one room meets all three conditions.",
+    "explanation": "Sterilization is a support room used after every patient, so it belongs close to all the operatories, on the clinical side of the plan and away from waiting. It also needs under-slab piping, so it has to be in the part of the suite where trenching is allowed.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -468,7 +468,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Site observations are useful only when they match the conditions that matter. West glass receives low, direct sun in the afternoon, which is also when the children's area is busiest. A survey done on overcast mornings could not have found that problem, so conditions need to be checked at the right time.",
+    "explanation": "Site observations are useful only when they match the conditions that matter. A survey done on overcast mornings could not have found the afternoon sun, so conditions need to be checked at the right time.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -860,7 +860,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Meeting the area standard is only part of accessibility. Universal design gives people the same choices and lets them take part in the same way. Spreading the places through the room lets residents who use wheelchairs talk with friends and choose a spot out of the glare, as others do.",
+    "explanation": "Meeting the area standard is only part of accessibility. Universal design gives people the same choices and lets them take part in the same way.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1075,7 +1075,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "Two customer streams share a small room at the busiest time, so each needs its own path. The pickup point has to be on the counter, where the barista can reach it, and at the end away from the order point, in a clear line from the entry. A spot that meets only one of these conditions slows down staff or customers.",
+    "explanation": "Two customer streams share a small room at the busiest time, so each needs its own path. The pickup point has to be on the counter, where the barista can reach it, and at the end away from the order point, in a clear line from the entry.",
     "usesCodeValue": false,
     "sources": [
       {

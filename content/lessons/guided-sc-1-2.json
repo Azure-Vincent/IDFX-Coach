@@ -39,7 +39,7 @@
         "markdown": "The principles work together, so a fix in one place can cause trouble in another. A strong new color gives emphasis, and it may also upset the balance. Look at the whole view once more. Then check the approved goals, because a pretty fix that breaks a goal is not a fix."
       },
       {
-        "heading": "Remember that these are guides",
+        "heading": "The principles are guides",
         "markdown": "There is no formula for good balance or proportion. Designers judge by eye. A rule may also be broken on purpose, such as a giant lamp meant to surprise. The question is whether the effect serves the [[design-concept]]."
       }
     ],
@@ -76,7 +76,7 @@
           "why": "One leading picture also tells the approved story better than three equal ones."
         }
       ],
-      "result": "Keep the desk, colors and lighting. Change only the sizes and positions of the posters. You can tell the owner exactly what was wrong and why the new wall works."
+      "result": "Keep the desk, colors and lighting. Change only the sizes and positions of the posters."
     },
     "tryIt": {
       "problem": "A hiking society shows five display boards on one long wall of its map room. The boards are the same size, color and material, and all hang at the same height. The row is centered on the wall. The gaps between the boards are 10, 30, 14 and 26 inches. The secretary says, \"The wall stutters. Should we repaint all the boards?\"\n\nWhat is the problem? Is the secretary's idea a good fix? What one change would you try first?",
@@ -104,7 +104,7 @@
       ],
       "trap": "Fixing a view that has too much in it by adding a stronger feature. Quiet the things that compete.",
       "memorize": "The principles, a plain symptom for each, and the difference between scale and proportion.",
-      "lookUp": "The principles are not in the code text supplied with the exam. For more on each one, go back to the lesson “Elements, principles and visual order”."
+      "lookUp": ""
     },
     "takeaways": [
       "Describe the view first, then name the principle.",

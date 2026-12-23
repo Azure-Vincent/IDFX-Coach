@@ -23,15 +23,15 @@
     ],
     "explain": [
       {
-        "heading": "Start with a full room",
+        "heading": "The code sets a number of people",
         "markdown": "Picture a room on its busiest day, with a fire alarm sounding. Everyone must get out quickly.\n\nSo the building code sets a number of people for each space, called the [[occupant-load]]. The whole way out to the street, called the [[means-of-egress]], is designed for that number. It also affects the number of toilets, so work it out before you draw the plan."
       },
       {
-        "heading": "Turn floor area into people",
+        "heading": "Divide floor area by the factor",
         "markdown": "People at tables need more floor than people standing at a concert. For each kind of use, the code sets an amount of floor per person. This is the [[occupant-load-factor]].\n\n**Floor area ÷ occupant load factor = occupant load**\n\nIn the 2021 International Building Code (IBC), the factor is 15 square feet for loose tables and chairs, and 7 for loose chairs alone. So 840 square feet holds 56 people at tables, or 120 in chairs.\n\nChoose the factor by **what people do in the space**, not by the kind of building. A staff gym on an office floor uses the factor for exercise rooms, not the one for business areas."
       },
       {
-        "heading": "Check the word after the number",
+        "heading": "Gross or net: which area to divide",
         "markdown": "Most factors in the table are marked gross or net. Both factors above are net. The word tells you which area to divide:\n\n- [[gross-floor-area|Gross]] means you leave everything in. If the use is one room, take the whole room with its closets. If one use fills a whole suite, such as an office, take its corridors and toilets too.\n- [[net-floor-area|Net]] means you use only the floor people occupy. Take out spaces such as closets, corridors, stairs, toilet rooms and mechanical rooms. Take out built-in counters and shelving too. Loose furniture stays in.\n\nWhy take spaces out? Someone in the toilet room of a party room came from the party. Counting both rooms would count that person twice. A gross factor already allows for such spaces, so you leave them in."
       },
       {
@@ -39,11 +39,11 @@
         "markdown": "Work out each use with its own factor. Then stand at the last door and ask who must come through it. If people from a back room must cross the front room to leave, the front door serves both groups. Add the two loads for that door."
       },
       {
-        "heading": "Compare the total with the exits",
+        "heading": "When one way out is enough",
         "markdown": "In the 2021 IBC, a cafe, shop, office, gallery or small theater may have one way out for **up to 49 people**. The walk to the exit must also be short enough, which a later lesson covers. Above 49, it needs at least two. Some other uses have a lower limit."
       },
       {
-        "heading": "Know what changes the method",
+        "heading": "Fixed seats, changing uses and fractions",
         "markdown": "- **Fixed seats:** count the seats. For a bench without arms, allow one person for each 18 inches. For a booth, allow 24 inches, measured along the backrest.\n- **One room, different uses at different times:** work out each use and plan for the largest number.\n- **A client who wants a lower number:** keep the calculated number, unless the [[code-official]], the person who enforces the code, approves the lower one.\n- **A floor area result with a fraction:** follow the question's instruction. Without one, round up, because the IBC says the load may not be less than the result. For leftover bench or booth length, the codes guidebook rounds down."
       }
     ],
@@ -111,7 +111,7 @@
         "\"usually\" or \"expects\": the client's number, not the code's."
       ],
       "trap": "Treating every closet the same way. One suite can mix gross and net factors, so check the word again for each room.",
-      "memorize": "Area divided by factor, what gross and net leave in or out, and the rule to add people who share a way out. The limit of 49 for one way out is worth knowing too.",
+      "memorize": "Area divided by factor, what gross and net leave in or out, and the rule to add people who share a way out. Also the limit of 49 for one way out.",
       "lookUp": "The factors, in IBC Table 1004.5, and the limits for one way out, in Table 1006.2.1. Both are in the means of egress chapter, Chapter 10. CIDQ, the group that runs the exam, says it supplies code text with the exam questions, but without images. Practice finding the right row and reading the word beside the number."
     },
     "takeaways": [

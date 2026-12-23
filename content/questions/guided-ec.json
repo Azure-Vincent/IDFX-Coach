@@ -173,7 +173,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "The occupant load follows the activity. When a room has different uses at different times, work out each one and plan for the largest number. Here that is the concert load of 135, and the exits can serve only 100. The client should hear this before booking a concert.",
+    "explanation": "The occupant load follows the activity. When a room has different uses at different times, work out each one and plan for the largest number.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -400,7 +400,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "Follow each group to the outside. The studio and office have no way out except through the lobby, so the lobby's door serves 45 people. The workshop is the fullest single space, but its 40 people have their own door. The largest room does not always have the busiest door.",
+    "explanation": "Follow each group to the outside. The largest room does not always have the busiest door.",
     "usesCodeValue": false,
     "sources": [
       {

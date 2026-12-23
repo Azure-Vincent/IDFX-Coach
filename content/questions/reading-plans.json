@@ -522,7 +522,7 @@
     "answer": {
       "targetId": "2"
     },
-    "explanation": "The kite is taller than one floor, so it can hang only where the second floor is open. The second floor plan is turned: north is on the left, so east is at the top. The opening in the upper left corner of that drawing is therefore in the northeast corner of the building. The stair is a good check, because it is at the south wall on both plans. Good drawing sets keep north the same way on every plan. When one does not, check the arrow first.",
+    "explanation": "The kite is taller than one floor, so it can hang only where the second floor is open. The second floor plan is turned: north is on the left, so east is at the top. The stair is a good check, because it is at the south wall on both plans. Good drawing sets keep north the same way on every plan. When one does not, check the arrow first.",
     "usesCodeValue": false,
     "sources": [
       {

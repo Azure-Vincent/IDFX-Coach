@@ -24,7 +24,7 @@
     ],
     "explain": [
       {
-        "heading": "Two words that sound alike",
+        "heading": "Walls and doors have different ratings",
         "markdown": "A wall has a **[[fire-resistance-rating]]**. A door or window has a **[[fire-protection-rating]]**. Both are times from a fire test, given in hours or minutes. The two numbers for one place are often different. A 90-minute door in a two-hour stair wall is correct, because the code pairs them. One reason is that furniture and other things that burn stand against walls, and seldom against a door."
       },
       {
@@ -36,7 +36,7 @@
         "markdown": "- Two-hour stair wall: 90-minute door\n- One-hour stair wall: 60-minute door\n- One-hour wall between two uses: 45-minute door\n- Corridor wall of one hour or half an hour: 20-minute door\n\nSo \"one-hour wall\" is not enough to choose a door. You must also know what the wall is for."
       },
       {
-        "heading": "Keep it closed and complete",
+        "heading": "Keep the door closed and the wall complete",
         "markdown": "A fire door is tested as a set, with its frame and hardware. It carries a label. It must latch, and close by itself. A wedge defeats all of that. If a door has to stay open, use a holder that lets go when smoke is detected.\n\nThe wall counts too. A [[fire-barrier]], such as a stair wall or a wall between uses, runs from the floor to the floor or roof above. It does not stop at the ceiling tiles. A rated corridor wall may stop at a ceiling in some cases. One is where the ceiling and the floor above it are rated together for at least as long as the wall.\n\nOrdinary glass in a rated wall is a hole in it. Rated glass exists, but the code limits where it can go and how large it can be. Check that before you draw a glass wall."
       }
     ],
@@ -107,7 +107,7 @@
       "A fire door needs its label, latch and closer, and nobody may wedge it open.",
       "A fire barrier must run to the floor or roof above, not only to the ceiling."
     ],
-    "simpler": "Imagine carrying water in a bucket. The bucket is made of thick steel. Then someone drills a small hole in the side. It does not matter how thick the steel is. The water leaves through the hole.\n\nA rated wall is the bucket. A plain glass door is a hole. A wedge under the fire door is a hole. A gap above the ceiling is a hole that nobody can see from the room.\n\nSo do not only ask, \"How strong is the wall?\" Walk along it and look for holes. Look at the doors, at the glass, and above the ceiling. The weakest place decides how long the wall holds.",
+    "simpler": "Imagine carrying water in a bucket. The bucket is made of thick steel. Then someone drills a small hole in the side. It does not matter how thick the steel is. The water leaves through the hole.\n\nA rated wall is the bucket. A plain glass door is a hole. A wedge under the fire door is a hole. A gap above the ceiling is a hole that nobody can see from the room.\n\nSo walk along the wall and look for holes. Look at the doors, at the glass, and above the ceiling. The weakest place decides how long the wall holds.",
     "another": {
       "situation": "An old climbing gym on one floor has no sprinklers. The owner wants a laundry room of 140 square feet for towels. The manager asks for an opening without a door, so that staff can roll towel bins in and out.",
       "steps": [
@@ -132,7 +132,7 @@
           "why": "The bins get through, and the opening is closed again after each trip."
         }
       ],
-      "result": "Whichever way the gym chooses, the door stays. The extra width gives the manager what the bins need."
+      "result": "Whichever way the gym chooses, the door stays."
     },
     "checkQuestionIds": [
       "SC-5501",

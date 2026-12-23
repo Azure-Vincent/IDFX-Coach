@@ -21,23 +21,23 @@
     ],
     "explain": [
       {
-        "heading": "Think of moving out of a home",
+        "heading": "What FF&E and millwork mean",
         "markdown": "When you move out, you take the sofa, the lamps and the rug. You leave the kitchen cabinets, because they are screwed to the wall and the floor was laid around them.\n\nProjects are divided in a similar way:\n\n- [[ff-e|FF&E]] means furniture, fixtures and equipment. Do not let the word \"fixtures\" mislead you: here, most of them can be moved. They usually have their own contract.\n- [[millwork|Millwork]] is cabinetry and similar work made for the building in a shop. Most of it is fixed in place and becomes part of the construction. A shop can also make loose pieces, such as a conference table, and some books call those millwork too. In this lesson, what counts is how the item joins the building. That decides the package."
       },
       {
-        "heading": "Ask three questions",
+        "heading": "Three questions that sort an item",
         "markdown": "No single rule decides every item. These questions work well:\n\n1. **Is it attached to the building?** If yes, lean toward construction.\n2. **Must other trades work before, behind or under it?** Trades are electricians, painters and other building workers. If yes, lean toward construction, because one contractor can put the work in order.\n3. **Can you take it away and leave no repair work?** If yes, lean toward FF&E.\n\nSome items sit on the line. Window blinds, wall shelves and refrigerators can go either way. Then the owner decides, and the decision is written down."
       },
       {
-        "heading": "Know what the choice changes",
+        "heading": "What the choice changes",
         "markdown": "Construction work gets drawings, field measurements and a place in the contractor's schedule. Millwork waits until the building is closed in and dry. The contractor also adds a charge for the cost of running its business, and for profit.\n\nFF&E can be ordered directly, moved later and replaced without building work. But the owner, designer or dealer must then match its delivery to the building's progress."
       },
       {
-        "heading": "Know where furniture comes from",
+        "heading": "Where furniture comes from",
         "markdown": "- **Maker:** some sell to you directly.\n- **Dealer:** takes the order, often for several makers. Many also deliver and install.\n- **Showroom or representative:** you see samples and get product facts and prices. A representative does not usually deliver or install.\n- **Online:** good for current product data. Check who will handle delivery and damage.\n- **Custom shop:** makes a piece from drawings."
       },
       {
-        "heading": "Find the building work behind loose items",
+        "heading": "Loose items can need building work",
         "markdown": "A movable item can still need something fixed. A screen needs power, and [[blocking]] inside the wall to hold its bracket. A powered table needs a floor outlet. That work belongs on the construction drawings, even when the item is FF&E."
       },
       {
@@ -105,7 +105,7 @@
         "\"powered\" or \"wall-mounted\": look for hidden building work."
       ],
       "trap": "Thinking that FF&E never touches the building. A loose item may still need power, blocking or a stronger floor.",
-      "memorize": "The three questions: attached? other trades? repairs left behind? One name in each box.",
+      "memorize": "The three questions: attached? other trades? repairs left behind?",
       "lookUp": "The owner's own rules for dividing the budget. They can differ from the usual practice."
     },
     "takeaways": [
@@ -113,7 +113,7 @@
       "Movable items can need building work. Show that work on the construction drawings.",
       "Write who buys, who installs and who prepares the building. One name in each box."
     ],
-    "simpler": "Six friends plan a picnic. Everybody thinks that somebody else is bringing the plates. There are three salads and no plates.\n\nThe cure is a list with a name beside each thing. Not \"plates: someone\". One name.\n\nA project is a bigger picnic. Some people build the room, and other people fill it. Most things belong clearly to one group. A few sit in the middle, like a screen that hangs on a wall. One person buys it, and another puts it up. Someone has to put strong wood in the wall first.\n\nSo do not only ask \"Who brings the screen?\" Ask who buys it, who hangs it, and who gets the wall ready.",
+    "simpler": "Six friends plan a picnic. Everybody thinks that somebody else is bringing the plates. There are three salads and no plates.\n\nThe cure is a list with a name beside each thing.\n\nA project is a bigger picnic. Some people build the room, and other people fill it. Most things belong clearly to one group. A few sit in the middle, like a screen that hangs on a wall. One person buys it, and another puts it up. Someone has to put strong wood in the wall first.\n\nSo do not only ask \"Who brings the screen?\" Ask who buys it, who hangs it, and who gets the wall ready.",
     "another": {
       "situation": "A surf-rescue station wants 20 tall steel lockers. They come from a furniture maker's catalog and could be moved. But they must be bolted to the wall so that they cannot tip. The contractor says, \"Bolted means it is mine.\" The dealer says, \"Catalog means it is mine.\" How do you settle it?",
       "steps": [
@@ -131,7 +131,7 @@
         },
         {
           "do": "Ask the owner which budget pays, and write the answer in the scope list.",
-          "why": "Either answer can work. No answer cannot."
+          "why": "Either answer can work."
         }
       ],
       "result": "Suggest this split: the dealer buys and bolts the lockers, and the contractor puts in the blocking from the maker's drawing. The owner agrees in writing, and both contracts show the same line."

@@ -169,7 +169,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "A free space is not enough. Look at what is behind the booth, what is beside it and how people walk past. A covers the heater, C hides the panel and D has no power. Only B passes every condition.",
+    "explanation": "A free space is not enough. Look at what is behind the booth, what is beside it and how people walk past.",
     "usesCodeValue": false,
     "sources": [
       {

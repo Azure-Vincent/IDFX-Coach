@@ -22,11 +22,11 @@
     ],
     "explain": [
       {
-        "heading": "Keep three things apart",
+        "heading": "The ADA, the building code and universal design",
         "markdown": "Words such as \"accessible\" and \"ADA\" are often mixed up. Ask who stands behind each one.\n\n1. **Federal law.** The [[ada]] is a civil rights law. It covers places open to the public, such as shops, and state and local government. New and altered workplaces, such as offices, warehouses and factories, must also meet its building standards, even if the public never enters. The sizes are in the 2010 ADA Standards. Religious organizations and true private clubs are outside the part of the ADA that covers businesses (Title III). The adopted building code can still apply to them.\n2. **The adopted building code.** A state or city adopts a code, often the International Building Code (IBC). Chapter 11 of the IBC says **what** must be accessible. It points to a standard, ICC A117.1, for **how** to build it. The [[code-official]], who enforces the code, checks your plans against it.\n3. **A design aim.** [[universal-design]] means one solution that as many people as possible can use, whatever their age, size or ability. No code requires it by name. The owner chooses it."
       },
       {
-        "heading": "Both legal layers count",
+        "heading": "Meet both the ADA and the adopted code",
         "markdown": "A project may have to meet the ADA and the adopted code. Where they differ, the stricter rule usually satisfies both. If it does not, look for a solution that meets each one, and ask the code official or the U.S. Access Board.\n\nA building permit does not prove that you meet the ADA. The code official checks the adopted code, not the federal law.\n\nThe ADA also reaches old buildings. A business open to the public must remove barriers when this is **readily achievable**, which means easy to do at little cost and effort. A local rule that spares old buildings does not cancel this duty."
       },
       {
@@ -34,11 +34,11 @@
         "markdown": "[[accessible-design|Accessible design]] meets set requirements so that people with disabilities can use a place. Sometimes the result is a separate feature, such as a lift beside the stairs.\n\nUniversal design tries to remove the need for a separate feature. Everyone uses the same gentle slope. It also helps people whom the rules do not mention, such as a child, a traveler with bags, or someone who cannot read the language."
       },
       {
-        "heading": "What to look for",
-        "markdown": "Universal design has seven principles. A good solution:\n\n- works for people with different abilities (**equitable use**)\n- gives a choice of ways to use it (**flexibility in use**)\n- is easy to understand (**simple and intuitive use**)\n- gives information in more than one way (**perceptible information**)\n- keeps mistakes from causing harm (**tolerance for error**)\n- takes little effort, such as a door handle you can push down with an elbow (**low physical effort**)\n- leaves enough room (**size and space for approach and use**)"
+        "heading": "The seven principles of universal design",
+        "markdown": "A good solution:\n\n- works for people with different abilities (**equitable use**)\n- gives a choice of ways to use it (**flexibility in use**)\n- is easy to understand (**simple and intuitive use**)\n- gives information in more than one way (**perceptible information**)\n- keeps mistakes from causing harm (**tolerance for error**)\n- takes little effort, such as a door handle you can push down with an elbow (**low physical effort**)\n- leaves enough room (**size and space for approach and use**)"
       },
       {
-        "heading": "Work in this order",
+        "heading": "Legal minimum first, then the design aim",
         "markdown": "First meet both legal layers. Then ask, \"Who could still have trouble here?\" Look for one change that helps them all. Never use the aim as proof of the minimum: a friendly idea can still have the wrong size."
       }
     ],

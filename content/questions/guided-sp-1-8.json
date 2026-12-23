@@ -156,7 +156,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Read the width and the length together. Place 2 is narrower than place 3, but it is short, so it is allowed. Place 3 is 33 inches wide for 48 inches, which is too long for any width under 36. Move the freezers 3 inches farther apart.",
+    "explanation": "Read the width and the length together. Place 2 is narrower than place 3, but it is short, so it is allowed. Place 3 is too long for any width under 36. Move the freezers 3 inches farther apart.",
     "usesCodeValue": true,
     "codeRefs": [
       {

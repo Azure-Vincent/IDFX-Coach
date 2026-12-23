@@ -371,7 +371,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Check each panel against what the room needs. P has an index of 110, which is Class C. Q has 15, which is Class A, and a better class is always allowed. Both smoke results are under 450. The designer can now choose by wear, looks and cost.",
+    "explanation": "Check each panel against what the room needs. A better class is always allowed. The designer can now choose by wear, looks and cost.",
     "usesCodeValue": true,
     "codeRefs": [
       {

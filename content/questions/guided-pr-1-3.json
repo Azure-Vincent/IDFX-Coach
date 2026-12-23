@@ -132,7 +132,7 @@
       "24 x 8 = 192 sq ft, long enough and wide enough",
       "14 x 14 = 196, 18 x 11 = 198 and 30 x 7 = 210 sq ft, but each fails in length or width"
     ],
-    "explanation": "All four rooms have more than 176 square feet, so the area alone does not choose. Compare the length and the width. Only 24 by 8 feet gives 22 feet one way and 8 feet the other. It has the smallest area of the four and is still the only one that works. Write \"clear space of 22 by 8 feet\" into the program.",
+    "explanation": "All four rooms have more than 176 square feet, so the area alone does not choose. Compare the length and the width. The 24 by 8 foot room has the smallest area of the four and is still the only one that works. Write \"clear space of 22 by 8 feet\" into the program.",
     "usesCodeValue": false,
     "sources": [
       {

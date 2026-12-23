@@ -6,7 +6,7 @@
     "task": "SP.2",
     "title": "Graphic standards",
     "minutes": 8,
-    "why": "A synagogue library gets a new reading room. On the drawing, a dashed line crosses the floor. The carpenter reads it as a low wall and builds it. It was meant to be the edge of a ceiling panel, nine feet up. One line, two meanings, and three days of work to undo.",
+    "why": "A synagogue library gets a new reading room. On the drawing, a dashed line crosses the floor. The carpenter reads it as a low wall and builds it. It was meant to be the edge of a ceiling panel, nine feet up. The mistake takes three days of work to undo.",
     "bigIdea": "A drawing works only when every line, symbol and scale means the same thing to the person who drew it and the person who reads it.",
     "newTerms": [
       "line-weight",
@@ -21,7 +21,7 @@
     ],
     "explain": [
       {
-        "heading": "Lines have a voice",
+        "heading": "Line weight shows what is cut",
         "markdown": "When you read aloud, you say the important words louder. Drawings do this with [[line-weight]], the thickness of a line.\n\n- **Heaviest:** what is cut through, such as the walls on a plan.\n- **Medium and thin:** edges you look down on, such as tables and counters.\n- **Lightest:** patterns, such as tile joints.\n\nIf every line has the same weight, the reader cannot tell a wall from a rug."
       },
       {
@@ -33,11 +33,11 @@
         "markdown": "At a scale of 1/4 inch = 1 foot, each quarter inch on paper is one real foot. A 20-foot wall is 5 inches long on the sheet. To go back, divide: 5 inches ÷ 1/4 inch = 20 feet.\n\nPick the scale by the size of the thing. A whole floor may need 1/8 inch = 1 foot. A room often suits 1/4 inch = 1 foot. A joint in a cabinet needs a detail, which is a large drawing of one small part.\n\nThe written scale is true only at the original print size. If someone shrinks the sheet, the words stay the same and become wrong. A [[graphic-scale]] is a drawn bar that shrinks with the drawing, so it stays right."
       },
       {
-        "heading": "Dimensions come first",
+        "heading": "Written dimensions must add up",
         "markdown": "Builders use the written dimensions and do not measure the paper. So check that each row of small dimensions adds up to the overall one. If two numbers disagree, the reader has to stop and ask."
       },
       {
-        "heading": "Finish the sheet",
+        "heading": "Title, scale, north arrow and notes",
         "markdown": "Give each drawing a title and a scale. Put a north arrow on every plan, and turn all plans the same way. Set notes and dimensions beside the drawing, not across it. Then ask someone who does not know the project to read it to you."
       }
     ],
@@ -74,7 +74,7 @@
           "why": "A reader who has never seen the project can now find their way."
         }
       ],
-      "result": "The plan can be read without a phone call. It also shows a problem that the gaps had hidden, and the designer moves one table. Clear drawing is a way to check the design."
+      "result": "The plan can be read without a phone call. It also shows a problem that the gaps had hidden, and the designer moves one table."
     },
     "tryIt": {
       "problem": "A taco stand sends you two drawings on one sheet:\n\n- a floor plan at 1/4 inch = 1 foot\n- a detail of the counter at 1 1/2 inches = 1 foot\n\nOn the plan, the counter is 3 inches long. On the detail, the counter top is also 3 inches from front to back. The owner says, \"Then the counter is as deep as it is long.\"\n\nOn the plan, there is a gap at one end of the counter. A short line and a thin arc are drawn there. The owner wants to put a trash can inside the arc.\n\nHow long and how deep is the real counter? What went wrong in the owner's thinking? What does the arc tell you about the trash can?",
@@ -110,7 +110,7 @@
       "Trust the scale bar on a copy, and the written dimensions over any measuring.",
       "Use one symbol for one thing, and explain it in the legend."
     ],
-    "simpler": "Think of road signs. A red eight-sided sign means stop in every town. If each town made its own stop sign, drivers would crash while they tried to read it.\n\nA drawing is a small road system. A thick line says \"wall.\" A curved line beside a door says \"it opens this way.\" A broken line says \"look up, or look behind.\" The key in the corner is there for any sign you do not know.\n\nA map also has a little bar that shows one mile. If you photocopy the map smaller, the bar gets smaller too, so you can still use it. That is why drawings have one.",
+    "simpler": "Think of road signs. A red eight-sided sign means stop in every town. If each town made its own stop sign, drivers would crash while they tried to read it.\n\nOn a drawing, a thick line says \"wall.\" A curved line beside a door says \"it opens this way.\" A broken line says \"look up, or look behind.\" The key in the corner is there for any sign you do not know.\n\nA map also has a little bar that shows one mile. If you photocopy the map smaller, the bar gets smaller too, so you can still use it. That is why drawings have one.",
     "another": {
       "situation": "A bike cafe orders its counter from the floor plan and its shelves from the furniture plan. Each sheet is correct. The lines, symbols and scales are right. To fit the paper, the drafter turned the furniture plan a quarter turn. The installer reads the two sheets side by side and puts the shelves on the wrong wall. What would you change?",
       "steps": [

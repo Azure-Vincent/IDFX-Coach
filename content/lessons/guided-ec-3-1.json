@@ -22,7 +22,7 @@
     ],
     "explain": [
       {
-        "heading": "Rules have an address",
+        "heading": "A code counts only where it is adopted",
         "markdown": "Each school has its own rules about phones. A rule in one school means nothing in the next. Building codes work the same way.\n\nThe International Building Code (IBC) is a [[model-code]]. An outside group writes it, and it has no force by itself. It becomes law when a city, county or state adopts it. That authority is the [[jurisdiction]].\n\nThe jurisdiction also picks the **edition**, which may not be the newest one. It can change the text as well. A local change is an [[code-amendment|amendment]]. So ask two things: which edition, and which amendments?"
       },
       {
@@ -30,15 +30,15 @@
         "markdown": "A code says what must be done. A **standard** gives the detail: how to build it, install it or test it.\n\nA standard has no force alone. It counts when an adopted code refers to it. Then it is a [[reference-standard]], and the code also names the edition to use. If the two disagree, the code wins."
       },
       {
-        "heading": "Names you will meet",
+        "heading": "Who writes which code or standard",
         "markdown": "Two groups write most of them. The International Code Council (ICC) writes:\n\n- **IBC:** the building code.\n- **A117.1:** a standard with the details of accessible design.\n\nThe National Fire Protection Association (NFPA) writes:\n\n- **NFPA 101, Life Safety Code:** getting people out safely, in new and existing buildings.\n- **NFPA 70, National Electrical Code (NEC):** wiring.\n- **NFPA 13:** sprinklers.\n- **NFPA 10:** fire extinguishers.\n\nThe American National Standards Institute (**ANSI**) does not write standards. It sets a fair process, and others use it to write theirs."
       },
       {
-        "heading": "Federal law is different",
+        "heading": "Federal law applies in every state",
         "markdown": "Some rules apply in every state. The best known is the Americans with Disabilities Act ([[ada|ADA]]). It protects people with disabilities from being shut out, for example by steps or narrow doors. No city has to adopt it. The local [[code-official]] does not enforce it, so a building permit does not prove that you meet it."
       },
       {
-        "heading": "When two rules meet",
+        "heading": "If two adopted codes apply, meet both",
         "markdown": "A place may adopt both the IBC and the Life Safety Code. Then you must satisfy both. Where they differ, follow the stricter one, or work it out with the code official. This is about two adopted codes. Between a code and its own standard, the code wins.\n\nSome uses have more reviewers. Restaurants, day care centers and hospitals often answer to another agency too. Ask at the start."
       }
     ],

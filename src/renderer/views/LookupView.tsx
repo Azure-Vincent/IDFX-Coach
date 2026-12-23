@@ -32,16 +32,16 @@ export function LookupView(p: ViewProps) {
   }
   const count = data.books.flatMap(b => b.chapters.flatMap(c => c.sections)).length
   return <div className="page looker"><h1 ref={top} tabIndex={-1}>Code Lookup</h1>
-    <p>The exam supplies code text, so finding the right place quickly is a skill of its own. Read what a project needs, then choose the code, the chapter and the section before the time runs out.</p>
+    <p>The exam supplies code text, so practice finding the right place. Read what a project needs, then choose the code, chapter and section.</p>
     <section className="resume"><h2>New round</h2>
       <p>{Math.min(8, tasks.length)} of {tasks.length} tasks. Missed ones come first, then new ones.</p>
       <div className="actions"><button className="primary" disabled={!tasks.length} onClick={begin}>Start round</button>
         <span className="pace"><label htmlFor="pace">Time for each</label><select id="pace" value={target} onChange={e => setTarget(Number(e.target.value))}>{TARGETS.map(([s, l]) => <option key={s} value={s}>{l}</option>)}</select></span></div></section>
     {past.length > 0 && <p>{past.length === 1 ? 'Your last task was' : `Of your last ${past.length} tasks, ${past.filter(d => d.correct).length} were`} {past.length === 1 ? (past[0]!.correct ? 'found' : 'missed') : 'found'}, with a middle time of {Math.round(median(past.map(d => d.seconds)))} seconds.</p>}
     <h2>What you search</h2>
-    <p>These are the {count} sections on CIDQ's published list for the exam. You can read them on ICC's own free viewer, which opens in your browser. IDFX Coach itself stays offline and holds no code text.</p>
+    <p>These are the {count} sections on CIDQ's published list for the exam. Read them on ICC's free viewer.</p>
     <ul className="kinds">{data.books.map(b => <li key={b.id}><div><h3>{b.id} {b.edition}</h3><p>{b.name}</p></div><button onClick={() => void window.idfx.openSource(b.url)} aria-label={`Open in browser: ${b.id} ${b.edition}`}>Open in browser</button></li>)}</ul>
-    <p className="soft">Not on the list, and so taught as ideas only: the National Electrical Code, the Life Safety Code, the existing building code and the ADA Standards.</p>
+    <p className="soft">Not on the list: the National Electrical Code, the Life Safety Code, the existing building code and the ADA Standards.</p>
   </div>
 }
 

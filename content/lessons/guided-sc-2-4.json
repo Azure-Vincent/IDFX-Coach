@@ -6,7 +6,7 @@
     "task": "SC.2",
     "title": "How wide, and how far to walk?",
     "minutes": 12,
-    "why": "A bingo hall for 400 people has two very wide doors, far more than the code asks for. The owner is proud of them. But the players in the back corner walk 270 feet around tables, a stage and a snack bar to reach the nearest one. The hall has sprinklers, and even so the limit is 250 feet. It passes the first test and fails the second, and wider doors will not help.",
+    "why": "A bingo hall for 400 people has two very wide doors, far more than the code asks for. But the players in the back corner walk 270 feet around tables, a stage and a snack bar to reach the nearest one. The hall has sprinklers, and even so the limit is 250 feet. Wider doors will not help.",
     "bigIdea": "Width and distance are two separate tests. Passing one tells you nothing about the other.",
     "newTerms": [
       "clear-width",
@@ -24,7 +24,7 @@
         "markdown": "If the ways out are too narrow, people wait in a line while the fire grows. So each person adds a little to the [[clear-width|clear width]] that you need. Multiply the occupant load by:\n\n- **0.3 inches** for stairs\n- **0.2 inches** for doors, corridors and other level parts.\n\nStairs need more because people move more slowly on them. The 2021 IBC allows smaller factors, 0.2 for stairs and 0.15 for the rest, only if a building has **both** approved sprinklers and an emergency voice alarm. They are not allowed in hospitals and similar care (I-2) or in high-hazard uses (H).\n\nThe sum gives the total for all exits together. Then share it out. If any one exit is lost, the others must still give at least half of the total."
       },
       {
-        "heading": "Then compare with the smallest size",
+        "heading": "Then compare with the least width",
         "markdown": "Each part also has a least width, however few people use it.\n\n- **Door:** 32 inches clear.\n- **Stair:** 44 inches, or 36 if it serves fewer than 50 people. Without sprinklers, a stair on an accessible way out needs 48 inches between its handrails.\n- **Corridor:** 44 inches in most cases, or 36 if it serves fewer than 50. Some school and health care corridors must be wider, so check the table.\n\nUse the **larger** of the two answers.\n\nWithout sprinklers, many exit stairs from upper floors also need an **area of refuge**. This is a protected place where people who cannot use the stairs wait for help."
       },
       {
@@ -108,7 +108,7 @@
       "Compare your sum with the least width, and use the larger one.",
       "Measure travel distance along the real path to the nearest exit."
     ],
-    "simpler": "Think of emptying a bathtub. A wide drain empties it faster. That is width.\n\nNow think of a toy boat at the far end of the tub. It has to float all the way to the drain. A wider drain does not bring the drain any closer. That is distance.\n\nYou need both. A wide drain in the wrong place leaves the boat with a long trip. A near drain that is too small leaves everyone waiting.\n\nSo ask two questions. Can all the people get through at once? And how long is the trip for the person who is farthest away? Answer them one at a time.",
+    "simpler": "Think of emptying a bathtub. A wide drain empties it faster. That is width.\n\nNow think of a toy boat at the far end of the tub. It has to float all the way to the drain. A wider drain does not bring the drain any closer. That is distance.\n\nYou need both. A wide drain in the wrong place leaves the boat with a long trip. A near drain that is too small leaves everyone waiting.\n\nSo ask two questions. Can all the people get through at once? And how long is the trip for the person who is farthest away?",
     "another": {
       "situation": "A two-story bookshop has 48 people upstairs. The use is mercantile, and NFPA 13 sprinklers cover the building. Two open stairs lead down to the sales floor. From the farthest shelf upstairs, a customer walks 90 feet to a stair, 22 feet along the stair, and 95 feet to the nearest street door.",
       "steps": [

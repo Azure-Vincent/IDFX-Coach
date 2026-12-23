@@ -26,23 +26,19 @@
     ],
     "explain": [
       {
-        "heading": "A recipe needs a shopping list",
-        "markdown": "You plan a dinner for Saturday. A recipe is not enough. You need to know which shop has each item, and whether it will have it by Saturday. You also need a list, so that someone else can shop for you.\n\nFinishes need the same three things: a source, a date and a list."
-      },
-      {
         "heading": "Confirm the supply before you promise it",
-        "markdown": "Journals and showrooms are good for ideas. For current stock, price and dates, ask the maker or its dealer. For a fair comparison of brands, look for an independent source too, because a maker wants to sell its own product.\n\nAsk four things: Is it still made? How much is in stock? What does it cost now? What is the [[lead-time]]? Lead time runs from placing the order to receiving the product. Some special products need six months or more, while stocked ones come quickly but in fewer colors. Samples can take weeks too, so request those first."
+        "markdown": "A finish needs a source, a date and a list that someone else can order from.\n\nJournals and showrooms are good for ideas. For current stock, price and dates, ask the maker or its dealer. For a fair comparison of brands, look for an independent source too, because a maker wants to sell its own product.\n\nAsk four things: Is it still made? How much is in stock? What does it cost now? What is the [[lead-time]]? Lead time runs from placing the order to receiving the product. Some special products need six months or more, while stocked ones come quickly but in fewer colors. Samples can take weeks too, so request those first."
       },
       {
         "heading": "Record each surface in a schedule",
         "markdown": "A [[finish-schedule]] is a table with one row for each room. It shows the finish of the floor, the base (the strip at the foot of a wall), each wall and often the ceiling. Short codes keep it readable. The letters can hint at the material. In the drawing below, PT is paint and CT is tile.\n\nThe [[finish-legend]] explains each code once: maker, product, number and color. So if a color changes, you correct one line of the legend, not every room.\n\nOne column for each wall works when a wall has one finish. If a wall or floor has several, add a **finish plan**, which shows where each one starts and stops. How to install the products belongs in the **specifications**, the written instructions that go with the drawings."
       },
       {
-        "heading": "Check it like a stranger",
+        "heading": "Check the schedule for gaps",
         "markdown": "Read the schedule as if you had never seen the project. Is any box empty? Does every code appear in the legend? Can every product arrive before its installer starts?"
       },
       {
-        "heading": "Order enough, once",
+        "heading": "Order extra for cutting and repairs",
         "markdown": "Add extra for cutting and waste. You may also advise some [[attic-stock]], which is spare material kept for repairs. A later batch may not match, or the product may no longer be made."
       },
       {

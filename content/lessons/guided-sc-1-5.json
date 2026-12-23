@@ -6,7 +6,7 @@
     "task": "SC.1",
     "title": "Plan the signs",
     "minutes": 10,
-    "why": "A dental school opens a new clinic. At the first junction hangs one big sign with fourteen names, three arrows and a list of rules. Patients stand in front of it, block the corridor, and then ask a student. The school pays for the sign twice: once to make it, and once to take it down.",
+    "why": "A dental school opens a new clinic. At the first junction hangs one big sign with fourteen names, three arrows and a list of rules. Patients stand in front of it, block the corridor, and then ask a student.",
     "bigIdea": "Give each sign one job, and put it where someone needs that job done.",
     "newTerms": [
       "informational-sign",
@@ -24,10 +24,10 @@
     "explain": [
       {
         "heading": "Four jobs, four kinds of sign",
-        "markdown": "Follow a visitor through a building. The question changes on the way, and so does the sign.\n\n- **\"What is here?\"** An [[informational-sign]] gives the overview, such as a directory or a map.\n- **\"Which way?\"** A [[directional-sign]] points to a place, usually with an arrow.\n- **\"Is this it?\"** An [[identification-sign]] names the place where it stands.\n- **\"May I?\"** A [[regulatory-sign]] gives a rule or a safety message, such as \"Staff only\".\n\nA sign that tries to do all four jobs does none well."
+        "markdown": "Follow a visitor through a building. The question changes on the way, and so does the sign.\n\n- **\"What is here?\"** An [[informational-sign]] gives the overview, such as a directory or a map.\n- **\"Which way?\"** A [[directional-sign]] points to a place, usually with an arrow.\n- **\"Is this it?\"** An [[identification-sign]] names the place where it stands.\n- **\"May I?\"** A [[regulatory-sign]] gives a rule or a safety message, such as \"Staff only\"."
       },
       {
-        "heading": "Put each one where its question comes up",
+        "heading": "Put each sign where its question comes up",
         "markdown": "Directories belong at the main entrance and at elevators, beside the flow of people and not in it. Directional signs belong at decision points, facing the people who walk toward them. Identification signs belong at the door. Regulatory signs belong where the rule starts."
       },
       {
@@ -35,11 +35,11 @@
         "markdown": "One federal sign guide for medical buildings says that people read about four to eight messages on a directional sign and then stop. So list the places that most visitors want, and leave out the rest. If there are too many, use two signs, one for each direction.\n\nGroup the names that share an arrow. In a directory, list departments by name in alphabetical order. A new visitor knows the name and not the floor."
       },
       {
-        "heading": "Make it readable for more people",
+        "heading": "Make signs readable by eye and by touch",
         "markdown": "Use plain letters, strong contrast and a size that suits the distance. Add a symbol where it is widely known, together with the word.\n\nThe 2010 ADA Standards ask different things of different signs. A sign with the main name or number of a permanent room, such as \"Restroom\" or \"Room 214\", needs raised letters and braille. This is a [[tactile-sign]]. It goes on the wall beside the door, normally on the latch side (the side with the handle), where people can find it by touch. The raised letters stand between 48 and 60 inches above the floor, measured to the line under the letters. The 2021 International Building Code (IBC) also requires tactile signs for restrooms.\n\nSigns that give directions, information or rules must be easy to read by eye, but they do not have to be tactile. Building directories, company names and signs posted for seven days or less are exempt from both sets of rules."
       },
       {
-        "heading": "Write the plan down",
+        "heading": "Record the place, message and type of each sign",
         "markdown": "Sign designers record three things: where each sign goes, what it says, and what type it is. That list shows gaps and repeats before anything is made. Check it against the ceiling and lighting plans too, so that no sign hides an exit sign or blocks a sprinkler."
       }
     ],
@@ -80,7 +80,7 @@
           "why": "Two names for one place look like two places."
         }
       ],
-      "result": "One big sign becomes a small family of signs. Each is short, and the same four names and symbols repeat from the lobby to the door."
+      "result": "Each sign is short, and the same four names and symbols repeat from the lobby to the door."
     },
     "tryIt": {
       "problem": "A trade union hall has a lobby, an elevator and three floors. The board's sign list has four items.\n\n1. A sign beside the elevator on floor 1: all 22 offices, sorted by floor.\n2. A sign at the corridor junction on floor 2 that says \"Training Room\", with no arrow.\n3. A flat printed sign on the face of the restroom door that says \"Restroom\". It is the only sign there.\n4. A sign in the lobby that says \"Authorized members only\", for a records room on floor 3.\n\nWhat is wrong with each one? What would you change?",
@@ -105,7 +105,7 @@
         "\"room number\" or \"restroom\": identification, and tactile.",
         "\"no\", \"only\" or \"danger\": regulatory."
       ],
-      "trap": "Making every sign tactile, or none. The rule depends on what the sign says. The name of a permanent room must be tactile. A direction does not have to be.",
+      "trap": "Making every sign tactile, or none. The rule depends on what the sign says.",
       "memorize": "The four kinds of sign and the question that each one answers. Permanent rooms need tactile signs beside the door.",
       "lookUp": "IBC Section 1112, Signage, is in the code text supplied with the exam. It requires raised letters and braille on restroom signs, and sends you to ICC A117.1 for the details. The exam lists the 2017 edition of A117.1. Its numbers can differ from the 2010 ADA Standards, so read the text that you are given."
     },
@@ -135,7 +135,7 @@
           "why": "That is where guests ask, \"Which way?\" The question comes up in the dark, so light it."
         }
       ],
-      "result": "Here the plan has fewer signs than the owner asked for. A good sign plan follows the visitor's questions, even when most of them come up outdoors."
+      "result": "The plan has fewer signs than the owner asked for, because it follows the visitor's questions."
     },
     "checkQuestionIds": [
       "SC-4501",

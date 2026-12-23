@@ -16,11 +16,11 @@
     "prerequisites": [],
     "explain": [
       {
-        "heading": "A list is not yet a plan",
-        "markdown": "Before you pack for a trip, you compare the list with the trip. Is there anything for rain? Will it all fit in the bag?\n\nDesign works the same way. [[programming|Programming]] is the work of finding out what a project must do and provide. Its result is a written brief, called the **program**. It covers the goals, the spaces and their sizes, and the money.\n\nChecking that brief before you rely on it is called [[program-validation]]. A change on paper takes minutes. The same change on finished drawings can take weeks."
+        "heading": "What program validation means",
+        "markdown": "[[programming|Programming]] is the work of finding out what a project must do and provide. Its result is a written brief, called the **program**. It covers the goals, the spaces and their sizes, and the money.\n\nChecking that brief before you rely on it is called [[program-validation]]. A change on paper takes minutes. The same change on finished drawings can take weeks."
       },
       {
-        "heading": "Ask four questions",
+        "heading": "Check uses, areas, links and budget",
         "markdown": "- **Uses:** does every activity have a space, and does every space have a reason?\n- **Areas:** is each size based on something real, such as the number of people or the size of a machine? Does it allow for planned growth?\n- **Links:** which spaces must be close, and which must be apart? This need is called [[adjacency]].\n- **Budget:** can the money pay for the total?\n\nThe four depend on one another. If you add a use, you add area. If you add area, you add cost."
       },
       {
@@ -28,8 +28,8 @@
         "markdown": "A client often lists rooms from memory and forgets what feels ordinary. So follow one visitor, one worker and one delivery from door to door. At each stop ask what happens, how many people are there and what they carry. Look for spaces nobody mentioned, such as places to wait, store, clean and repair."
       },
       {
-        "heading": "Check the kind of use, too",
-        "markdown": "The building code sorts spaces by what people do there, how many there are and what hazards are present. This is the [[occupancy-classification]]. The lessons on building codes explain the groups.\n\nSo a new activity on the list can bring new requirements. A public hall for a crowd is not treated like a small office meeting room. List such uses early and ask the [[code-official]], the person who enforces the code, before the plan depends on them."
+        "heading": "A new use can bring new code requirements",
+        "markdown": "The building code sorts spaces by what people do there, how many there are and what hazards are present. This is the [[occupancy-classification]].\n\nSo a new activity on the list can bring new requirements. A public hall for a crowd is not treated like a small office meeting room. List such uses early and ask the [[code-official]], the person who enforces the code, before the plan depends on them."
       },
       {
         "heading": "Take the gaps back to the client",
@@ -87,7 +87,7 @@
       ],
       "trap": "Fixing the gap yourself. Cutting a room or adding one without asking looks helpful, but the decision belongs to the client.",
       "memorize": "The four checks: uses, areas, links and budget. A new activity can also change how the code sorts the space.",
-      "lookUp": "Nothing to look up for the four checks. For the kind of use, turn to the occupancy chapter of the building code, Chapter 3 of the IBC (International Building Code)."
+      "lookUp": "The kind of use, in the occupancy chapter of the building code, Chapter 3 of the IBC (International Building Code)."
     },
     "takeaways": [
       "Check uses, areas, links and budget against one another before you draw.",
@@ -119,7 +119,7 @@
           "why": "The budget has no spare 60 square feet, so somebody must decide."
         }
       ],
-      "result": "You offer three choices: add the 60 square feet, rent storage nearby for those weeks, or have the printer mail the copies. The publisher asks the printer for a price. No sum on the list was wrong. It was the busy weeks that nobody had walked through."
+      "result": "You offer three choices: add the 60 square feet, rent storage nearby for those weeks, or have the printer mail the copies. The publisher asks the printer for a price. No sum on the list was wrong. Nobody had walked through the busy weeks."
     },
     "checkQuestionIds": [
       "PR-4101",

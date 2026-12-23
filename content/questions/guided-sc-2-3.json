@@ -78,7 +78,7 @@
       "rounding": "a whole number",
       "tolerance": 0
     },
-    "explanation": "The diagonal is 117 feet. With approved sprinklers in the whole building, the exits must be at least one-third of it apart: 39 feet. Half would be 58.5 feet, which applies without those sprinklers.",
+    "explanation": "With approved sprinklers in the whole building, the exits must be at least one-third of the diagonal apart: 39 feet. Half would be 58.5 feet, which applies without those sprinklers.",
     "usesCodeValue": true,
     "codeRefs": [
       {

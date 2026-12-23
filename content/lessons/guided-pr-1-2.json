@@ -23,8 +23,8 @@
     ],
     "explain": [
       {
-        "heading": "Rooms alone do not make a plan",
-        "markdown": "Lay out five playing cards so that a finger can reach each one without touching another. They take up more table than the cards themselves.\n\nRooms behave the same way. The space inside the listed rooms and workstations is the [[net-area]]. It leaves out the corridors and aisles, called **circulation**."
+        "heading": "Net area is the rooms alone",
+        "markdown": "The space inside the listed rooms and workstations is the [[net-area]]. It leaves out the corridors and aisles, called **circulation**."
       },
       {
         "heading": "Step 1: add the paths",

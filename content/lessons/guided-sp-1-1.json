@@ -6,7 +6,7 @@
     "task": "SP.1",
     "title": "Plan from fixed to flexible",
     "minutes": 8,
-    "why": "The owner of a chocolate workshop loves a sketch with the sinks along the front window, where people can watch. The only drain is at the back, 50 feet away, and the lease is about to be signed. A pretty layout has met a pipe that nobody marked.",
+    "why": "The owner of a chocolate workshop loves a sketch with the sinks along the front window, where people can watch. The only drain is at the back, 50 feet away, and the lease is about to be signed. Nobody marked the drain on the sketch.",
     "bigIdea": "Place what cannot move first, then fit the things that can move around it.",
     "newTerms": [
       "base-plan",
@@ -21,15 +21,15 @@
     ],
     "explain": [
       {
-        "heading": "Begin with what is there",
-        "markdown": "Think about moving into a new kitchen. You find the pipes and the window before you decide where the table goes.\n\nA designer does the same on paper. The [[base-plan]] is a scaled drawing of the space as it is now. Mark the outer walls, windows, columns, bearing walls, stairs, ways out, entrance, toilets and pipes. Add nothing new yet.\n\nIn a larger building, many fixed parts sit together in the [[building-core]]: the elevators, stairs, toilets and utility closets."
+        "heading": "Draw the base plan first",
+        "markdown": "The [[base-plan]] is a scaled drawing of the space as it is now. Mark the outer walls, windows, columns, bearing walls, stairs, ways out, entrance, toilets and pipes. Add nothing new yet.\n\nIn a larger building, many fixed parts sit together in the [[building-core]]: the elevators, stairs, toilets and utility closets."
       },
       {
-        "heading": "Sort by how hard it is to move",
+        "heading": "Sort parts by how hard they are to move",
         "markdown": "- **Fixed:** the building has decided it. Columns, bearing walls, windows, stairs, ways out and main pipes.\n- **Tied:** a new room that needs something fixed nearby. A room with a sink is tied to water and a drain. Reception is tied to the entrance.\n- **Free:** a room that would work in several places, such as an office or a supply closet.\n- **Loose:** furniture.\n\nKeeping rooms with sinks close to existing pipes costs less and makes the work simpler. Some floors have a [[wet-column]], a column with water and drain pipes beside it. It gives you a second place for a sink, away from the core."
       },
       {
-        "heading": "Place things in that order",
+        "heading": "Place things from fixed to loose",
         "markdown": "1. Draw the fixed parts.\n2. Sketch the main route from the entrance to the ways out.\n3. Place the tied rooms beside what they need, clear of the route.\n4. Fit the free rooms into what is left. Use the links in the program, the client's list of rooms and needs.\n5. Add furniture to test the plan.\n\nThe route comes early because it touches every room. If you leave it until last, it has to twist through the gaps."
       },
       {
@@ -78,7 +78,7 @@
           "why": "The counter is new and easy to change. Do not move a wall for it."
         }
       ],
-      "result": "Show the owner the revised plan: display in front, workroom by the drain, and a clear route between the two doors. If the owner wants customers to watch the lens work, offer a glass panel into the workroom, or price a longer drain. The owner can then choose with the facts in hand."
+      "result": "Show the owner the revised plan: display in front, workroom by the drain, and a clear route between the two doors. If the owner wants customers to watch the lens work, offer a glass panel into the workroom, or price a longer drain."
     },
     "tryIt": {
       "problem": "An acupuncture clinic is taking part of an upper floor. The entrance from the elevator lobby is in the west wall. An exit stair is in the east wall. Windows run along the south side. A wet column stands in the northeast part, clear of the line between the two doors.\n\nThe program lists:\n\n- a reception area\n- a wash-up room with a sink\n- four treatment rooms without sinks\n- a desk for the staff\n- six waiting chairs\n\nThe client's sketch puts the wash-up room next to the entrance, \"because it was there in our last clinic.\" Put the five items in the order you would place them. Then say what you would tell the client.",
@@ -106,7 +106,7 @@
       ],
       "trap": "Choosing the position with the best view or the client's favorite spot while the drawing shows a drain, an exit or a column somewhere else.",
       "memorize": "The order: fixed parts, main route, tied rooms, free rooms, furniture. When it does not fit, change the easiest thing first.",
-      "lookUp": "Nothing in this lesson needs a code table. Read the plan and its legend for pipes, columns and doors before you read the answer choices."
+      "lookUp": "Read the plan and its legend for pipes, columns and doors before you read the answer choices."
     },
     "takeaways": [
       "Draw what the building has fixed before you draw any new room.",

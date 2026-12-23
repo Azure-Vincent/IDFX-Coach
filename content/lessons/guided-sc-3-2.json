@@ -19,11 +19,11 @@
     ],
     "explain": [
       {
-        "heading": "Detail sends a message",
+        "heading": "Rough drawings invite comments",
         "markdown": "People react to what they see. A rough sketch says, \"This can still change. What do you think?\" A polished image says, \"This is finished.\" If you polish too early, two things can go wrong. Clients talk about colors before the plan is settled. Or they stay silent, because they think it is too late to object."
       },
       {
-        "heading": "Let the drawings grow with the decisions",
+        "heading": "Four steps, each with more detail",
         "markdown": "1. **Where does everything go?** Use diagrams and blocks, such as a box marked \"counter\". Leave out furniture styles and colors.\n2. **Which scheme?** Show two or three options, all drawn the same way.\n3. **Is the form right?** Use gray shapes, sections and a [[study-model]], for example to judge the height of a shelf. \n4. **Is this the look?** Now show real materials, samples and light. Exact colors, products and finished images belong here.\n\nYou may talk about broad families of color and material from the start, such as \"warm and wooden\". Choose the exact ones at step 4.\n\nAt the end of each step, ask the client to approve it. Write down what was agreed, and what is still open. Then add the next layer."
       },
       {
@@ -32,7 +32,7 @@
       },
       {
         "heading": "Some details cannot wait",
-        "markdown": "A few details can change the plan or the cost, so look at them early:\n\n- things that the code decides, such as exits and rated walls\n- large or fixed objects, such as an oven or a stage\n- the one special feature that the whole idea depends on, such as a glass floor.\n\nStudy these closely while the rest stays rough. That is not too much detail. It is the right detail."
+        "markdown": "A few details can change the plan or the cost, so look at them early:\n\n- things that the code decides, such as exits and rated walls\n- large or fixed objects, such as an oven or a stage\n- the one special feature that the whole idea depends on, such as a glass floor.\n\nStudy these closely while the rest stays rough."
       },
       {
         "heading": "Mark what is only a placeholder",
@@ -40,7 +40,7 @@
       }
     ],
     "picture": {
-      "caption": "The numbers match the four steps. Each drawing invites a different conversation.",
+      "caption": "The numbers match the four steps.",
       "exhibit": {
         "file": "exhibits/guided-sc32-detail.svg",
         "width": 700,
@@ -72,7 +72,7 @@
           "why": "The owner knows what is open and will not take a gray chair for a decision."
         }
       ],
-      "result": "The owner sees two equal gray views, two plans and one note about sound. The choice is about the layouts. The color image of A goes into a drawer and may return later."
+      "result": "The owner sees two equal gray views, two plans and one note about sound. The color image of A goes into a drawer and may return later."
     },
     "tryIt": {
       "problem": "A fresh pasta shop wants a workroom behind the store. The plan was approved last week. Next week you will talk about its form: the height of the shelves, the shape of the big table and where daylight comes in. Your assistant has prepared four things.\n\n1. Three samples of tile color for the wall\n2. A gray view of the workroom with a person at the table\n3. A new set of plans with three more layouts\n4. A section through the window, the table and the shelves\n\nA walk-in cold room will stand in one corner. Its size was only guessed on the plan.\n\nWhich items would you bring, and which not? What would you do about the cold room?",
@@ -100,14 +100,14 @@
       ],
       "trap": "Believing that a more finished drawing is always better service. At an early step, it can close the discussion.",
       "memorize": "A useful set of four steps: where, which, what form, what look. Also three kinds of detail that cannot wait: code, large or fixed objects, and the special feature.",
-      "lookUp": "Nothing for this lesson is in the code text supplied with the exam. It is a matter of judgment."
+      "lookUp": ""
     },
     "takeaways": [
       "A finished image says \"finished.\" Use it only when you mean it.",
       "Draw all options in the same way.",
       "Check early any detail that can change the plan or the cost."
     ],
-    "simpler": "Think of planning a vacation with friends. First you ask, \"Sea or mountains?\" If you begin with photos of one hotel breakfast, everyone talks about the pancakes. Nobody has said yes to the sea.\n\nSo you go in steps. First the place. Then the week. Then the hotel. The breakfast comes last.\n\nBut one friend cannot fly. You ask about that on the first day, because it could change the whole trip. It is a detail, and it cannot wait.\n\nA design meeting works in the same way. Show the sea and the mountains first, in two equal photos. Keep the pancakes for later.",
+    "simpler": "Think of planning a vacation with friends. First you ask, \"Sea or mountains?\" If you begin with photos of one hotel breakfast, everyone talks about the pancakes. Nobody has said yes to the sea.\n\nSo you go in steps. First the place. Then the week. Then the hotel. The breakfast comes last.\n\nBut one friend cannot fly. You ask about that on the first day, because it could change the whole trip. It is a detail, and it cannot wait.\n\nA design meeting works in the same way.",
     "another": {
       "situation": "A couple wants to turn an attic into a room for reading and guests. At the first meeting they show you forty saved photos of lamps and cushions. They ask for an image \"just like these.\"",
       "steps": [

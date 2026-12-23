@@ -117,7 +117,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "The store is a free room. It would work in several places, so do not give it a place that a tied room needs. Zone D belongs to the sinks, and zone A to the benches by the windows. Zone C blocks the route. Zone B costs nobody anything.",
+    "explanation": "The store is a free room. It would work in several places, so do not give it a place that a tied room needs.",
     "usesCodeValue": false,
     "sources": [
       {

@@ -127,7 +127,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "The arrow points right, so the right side is north, the bottom is east, the left is south and the top is west. The July sun is in the west from 5 pm to 7 pm, so only the top windows matter. The tower stands right in front of one of them and blocks the low sun. That leaves the window at the top left.",
+    "explanation": "The arrow points right, so the right side is north, the bottom is east, the left is south and the top is west. The July sun is in the west from 5 pm to 7 pm, so only the top windows matter. The tower stands right in front of one of them and blocks the low sun.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -185,7 +185,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "The problem is heat from high summer sun on a south window. An overhang outside stops that sun before it reaches the glass, and lets in the low winter sun. A blind inside acts after the heat is in the room. Dark film works all year, so it also cuts the winter sun. Fins stop low sun from the side, which is not the problem here.",
+    "explanation": "The problem is heat from high summer sun on a south window. An overhang outside stops that sun before it reaches the glass, and lets in the low winter sun.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -243,7 +243,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "In winter, the midday sun is low and stands to the south, so a south window lets it deep into the room during the hours of use. The other sides miss those hours: east is early, west is late, and north gets little direct sun.",
+    "explanation": "In winter, the midday sun is low and stands to the south, so a south window lets it deep into the room during the hours of use.",
     "usesCodeValue": false,
     "sources": [
       {

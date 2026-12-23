@@ -6,7 +6,7 @@
     "task": "SC.3",
     "title": "Choose tools and present honestly",
     "minutes": 9,
-    "why": "A sushi counter was drawn in a program that only one person in the office knew. The images were lovely. Then the architect asked for the plan, and could not open the file. The whole project was drawn again, by hand on top of a printout. The program was not bad. Nobody had asked what would happen after the pretty image.",
+    "why": "A sushi counter was drawn in a program that only one person in the office knew. The images were lovely. Then the architect asked for the plan, and could not open the file. The whole project was drawn again, by hand on top of a printout. Nobody had asked what would happen after the pretty image.",
     "bigIdea": "Pick a tool by its next job, and say clearly what is not decided.",
     "newTerms": [
       "building-information-model",
@@ -24,7 +24,7 @@
         "markdown": "1. **What must come out of it?** A quick idea, a plan with sizes, a list of doors, or an image?\n2. **Who works on it next?** Can they open the file and change it?\n3. **How often will it change?** A drawing that changes twenty times needs a tool that makes changes easy.\n4. **Does it pay off?** A powerful tool takes time to set up. A small job may never earn that time back."
       },
       {
-        "heading": "Kinds of tools",
+        "heading": "What each kind of tool is for",
         "markdown": "- **Hand sketch:** fast, and good for thinking together at a table.\n- **Two-dimensional drafting:** exact plans and sections, each drawn on its own.\n- **Three-dimensional model:** form and views from any point.\n- **[[building-information-model|Building information model]] (BIM):** one shared model whose doors and walls also carry data. Move a door once, and the plan and the door list both change. It is most useful when many people share a project that changes often.\n- **[[rendering|Rendering]] and virtual reality:** how a place could look and feel.\n- **Analysis:** calculated answers, for example about light, heat or sound."
       },
       {
@@ -32,11 +32,11 @@
         "markdown": "A rendering shows what somebody chose to show. It does not prove that the room is cool enough or quiet enough. If the client asks \"Will it be?\", use a calculation or a test. If the client asks \"What could it look like?\", use an image."
       },
       {
-        "heading": "Say what is not decided",
+        "heading": "Label what is approved, open or assumed",
         "markdown": "Put three kinds of label on the page itself, because images get passed on without you:\n\n- **Approved:** the client has agreed.\n- **Being decided:** options are open.\n- **Assumed or not chosen:** you filled a gap, and it may change.\n\nIf the client has not seen an idea, show it to them before the page goes out. Give the date and the purpose of the drawing. Say so if a size was not measured."
       },
       {
-        "heading": "Help everyone to follow",
+        "heading": "Help everyone follow the presentation",
         "markdown": "Begin with the goals that the client approved, and show how the scheme meets them. Use few images and large, clear labels. Do not let color alone carry a meaning. Say aloud what each image shows, so that people who cannot see it well can take part."
       }
     ],
@@ -73,7 +73,7 @@
           "why": "The owner may show them to others. The label goes with the page."
         }
       ],
-      "result": "Three jobs and three tools. No tool is the best one in general. Each is right for the work that comes next."
+      "result": "Three jobs and three tools. Each is right for the work that comes next."
     },
     "tryIt": {
       "problem": "A hat shop owner will take one page to a meeting with the landlord. You will not be there. The page shows a view of the shop. These are the facts:\n\n- The owner approved the positions of the counter and the mirrors.\n- Two kinds of floor are still being compared. The view shows one of them.\n- Nobody has measured the ceiling height. You guessed 10 feet.\n- The big round window display is your own idea. The owner has not seen it yet.\n\nWhat do you write on the page? Which fact do you deal with before the page leaves your office?",
@@ -101,14 +101,14 @@
       ],
       "trap": "Choosing the newest or most detailed tool because it impresses people. Ask what the next step needs.",
       "memorize": "The four questions for choosing a tool, and the three labels: approved, being decided, assumed.",
-      "lookUp": "Nothing for this lesson is in the code text supplied with the exam. It is a matter of judgment."
+      "lookUp": ""
     },
     "takeaways": [
       "Choose a tool by what must come out of it and who works on it next.",
       "An image can show a look. It cannot prove that something works.",
       "Write on the page what is approved, what is open and what is assumed."
     ],
-    "simpler": "Think of moving a sofa. For one sofa and one street, you ask two friends. For a whole house, you hire a truck. A truck for one cushion is a waste, and two friends for a whole house will take a week. The job decides.\n\nNow think of selling the sofa online. You take a nice photo in good light. That is fine. But the left leg is loose, and the photo does not show it. If you write \"left leg needs repair\", the buyer trusts you. If you say nothing, the buyer finds out at the door.\n\nDesign works like this. Pick the right helper for the job. Then tell people about the loose leg.",
+    "simpler": "Think of moving a sofa. For one sofa and one street, you ask two friends. For a whole house, you hire a truck. A truck for one cushion is a waste, and two friends for a whole house will take a week. The job decides.\n\nNow think of selling the sofa online. You take a nice photo in good light. But the left leg is loose, and the photo does not show it. If you write \"left leg needs repair\", the buyer trusts you. If you say nothing, the buyer finds out at the door.\n\nDesign works like this. Pick the right helper for the job. Then tell people about the loose leg.",
     "another": {
       "situation": "A family is turning a bedroom into a sewing room for a grandparent. A cousin offers to show it with a virtual reality headset. The grandparent tried one last year and felt sick. The view also shows a sewing table that the family has not bought.",
       "steps": [
@@ -129,7 +129,7 @@
           "why": "A clear picture can look like a decision."
         }
       ],
-      "result": "The headset is fun for the cousins. The paper plan and the kitchen table give the grandparent a real voice in the choice."
+      "result": "The paper plan and the kitchen table give the grandparent a real voice in the choice."
     },
     "checkQuestionIds": [
       "SC-6301",

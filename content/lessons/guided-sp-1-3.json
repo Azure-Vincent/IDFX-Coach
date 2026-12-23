@@ -20,15 +20,15 @@
     ],
     "explain": [
       {
-        "heading": "Paths are part of the program",
-        "markdown": "Think of a hotel. The wide hall by the elevators takes everyone to the pool and the restaurant. The narrow halls take you to a few bedrooms. You find your way because the two look different.\n\nA good floor plan works like that. It has two levels of path:\n\n- [[primary-circulation|Primary circulation]] is the main route. It links the entrance, the shared rooms and the ways out.\n- [[secondary-circulation|Secondary circulation]] is the set of smaller paths that branch off it to a few desks or one room.\n\nPaths take up real floor area. If the program lists only rooms, add the area for circulation before you say that everything fits. Ask your team what share to allow at this stage."
+        "heading": "Two levels of path, and both take floor area",
+        "markdown": "Think of a hotel. The wide hall by the elevators takes everyone to the pool and the restaurant. The narrow halls take you to a few bedrooms. You find your way because the two look different.\n\nA good floor plan also has two levels of path:\n\n- [[primary-circulation|Primary circulation]] is the main route. It links the entrance, the shared rooms and the ways out.\n- [[secondary-circulation|Secondary circulation]] is the set of smaller paths that branch off it to a few desks or one room.\n\nPaths take up real floor area. If the program lists only rooms, add the area for circulation before you say that everything fits. Ask your team what share to allow at this stage."
       },
       {
-        "heading": "Pick a pattern that suits the use",
+        "heading": "Line, loop or hub: pick what suits the use",
         "markdown": "- **Line:** one route between two ends. It is clear and saves space.\n- **Loop:** the route goes around something, often the core, and comes back. Nobody has to turn around.\n- **Hub:** routes meet in one central space. One person there can greet everyone, but the hub gets busy.\n\nMany plans mix them. Let the entrance, the exits and the way people work decide, not the shape that looks best from above."
       },
       {
-        "heading": "Ask who is walking",
+        "heading": "Find where different groups cross paths",
         "markdown": "List the groups: visitors, staff, patients, deliveries, waste. Then draw a line for each one. Mark each place where two lines cross or share a path.\n\nSome meetings are welcome. A visitor may enjoy passing the workshop. Others are not. Food should not cross waste, and a patient in a gown should not cross the lobby."
       },
       {
@@ -36,8 +36,8 @@
         "markdown": "A route that cuts through a work area takes that area away from the people in it. Run it along the edge of a group of desks, not through the middle.\n\nWatch for rooms that have become corridors. At home, nobody wants a bedroom that is the only way to the bathroom."
       },
       {
-        "heading": "Check it by walking",
-        "markdown": "Put your finger on the entrance. Walk to each room, then from each room to a way out. If you hesitate, a visitor will too.\n\nThe main route is usually the way out as well, so its width and its dead ends come under the code. The next lesson takes that up."
+        "heading": "Check the plan by tracing each trip",
+        "markdown": "Put your finger on the entrance. Walk to each room, then from each room to a way out. If you hesitate, a visitor will too.\n\nThe main route is usually the way out as well, so its width and its dead ends come under the code."
       }
     ],
     "picture": {
@@ -73,7 +73,7 @@
           "why": "Nobody crosses the class. The branch serves one room only, so it can be small."
         }
       ],
-      "result": "The main route stays straight and clear, and the class is no longer a shortcut. The rooms are the same size as before. The paths decided where they went."
+      "result": "The main route stays straight and clear, and the class is no longer a shortcut. The rooms are the same size as before."
     },
     "tryIt": {
       "problem": "A calligraphy school rents a long floor. The entrance is in the south wall, near the west end. The exit stair is in the east wall. The program lists a gallery that is open to the public, two classrooms and an office.\n\nA sketch puts the gallery at the far east end, past both classrooms. The path to it runs through the first classroom.\n\nName two problems with the paths. Then say how you would change the plan.",
@@ -100,7 +100,7 @@
       ],
       "trap": "Choosing the plan with the least circulation because it looks efficient. It may have hidden the paths inside the rooms.",
       "memorize": "Primary: the main route that most people use. Secondary: smaller branches to a few desks or one room.",
-      "lookUp": "Widths come from the codes, so look them up. The pattern and the crossings you judge from the plan."
+      "lookUp": "Widths come from the codes, so look them up."
     },
     "takeaways": [
       "Draw the main route before you settle the rooms.",
@@ -128,7 +128,7 @@
           "why": "The noise drops before it reaches them. The desk still sees who goes in."
         }
       ],
-      "result": "The clinic gets a hub for people and a short, quiet branch for the test rooms. The corridor was not wrong in itself. It served this staff and these tests badly."
+      "result": "The clinic gets a hub for people and a short, quiet branch for the test rooms."
     },
     "checkQuestionIds": [
       "SP-4301",

@@ -20,8 +20,8 @@
     ],
     "explain": [
       {
-        "heading": "Write the job before you open a sample book",
-        "markdown": "Think of the shoes you own. You would not wear dance shoes to dig a garden. The shoes are not bad. They do not suit the job.\n\nA finish works the same way. So start with one surface in one place, and write down its job. \"The floor beside the baths\" is a job. \"The salon floor\" is too broad, because the baths and the sales desk treat a floor very differently."
+        "heading": "Write down the job of one surface",
+        "markdown": "Start with one surface in one place, and write down its job. \"The floor beside the baths\" is a job. \"The salon floor\" is too broad, because the baths and the sales desk treat a floor very differently."
       },
       {
         "heading": "Ask what the surface will meet",
@@ -36,12 +36,12 @@
         "markdown": "Polished stone suits a floor that stays dry. Where a floor may get wet, choose a textured surface instead, because water makes a polished one slippery.\n\nPeople with disabilities must be able to use certain paths, called accessible routes. Floors there must be stable, firm and [[slip-resistance|slip resistant]] under the 2010 ADA Standards. The standards give no test number. The tile industry does: a wet friction result of at least 0.42 for level indoor tile that people will walk on when wet. That result helps you compare tiles. It does not prove that a floor is safe with grease on it, on a slope, or when badly cleaned."
       },
       {
-        "heading": "Then compare what is left",
-        "markdown": "Several finishes may do the job. Now compare looks, care, cost and supply. Can the owner's staff clean it? Can one damaged piece be replaced?\n\nIf you plan an unusual use, describe it to the maker in writing. Ask for a written answer that the product suits it. Later lessons cover fire tests, cost over time and ordering."
+        "heading": "Compare the finishes that can do the job",
+        "markdown": "Several finishes may do the job. Now compare looks, care, cost and supply. Can the owner's staff clean it? Can one damaged piece be replaced?\n\nIf you plan an unusual use, describe it to the maker in writing. Ask for a written answer that the product suits it."
       }
     ],
     "picture": {
-      "caption": "One room, four different jobs. Name what each surface meets before you name a material.",
+      "caption": "One room, four different jobs.",
       "exhibit": {
         "file": "exhibits/guided-ff11-surfaces.svg",
         "width": 700,
@@ -112,7 +112,7 @@
       "\"Durable\" always needs a second half: durable against what?",
       "A good test result is useful for comparing products. It does not replace thinking about the real conditions."
     ],
-    "simpler": "Pretend you are hiring someone for a job. You would not start with their photo. You would write the job first: works outdoors, lifts boxes, talks to customers.\n\nDo the same for a floor or a wall. Write its job: gets wet, gets kicked, sits in the sun, is washed each night. Now \"interview\" the samples. Ask each one about those tasks.\n\nA beautiful sample that cannot do one of the tasks does not get the job. If two samples can do everything, pick the one you like better, or the one that is easier to look after.\n\nThe mistake to avoid is falling in love with the photo first.",
+    "simpler": "Pretend you are hiring someone for a job. You would not start with their photo. You would write the job first: works outdoors, lifts boxes, talks to customers.\n\nDo the same for a floor or a wall. Write its job: gets wet, gets kicked, sits in the sun, is washed each night. Now \"interview\" the samples. Ask each one about those tasks.\n\nA beautiful sample that cannot do one of the tasks does not get the job. If two samples can do everything, pick the one you like better, or the one that is easier to look after.",
     "another": {
       "situation": "A youth hostel has a narrow corridor. Guests brush past with large backpacks, and the walls are wiped each morning. The owner wants a soft look and offers three choices: flat paint, a light-duty vinyl wallcovering, or a heavy-duty vinyl wallcovering with a linen pattern. What do you recommend?",
       "steps": [

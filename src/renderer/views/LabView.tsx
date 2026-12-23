@@ -18,7 +18,7 @@ export function LabView(p: ViewProps) {
   const locked = data.lab.skills.length - open.length
   return <div className="page lab">
     <h1>Code Lab</h1>
-    <p>Pick a skill, change the numbers, and see each step. Every value is from the 2021 IBC or ICC A117.1-2017, the editions the exam uses.</p>
+    <p>Every value is from the 2021 IBC or ICC A117.1-2017, the editions the exam uses.</p>
     <div className="lab-skills" role="group" aria-label="Skill">{data.lab.skills.filter(s => open.includes(s.id)).map(s =>
       <button key={s.id} aria-pressed={s.id === skill} onClick={() => go('lab', s.id)}><b>{s.title}</b><span>{tally(s.id)}</span></button>)}</div>
     {locked > 0 && <p className="soft">{locked} more {locked === 1 ? 'skill opens' : 'skills open'} when every value {locked === 1 ? 'it uses' : 'they use'} is confirmed.</p>}
@@ -68,13 +68,13 @@ function Bench({ data, go, onHistory, skill, lab }: ViewProps & { skill: LabSkil
   const right = result?.asks.filter(a => isRight(a, mine[a.id]!)).length ?? 0, refs = result ? [...new Set(result.steps.flatMap(s => s.refs))] : []
 
   return <form className="bench" onSubmit={check} noValidate>
-    <section><h2 ref={first} tabIndex={-1}>{info.title}</h2><p className="lab-case">{now.situation}</p>
+    <section><h2 ref={first} tabIndex={-1} className="sr">{info.title}</h2><p className="lab-case">{now.situation}</p>
       <div className="lab-fields">{now.givens.map(g => <p className="field" key={g.id}><label htmlFor={`given-${g.id}`}>{g.label}</label>
         {g.kind === 'choice' ? <select id={`given-${g.id}`} value={values[g.id]} onChange={e => change(g, e.target.value)}>{g.choices.map(c => <option key={c.id} value={c.id}>{c.label}</option>)}</select>
           : <span><input id={`given-${g.id}`} inputMode="numeric" autoComplete="off" value={typed[g.id] ?? String(values[g.id])} aria-invalid={!!wrong(g)} aria-describedby={wrong(g) ? `bad-${g.id}` : undefined} onChange={e => change(g, e.target.value)} /> {g.unit}</span>}
         {wrong(g) && <span id={`bad-${g.id}`} className="bad small">{wrong(g)}</span>}</p>)}</div>
     </section>
-    <section className="lab-answer"><h2>Your answer</h2>
+    <section className="lab-answer" aria-label="Your answer">
       <div className="lab-fields">{now.asks.map(a => {
         const ok = result && isRight(a, mine[a.id]!), mark = result && <strong className={ok ? 'good' : 'bad'}>{ok ? 'Right' : `Wrong. The answer is ${shown(a)}`}</strong>
         return <p className="field" key={a.id}><label htmlFor={`ask-${a.id}`}>{a.label}</label>
@@ -87,7 +87,7 @@ function Bench({ data, go, onHistory, skill, lab }: ViewProps & { skill: LabSkil
         <button type="button" className={result ? 'primary' : ''} onClick={renew}>New numbers</button>
         <button type="button" ref={calcButton} aria-expanded={calc} onClick={() => setCalc(!calc)}>Calculator</button>
       </div>
-      <p className="soft" role="status">{result ? '' : bad ? 'Correct the marked number first.' : missing.length ? `Still to answer: ${missing.map(a => a.label.toLowerCase()).join(', ')}.` : 'Ready to check.'}</p>
+      <p className="soft" role="status">{result ? '' : bad ? 'Correct the marked number first.' : missing.length ? `Still to answer: ${missing.map(a => a.label.toLowerCase()).join(', ')}.` : ''}</p>
     </section>
     {result && <section className="worked"><h2 ref={heading} tabIndex={-1} className={right === result.asks.length ? 'good' : 'bad'}>{right === result.asks.length ? 'Correct' : `${right} of ${result.asks.length} right`}</h2>
       {failed && <p role="alert" className="bad">This result was not saved. Another program may be using the progress file. <button type="button" className="link" onClick={() => void record(right === result.asks.length)}>Save it again</button></p>}

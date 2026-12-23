@@ -60,17 +60,17 @@ export function MistakesView({ data, go, start, resume, onHistory }: ViewProps) 
     <p>A question clears after right answers on {DAYS_TO_CLEAR} different days. A wrong answer starts the count again.{cleared.length > 0 && ` ${cleared.length} cleared so far.`}</p>
     <section className="resume" aria-label="Re-test">
       {saved && <div className="saved"><h2>Re-test in progress</h2>
-        <p>{done} of {saved.items.length} answered. Your place and any unsent answer are saved.</p>
+        <p>{done} of {saved.items.length} answered.</p>
         <button className="primary" onClick={() => resume('mistakes')}>Resume session</button></div>}
       <div role="status" className="now"><p className="big">{due.length ? `${due.length} ready to re-test now` : 'Nothing to re-test now'}</p>
         <p>{!rows.length ? 'No open mistakes match. Choose another cause or area.'
           : due.length ? wait ? `${rows.length} open, ${wait}.` : 'No open mistakes are waiting.' : 'None of these are due today. A re-test counts from the next day.'}
-          <span className="soft">{only ? `Showing only ${only}.` : 'Showing every area and cause.'}</span></p></div>
+          {only && <span className="soft">Showing only {only}.</span>}</p></div>
       <button className={saved ? '' : 'primary'} disabled={!due.length} onClick={() => start(sessionOf(due, 'mistakes'))}>{saved ? 'Re-test due questions and discard saved session' : 'Re-test due questions'}</button>
     </section>
 
     <section ref={list} className="log"><h2 tabIndex={-1}>Open mistakes</h2>
-      <fieldset className="chips"><legend>Cause, with the number of open mistakes</legend>
+      <fieldset className="chips"><legend>Cause</legend>
         {filters.map(([id, label]) => <label key={id}><input type="radio" name="cause-filter" checked={cause === id} onChange={() => setCause(id)} /><span>{label} <b>{fits(id).length}</b></span></label>)}</fieldset>
       {cause === 'lookup' && <p>To get faster at finding the right section, <button className="link" onClick={() => go('lookup')}>practice in Code Lookup</button>.</p>}
       {cause === 'calculation' && <p>To repeat the code sums with new numbers, <button className="link" onClick={() => go('lab')}>use Code Lab</button>.</p>}

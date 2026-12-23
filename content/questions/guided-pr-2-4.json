@@ -188,7 +188,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "The question is about the reason behind one pair. An adjacency matrix has a cell for each pair, with a rating and often a code for the reason. The bubble diagram shows the same link as a line, but the line does not say why.",
+    "explanation": "The question is about the reason behind one pair. An adjacency matrix has a cell for each pair, with a rating and often a code for the reason.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -307,7 +307,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "A parti is the basic arrangement of the whole plan, and you could draw it in ten seconds. Two arms that meet at a hall can be drawn. A feeling is a goal, not an arrangement. A rating belongs in the matrix, and an area belongs in the program or on a block.",
+    "explanation": "A parti is the basic arrangement of the whole plan, and you could draw it in ten seconds. Two arms that meet at a hall can be drawn.",
     "usesCodeValue": false,
     "sources": [
       {

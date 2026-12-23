@@ -6,7 +6,7 @@
     "task": "SP.2",
     "title": "Choose drawings that carry the intent",
     "minutes": 8,
-    "why": "The owner of a honey shop nods politely at a floor plan for twenty minutes. On opening day the owner looks up and says, \"I had no idea the ceiling would be so low.\" The ceiling was never a secret. It was not in the drawing that the owner was shown.",
+    "why": "The owner of a honey shop nods politely at a floor plan for twenty minutes. On opening day the owner looks up and says, \"I had no idea the ceiling would be so low.\" The ceiling height was not in the drawing that the owner was shown.",
     "bigIdea": "Every drawing answers one kind of question, so find the question before you choose the drawing.",
     "newTerms": [
       "design-intent",
@@ -17,7 +17,7 @@
     "prerequisites": [],
     "explain": [
       {
-        "heading": "One room, many questions",
+        "heading": "Each view shows what the others hide",
         "markdown": "If you describe a cake, you might show it from above, cut a slice, or take a photo of the table. Each view tells something that the others hide.\n\nA drawing does the same for [[design-intent]], the approach that you and the client have chosen for the project. If the reader sees the wrong view, the intent is lost, even when the drawing is perfect."
       },
       {
@@ -25,7 +25,7 @@
         "markdown": "- **Floor plan:** looks down at the floor, as if the top of the room had been cut off. It shows where things stand and how people move.\n- [[section|Section]]: a cut straight down through the building, seen from the side. It shows heights and what is above. The floor, walls and ceiling that it cuts have very heavy outlines. In this lesson they are filled with solid black. Some offices fill them with a pattern that shows the material.\n- [[interior-elevation|Interior elevation]]: one wall, seen straight on. It shows what is on that wall and how high. The floor, side walls and ceiling are usually only an outline around it, with no solid black.\n- [[perspective-drawing|Perspective]]: a view at eye level, like a photo. It shows what the place will feel like.\n\nThe first three are drawn to scale, so you can check sizes. In a perspective, far things look smaller, so nobody should measure from it."
       },
       {
-        "heading": "Drawings for special questions",
+        "heading": "Ceiling, finish and furniture plans",
         "markdown": "Some questions need their own sheet:\n\n- A ceiling plan shows lights, tiles and air grilles.\n- A finish plan shows which material goes where, and a finish schedule lists the materials.\n- A furniture plan shows each piece and the clear space around it."
       },
       {
@@ -93,14 +93,14 @@
       ],
       "trap": "Choosing the most impressive drawing. A perspective wins people over, but nobody can build or measure from it.",
       "memorize": "Plan: where. Section: how high. Elevation: what is on the wall. Perspective: what it feels like.",
-      "lookUp": "You do not need a code here. Read who is asking and what they must do with the answer."
+      "lookUp": ""
     },
     "takeaways": [
       "Name the question and the reader before you choose a drawing.",
       "Use scaled drawings for sizes and a perspective for the feeling.",
       "When one drawing changes, change the others that show the same thing."
     ],
-    "simpler": "A friend asks about your new home. \"How do I get to the bathroom?\" You sketch the rooms from above. \"Will my tall bookcase fit under the attic roof?\" You draw the slope of the roof from the side. \"What is on the kitchen wall?\" You draw that wall straight on. \"Is it nice?\" You send a photo.\n\nNobody told you which drawing to use. The question told you.\n\nWork is no different. People ask where, how high, what is on it, and what it is like. Listen for that word, and pick the drawing that answers it. If you pick the photo every time, your friend will buy a bookcase that does not fit.",
+    "simpler": "A friend asks about your new home. \"How do I get to the bathroom?\" You sketch the rooms from above. \"Will my tall bookcase fit under the attic roof?\" You draw the slope of the roof from the side. \"What is on the kitchen wall?\" You draw that wall straight on. \"Is it nice?\" You send a photo.\n\nAt work, people also ask where, how high, what is on it, and what it is like. Listen for that word, and pick the drawing that answers it. If you pick the photo every time, your friend will buy a bookcase that does not fit.",
     "another": {
       "situation": "A hostel adds a stair between two floors. The design team has two floor plans, one for each level, and both are correct. A guest with a tall backpack could still hit their head halfway up, because the edge of the upper floor hangs over the stair. Nobody has noticed. Why did the drawings not show it, and what do you add?",
       "steps": [
@@ -121,7 +121,7 @@
           "why": "The problem is now a number that someone can check."
         }
       ],
-      "result": "The section shows the low point at once, and the opening in the upper floor is made longer. The two plans were right. They were answering a different question."
+      "result": "The section shows the low point at once, and the opening in the upper floor is made longer."
     },
     "checkQuestionIds": [
       "SP-5101",

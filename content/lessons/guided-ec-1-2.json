@@ -6,7 +6,7 @@
     "task": "EC.1",
     "title": "What the sun and climate do to each side",
     "minutes": 9,
-    "why": "An employment agency puts its front desk beside a big window that faces west. By 5 pm in September, the low sun shines straight into the staff's eyes, and they tape cardboard over the glass. The room was not badly designed. It was on the wrong side of the building.",
+    "why": "An employment agency puts its front desk beside a big window that faces west. By 5 pm in September, the low sun shines straight into the staff's eyes, and they tape cardboard over the glass. The desk was on the wrong side of the building.",
     "bigIdea": "The side a window faces decides when the sun comes in, how much heat it brings and how even the light is.",
     "newTerms": [
       "solar-orientation",
@@ -20,11 +20,11 @@
     ],
     "explain": [
       {
-        "heading": "Each side has its own sun",
+        "heading": "What sun each side gets",
         "markdown": "Stand in one spot from morning to evening. The sun rises roughly in the east, is highest at midday and sets roughly in the west. Early and late, it is low and shines almost straight into a window.\n\nSo each side of a building gets different light. The direction a side faces is its [[solar-orientation]]. In most of the United States, the midday sun stands to the south.\n\n- **East:** low sun in the morning.\n- **South:** high sun in summer, low sun in winter.\n- **West:** low sun late in the day.\n- **North:** mostly soft, even light, with little direct sun."
       },
       {
-        "heading": "Low sun is the hard one",
+        "heading": "Low sun is harder to block than high sun",
         "markdown": "A roof edge or shelf above a window is an **overhang**. It blocks high sun, as a hat brim shades your eyes. That is why south windows are easier to shade. In winter, the low sun still slips under it and warms the room.\n\nLow morning or evening sun goes under the brim. East and west windows need more than an overhang, such as upright panels called **fins**, or less glass. Without help they bring heat and **glare**, which is light so bright that it hurts to look or to read a screen."
       },
       {
@@ -36,7 +36,7 @@
         "markdown": "In a cold place, winter sun through south windows is a gift. In a hot place, shade comes first. So ask about the climate before you call sun good or bad.\n\nThen look at this one lot. Its own mix of sun, wind and shade is its [[microclimate]]. A tall building or a tree can block sun that you expected."
       },
       {
-        "heading": "Read the arrow first",
+        "heading": "Find the north arrow first",
         "markdown": "North is not always at the top of a drawing. Find the north arrow first, and call that side north. Then go around the building clockwise: north, east, south, west. On paper, you can also turn the page until the arrow points up."
       }
     ],
@@ -73,7 +73,7 @@
           "why": "Nobody works there in the low late-day sun. The cover matters, because sun fades colored paper."
         }
       ],
-      "result": "Each use gets the side whose light and heat it can live with. The side with harsh late sun goes to the room without people. If the shop were in a cold place, the sunny south side would be even more welcome."
+      "result": "The side with harsh late sun goes to the room without people. If the shop were in a cold place, the sunny south side would be even more welcome."
     },
     "tryIt": {
       "problem": "A small-town newspaper is moving to a building in a place with long, cold winters. On the plan, the north arrow points down. A three-story brick wall stands very close to the right side and keeps it dim all day. The other sides are open.\n\nName the direction of each side. Then place these four uses, one on each side:\n\n- Editors who work at screens from 9 am to 6 pm.\n- A mail room where nobody stays longer than a few minutes.\n- A visitors' lounge used around midday.\n- A room for old printed papers.",
@@ -101,7 +101,7 @@
       ],
       "trap": "Calling the south side the worst because it gets the most sun. High summer sun is easy to block with an overhang. Low sun on the east and west is harder.",
       "memorize": "East is morning, west is late day, south is easy to shade, and north is even. This holds for most of the United States. South of the equator, north and south trade places.",
-      "lookUp": "There is no table to look up here. Read the arrow, the neighbors and the hours of use."
+      "lookUp": ""
     },
     "takeaways": [
       "Find the north arrow before you name any side.",
@@ -129,7 +129,7 @@
           "why": "Both can be improved. Sleep is the need that matters most to this client."
         }
       ],
-      "result": "Suggest the first apartment, if the building allows shades outside the west window. If it does not, tell the nurse that the living room will be hot on summer evenings. The best side depends on the person's day."
+      "result": "Suggest the first apartment, if the building allows shades outside the west window. If it does not, tell the nurse that the living room will be hot on summer evenings."
     },
     "checkQuestionIds": [
       "EC-4201",

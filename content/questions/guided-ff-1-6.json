@@ -134,7 +134,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "Take each code and look for it in the legend. WC-2 is not there. It may be a typing error for WC-1, or a second product that nobody recorded. Do not guess: ask, then correct the legend or the schedule. The single blue wall in the office is unusual but complete.",
+    "explanation": "Take each code and look for it in the legend. WC-2 is not there. It may be a typing error for WC-1, or a second product that nobody recorded. Do not guess: ask, then correct the legend or the schedule.",
     "usesCodeValue": false,
     "sources": [
       {

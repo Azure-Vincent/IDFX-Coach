@@ -35,7 +35,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "A line has direction, and people read that direction at once. Boards that run the way the arrow flies make the concept visible without a word or a symbol. The same boards turned across the room, zigzagged or bent into rings would each tell the eye to do something else.",
+    "explanation": "A line has direction, and people read that direction at once. Boards that run the way the arrow flies make the concept visible without a word or a symbol.",
     "sources": [
       {
         "id": "PPI",
@@ -89,7 +89,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Put the message where the action happens. A clear change in the floor marks the limit before anyone reads a word, and a short sign explains it. Long rules read earlier, or a sign far away, do not help at the moment when the guest must stop.",
+    "explanation": "Put the message where the action happens. A clear change in the floor marks the limit before anyone reads a word, and a short sign explains it.",
     "sources": [
       {
         "id": "WEB",
@@ -180,7 +180,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Work out the diagonal first: the square root of 72 squared plus 54 squared is 90 feet, and one third is 30 feet. Then measure straight from door to door, because one fire can block two doors that are close together, however long the walk along the walls is. The distance around a corner always looks better than it is.",
+    "explanation": "Work out the diagonal first: the square root of 72 squared plus 54 squared is 90 feet, and one third is 30 feet. Then measure straight from door to door, because one fire can block two doors that are close together, however long the walk along the walls is.",
     "codeRefs": [
       {
         "code": "IBC",
@@ -326,7 +326,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Praise for a plan is not proof that it meets the goals. The designer is the person who checks, so a gap found in that check goes to the client openly, with a way to fix it. In the schematic phase, seats can still be moved with little effort.",
+    "explanation": "Praise for a plan is not proof that it meets the goals. The designer is the person who checks, so a gap found in that check goes to the client openly, with a way to fix it.",
     "sources": [
       {
         "id": "PPI",
@@ -386,7 +386,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "A concept about a change needs a change in the space. People judge height and light against what they have just left, so a low, dim passage makes the tall hall feel taller and brighter. If the two spaces are alike, or the change is too gentle to notice, nothing is released.",
+    "explanation": "A concept about a change needs a change in the space. People judge height and light against what they have just left, so a low, dim passage makes the tall hall feel taller and brighter.",
     "sources": [
       {
         "id": "PPI",
@@ -540,7 +540,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "The space left over around a form is part of the design too. Here the leftover corners can take the storage that the shop lacks, and the shape of the storage can repeat the curve of the tank. One move solves the clutter, the need and the odd shape.",
+    "explanation": "The space left over around a form is part of the design too. Here the leftover corners can take the storage that the shop lacks, and the shape of the storage can repeat the curve of the tank.",
     "sources": [
       {
         "id": "PPI",
@@ -680,7 +680,7 @@
       "rounding": "Enter a whole number of inches.",
       "tolerance": 0
     },
-    "explanation": "The code looks at the stories one at a time and does not add their loads together for a stair. The largest single story that uses the stair sets the width from there down. Adding the floors together would make the stair much too large. The result is then compared with the fixed minimum.",
+    "explanation": "The code looks at the stories one at a time and does not add their loads together for a stair. The largest single story that uses the stair sets the width from there down. Adding the floors together would make the stair much too large.",
     "codeRefs": [
       {
         "code": "IBC",
@@ -1112,7 +1112,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "People who read lips and signs need to see faces and hands in good light, against something quiet. A window behind the speaker turns them into a dark outline, and a busy pattern competes with small movements of the hands. Daylight from the front, with a plain wall behind, gives the best view.",
+    "explanation": "People who read lips and signs need to see faces and hands in good light, against something quiet. A window behind the speaker turns them into a dark outline, and a busy pattern competes with small movements of the hands.",
     "sources": [
       {
         "id": "WEB",

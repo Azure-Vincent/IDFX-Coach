@@ -6,7 +6,7 @@
     "task": "FF.2",
     "title": "Work backward from opening day",
     "minutes": 10,
-    "why": "A ski museum opens its new wing with a famous collection and nowhere to sit. The benches need 16 weeks, and they were ordered 12 weeks before the opening. Nobody was slow. Nobody had counted.",
+    "why": "A ski museum opens its new wing with a famous collection and nowhere to sit. The benches need 16 weeks, and they were ordered 12 weeks before the opening. Nobody had counted.",
     "bigIdea": "Count back from the opening. The item with the longest path tells you when to decide.",
     "newTerms": [
       "lead-time",
@@ -20,15 +20,11 @@
     ],
     "explain": [
       {
-        "heading": "Think of catching a flight",
-        "markdown": "Your flight leaves at 10. You do not ask when you would like to leave home. You count back: security, the drive, breakfast. The answer may be 6 a.m., whether you like it or not.\n\nFurniture works in the same way. The opening is fixed, and you count back to the day when you must order."
-      },
-      {
-        "heading": "Ask what the maker's number means",
+        "heading": "Ask when a lead time starts and ends",
         "markdown": "[[lead-time|Lead time]] is the time between placing an order and receiving the item. But people use the words loosely. \"Twelve weeks\" may start at your order, at your approval of the drawings, or when your fabric arrives. It may end when the item leaves the factory, not when it reaches you.\n\nAlways ask: **When does it start? When does it end?**"
       },
       {
-        "heading": "Count the whole path",
+        "heading": "Count back through every step",
         "markdown": "From the opening, go back through every step:\n\n1. setting up and correcting faults\n2. delivery\n3. production\n4. approval and order\n5. samples and drawings\n\nLeave some spare time as well. Damage, a wrong part or a late truck is normal."
       },
       {
@@ -112,7 +108,7 @@
       "Research the item with the longest path first.",
       "Ask when a lead time starts and where it ends."
     ],
-    "simpler": "You are cooking dinner for seven o'clock. The roast needs two hours, the potatoes one hour, and the salad ten minutes.\n\nYou do not start with the salad because it is easy. You start the roast at five. The potatoes go in at six, next to the roast. Nobody adds the three times together, because they cook side by side.\n\nBut the roast was frozen. It had to thaw first, and that meant taking it out this morning. That is the step people forget.\n\nIn a project, find the roast. Then ask what must happen before it goes into the oven.",
+    "simpler": "You are cooking dinner for seven o'clock. The roast needs two hours, the potatoes one hour, and the salad ten minutes.\n\nYou do not start with the salad because it is easy. You start the roast at five. The potatoes go in at six, next to the roast. Nobody adds the three times together, because they cook side by side.\n\nBut the roast was frozen. It had to thaw first, and that meant taking it out this morning.\n\nIn a project, find the roast. Then ask what must happen before it goes into the oven.",
     "another": {
       "situation": "A radio-drama studio opens in 16 weeks. The manager has three lead times: 12 weeks for an acoustic booth, 8 weeks for desks and 5 weeks for chairs. The manager adds them, gets 25 weeks, and wants to cancel the opening. Is that right?",
       "steps": [

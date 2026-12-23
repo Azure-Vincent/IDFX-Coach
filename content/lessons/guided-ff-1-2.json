@@ -25,8 +25,8 @@
     ],
     "explain": [
       {
-        "heading": "A license is not for every vehicle",
-        "markdown": "A car license proves that you can drive a car. It says nothing about driving a bus. A test result is like that license. It is good evidence, but only for what was tested.\n\nSo ask three questions about any result: **Which product? In which position? Put together how?**"
+        "heading": "Ask three questions about any result",
+        "markdown": "A test result is good evidence, but only for what was tested. So ask:\n\n**Which product? In which position? Put together how?**"
       },
       {
         "heading": "Fire tests follow position",
@@ -37,8 +37,8 @@
         "markdown": "In the 2021 International Building Code (IBC), the class depends on the use of the building, the place, and whether there are sprinklers. The code sorts buildings into groups by use: B is business, and A is assembly, where people gather. Exit stairs and corridors are often stricter than rooms.\n\n- Wall and ceiling index: **Class A** is 0-25, **Class B** is 26-75, **Class C** is 76-200. Smoke has its own number, the smoke-developed index, with a limit of 450 for all three.\n- Floor flux: **Class I** is 0.45 or more. **Class II** is 0.22 up to 0.45.\n\nA better class than required is fine. \"Passed E84\" is not enough, because the tunnel test gives a class. Compare two numbers only if they come from the same test method."
       },
       {
-        "heading": "The sample was a whole sandwich",
-        "markdown": "A wall sample is burned with its backing, its glue and the board behind it. Carpet is tested with its pad. Change one layer and you have a new sandwich, which nobody has tested. The maker may have a list of other backings and glues that were tested too."
+        "heading": "The result covers every layer",
+        "markdown": "A wall sample is burned with its backing, its glue and the board behind it. Carpet is tested with its pad. Change one layer and you have a new assembly, or set of layers, which nobody has tested. The maker may have a list of other backings and glues that were tested too."
       },
       {
         "heading": "Fabric on a wall has an extra rule",
@@ -75,7 +75,7 @@
         },
         {
           "do": "Check the assembly. The report tested the felt glued to gypsum board, as planned.",
-          "why": "The sandwich matches."
+          "why": "The layers match."
         },
         {
           "do": "Now apply the extra rule for fabric. A tunnel test alone counts only in a building with sprinklers.",

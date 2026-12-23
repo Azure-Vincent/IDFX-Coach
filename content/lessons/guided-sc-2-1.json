@@ -28,7 +28,7 @@
     ],
     "explain": [
       {
-        "heading": "Why order matters",
+        "heading": "Each answer feeds the next",
         "markdown": "A code review is a chain. The use of a room helps to set the number of people. The number of people sets how many exits you need. The exits decide where the walls can go. If an early link changes, every link after it may change too.\n\nSo start with the facts that feed the most answers, and leave the details that nothing else depends on until the end."
       },
       {
@@ -40,11 +40,11 @@
         "markdown": "Question 3 is easy to skip, because these facts come from the landlord or an architect. Yet sprinklers change many later limits, such as how far people may walk before they have a choice of two ways. \"The building has sprinklers\" is not enough. Ask which floors and rooms they cover, and which standard they follow. Then ask whether the code requires them for your use."
       },
       {
-        "heading": "Use the sketch while it is still cheap",
+        "heading": "Answer questions 1 to 4 in schematic design",
         "markdown": "Questions 1 to 4 belong in schematic design, the early phase, because they can move walls. Also check anything costly in question 5, such as fire-rated glass. Smaller details can wait for the next phase.\n\nIf something is unclear, ask for a [[preliminary-review]]. Bring your research and your own proposal. Write down what was agreed, and ask the [[code-official]] to confirm it."
       },
       {
-        "heading": "When something changes, go back to its link",
+        "heading": "When something changes, find the first question it touches",
         "markdown": "A late change does not mean that you must start over. Find the first question that it touches. Redo that answer, then check each one after it. Leave the earlier answers alone."
       }
     ],
@@ -114,14 +114,14 @@
       ],
       "trap": "Choosing an answer because it is important. Finishes matter, but nothing depends on them, so they are seldom the first step.",
       "memorize": "The order: rules, use and people, building, exits, rated walls, then toilets and finishes. Accessibility goes with every step.",
-      "lookUp": "Everything with a number. The order itself is not in the supplied code text. Learn it, so that you know which table to open next."
+      "lookUp": "Everything with a number. The order itself is not in the supplied code text, so learn it."
     },
     "takeaways": [
       "Answer the questions that feed other answers first.",
       "When something changes, go back to the first question that it touches, and work forward from there.",
       "Ask about disabilities at every step, not at the end."
     ],
-    "simpler": "Think of getting dressed for a trip. First you check where you are going. Then you check the weather. Then you choose shoes, and last of all the color of your scarf.\n\nIf you start with the scarf, you may find that you are going to the beach. The scarf was a nice choice, but it answered a question nobody needed yet.\n\nIf the weather changes, you do not cancel the trip. You go back to that point and change your shoes and your coat.\n\nA code review works like this. Ask first where you are and who is coming. Leave the scarf until the end.",
+    "simpler": "Think of getting dressed for a trip. First you check where you are going. Then you check the weather. Then you choose shoes, and last of all the color of your scarf.\n\nIf you start with the scarf, you may find that you are going to the beach.\n\nIf the weather changes, you do not cancel the trip. You go back to that point and change your shoes and your coat.\n\nA code review works like this. Ask first where you are and who is coming. Leave the scarf until the end.",
     "another": {
       "situation": "An insurance broker's suite was reviewed on the basis that the whole building has sprinklers. The plan is nearly finished. Then a report shows that the sprinklers never covered this wing. The owner will not add them. A partner says, \"We must begin again from zero.\"",
       "steps": [
@@ -146,7 +146,7 @@
           "why": "Some corridor walls and finishes need more protection where there are no sprinklers."
         }
       ],
-      "result": "You do not start from zero, and you do not carry on as if nothing had happened. You restart at question 3 and keep the first two answers."
+      "result": "You restart at question 3 and keep the first two answers."
     },
     "checkQuestionIds": [
       "SC-5101",

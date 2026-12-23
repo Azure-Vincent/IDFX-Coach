@@ -19,10 +19,6 @@
     ],
     "explain": [
       {
-        "heading": "Think of a piano",
-        "markdown": "You find a good used piano. Before you pay, you ask some plain questions. Will it go up the stairs? Is there room to sit and play? Can the floor hold it? Is the wall too close to the heater?\n\nEvery large, heavy or powered item needs the same questions. Ask them while the plan is still easy to change."
-      },
-      {
         "heading": "1. Can it get there?",
         "markdown": "Follow the route from the truck to the room. Measure every door, turn, stair and elevator. Use the packed size, and add the height of the cart that carries it. Find the smallest opening, because it decides. Check the elevator's weight limit too. Flat pieces can be carried on edge, so compare their two smaller sizes with the door. In a leased building, ask about delivery hours and the freight elevator."
       },
@@ -39,8 +35,8 @@
         "markdown": "Read the maker's data sheet. It lists the power, data, water, drain, fresh air and heat that the item needs or gives off. Send it to the engineers, so that the services are in the drawings before the walls close."
       },
       {
-        "heading": "Check early, and check again",
-        "markdown": "The answers can change the plan, the budget or the choice of item. Do the four checks before the client falls in love with the item. Repeat them if the model changes, because a new model can have a new size, weight or plug."
+        "heading": "Check early, and again if the model changes",
+        "markdown": "Make these four checks for every large, heavy or powered item, while the plan is still easy to change. The answers can change the plan, the budget or the choice of item. Repeat the checks if the model changes, because a new model can have a new size, weight or plug."
       }
     ],
     "picture": {

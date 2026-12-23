@@ -140,7 +140,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Take the ratings one at a time and look for the line that belongs to each. Four of the five are there. No line runs between the workshop and the meeting room, so the \"near\" rating got lost. The five bubbles are all joined to something, which makes the gap easy to miss. Only a check pair by pair finds it.",
+    "explanation": "Take the ratings one at a time and look for the line that belongs to each. The five bubbles are all joined to something, which makes the gap easy to miss.",
     "usesCodeValue": false,
     "sources": [
       {

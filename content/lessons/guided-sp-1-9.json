@@ -24,11 +24,11 @@
     ],
     "explain": [
       {
-        "heading": "A quick plan with one job",
-        "markdown": "Before you buy a sofa, you might put tape on the floor to see if it fits. You do not care about the color of the tape.\n\nA [[test-fit]] is that tape for a whole office. It shows the rooms, the main paths and the key furniture on a real floor. It answers one question: can this program work here? It is often drawn before the client signs a lease, while the client can still walk away."
+        "heading": "A test fit shows whether the program can work",
+        "markdown": "Before you buy a sofa, you might put tape on the floor to see if it fits.\n\nA [[test-fit]] is that tape for a whole office. It shows the rooms, the main paths and the key furniture on a real floor. It answers one question: can this program work here? It is often drawn before the client signs a lease, while the client can still walk away."
       },
       {
-        "heading": "Write the questions first",
+        "heading": "Agree on the questions before the drawings",
         "markdown": "Agree on the [[decision-criteria]] before anyone sees a drawing. If you write them afterward, people choose questions that help the plan they already like.\n\nSplit the list in two:\n\n- **Must:** the plan fails without it. Examples are the number of desks, a legal way out and an accessible route.\n- **Want:** more is better. Examples are daylight, short walks and room to grow."
       },
       {
@@ -36,11 +36,11 @@
         "markdown": "A must is answered with yes or no. One \"no\" stops the plan until you repair it. Extra daylight cannot make up for a missing way out.\n\nThen score the wants. Give each a weight that shows how much it matters. Agree in advance what earns a 1 and what earns a 5. Multiply the score by the weight, and add.\n\nUse things you can count where possible: desks near a window, or feet from the entrance. \"Feels open\" is hard to compare."
       },
       {
-        "heading": "Read the result with care",
-        "markdown": "The total starts a conversation. It does not end it. Look at three things:\n\n- Is the gap large, or only a point or two?\n- Would the winner change if one weight changed?\n- Can the weak point of one plan be fixed with an idea from the other?\n\nA flaw in the layout can often be repaired. A flaw in the building, such as no windows, usually cannot."
+        "heading": "Look past the total score",
+        "markdown": "The total does not settle the choice. Look at three things:\n\n- Is the gap large, or only a point or two?\n- Would the winner change if one weight changed?\n- Can the weak point of one plan be fixed with an idea from the other?\n\nA flaw in the layout can often be repaired. A flaw in the building, such as no windows, usually cannot."
       },
       {
-        "heading": "Report it fairly",
+        "heading": "Report both plans fairly",
         "markdown": "Show both plans at the same scale, with the same furniture sizes and the same table. Say what each one does badly. Then make a recommendation and give the reason. The client decides."
       }
     ],
@@ -133,7 +133,7 @@
           "why": "No layout can add floor area. The long walk to the store can be fixed."
         }
       ],
-      "result": "The board learns that the long walk can be repaired, but the lack of space to grow cannot. That is the real question about this lease. One plan gave a yes or a no. A comparison gave a reason."
+      "result": "The board learns that the long walk can be repaired, but the lack of space to grow cannot."
     },
     "checkQuestionIds": [
       "SP-4901",

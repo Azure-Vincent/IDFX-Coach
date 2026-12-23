@@ -23,23 +23,23 @@
     ],
     "explain": [
       {
-        "heading": "Read the ceiling first",
-        "markdown": "People measure a room against their own bodies. A ceiling near head height makes a space seem small and close. A high one makes it seem large and more public. Even a modest change in height can mark out a place or lead people in a direction.\n\nWe also compare one space with the last one. A tall hall can seem taller when you enter it through a low space. So you can make a room feel larger by treating what comes before it.\n\nKeep the limits in mind. In the 2021 International Building Code (IBC), ceilings along the way out must be at least 7 feet 6 inches high, with some exceptions."
+        "heading": "Read the ceiling height first",
+        "markdown": "People measure a room against their own bodies. A ceiling near head height makes a space seem small and close. A high one makes it seem large and more public. Even a modest change in height can mark out a place or lead people in a direction.\n\nWe also compare one space with the last one. A tall hall can seem taller when you enter it through a low space. So you can make a room feel larger by treating what comes before it.\n\nIn the 2021 International Building Code (IBC), ceilings along the way out must be at least 7 feet 6 inches high, with some exceptions."
       },
       {
-        "heading": "Then read the edges",
+        "heading": "Edges create enclosure",
         "markdown": "Walls, screens, tall seats and level changes all create [[enclosure]]. It is a matter of degree. A half-height bookcase marks an edge, but it does not stop sound.\n\nPeople like to claim a place and to choose how close others come. With a solid back and a clear edge, a seat is often easier to claim. A chair in the middle of a wide floor has neither. But too much enclosure can feel confining, so think about how long people stay, and whether they came to meet others."
       },
       {
-        "heading": "Then read the light",
+        "heading": "Direct and indirect light feel different",
         "markdown": "Light can shape a space as well as show it.\n\n- **Direct light** makes highlights and shadows, and it can make a space look smaller or more intimate. Shield it: give the lamp a shade or cover that hides the bulb.\n- **Indirect light** bounces off a surface first. It is soft and relaxed, but dull if it is the only light."
       },
       {
-        "heading": "Use color and texture to adjust",
+        "heading": "Color and texture adjust the apparent size",
         "markdown": "These change how large a space *seems*. They do not change its size.\n\n- Light, cool colors open a space up. Dark, warm ones close it in.\n- A dark ceiling seems lower, and a light one seems higher.\n- Put a deep, warm color on the far wall, and a long room seems shorter.\n- Heavy texture makes surfaces seem closer.\n\nThese are tendencies, not laws. People from different places and backgrounds respond in different ways."
       },
       {
-        "heading": "Make the signals agree",
+        "heading": "Make height, light, color and sound agree",
         "markdown": "Each sense tells people what sort of place this is. If a quiet reading corner has a flashing sign above it, the signals conflict. So ask what people should do there. Then set height, edges, light, color and sound to give the same message."
       }
     ],
@@ -76,7 +76,7 @@
           "why": "A place that looks calm but echoes would send two different messages."
         }
       ],
-      "result": "The corridor keeps its length and its width. It now reads as a short walk with two places to pause. You changed the ceiling, the light and the sound, so that they all say one thing."
+      "result": "The corridor keeps its length and its width. It now reads as a short walk with two places to pause."
     },
     "tryIt": {
       "problem": "A mushroom growers' cooperative has a tasting nook at one end of a large hall. The hall has a 16-foot ceiling and bright, even light. A gallery, which is a raised walkway, runs along one side wall, and its underside is 9 feet above the floor. The nook stands in the open, far from that wall, with four chairs and a table. Visitors taste standing up and leave in two minutes. The growers want them to sit and talk for twenty minutes. The nook is not on the way out.\n\nA member suggests painting the hall ceiling white. Would that help? Name three changes that would, one each for the height, the edges and the light.",
@@ -103,7 +103,7 @@
       ],
       "trap": "Changing the furniture when the height, the edges or the light is the cause.",
       "memorize": "What height, edges, light, color and texture each tend to do, and in which direction.",
-      "lookUp": "The minimum ceiling height along the way out, in IBC Section 1003.2. It is in the chapter on the way out, which the code calls means of egress. Read its exceptions too. How a space feels is not in the code text."
+      "lookUp": "The minimum ceiling height along the way out, in IBC Section 1003.2. It is in the chapter on the way out, which the code calls means of egress. Read its exceptions too."
     },
     "takeaways": [
       "Read a space in order: height, edges, light. Then look at the furniture.",

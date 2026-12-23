@@ -22,7 +22,7 @@
     "explain": [
       {
         "heading": "Step 1: Read what the client needs",
-        "markdown": "To make one long table from several small ones, you first ask how many people are coming. Only then do you choose which tables to push together.\n\nWalls work the same way. Before you look at any wall, write down the need:\n\n- the area, in square feet\n- the least width or length, if there is one\n- the links, such as a window or an entrance\n- the rooms that must stay as they are"
+        "markdown": "Before you look at any wall, write down the need:\n\n- the area, in square feet\n- the least width or length, if there is one\n- the links, such as a window or an entrance\n- the rooms that must stay as they are"
       },
       {
         "heading": "Step 2: Read the key",
@@ -37,7 +37,7 @@
         "markdown": "Mark the fewest walls that give the space. Each extra wall costs money, makes waste and takes away a room that someone may use. On many drawings, dashed lines mark walls to be removed. Here, thick black dashes mean a fire-rated wall that stays, so read the key."
       },
       {
-        "heading": "Step 5: Test the result",
+        "heading": "Step 5: Test the new room and its neighbors",
         "markdown": "**The new room.** Enough area can still be the wrong shape. A room of 10 by 50 feet has 500 square feet, but a circle of chairs 16 feet wide will not fit. In an L-shaped room, check the largest rectangle, not only the total. Try each rectangle that fits: one across both rooms, using the smaller depth, and one in the deeper room alone. For example, a room 10 wide and 20 deep joins one 10 wide and 12 deep. Across both: 20 × 12 = 240. Deeper room alone: 10 × 20 = 200. Keep 240.\n\n**The rooms around it.** Does each one still have a door? Can people reach it, and leave it, without crossing someone's private room? The 2021 International Building Code (IBC) does not allow a way out through a room that can be locked against the people leaving. Do people who work there all day still have daylight?\n\nLast, have an architect or engineer confirm every wall before anyone cuts."
       }
     ],
@@ -63,7 +63,7 @@
         },
         {
           "do": "Wall 3: computer room 30 × 9 = 270, homework room 30 × 9 = 270. Together 540 square feet.",
-          "why": "The need is 560. It is only 20 short, but short is short."
+          "why": "The need is 560, so this is 20 short."
         },
         {
           "do": "Wall 1: study room 24 × 12 = 288, magazine room 24 × 14 = 336. Together 624 square feet.",
@@ -107,7 +107,7 @@
       ],
       "trap": "Choosing the pair of rooms with the largest total. It may cross a wall that must stay, be too narrow, or cut off the room next door.",
       "memorize": "The five steps: need, key, rooms, walls, test.",
-      "lookUp": "Nothing here needs a code table. Take room sizes and wall types from the plan and its key, and take limits from the question."
+      "lookUp": "Take room sizes and wall types from the plan and its key, and take limits from the question."
     },
     "takeaways": [
       "Work out which rooms must join before you choose a wall.",

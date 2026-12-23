@@ -255,7 +255,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "With sprinklers throughout, the limit for a mercantile use is 250 feet. Add the parts of each walk. Only the walk from point C is longer, at 277 feet.",
+    "explanation": "With sprinklers throughout, the limit for a mercantile use is 250 feet. Add the parts of each walk.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -299,7 +299,7 @@
       "rounding": "a whole number",
       "tolerance": 0
     },
-    "explanation": "Doors use 0.2 inches per person: 380 × 0.2 = 76 inches. The smaller factor of 0.15 would give 57, but it needs a voice alarm as well as sprinklers.",
+    "explanation": "Doors use 0.2 inches per person. The smaller factor of 0.15 would give 57, but it needs a voice alarm as well as sprinklers.",
     "usesCodeValue": true,
     "codeRefs": [
       {

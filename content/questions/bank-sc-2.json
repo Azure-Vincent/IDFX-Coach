@@ -898,7 +898,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Safety information should reach people through more than one sense, and it has to reach them where they are. Compare the signals with the real situation: asleep, in a closed room, without hearing aids. Vibration and light in the room fit that situation, while corridor signals do not.",
+    "explanation": "Safety information should reach people through more than one sense, and it has to reach them where they are. Compare the signals with the real situation: asleep, in a closed room, without hearing aids.",
     "sources": [
       {
         "id": "WEB",
@@ -1010,7 +1010,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Remove a hazard when you can, and warn about it only when you cannot. A single step is easy to miss, and it excludes people who cannot climb it. Because the floor is being rebuilt, the level change can go, and the sense of a separate place can come from light, finishes and furniture.",
+    "explanation": "Remove a hazard when you can, and warn about it only when you cannot. A single step is easy to miss, and it excludes people who cannot climb it.",
     "sources": [
       {
         "id": "WEB",
@@ -1133,7 +1133,7 @@
         "window": "1"
       }
     },
-    "explanation": "Name the question first, then choose the document. The building code covers use, exits and where accessibility is required. ICC A117.1 covers how accessible elements are laid out. The plumbing code sets fixture counts, and the residential code covers houses. Knowing the split saves time in any search.",
+    "explanation": "Name the question first, then choose the document. The building code covers use, exits and where accessibility is required. ICC A117.1 covers how accessible elements are laid out. The plumbing code sets fixture counts, and the residential code covers houses.",
     "sources": [
       {
         "id": "CG",

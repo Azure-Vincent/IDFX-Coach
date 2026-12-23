@@ -22,11 +22,11 @@
     ],
     "explain": [
       {
-        "heading": "Read past the front of the box",
-        "markdown": "A cereal box says \"wholesome\". You turn it over to see how much sugar it contains. Do the same with building products. \"Green\", \"eco\" and \"natural\" sound good, but they measure nothing.\n\nAsk three questions of every claim: **What was measured? Which part of the product's life does it cover? Who checked it?**"
+        "heading": "Ask three questions of every claim",
+        "markdown": "\"Green\", \"eco\" and \"natural\" sound good, but they measure nothing.\n\nSo ask: **What was measured? Which part of the product's life does it cover? Who checked it?**"
       },
       {
-        "heading": "One issue or many",
+        "heading": "Some labels cover one issue, others cover many",
         "markdown": "A product affects the world when it is made, moved, used and thrown away. Some labels look at one issue or one stage. Each is a [[single-attribute-label]]. Others look at many issues across the whole life. Each is a [[multi-attribute-label]].\n\nNeither kind is better in general. If the goal is clean indoor air, a strong label for that one issue may be what you need. If the goal is a lower impact overall, one issue is not enough."
       },
       {
@@ -75,7 +75,7 @@
           "why": "The forest label does not cover the finish, and people will breathe near these shelves."
         }
       ],
-      "result": "Recommend B, once the certificate names this wood. Then ask what the oil gives off, because the label does not cover it. If the charity's goal had been clean air, C would have been the one to look at first."
+      "result": "Recommend B, once the certificate names this wood. Then ask what the oil gives off. If the charity's goal had been clean air, C would have been the one to look at first."
     },
     "tryIt": {
       "problem": "A veterans' counseling office wants to replace its carpet. Its written goal is: \"Keep old material out of the trash, and buy products made from used material.\" Three carpets suit the wear, the price and the fire rules:\n\n- X: \"Kind to the Planet\" seal, designed by the maker\n- Y: independent certificate for low emissions\n- Z: independent certificate for 70% recycled content; the maker takes back old carpet and recycles it\n\nThe manager prefers Y, because \"it has a real certificate\". Which one do you recommend, and what do you tell the manager?",
@@ -110,7 +110,7 @@
       "Start from the project's goal. Then look for the claim that answers it.",
       "The best green label does not replace checks for wear, fire and cost."
     ],
-    "simpler": "A friend says a restaurant is \"great\". Great for what? The food, the price, the view? And who says so: a guest, or the owner's brother?\n\nTreat a green claim the same way. First find out what it praises. One claim praises the air. Another praises the recycled material inside. A third praises the forest. They are all nice, but they are not the same.\n\nThen find out who is speaking. The company that sells the product wants you to like it. Someone from outside, with a test report, has less reason to flatter.\n\nLast, think about what you wanted in the first place. If you wanted a view, good food does not help.",
+    "simpler": "A friend says a restaurant is \"great\". Great for what? The food, the price, the view? And who says so: a guest, or the owner's brother?\n\nTreat a green claim the same way. First find out what it praises. One claim praises the air. Another praises the recycled material inside. A third praises the forest.\n\nThen find out who is speaking. The company that sells the product wants you to like it. Someone from outside, with a test report, has less reason to flatter.\n\nLast, think about what you wanted in the first place. If you wanted a view, good food does not help.",
     "another": {
       "situation": "A surfboard hire shop wants floor tile with \"high recycled content\". Tile M is \"made with up to 90% recycled glass\". Tile N has an independent certificate: 55% recycled content, all from bottles that people had used. Both suit wet, sandy feet. Which is the better evidence?",
       "steps": [

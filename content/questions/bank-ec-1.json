@@ -365,7 +365,7 @@
       "rounding": "Enter a whole number of degrees.",
       "tolerance": 0
     },
-    "explanation": "Elevation names on drawings follow plan north, so they can mislead anyone studying the sun. Turning the building 50 degrees clockwise turns every wall by the same amount. The wall called south really faces 230 degrees, which is southwest. It takes low afternoon sun, a finding that matters for artwork that fades.",
+    "explanation": "Elevation names on drawings follow plan north, so they can mislead anyone studying the sun. Turning the building 50 degrees clockwise turns every wall by the same amount. The wall called south takes low afternoon sun, a finding that matters for artwork that fades.",
     "steps": [
       "On the drawings, the south elevation faces 180 degrees clockwise from plan north",
       "Plan north itself points to a true bearing of 50 degrees",
@@ -495,7 +495,7 @@
         "bikes": "4"
       }
     },
-    "explanation": "Trace each arrival from the vehicle to the door. The best site plan keeps the routes apart: children step out on the building side, staff and trucks have their own entries, and bicycles are sheltered where someone can watch them. The angled spaces look convenient, but everyone who parks there has to cross the drive.",
+    "explanation": "Trace each arrival from the vehicle to the door. The best site plan keeps the routes apart: children step out on the building side, staff and trucks have their own entries, and bicycles are sheltered where someone can watch them.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -833,7 +833,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The records show a repeated hazard, so the basement should hold only things that can get wet. The charts cannot be replaced, and the second-floor room is just as dark. Barriers and pumps can fail. Federal flood guidance for historic buildings suggests higher floors, upper shelves or off-site storage for valuable collections. With a dry room free upstairs, a basement shelf is the weaker choice.",
+    "explanation": "The records show a repeated hazard, so the basement should hold only things that can get wet. The charts cannot be replaced, and the second-floor room is just as dark. Federal flood guidance for historic buildings suggests higher floors, upper shelves or off-site storage for valuable collections.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -886,7 +886,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Age alone does not decide what matters in a historic building. Later work can gain importance of its own, and here the nomination says that it has. The 1954 lobby should be kept. An 1891 lobby would also be guesswork, because no evidence shows what it looked like.",
+    "explanation": "Age alone does not decide what matters in a historic building. Later work can gain importance of its own, and here the nomination says that it has. An 1891 lobby would also be guesswork, because no evidence shows what it looked like.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1230,7 +1230,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Being close to transit helps only when service runs at the hours people travel. The first shift is well served, but the evening shift ends after the last train. The client needs parking or another way home for that shift before the staff parking is dropped.",
+    "explanation": "Being close to transit helps only when service runs at the hours people travel. The client needs parking or another way home for the evening shift before the staff parking is dropped.",
     "usesCodeValue": false,
     "sources": [
       {

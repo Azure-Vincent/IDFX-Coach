@@ -292,7 +292,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "Neighbors on the wheel make an analogous scheme, which looks related. Blue-green, blue and blue-violet lie side by side. The other three colors would add contrast.",
+    "explanation": "Neighbors on the wheel make an analogous scheme, which looks related. Blue-green, blue and blue-violet lie side by side.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -414,7 +414,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "This joins two ideas. Emphasis needs a quiet background, and one hue can still give strong contrast. Turn value and chroma, and leave the hue alone.",
+    "explanation": "Emphasis needs a quiet background, and one hue can still give strong contrast. Turn value and chroma, and leave the hue alone.",
     "usesCodeValue": false,
     "sources": [
       {

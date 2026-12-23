@@ -34,7 +34,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Ask what the sign does. It can name a place, point the way, explain something or state a rule. Only one of these four points the way.",
+    "explanation": "Ask what the sign does. It can name a place, point the way, explain something or state a rule.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -301,7 +301,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "A directional sign belongs at the decision point. The words on this sign are right, but its place is wrong. A larger copy of a late sign is still late.",
+    "explanation": "A directional sign belongs at the decision point. The words on this sign are right, but its place is wrong.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -362,7 +362,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Two ideas meet here. A direct route is the first tool of wayfinding. Universal design gives the same information in more than one way. Signs that must be accessible are still checked against the ADA and the adopted code.",
+    "explanation": "A direct route is the first tool of wayfinding. Universal design gives the same information in more than one way. Signs that must be accessible are still checked against the ADA and the adopted code.",
     "usesCodeValue": false,
     "sources": [
       {

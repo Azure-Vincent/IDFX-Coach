@@ -147,7 +147,7 @@
         "store": "1"
       }
     },
-    "explanation": "Start with the needs that leave only one choice. The visitors' way ends at room 3, so the front desk goes there. Of the two rooms on the quiet side, only room 4 is left for audio. That leaves room 2 as the only free room with the view. The supply store takes the noisy, windy corner, which costs it nothing.",
+    "explanation": "Start with the needs that leave only one choice. The visitors' way ends at room 3, so the front desk goes there. Of the two rooms on the quiet side, only room 4 is left for audio. That leaves room 2 as the only free room with the view.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -213,7 +213,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Take the lines one at a time and look for each in the plan. A line can ask for a door, ask for sight only, or forbid a shared wall, so two rooms that touch are not always right. Plan 3 has the four doors, the window without a door, and a booth that shares no wall with waiting or repair.",
+    "explanation": "Take the lines one at a time and look for each in the plan. A line can ask for a door, ask for sight only, or forbid a shared wall, so two rooms that touch are not always right.",
     "usesCodeValue": false,
     "sources": [
       {

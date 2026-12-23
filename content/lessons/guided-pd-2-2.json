@@ -22,15 +22,15 @@
     ],
     "explain": [
       {
-        "heading": "Two sets of questions",
+        "heading": "Market and context",
         "markdown": "Before you design, look outward. One set of questions is about people and business. The other is about the place.\n\nA [[market-analysis]] studies the likely customers, their needs and the competition for them. [[contextual-influences|Contextual influences]] are conditions around the project that the design must respond to."
       },
       {
-        "heading": "Study the market",
+        "heading": "Four questions about the market",
         "markdown": "Ask four things:\n\n1. **Who might come?** Look at [[demographics]], which are facts about a population, such as age, income and household size. Public figures and local records can supply them.\n2. **How do they differ?** Split them into groups with similar needs. Each group is a [[market-segment]]. Commuters want speed. Students may want a low price.\n3. **Who serves them now?** List the competitors, and note what they do well.\n4. **What is missing?** A gap can be a chance. It can also mean that few people want the thing. Check the demand before you plan for it. Of 1,000 households, 50 percent may have students, and 20 percent of those may want the thing: 1,000 × 0.5 × 0.2 = 100.\n\nThis helps the designer because each group uses space in its own way. It affects the size of rooms, the opening hours and what people see first."
       },
       {
-        "heading": "Study the context",
+        "heading": "Five kinds of context",
         "markdown": "- **The building:** structure, windows, noise, what must stay.\n- **The site and climate:** street, sun, rain, snow, mud.\n- **The rules:** codes, lease, historic protection, and zoning, which controls what a site may be used for.\n- **Culture and customs:** how people greet each other, queue, eat or seek privacy.\n- **The organization:** how it makes decisions, and how it is likely to grow.\n\nBe careful with culture. General ideas about a group can be wrong for the people in front of you, so ask them."
       },
       {
@@ -97,7 +97,7 @@
       "A gap is a chance only if there is demand.",
       "Ask \"So what?\" after every finding."
     ],
-    "simpler": "You are going to sell lemonade. First you look around. Who walks by? Children from the pool, and joggers. The children want something sweet. The joggers want something fast and cold. Is anyone else selling drinks? Yes, but only until noon.\n\nThen you look at the place. The sun burns on one side of the street. On the other side there is a tree.\n\nNow you can decide. Stand under the tree, start at noon and fill small cups in advance for the joggers. You did not guess. You looked at the people and at the place, and each fact changed something you did.\n\nAn interior starts with the same two looks around.",
+    "simpler": "You are going to sell lemonade. First you look around. Who walks by? Children from the pool, and joggers. The children want something sweet. The joggers want something fast and cold. Is anyone else selling drinks? Yes, but only until noon.\n\nThen you look at the place. The sun burns on one side of the street. On the other side there is a tree.\n\nNow you can decide. Stand under the tree, start at noon and fill small cups in advance for the joggers. Each fact changed something you did.\n\nAn interior starts with the same two looks around.",
     "another": {
       "situation": "A co-op that sells crop insurance rents a ground floor. Above it are the practice room and the storage room of a dance school. Farmers come mainly in two busy months, often straight from the field. The co-op asks for one open office \"like the modern ones in the city\", with talks about claims held at the desks. What do you advise?",
       "steps": [

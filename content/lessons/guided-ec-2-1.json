@@ -22,23 +22,23 @@
     ],
     "explain": [
       {
-        "heading": "Start with what will not move",
+        "heading": "What must stay: structure, stairs and shafts",
         "markdown": "Before you place furniture in a room, you look for the doors and the radiator. A building works the same way.\n\n**Columns** are the posts that hold the building up. **Beams** are the large level pieces that rest on them. **Joists** are smaller level pieces, set in rows, that carry a floor or roof. A [[bearing-wall]] also carries weight from above.\n\nLeave all of these in place in your first plan. An opening in a bearing wall needs a structural engineer, and it costs a lot. Plan around stairs, elevator shafts and the ways out too.\n\nIn tall buildings, the walls around the elevators and stairs are nearly always part of the structure."
       },
       {
-        "heading": "Then find what costs a lot",
+        "heading": "What costs a lot to move: pipes and ducts",
         "markdown": "Some things can move, but the price is high. Waste water runs downhill in sloped pipes. The farther away a sink is, the more height the slope needs, and there may be no room for it. So put sinks and toilets close to the pipes that are there. Ducts and heavy equipment are similar."
       },
       {
-        "heading": "What is left is flexible",
+        "heading": "What can often go: walls that only divide space",
         "markdown": "A [[nonbearing-partition]] only divides space. It is often built of **studs**, which are thin upright posts inside a light wall. It can often go, and so can loose furniture and many ceilings. Two warnings:\n\n- You cannot always tell a bearing wall by looking. In houses, stud walls can carry weight too. If beams or joists end on a wall, suspect it. If you are not sure, ask an architect or a structural engineer.\n- A wall that carries nothing may still be there to slow a fire. The lesson “What the building is made of” explains this.\n\nFloors have limits too. Packed shelves or heavy machines need an engineer's check."
       },
       {
-        "heading": "Some things stay because they matter",
+        "heading": "Keep the rooms that carry a building's history",
         "markdown": "In a historic building, a [[primary-space]] tells the building's story. It is often a public or richly finished room, such as a lobby or a grand hall. You could remove its walls, but you should keep it. Plain rooms, such as storerooms, can usually change more. State and local rules may apply, so ask early."
       },
       {
-        "heading": "Look outside as well",
+        "heading": "The neighborhood shapes the plan too",
         "markdown": "The people, the neighborhood and the local culture also shape a good plan. So do nearby buildings. These are [[contextual-influences]]. A quiet street, a farm town and a university district ask for different entrances, hours and materials."
       }
     ],
@@ -107,7 +107,7 @@
       ],
       "trap": "Calling a wall flexible because it is short or thin. What rests on it matters, not its size.",
       "memorize": "The three groups, and who to ask. Structure goes to the structural engineer. Historic rooms go to a preservation specialist and the state or local office.",
-      "lookUp": "Nothing needs looking up here. On a drawing, follow the beams and joists to the place where they end. That is where the support is."
+      "lookUp": "On a drawing, follow the beams and joists to the place where they end. That is where the support is."
     },
     "takeaways": [
       "Sort first: what stays, what is costly to move, what can go.",
@@ -139,7 +139,7 @@
           "why": "The rules differ from place to place, and early advice saves redrawing."
         }
       ],
-      "result": "Nothing about the structure forced this answer. The courtroom stays whole because of what it means, and the quiet street shapes where the loud rooms go."
+      "result": "The courtroom stays whole because of what it means, and the quiet street shapes where the loud rooms go."
     },
     "checkQuestionIds": [
       "EC-5101",

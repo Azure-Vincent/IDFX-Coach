@@ -23,8 +23,8 @@
     ],
     "explain": [
       {
-        "heading": "No one is average",
-        "markdown": "If a shoe store sold only the average size, most people would leave without shoes. Rooms and furniture have the same problem.\n\nThe physical, mental and social traits of people that affect how they use a place are called [[human-factors]]. This lesson takes the body first, and then the mind."
+        "heading": "An average size fits few people",
+        "markdown": "If a shoe store sold only the average size, most people would leave without shoes. Rooms and furniture have the same problem.\n\nThe physical, mental and social traits of people that affect how they use a place are called [[human-factors]]."
       },
       {
         "heading": "Fit the body: who has the most difficulty?",
@@ -35,7 +35,7 @@
         "markdown": "People also need the right distance from one another. The study of this distance is called [[proxemics]]. Friends sit close. Strangers leave a gap. In an elevator, they spread out to the corners. The comfortable distance changes with the situation and with the culture.\n\nPeople also like to claim a place and control who enters it. This is [[territoriality]]. A photo on a desk or a coat on a chair says \"mine\". A low shelf or a step up or down can mark a group's area without a wall.\n\nWhen people cannot keep their distance or their place, they feel crowded, even in a large room."
       },
       {
-        "heading": "Give people a choice",
+        "heading": "Offer different kinds of places",
         "markdown": "Many people like to sit with a wall behind them and a view of the door. Not everyone does, and moods change. So offer different places: open and sheltered, single and in groups."
       }
     ],
@@ -99,7 +99,7 @@
       ],
       "trap": "Choosing the average. It sounds fair, but a reach set at the average is too high for about half of the people.",
       "memorize": "Reach: smallest. Clear space: largest. Shared: adjustable. Know the difference between anthropometrics (measurements) and ergonomics (fitting the task).",
-      "lookUp": "Do not try to learn body measurements by heart. Reach limits for accessibility come from the accessibility standard, not from this lesson."
+      "lookUp": "Reach limits for accessibility, in the accessibility standard. Do not try to learn body measurements by heart."
     },
     "takeaways": [
       "Ask who would fail first: the shortest for reach, the largest for clear space.",

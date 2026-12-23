@@ -19,8 +19,8 @@
     ],
     "explain": [
       {
-        "heading": "A map of friendships",
-        "markdown": "Imagine drawing a group of friends as circles. Thick lines join close friends, and thin lines join people who sometimes meet. The drawing says a lot about the group and nothing about where anyone lives.\n\nA [[bubble-diagram]] does the same for spaces. Each space is a loose shape, and lines show the links. It holds the same facts as the [[adjacency-matrix]], but you can see the whole pattern at once."
+        "heading": "What a bubble diagram shows",
+        "markdown": "In a [[bubble-diagram]], each space is a loose shape, and lines show the links. It holds the same facts as the [[adjacency-matrix]], but you can see the whole pattern at once."
       },
       {
         "heading": "How to draw one",
@@ -31,8 +31,8 @@
         "markdown": "The first version is often a tangle. Move the bubbles, but keep the lines. Look for lines that cross. Two routes that cross on paper may become two routes that cross on the floor, such as dirty dishes and guests.\n\nTry several versions. If a crossing never goes away, you have found a real conflict, and it is early enough to deal with it."
       },
       {
-        "heading": "What it does not tell you",
-        "markdown": "A bubble at the top of the page is not a room on the north side. Two bubbles that touch are not two rooms with a shared wall. Walls, doors and corridors are not there yet.\n\nSome designers draw bubbles roughly to size when they move toward a plan. That is useful, but then the key must say so. Unless it does, read size as meaning nothing.\n\nYou arrange bubbles so that the links are easy to read. The arrangement is a hint for the plan, not a promise."
+        "heading": "What the diagram does not tell you",
+        "markdown": "A bubble at the top of the page is not a room on the north side. You arrange bubbles so that the links are easy to read. Two bubbles that touch are not two rooms with a shared wall. Walls, doors and corridors are not there yet.\n\nSome designers draw bubbles roughly to size when they move toward a plan. That is useful, but then the key must say so. Unless it does, read size as meaning nothing."
       },
       {
         "heading": "Check it, then agree on it",
@@ -99,7 +99,7 @@
       ],
       "trap": "Reading the diagram as a small floor plan. Position, size and touching edges mean nothing unless the key says so.",
       "memorize": "What the diagram shows: links and how strong they are. What it leaves out: size, shape, walls and position.",
-      "lookUp": "Nothing to look up. Read the key first, then compare one line at a time."
+      "lookUp": "The key of the diagram. Read it first, then compare one line at a time."
     },
     "takeaways": [
       "A bubble diagram shows links and how strong they are, not size or position.",
@@ -127,7 +127,7 @@
           "why": "Both routes start at one door. The diagram cannot solve that, but it brings up the question."
         }
       ],
-      "result": "The second diagram shows every rating, and one open question: the shared entrance. You ask the client whether the teams can be given different arrival times or need a second door. It took you ten minutes to find this. On a finished plan it would have meant moving walls."
+      "result": "The second diagram shows every rating, and one open question: the shared entrance. You ask the client whether the teams can be given different arrival times or need a second door. Found on a finished plan, this would have meant moving walls."
     },
     "checkQuestionIds": [
       "PR-5201",

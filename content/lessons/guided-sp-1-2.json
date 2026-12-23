@@ -6,7 +6,7 @@
     "task": "SP.1",
     "title": "Work with the structure",
     "minutes": 8,
-    "why": "A billiard club signs a lease on a big, bright floor. The first tables go in, and at two of them nobody can swing a cue, because a column stands behind the player. The structure of a building shapes the plan long before anyone picks a finish.",
+    "why": "A billiard club signs a lease on a big, bright floor. The first tables go in, and at two of them nobody can swing a cue, because a column stands behind the player.",
     "bigIdea": "Let the building's columns and floor strength help decide where rooms go, because you cannot plan them away.",
     "newTerms": [
       "structural-bay",
@@ -25,15 +25,15 @@
     ],
     "explain": [
       {
-        "heading": "Two kinds of support",
+        "heading": "Columns or bearing walls carry the weight",
         "markdown": "Look at a table. Four legs hold it up, and you can put your knees anywhere between them. Now think of a bookcase. Its side panels hold it up, so you cannot take one away.\n\nBuildings work in both ways. In a frame, columns carry the weight, and most inside walls carry none. In other buildings, a [[bearing-wall]] carries weight. You can often move an inside wall that carries nothing. A bearing wall stays unless an engineer designs a change."
       },
       {
-        "heading": "Read the bay",
+        "heading": "Compare your largest room with the bay",
         "markdown": "The area between neighboring columns is a [[structural-bay]]. If columns stand 30 feet apart one way and 25 feet the other, the bay is 30 by 25 feet.\n\nWide bays give you more freedom. In small bays, large rooms are hard to place. Compare your biggest room with the bay early:\n\n- If the room fits inside a bay, it can be free of columns.\n- If only one side is longer than a bay, let that side run along a row of columns. Fit the shorter side between two rows.\n- If it is larger than the bay in both directions, at least one column will be hard to avoid. Look for another place, or plan the room around the column."
       },
       {
-        "heading": "Make the column useful",
+        "heading": "Line up walls and counters with the columns",
         "markdown": "A column alone in a path is a nuisance. A column in a wall, at the end of a counter or between two booths is hardly noticed. So try walls on the column lines first.\n\nDo not strip the covering from a column without checking. It may be protecting the structure from fire."
       },
       {
@@ -41,12 +41,12 @@
         "markdown": "People, furniture, books and equipment make up the [[live-load]] on a floor. A floor is designed for a certain amount per square foot.\n\nRows of full shelves, safes, and dense file storage can be too much for an ordinary office floor. Some buildings have a stronger area near the core. Heavy storage often suits that place, because it has no need for daylight."
       },
       {
-        "heading": "Know when to call the engineer",
+        "heading": "When to call the engineer",
         "markdown": "You can spot the problem. You do not approve the answer. Send a structural engineer the weight, size and position of heavy items. Do the same before anyone cuts a floor or changes a bearing wall."
       }
     ],
     "picture": {
-      "caption": "The same suite, twice. The columns are in the same places. Only the walls have moved.",
+      "caption": "The same suite, twice. Only the walls have moved.",
       "exhibit": {
         "file": "exhibits/guided-sp12-grid-fit.svg",
         "width": 700,
@@ -105,7 +105,7 @@
         "\"FIRST\" with a wall to be removed: find out whether it carries weight.",
         "\"weight,\" \"crack\" or \"remove the wall\": a structural engineer should be part of the answer."
       ],
-      "trap": "Doing the load sum and then approving the item yourself. The sum tells you that a question exists. The engineer gives the answer.",
+      "trap": "Doing the load sum and then approving the item yourself. The engineer gives the answer.",
       "memorize": "Load on each square foot = weight ÷ area of the base. Columns belong in walls, counters and booths, not in paths.",
       "lookUp": "Look for the bay size, the weight and the floor capacity in the stem or the drawing. You do not need to remember capacities."
     },
@@ -114,7 +114,7 @@
       "Line up walls, counters and booths with the columns.",
       "Flag heavy items and bearing walls, then let a structural engineer decide."
     ],
-    "simpler": "Picture setting up a room for a party in a barn with posts. You do not wish the posts away. You put the dance floor in the widest gap between them. You push the food table up against a post, so nobody bumps into it. The posts were there first, and the party fits around them.\n\nThen a friend brings a very heavy piano. The barn has an old wooden floor. You do not guess. You ask someone who understands the floor whether it will hold, and where.\n\nThat is the whole lesson: use the gaps, lean things on the posts, and ask about the heavy piece.",
+    "simpler": "Picture setting up a room for a party in a barn with posts. You do not wish the posts away. You put the dance floor in the widest gap between them. You push the food table up against a post, so nobody bumps into it.\n\nThen a friend brings a very heavy piano. The barn has an old wooden floor. You do not guess. You ask someone who understands the floor whether it will hold, and where.",
     "another": {
       "situation": "A juice bar takes a ground-floor corner shop, 24 feet wide. One column stands 9 feet inside the entrance, right where the line of customers would form. The owner wants it removed. The landlord's engineer has said no, because it carries the floors above. The counter still needs a place, and people must be able to pass the line. What do you do with the column?",
       "steps": [
@@ -135,7 +135,7 @@
           "why": "A clever counter is no help if people cannot get past the line."
         }
       ],
-      "result": "The column marks the end of the counter and carries the menu board. The line runs along one side, and the path to the seats stays open on the other. The structure did not change. The counter did."
+      "result": "The column marks the end of the counter and carries the menu board. The line runs along one side, and the path to the seats stays open on the other."
     },
     "checkQuestionIds": [
       "SP-4201",

@@ -190,7 +190,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Test a stack in three ways: public access, required relationships and the capacity of each floor. A total that fits the building is not enough. Here only one option passes all three tests.",
+    "explanation": "Test a stack in three ways: public access, required relationships and the capacity of each floor. A total that fits the building is not enough.",
     "sources": [
       {
         "id": "WEB",

@@ -360,7 +360,7 @@
         "noise": "4"
       }
     },
-    "explanation": "Ask what passes between the two spaces. Visitors walk, so the first link is about people. Blankets are carried, so the second is about things. Papers on a screen are information, and that pair may be far apart. The saw in the workshop sends only noise, which is a reason to keep two spaces apart.",
+    "explanation": "Ask what passes between the two spaces: people, things, information or noise. Papers on a screen are information, and that pair may be far apart.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -460,7 +460,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "Count the 1s for each space, along its row and down its column. The bike room has three: with the dispatch desk, the parcel room and the showers. The dispatch desk and the parcel room have two each, the showers one and the lounge none. The space with the most strong links is the hardest to place later, so begin with it.",
+    "explanation": "Count the 1s for each space, along its row and down its column. The bike room has three: with the dispatch desk, the parcel room and the showers. The space with the most strong links is the hardest to place later, so begin with it.",
     "usesCodeValue": false,
     "sources": [
       {

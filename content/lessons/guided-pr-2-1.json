@@ -19,12 +19,8 @@
     ],
     "explain": [
       {
-        "heading": "Seat the guests before the party",
-        "markdown": "When you plan a wedding dinner, you go through the guests in pairs. These two must sit together. Those two must not. Most pairs do not matter.\n\nAn [[adjacency-matrix]] does this for rooms. It is a grid that rates every pair of spaces: how close they need to be. Every pair gets a look, so none is forgotten."
-      },
-      {
-        "heading": "Set up the grid",
-        "markdown": "Write the spaces down the side and again across the top. Each pair meets in one cell. You need only half of the grid, because \"desk and store\" is the same pair as \"store and desk\".\n\nFive spaces make 5 x 4 ÷ 2 = 10 pairs. Ten spaces make 45. So with a large program, begin with departments and not with every closet."
+        "heading": "Set up an adjacency matrix",
+        "markdown": "An [[adjacency-matrix]] is a grid that rates every pair of spaces: how close they need to be. Every pair gets a look, so none is forgotten.\n\nWrite the spaces down the side and again across the top. Each pair meets in one cell. You need only half of the grid, because \"desk and store\" is the same pair as \"store and desk\".\n\nFive spaces make 5 x 4 ÷ 2 = 10 pairs. Ten spaces make 45. So with a large program, begin with departments and not with every closet."
       },
       {
         "heading": "Give each pair a rating and a reason",
@@ -35,7 +31,7 @@
         "markdown": "People tend to call every link important. But a plan cannot put everything next to everything. If most cells say \"must\", the matrix tells you nothing.\n\nSo test each one: what goes wrong if these two are apart? \"We are used to it\" is worth a talk, but it is not yet a \"must\"."
       },
       {
-        "heading": "Check it and read it",
+        "heading": "Confirm the ratings, then find the hardest space",
         "markdown": "Fill in the grid with the people who do the work, then ask the client to confirm it. Next, count. The space with the most \"must\" ratings is the hardest to place later, so place it first. Look for conflicts, too, such as a room that must be near two rooms that must stay apart."
       }
     ],
@@ -101,7 +97,7 @@
       ],
       "trap": "Giving a strong rating because two groups like each other or have the same manager. Ask what moves between them.",
       "memorize": "Pairs = spaces x (spaces - 1) ÷ 2. The three things that link spaces: people, things and information.",
-      "lookUp": "No code is needed. Read the key of the matrix first, because each one uses its own numbers, letters or symbols."
+      "lookUp": "The key of the matrix. Read it first, because each one uses its own numbers, letters or symbols."
     },
     "takeaways": [
       "Rate every pair, and write the reason beside the rating.",

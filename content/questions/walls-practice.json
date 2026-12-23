@@ -137,7 +137,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "When every wall may come out, the question is only about area. Find the area of each room, write the sum for each pair of neighbors, and compare every sum with the need. Do not stop at the first pair or at a pair that looks big enough. Rooms A and B fall 20 square feet short. Rooms C and D pass, and only one wall comes out. Keeping the other walls saves cost and waste. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "When every wall may come out, the question is only about area. Find the area of each room, write the sum for each pair of neighbors, and compare every sum with the need. Do not stop at the first pair or at a pair that looks big enough. Rooms C and D pass, and only one wall comes out. Keeping the other walls saves cost and waste. An architect or engineer still confirms the wall before demolition.",
     "steps": [
       "Room A: 18 x 20 = 360 sq ft. Room B: 16 x 20 = 320 sq ft. Room C: 14 x 20 = 280 sq ft. Room D: 22 x 20 = 440 sq ft.",
       "A + B = 680 sq ft, too small.",
@@ -476,7 +476,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "Turn the request into a short checklist: area, kitchen, window. Then test every wall against all three points, and drop it at the first failure. Three pairs have enough area. Rooms 2 and 5 and Rooms 4 and 5 lie away from the kitchen, so food would have to cross other rooms. Rooms 3 and 4 pass all three tests. Room 3 touches the kitchen, and both rooms face the street. Marking the fixed things on the plan first, here the kitchen and the windows, makes this quick. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "Turn the request into a short checklist: area, kitchen, window. Then test every wall against all three points, and drop it at the first failure. Three pairs have enough area. Rooms 2 and 5 and Rooms 4 and 5 lie away from the kitchen, so food would have to cross other rooms. Rooms 3 and 4 pass all three tests. Marking the fixed things on the plan first, here the kitchen and the windows, makes this quick. An architect or engineer still confirms the wall before demolition.",
     "steps": [
       "Rooms 1 + 2: 288 + 360 = 648 sq ft. Too small, and no window.",
       "Rooms 1 + 4: 288 + 320 = 608 sq ft. Too small.",
@@ -709,7 +709,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "After the area check, test the rooms that you did not join. Put a finger on the entrance and trace the way to each one. Two pairs have the same area, 378 square feet, so the doors decide. Room 3 has only one door, and it opens into Room 2. If Rooms 1 and 2 become the director's office, everyone who needs Room 3 must walk through it. If Rooms 3 and 4 join, Rooms 1 and 2 keep their own doors to the work area. A private office that may be locked cannot be the only way out of another room. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "After the area check, test the rooms that you did not join. Put a finger on the entrance and trace the way to each one. Two pairs have the same area, 378 square feet, so the doors decide. Room 3 has only one door, and it opens into Room 2. A private office that may be locked cannot be the only way out of another room. An architect or engineer still confirms the wall before demolition.",
     "steps": [
       "Rooms 1 + 2: 15 x 14 = 210 and 12 x 14 = 168. Together: 378 sq ft.",
       "Rooms 2 + 3: 168 and 11 x 14 = 154. Together: 322 sq ft, too small.",
@@ -781,7 +781,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Four needs are hidden in the text: area, window, closed off from the main dining room, passage kept separate. Write them down, then try to fail each option. Every option here reaches 640 square feet, so area alone does not help. Rooms A and B have no window, since the next building stands against that side. Joining A and C takes in the middle of the passage. Joining C and D with the main dining room breaks the need for a closed room. Rooms C, D and E pass all four tests. You need all three, because C and D have only 468 square feet, and so do D and E. An architect or engineer still confirms the walls before demolition.",
+    "explanation": "Four needs are hidden in the text: area, window, closed off from the main dining room, passage kept separate. Write them down, then try to fail each option. Every option here reaches 640 square feet, so area alone does not help. Rooms A and B have no window, since the next building stands against that side. Rooms C, D and E pass all four tests. You need all three, because C and D have only 468 square feet, and so do D and E. An architect or engineer still confirms the walls before demolition.",
     "steps": [
       "Walls 1 and 2: main dining + C + D = 360 + 252 + 216 = 828 sq ft. Not closed off from the main dining room.",
       "Walls 2 and 3: C + D + E = 252 + 216 + 252 = 720 sq ft. All four needs are met.",
@@ -915,7 +915,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Work backward from the people. The 600 square feet of usable floor is the net area. The room must be larger, because the paths need floor too. Paths take 25% of the whole room, so divide the net area by 0.75. Do not add 25% to 600. That gives 750, and A and B would seem large enough. With a target of 800, no pair of rooms works unless a pipe wall or a bearing wall is opened. So look for three rooms. D, E and F reach 1,020 square feet through walls that only divide space. An architect or engineer still confirms the walls before demolition.",
+    "explanation": "Work backward from the people. The 600 square feet of usable floor is the net area. The room must be larger, because the paths need floor too. Paths take 25% of the whole room, so divide the net area by 0.75. Do not add 25% to 600. That gives 750, and A and B would seem large enough. With a target of 800, no pair of rooms works unless a pipe wall or a bearing wall is opened. So look for three rooms. An architect or engineer still confirms the walls before demolition.",
     "steps": [
       "Usable floor needed: 24 people x 25 sq ft = 600 sq ft.",
       "Whole room needed: 600 / 0.75 = 800 sq ft.",

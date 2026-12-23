@@ -34,7 +34,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "A criterion comes from a goal, can be checked, and does not name the answer. Only the line about two customers does all three.",
+    "explanation": "A criterion comes from a goal, can be checked, and does not name the answer.",
     "usesCodeValue": false,
     "sources": [
       {

@@ -205,7 +205,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "A good line in an inventory can be checked by someone else and says when it was true. \"Badly lit\" is an opinion, and it was formed at noon, hours before the shop opens. Write what was seen, and look again in the evening. The other lines can be checked by anyone and hold at any hour.",
+    "explanation": "A good line in an inventory can be checked by someone else and says when it was true. \"Badly lit\" is an opinion, and it was formed at noon, hours before the shop opens. Write what was seen, and look again in the evening.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -288,7 +288,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "Check each side twice: what can people hear from 9 am to 3 pm, and what can they see? The pond is the prettiest feature, but the yard behind it is loud until 1 pm. The rose garden is quiet, but the fence hides it from the window. The brick wall is quiet and dull. The small courtyard sounds modest, yet it is the only side that passes both checks.",
+    "explanation": "Check each side twice: what can people hear from 9 am to 3 pm, and what can they see? The pond is the prettiest feature, but the yard behind it is loud until 1 pm. The small courtyard sounds modest, yet it is the only side that passes both checks.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -406,7 +406,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Look at two effects of a location: how people travel, and how much must be built new. The empty bank does well on both. Members can come by tram, and the building, streets and pipes are there already. The barn saves a building but adds a car trip for every member. The new buildings use more land and materials, and a big parking lot sends dirty rainwater into streams.",
+    "explanation": "Look at two effects of a location: how people travel, and how much must be built new. The empty bank does well on both. Members can come by tram, and the building, streets and pipes are there already. The new buildings use more land and materials, and a big parking lot sends dirty rainwater into streams.",
     "usesCodeValue": false,
     "sources": [
       {

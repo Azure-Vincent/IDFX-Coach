@@ -137,7 +137,7 @@
     "answer": {
       "targetId": "E"
     },
-    "explanation": "Rooms 6 and 7 give 22 × 14 + 20 × 14 = 308 + 280 = 588 square feet, and the wall between them only divides space. Rooms 5 and 6 (560) and Rooms 3 and 4 (576) are also large enough, but one wall has pipes and the other is a bearing wall. Rooms 1 and 2 (504) and Rooms 2 and 3 (540) fall short. Rooms 1 to 5 keep their own doors. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "Rooms 6 and 7 give 22 × 14 + 20 × 14 = 308 + 280 = 588 square feet, and the wall between them only divides space. Rooms 1 to 5 keep their own doors. An architect or engineer still confirms the wall before demolition.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -218,7 +218,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Rooms 2 and 3 give the smallest total of the four choices, 308 + 220 = 528 square feet. But the new room is 24 feet by 22 feet, so the circle fits. Rooms 5 and 6 give 672 square feet and Rooms 4 and 5 give 608, but both joined rooms are only 16 feet deep. Wall 1 has pipes in it. Once the area is enough, extra area cannot make up for the wrong shape. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "Rooms 2 and 3 give the smallest total of the four choices, 308 + 220 = 528 square feet. But the new room is 24 feet by 22 feet, so the circle fits. Once the area is enough, extra area cannot make up for the wrong shape. An architect or engineer still confirms the wall before demolition.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -273,7 +273,7 @@
       "rounding": "Enter a whole number of square feet.",
       "tolerance": 0
     },
-    "explanation": "Room 2 is only 16 feet deep, and Room 1 is 24 feet deep, so the joined room is L-shaped. A mat across both rooms can be 18 + 14 = 32 feet long, but only 16 feet deep: 512 square feet. A mat in Room 1 alone is 18 × 24 = 432 square feet, which is smaller. The total floor area, 432 + 224 = 656 square feet, is the wrong answer because no single rectangle can cover it.",
+    "explanation": "Room 2 is only 16 feet deep, and Room 1 is 24 feet deep, so the joined room is L-shaped. The total floor area, 432 + 224 = 656 square feet, is the wrong answer because no single rectangle can cover it.",
     "steps": [
       "Across both rooms: 18 + 14 = 32 feet long. The depth is limited by Room 2: 16 feet.",
       "32 × 16 = 512 square feet.",
@@ -346,7 +346,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "No two neighboring rooms reach 700 square feet, so three must join. Walls 2 and 3 join Rooms 2, 3 and 4: 288 + 252 + 180 = 720 square feet, with windows along the top. Walls 4 and 5 give more area, but on the side without windows. People who do close work all day should have the window side. Walls 1 and 2 cross a bearing wall, and walls 1 and 3 leave two separate rooms. An architect or engineer still confirms both walls before demolition.",
+    "explanation": "No two neighboring rooms reach 700 square feet, so three must join. Walls 2 and 3 join Rooms 2, 3 and 4: 288 + 252 + 180 = 720 square feet, with windows along the top. Walls 4 and 5 give more area, but on the side without windows. People who do close work all day should have the window side. An architect or engineer still confirms both walls before demolition.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -427,7 +427,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Wall 1 gives 352 + 308 = 660 square feet and only divides space, so it looks right. But the only door of Records opens into Room 1. Staff would walk through the exam room all day. Wall 4 joins Rooms 5 and 6: 320 + 288 = 608 square feet, enough, and Records keeps its path through Room 1. Wall 2 is a bearing wall. Wall 3 gives only 192 + 320 = 512 square feet. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "Wall 1 gives 352 + 308 = 660 square feet and only divides space, so it looks right. But the only door of Records opens into Room 1. Staff would walk through the exam room all day. Wall 4 joins Rooms 5 and 6: 320 + 288 = 608 square feet, enough, and Records keeps its path through Room 1. Wall 3 gives only 192 + 320 = 512 square feet. An architect or engineer still confirms the wall before demolition.",
     "usesCodeValue": false,
     "sources": [
       {

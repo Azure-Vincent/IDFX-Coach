@@ -23,8 +23,8 @@
         "markdown": "The person who hires you may never sit in the chairs you choose. A **user** is anyone who uses the place: staff, visitors, cleaners, people who deliver. Make a list before you ask anyone anything. Then ask who is missing from it, because the missing people cannot complain until the doors open."
       },
       {
-        "heading": "Look in three ways",
-        "markdown": "Each way shows something the others miss.\n\n- **Who they are.** [[demographics|Demographics]] are facts about a group, such as how many people there are, how old they are and where they live. They come from records, and they tell you what to ask about. They never tell you what one person is like.\n- **What they say.** Interviews and questionnaires show goals, wishes and worries. But people forget, and they may tell you the official rule.\n- **What they do.** Watching and counting show real habits. But a habit does not explain itself. People may stack boxes in a corridor because they like it there, or because the store is full."
+        "heading": "Compare who they are, what they say and what they do",
+        "markdown": "Each of these three views shows something the others miss.\n\n- **Who they are.** [[demographics|Demographics]] are facts about a group, such as how many people there are, how old they are and where they live. They come from records, and they tell you what to ask about. They never tell you what one person is like.\n- **What they say.** Interviews and questionnaires show goals, wishes and worries. But people forget, and they may tell you the official rule.\n- **What they do.** Watching and counting show real habits. But a habit does not explain itself. People may stack boxes in a corridor because they like it there, or because the store is full."
       },
       {
         "heading": "When the answers disagree, ask why",
@@ -86,7 +86,7 @@
       ],
       "trap": "Acting on the first strong opinion, often the opinion of the person who pays. Another trap is to take demographic facts as a description of each person.",
       "memorize": "Three views: who they are, what they say, what they do. When they disagree, ask why before you design.",
-      "lookUp": "Nothing to look up. Check whether the facts describe the future users, and not only the people who live or work nearby."
+      "lookUp": "Check whether the facts describe the future users, and not only the people who live or work nearby."
     },
     "takeaways": [
       "List every kind of user first, and look for the group nobody has mentioned.",
@@ -114,7 +114,7 @@
           "why": "People who only want to pick up paper must stand in the same line."
         }
       ],
-      "result": "You do not add two machines. You propose to move one of them to a small room on another corridor. Paper and staplers go outside the line, clear of the corridor. You also ask the principal whether the building could open earlier. The teachers were right about the line. They were wrong about the cause, and it took a count, a question and a look at the room to show it."
+      "result": "You do not add two machines. You propose to move one of them to a small room on another corridor. Paper and staplers go outside the line, clear of the corridor. You also ask the principal whether the building could open earlier. The teachers were right about the line and wrong about the cause."
     },
     "checkQuestionIds": [
       "PR-6101",

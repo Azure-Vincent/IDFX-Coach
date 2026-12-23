@@ -34,7 +34,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Nobody can see asbestos in a ceiling. A trained person takes a small sample with the right protection, and a laboratory tests it. The date helps you to suspect the ceiling, but it proves nothing. Taking a sample yourself could release fibers.",
+    "explanation": "Nobody can see asbestos in a ceiling. A trained person takes a small sample with the right protection, and a laboratory tests it.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -145,7 +145,7 @@
         "radon": "gas"
       }
     },
-    "explanation": "Match the material with the hazard. Pipe wrap is a known place for asbestos. Paint this old may contain lead. Fluorescent lights from 1950 to 1979 may hold PCBs in the ballast, the part that controls the lamp. The playroom shows nothing at all, but it is below street level, and radon gives no sign. Each one is only a suspicion until it is tested.",
+    "explanation": "Match the material with the hazard. Fluorescent lights from 1950 to 1979 may hold PCBs in the ballast, the part that controls the lamp. The playroom shows nothing at all, but it is below street level, and radon gives no sign. Each one is only a suspicion until it is tested.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -215,7 +215,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The tiles are in good condition, and a floating floor does not disturb them. That makes it a sound and cheaper choice. The record matters, because the next owner may want to take the floor up. Sanding or buffing would release fibers. Trained removal is allowed but costs more, and here nothing makes it necessary.",
+    "explanation": "The tiles are in good condition, and a floating floor does not disturb them. That makes it a sound and cheaper choice. The record matters, because the next owner may want to take the floor up. Trained removal is allowed but costs more, and here nothing makes it necessary.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -303,7 +303,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "Ask two questions at each place. Is it a suspect? Will the work disturb it? The textured ceiling is suspect, and new lights will be cut into it, so both answers are yes. The floor tile is suspect, but the loose rug leaves it alone. The pipe wrap is suspect, but its box stays closed. The glass cabinet is new and stands free, so rolling it out disturbs nothing old.",
+    "explanation": "Ask two questions at each place. Is it a suspect? Will the work disturb it? The textured ceiling is suspect, and new lights will be cut into it, so both answers are yes.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -419,7 +419,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "One coating raises two questions. It is old and sprayed on, so it may contain asbestos, and scraping would set fibers free. It may also be the fire protection of the beam, and in Type IIA the frame needs a rating. A clean test settles only the first question, and the architect's answer settles only the second. So nobody scrapes until both are answered.",
+    "explanation": "One coating raises two questions. It is old and sprayed on, so it may contain asbestos, and scraping would set fibers free. It may also be the fire protection of the beam, and in Type IIA the frame needs a rating. A clean test settles only the first question, and the architect's answer settles only the second.",
     "usesCodeValue": true,
     "codeRefs": [
       {

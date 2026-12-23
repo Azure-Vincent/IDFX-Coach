@@ -123,7 +123,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "For each decision, ask who has the most difficulty. With the hook rail it is the short students, but the rail was set for the tallest one. Lower the rail to the reach of the shortest students. The gap and the aisle are set by the largest people, and the shared lamp adjusts.",
+    "explanation": "For each decision, ask who has the most difficulty. With the hook rail it is the short students, but the rail was set for the tallest one. Lower the rail to the reach of the shortest students.",
     "usesCodeValue": false,
     "sources": [
       {

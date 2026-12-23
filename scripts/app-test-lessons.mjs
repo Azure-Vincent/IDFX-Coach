@@ -58,10 +58,10 @@ await run('Lesson test', async () => {
   await word.click(); assert.ok(await tip.isVisible(), 'a click or tap shows it'); await page.locator('h1').click(); await tip.waitFor({ state: 'hidden' })
   assert.ok(await word.evaluate(e => document.getElementById(e.getAttribute('aria-describedby')).textContent.length > 20), 'screen readers get it')
 
-  await button('Explain it more simply').click(); await page.getByRole('heading', { name: 'In simpler terms' }).waitFor()
-  await button('Show another example').click(); await page.getByRole('heading', { name: 'Another example' }).waitFor()
+  await button('Explain it more simply').click(); await button('Hide the simpler version').waitFor()
+  await button('Show another example').click(); await button('Hide the other example').waitFor()
   for (let i = 1; i <= lesson.tryIt.hints.length; i++) { await button(`Show hint ${i} of`).click(); await page.getByText(`Hint ${i}.`).waitFor() }
-  await button('Show the full solution').click(); await page.getByRole('heading', { name: 'Solution' }).waitFor()
+  await button('Show the full solution').click(); await page.getByText('Answer:').waitFor()
   await button('Still confused').click(); await button('Clear the flag').waitFor(); await page.getByText('Go back to').first().waitFor()
   await page.locator('h1').click(); await audit('lesson opened'); await full('lesson-opened')
 

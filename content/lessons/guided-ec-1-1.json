@@ -15,11 +15,11 @@
     "prerequisites": [],
     "explain": [
       {
-        "heading": "Two jobs, in this order",
+        "heading": "Record facts first, then judge",
         "markdown": "Think of a doctor who takes notes before naming the illness. You do the same with a place.\n\nFirst you make a [[site-inventory]]: a record of what is there. Then you do the **analysis**: you decide what each fact means for this client. If you judge too early, you stop looking, and you miss the fact that changes the plan.\n\nThis matters for interiors too. The street, the neighbors and the building all reach into the rooms."
       },
       {
-        "heading": "What to write down",
+        "heading": "Four groups of facts",
         "markdown": "Work through four groups, so that nothing is forgotten.\n\n- **Getting there:** the entrance, sidewalks, bus and rail stops, parking, and the way in for deliveries.\n- **Comfort:** sun, wind, noise and views on each side. Add the hours, because a street can be loud at noon and quiet at night. Note which windows have a good view and which face a wall.\n- **The building:** its size, columns, windows, ceilings, pipes and wiring, and their condition.\n- **The past and the rules:** earlier uses, any historic listing, and what the city allows. The lesson “Is this use allowed here?” covers the rules."
       },
       {
@@ -27,11 +27,11 @@
         "markdown": "The **building type** is the kind of use a building was designed for, such as a school, a hotel or a factory. It tells you what to expect inside. Factories often have large open floors and high ceilings. Schools often have wide corridors with classrooms along them, and hotels have many small rooms.\n\nIt is only a first guess. Later owners may have changed everything, so check it on your visit."
       },
       {
-        "heading": "Ask what happened here before",
+        "heading": "Past uses: history and pollution",
         "markdown": "History matters in two ways. The building may have historic parts that should be kept. And an earlier use may have left pollution in the ground or the walls.\n\nYou cannot see pollution by walking around. When the past use raises doubt, tell the client to ask for an [[environmental-site-assessment]]. Specialists study the site's history and visit it first. If needed, they then test samples."
       },
       {
-        "heading": "The effects run both ways",
+        "heading": "The project affects the place too",
         "markdown": "The place acts on the project through noise, heat or flooding. The project also acts on the place. This is its **environmental impact**. A big parking lot sends dirty rainwater into nearby streams. A site near transit lets people drive less. Reusing a building where streets and pipes already exist avoids building new ones.\n\nSo the location is a design choice too. Raise it while the client can still compare sites."
       }
     ],
@@ -72,7 +72,7 @@
           "why": "Forty years of machine work may have left pollution. Only specialists can find out."
         }
       ],
-      "result": "Counseling goes west, groups can go north, and the entrance stays south. The client asks the owner for an environmental site assessment before signing. The same list of facts gave a different answer for each room."
+      "result": "Counseling goes west, groups can go north, and the entrance stays south. The client asks the owner for an environmental site assessment before signing."
     },
     "tryIt": {
       "problem": "A model railway museum is looking at a former post office. A teammate hands you these notes from one visit, on a Tuesday at 10 am:\n\n- The front door is six steps above the sidewalk.\n- The back room is horrible.\n- The bus stops one block away.\n- About one car a minute passes in the street.\n- Until 1955, a dry cleaner stood on this lot.\n\nThe museum will open on weekends only. Which note is not a fact, and how would you fix it? Which fact was recorded at the wrong time for this client? Which fact must the client hear about before signing, and what should they ask for?",
@@ -98,15 +98,15 @@
         "A label such as mill, school or hotel: what was it built for?"
       ],
       "trap": "Choosing a design answer, such as thicker glass, when the question asks what to do first. You cannot solve a noise that nobody has measured or timed.",
-      "memorize": "Inventory is facts. Analysis is meaning. Know the four groups of facts, and that a site's past can matter as much as its present.",
-      "lookUp": "Local facts like these are not something to memorize. Read every note and every hour on the drawing before you look at the choices."
+      "memorize": "Inventory is facts. Analysis is meaning. Know the four groups of facts.",
+      "lookUp": ""
     },
     "takeaways": [
       "Record facts first, with the hours. Then decide what each fact means for this client.",
       "Check four groups: getting there, comfort, the building, and the past and the rules.",
       "If a past use may have left pollution, raise it before the client commits."
     ],
-    "simpler": "Imagine you are choosing a spot for a tent. You could say, \"This looks nice,\" and start hammering. Or you could look around first.\n\nWhere is the path? Where does the wind come from? Is the ground wet? Did animals sleep here last night? You are only collecting answers so far.\n\nThen you think about your own trip. If you want to sleep late, morning sun is bad. If you want to be warm early, morning sun is good. The sun did not change. Your need did.\n\nA site works the same way. First collect. Then compare what you found with what this client needs.",
+    "simpler": "Imagine you are choosing a spot for a tent. You could say, \"This looks nice,\" and start hammering. Or you could look around first.\n\nWhere is the path? Where does the wind come from? Is the ground wet? Did animals sleep here last night? You are only collecting answers so far.\n\nThen you think about your own trip. If you want to sleep late, morning sun is bad. If you want to be warm early, morning sun is good.\n\nA site works the same way. First collect. Then compare what you found with what this client needs.",
     "another": {
       "situation": "A family is about to buy a narrow row house. A grandmother who uses a cane will live on the ground floor. She goes to bed at 8 pm. The family loved the house at noon on a sunny Saturday. What should you add to the notes?",
       "steps": [
@@ -127,7 +127,7 @@
           "why": "Each option now has a reason for it and a reason against it."
         }
       ],
-      "result": "There is no perfect side, and the notes show why. The family can choose between a noisy front room and a more expensive quiet one before they buy. At noon, they did not know there was a choice."
+      "result": "The family can choose between a noisy front room and a more expensive quiet one before they buy."
     },
     "checkQuestionIds": [
       "EC-4101",

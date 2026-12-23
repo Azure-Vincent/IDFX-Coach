@@ -9,7 +9,7 @@
    {"id": "d", "text": "Walls, shelves and counters all finished in the company's orange", "rationale": "Color helps people recognize the brand, but it says nothing about mending or buying less."}
   ],
   "answer": {"optionId": "b"},
-  "explanation": "A brand is more than its logo and colors. Find out what the client wants people to understand, then look for a layout or activity that shows it. Here the value is repair, so putting repair where everyone sees it does more than any graphic.",
+  "explanation": "A brand is more than its logo and colors. Find out what the client wants people to understand, then look for a layout or activity that shows it.",
   "usesCodeValue": false,
   "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 4, Establishing goals (preferred culture and branding)", "openedOn": "2026-12-22"}],
   "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
@@ -44,7 +44,7 @@
    ]
   },
   "answer": {"targetId": "A"},
-  "explanation": "Sort a brand standard into fixed rules and free choices, then check the drawing against the fixed rules only. The shelf crowds the logo. The designer can lower the shelf to restore the clear space or ask the brand manager to approve the departure in writing. The pendants and tile may look unusual, but they are the store's own choices.",
+  "explanation": "Sort a brand standard into fixed rules and free choices, then check the drawing against the fixed rules only. The designer can lower the shelf to restore the clear space or ask the brand manager to approve the departure in writing.",
   "usesCodeValue": false,
   "sources": [{"id": "WEB", "title": "Wayfinding Guidelines and Signage Standards for MHS Facilities", "edition": "17 November 2022", "page": "15", "url": "https://www.wbdg.org/FFC/DHA/wayfinding_guidelines_signage_stds_mhs_fac_17nov2022.pdf", "openedOn": "2026-12-22"}],
   "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
@@ -77,7 +77,7 @@
    {"id": "d", "text": "Scores rose after the three changes, and the effect of each one is unknown.", "rationale": "This reports what was seen and claims nothing about which change, if any, was the cause."}
   ],
   "answer": {"optionId": "d"},
-  "explanation": "When several things change at once, a before and after comparison cannot show which one mattered. To learn about lighting alone, the school would need to change only the lighting, or compare rooms that differ only in lighting. A designer's case study should not claim more than the data can show.",
+  "explanation": "When several things change at once, a before and after comparison cannot show which one mattered. To learn about lighting alone, the school would need to change only the lighting, or compare rooms that differ only in lighting.",
   "usesCodeValue": false,
   "sources": [{"id": "PPI", "title": "NCIDQ Interior Design Reference Manual", "edition": "7th ed.", "page": "ch. 1, Environmental Design Research and Evidence-Based Design", "openedOn": "2026-12-22"}],
   "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
@@ -110,7 +110,7 @@
    {"id": "d", "text": "Large shaded windows that look out on a planted garden", "rationale": "Daylight and a view of the outdoors are good for residents, and the shades let staff control glare."}
   ],
   "answer": {"optionId": "a"},
-  "explanation": "Two market sectors can share a warm, residential look and still need different finishes. In a nursing home, aging eyes and unsteady walking come first, so floors should be slip resistant and low in reflection. The seating groups, lamps and garden view carry over well.",
+  "explanation": "Two market sectors can share a warm, residential look and still need different finishes. In a nursing home, aging eyes and unsteady walking come first, so floors should be slip resistant and low in reflection.",
   "usesCodeValue": false,
   "sources": [{"id": "WEB", "title": "Nursing Home (WBDG)", "url": "https://www.wbdg.org/article/building-types/health-care-facilities/nursing-home", "openedOn": "2026-12-22"}],
   "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
@@ -223,7 +223,7 @@
    ]
   },
   "answer": {"targetId": "B"},
-  "explanation": "A respite space works when it is calm, linked to nature and easy to use without asking anyone. Check each room against every part of the request. Rooms B and D share the best outlook, but only B can be reached straight from the corridor at any time.",
+  "explanation": "A respite space works when it is calm, linked to nature and easy to use without asking anyone. Check each room against every part of the request.",
   "usesCodeValue": false,
   "sources": [{"id": "WEB", "title": "Buildings and health | GSA", "url": "https://www.gsa.gov/governmentwide-initiatives/federal-highperformance-buildings/highperformance-building-clearinghouse/health/buildings-and-health", "openedOn": "2026-12-22"}],
   "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}
@@ -276,7 +276,7 @@
    {"id": "d", "text": "Lockers with a numbered key waiting in the lock of each open door", "rationale": "An open door shows that the locker is free, and most people already know how a key works."}
   ],
   "answer": {"optionId": "d"},
-  "explanation": "Simple and intuitive use means that people can work something out whatever their language, experience or state of mind. The best choice needs no translation because it follows what people already expect. Added technology or more languages can still leave a tired guest with steps to learn.",
+  "explanation": "Simple and intuitive use means that people can work something out whatever their language, experience or state of mind. The best choice needs no translation because it follows what people already expect.",
   "usesCodeValue": false,
   "sources": [{"id": "WEB", "title": "The 7 Principles - Centre for Excellence in Universal Design", "page": "Principle 3", "url": "https://universaldesign.ie/about-universal-design/the-7-principles", "openedOn": "2026-12-22"}],
   "status": "verified", "verification": {"checkedOn": "2026-12-22", "resolvedIndependently": true, "note": "Blind answer matched; cited sources reopened and support the answer."}

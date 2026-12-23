@@ -76,7 +76,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "Read the key first, because the two kinds of circle do not count the same. Then test each row against what the plan shows. Room 4 has no window, no sink and no place near the entrance. What it has is quiet. Only the phone listeners have quiet as their single \"must have\". Daylight would be welcome for them, but the program does not need it.",
+    "explanation": "Read the key first, because the two kinds of circle do not count the same. Then test each row against what the plan shows. Room 4 has no window, no sink and no place near the entrance. What it has is quiet.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -323,7 +323,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "Take the doors one at a time. Name the two rooms that each door joins, then find the cell where they meet. Doors A, C, E and F sit on solid dots, and Door B is allowed. Door D joins the office and food prep, and that cell has a cross. The matrix has two other crosses, but no door on the plan joins those rooms.",
+    "explanation": "Take the doors one at a time. Name the two rooms that each door joins, then find the cell where they meet. Door D joins the office and food prep, and that cell has a cross.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -554,7 +554,7 @@
       "rounding": "Enter a whole number of inches.",
       "tolerance": 0
     },
-    "explanation": "Use the plan to pick the rows, and the schedule to read them. Only Doors 1, 3 and 4 are on the route, so the narrow Doors 2 and 5 do not matter. Then choose the right line. An open door and its frame take up part of the opening, so the cart passes through the clear width, not the width of the leaf. Door 4 has 39 inches clear, and the cart needs 44.",
+    "explanation": "Use the plan to pick the rows, and the schedule to read them. Only Doors 1, 3 and 4 are on the route, so the narrow Doors 2 and 5 do not matter. Then choose the right line. An open door and its frame take up part of the opening, so the cart passes through the clear width, not the width of the leaf.",
     "steps": [
       "Width needed: 38 + 3 + 3 = 44 in.",
       "Doors 1 and 3: 45 in. clear, enough.",
@@ -626,7 +626,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "In a square matrix, every pair has two cells, one on each side of the gray diagonal. They describe one relationship, so they must match. From the practice rooms' row, the lounge is 3, no link needed. From the lounge's row, the practice rooms are X, keep apart. The designer should not pick one, because \"no link\" would allow the two to stand side by side. A folded matrix has only one cell for each pair, so this mistake cannot happen there.",
+    "explanation": "In a square matrix, every pair has two cells, one on each side of the gray diagonal. They describe one relationship, so they must match. The designer should not pick one rating, because \"no link\" would allow the two spaces to stand side by side. A folded matrix has only one cell for each pair, so this mistake cannot happen there.",
     "usesCodeValue": false,
     "sources": [
       {

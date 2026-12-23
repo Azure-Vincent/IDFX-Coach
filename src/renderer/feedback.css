@@ -22,7 +22,6 @@
 
 /* Where it came from: there when wanted, quiet otherwise. */
 .origin{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);font-size:var(--t-small);color:var(--soft)}
-.origin h3{font-size:inherit;margin:0 0 var(--s1)}
 .origin ul,.origin p{margin-bottom:var(--s2)}
 .origin b,.origin .sources{color:var(--ink)}
 

@@ -124,7 +124,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Two clues lead to the answer. The legend tells you which symbol blows air into the room: the square with an X. The dashed outlines tell you what is below. Only item 3 is both a diffuser and above the right-hand table.",
+    "explanation": "Two clues lead to the answer. The legend tells you which symbol blows air into the room: the square with an X. The dashed outlines tell you what is below.",
     "usesCodeValue": false,
     "sources": [
       {

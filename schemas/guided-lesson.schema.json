@@ -231,12 +231,10 @@
           "minLength": 1
         },
         "memorize": {
-          "type": "string",
-          "minLength": 1
+          "type": "string"
         },
         "lookUp": {
-          "type": "string",
-          "minLength": 1
+          "type": "string"
         }
       }
     },

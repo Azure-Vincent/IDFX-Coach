@@ -1321,7 +1321,7 @@
   "answer": {
    "optionId": "a"
   },
-  "explanation": "Match each part of the layout to a problem in the evidence. Carts meeting head on calls for one direction. Turning back calls for a sequence that suits how people load a cart. Blocked aisles call for a separate route for stock. An arrangement that solves two of the three leaves the staff with a familiar problem.",
+  "explanation": "Match each part of the layout to a problem in the evidence. Carts meeting head on calls for one direction. Turning back calls for a sequence that suits how people load a cart. Blocked aisles call for a separate route for stock.",
   "usesCodeValue": false,
   "sources": [
    {

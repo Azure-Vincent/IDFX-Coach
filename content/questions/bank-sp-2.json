@@ -64,7 +64,7 @@
   "answer": {
    "targetId": "3"
   },
-  "explanation": "Two ways out protect people only if one incident cannot close both. That calls for distance between the doors, and each door must open onto a dependable route. Position 3 is the farthest from the existing door and opens straight into the corridor beside an exit.",
+  "explanation": "Two ways out protect people only if one incident cannot close both. That calls for distance between the doors, and each door must open onto a dependable route.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -337,7 +337,7 @@
   "answer": {
    "optionId": "b"
   },
-  "explanation": "A change inside one tenant's space can harm the way out for a neighbor. Today the photo studio's visitors can turn either way. Closing the loop leaves them in a dead end, where smoke can hide the way and force people to turn back. The through route has to survive in the new plan.",
+  "explanation": "A change inside one tenant's space can harm the way out for a neighbor. Today the photo studio's visitors can turn either way. Closing the loop leaves them in a dead end, where smoke can hide the way and force people to turn back.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -427,7 +427,7 @@
   "answer": {
    "targetId": "1"
   },
-  "explanation": "Beams and columns carry the joists, so a large opening should stay clear of them. Only outline 1 fits inside one bay, where it cuts just two joists. The other three each cut a beam, and one also takes in a column. The engineer still has to design support around the edges.",
+  "explanation": "Beams and columns carry the joists, so a large opening should stay clear of them. The engineer still has to design support around the edges.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -540,7 +540,7 @@
     "cafe": "C"
    }
   },
-  "explanation": "Match each use to what the building already does well. Column spacing sets the largest clear area, and the floor sets how much load a use can bring. Judo and the stretch class both need open floor, so they take the two spaces without columns. The weights go on the slab on soil, where racks can stand between the columns.",
+  "explanation": "Match each use to what the building already does well. Column spacing sets the largest clear area, and the floor sets how much load a use can bring.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -653,7 +653,7 @@
   "answer": {
    "optionId": "d"
   },
-  "explanation": "A building joint lets two structures move apart, together or past each other. Anything rigid that bridges it may crack, bind the joint or tear loose. The plan should keep partitions, fixed furniture and covering finishes off the joint, so the counter moves and the strip stays.",
+  "explanation": "A building joint lets two structures move apart, together or past each other. Anything rigid that bridges it may crack, bind the joint or tear loose. The plan should keep partitions, fixed furniture and covering finishes off the joint.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1177,7 +1177,7 @@
   "answer": {
    "optionId": "a"
   },
-  "explanation": "Universal design gives seated and standing people a clear line of sight to what matters, and it avoids setting anyone apart. A see-through guard along the whole edge opens the view at every eye height, so a group can stand or sit anywhere together.",
+  "explanation": "Universal design gives seated and standing people a clear line of sight to what matters, and it avoids setting anyone apart.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1328,7 +1328,7 @@
   "answer": {
    "optionId": "b"
   },
-  "explanation": "The infilled area is the weakest part of the floor, and packed paper is one of the heaviest things a school can store. The lounge brings only loose chairs and a few people, so it suits the infilled area. The archive goes to original floor away from the windows, and an engineer still checks it because dense storage may exceed what any upper floor was built to carry.",
+  "explanation": "The infilled area is the weakest part of the floor, and packed paper is one of the heaviest things a school can store. The archive goes to original floor away from the windows, and an engineer still checks it because dense storage may exceed what any upper floor was built to carry.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1389,7 +1389,7 @@
   "answer": {
    "optionId": "c"
   },
-  "explanation": "A second door helps only if people can reach it. Aisles made by furniture are part of the way out, so they must stay open when every chair is in use. Side aisles that run the length of the room connect each row to both doors without anyone moving a chair.",
+  "explanation": "A second door helps only if people can reach it. Aisles made by furniture are part of the way out, so they must stay open when every chair is in use.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1450,7 +1450,7 @@
   "answer": {
    "optionId": "a"
   },
-  "explanation": "People who read lips need light on the speaker's face and a clear view of it. When the bright window is behind the speaker, the face becomes a dark shape. Across from the windows, daylight falls on the face, and the whole group can look the same way.",
+  "explanation": "People who read lips need light on the speaker's face and a clear view of it. When the bright window is behind the speaker, the face becomes a dark shape.",
   "usesCodeValue": false,
   "sources": [
    {

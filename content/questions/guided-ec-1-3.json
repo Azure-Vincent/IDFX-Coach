@@ -153,7 +153,7 @@
         "drones": "ask"
       }
     },
-    "explanation": "Match what each business does with the words in the rules. The smoothie bar has \"bar\" in its name but serves no alcohol, so it is a snack counter. The wine cafe serves alcohol. Brake repair is vehicle repair. Nothing in the rules fits a drone racing hall, so guessing is risky. Ask the zoning office.",
+    "explanation": "Match what each business does with the words in the rules. The smoothie bar has \"bar\" in its name but serves no alcohol, so it is a snack counter. Nothing in the rules fits a drone racing hall, so guessing is risky. Ask the zoning office.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -359,7 +359,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Special approval can be refused, so the main risk is a lease for a space that cannot be used. The client should have the answer, or a way out of the lease, before being bound. Closing at 10 pm would remove the need for approval, but the lounge cannot live without the later hours. Signing and hoping leaves all the risk with the client.",
+    "explanation": "Special approval can be refused, so the main risk is a lease for a space that cannot be used. The client should have the answer, or a way out of the lease, before being bound.",
     "usesCodeValue": false,
     "sources": [
       {

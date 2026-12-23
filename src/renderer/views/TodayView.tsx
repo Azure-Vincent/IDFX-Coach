@@ -13,7 +13,6 @@ import './today.css'
 const show = (day: string, o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat(undefined, { ...o, timeZone: 'UTC' }).format(new Date(`${day}T00:00:00Z`))
 const short = (d: string) => show(d, { day: 'numeric', month: 'short' })
 const days = (n: number) => `${n} ${n === 1 ? 'day' : 'days'}`
-const time = (m: number) => { const h = Math.floor(m / 60), r = Math.round(m % 60); return [h && `${h} h`, (r || !h) && `${r} min`].filter(Boolean).join(' ') }
 /** Items of this week shown before the rest are folded away */
 const SHOWN = 6
 const percent = (n: number) => `${Math.round(n * 100)}%`
@@ -43,11 +42,11 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
   useEffect(() => { if (planned !== was.current) heading.current?.focus(); was.current = planned }, [planned])
 
   const kinds = { lesson: 'Lesson', practice: 'Practice', mock: 'Mock exam', review: 'Review' }
-  const item = (x: PlanItem, i: number) => <li key={i}><span className="minutes">{time(x.minutes)}</span> <span className="soft">{kinds[x.kind]}</span> <span>{
+  const item = (x: PlanItem, i: number) => <li key={i}><span className="soft">{kinds[x.kind]}</span> <span>{
     x.kind === 'lesson' ? <button className="link" onClick={() => go('lessons', x.lessonId)}>{x.title}</button>
       : x.kind === 'practice' ? x.name : x.kind === 'mock' ? <button className="link" onClick={() => go('mock')}>{data.exam.items.total} questions, {data.exam.minutes / 60} hours</button> : 'Mistakes, flashcards and weak spots'}</span></li>
   const list = (items: PlanItem[]) => <ul className="plan">{items.map(item)}</ul>
-  const week = (w: PlanWeek) => w.items.length ? list(w.items) : <p>Nothing planned. There is too little time left in this week for another item.</p>
+  const week = (w: PlanWeek) => w.items.length ? list(w.items) : <p>Nothing planned.</p>
   // A long week shows its first items. One or two more are not worth a click.
   const now = plan.status === 'ok' ? plan.weeks[0]! : undefined, cut = now && now.items.length > SHOWN + 2 ? SHOWN : Infinity
   // Page lists can run over three lines, so they sit together in one place instead of between the lessons.
@@ -62,9 +61,9 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
   const later = !diagnostic && ready.firstAnswers >= DIAGNOSTIC
   const offer = (diagnostic || !taken) && <section className="diagnostic">
     <h2>Find your starting point</h2>
-    {diagnostic ? <><p>{diagnostic.items.filter(i => i.correct !== undefined).length} of {diagnostic.items.length} diagnostic questions answered. Your place is saved.</p>
+    {diagnostic ? <><p>{diagnostic.items.filter(i => i.correct !== undefined).length} of {diagnostic.items.length} diagnostic questions answered.</p>
       <button onClick={() => resume('diagnostic')}>Resume diagnostic</button></>
-      : <><p>The diagnostic has {DIAGNOSTIC} questions in the same proportions as the exam and takes about {Math.round(DIAGNOSTIC * v.pace.target / 300) * 5} minutes. Your results put the topics you need most at the front of your plan. You can stop and resume.</p>
+      : <><p>{DIAGNOSTIC} questions in the same proportions as the exam. Your results put the topics you need most first.</p>
         <button onClick={begin}>Start diagnostic</button></>}
   </section>
 
@@ -83,7 +82,7 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
         </> : <p>There are no unread lessons or verified questions left to suggest.</p>}
         <div className="actions">
           {!next ? <button className="primary" onClick={() => go('practice')}>Go to practice</button>
-            : next.kind === 'lesson' ? <button className="primary" onClick={() => go('lessons', next.lesson.id)}>Open lesson, {next.lesson.minutes} min</button>
+            : next.kind === 'lesson' ? <button className="primary" onClick={() => go('lessons', next.lesson.id)}>Open lesson</button>
               : <button className="primary" onClick={() => go('weak', next.task.task)}>Practice this topic</button>}
           {dueCards !== undefined && <button className="link" onClick={() => go('cards')}>{dueCards} {dueCards === 1 ? 'flashcard' : 'flashcards'} to study</button>}
           {!!dueMistakes && <button className="link" onClick={() => go('mistakes')}>{dueMistakes} {dueMistakes === 1 ? 'mistake' : 'mistakes'} to re-test</button>}
@@ -97,12 +96,12 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
         <section>
           <h2 ref={heading} tabIndex={-1}>{planned ? 'This week' : 'Your plan'}</h2>
           {plan.status === 'ok' && now ? <>
-            <p>{range(now)}, {time(now.minutes)} planned from {settings.weeklyHours} h a week.</p>
+            <p>{range(now)}</p>
             {plan.short && <p>Your test is within two weeks, so the plan is only mock exams and review.</p>}
             {cut < now.items.length ? list(now.items.slice(0, cut)) : week(now)}
             {cut < now.items.length && <details><summary>{now.items.length - cut} more this week</summary>{list(now.items.slice(cut))}</details>}
             {plan.weeks.length > 1 && <details><summary>{plan.weeks.length - 1} following {plan.weeks.length === 2 ? 'week' : 'weeks'}</summary>
-              {plan.weeks.slice(1).map(w => <section key={w.start}><h3>{range(w)}, {time(w.minutes)}</h3>{week(w)}</section>)}</details>}
+              {plan.weeks.slice(1).map(w => <section key={w.start}><h3>{range(w)}</h3>{week(w)}</section>)}</details>}
             {pages.length > 0 && <details><summary>Guidebook pages for these lessons</summary>
               {pages.map(p => <section key={p.week.start}><h3>{p.week === now ? 'This week' : range(p.week)}</h3>
                 <dl>{p.lessons.map(l => <div key={l.lessonId}><dt>{l.title}</dt><dd className="soft">{pageLabel(l.pages)}</dd></div>)}</dl></section>)}</details>}
@@ -112,10 +111,10 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
                 : `${plan.unplaced} unread ${plan.unplaced === 1 ? 'lesson does' : 'lessons do'} not fit before the last two weeks. Add hours, or read the most useful in your review time.`}</p>}
               {!plan.mocks && !plan.truncated && <p>Your hours in the last two weeks are too few for a 3 hour mock exam.</p>}
               {plan.truncated && <p>Your test is more than {MAX_WEEKS} weeks away. The plan covers the first {MAX_WEEKS} weeks.</p>}
-              <p className="soft">{!plan.short && 'Lessons come first, then practice, by priority. The last 14 days are for mock exams and review. '}The plan updates as you study. Guidebook reading is not included in the times.</p>
+              <p className="soft">{!plan.short && 'Lessons come first, then practice, by priority. The last 14 days are for mock exams and review. '}The plan updates as you study.</p>
             </div>
           </> : <>
-            <p>{plan.status !== 'ok' && { no_date: settings.weeklyHours ? 'Add your test date to get a weekly plan.' : 'Add your test date and weekly hours to get a weekly plan. You can study without them.',
+            <p>{plan.status !== 'ok' && { no_date: settings.weeklyHours ? 'Add your test date to get a weekly plan.' : 'Add your test date and weekly hours to get a weekly plan.',
               past: `Your test date, ${isDate(settings.testDate) ? show(settings.testDate, { dateStyle: 'long' }) : ''}, has passed. Set a new one to get a plan.`,
               today: 'Set a new date if your test has moved.', no_hours: 'Add your weekly study hours to get a weekly plan.' }[plan.status]}</p>
             {form}
@@ -127,10 +126,9 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
             <h2>Readiness</h2>
             {ready.range ? <>
               <p className="big">{ready.range.low} to {ready.range.high}% correct</p>
-              <p className="soft">Based on your first answers to {ready.firstAnswers} verified questions, weighted by exam area. The range allows for chance (90% interval). This is not a predicted exam score or a pass prediction.</p>
+              <p className="soft">From your first answers to {ready.firstAnswers} questions, weighted by exam area, with a 90% interval for chance. It does not predict your exam score or whether you will pass.</p>
             </> : <>
-              <p>Not enough data. You have {ready.firstAnswers} of 60 first answers.</p>
-              <p className="soft">A range needs your first answers to 60 verified questions, with at least 5 in every area.</p>
+              <p>Not enough data. A range needs first answers to 60 questions, with at least 5 in every area. You have {ready.firstAnswers}.</p>
               <details><summary>What is missing</summary><ul>{needs.map(n => <li key={String(n)}>{n}</li>)}</ul></details>
             </>}
           </section>
@@ -153,7 +151,7 @@ export function TodayView({ data, go, start, resume, onSettings, dueCards, dueMi
             <td>{a.mastery === null ? <span className="soft">Not enough data, {a.answers} of 10 answers</span>
               : <span className="level">{percent(a.mastery)}<span className="bar" aria-hidden="true"><i style={{ width: percent(a.mastery) }} /></span></span>}</td>
             <td>{trend(a)}</td></tr>)}</tbody></table></div>
-        <p className="soft">Mastery is your share of right answers on verified questions. Recent answers and harder questions count more. The trend compares the last 14 days with the 14 before, and needs 5 answers in each.</p></>}
+        <p className="soft">Your share of right answers. Recent answers and harder questions count more. The trend compares the last 14 days with the 14 before.</p></>}
       </section>
 
       {later && offer}

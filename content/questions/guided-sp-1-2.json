@@ -124,7 +124,7 @@
     "answer": {
       "targetId": "A"
     },
-    "explanation": "Compare the room with the bay. Its 26-foot side fits the 30-foot side of a bay, and its 16-foot side fits the 18-foot side. So it can sit inside one bay without a column. Positions A and D do that. Position D closes the route, which leaves A.",
+    "explanation": "Compare the room with the bay. Its 26-foot side fits the 30-foot side of a bay, and its 16-foot side fits the 18-foot side. So it can sit inside one bay without a column.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -177,7 +177,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "A column in a path is a nuisance. A column in a wall is hardly noticed. New walls are flexible and columns are not, so let the walls come to the columns. The corridor is now about 6 feet wide. A column may be thicker than the wall and stick out a few inches, so check the width that is left. Here 5 feet is enough.",
+    "explanation": "A column in a path is a nuisance. A column in a wall is hardly noticed. New walls are flexible and columns are not, so let the walls come to the columns. A column may be thicker than the wall and stick out a few inches, so check the width that is left. Here 5 feet is enough.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -282,7 +282,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "You cannot remove the column, so give it a job. When it lines up with a booth, a counter or a partition, it no longer stands in a path. Hiding it with color does nothing for the servers.",
+    "explanation": "You cannot remove the column, so give it a job. When it lines up with a booth, a counter or a partition, it no longer stands in a path.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -388,7 +388,7 @@
         "office": "4"
       }
     },
-    "explanation": "Look for the room with the fewest choices. Sinks need the pipes, full shelves need the stronger floor, and the class needs a wide area without columns. The office would work almost anywhere, so it goes last.",
+    "explanation": "Look for the room with the fewest choices. The office would work almost anywhere, so it goes last.",
     "usesCodeValue": false,
     "sources": [
       {

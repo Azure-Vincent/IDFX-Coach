@@ -246,7 +246,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Closing the shop is a cost of replacing a floor. Two replacements of 3 days are 6 days, and 6 × $600 = $3,600. That brings J to $17,600. A cost that no quote shows can change the answer, so ask how the work will affect the client's business.",
+    "explanation": "Closing the shop is a cost of replacing a floor. Two replacements of 3 days are 6 days, and 6 × $600 = $3,600. A cost that no quote shows can change the answer, so ask how the work will affect the client's business.",
     "usesCodeValue": false,
     "sources": [
       {

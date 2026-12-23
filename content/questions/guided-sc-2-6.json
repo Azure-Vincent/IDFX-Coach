@@ -116,7 +116,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Check two numbers: the height of the bottom edge and how far the object sticks out. Between 27 and 80 inches, the limit is 4 inches. Only object 3 is in that range and sticks out more.",
+    "explanation": "Check two numbers: the height of the bottom edge and how far the object sticks out. Between 27 and 80 inches, the limit is 4 inches.",
     "usesCodeValue": true,
     "codeRefs": [
       {

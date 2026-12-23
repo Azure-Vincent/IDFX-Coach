@@ -117,7 +117,7 @@
     "answer": {
       "targetId": "2"
     },
-    "explanation": "A section is a cut through the room, so it shows the floor, walls and ceiling as solid, heavy shapes. An interior elevation looks straight at one wall and usually shows only an outline around it. Shelves, counters and heights can appear in both.",
+    "explanation": "A section is a cut through the room, so it shows the floor, walls and ceiling as solid, heavy shapes. An interior elevation looks straight at one wall and usually shows only an outline around it.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -267,7 +267,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "A plan looks down, so it shows lengths and positions on the floor. The building, the door and the bench are all there. A plan does not show heights unless somebody writes them in a note. That is what the section adds.",
+    "explanation": "A plan looks down, so it shows lengths and positions on the floor. A plan does not show heights unless somebody writes them in a note. That is what the section adds.",
     "usesCodeValue": false,
     "sources": [
       {

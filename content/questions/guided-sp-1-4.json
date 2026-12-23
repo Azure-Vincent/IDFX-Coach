@@ -134,7 +134,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "Test the length first. A and B are within 20 feet. C and D are longer, so test the width. For D, 2.5 × 12 ft = 30 ft, and 28 is less. For C, 2.5 × 6 ft = 15 ft, and 22 is more. C fails both tests, although D is longer.",
+    "explanation": "Test the length first. A and B are within 20 feet. C and D are longer, so test the width. C fails both tests, although D is longer.",
     "usesCodeValue": true,
     "codeRefs": [
       {

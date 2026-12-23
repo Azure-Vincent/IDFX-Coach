@@ -260,7 +260,7 @@
     "floor": "4"
    }
   },
-  "explanation": "Match the light to what it serves and to how fixed that thing is. A wall of goods needs light on the vertical face. A built-in counter can have a light fixed above it. Tables that move need heads that can be moved and aimed. Chairs that customers drag around need lamps that can go with them.",
+  "explanation": "Match the light to what it serves and to how fixed that thing is.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -357,7 +357,7 @@
   "answer": {
    "targetId": "C"
   },
-  "explanation": "A flat, shiny surface reflects light at the same angle at which it arrives. The eye is 2 ft above the glass and 1.5 ft to the left of X, a slope of 1.5 ft across for 2 ft up. The mirrored light must follow the same slope on the other side of X. The ceiling is 6 ft above the glass, so the light is 4.5 ft to the right of X. In the layout, keep lights out of that zone, or light the table from the side.",
+  "explanation": "A flat, shiny surface reflects light at the same angle at which it arrives. The eye is 2 ft above the glass and 1.5 ft to the left of X, a slope of 1.5 ft across for 2 ft up. The mirrored light must follow the same slope on the other side of X. In the layout, keep lights out of that zone, or light the table from the side.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -448,7 +448,7 @@
   "answer": {
    "targetId": "4"
   },
-  "explanation": "Two checks decide the position. The fixture must fit below the structure, ducts and other obstructions above the ceiling. The light must also reach the counter without the person's head and body blocking it, so it belongs above the counter, not behind the person. Only one position passes both checks.",
+  "explanation": "Two checks decide the position. The fixture must fit below the structure, ducts and other obstructions above the ceiling. The light must also reach the counter without the person's head and body blocking it, so it belongs above the counter, not behind the person.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -561,7 +561,7 @@
     "time": "1"
    }
   },
-  "explanation": "Group lights by what they serve and by what makes them change. Lights that spill on a screen must go off by themselves. Lights over the audience need a low setting for notes. Lights beside the windows can follow the daylight. A windowless hall with fixed hours can follow the clock.",
+  "explanation": "Group lights by what they serve and by what makes them change.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1138,7 +1138,7 @@
     "path": "4"
    }
   },
-  "explanation": "In an early sketch, the pattern of light and dark should say what the room is about. People look toward the brightest area. A lit table draws a group in, a lit end wall pulls the eye across the room, a lit ceiling makes the room feel more open overhead, and a line of lit spots on the floor leads people forward.",
+  "explanation": "In an early sketch, the pattern of light and dark should say what the room is about. People look toward the brightest area.",
   "usesCodeValue": false,
   "sources": [
    {
@@ -1428,7 +1428,7 @@
   "answer": {
    "targetId": "P4"
   },
-  "explanation": "Lay the ceiling plan over the current furniture plan and check every light against what it serves. The column lines make this possible. Four lights still sit above a bench or a press. The fifth is over the visitors' chairs, and the ink table that needs it has no work light above it.",
+  "explanation": "Lay the ceiling plan over the current furniture plan and check every light against what it serves. The column lines make this possible.",
   "usesCodeValue": false,
   "sources": [
    {

@@ -762,7 +762,7 @@
         }
       ]
     },
-    "explanation": "Sort the bubbles by who may enter, then find the link where public access ends. Every space beyond that link should be staff-only, and every space before it should be open to someone from outside. One control placed there protects two rooms.",
+    "explanation": "Sort the bubbles by who may enter, then find the link where public access ends. Every space beyond that link should be staff-only, and every space before it should be open to someone from outside.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1839,7 +1839,7 @@
       "width": 700,
       "height": 320
     },
-    "explanation": "Ratings apply between floors as well as across a floor. Two rooms that are far apart on paper can share a floor slab. Lay one block diagram over the other and check each keep-apart pair for rooms above or below each other. Here the open area gives the designer room to rearrange the second floor.",
+    "explanation": "Ratings apply between floors as well as across a floor. Two rooms that are far apart on paper can share a floor slab. Lay one block diagram over the other and check each keep-apart pair for rooms above or below each other.",
     "usesCodeValue": false,
     "sources": [
       {

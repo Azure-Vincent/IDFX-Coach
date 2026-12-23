@@ -62,9 +62,9 @@ export function Feedback({ question: q, item, last, next, blank, onNext, tools, 
   return <>
     <section className="feedback">
       <h2 ref={heading} tabIndex={-1} className={item.correct ? 'good' : 'bad'}>{item.correct ? 'Correct' : blank ? 'Not answered' : 'Not correct'}</h2>
-      {!item.correct && item.confidence === 'certain' && <p>You were certain about this one, so it is worth a careful look.</p>}
-      {answer && <><h3>Right answer</h3><dl className="key"><Item row={answer} /></dl>{explanation}</>}
-      {q.type === 'fill_blank' && <><h3>Right answer</h3>
+      {!item.correct && item.confidence === 'certain' && <p>You were certain about this one.</p>}
+      {answer && <>{!item.correct && <h3>Right answer</h3>}<dl className="key"><Item row={answer} /></dl>{explanation}</>}
+      {q.type === 'fill_blank' && <>{!item.correct && <h3>Right answer</h3>}
         <p className="figure">{q.answer.value!.toLocaleString('en-US')} {q.answer.unit}</p>
         {!item.correct && !blank && <p className="bad">You entered {r.text}</p>}{explanation}</>}
       {places.length > 0 && explanation}
@@ -73,17 +73,15 @@ export function Feedback({ question: q, item, last, next, blank, onNext, tools, 
       {places.length > 0 && <><h3>What goes where</h3><dl>{places.map(x => <Item key={x.key} row={x} />)}</dl></>}
       {children}
       <div className="origin">
-        <h3>Source</h3>
         {q.sources.length ? <SourceList sources={q.sources} /> : <p>No source has been checked for this question yet.</p>}
         {q.codeRefs?.map(c => <p key={c.section}>{c.code} {c.edition}, {/^\d/.test(c.section) ? `section ${c.section}` : c.section}: {c.statement}{!c.confirmedOn && <b> Not yet confirmed in the exam edition.</b>}</p>)}
-        <p>Question {q.id}, {q.report ? 'reported by you' : q.edited ? (q.status === 'verified' ? 'edited and checked by you' : 'edited by you, not checked') : q.status === 'verified' ? 'verified' : 'not verified'}</p>
+        <p>Question {q.id}{(q.report || q.edited || q.status !== 'verified') && ', '}{q.report ? 'reported by you' : q.edited ? (q.status === 'verified' ? 'edited and checked by you' : 'edited by you, not checked') : q.status === 'verified' ? '' : 'not verified'}</p>
         {tools}
       </div>
     </section>
     {/* Outside the section, so that it stays at the foot of the window while the question above is read again. */}
     <div className="next">
-      <button className="primary" aria-keyshortcuts="Control+Enter" onClick={onNext}>{next ?? (last ? 'Finish session' : 'Next question')}</button>
-      <span className="soft small">or press Ctrl+Enter</span>
+      <button className="primary" title="Ctrl+Enter" aria-keyshortcuts="Control+Enter" onClick={onNext}>{next ?? (last ? 'Finish session' : 'Next question')}</button>
     </div>
   </>
 }

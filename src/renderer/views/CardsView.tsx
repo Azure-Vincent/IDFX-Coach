@@ -24,7 +24,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
   // The card being saved, and whether the learner has already asked for the next answer.
   const saving = useRef<string | null>(null), ahead = useRef(false)
   const focus = useRef<'front' | 'back' | null>(null)
-  const front = useRef<HTMLHeadingElement>(null), back = useRef<HTMLHeadingElement>(null), end = useRef<HTMLHeadingElement>(null)
+  const front = useRef<HTMLHeadingElement>(null), back = useRef<HTMLParagraphElement>(null), end = useRef<HTMLHeadingElement>(null)
 
   const ready = useMemo(() => flashcards.filter(c => c.status === 'verified'), [flashcards])
   const scope = area || undefined
@@ -139,9 +139,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
         <p className="soft">{data.exam.areas.find(a => a.id === card.area)?.name}</p>
         <h2 ref={front} tabIndex={-1} className="front">{card.front}</h2>
         {shown && <div className="back">
-          <h3 ref={back} tabIndex={-1} className="soft">Answer</h3>
-          <p className="answer">{card.back}</p>
-          <h3 className="soft">Source</h3>
+          <p ref={back} tabIndex={-1} className="answer"><span className="sr">Answer: </span>{card.back}</p>
           <SourceList sources={card.sources} />
         </div>}
       </article>
@@ -153,7 +151,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
             <div><button className="primary" aria-keyshortcuts="Space Enter" onClick={e => { if (!stray(e)) show() }}>Show answer</button></div></div>}
         <div className="say">{error ? <p role="alert" className="bad">{error}</p>
           : slow ? <p role="status">Saving your rating</p>
-            : <p className="soft">{when ? 'Each time is when the card comes back. Choose Again if you missed it. Keys 1 to 4 work too, from left to right.' : 'Space or Enter'}</p>}</div>
+            : <p className="soft">{when ? 'Each button shows when the card comes back. Keys 1 to 4 work too.' : 'Space or Enter'}</p>}</div>
       </div>
     </>
       : !inArea ? <section className="done"><p role="status">No flashcards for {areaName} yet. Choose another area.</p>{all}</section>
@@ -161,7 +159,7 @@ export function CardsView({ data, go, onHistory }: ViewProps) {
           <h2 ref={end} tabIndex={-1}>{finished ? `Done. You finished ${plural(finished, 'card')} this sitting.` : 'Nothing is due right now'}</h2>
           {next ? <p role="status">Your next cards are due {showDay(next.day, today)}: {[next.due && plural(next.due, 'review'), next.new && plural(next.new, 'new card')].filter(Boolean).join(' and ')}{area && ` in ${areaName}`}.</p>
             : <p role="status">There are no more cards to schedule.</p>}
-          <p className="soft">You start up to {NEW_PER_DAY} new cards a day across all areas. Reviews are spaced so that you should recall about 9 in 10.{settings.testDate && settings.testDate > today && ' None are scheduled after your test date.'}</p>
+          <p className="soft">You start up to {NEW_PER_DAY} new cards a day across all areas.{settings.testDate && settings.testDate > today && ' None are scheduled after your test date.'}</p>
           {elsewhere > 0 && <p>{plural(elsewhere, 'card')} in other areas {elsewhere === 1 ? 'is' : 'are'} ready now.</p>}
           {all}
         </section>}

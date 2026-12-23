@@ -22,7 +22,7 @@
     ],
     "explain": [
       {
-        "heading": "Three dials, not one",
+        "heading": "Hue, value and chroma",
         "markdown": "Words such as \"bright\", \"soft\" and \"warm\" mean different things to different people. Designers describe a color with [[hue-value-and-chroma]]:\n\n- **Hue** is the color family, such as red or blue.\n- **Value** is how light or dark it is. In the Munsell system, a common way to number colors, 0 is black and 10 is white.\n- **Chroma** is how pure it is. At 0 it is gray. A higher number is a stronger color.\n\nWhite raises the value. Black lowers it. Gray, or a little of the opposite color, lowers the chroma. When a client says \"brighter\", show a lighter sample and a purer sample, and ask which one fits."
       },
       {
@@ -38,7 +38,7 @@
         "markdown": "Reds, oranges and yellows are called warm. Blues and greens are called cool. Light colors, and cool ones, tend to make a surface seem farther away. Dark colors, and warm ones, tend to bring it closer. When the two pull in different directions, as in dark blue, test a sample. Surfaces in similar colors look larger than surfaces broken up by contrast. These are tendencies. They differ between people, so test them.\n\nTake care with feelings too. \"Blue calms people\" is not a law. Culture and personal memories change what a color means."
       },
       {
-        "heading": "Never let color speak alone",
+        "heading": "Never let color carry a message alone",
         "markdown": "Some people cannot tell certain hues apart, often red and green. If a color carries a message, add a word, a shape or a clear difference in value."
       }
     ],

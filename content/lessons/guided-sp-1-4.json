@@ -37,7 +37,7 @@
         "markdown": "A [[dead-end-corridor]] is a piece of corridor with no way out at its end. In smoke, people may walk to the end and have to come back.\n\nWhere two or more exits are required, the 2021 IBC allows a dead end of 20 feet. There are exceptions:\n\n- With a full sprinkler system designed to the standard NFPA 13, up to 50 feet in Groups B, E, F, M and U. It also covers S (storage), R-1 and R-2 (places to sleep, such as hotels and apartments) and I-1 (supervised care homes). Group A is not on this list.\n- With no length limit, if the dead end is shorter than 2.5 times its least width. It is then more like a room."
       },
       {
-        "heading": "Fix the layout, not the label",
+        "heading": "How to fix a path that fails",
         "markdown": "A sign does not shorten a dead end. These changes do:\n\n- Take leftover corridor into the room at its end.\n- Move a door closer to the point of choice.\n- Join the end to another path, to make a loop.\n- Add a second doorway, far enough from the first.\n\nDo not borrow a way out from a kitchen, a storage room or a room that can be locked."
       }
     ],
@@ -74,7 +74,7 @@
           "why": "The dead end is now under 50 feet. No stair moves, and the school gains storage."
         }
       ],
-      "result": "The study room may keep its one door. The corridor had to change, and it now ends sooner. A plan has to pass both kinds of test, for rooms and for corridors."
+      "result": "The study room may keep its one door, but the corridor had to change. A plan has to pass both kinds of test, for rooms and for corridors."
     },
     "tryIt": {
       "problem": "A comic-book store (Group M) is in a building with a full NFPA 13 sprinkler system. It holds 62 people and has two doors, far apart. Today, a customer in the back corner can walk to either door as soon as they have gone 20 feet.\n\nThe owner wants one long shelf across the back of the store, with no gap in it. A customer in the back corner would then walk 52 feet along the shelf to its end. Then comes a side aisle of 30 feet. Only after that can they choose between the two doors.\n\nOutside, the shared corridor ends 42 feet past the last exit.\n\nUse the 2021 IBC limits from this lesson. Does the long shelf work? What would you change? Is the dead end allowed?",
@@ -109,7 +109,7 @@
       "A dead end starts at a limit of 20 feet. Check the group and the sprinklers before you allow more.",
       "Fix a bad path by changing the plan, not by adding a sign."
     ],
-    "simpler": "Imagine a cave tour. At first there is one tunnel. You walk and walk, and the guide says, \"In a moment the tunnel splits, and both ways lead out.\" The walk before the split is the risky part, so it must be short. That is the common path.\n\nFarther on, there is a side tunnel that stops at a wall. If your lamp goes out, you might walk into it and have to feel your way back. So it must be short too. That is the dead end.\n\nOne rule limits the walk before you get a choice. The other limits how far a wrong turn can take you.",
+    "simpler": "Imagine a cave tour. At first there is one tunnel. You walk and walk, and the guide says, \"In a moment the tunnel splits, and both ways lead out.\" The walk before the split is the risky part, so it must be short. That is the common path.\n\nFarther on, there is a side tunnel that stops at a wall. If your lamp goes out, you might walk into it and have to feel your way back. So it must be short too. That is the dead end.",
     "another": {
       "situation": "A law office (Group B) rents a floor in a building without sprinklers. The floor needs two exits. Two dead ends show on the plan. The first is a corridor 5 feet wide that runs 28 feet past the last exit. The second is a wide display hall, open to the corridor, 10 feet wide and 22 feet long, with no exit at its end. The architect says that both are fine \"because Group B may have 50 feet.\" Is that right under the 2021 IBC?",
       "steps": [

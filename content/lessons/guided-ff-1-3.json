@@ -24,11 +24,11 @@
     ],
     "explain": [
       {
-        "heading": "The same paint can look different",
+        "heading": "A neighbor changes how a color looks",
         "markdown": "Wear a green sweater with a black coat, then with a white shirt. The sweater looks lighter in the first case. Nothing about it changed except its neighbor.\n\nThis is [[simultaneous-contrast]]. A color looks lighter on a dark ground and darker on a light one. Hue shifts too. Opposite colors, such as yellow and violet, make each other look stronger. Next to red, the eye notices the red in orange less, so the orange looks more yellow."
       },
       {
-        "heading": "Light changes color again",
+        "heading": "Light changes a color too",
         "markdown": "Light sources have a color of their own. Light with a strong yellow cast makes yellows look rich, and violets look dull. Dim light makes every color look darker and less distinct.\n\nNeighbors and lamps can pull in opposite directions. A yellow wall makes violet look stronger, and yellow light makes it look duller. That is why you test both together.\n\nUse a large sample, next to the real floor and furniture, under the lamps that the room will have. If the room is used by day and by night, look at both times."
       },
       {

@@ -148,7 +148,7 @@
         "test": "2"
       }
     },
-    "explanation": "Each kind of reference has its own job. A building code sets the result a location must reach. A test standard explains how a result is produced. A trade quality standard describes workmanship. A product certificate reports what an outside body checked. The maker knows which chemicals its own product tolerates. Going to the right one first saves time and avoids relying on a document that cannot answer the question.",
+    "explanation": "Each kind of reference has its own job. A building code sets the result a location must reach. A test standard explains how a result is produced. A trade quality standard describes workmanship. A product certificate reports what an outside body checked. The maker knows which chemicals its own product tolerates.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -680,7 +680,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "A test result belongs to an application, not just to a material. This fabric was burned as a wall finish, glued to wallboard. That says nothing certain about how it behaves over seat padding, and finished seating is judged by its own tests. The other lines answer the wear, sun, clothing and cleaning conditions of a booth. The designer should ask the maker for upholstery results or choose a fabric that has them.",
+    "explanation": "A test result belongs to an application, not just to a material. This fabric was burned as a wall finish, glued to wallboard. That says nothing certain about how it behaves over seat padding, and finished seating is judged by its own tests. The designer should ask the maker for upholstery results or choose a fabric that has them.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1137,7 +1137,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Classify a piece by how it meets the building, not by who made it, how large it is or where it stands. The tall cabinet fits tightly between a column and a wall, but it stands on leveling feet with no fasteners, trim or wiring, so it can be carried away. Leveling feet alone prove nothing, since fixed pieces can have them too.",
+    "explanation": "Classify a piece by how it meets the building, not by who made it, how large it is or where it stands. Leveling feet alone prove nothing, since fixed pieces can have them too.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1265,7 +1265,7 @@
         "measure": "2"
       }
     },
-    "explanation": "Built-in casework is tied to the rest of the construction. Blocking has to go in while the studs are open. On this job the shop draws from the finished walls, so measuring comes before the drawings. Approved drawings release the work in the shop. The cabinets arrive last, once the room is dry and conditioned and the ceiling and paint are complete. This chain is a main reason to put built-ins in the construction contract, where one contractor controls the sequence.",
+    "explanation": "Built-in casework is tied to the rest of the construction. Blocking has to go in while the studs are open. On this job the shop draws from the finished walls, so measuring comes before the drawings. Approved drawings release the work in the shop. This chain is a main reason to put built-ins in the construction contract, where one contractor controls the sequence.",
     "usesCodeValue": false,
     "sources": [
       {

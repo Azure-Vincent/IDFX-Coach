@@ -21,19 +21,19 @@
     ],
     "explain": [
       {
-        "heading": "Two goals with different questions",
+        "heading": "What sustainability and wellness mean",
         "markdown": "\"Green\" and \"healthy\" are often said in one breath. They ask different questions.\n\n[[sustainability|Sustainability]] asks: can we meet our needs today without harming people who come later? It has three sides, which are the environment, society and the economy.\n\n[[wellness|Wellness]] asks: does this place support the health of the people in it? That means physical, mental and social health.\n\nOne choice may serve both. Daylight can save electricity and lift the mood. But a floor made from old tires could save raw material and still smell. So check each goal by itself."
       },
       {
-        "heading": "Turn a wish into a goal",
+        "heading": "Turn a wish into a goal you can check",
         "markdown": "\"Make it green\" cannot be checked. A useful goal says **what** should change, **by how much**, and **how you will know**.\n\n- Wish: \"Use less energy.\"\n- Goal: \"Cut electricity for lighting by 30 percent from last year, measured on the meter.\"\n\nThen work in this order: goal, measure, design moves, products. Products come last because you cannot judge a product until you know what it is for."
       },
       {
-        "heading": "Link each goal to a move",
+        "heading": "Design moves for each goal",
         "markdown": "- **Less energy:** daylight, and lamps that switch off in empty rooms.\n- **Less waste:** keep what is sound, repair it, and choose parts that can be used again.\n- **Cleaner air:** fresh air, and products that give off few [[vocs]]. These are chemicals that some paints, glues and furnishings release as gases.\n- **Calm and focus:** quiet rooms, views, and control over light and temperature.\n- **Contact with others:** places to talk in private and to meet by chance."
       },
       {
-        "heading": "One good point is not the whole story",
+        "heading": "What \"recycled content\" does not tell you",
         "markdown": "A label may cover a single quality. \"Recycled content\" tells you about raw material. It does not tell you what the product gives off, how far it traveled or how long it lasts. The lesson “Read a green claim” shows how to read such labels."
       },
       {
@@ -99,7 +99,7 @@
       "Write a goal that can be checked before you choose a product.",
       "One green quality says nothing about the others."
     ],
-    "simpler": "Suppose you say, \"I want to be fit.\" A friend hands you new running shoes. Are you fit now? No. First decide what fit means for you: climbing the stairs without stopping by June. Then you can choose what to do, and shoes may be part of it.\n\n\"Green\" and \"healthy\" are wishes of the same kind. Ask what should be different next year. Lower bills? Less trash? Fresher air? A calmer lunch break? Pick one or two and decide how you will check.\n\nOnly then look at floors, lamps and plants. Some will help. Others will only look as if they do.",
+    "simpler": "Suppose you say, \"I want to be fit.\" A friend hands you new running shoes. Are you fit now? No. First decide what fit means for you: climbing the stairs without stopping by June. Then you can choose what to do, and shoes may be part of it.\n\n\"Green\" and \"healthy\" are wishes of the same kind. Ask what should be different next year. Lower bills? Less trash? Fresher air? A calmer lunch break? Pick one or two and decide how you will check.\n\nOnly then look at floors, lamps and plants.",
     "another": {
       "situation": "An exhibition about bridges will travel to eight cities. It has 12 panels. The organizer wants \"a green exhibition\" and has found foam boards with recycled content. Boards would be printed and thrown away at every stop, because the text changes with the city. What do you propose?",
       "steps": [

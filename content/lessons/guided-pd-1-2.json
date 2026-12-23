@@ -20,7 +20,7 @@
     ],
     "explain": [
       {
-        "heading": "Not all support is equal",
+        "heading": "A sales claim, experience or a study?",
         "markdown": "Someone tells you that a chair, a color or a lamp \"works\". Ask how they know. The answer may be:\n\n- **a sales claim,** made by someone who gains if you agree\n- **experience,** which is real but comes from one place\n- **a study,** in which someone measured results and wrote down how\n\n[[evidence-based-design|Evidence-based design]] means basing choices on the strongest findings you can get, and checking that they fit your project."
       },
       {
@@ -28,7 +28,7 @@
         "markdown": "1. **Who did it, and who paid?** A seller may leave out poor results.\n2. **Who took part, and where?** Warehouse packers reading labels are not analysts doing fine work.\n3. **What was measured?** A study of typing speed says nothing about back pain.\n4. **What else changed at the same time?** If a room got new lamps and new managers, you cannot tell which one helped."
       },
       {
-        "heading": "Separate your change from the rest",
+        "heading": "Compare with a place that did not change",
         "markdown": "Things often change on their own. So compare with a similar place that stays the same. Suppose errors fall by 10 where you changed the room, and by 3 where you did not. Only the difference, 7, can point to your change.\n\nEven then, change one thing at a time where you can. Otherwise you will not know what to repeat."
       },
       {
@@ -36,7 +36,7 @@
         "markdown": "- **Several good studies in similar places agree:** \"The evidence supports this.\"\n- **One good study, or a different kind of place:** \"This may help. Let us test it on a small scale.\"\n- **Only a sales claim:** \"We have no independent evidence yet.\"\n\nAvoid \"will\" and \"guaranteed\". Real people and places differ from the ones in a study, so a good finding still may not repeat."
       },
       {
-        "heading": "Decide how you will check",
+        "heading": "Measure before and after",
         "markdown": "Before the work starts, choose something you can count or ask about, and record it. After people have settled in, record it again in the same way. This check is part of a [[post-occupancy-evaluation]], a study of how well a finished space does its job. Sources give different times for it, from a few months to about a year after move-in.\n\nThe result helps this client fix problems. It also gives your next project better evidence."
       }
     ],

@@ -17,7 +17,7 @@
     ],
     "explain": [
       {
-        "heading": "Describe a day in the life of the surface",
+        "heading": "List what happens to the surface",
         "markdown": "Before you open a sample book, write down what the surface will meet:\n\n- **Water, oil, chemicals:** what is spilled, and how often?\n- **Wear:** feet, wheels, dragged furniture, things that hit the wall.\n- **Sun:** will it fade?\n- **People:** can they slip? Do they stand for hours? Do they need quiet?\n- **Cleaning:** who cleans, how often, and with what?"
       },
       {
@@ -25,11 +25,11 @@
         "markdown": "A **must** is a condition the material cannot fail. A **wish** is something you would like, such as a certain color. Test the musts first, and cross out what fails. Then use the wishes to choose among the rest.\n\nThis order saves time. A beautiful floor that cannot take water is not a choice for a wet kitchen."
       },
       {
-        "heading": "Know the strong and weak sides",
+        "heading": "Strong and weak sides of common materials",
         "markdown": "These are general patterns. Products differ, so check each one.\n\n- **Quarry tile:** thick, rough clay tile. It takes water, grease and heavy traffic. It is hard underfoot.\n- **Ceramic tile:** fired clay. **Porcelain** is a denser kind that resists stains. Both suit wet areas. The surface must not be slippery.\n- **Terrazzo:** stone chips set in cement or resin, then ground smooth. Terrazzo and polished stone last long, but are slippery when wet.\n- **Vinyl composition tile (VCT):** thin vinyl squares with many joints. It is low in price and resists oil. It needs regular care and does not suit standing water.\n- **Sheet vinyl:** has few joints, which can be welded to keep water out. It needs a smooth base.\n- **Rubber:** soft and quiet, but many types do not resist grease and oil.\n- **Carpet tile:** absorbs sound, and one stained tile can be replaced. It is not for wet rooms.\n- **Wood and cork:** for dry rooms. Wood also wears under carts and heavy traffic, but it can be refinished. Ordinary wood feels hard. A sports floor can have soft pads under the wood, so that it gives a little.\n- **Walls:** tile suits walls that are splashed and scrubbed. Vinyl wallcovering suits medium traffic. Fabric suits clean places with little abuse. Paint costs little and is easy to renew."
       },
       {
-        "heading": "Check before you decide",
+        "heading": "Get written proof and visit a similar place",
         "markdown": "Ask the maker to confirm in writing that the product suits this use. Visit a similar place where it has been in use for some years, and ask the people who clean it.\n\nThe finish must also pass fire and slip rules, and the price to buy it is only part of what it costs. The FF&E and Finishes lessons cover these steps."
       },
       {
@@ -100,7 +100,7 @@
       "Test the musts first, then choose by the wishes.",
       "Get written confirmation, and ask people who already use the material."
     ],
-    "simpler": "You are packing one jacket for a trip. If it will rain every day, a wool jacket is out, however good it looks. You put the rain jackets on the bed and choose the nicest one.\n\nYou did two things. First you asked what the jacket must do. Then you asked what you like. If you start with the nicest jacket, you may get wet for a week.\n\nFloors and walls work the same way. Ask what falls on them, who walks on them and who cleans them. Take away the ones that cannot cope. Choose the best-looking one from the rest. Then ask someone who has worn it in the rain.",
+    "simpler": "You are packing one jacket for a trip. If it will rain every day, a wool jacket is out, however good it looks. You put the rain jackets on the bed and choose the nicest one.\n\nFirst you asked what the jacket must do. Then you asked what you like. If you start with the nicest jacket, you may get wet for a week.\n\nFloors and walls work the same way. Ask what falls on them, who walks on them and who cleans them. Take away the ones that cannot cope. Choose the best-looking one from the rest. Then ask someone who has worn it in the rain.",
     "another": {
       "situation": "A publisher of children's books wants a reading room in its office. School groups visit twice a week. The children sit on the floor for an hour while the staff work next door. Now and then there is a spill of juice. The publisher likes a wood floor. What do you propose?",
       "steps": [

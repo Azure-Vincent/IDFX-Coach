@@ -25,8 +25,8 @@
     ],
     "explain": [
       {
-        "heading": "From circles to boxes",
-        "markdown": "Before you move house, you may cut paper shapes to the size of your furniture and slide them around on a floor plan. You find out what fits before you carry anything.\n\nBubbles show links. Now you add area. For each group, take its net area and add circulation, so that every block brings its share of the aisles with it. To go back from usable to net area with a 25 percent factor, divide by 1.25."
+        "heading": "Add circulation to each group's area",
+        "markdown": "Bubbles show links. Now you add area. For each group, take its net area and add circulation, so that every block brings its share of the aisles with it. To go back from usable to net area with a 25 percent factor, divide by 1.25."
       },
       {
         "heading": "More than one floor? Stack first",
@@ -34,7 +34,7 @@
       },
       {
         "heading": "Then block out each floor",
-        "markdown": "A [[block-diagram]] shows each group as a simple box, drawn to scale inside the real outline of the floor. The area of a box stays the same, but you may change its shape.\n\nNow the building has its say. Look at the entrance, the windows, the columns, the stairs and the toilets. A block diagram tells you whether everything fits and whether the links from the bubble diagram survive."
+        "markdown": "A [[block-diagram]] shows each group as a simple box, drawn to scale inside the real outline of the floor. The area of a box stays the same, but you may change its shape.\n\nLook at the entrance, the windows, the columns, the stairs and the toilets. A block diagram tells you whether everything fits and whether the links from the bubble diagram survive."
       },
       {
         "heading": "Go back when it does not work",
@@ -101,7 +101,7 @@
       ],
       "trap": "Comparing net areas with a floor's usable area. The groups seem to fit, but the aisles are missing.",
       "memorize": "Stack first, then block each floor. A block keeps its area, while its shape may change.",
-      "lookUp": "Nothing to look up. Check whether the areas you are given already include circulation."
+      "lookUp": "Check whether the areas you are given already include circulation."
     },
     "takeaways": [
       "Several floors: stack first, then draw the blocks for each floor.",

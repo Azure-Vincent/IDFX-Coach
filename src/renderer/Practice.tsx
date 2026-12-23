@@ -87,13 +87,12 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
       <p className="big">{right} of {session.items.length} correct</p>
       <p>{sure ? `You were certain on ${sure} that you missed. ${sure === 1 ? 'It is' : 'They are'} marked in your mistakes log.` : 'You missed none that you were certain on.'}</p>
       {session.mode === 'diagnostic' && <>
-        <h2>Your starting point</h2>
         <table><thead><tr><th scope="col">Area</th><th scope="col">Right</th></tr></thead>
           <tbody>{data.exam.areas.map(a => {
             const mine = session.items.filter(i => data.questions.find(q => q.id === i.questionId)?.area === a.id)
             return <tr key={a.id}><th scope="row">{a.name}</th><td>{mine.filter(i => i.correct).length} of {mine.length}</td></tr>
           })}</tbody></table>
-        <p className="soft">With 4 to 6 questions in each area, this is a rough first look. Today now ranks your topics by these results, and gets surer as you practice.</p></>}
+        <p className="soft">With 4 to 6 questions in each area, this is a rough first look. Today now ranks your topics by these results.</p></>}
       <button className="primary" onClick={onFinish}>{session.mode === 'lesson' ? 'Back to lesson' : 'Done'}</button></div>
   }
 
@@ -131,9 +130,8 @@ export function Practice({ data, session, onSave, onHistory, onQuestion, onLeave
         <fieldset className="confidence" disabled={busy}><legend>How sure are you?</legend>
           {LEVELS.map(([v, label]) => <label key={v}><input type="radio" name="confidence" checked={item.confidence === v} onChange={() => update({ confidence: v })} />{label}</label>)}
         </fieldset>
-        <button ref={send} className="primary" aria-keyshortcuts="Control+Enter" disabled={!ready || !item.confidence || busy} onClick={submit}>Submit answer</button>
+        <button ref={send} className="primary" title="Ctrl+Enter" aria-keyshortcuts="Control+Enter" disabled={!ready || !item.confidence || busy} onClick={submit}>Submit answer</button>
         <p className="soft" role="status">{!ready ? (question.type === 'drag_place' ? 'Place every item to continue.' : question.type === 'fill_blank' ? 'Enter a number to continue.' : 'Choose an answer to continue.') : !item.confidence ? 'Choose how sure you are.' : ''}</p>
-        {ready && item.confidence && <span className="soft small hint">or press Ctrl+Enter</span>}
       </footer>}
     </div>
   )

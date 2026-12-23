@@ -6,7 +6,7 @@ import { isGuided, type ClassicLesson, type GuidedLesson, type Lesson } from '..
 import { ExhibitImage } from '../QuestionInput'
 import type { ViewProps } from '../view'
 import { GuidedPage } from './GuidedPage'
-import { CodeRefs, date, day, LessonSources } from './LessonParts'
+import { date, day, LessonSources } from './LessonParts'
 import { Markdown } from './Markdown'
 import './lessons.css'
 
@@ -20,7 +20,7 @@ export function LessonsView(props: ViewProps) {
   return <LessonList {...props} groups={groups} />
 }
 
-const READ = { unread: 'Not read', read: 'Read', updated: 'Updated since you read it' }
+const READ = { unread: '', read: 'Read', updated: 'Updated since you read it' }
 
 type Term = ClassicLesson['keyTerms'][number]
 /** Puts each key term with the section that uses it: the one that names it, else the one that shares most of the words of the term and its meaning. */
@@ -49,10 +49,11 @@ function LessonList({ data, param, go, groups }: ViewProps & { groups: ReturnTyp
   return <div className="page lessons"><h1>Lessons</h1>
     {param && <p role="status">That lesson is no longer available. Choose another below.</p>}
     {all.length
-      ? <p>{read} of {all.length} read. {passed} of {all.length} checks with all three right. {guided.length > 0 && `${guided.filter(l => stage(l).stage === 'learned').length} of ${guided.length} learned on a later day. `}The percentages show how much of the exam each area makes up.</p>
+      ? <p>{read} of {all.length} read, {passed} {passed === 1 ? 'check' : 'checks'} passed{guided.length > 0 && `, ${guided.filter(l => stage(l).stage === 'learned').length} learned`}.</p>
       : <p>No lessons are installed yet. They arrive with an app update. Until then, use Practice to try the sample questions.</p>}
+    {guided.length > 0 && <p className="soft">Dotted words show their meaning. The exam notes follow the published blueprint. Nobody outside CIDQ knows the questions.</p>}
     {next && <section className="resume" aria-labelledby="next-lesson"><h2 id="next-lesson">{read ? 'Next lesson' : 'First lesson'}</h2>
-      <p>{next.title}, {next.minutes} min</p><button className="primary" onClick={() => go('lessons', next.id)}>{read ? 'Open the next lesson' : 'Open the first lesson'}</button></section>}
+      <p>{next.title}</p><button className="primary" onClick={() => go('lessons', next.id)}>{read ? 'Open the next lesson' : 'Open the first lesson'}</button></section>}
     {all.length > 0 && groups.map(({ area, lessons }) => <section key={area.id} aria-labelledby={`area-${area.id}`}>
       <h2 id={`area-${area.id}`}>{area.name} <span className="soft">{area.weight}% of the exam</span></h2>
       {lessons.length ? area.tasks.map(t => ({ t, own: lessons.filter(l => l.task === t.id) })).filter(x => x.own.length).map(({ t, own }) => <Fragment key={t.id}>{lessons.length > area.tasks.length && <h3>{t.name}</h3>}<ul>{own.map(l => {
@@ -60,9 +61,8 @@ function LessonList({ data, param, go, groups }: ViewProps & { groups: ReturnTyp
         const state = readState(l, data.history.lessons[l.id]), s = isGuided(l) ? stage(l) : null
         return <li key={l.id}>
           <div><button className="link" onClick={() => go('lessons', l.id)}>{l.title}</button>{l.status !== 'verified' && <span className="bad"> Unverified</span>}{data.history.confused[l.id] && <span className="soft"> Still confused</span>}</div>
-          <span>{l.minutes} min</span>
           <span className={state === 'read' ? 'good' : state === 'updated' ? 'bad' : 'soft'}>{READ[state]}</span>
-          <span className={s ? s.stage === 'learned' || s.stage === 'due' ? 'good' : 'soft' : c.passed ? 'good' : 'soft'}>{openCheck(l, data.sessions.lesson) ? 'Check in progress' : s?.stage === 'learned' ? 'Learned' : s?.stage === 'due' ? 'Later check is ready' : s?.stage === 'waiting' ? `Check again from ${day(s.from)}` : checkQuestions(l, data.questions) || c.answered ? c.answered ? `Check: ${c.right} of ${c.total} right` : 'Check not taken' : 'Check awaiting review'}</span>
+          <span className={s ? s.stage === 'learned' || s.stage === 'due' ? 'good' : 'soft' : c.passed ? 'good' : 'soft'}>{openCheck(l, data.sessions.lesson) ? 'Check in progress' : s?.stage === 'learned' ? 'Learned' : s?.stage === 'due' ? 'Later check is ready' : s?.stage === 'waiting' ? `Check again from ${day(s.from)}` : checkQuestions(l, data.questions) || c.answered ? c.answered ? `Check: ${c.right} of ${c.total} right` : '' : 'Check awaiting review'}</span>
         </li>
       })}</ul></Fragment>) : <p className="soft">No lessons in this area yet.</p>}
     </section>)}
@@ -94,23 +94,20 @@ function LessonPage({ data, go, start, resume, onHistory, lesson: l, before, aft
     <p><button className="link" onClick={() => go('lessons')}>All lessons</button></p>
     <h1>{l.title}</h1>
     <p className="soft">{area.name}, {area.weight}% of the exam. Task {l.task}{task && `: ${task.name}`}</p>
-    <p className="facts"><span>{l.minutes} min</span><span>{state === 'unread' ? 'Not read yet' : `Read on ${date(progress!.readAt!)}`}</span><button className="link" onClick={toCheck}>{open ? 'Go to your unfinished check' : 'Go to the check'}</button></p>
+    <p className="facts"><span>{state === 'unread' ? 'Not read yet' : `Read on ${date(progress!.readAt!)}`}</span><button className="link" onClick={toCheck}>{open ? 'Go to your unfinished check' : 'Go to the check'}</button></p>
     {state === 'updated' && <p className="note"><b>Updated.</b> This lesson has been updated since you read it.</p>}
     {l.status !== 'verified' && <p className="note"><b className="bad">Unverified.</b> This lesson is awaiting review. Check facts against its sources before you rely on them.</p>}
 
     {l.body.map((b, i) => <section key={i}><h2>{b.heading}</h2>
-      {terms[i]!.length > 0 && <aside className="terms" aria-label={`Key terms: ${b.heading}`}><p className="soft">Key {terms[i]!.length > 1 ? 'terms' : 'term'}</p>
-        <dl>{terms[i]!.map(k => <div key={k.term}><dt>{k.term}</dt><dd>{k.meaning}</dd></div>)}</dl></aside>}
+      {terms[i]!.length > 0 && <aside className="terms" aria-label={`Key terms: ${b.heading}`}><dl>{terms[i]!.map(k => <div key={k.term}><dt>{k.term}</dt><dd>{k.meaning}</dd></div>)}</dl></aside>}
       <Markdown text={b.markdown} /></section>)}
-    {l.diagram && <section className="wide"><h2>Diagram</h2><ExhibitImage exhibit={l.diagram} src={data.exhibits[l.diagram.file]} /></section>}
+    {l.diagram && <section className="wide"><ExhibitImage exhibit={l.diagram} src={data.exhibits[l.diagram.file]} /></section>}
     <section className="example"><h2>Worked example</h2>
       <Markdown text={l.workedExample.situation} />
       <ol>{l.workedExample.steps.map((s, i) => <li key={i}><Markdown text={s} /></li>)}</ol>
-      <h3>Result</h3><Markdown text={l.workedExample.result} /></section>
+      <Markdown text={`**Result:** ${l.workedExample.result}`} /></section>
     <section><h2>Common trap</h2><Markdown text={l.commonTrap} /></section>
     {l.editionNote && <section><h2>Edition note</h2><Markdown text={l.editionNote} /></section>}
-
-    <CodeRefs lesson={l} />
 
     <section className="resume"><h2 ref={checkHeading} tabIndex={-1}>Check yourself</h2>
       {!check ? <p>The check for this lesson is awaiting review, so it is not offered yet.</p> : <>

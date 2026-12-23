@@ -21,15 +21,11 @@
     ],
     "explain": [
       {
-        "heading": "Think of a cheap printer",
-        "markdown": "A printer can cost very little, and its ink can cost a lot. The price on the box tells you the start of the story. To compare two printers fairly, you add the ink you will buy.\n\nA finish has an \"ink\" too. Someone has to clean it, repair it and one day replace it."
-      },
-      {
         "heading": "First cost and life-cycle cost",
-        "markdown": "The [[first-cost]] is what the owner pays to buy and install the finish. The [[life-cycle-cost]] adds what comes later:\n\n**First cost + care + repairs + replacements - any value left at the end**\n\nA full study can also include energy and the cost of borrowing. Value left at the end is, for example, a floor that still has years of use, or parts that can be sold. For most finishes, care and replacement matter most. When a floor is replaced, count the removal of the old one too. If the business has to close for the work, that is also a real cost."
+        "markdown": "The [[first-cost]] is what the owner pays to buy and install the finish. The [[life-cycle-cost]] adds what comes later, because someone has to clean the finish, repair it and one day replace it:\n\n**First cost + care + repairs + replacements - any value left at the end**\n\nA full study can also include energy and the cost of borrowing. Value left at the end is, for example, a floor that still has years of use, or parts that can be sold. For most finishes, care and replacement matter most. When a floor is replaced, count the removal of the old one too. If the business has to close for the work, that is also a real cost."
       },
       {
-        "heading": "Choose one period for all",
+        "heading": "Compare over the same number of years",
         "markdown": "Compare every choice over the same number of years, called the [[study-period]]. Pick a period that means something to the client. It may be the length of the lease, or the time until the next planned renovation.\n\nA floor that costs $10,000 over 10 years cannot be compared with one that costs $15,000 over 20."
       },
       {
@@ -41,7 +37,7 @@
         "markdown": "A dollar you will spend in 10 years costs you less than a dollar today, because you could invest it until then. A formal study adjusts for this and calls the result **present value**. To find it, you reduce each later cost by a yearly rate. Do this only when the problem gives you the rate. Otherwise, add the plain amounts and say so."
       },
       {
-        "heading": "Then make a decision",
+        "heading": "The lowest total does not always win",
         "markdown": "A lower total is a strong reason, but not the only one. The client may not have the extra money now, or may leave in three years. A finish that fails its job is out, however cheap it is to own. Show the client both numbers, and explain what each one buys."
       }
     ],
@@ -117,7 +113,7 @@
       "Use the same number of years for every choice, and one that fits the client.",
       "The finish must do its job first. Then compare what it costs to own."
     ],
-    "simpler": "You need winter boots. One pair is $40 and falls apart each spring. Another is $100 and lasts four winters.\n\nIf you leave for a warm country after this winter, buy the $40 pair. If you stay four winters, the cheap boots cost you $160. The better boots cost $100, and you have dry feet all along.\n\nSo the right pair depends on how long you will need boots. The price tag never tells you that.\n\nFloors and wall coverings work the same way. Before you compare, ask the client: \"How long will you be here?\" Then add up everything they will pay until then, including the work of taking the old one out.",
+    "simpler": "You need winter boots. One pair is $40 and falls apart each spring. Another is $100 and lasts four winters.\n\nIf you leave for a warm country after this winter, buy the $40 pair. If you stay four winters, the cheap boots cost you $160. The better boots cost $100, and you have dry feet all along.\n\nSo the right pair depends on how long you will need boots.\n\nFloors and wall coverings work the same way. Before you compare, ask the client: \"How long will you be here?\" Then add up everything they will pay until then, including the work of taking the old one out.",
     "another": {
       "situation": "A pop-up bookshop has a three-year lease on 600 square feet. Floor P costs $3 a square foot installed and lasts 4 years, with care of $1.00 a square foot each year. Floor Q costs $10 installed and lasts 15 years, with care of $0.50. Use plain amounts. The owner has read that \"quality is cheaper in the end\". Is it cheaper here?",
       "steps": [

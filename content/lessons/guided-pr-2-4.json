@@ -19,8 +19,8 @@
     ],
     "explain": [
       {
-        "heading": "One main idea about the arrangement",
-        "markdown": "If a friend asks how a town is laid out, you might say, \"Two streets that cross at a square.\" You leave out every house, and yet your friend understands the town.\n\nDesigners call such a basic arrangement the [[parti]]. An inn that opened in 1951 shows it well. It joined a hotel and a motor inn, a place for people who travel by car. The center section had hotel rooms along indoor corridors. In the two wings, guests entered their rooms from outside, close to their parked cars. That one arrangement shaped how guests reached their rooms.\n\nThe parti is not the whole [[design-concept]]. The concept is the overall idea of how the design answers the client's need, such as \"every visitor can see where help is\". The parti is the arrangement that carries it, such as rooms on four sides of one open hall. Some books call a physical idea like this a design concept too."
+        "heading": "The parti is the basic arrangement",
+        "markdown": "If a friend asks how a town is laid out, you might say, \"Two streets that cross at a square.\" You leave out every house, and yet your friend understands the town.\n\nDesigners call such a basic arrangement the [[parti]]. An inn that opened in 1951 shows it. The center section had hotel rooms along indoor corridors. In the two wings, guests entered their rooms from outside, close to their parked cars.\n\nThe parti is not the whole [[design-concept]]. The concept is the overall idea of how the design answers the client's need, such as \"every visitor can see where help is\". The parti is the arrangement that carries it, such as rooms on four sides of one open hall. Some books call a physical idea like this a design concept too."
       },
       {
         "heading": "Five common arrangements",
@@ -95,10 +95,10 @@
       ],
       "trap": "Mixing up concept and parti. The concept is the overall idea for solving the client's problem, and it can cover the plan, light, color and materials. The parti is only the basic arrangement of the plan.",
       "memorize": "The five arrangements and what each is good for, and the question that each diagram answers.",
-      "lookUp": "Nothing to look up. Underline the strongest need in the question before you look at the sketches."
+      "lookUp": ""
     },
     "takeaways": [
-      "The parti is the basic arrangement of the whole plan. You can draw it in seconds.",
+      "The parti is the basic arrangement of the whole plan.",
       "Choose the arrangement from the strongest need in the program.",
       "Name the question first, and then pick the diagram that answers it."
     ],
@@ -123,7 +123,7 @@
           "why": "The cell says \"next to, handing over cash daily\". Now there is a reason to confirm or change."
         }
       ],
-      "result": "You bring three small drawings to the next meeting. The lounge has its full area. The bench moves to the lower floor. The accountant explains that payments are now made by card, so the rating changes to \"no link\". Three arguments become three short answers."
+      "result": "You bring three small drawings to the next meeting. The lounge has its full area. The bench moves to the lower floor. The accountant explains that payments are now made by card, so the rating changes to \"no link\"."
     },
     "checkQuestionIds": [
       "PR-5401",

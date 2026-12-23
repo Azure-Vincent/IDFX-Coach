@@ -23,22 +23,22 @@
     "explain": [
       {
         "heading": "Three jobs for light",
-        "markdown": "Think of your living room at night. One lamp makes the room safe to cross. Another helps you read. A small one shines on a picture you love. You could not swap them.\n\nDesigners call these jobs layers:\n\n- [[ambient-light|Ambient light]] is soft, general light for the whole room.\n- [[task-light|Task light]] falls on the work: a desk, a counter, a bench.\n- [[accent-light|Accent light]] picks out a feature. It works by contrast, so the things around it must be less bright.\n\nWith good task light, the general light can be lower. That saves energy and makes the room calmer."
+        "markdown": "Think of your living room at night. One lamp makes the room safe to cross. Another helps you read. A small one shines on a picture you love.\n\nDesigners call these jobs layers:\n\n- [[ambient-light|Ambient light]] is soft, general light for the whole room.\n- [[task-light|Task light]] falls on the work: a desk, a counter, a bench.\n- [[accent-light|Accent light]] picks out a feature. It works by contrast, so the things around it must be less bright.\n\nWith good task light, the general light can be lower. That saves energy and makes the room calmer."
       },
       {
-        "heading": "Start with people, not with fixtures",
+        "heading": "Start with what people do",
         "markdown": "Take the furniture plan. Mark what people do in each place and what they should notice. Then add the layers one at a time.\n\nDo not begin with an even pattern of lights. It treats a path, a desk and a painting as if they were the same."
       },
       {
-        "heading": "Place each layer with care",
+        "heading": "Where each layer goes",
         "markdown": "- **Ambient:** spread soft light over the room. Let some of it reach the walls and people's faces.\n- **Task:** put the light in front of the person or to the side. If it comes from behind, the body shades the work. Shield it, so that nobody sees the bare lamp.\n- **Accent:** aim at the feature from an angle, not straight into the eyes of visitors.\n\nCheck shiny things. A light can bounce off a screen or a glass case into someone's eyes."
       },
       {
-        "heading": "Decide which lights work together",
+        "heading": "Group the lights that work together",
         "markdown": "Lights that turn on or dim together form a [[control-group]]. Mark each group with a letter on the plan. Do not mix two layers in one group.\n\nNear windows, group the lights in rows parallel to the glass, because daylight fades with distance. Put switches by the door, where people come in."
       },
       {
-        "heading": "Then share the ceiling",
+        "heading": "Check for clashes and light the way out",
         "markdown": "Lay your lights over the ceiling plan with the air, sprinklers and exit signs. Move what clashes. Show lights on walls on this plan too, so that every light and group is on one sheet. An elevation gives their height.\n\nLight for the way out is a separate matter. The codes decide where it is needed, and that it must work when the power fails. A mood setting may not leave a way out in the dark while people are in the building.\n\nThis is a first layout. A lighting designer or an engineer checks the light levels and the power."
       }
     ],
@@ -107,7 +107,7 @@
       ],
       "trap": "Solving every complaint with more light. Often the light is in the wrong place, or all of it does the same job.",
       "memorize": "Ambient for the room, task for the work, accent for the feature. Task light from the front or the side.",
-      "lookUp": "Light levels, power limits and emergency lighting come from the codes and from the engineers. Do not guess them."
+      "lookUp": "Light levels, power limits and emergency lighting come from the codes and from the engineers."
     },
     "takeaways": [
       "Give every light a job: the room, the work or the feature.",

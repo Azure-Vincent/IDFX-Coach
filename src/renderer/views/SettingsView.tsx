@@ -13,7 +13,7 @@ export function SettingsView({ data: { settings, version }, onSettings: onChange
     <p className="field"><label htmlFor="size">Text size</label><select id="size" value={settings.textScale} onChange={e => onChange({ ...settings, textScale: Number(e.target.value) })}>
       {TEXT_SIZES.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></p>
     <div className="sample" role="group" aria-label="Sample text"><p>A client asks for a quieter meeting room. What should the designer ask first?</p>
-      <p>Questions look like the line above. Lessons and explanations look like this one. Choose a size you can read without leaning in.</p></div>
+      <p>Lessons and explanations look like this.</p></div>
     <p className="soft">On any screen, Ctrl with plus or minus changes the size, and Ctrl with 0 returns to 100%.</p>
     <h2>Practice</h2>
     <p className="chips"><label><input type="checkbox" checked={!settings.hideTimer} aria-describedby="timer-help" onChange={e => onChange({ ...settings, hideTimer: !e.target.checked })} />Show the running timer on questions</label></p>
@@ -52,7 +52,7 @@ function Guidebook({ settings, onChange }: { settings: Settings; onChange: (s: S
   }
 
   return <section aria-labelledby="guidebook"><h2 id="guidebook">Your guidebook PDF</h2>
-    <p>If you own The Codes Guidebook for Interiors as a PDF, link it here. Lessons can then open it at the right page. The file stays where it is. IDFX Coach remembers only its location and never copies it.</p>
+    <p>Link your PDF of The Codes Guidebook for Interiors, and lessons can open it at the right page. The file is never copied.</p>
     <p className="path">{path ? <><b>Linked file</b><br />{path}</> : 'No PDF is linked.'}</p>
     <p className="actions"><button ref={choose} onClick={() => void link()}>{path ? 'Change PDF' : 'Link a PDF'}</button>
       {path && <button onClick={remove}>Remove link</button>}</p>
@@ -60,7 +60,7 @@ function Guidebook({ settings, onChange }: { settings: Settings; onChange: (s: S
       <span className="actions"><input id="offset" className="offset" inputMode="numeric" autoComplete="off" value={offset} aria-invalid={!good} aria-describedby="offset-help"
         onChange={e => { setOffset(e.target.value); setSay(''); if (/^\d{1,4}$/.test(e.target.value.trim())) onChange({ ...settings, guidebookOffset: Number(e.target.value) }) }} />
         <button disabled={!good} onClick={() => void test()}>Test: open printed page 1</button></span></p>
-      <p id="offset-help" className={good ? 'soft help' : 'bad help'}>{good ? 'Covers and contents pages come first in the PDF. With 34, printed page 1 is PDF page 35. That fits the 8th edition PDF this app was checked against.' : `Enter a whole number, such as 34. Until then, ${settings.guidebookOffset} is used.`}</p></>}
+      <p id="offset-help" className={good ? 'soft help' : 'bad help'}>{good ? 'With 34, printed page 1 is PDF page 35. That fits the 8th edition.' : `Enter a whole number, such as 34. Until then, ${settings.guidebookOffset} is used.`}</p></>}
     <div className="said"><p role="status">{say}</p>
       {error && <p role="alert" className="bad">{error}</p>}</div>
   </section>

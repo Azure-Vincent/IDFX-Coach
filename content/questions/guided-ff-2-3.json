@@ -80,7 +80,7 @@
       "Too high for the chair: 23 (1 person)",
       "2 + 1 = 3 people"
     ],
-    "explanation": "Three people are outside the range. An answer of 5 leaves out the people at 17 and 22 inches, but the lowest and highest settings fit them. An answer of 1 looks only at the tall end. The chair is still a good choice for the team, as long as three other chairs are ordered with it.",
+    "explanation": "An answer of 5 leaves out the people at 17 and 22 inches, but the lowest and highest settings fit them. An answer of 1 looks only at the tall end. The chair is still a good choice for the team, as long as three other chairs are ordered with it.",
     "usesCodeValue": false,
     "sources": [
       {

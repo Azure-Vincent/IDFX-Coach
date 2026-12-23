@@ -564,7 +564,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Laminate is thin, so the surface of the core can show through it. Gloss and dark colors make this easier to see. Particleboard is a sound general core, but fiberboard is smoother and suits high-gloss work. The rest of the assembly has already been checked.",
+    "explanation": "Laminate is thin, so the surface of the core can show through it. Gloss and dark colors make this easier to see. Particleboard is a sound general core, but fiberboard is smoother and suits high-gloss work.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1026,7 +1026,7 @@
     "answer": {
       "targetId": "1"
     },
-    "explanation": "Check each seam for wear, then for light. Seams last longer away from heavy traffic and doorways, and they show less when they run toward the windows than when light falls across them. Only line 1 passes both checks.",
+    "explanation": "Check each seam for wear, then for light. Seams last longer away from heavy traffic and doorways, and they show less when they run toward the windows than when light falls across them.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1249,7 +1249,7 @@
       "8 full panels: 8 x 24 = 192 in, which leaves 38 in",
       "Each border: 38 / 2 = 19 in"
     ],
-    "explanation": "Narrow slivers at the edge make a ceiling look like an afterthought. When the first layout leaves borders under half a panel, take out one full panel and share its width between the two sides. The ceiling stays centered and the borders look deliberate.",
+    "explanation": "Narrow slivers at the edge make a ceiling look like an afterthought. When the first layout leaves borders under half a panel, take out one full panel and share its width between the two sides.",
     "usesCodeValue": false,
     "sources": [
       {

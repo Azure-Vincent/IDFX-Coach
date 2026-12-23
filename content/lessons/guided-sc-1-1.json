@@ -32,7 +32,7 @@
       },
       {
         "heading": "Compare the schemes the same way",
-        "markdown": "Take one criterion at a time and check every scheme against it. Note what on the plan makes you say yes or no. Then do the same for the [[design-concept]], the central idea of the project. A scheme can pass every test and still miss it. Say that a candle maker approved the idea \"you watch everything being made\". A plan that hides the workshop behind a solid wall may meet each need, but it does not express that idea.\n\nYou may find that no scheme passes everything. That is useful. Improve the best one where it fails, instead of starting again."
+        "markdown": "Take one criterion at a time and check every scheme against it. Note what on the plan makes you say yes or no. Then do the same for the [[design-concept]], the central idea of the project. A scheme can pass every test and still miss it. Say that a candle maker approved the idea \"you watch everything being made\". A plan that hides the workshop behind a solid wall may meet each need, but it does not express that idea.\n\nIf no scheme passes everything, improve the best one where it fails, instead of starting again."
       },
       {
         "heading": "Answer a preference with a question",
@@ -44,7 +44,7 @@
       "steps": [
         {
           "do": "Restate the four approved criteria before you discuss either scheme.",
-          "why": "Everyone now looks for the same things. The talk starts from the goals and not from the drawings."
+          "why": "The talk starts from the goals and not from the drawings."
         },
         {
           "do": "Check the needs first. Signing in private: A fails, because the chairs are beside the table. B passes.",
@@ -91,20 +91,20 @@
       ],
       "trap": "Choosing the scheme with the most features. One missed need outweighs any number of wants.",
       "memorize": "The order: goals, agreed criteria, needs before wants, then compare. A criterion comes from a goal, can be checked, and does not name the solution.",
-      "lookUp": "Nothing here comes from the code text supplied with the exam. In real work, look up the program: the written record of the client's goals, needs and budget."
+      "lookUp": "In real work, look up the program: the written record of the client's goals, needs and budget."
     },
     "takeaways": [
       "Ask what a feature is for. The answer is the goal.",
       "Agree a few criteria before you show options, and check needs before wants.",
       "When a client has a favorite, ask which goal it serves."
     ],
-    "simpler": "Think about choosing a bag for a trip. If you walk into the store with no plan, you pick the prettiest one. At home it does not fit your laptop.\n\nNow decide first: it must hold the laptop, and it must fit under a seat. It would be nice if it were green. In the store you put back every bag that fails the first two points, even the lovely one. Among the bags that are left, green can win.\n\nA design is chosen the same way. The list comes first, the shopping second. And if you fall for a bag that is not on the list, ask yourself why. Perhaps you forgot something important.",
+    "simpler": "Think about choosing a bag for a trip. If you walk into the store with no plan, you pick the prettiest one. At home it does not fit your laptop.\n\nNow decide first: it must hold the laptop, and it must fit under a seat. It would be nice if it were green. In the store you put back every bag that fails the first two points, even the lovely one. Among the bags that are left, green can win.\n\nA design is chosen the same way. If you fall for a bag that is not on the list, ask yourself why. Perhaps you forgot something important.",
     "another": {
       "situation": "A retired couple are redoing their kitchen. They approved three needs: two people can cook at once, everything used daily is within easy reach, and the cost stays within the budget. You show one scheme with a large island. One partner says, \"My sister has an island and I hate it.\"",
       "steps": [
         {
           "do": "Ask what is wrong with the sister's island.",
-          "why": "A strong feeling often comes from a real experience. You need the reason, not only the verdict."
+          "why": "A strong feeling often comes from a real experience."
         },
         {
           "do": "Listen to the answer: \"You are always walking around it to get to the fridge.\"",
@@ -119,7 +119,7 @@
           "why": "The scheme fails on an agreed point, not because of someone else's kitchen."
         }
       ],
-      "result": "Move the island or replace it with a peninsula, then check all four criteria again. The complaint improved the design because you turned it into something you could test."
+      "result": "Move the island or replace it with a peninsula, then check all four criteria again."
     },
     "checkQuestionIds": [
       "SC-4101",

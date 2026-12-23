@@ -173,7 +173,7 @@
         "barn": "R"
       }
     },
-    "explanation": "Read the activity and ignore the name. Skill training for adults is Group B, although \"academy\" sounds like a school. Making boots is Group F, and selling them to the public is Group M. Guests sleep in the Boot Barn, so it is Group R. Nobody looks at the boots in the Boot Gallery. They are only stored there, so it is Group S.",
+    "explanation": "Read the activity and ignore the name. Skill training for adults is Group B, although \"academy\" sounds like a school. Nobody looks at the boots in the Boot Gallery. They are only stored there, so it is Group S.",
     "usesCodeValue": true,
     "codeRefs": [
       {
@@ -428,7 +428,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Accessory uses in most cases need no fire-rated wall between them and the main use. Rooms for sleeping are an exception, because people who are asleep notice a fire late. The guest room therefore needs rated walls between it and the store, even though it is small. The other three rooms can open to the sales floor without a separation for their use.",
+    "explanation": "Accessory uses in most cases need no fire-rated wall between them and the main use. Rooms for sleeping are an exception, because people who are asleep notice a fire late. The guest room therefore needs rated walls between it and the store, even though it is small.",
     "usesCodeValue": true,
     "codeRefs": [
       {

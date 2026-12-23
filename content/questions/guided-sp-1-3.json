@@ -124,7 +124,7 @@
     "answer": {
       "targetId": "2"
     },
-    "explanation": "Look for the place where the most people pass through someone else's space. The main route cuts between two rows of quiet desks, and the chairs stand on it. Move the quiet desks away from the route. The other places serve only a few people.",
+    "explanation": "Look for the place where the most people pass through someone else's space. Move the quiet desks away from the route.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -237,7 +237,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Not every meeting of paths is a fault. Ask what each group carries and what the other is doing at that moment. Trash beside lunch is a health and comfort problem. The other three are harmless or even useful.",
+    "explanation": "Not every meeting of paths is a fault. Ask what each group carries and what the other is doing at that moment. Trash beside lunch is a health and comfort problem.",
     "usesCodeValue": false,
     "sources": [
       {

@@ -21,11 +21,11 @@
     ],
     "explain": [
       {
-        "heading": "Two questions about every part",
+        "heading": "Does it burn, and how long does it hold?",
         "markdown": "Put a log and a steel rod in a campfire. The log burns. The steel does not, but it gets soft and bends. So ask two questions about each main part of a building.\n\n- **Does it burn?** A material that does not is [[noncombustible]]: steel, brick, concrete.\n- **How long does it hold in a fire?** That is its [[fire-resistance-rating]], in hours. Two hours means it passed a test. It does not mean fireproof."
       },
       {
-        "heading": "Five types and two letters",
+        "heading": "The five construction types and their letters",
         "markdown": "The 2021 International Building Code (IBC) puts every building into one of five groups, by its materials and hours. The group is the [[construction-type]].\n\nTypes I and II are noncombustible. Type III has noncombustible outside walls, but the inside may be wood. Type IV uses **mass timber**: large pieces of wood, solid or built up from smaller ones. **Heavy timber** is the oldest form. It was first made of solid wood. Large pieces char on the outside and burn slowly. Type V may use any material the code allows, including ordinary wood.\n\nThe letter shows the protection. In Type IIA, the steel frame needs a 1 hour rating. In Type IIB it needs none. **A does not mean sprinklers.** Sprinklers do not change the type."
       },
       {
@@ -37,7 +37,7 @@
         "markdown": "A building must meet **every** requirement of its type. If one main part fails, the whole building drops to a lower type. It may then be too tall or too large for its use.\n\nThis is why interior work matters. A hole through a rated floor, or a column with its cover cut away, can weaken the whole building.\n\nA wall that carries nothing can have a rating too. The walls around an exit stair, for example, often have to keep fire and smoke out while people leave. So ask two things before you remove a wall: does it carry weight, and does it have a fire rating?\n\nIn Types I and II, new walls should be noncombustible too. The code lists exceptions, such as many nonbearing walls of **fire-retardant-treated wood**, which is wood treated to burn slowly."
       },
       {
-        "heading": "Finding the type",
+        "heading": "How to find the type",
         "markdown": "Start with the original drawings. Then ask the architect, an engineer or the [[code-official]]. Never name the type from a photo."
       }
     ],
@@ -104,7 +104,7 @@
         "\"Steel\" with nothing around it: it does not burn, but it may have no rating.",
         "\"Cut,\" \"drill\" or \"remove\" near a rated part: the type may be at risk."
       ],
-      "trap": "Reading A as \"has sprinklers.\" The letter is about the protection of the building's parts. Sprinklers are a separate question.",
+      "trap": "Reading A as \"has sprinklers.\" The letter is about the protection of the building's parts.",
       "memorize": "The five types in one line each, what A and B mean, and the three separate limits.",
       "lookUp": "The hours in IBC Table 601, and the limits in Tables 504.3 (height), 504.4 (stories) and 506.2 (area). First pick the use, then the sprinkler row, then the type. The tables have more rules for special cases, and other parts of the code may ask for sprinklers anyway."
     },

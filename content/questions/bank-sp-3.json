@@ -34,7 +34,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Two plans that will be read against each other should share one scale, and it should be a standard scale the reader can measure. At 1/8 inch to the foot each plan is 10 by 6 inches, so both fit. At 1/4 inch each is 20 by 12 inches, and two of them do not fit side by side, stacked or turned on end.",
+    "explanation": "Two plans that will be read against each other should share one scale, and it should be a standard scale the reader can measure.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -163,7 +163,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "An interior elevation is drawn as if you stand in the room and face the wall. Facing south, east is on your left and west is on your right. The south wall therefore reads cabinet, counter, door, even though the plan shows those items in the opposite order from left to right. The north wall has the same three items, but facing it the door is on the left.",
+    "explanation": "An interior elevation is drawn as if you stand in the room and face the wall. Facing south, east is on your left and west is on your right. The south wall therefore reads cabinet, counter, door, even though the plan shows those items in the opposite order from left to right.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -253,7 +253,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "A reflected ceiling plan is drawn as if the ceiling were seen in a mirror on the floor. This keeps north, and every wall, where the floor plan has it, so a point in one drawing sits over the same point in the other. A view drawn as if looking straight up would be reversed from side to side.",
+    "explanation": "A reflected ceiling plan is drawn as if the ceiling were seen in a mirror on the floor. This keeps north, and every wall, where the floor plan has it, so a point in one drawing sits over the same point in the other.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -468,7 +468,7 @@
         "h106": "A"
       }
     },
-    "explanation": "Read the cut mark first. The arrowheads point west, so the section is seen by someone facing west. South is then on the left and north on the right. The section reads 9 feet, 12 feet, 15 feet and 10 feet 6 inches from left to right, so those heights run from south to north on the plan. Heights must agree in both drawings, because the ceiling plan carries the notes and the section shows the steps.",
+    "explanation": "Read the cut mark first. The arrowheads point west, so the section is seen by someone facing west. South is then on the left and north on the right. Heights must agree in both drawings, because the ceiling plan carries the notes and the section shows the steps.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -597,7 +597,7 @@
         "persp": "5"
       }
     },
-    "explanation": "Draw first what the other drawings depend on. Every drawing needs the measured walls. The lamps need the tables. The section needs the lamps and the lowered ceiling. The view from the door needs heights that the section has proved. Starting with the attractive view means redrawing it each time a height changes.",
+    "explanation": "Draw first what the other drawings depend on. Starting with the attractive view means redrawing it each time a height changes.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1011,7 +1011,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "One move can touch several drawings. List what moves, then ask which views show those things. The counter, shelf and lamps appear in the floor plan, the ceiling plan and the north elevation. A view that faces the opposite wall shows none of them.",
+    "explanation": "One move can touch several drawings. List what moves, then ask which views show those things.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -1375,7 +1375,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "A section shows what the cut passes through and what lies beyond it, in the direction of the arrowheads. This cut looks north. The window is in the wall being cut, and the stair and vault door are north of the line. The teller counter is south of the line, behind the viewer, so it belongs in a section that looks the other way.",
+    "explanation": "A section shows what the cut passes through and what lies beyond it, in the direction of the arrowheads. The teller counter is south of the line, behind the viewer, so it belongs in a section that looks the other way.",
     "usesCodeValue": false,
     "sources": [
       {

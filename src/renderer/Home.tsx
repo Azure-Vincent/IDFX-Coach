@@ -32,9 +32,9 @@ export function Home({ data, go, start, resume, onQuestion }: ViewProps) {
   return (
     <div className="page practice-setup">
       <h1>Practice</h1>
-      <p>{verified} practice questions, each checked against a named source. The questions for mock exams are kept apart, so they stay new to you.</p>
+      <p>{verified} questions, each checked against a named source. Mock exam questions are kept apart, so they stay new to you.</p>
       {session && <section className="resume"><h2>Session in progress</h2>
-        <p>{done} of {session.items.length} answered. Your place and any unsent answer are saved.</p>
+        <p>{done} of {session.items.length} answered.</p>
         <button className="primary" onClick={() => resume('practice')}>Resume session</button></section>}
       <section className={session ? 'new' : 'resume'}><h2>New session</h2>
         <p role="status">{!available ? 'No questions match. Clear a filter to continue.'
@@ -45,13 +45,12 @@ export function Home({ data, go, start, resume, onQuestion }: ViewProps) {
             <select id="count" value={f.count} onChange={e => setF({ ...f, count: Number(e.target.value) })}>{[5, 10, 20, 40].map(n => <option key={n}>{n}</option>)}</select></span>
         </div></section>
       {walls.length > 0 && <section className="topic"><h2>Which walls come out?</h2>
-        <p>Floor plans with one task: find the walls to take down so that the client gets the space they need. {walls.length} plans in this set, new and missed ones first, from easier to harder.</p>
+        <p>Find the walls to take down so that the client gets the space they need. {walls.length} plans, new and missed ones first.</p>
         <div className="actions"><button onClick={() => start(sessionOf(walls, 'practice'))}>{session ? 'Practice wall plans and discard saved session' : 'Practice wall plans'}</button>
           {data.lessons.some(l => l.id === WALL_LESSON && l.status === 'verified') && <button className="link" onClick={() => go('lessons', WALL_LESSON)}>Read the lesson first</button>}</div></section>}
       <section className="filters">
         <div className="head"><h2 ref={filters} tabIndex={-1}>Filters</h2>
           {filtered && <button className="quiet" onClick={() => { setF(o => ({ ...o, ...NO_FILTERS })); filters.current?.focus() }}>Clear filters</button>}</div>
-        <p className="soft">Leave a filter empty to include everything.</p>
         {group('Content area', 'areas', data.exam.areas.map(a => [a.id, a.name]))}
         {group('Question type', 'types', TYPES)}
         {group('Difficulty', 'difficulty', LEVELS)}

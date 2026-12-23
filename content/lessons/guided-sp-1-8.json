@@ -6,7 +6,7 @@
     "task": "SP.1",
     "title": "Accessible routes and turning space",
     "minutes": 11,
-    "why": "A hearing-aid shop opens with wide doors and a ramp. At the hearing-test room, a customer using a wheelchair cannot pull the door open. A plant stand fills the floor beside the handle. Each piece passed a check. The trip did not.",
+    "why": "A hearing-aid shop opens with wide doors and a ramp. At the hearing-test room, a customer using a wheelchair cannot pull the door open. A plant stand fills the floor beside the handle.",
     "bigIdea": "Plan the whole trip of a person using a wheelchair: travel, pass through doors, stop, turn and come back.",
     "newTerms": [
       "accessible-route",
@@ -29,7 +29,7 @@
         "markdown": "Push a full shopping cart through a small store. You notice every tight corner, every door that opens toward you and every aisle that stops at a wall. A person using a wheelchair notices the same things on each visit.\n\nAn [[accessible-route]] is a path with no breaks and no barriers. It links the entrance to the rooms and to the things people use. One tight place breaks the whole route."
       },
       {
-        "heading": "Widths for traveling",
+        "heading": "Widths of the route",
         "markdown": "These sizes come from the 2010 ADA Standards:\n\n- **Route:** at least 36 inches clear.\n- **Short narrow place:** 32 inches is allowed, for a length of up to 24 inches.\n- **Doorway:** at least 32 inches clear with the door open.\n- **Half turn** around something less than 48 inches wide: 42 inches going in, 48 at the turn, 42 coming out. If the turn is at least 60 inches deep, the aisles may stay at 36."
       },
       {
@@ -37,12 +37,12 @@
         "markdown": "The exam uses the standard **ICC A117.1-2017**. Its sizes depend on the building:\n\n- **New building:** 30 by 52 inches to stop, and a circle 67 inches across to turn.\n- **Existing building:** 30 by 48 inches to stop, and 60 to turn.\n\nThe 2010 ADA Standards ask for 30 by 48 and 60 in both.\n\nA [[turning-space]] can also be a T. In a new building, one allowed T is 64 inches wide and 60 deep. The ADA T fits a 60-inch square.\n\nPart of the circle may lie under an open counter. In new buildings, that part is at most 10 inches deep.\n\nSo do not answer \"60\" from memory. Ask which standard the question names, and whether the building is new or existing. For work inside an old building, ask the code official which size applies. A 67-inch circle satisfies both.\n\nCertain rooms must have a turning space, such as accessible fitting rooms. It is wise at the end of any dead-end aisle."
       },
       {
-        "heading": "Floor beside the door",
+        "heading": "Clear floor beside the door",
         "markdown": "A door needs [[maneuvering-clearance]] on both sides. Under the ADA, to pull a door open from the front, a person needs floor 60 inches deep that reaches 18 inches past the handle side. The amount changes with the direction of approach, and with pushing or pulling. Keep cabinets, plants and trash cans out of this space."
       },
       {
         "heading": "Go past the minimum",
-        "markdown": "A plan can meet every size and still send some people another way. Universal design asks for one plan that works for as many people as possible. Use the same entrance and the same route for everyone. Leave room for a helper to move beside a person. Make main paths wide enough for two people to pass. See the lesson “Accessible or universal?”."
+        "markdown": "A plan can meet every size and still send some people another way. Universal design asks for one plan that works for as many people as possible. Use the same entrance and the same route for everyone. Leave room for a helper to move beside a person. Make main paths wide enough for two people to pass."
       }
     ],
     "picture": {
@@ -135,7 +135,7 @@
           "why": "The turn grows from 48 to 60 inches, and the 38-inch aisles now comply."
         }
       ],
-      "result": "The aisles stay as they are, and the shelf gets shorter. The owner checked the right number for the wrong movement."
+      "result": "The aisles stay as they are, and the shelf gets shorter."
     },
     "editionNote": "The exam uses ICC A117.1-2017. This lesson takes its sizes for stopping and turning from sections 304 and 305 of that edition. The sizes for routes, half turns and doors are from the 2010 ADA Standards, because we could not open those sections of A117.1-2017. Look them up in the text you are given.",
     "checkQuestionIds": [

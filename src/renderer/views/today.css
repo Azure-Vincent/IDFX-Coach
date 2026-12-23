@@ -13,9 +13,8 @@
 .standing section+section{margin-top:var(--s6)}.standing .big{font:600 var(--t-lead)/1.4 var(--sans)}.standing p{margin-bottom:var(--s2)}
 
 .plan{list-style:none;padding:0;margin:0 0 var(--s2)}
-.plan li{display:grid;grid-template-columns:5.5rem 5.5rem minmax(0,1fr);column-gap:var(--s2);margin:0;padding:var(--s2) 0;border-bottom:1px solid var(--line);line-height:1.75rem}
+.plan li{display:grid;grid-template-columns:5.5rem minmax(0,1fr);column-gap:var(--s2);margin:0;padding:var(--s2) 0;border-bottom:1px solid var(--line);line-height:1.75rem}
 .plan .link{line-height:1.5}
-.plan .minutes{font-variant-numeric:tabular-nums}
 .today summary{width:fit-content;padding:var(--s1) 0;line-height:1.75rem;color:var(--accent)}.today summary:hover{color:var(--strong);text-decoration:underline;text-underline-offset:.2em}
 .today details[open]{margin-bottom:var(--s4)}.today details h3{margin-top:var(--s4)}
 .today details dl div{padding:var(--s2) 0}.today dt{font-weight:400}
@@ -29,7 +28,7 @@
 @media(max-width:1080px){.sides{display:block}.standing{margin-top:var(--s7)}}
 @media(max-width:800px){.sides.open .standing{display:block}.sides.open .standing section+section{margin-top:var(--s6)}}
 @media(max-width:560px){
-  .plan li{grid-template-columns:5.5rem minmax(0,1fr)}.plan li>:last-child{grid-column:2}
+  
   .mastery{font-size:var(--t-small)}.mastery th,.mastery td{padding-right:var(--s2);overflow-wrap:break-word}.mastery th:first-child{width:42%}.mastery th:last-child,.mastery td:last-child{width:25%;padding-right:0}
   .mastery tbody th .soft{display:block;margin:0;white-space:normal}.level{display:block}.level .bar{display:block;margin-top:var(--s1)}
 }

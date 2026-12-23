@@ -6,7 +6,7 @@
     "task": "PD.3",
     "title": "Elements, principles and visual order",
     "minutes": 11,
-    "why": "In the lobby of a mountain rescue base, one wall holds everything: the call-out number, the duty list, photos, donors and club news. All the panels have the same size. A volunteer who runs in at night searches the whole wall for one number. Nothing is missing. It has no order.",
+    "why": "In the lobby of a mountain rescue base, one wall holds everything: the call-out number, the duty list, photos, donors and club news. All the panels have the same size. A volunteer who runs in at night searches the whole wall for one number. Nothing is missing, but the wall has no order.",
     "bigIdea": "Decide what people must notice first, then use size, contrast and position to make it so.",
     "newTerms": [
       "emphasis",
@@ -35,12 +35,12 @@
         "markdown": "When a wall, a sign or a page gives information, some of it matters more. An [[informational-hierarchy]] ranks the content and shows the rank to the eye.\n\n1. List the content.\n2. Ask what happens if people read only one line. That line comes first.\n3. Give it the largest size, the strongest contrast, a good position and some empty space.\n4. Make everything else quieter, in steps.\n\nThe last step is often forgotten. If everything is large and bright, nothing leads."
       },
       {
-        "heading": "Notice how a space feels",
+        "heading": "How distance and seating affect people",
         "markdown": "Visual order is about what people see. Spatial awareness is about how they sense a room around them. People like to keep some distance from others. How we use distance, called [[proxemics]], changes with culture, activity and relationship.\n\nMany people also choose a seat with a wall behind them and a view of the door. A small, low space can feel personal, and a very large one can feel formal. These are tendencies, not laws, so watch and ask the people you design for. The lesson “How people read a space” goes further."
       }
     ],
     "picture": {
-      "caption": "The same six panels, before and after ranking. Nothing was removed. The order is now visible.",
+      "caption": "The same six panels, before and after ranking. Nothing was removed.",
       "exhibit": {
         "file": "exhibits/guided-pd32-wall.svg",
         "width": 700,
@@ -106,7 +106,7 @@
       "Rank the content first, then show the rank by size, contrast, position and space.",
       "People sense distance, height and enclosure, so watch how they use a room."
     ],
-    "simpler": "You leave a note on the kitchen table for your family. You write about the weather, the cat, the shopping, and that the stove is broken. If every line looks the same, someone may turn on the stove.\n\nSo you write STOVE BROKEN at the top in big letters. You leave a gap. Then you write the rest in small letters. You did not remove anything. You put it in order.\n\nA wall, a sign or a room can do the same. Ask what must not be missed. Make it big, give it space and put it where eyes go first. Then calm down the rest. The quiet parts are what let the loud part speak.",
+    "simpler": "You leave a note on the kitchen table for your family. You write about the weather, the cat, the shopping, and that the stove is broken. If every line looks the same, someone may turn on the stove.\n\nSo you write STOVE BROKEN at the top in big letters. You leave a gap. Then you write the rest in small letters. You did not remove anything. You put it in order.\n\nA wall, a sign or a room can do the same. Ask what must not be missed. Make it big, give it space and put it where eyes go first. Then calm down the rest.",
     "another": {
       "situation": "A vaccination clinic has a waiting room with 24 chairs in two long rows. The rows face each other, 4 feet apart, in the middle of the room. The manager says, \"People stand, although half of the chairs are free. We need softer chairs.\" What do you propose?",
       "steps": [

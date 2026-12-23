@@ -28,10 +28,10 @@ export function WeakView({ data, param, go, start, resume }: ViewProps) {
     <div className="page weak">
       <h1>Weak spots</h1>
       {session && <section className="resume"><h2>Session in progress</h2>
-        <p>{done} of {session.items.length} answered. Your place and any unsent answer are saved.</p>
+        <p>{done} of {session.items.length} answered.</p>
         <button className="primary" onClick={() => resume('weak')}>Resume session</button></section>}
       {!available ? <>
-        <p>{only ? `There are no verified questions on "${only.name}" yet.` : 'There are no verified questions yet.'} Weak spots uses only questions that were checked against a source.</p>
+        <p>{only ? `There are no verified questions on "${only.name}" yet.` : 'There are no verified questions yet.'}</p>
         {only ? <button onClick={() => go('weak')}>Use all topics</button> : <button onClick={() => go('lessons')}>Go to lessons</button>}
       </> : <>
         <section className={session ? 'new' : 'resume'}>
@@ -43,16 +43,15 @@ export function WeakView({ data, param, go, start, resume }: ViewProps) {
             <span className="count"><label htmlFor="weak-count">Number of questions</label>
               <select id="weak-count" value={count} onChange={e => setCount(Number(e.target.value))}>{COUNTS.map(n => <option key={n}>{n}</option>)}</select></span>
           </div>
-          <p className="soft">{only && 'This session covers one topic. Scenario questions stay together, so one may touch another topic. '}New questions and ones you missed come first. A question you got right in the last 2 days comes back only when nothing else is left.</p>
+          <p className="soft">New questions and ones you missed come first.</p>
         </section>
         {only ? <button onClick={() => go('weak')}>Use all topics</button> : <section>
           <h2>Why these topics</h2>
           <p>{tasks.some(t => t.gap !== null)
-            ? 'A topic ranks higher when its area is a larger part of the exam, when you miss more of it, and when you have not practiced it for a while. Questions you missed while certain push it up further.'
-            : 'You have no answers yet, so topics are ranked by how much of the exam they cover. After your first answers, the order follows your results.'} Choose a topic to practice only that one.</p>
+            ? 'Topics rank higher when they are a larger part of the exam, when you miss more of them, and when you have not practiced them for a while.'
+            : 'You have no answers yet, so topics are ranked by how much of the exam they cover.'} Choose one to practice only that topic.</p>
           <ol className="topics">{tasks.slice(0, SHOWN).map(row)}</ol>
-          {tasks.length > SHOWN && <><p>The other {tasks.length - SHOWN} topics can also come up, but less often.</p>
-            <details><summary>Show the other topics</summary><ol className="topics" start={SHOWN + 1}>{tasks.slice(SHOWN).map(row)}</ol></details></>}
+          {tasks.length > SHOWN && <><details><summary>{tasks.length - SHOWN} other topics, which come up less often</summary><ol className="topics" start={SHOWN + 1}>{tasks.slice(SHOWN).map(row)}</ol></details></>}
           {waiting > 0 && <p className="soft">{waiting} {waiting === 1 ? 'topic has' : 'topics have'} no verified questions yet, so {waiting === 1 ? 'it is' : 'they are'} not included.</p>}
         </section>}
       </>}

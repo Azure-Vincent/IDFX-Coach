@@ -27,15 +27,15 @@
         "markdown": "- A **law** comes from a legislature. One example is the Americans with Disabilities Act (ADA). It applies in every state, whatever the city has adopted.\n- A **code** is a set of building rules, such as the International Building Code (IBC). A private group writes it. It has legal force only where a city or state adopts it, sometimes with changes.\n- A **[[reference-standard|standard]]** gives a test method or detailed requirements. On its own it has no legal force. It gets that force when an adopted code calls for it. The ADA Standards are different in spite of their name: they are part of the federal rules, so you must follow them.\n- A **guideline** is advice. [[universal-design|Universal design]] is an example: it aims at everyone, but no code requires it. It binds you only if a client, a contract or a local rule says so."
       },
       {
-        "heading": "Know the names",
+        "heading": "Who writes what",
         "markdown": "- **ICC** writes the IBC and the accessibility standard A117.1.\n- **NFPA** writes the Life Safety Code and many fire standards.\n- **ASTM** writes test methods.\n- **UL** writes standards, and also tests products and labels them.\n- **ANSI** writes none. It approves the process that others use.\n- **BIFMA** covers business furniture, and **ASHRAE** covers heating, cooling and energy.\n- **OSHA** is a federal agency that enforces safety for workers.\n\nThree more documents apply only to certain projects or questions:\n\n- The **Fair Housing Act** is a federal law against discrimination in housing. Its accessible design rules apply to new buildings with four or more homes.\n- The **Architectural Barriers Act** covers buildings that are built or altered with federal money, or leased by a federal agency. It has its own standards.\n- The **plumbing code** sets the number of toilets and sinks."
       },
       {
-        "heading": "When two of them disagree",
+        "heading": "When two documents disagree",
         "markdown": "Work through these in order.\n\n1. **The code and a standard that it calls for:** follow the code. The standard has force only because the code lends it.\n2. **Two sections of the IBC:** a specific rule beats a general one. If sections still differ for the same case, the most restrictive one governs.\n3. **Two codes, or a code and a law:** both apply. Meeting the stricter one usually satisfies both. If two codes still conflict, ask the [[code-official]]. The official cannot excuse you from a federal law such as the ADA.\n4. **A guideline and a code:** meet the code first. Then the guideline is a choice for you and your client."
       },
       {
-        "heading": "Know who checks what",
+        "heading": "What the code official checks",
         "markdown": "The code official checks the codes that the place has adopted. The official does not check the ADA itself. So a permit does not prove that you meet the ADA. That duty stays with the owner and the design team.\n\nA label works in a similar way. It shows that a product passed a certain test. You must still check that it is the test your code asks for."
       }
     ],

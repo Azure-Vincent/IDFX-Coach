@@ -65,7 +65,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "Read the bar scale before you count. The marks are 4 feet apart and cover two squares, so one square is 2 feet. The mat is therefore 6 squares by 4 squares. If you count one square as 1 foot, Bay A looks right. If you count one square as 4 feet, Bay C looks right.",
+    "explanation": "Read the bar scale before you count. The marks are 4 feet apart and cover two squares, so one square is 2 feet.",
     "steps": [
       "Bar scale: 4 ft covers 2 squares, so 1 square = 2 ft.",
       "Mat: 12 ft / 2 = 6 squares, and 8 ft / 2 = 4 squares.",
@@ -154,7 +154,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "Divide the length of each bar on the paper by the feet it stands for. In View B, 2 inches stand for 8 feet, so the view is now at 1/4 inch to the foot. The words still say 1/2 inch. A bar scale shrinks with its drawing and stays true, but a written scale does not. Anyone who measures View B at the written scale will read every size as half of the real one.",
+    "explanation": "Divide the length of each bar on the paper by the feet it stands for. A bar scale shrinks with its drawing and stays true, but a written scale does not. Anyone who measures View B at the written scale will read every size as half of the real one.",
     "steps": [
       "View A: 2 in. / 16 ft = 1/8 in. to the foot. It matches.",
       "View B: 2 in. / 8 ft = 1/4 in. to the foot. The words say 1/2 in.",
@@ -208,7 +208,7 @@
       "rounding": "Enter a whole number of inches.",
       "tolerance": 0
     },
-    "explanation": "The open part of a dimension string is what remains when every other part is taken from the overall size. Count the walls too. Four walls add up to 22 inches. If you leave them out, the corridor seems to be 94 inches wide, and the machines may not pass on site. An open size suits a space where the exact size is not critical. Here it matters, so the designer should now write it on the plan.",
+    "explanation": "The open part of a dimension string is what remains when every other part is taken from the overall size. Count the walls too. If you leave them out, the corridor seems to be 94 inches wide, and the machines may not pass on site. An open size suits a space where the exact size is not critical. Here it matters, so the designer should now write it on the plan.",
     "steps": [
       "Overall: 30 ft x 12 = 360 in.",
       "Rooms: 126 in. + 140 in. = 266 in.",
@@ -460,7 +460,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "The sketch says that it is not to scale, so the shapes tell you nothing about size. Only the written sizes count. The chest needs 7 ft 10 in. plus 2 inches at each end, which is 8 ft 2 in. of width, and 2 ft 4 in. of depth. Recess 2 is the only one that passes both tests, although it is drawn the narrowest.",
+    "explanation": "The sketch says that it is not to scale, so the shapes tell you nothing about size. Only the written sizes count. Recess 2 is the only one that passes both tests, width and depth, although it is drawn the narrowest.",
     "steps": [
       "Width needed: 7 ft 10 in. + 2 in. + 2 in. = 8 ft 2 in.",
       "Depth needed: 2 ft 4 in.",
@@ -513,7 +513,7 @@
       "rounding": "Enter a whole number of feet.",
       "tolerance": 0
     },
-    "explanation": "Find what one square is worth before you add anything. The marks on the bar are 10 feet apart and cover two squares, so one square is 5 feet. Then count each leg of both routes. A step-free route should run in the same area as the main route, not far out of the way. Measuring the difference now, while the plan can still change, shows how well it does.",
+    "explanation": "Find what one square is worth before you add anything. Then count each leg of both routes. A step-free route should run in the same area as the main route, not far out of the way. Measuring the difference now, while the plan can still change, shows how well it does.",
     "steps": [
       "Bar scale: 10 ft covers 2 squares, so 1 square = 5 ft.",
       "Stairs: 10 + 8 + 12 = 30 squares, or 150 ft.",

@@ -124,7 +124,7 @@
     "answer": {
       "targetId": "B"
     },
-    "explanation": "Look at what is on the other side of each wall. A has the kitchen. C has the lobby and a meeting room. D has the meeting room. B has a storage room, which makes little noise. The reading room still needs good walls and a good door.",
+    "explanation": "Look at what is on the other side of each wall. The reading room still needs good walls and a good door.",
     "usesCodeValue": false,
     "sources": [
       {

@@ -783,7 +783,7 @@
     "answer": {
       "targetId": "C"
     },
-    "explanation": "In a tower, water and drain lines run in fixed places, usually at the core and at a few wet columns. A sink is easiest beside one of them. Check each possible pipe against the edge of the suite and the rooms below. Only one wet column in this suite passes every rule.",
+    "explanation": "In a tower, water and drain lines run in fixed places, usually at the core and at a few wet columns. A sink is easiest beside one of them. Check each possible pipe against the edge of the suite and the rooms below.",
     "usesCodeValue": false,
     "sources": [
       {

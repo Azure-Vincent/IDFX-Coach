@@ -30,11 +30,11 @@
         "markdown": "You find a mushroom in the woods. It looks fine. You still do not eat it until someone who knows mushrooms has checked it.\n\nOld building materials are the same. The dangerous ones look normal. So you do not say \"it is safe\" or \"it is dangerous.\" You say, \"I suspect it, so nobody touches it until it is tested.\""
       },
       {
-        "heading": "What to suspect",
+        "heading": "Five hazards and where to look",
         "markdown": "- **[[asbestos|Asbestos]]** is a fiber. Look for old vinyl floor tile and its glue, textured ceilings, sprayed coatings on steel, wall patching, pipe wrap and shingles. Age is only a hint. No year proves that a material is free of it.\n- **[[lead-based-paint|Lead-based paint]]** was banned in 1978 for homes, child care centers and preschools. Old paint in other buildings is suspect too.\n- **[[pcbs|PCBs]]** are chemicals in some old paint, window sealant (caulk) and fluorescent lights. In a light, suspect the **ballast**, the part that controls the lamp. Buildings from about 1950 to 1979 are the concern.\n- **Radon** is a gas. You cannot see or smell it. It seeps in from the soil, so test rooms on and below the ground level.\n- **Mold** grows where materials stay damp."
       },
       {
-        "heading": "Why you stop",
+        "heading": "Cutting and sanding release the danger",
         "markdown": "Asbestos in good condition, left alone, is not likely to harm anyone. The danger starts when someone cuts, sands, drills or scrapes it. That sets fibers free, and people breathe them in. Work on old paint makes lead dust in the same way.\n\nSo compare the suspects with your plan. **Which ones will the work touch?** Those come first."
       },
       {
@@ -42,8 +42,8 @@
         "markdown": "A trained person, such as an [[accredited-asbestos-inspector]], takes the samples and a laboratory tests them. You do not take them yourself. A careless sample can release the very fibers you fear. It is also wise to use one firm for testing and another for removal, so that nobody profits from a bad result.\n\nBefore a renovation in most business and public buildings, federal rules ask for a thorough asbestos inspection. State rules may ask for more."
       },
       {
-        "heading": "What can happen next",
-        "markdown": "Removal is only one answer. Sound asbestos that the work will not touch can often stay, if it is recorded and watched. It can also be sealed or covered. If the plan must disturb it, trained workers repair or remove it first.\n\nTwo cases differ. Radon needs a test in every case, because nothing shows. Mold needs the water stopped first, or it will come back."
+        "heading": "Removal is only one answer",
+        "markdown": "Sound asbestos that the work will not touch can often stay, if it is recorded and watched. It can also be sealed or covered. If the plan must disturb it, trained workers repair or remove it first.\n\nTwo cases differ. Radon needs a test in every case, because nothing shows. Mold needs the water stopped first, or it will come back."
       }
     ],
     "picture": {
@@ -53,7 +53,7 @@
         "width": 700,
         "height": 224
       },
-      "caption": "The order matters. Most of the harm comes from skipping step 2."
+      "caption": "Most of the harm comes from skipping step 2."
     },
     "example": {
       "situation": "A dental office from 1965 will become a flower shop. The plan is to take up the old vinyl floor tiles, hang plant hooks from the textured ceiling, and wash the walls. Behind a closed panel, an old hot water pipe is wrapped in white material. The crew is booked for next week. What do you do?",
@@ -83,7 +83,7 @@
           "why": "The next person who opens the panel needs to know."
         }
       ],
-      "result": "The floor and ceiling work waits. Washing the walls can go on if the paint is sound and is not scraped. The client learns now, and not in the middle of the job, that testing needs time and money."
+      "result": "The floor and ceiling work waits. Washing the walls can go on if the paint is sound and is not scraped."
     },
     "tryIt": {
       "problem": "A branch library from 1971 is getting a quick refresh. The list says:\n\n- Take out the original fluorescent lights.\n- Lay a new loose carpet over old vinyl floor tiles that are in good condition.\n- Cut a new opening in a wall with old patching compound.\n- Scrape and repaint the original wood bookshelves.\n\nThree of these jobs could disturb a suspect material. Which ones are they, and what do you suspect in each? Which job disturbs nothing, and what should you still write down?",
@@ -110,7 +110,7 @@
       ],
       "trap": "Choosing \"remove all of it\" as the safest answer. Bad or needless removal can put more fibers in the air than leaving sound material alone.",
       "memorize": "Suspect, stop, test, decide. Know the main places for each hazard, and that the designer never takes samples.",
-      "lookUp": "State and local rules, and the current pages of the Environmental Protection Agency (EPA). For each material, write down its date, its condition and what the work will do to it."
+      "lookUp": "State and local rules, and the current pages of the Environmental Protection Agency (EPA)."
     },
     "takeaways": [
       "You cannot see these dangers. Treat a suspect as dangerous until it is tested.",
@@ -134,7 +134,7 @@
           "why": "A high level can be brought down, but that work may need space and money."
         }
       ],
-      "result": "The plan can go on while the test runs. If the level is high, a specialist brings it down before staff use the room. This time there was no old material at all, only a place."
+      "result": "The plan can go on while the test runs. If the level is high, a specialist brings it down before staff use the room."
     },
     "checkQuestionIds": [
       "EC-5301",

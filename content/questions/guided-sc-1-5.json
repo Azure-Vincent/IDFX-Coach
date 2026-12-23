@@ -341,7 +341,7 @@
         "d": "2"
       }
     },
-    "explanation": "Check each entry for its job, its place and its length. The first lacks a direction, the second cannot be read by touch, the third is too long, and the fourth stands in the wrong place.",
+    "explanation": "Check each entry for its job, its place and its length.",
     "usesCodeValue": false,
     "sources": [
       {

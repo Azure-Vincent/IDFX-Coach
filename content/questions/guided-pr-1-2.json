@@ -299,7 +299,7 @@
       "Suite: 3,000 ÷ 0.80 = 3,750 sq ft",
       "Check: 3,750 x 0.20 = 750, and 3,750 - 750 = 3,000"
     ],
-    "explanation": "Read what the percentage belongs to. Here it is 20 percent of the whole suite, so the rooms fill the other 80 percent: 3,000 ÷ 0.80 = 3,750. Check it: 20 percent of 3,750 is 750, and 3,750 - 750 = 3,000. If it were 20 percent of the net area, you would add 600 and get 3,600.",
+    "explanation": "Read what the percentage belongs to. Here it is 20 percent of the whole suite, so the rooms fill the other 80 percent: 3,000 ÷ 0.80 = 3,750. If it were 20 percent of the net area, you would add 600 and get 3,600.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -388,7 +388,7 @@
       "Line 4 should be: 3,120 ÷ 0.80 = 3,900",
       "Difference: 4,170 - 3,900 = 270"
     ],
-    "explanation": "Work out each line again from the top. Thirty percent of 2,400 is 720, not 936. The assistant found the usable area of 3,120 first and then took 30 percent of that. The next two lines use the right method on a wrong number. So the building came out 270 square feet too large.",
+    "explanation": "Work out each line again from the top. Thirty percent of 2,400 is 720, not 936. The assistant found the usable area of 3,120 first and then took 30 percent of that.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -452,7 +452,7 @@
       "Suite: 2,200 is 75 less than 2,275",
       "Budget: 2,300 is 25 more than 2,275"
     ],
-    "explanation": "Complete the area before you compare it with anything: 1,750 x 1.30 = 2,275 square feet. The suite has 2,200, so it is 75 square feet too small. The budget pays for 2,300, so it covers the program. With the room list alone, both would have seemed to fit.",
+    "explanation": "Complete the area before you compare it with anything: 1,750 x 1.30 = 2,275 square feet. With the room list alone, the suite and the budget would both have seemed to fit.",
     "usesCodeValue": false,
     "sources": [
       {

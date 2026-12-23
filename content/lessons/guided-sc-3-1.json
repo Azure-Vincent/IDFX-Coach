@@ -21,19 +21,19 @@
     ],
     "explain": [
       {
-        "heading": "Start with the decision",
+        "heading": "Name the decision first",
         "markdown": "Before you draw anything, finish this sentence: \"After seeing this, the client can decide ___.\" If you cannot fill the gap, you are not ready to draw.\n\nThen ask who will look at it. A contractor reads a plan quickly. Many clients do not, and they may be too polite to tell you."
       },
       {
-        "heading": "What each view does well",
+        "heading": "What each view shows",
         "markdown": "- **Plan:** widths, routes and what sits next to what. It shows no heights. Draw a straight line from a person's eye to a thing. If the line crosses a wall or tall shelf, the person may not see it. This is a **line of sight**.\n- **[[section|Section]] or elevation:** heights. A section cuts through the room and shows what is above what. An elevation looks straight at one wall. Add a person, so that everyone can judge reach and headroom.\n- **[[axonometric-drawing|Axonometric]]:** the whole arrangement in three dimensions. Parallel lines stay parallel. You can still measure, but only along the three main directions. Nobody ever sees a room this way.\n- **[[perspective-drawing|Perspective]]:** what a person sees from one place. Lines that run away from you seem to meet at a **vanishing point**. It feels real, but you cannot measure from it.\n- **[[study-model|Study model]]:** a rough, small model of the space. It is quick to change, so it helps you to test the form. You can also use it to explain a space to a client.\n- **Sample board:** real pieces of the materials. It shows color and texture better than any picture can.\n- **Full-size mockup:** what a body feels. Can I turn, reach and sit here? It needs space and time, so save it for the part that matters most."
       },
       {
-        "heading": "Choose the viewpoint with care",
+        "heading": "Choose the viewpoint for a perspective",
         "markdown": "A perspective shows one place only, so choose the place where the question comes up. Use the eye height of the person who will be there. That may be a seated person or a child.\n\nShow the part that worries the client. If you show only the best corner, you may get a yes that does not last."
       },
       {
-        "heading": "Draw enough, and no more",
+        "heading": "Quick sketches or one finished image?",
         "markdown": "Several quick sketches from different points often tell more than one finished image. They are also easier to change. Two sketches side by side help even more, because people find it easier to compare than to judge one thing alone."
       }
     ],
@@ -70,7 +70,7 @@
           "why": "Color is not on the list for this meeting. It would take the day and pull attention away."
         }
       ],
-      "result": "You bring a plan, a section and two sketches. Each one ends with a decision. The big color picture can come later, when the shelves are settled."
+      "result": "You bring a plan, a section and two sketches. The big color picture can come later, when the shelves are settled."
     },
     "tryIt": {
       "problem": "A vinyl record shop will have a listening corner under a stair. Three people have to agree.\n\n- The **owner** asks whether tall customers will hit their heads.\n- The **manager** asks whether staff at the counter can see the corner.\n- The **investor** asks what the shop will feel like from the street.\n\nWhich view do you make for each person, and where do you place yourself or a figure in it?",
@@ -96,14 +96,14 @@
       ],
       "trap": "Choosing the most impressive image. The best view is the one that settles the question, even if it is a pencil sketch.",
       "memorize": "What each view shows and what it cannot show. A perspective cannot be measured, and a plan has no heights.",
-      "lookUp": "Nothing for this lesson is in the code text supplied with the exam. It is a matter of judgment."
+      "lookUp": ""
     },
     "takeaways": [
       "Name the decision before you draw.",
       "Plans show widths, sections show heights, and perspectives show how a place looks from one point.",
       "Put the viewpoint where the question comes up, and show the doubtful part."
     ],
-    "simpler": "Imagine asking a friend about a used car. \"Will it fit in my garage?\" You need a tape measure. \"Does it pull well up a hill?\" You need a test drive. \"What will my neighbors think of the color?\" You need a photo.\n\nA photo does not tell you if it fits. A tape measure does not tell you how it drives. None of these answers is better than the others. Each one belongs to a question.\n\nDrawings work the same way. Listen for the question first. Is it about size, about height, about feeling, or about use? Then pick your tool. A small answer to the right question beats a beautiful answer to the wrong one.",
+    "simpler": "Imagine asking a friend about a used car. \"Will it fit in my garage?\" You need a tape measure. \"Does it pull well up a hill?\" You need a test drive. \"What will my neighbors think of the color?\" You need a photo.\n\nA photo does not tell you if it fits. A tape measure does not tell you how it drives.\n\nDrawings work the same way. Listen for the question first. Is it about size, about height, about feeling, or about use? Then pick your tool.",
     "another": {
       "situation": "Your client's parents are moving in, and the bathroom will be rebuilt. One parent is 6 feet 3 inches tall and the other is 5 feet. They ask, \"Will we both see our faces in the mirror?\" The client wants to see a color rendering.",
       "steps": [

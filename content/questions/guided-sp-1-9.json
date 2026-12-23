@@ -124,7 +124,7 @@
     "answer": {
       "targetId": "4"
     },
-    "explanation": "Ask the same three questions of each plan. Plan 1 is one desk short. In plan 2, the meeting room blocks the route. In plan 3, the meeting area has no walls. Only plan 4 answers yes three times.",
+    "explanation": "Ask the same three questions of each plan. Only plan 4 answers yes three times.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -284,7 +284,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Weights keep a comparison honest, because everyone agrees on them before the result is known. If somebody wants to change one late, find out whether it is a need or a way to win. Whatever the answer, use the same weights for both plans.",
+    "explanation": "Weights keep a comparison honest, because everyone agrees on them before the result is known. If somebody wants to change one late, find out whether it is a need or a way to win.",
     "usesCodeValue": false,
     "sources": [
       {

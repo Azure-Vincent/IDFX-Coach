@@ -189,7 +189,7 @@
       "Test room: 6 x 20 = 120, listed 130",
       "Staff room: 4 x 15 = 60, listed 70"
     ],
-    "explanation": "Test each area against the need beside it. The simulator room needs 3 x 80 = 240 square feet and has 160. The other three lines have a little more than they need. Ask the client whether the area is a mistake, or whether the school will buy only two simulators.",
+    "explanation": "Test each area against the need beside it. Ask the client whether the area of the simulator room is a mistake, or whether the school will buy only two simulators.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -302,7 +302,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Follow one plant through the day: loading door, freezer, mounting room, collection. The link between the loading door and the collection skips the freezer. It would bring untreated plants to the very place they must not reach. The other three links follow the route or do not affect it.",
+    "explanation": "Follow one plant through the day: loading door, freezer, mounting room, collection. The link between the loading door and the collection skips the freezer. It would bring untreated plants to the very place they must not reach.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -348,7 +348,7 @@
       "Area it builds: 189,000 ÷ 120 = 1,575 sq ft",
       "Too large by: 1,740 - 1,575 = 165 sq ft"
     ],
-    "explanation": "Turn the money into floor area, then compare. The budget builds 1,575 square feet and the program asks for 1,740. If you forgot the money held back, you got 210,000 ÷ 120 = 1,750, and the program seemed to fit. The client now has a choice to make: less space, a lower cost or more money.",
+    "explanation": "Turn the money into floor area, then compare. If you forgot the money held back, you got 210,000 ÷ 120 = 1,750, and the program seemed to fit. The client now has a choice to make: less space, a lower cost or more money.",
     "usesCodeValue": false,
     "sources": [
       {

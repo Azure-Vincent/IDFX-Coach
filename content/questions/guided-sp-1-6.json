@@ -123,7 +123,7 @@
     "answer": {
       "targetId": "1"
     },
-    "explanation": "Two of the positions take the windows, and one blocks the route. Position 1 is beside the core, where a closed room does the least harm. The store loses nothing there.",
+    "explanation": "Position 1 is beside the core, where a closed room does the least harm. The store loses nothing there.",
     "usesCodeValue": false,
     "sources": [
       {

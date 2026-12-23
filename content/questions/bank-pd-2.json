@@ -254,7 +254,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "The fabric on an absorbing panel has two jobs here. It must let sound through to the core, which rules out coatings and backings. It must also stay stable in humid air, which rules out fibers that take in moisture. Only an open, unbacked weave of a fiber that does not absorb water does both.",
+    "explanation": "The fabric on an absorbing panel has two jobs here. It must let sound through to the core, which rules out coatings and backings. It must also stay stable in humid air, which rules out fibers that take in moisture.",
     "sources": [
       {
         "id": "PPI",
@@ -741,7 +741,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Each item should ask about one thing. Someone who finds the room quiet but crowded has no honest answer to item 3, and a 'no' could mean noise, size or both. Split it into two items, then try the form on a few workers before sending it to everyone.",
+    "explanation": "Each item should ask about one thing. Someone who finds the room quiet but crowded has no honest answer to item 3. Split it into two items, then try the form on a few workers before sending it to everyone.",
     "sources": [
       {
         "id": "PPI",
@@ -847,7 +847,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "A benchmark is useful only when both numbers count the same things. Before reacting to a gap, check what each area includes, who was counted and when. Here the past projects include shared and support space that the client's list leaves out, so the comparison means nothing yet.",
+    "explanation": "A benchmark is useful only when both numbers count the same things. Before reacting to a gap, check what each area includes, who was counted and when.",
     "sources": [
       {
         "id": "PPI",
@@ -1160,7 +1160,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Local economic conditions change how people read an interior. The interviews hold two messages: do not waste our money, and show us that you will last. A direction that answers only one fails. Restored counters and plain, durable finishes speak to both.",
+    "explanation": "Local economic conditions change how people read an interior. The interviews hold two messages: do not waste our money, and show us that you will last. A direction that answers only one fails.",
     "sources": [
       {
         "id": "PPI",
@@ -1383,7 +1383,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Test each floor against every condition. Here those are hot oil, liquid left until closing, and a crew that can only sweep and mop. One weak point is enough to rule a product out. Sheet vinyl with welded seams handles all three, while each of the others fails on oil, liquid or upkeep.",
+    "explanation": "Test each floor against every condition. Here those are hot oil, liquid left until closing, and a crew that can only sweep and mop. One weak point is enough to rule a product out.",
     "sources": [
       {
         "id": "WEB",

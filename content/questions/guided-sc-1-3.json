@@ -356,7 +356,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "Check height, edges and light together. Only place D is low, enclosed on three sides and softly lit. Place B shares two of these signals, but it lies on the path to the hall.",
+    "explanation": "Check height, edges and light together. Only place D is low, enclosed on three sides and softly lit.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -504,7 +504,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Judge the request against the approved need, and not against a taste. The low ceiling, the tall seats and the warm light all help people to stay and talk.",
+    "explanation": "Judge the request against the approved need, and not against a taste.",
     "usesCodeValue": false,
     "sources": [
       {

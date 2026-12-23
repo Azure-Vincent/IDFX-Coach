@@ -25,15 +25,15 @@
         "markdown": "Put a large mirror on the floor and look down into it. You see the ceiling. The left side of the room is still on your left.\n\nA [[reflected-ceiling-plan]] is that view, drawn to scale. If you lay it over the floor plan, each lamp sits above the table it serves. If you drew the ceiling as you see it when you lie on your back, left and right would be swapped."
       },
       {
-        "heading": "What is on it",
+        "heading": "What a ceiling plan shows",
         "markdown": "- **Walls that touch the ceiling**, so you know the shape of the room.\n- **Materials:** a grid of tiles, painted board, wood or open structure.\n- **Heights:** how far each part is above the floor. A [[dropped-ceiling-area]] has its own height.\n- **Lights**, each with a symbol. A recessed light sits up inside the ceiling.\n- **Air:** an [[air-diffuser]] blows air in, and a return grille takes it out.\n- **Safety:** sprinklers, exit signs and alarm devices.\n- **Other items:** speakers and access panels.\n\nFurniture is not part of it. Some designers show it with light dashed lines, to check the lights. The legend explains every symbol. Offices use different ones, so read it first."
       },
       {
-        "heading": "Read it in four steps",
+        "heading": "Read a ceiling plan in four steps",
         "markdown": "1. Turn it the same way as the floor plan. Check the north arrow and the doors.\n2. Find the materials and heights. Where does the ceiling drop?\n3. Find the lights. What is below each one?\n4. Look for clashes. Do two things want the same tile? Does a light hang where a door swings?"
       },
       {
-        "heading": "Lay it out with care",
+        "heading": "Center the grid, then place the lights",
         "markdown": "Center the tile grid so that the pieces at the edges are even and not too thin. Lights, grilles and sprinklers then follow the grid.\n\nA painted ceiling has no grid to guide anyone. So give the distance from the walls to the center of each light.\n\nEngineers decide the air, the sprinklers and the wiring. The designer brings them together on one ceiling. If anything moves on the floor plan, check the ceiling plan too."
       }
     ],
@@ -105,7 +105,7 @@
       "Read the legend, then materials, heights, lights, air and safety items.",
       "When a wall or a table moves on the floor plan, check the ceiling plan."
     ],
-    "simpler": "Lay a sheet of clear plastic over a drawing of your living room. With a pen, mark the ceiling lamp right over the coffee table, the smoke alarm over the hallway and the fan over the sofa. The plastic is your ceiling plan.\n\nBecause it lies on top of the floor drawing, nothing is swapped. The lamp mark touches the table it lights. If you slide the sofa, you can see at once that the fan is now over nothing.\n\nThat is all a ceiling plan is: a clear sheet with the ceiling on it, laid over the floor. The rest is learning the little marks, and the key tells you those.",
+    "simpler": "Lay a sheet of clear plastic over a drawing of your living room. With a pen, mark the ceiling lamp right over the coffee table, the smoke alarm over the hallway and the fan over the sofa. The plastic is your ceiling plan.\n\nBecause it lies on top of the floor drawing, nothing is swapped. The lamp mark touches the table it lights. If you slide the sofa, you can see at once that the fan is now over nothing.\n\nThe key tells you what the little marks mean.",
     "another": {
       "situation": "An observatory's shop has no tiles and no painted ceiling. The concrete, ducts and pipes are in view, painted dark. The client says, \"There is no ceiling, so we do not need a ceiling plan.\" Do you agree?",
       "steps": [

@@ -41,7 +41,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "The joined room has a lower and an upper limit. The main room is 480 square feet, so it must gain between 160 and 200. The office adds 192 and gives 672. The craft room adds too little and the kit store adds too much. The key shows that wall 3 only divides space, and a design professional still confirms that before demolition.",
+    "explanation": "The joined room has a lower and an upper limit. The main room is 480 square feet, so it must gain between 160 and 200. The office adds 192 and gives 672. The key shows that wall 3 only divides space, and a design professional still confirms that before demolition.",
     "steps": [
       "Main room: 30 x 16 = 480 sq ft, so it needs 160 to 200 sq ft more",
       "Office: 12 x 16 = 192 sq ft",
@@ -257,7 +257,7 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "Check both dimensions, then look for anything left standing. Taking out wall 3 gives 38 by 22 feet with no column, so a 36 by 20 foot area fits. Wall 1 gives the exact length, but its column would stand inside the playing area. Wall 2 leaves a room that is too narrow, and wall 4 one that is too short. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "Check both dimensions, then look for anything left standing. Taking out wall 3 gives 38 by 22 feet with no column, so a 36 by 20 foot area fits. Wall 2 leaves a room that is too narrow, and wall 4 one that is too short. An architect or engineer still confirms the wall before demolition.",
     "steps": [
       "Wall 3: 24 + 14 = 38 ft long, 22 ft wide",
       "Wall 1: 12 + 24 = 36 ft long, but with a column in it",
@@ -346,7 +346,7 @@
     "answer": {
       "targetId": "1"
     },
-    "explanation": "The workshop has 360 square feet and needs 150 more. The records room adds 160, and no other room depends on it. The hall would add 185, but it is the only way from the entry to the other rooms, so people would cross the workshop. The plaster room is large enough, but its wall holds pipes. The store is 6 square feet too small. An architect or engineer still confirms the wall before demolition.",
+    "explanation": "The workshop has 360 square feet and needs 150 more. The records room adds 160, and no other room depends on it. The hall would add 185, but it is the only way from the entry to the other rooms, so people would cross the workshop. An architect or engineer still confirms the wall before demolition.",
     "steps": [
       "Workshop: 20 x 18 = 360 sq ft, so it needs 150 sq ft more",
       "Records: 20 x 8 = 160 sq ft, total 520 sq ft",
@@ -418,7 +418,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Two large rooms must come from four rooms, so each wall has to join a different pair. Walls 1 and 2 join A with C and B with D. That gives 680 square feet for the workshop and 580 for the classroom. Walls 4 and 5 also make two pairs, but the larger room is 10 square feet short. Any choice with wall 3 and a neighboring wall runs three rooms together. An architect or engineer still confirms the walls before demolition.",
+    "explanation": "Two large rooms must come from four rooms, so each wall has to join a different pair. Walls 1 and 2 join A with C and B with D. Walls 4 and 5 also make two pairs, but the larger room is 10 square feet short. Any choice with wall 3 and a neighboring wall runs three rooms together. An architect or engineer still confirms the walls before demolition.",
     "steps": [
       "Walls 1 and 2: A + C = 360 + 320 = 680 sq ft; B + D = 280 + 300 = 580 sq ft",
       "Walls 4 and 5: A + B = 360 + 280 = 640 sq ft; C + D = 320 + 300 = 620 sq ft"
@@ -656,7 +656,7 @@
     "answer": {
       "targetId": "3"
     },
-    "explanation": "Test each piece against all the conditions: at least 12 feet wide, no pipes, the paint hall behind it and a clear way through. Piece 3 passes them all. Piece 1 is wide enough but leads into the spray booth. Piece 5 is wide enough but leads into the store. Piece 2 is too narrow, and piece 4 holds pipes. The columns carry the load and stay, and a design professional confirms this before demolition.",
+    "explanation": "Test each piece against all the conditions: at least 12 feet wide, no pipes, the paint hall behind it and a clear way through. The columns carry the load and stay, and a design professional confirms this before demolition.",
     "usesCodeValue": false,
     "sources": [
       {

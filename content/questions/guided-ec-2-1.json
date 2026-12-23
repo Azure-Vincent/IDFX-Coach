@@ -206,7 +206,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Packed paper is very heavy, and an office floor may not have been designed for rows of it. The answer from the engineer can change where the rows go, or whether this floor works at all. So the check comes before the layout and before the order. Spreading or lowering the cabinets might help, but only the engineer can say by how much.",
+    "explanation": "Packed paper is very heavy, and an office floor may not have been designed for rows of it. The answer from the engineer can change where the rows go, or whether this floor works at all. Spreading or lowering the cabinets might help, but only the engineer can say by how much.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -296,7 +296,7 @@
     "answer": {
       "targetId": "D"
     },
-    "explanation": "Read the key. The concrete wall continues the core around the stair and elevator, so it is probably structural. Beams end on the brick wall, so it is a bearing wall. The wall with pipes can be moved only by moving the plumbing. The stud wall without pipes is the flexible one. Before anyone cuts, an architect still has to confirm that it has no load and no fire rating.",
+    "explanation": "The stud wall without pipes is the flexible one. Before anyone cuts, an architect still has to confirm that it has no load and no fire rating.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -370,7 +370,7 @@
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Contextual influences are the local conditions that a design should answer: people, place, climate and culture. Patients from the docks may arrive wet and with gear, so a mat, hooks and a hard floor at the door help. Signs in two languages help families find their way. Anchors on the wall show the port but do not answer a need.",
+    "explanation": "Contextual influences are the local conditions that a design should answer: people, place, climate and culture. Patients from the docks may arrive wet and with gear, so a mat, hooks and a hard floor at the door help. Signs in two languages help families find their way.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -430,7 +430,7 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "Two ideas meet here. Even daylight points to the north side. The sorting shows that the north storerooms are also the flexible part: plain rooms with partitions that can probably come out. The entry hall is a primary space and should stay whole. West rooms get low sun late in the day, which brings glare and can fade textiles.",
+    "explanation": "Even daylight points to the north side. The sorting shows that the north storerooms are also the flexible part: plain rooms with partitions that can probably come out. The entry hall is a primary space and should stay whole.",
     "usesCodeValue": false,
     "sources": [
       {
