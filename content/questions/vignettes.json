@@ -35,10 +35,29 @@
     "answer": {
       "optionId": "d"
     },
-    "explanation": "The age of the building, the tile size and the black adhesive all suggest that asbestos could be present, and there is no survey to rule it out. Suspect material stays undisturbed until a qualified professional has sampled it. The designer flags the concern but does not test or remove the material.",
+    "explanation": "Floor tile and flooring adhesive are both known to have contained asbestos in older buildings, and here no survey rules it out. Suspect material stays undisturbed until a qualified professional has had it sampled. The designer raises the concern but does not test or remove the material.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 5, Field Survey; ch. 10, Asbestos",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Protect Your Family from Exposures to Asbestos (US EPA)",
+        "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "FF-0401",
@@ -78,8 +97,26 @@
     },
     "explanation": "Equipment that connects to building services has to be chosen early, because its connection points fix the rough-in. Here the two chairs need piping in different places, and moving a pipe after the slab is closed means trenching again. Items with no under-floor connection can follow later.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFGS 11 46 00, food service dispensing equipment (section 1.3: rough-in follows the equipment furnished)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2011%2046%2000.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-510-01, Design: Military Medical Facilities (2019, archived; section 9-5.20.1, floor utility center at the dental chair)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_510_01_2019_c1.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SP-0401",
@@ -149,8 +186,27 @@
     },
     "explanation": "Sterilization is a support room used after every patient, so it belongs close to all the operatories, on the clinical side of the plan and away from waiting. It also needs under-slab piping, so it has to be in the part of the suite where trenching is allowed. Only one room meets all three conditions.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships; ch. 6, Space Planning, Existing Conditions (Plumbing); ch. 4, Programmatic Concepts (Separated flow)",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Guidelines for Infection Control in Dental Health-Care Settings, 2003 (CDC; Instrument Processing Area)",
+        "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5217a1.htm",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "PD-0401",
@@ -190,8 +246,27 @@
     },
     "explanation": "Good research starts by asking what the existing data cannot show. The booking system records reservations, not use. Direct observation shows whether rooms sit empty and how many people are in them, which is the evidence needed to decide on the number and size of rooms.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Observation; ch. 4, Benchmarking",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "WorkPlace Matters (US GSA, 2006; pp. 58-59, Great Lakes regional office)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "PR-0401",
@@ -210,7 +285,7 @@
       "tolerance": 0,
       "rounding": "Round the shared desks with buffer up to the next whole desk, then add the assigned desks. Enter a whole number."
     },
-    "explanation": "Shared desks are sized by how many people are present at the busiest time, not by headcount. Assigned desks follow headcount, whatever the attendance. Keeping the two groups separate prevents applying a sharing ratio or a buffer where it does not belong.",
+    "explanation": "The brief sizes shared desks by the people present on the busiest day, not by headcount. Assigned desks follow headcount, whatever the attendance. Keeping the two groups separate prevents applying a sharing ratio or a buffer where it does not belong.",
     "steps": [
       "Sales: 40 x 0.50 = 20",
       "Engineering: 60 x 0.60 = 36",
@@ -221,8 +296,27 @@
       "Total: 79 + 10 = 89 desks"
     ],
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "OAS 7005.1B, Internal Space Allocation, Design, and Management Policy (US GSA; pp. 8-9, shared and dedicated desks)",
+        "url": "https://www.gsa.gov/directives/files?file=2026-06%2FOAS+7005.1B%2C+Internal+Space+Allocation%2C+Design%2C+and+Management+Policy.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SC-0401",
@@ -262,8 +356,21 @@
     },
     "explanation": "The presentation should suit the audience, the question and the stage of design. These employees want to picture a working day, and most do not read plans. Simple eye-level views answer that question without suggesting that finishes have been decided.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Perspective Drawings; ch. 22, Models; ch. 22, Client Presentations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SP-0402",
@@ -303,8 +410,27 @@
     },
     "explanation": "The plan should move from active to quiet as people go farther from the lobby. Sales brings visitors and noise, so it belongs near the arrival point. Finance and Legal need quiet, so they belong farthest from it. Keeping enclosed rooms beside the core, away from the windows, lets daylight reach the open desks.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions (Relationship to surrounding areas); ch. 15, Daylighting",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (section 4.9, Acoustics)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "EC-0402",
@@ -344,8 +470,27 @@
     },
     "explanation": "Site observations are useful only when they match the conditions that matter. West glass receives low, direct sun in the afternoon, which is also when the children's area is busiest. A survey done on overcast mornings could not have found that problem, so conditions need to be checked at the right time.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Los Alamos National Laboratory Sustainable Design Guide, ch. 4 (p. 57, east- and west-facing windows)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/12/f5/sustainable_guide_ch4.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Daylighting",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SC-0402",
@@ -385,8 +530,27 @@
     },
     "explanation": "Wayfinding information works best where people have to choose a direction, in a form they can read quickly. Familiar symbols cross language barriers, short text confirms the meaning, and repeating the same design lets people recognize the next sign.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 11, Signage and Wayfinding, Directional Signage",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (sections 4.11 and 4.11.2)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SP-0403",
@@ -490,8 +654,20 @@
     },
     "explanation": "Each space has one need that limits where it can go. Evening use puts the community room outside the gate, next to the lobby. Supervision puts the children's area in open view of the desk. Deliveries put the workroom at the outside door, behind the desk. The quiet room then goes in the enclosed room that does not open onto the children's area.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-20, Libraries (2006, archived and canceled; sections 3-3.1, 3-6, 4-3.3, 4-5.1, 4-8.9 and 4-8.11)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ARCHIVES/ufc_4_740_20_2006.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "FF-0402",
@@ -503,35 +679,42 @@
     "difficulty": 2,
     "skill": "judge",
     "pool": "practice",
-    "stem": "Which new floor finish would be the BEST choice for the lounge?",
+    "stem": "All four floor finishes below are firm enough for walkers and wheelchairs. Which would be the BEST choice for the lounge?",
     "options": [
       {
         "id": "a",
-        "text": "Plush, high-pile carpet in one mid-tone color",
-        "rationale": "The even color helps, but deep pile drags on wheels and can catch feet and walkers."
+        "text": "Low-sheen carpet in a mid-tone color with large pale circles",
+        "rationale": "The low sheen helps, but large contrasting shapes would repeat the problem that staff have seen."
       },
       {
         "id": "b",
-        "text": "Dense, low-pile carpet in one mid-tone color",
-        "rationale": "It has no false edges, does not reflect glare, and gives walkers and wheelchairs a firm surface."
+        "text": "Low-sheen carpet in one solid mid-tone color",
+        "rationale": "It has no shapes or lines that could look like a step, and it does not throw back the afternoon sun."
       },
       {
         "id": "c",
-        "text": "Polished porcelain tile in one mid-tone color",
-        "rationale": "The even color helps, but a polished surface would reflect the afternoon sun."
+        "text": "Polished porcelain tile in one solid mid-tone color",
+        "rationale": "The solid color helps, but a polished surface would reflect the afternoon sun."
       },
       {
         "id": "d",
-        "text": "Dense, low-pile carpet with a dark border strip",
-        "rationale": "The pile suits wheels, but residents may see the dark strip as a step or a gap."
+        "text": "Low-sheen carpet in a mid-tone color with a dark border strip",
+        "rationale": "The low sheen helps, but residents may see the dark strip as a step or a gap."
       }
     ],
     "answer": {
       "optionId": "b"
     },
-    "explanation": "Older eyes can read strong contrast in a floor as a hole or a step, and gloss scatters light as glare. Walkers and wheelchairs need a firm surface that rolls easily. An even tone, a low-sheen surface and a dense low pile answer all three needs, and the carpet also absorbs some sound.",
+    "explanation": "Strong contrast in a floor can be read as the edge of a step, and a shiny surface reflects sunlight as glare. The scenario describes both problems. A plain color with a low sheen removes them together, while each other choice keeps at least one.",
     "usesCodeValue": false,
-    "sources": [],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (section 4.4.1, Floor finishes)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
     "status": "needs_review"
   },
   {
@@ -572,8 +755,27 @@
     },
     "explanation": "Design intent should come from what users are trying to do and what stops them. Residents want conversation, and distance, background noise and hard surfaces prevent it. The strongest statement names that goal and deals with those causes, while leaving the detailed solution open.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Establishing goals; ch. 4, Uncovering and testing concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone, Booklet 4: Internal Environment and Services (section 4.9, Acoustics)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "PR-0402",
@@ -592,7 +794,7 @@
       "tolerance": 0,
       "rounding": "Round the final answer to the nearest whole square foot."
     },
-    "explanation": "Apply each area allowance to its own group first, because a wheelchair place needs more space than a lounge chair. Circulation is then added to the combined subtotal. The scenario defines it as a percentage of the seating subtotal, so multiply the subtotal by 1.30 to get the full area of the lounge.",
+    "explanation": "Apply each area allowance to its own group first, because the planning standard gives them different areas. Circulation is then added to the combined subtotal. The scenario defines it as a percentage of the seating subtotal, so multiply the subtotal by 1.30 to get the full area of the lounge.",
     "steps": [
       "Lounge chairs: 24 x 25 = 600 sq ft",
       "Wheelchair places: 6 x 36 = 216 sq ft",
@@ -601,8 +803,21 @@
       "Lounge floor area: 816 + 244.8 = 1,060.8, rounded to 1,061 sq ft"
     ],
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SC-0403",
@@ -642,8 +857,27 @@
     },
     "explanation": "Meeting the area standard is only part of accessibility. Universal design gives people the same choices and lets them take part in the same way. Spreading the places through the room lets residents who use wheelchairs talk with friends and choose a spot out of the glare, as others do.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "The 7 Principles of Universal Design (Principle 1, guideline 1b; Principle 2, guideline 2a)",
+        "url": "https://universaldesign.ie/about-universal-design/the-7-principles",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 9, Universal Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "PR-0403",
@@ -681,10 +915,23 @@
     "answer": {
       "optionId": "c"
     },
-    "explanation": "The line types in a bubble diagram record the relationships the client approved, so a block plan should be checked against them one link at a time. A direct connection means one space opens to the other. A space placed in between breaks that link, even if both ends are somewhere in the same part of the plan.",
+    "explanation": "The line types in a bubble diagram record the relationships the client approved, so a block plan should be checked against them one link at a time. In this diagram a direct connection means one space opens to the other. A space placed in between breaks that link, even if both ends are somewhere in the same part of the plan.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships; ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SC-0404",
@@ -723,9 +970,39 @@
       "optionId": "b"
     },
     "explanation": "An exit is useful only if people can get to it at any time without passing through a space that may be locked or blocked. The life safety plan relies on this door for people in the cafe, so the route to it is a fixed constraint and storage has to fit around it.",
-    "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "usesCodeValue": true,
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1016.2, items 3 and 5, printed page 10-31",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th ed.",
+        "page": "p. 169",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1016.2",
+        "statement": "A way out may not lead through a storage room or a room that can be locked against people leaving. The exceptions, for dwelling units and some shop stockrooms, do not cover a cafe.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-31",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SP-0404",
@@ -795,8 +1072,27 @@
     },
     "explanation": "Two customer streams share a small room at the busiest time, so each needs its own path. The pickup point has to be on the counter, where the barista can reach it, and at the end away from the order point, in a clear line from the entry. A spot that meets only one of these conditions slows down staff or customers.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "UFC 4-722-01, Design: Dining Facilities (2023, marked superseded; Functional Planning, p. 18; A-5, p. 42)",
+        "url": "https://www.wbdg.org/FFC/DOD/UFC/ufc_4_722_01_2023.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Programmatic Concepts (Separated flow)",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   },
   {
     "id": "SP-0405",
@@ -836,7 +1132,20 @@
     },
     "explanation": "Choose the drawing that shows the relationship in question. Whether a person can see past a beam depends on heights and on distance from front to back. A section cut from the queue through the beam to the counter shows both at once, including the sight line.",
     "usesCodeValue": false,
-    "sources": [],
-    "status": "needs_review"
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections; ch. 22, Reflected Ceiling Plans; ch. 22, Elevations",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved blind with the same answer; rationales, drawing or arithmetic, and sources checked."
+    }
   }
 ]
