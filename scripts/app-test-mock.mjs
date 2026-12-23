@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict'
 import { DatabaseSync } from 'node:sqlite'
 import { join } from 'node:path'
-import { app, audit, content, crash, data, launch, nav, page, run, shot, tabTo } from './app-driver.mjs'
+import { app, audit, content, crash, data, launch, nav, page, run, shot, tabTo, option } from './app-driver.mjs'
 
 const bank = new Map(content('questions').map(q => [q.id, q]))
 const button = (name, exact = true) => page.getByRole('button', { name, exact })
@@ -13,7 +13,7 @@ const secondsLeft = async () => { const [h, m, s] = (await page.locator('.sittin
 
 /** Answers the open question, right or wrong, with the mouse. */
 async function answer(q, right) {
-  if (q.type === 'multiple_choice') { const o = right ? q.options.find(o => o.id === q.answer.optionId) : q.options.find(o => o.id !== q.answer.optionId); await page.locator('.option').filter({ hasText: o.text }).first().click() }
+  if (q.type === 'multiple_choice') { const o = right ? q.options.find(o => o.id === q.answer.optionId) : q.options.find(o => o.id !== q.answer.optionId); await option(o.text).click() }
   if (q.type === 'fill_blank') await page.getByLabel('Your answer').fill(String(q.answer.value + (right ? 0 : 1000)))
   if (q.type === 'hot_spot') await page.locator('.pan').last().getByRole('button', { name: q.exhibit.targets.find(t => (t.id === q.answer.targetId) === right).label, exact: true }).click()
   if (q.type === 'drag_place') {

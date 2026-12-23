@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
-import { app, content, data, launch, nav, page, run } from './app-driver.mjs'
+import { app, content, data, launch, nav, page, run, option } from './app-driver.mjs'
 
 const byStem = new Map(content('questions').map(q => [q.stem, q]))
 const button = name => page.getByRole('button', { name })
@@ -15,7 +15,7 @@ async function locked(work) {
 /** Answers the open question. Wrong when it can be done simply. */
 async function answer() {
   const q = byStem.get(await page.locator('.stem').textContent())
-  if (q.type === 'multiple_choice') await page.locator('.option', { hasText: q.options.find(o => o.id !== q.answer.optionId).text }).click()
+  if (q.type === 'multiple_choice') await option(q.options.find(o => o.id !== q.answer.optionId).text).click()
   else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + 7))
   else if (q.type === 'drag_place') for (const [i, t] of q.exhibit.tokens.entries()) {
     const right = q.exhibit.targets.findIndex(x => x.id === q.answer.placements[t.id])

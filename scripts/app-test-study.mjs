@@ -1,7 +1,7 @@
 // Study features: schedule, lesson and its check, mistake cause, flashcards, weak spots, and that all of it survives a restart.
 // Usage: node scripts/app-test-study.mjs [path to packaged app]
 import assert from 'node:assert/strict'
-import { app, audit, content, launch, nav, page, run, shot } from './app-driver.mjs'
+import { app, audit, content, launch, nav, page, run, shot, option } from './app-driver.mjs'
 
 const questions = content('questions'), byStem = new Map(questions.map(q => [q.stem, q]))
 const lesson = content('lessons').find(l => l.status === 'verified' && l.checkQuestionIds.every(id => questions.some(q => q.id === id && q.status === 'verified' && ['multiple_choice', 'fill_blank'].includes(q.type))))
@@ -12,7 +12,7 @@ async function answer(right) {
   const q = byStem.get(await page.locator('.stem').textContent())
   if (q.type === 'multiple_choice') {
     const o = right ? q.options.find(o => o.id === q.answer.optionId) : q.options.find(o => o.id !== q.answer.optionId)
-    await page.locator('.option', { hasText: o.text }).click()
+    await option(o.text).click()
   } else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + (right ? 0 : 7)))
   else if (q.type === 'hot_spot') await page.getByRole('button', { name: q.exhibit.targets.find(t => (t.id === q.answer.targetId) === right).label, exact: true }).click()
   else {

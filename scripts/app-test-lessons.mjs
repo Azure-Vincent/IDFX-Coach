@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
-import { app, audit, content, data, launch, nav, page, run, shot, shots, tabTo } from './app-driver.mjs'
+import { app, audit, content, data, launch, nav, page, run, shot, shots, tabTo, option } from './app-driver.mjs'
 
 const questions = content('questions'), byStem = new Map(questions.map(q => [q.stem, q]))
 // The first lesson that builds on another one, so that the way back can be tested
@@ -15,7 +15,7 @@ async function check(right) {
   for (let i = 0; i < 3; i++) {
     const q = byStem.get(await page.locator('.stem').textContent())
     if (right) await shot(q.id)
-    if (q.type === 'multiple_choice') await page.locator('.option', { hasText: q.options.find(o => (o.id === q.answer.optionId) === right).text }).click()
+    if (q.type === 'multiple_choice') await option(q.options.find(o => (o.id === q.answer.optionId) === right).text).click()
     else if (q.type === 'fill_blank') await page.locator('#fill').fill(String(q.answer.value + (right ? 0 : 7)))
     else if (q.type === 'hot_spot') await page.getByRole('button', { name: q.exhibit.targets.find(t => (t.id === q.answer.targetId) === right).label, exact: true }).click()
     else {

@@ -41,6 +41,8 @@ export async function tabTo(locator, back = false) {
   }
   throw new Error(`Keyboard could not reach ${locator}`)
 }
+/** The answer option with exactly this text. One option can contain the text of another. */
+export const option = text => page.locator('.option').filter({ has: page.getByText(text, { exact: true }) })
 export async function audit(where) {
   await page.evaluate(axe)
   const found = await page.evaluate(() => window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] }))
