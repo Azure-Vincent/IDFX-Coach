@@ -36,7 +36,7 @@ async function check(right) {
 /** Moves every answer one day into the past, as if the learner came back tomorrow. */
 async function tomorrow() {
   await app.close()
-  const db = new DatabaseSync(join(data, 'progress.db'))
+  const db = new DatabaseSync(join(data, 'progress.db'), { timeout: 5000 })
   db.exec("UPDATE attempts SET day = date(day, '-1 day')"); db.close()
   await launch()
 }

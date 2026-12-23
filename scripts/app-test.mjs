@@ -146,11 +146,11 @@ await run('Question test', async () => {
   await page.keyboard.press('Control+0'); await zoom(1)
   await page.getByRole('checkbox', { name: 'Show the running timer on questions' }).uncheck()
   await resume(); assert.equal(await page.locator('.top .time').count(), 0, 'the clock is hidden')
-  const spent = () => { const db = new DatabaseSync(join(data, 'progress.db'), { readOnly: true }); try { const s = JSON.parse(db.prepare("SELECT data FROM sessions WHERE mode = 'practice'").get().data); return s.items[s.index].seconds } finally { db.close() } }
+  const spent = () => { const db = new DatabaseSync(join(data, 'progress.db'), { readOnly: true, timeout: 5000 }); try { const s = JSON.parse(db.prepare("SELECT data FROM sessions WHERE mode = 'practice'").get().data); return s.items[s.index].seconds } finally { db.close() } }
   const was = spent(); await page.waitForTimeout(2500); assert.ok(spent() > was, 'time is recorded with the clock hidden')
 
   // Another program locks the progress file: warn, keep the question, then recover
-  const lock = new DatabaseSync(join(data, 'progress.db')); lock.exec('BEGIN IMMEDIATE')
+  const lock = new DatabaseSync(join(data, 'progress.db'), { timeout: 5000 }); lock.exec('BEGIN IMMEDIATE')
   await page.getByText('not saved yet').waitFor({ timeout: 20000 })
   assert.equal(await page.locator('.stem').count(), 1, 'the question stays open when a save fails')
   lock.exec('ROLLBACK'); lock.close()

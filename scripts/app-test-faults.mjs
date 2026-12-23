@@ -9,7 +9,7 @@ const byStem = new Map(content('questions').map(q => [q.stem, q]))
 const button = name => page.getByRole('button', { name })
 const wait = ms => new Promise(r => setTimeout(r, ms))
 async function locked(work) {
-  const db = new DatabaseSync(join(data, 'progress.db')); db.exec('BEGIN IMMEDIATE')
+  const db = new DatabaseSync(join(data, 'progress.db'), { timeout: 5000 }); db.exec('BEGIN IMMEDIATE')
   try { return await work() } finally { db.exec('ROLLBACK'); db.close() }
 }
 /** Answers the open question. Wrong when it can be done simply. */

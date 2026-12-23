@@ -6,7 +6,7 @@ import { app, audit, content, crash, data, launch, nav, page, run, shot, tabTo, 
 
 const bank = new Map(content('questions').map(q => [q.id, q]))
 const button = (name, exact = true) => page.getByRole('button', { name, exact })
-const db = f => { const d = new DatabaseSync(join(data, 'progress.db')); try { return f(d) } finally { d.close() } }
+const db = f => { const d = new DatabaseSync(join(data, 'progress.db'), { timeout: 5000 }); try { return f(d) } finally { d.close() } }
 const saved = () => db(d => JSON.parse(d.prepare('SELECT data FROM mocks ORDER BY saved_at DESC LIMIT 1').get().data))
 const count = n => page.getByText(`Question ${n} of 115`, { exact: true }).waitFor()
 const secondsLeft = async () => { const [h, m, s] = (await page.locator('.sitting .time').textContent()).split(' ')[0].split(':').map(Number); return h * 3600 + m * 60 + s }
