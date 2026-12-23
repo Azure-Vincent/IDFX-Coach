@@ -25,3 +25,4 @@
   .calculator{top:auto;bottom:var(--s3);right:var(--s3);max-height:calc(100vh - 2*var(--s3));overflow:auto}
 }
 .sitting .show{margin-top:var(--s5)}
+.topic{margin-bottom:var(--s6)}
