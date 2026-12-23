@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 438" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="438" fill="#fff"/>
+<rect x="34.5" y="60.5" width="631" height="295" fill="#fff" stroke="#1d2624" stroke-width="7"/>
+<path d="M62 64 L62 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M110 64 L110 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M158 64 L158 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M206 64 L206 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M254 64 L254 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M302 64 L302 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M350 64 L350 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M398 64 L398 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M446 64 L446 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M494 64 L494 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M542 64 L542 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M590 64 L590 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M638 64 L638 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M38 112 L662 112" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M38 160 L662 160" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M38 208 L662 208" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M38 256 L662 256" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M38 304 L662 304" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<rect x="110" y="112" width="96" height="48" fill="#dfebe8" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M110 160 L206 112" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="446" y="112" width="96" height="48" fill="#dfebe8" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M446 160 L542 112" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="350" y="208" width="96" height="48" fill="#dfebe8" stroke="#1d2624" stroke-width="2.2"/>
+<text x="398" y="237" text-anchor="middle" font-size="15" font-weight="600">L</text>
+<path d="M398 259 L398 385" fill="none" stroke="#0f5c56" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M38 359 L38 385" fill="none" stroke="#0f5c56" stroke-width="1.3"/>
+<path d="M38 378 L398 378" fill="none" stroke="#0f5c56" stroke-width="1.3"/>
+<path d="M33 383 L43 373" fill="none" stroke="#0f5c56" stroke-width="2"/>
+<path d="M393 383 L403 373" fill="none" stroke="#0f5c56" stroke-width="2"/>
+<rect x="204" y="367" width="28" height="22" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="218" y="383" text-anchor="middle" font-size="16" font-weight="600">?</text>
+<text x="38" y="28" text-anchor="start" font-size="15" font-weight="600">Reflected ceiling plan</text>
+<text x="38" y="48" text-anchor="start" font-size="14">Full tiles: 2 ft x 2 ft. Tiles along the left and right walls: cut to 1 ft wide.</text>
+<rect x="38" y="402" width="40" height="16" fill="#dfebe8" stroke="#1d2624" stroke-width="2"/>
+<path d="M38 418 L78 402" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<text x="88" y="415" text-anchor="start" font-size="14">Ceiling light. L is one of these lights.</text>
+</svg>

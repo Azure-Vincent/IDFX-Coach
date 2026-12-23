@@ -1136,6 +1136,7 @@
     "area": "SC",
     "task": "SC.3",
     "type": "drag_place",
+"topic": "read_plans",
     "difficulty": 2,
     "skill": "apply",
     "pool": "practice",

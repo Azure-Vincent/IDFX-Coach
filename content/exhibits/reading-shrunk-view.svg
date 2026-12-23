@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 592" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="592" fill="#fff"/>
+<rect x="20" y="20" width="324" height="268" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="70" y="74" width="224" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<rect x="122" y="126" width="8" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="178" y="126" width="8" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<rect x="234" y="126" width="8" height="8" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<path d="M90 186h21" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<rect x="44" y="216" width="56" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="100" y="216" width="56" height="9" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<text x="44" y="211" text-anchor="middle" font-size="14">0</text>
+<text x="100" y="211" text-anchor="middle" font-size="14">8</text>
+<text x="156" y="211" text-anchor="middle" font-size="14">16 ft</text>
+<path d="M44 229H212M44 229v9M72 229v5M100 229v9M128 229v5M156 229v9M184 229v5M212 229v9" fill="none" stroke="#0f5c56" stroke-width="1.4"/>
+<text x="44" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">0</text>
+<text x="100" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">1</text>
+<text x="156" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">2</text>
+<text x="212" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">3 in.</text>
+<text x="332" y="246" text-anchor="start" font-size="14"></text>
+<text x="332" y="224" text-anchor="end" font-size="13">Bar scale</text>
+<text x="332" y="252" text-anchor="end" font-size="13" fill="#0f5c56">Ruler</text>
+<text x="182" y="276" text-anchor="middle" font-size="13" font-weight="600">Exhibit hall plan, 1/8 in. = 1 ft 0 in.</text>
+<rect x="356" y="20" width="324" height="268" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="434" y="74" width="168" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="444" y="84" width="148" height="66" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M518 84V150M434 168H602" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M370 186H666" fill="none" stroke="#1d2624" stroke-width="2"/>
+<rect x="380" y="216" width="56" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="436" y="216" width="56" height="9" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<text x="380" y="211" text-anchor="middle" font-size="14">0</text>
+<text x="436" y="211" text-anchor="middle" font-size="14">4</text>
+<text x="492" y="211" text-anchor="middle" font-size="14">8 ft</text>
+<path d="M380 229H548M380 229v9M408 229v5M436 229v9M464 229v5M492 229v9M520 229v5M548 229v9" fill="none" stroke="#0f5c56" stroke-width="1.4"/>
+<text x="380" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">0</text>
+<text x="436" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">1</text>
+<text x="492" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">2</text>
+<text x="548" y="252" text-anchor="middle" font-size="14" fill="#0f5c56">3 in.</text>
+<text x="668" y="246" text-anchor="start" font-size="14"></text>
+<text x="668" y="224" text-anchor="end" font-size="13">Bar scale</text>
+<text x="668" y="252" text-anchor="end" font-size="13" fill="#0f5c56">Ruler</text>
+<text x="518" y="276" text-anchor="middle" font-size="13" font-weight="600">Lens case, elevation, 1/2 in. = 1 ft 0 in.</text>
+<rect x="20" y="306" width="324" height="268" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="84" y="360" width="196" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="79" y="360" width="206" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<path d="M149.3 369V472M214.7 369V472" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M34 472H330" fill="none" stroke="#1d2624" stroke-width="2"/>
+<rect x="44" y="502" width="56" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="100" y="502" width="56" height="9" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<text x="44" y="497" text-anchor="middle" font-size="14">0</text>
+<text x="100" y="497" text-anchor="middle" font-size="14">2</text>
+<text x="156" y="497" text-anchor="middle" font-size="14">4 ft</text>
+<path d="M44 515H212M44 515v9M72 515v5M100 515v9M128 515v5M156 515v9M184 515v5M212 515v9" fill="none" stroke="#0f5c56" stroke-width="1.4"/>
+<text x="44" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">0</text>
+<text x="100" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">1</text>
+<text x="156" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">2</text>
+<text x="212" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">3 in.</text>
+<text x="332" y="532" text-anchor="start" font-size="14"></text>
+<text x="332" y="510" text-anchor="end" font-size="13">Bar scale</text>
+<text x="332" y="538" text-anchor="end" font-size="13" fill="#0f5c56">Ruler</text>
+<text x="182" y="562" text-anchor="middle" font-size="13" font-weight="600">Ticket desk, elevation, 1/2 in. = 1 ft 0 in.</text>
+<rect x="356" y="306" width="324" height="268" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="420" y="332" width="196" height="140" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<rect x="474" y="336" width="128.3" height="44" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M486.8 336v44M499.7 336v44M512.5 336v44M525.3 336v44M538.1 336v44M551.0 336v44M563.8 336v44M576.6 336v44M589.5 336v44" fill="none" stroke="#1d2624" stroke-width="1.3"/>
+<path d="M445 472h42" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<rect x="380" y="502" width="56" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="436" y="502" width="56" height="9" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="492" y="502" width="56" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<text x="380" y="497" text-anchor="middle" font-size="14">0</text>
+<text x="436" y="497" text-anchor="middle" font-size="14">4</text>
+<text x="492" y="497" text-anchor="middle" font-size="14">8</text>
+<text x="548" y="497" text-anchor="middle" font-size="14">12 ft</text>
+<path d="M380 515H548M380 515v9M408 515v5M436 515v9M464 515v5M492 515v9M520 515v5M548 515v9" fill="none" stroke="#0f5c56" stroke-width="1.4"/>
+<text x="380" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">0</text>
+<text x="436" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">1</text>
+<text x="492" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">2</text>
+<text x="548" y="538" text-anchor="middle" font-size="14" fill="#0f5c56">3 in.</text>
+<text x="668" y="532" text-anchor="start" font-size="14"></text>
+<text x="668" y="510" text-anchor="end" font-size="13">Bar scale</text>
+<text x="668" y="538" text-anchor="end" font-size="13" fill="#0f5c56">Ruler</text>
+<text x="518" y="562" text-anchor="middle" font-size="13" font-weight="600">Stair lobby plan, 1/4 in. = 1 ft 0 in.</text>
+</svg>

@@ -264,6 +264,7 @@
     "area": "EC",
     "task": "EC.1",
     "type": "hot_spot",
+"topic": "read_diagrams",
     "difficulty": 2,
     "skill": "apply",
     "pool": "practice",

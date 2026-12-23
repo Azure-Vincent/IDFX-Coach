@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 404" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="404" fill="#fff"/>
+<rect x="150" y="190" width="110" height="60" rx="6" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="205" y="225" text-anchor="middle" font-size="15" font-weight="600">Lobby</text>
+<rect x="150" y="60" width="110" height="46" rx="6" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="205" y="88" text-anchor="middle" font-size="15" font-weight="600">Cafe</text>
+<rect x="330" y="310" width="120" height="46" rx="6" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="390" y="338" text-anchor="middle" font-size="15" font-weight="600">Classes</text>
+<rect x="330" y="190" width="120" height="60" rx="6" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="390" y="216" text-anchor="middle" font-size="15" font-weight="600">Changing</text>
+<text x="390" y="235" text-anchor="middle" font-size="15" font-weight="600">rooms</text>
+<rect x="510" y="60" width="110" height="46" rx="6" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="565" y="88" text-anchor="middle" font-size="15" font-weight="600">Steam baths</text>
+<rect x="560" y="190" width="110" height="60" rx="6" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="615" y="225" text-anchor="middle" font-size="15" font-weight="600">Pools</text>
+<path d="M38 220H146" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="90" y="210" text-anchor="middle" font-size="16" font-weight="600">180</text>
+<text x="20" y="245" text-anchor="start" font-size="14">From the</text>
+<text x="20" y="262" text-anchor="start" font-size="14">street</text>
+<path d="M205 190V110" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="215" y="155" text-anchor="start" font-size="16" font-weight="600">40</text>
+<path d="M205 250V333H326" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="265" y="323" text-anchor="middle" font-size="16" font-weight="600">25</text>
+<path d="M260 220H326" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<path d="M390 310V254" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="400" y="287" text-anchor="start" font-size="16" font-weight="600">10</text>
+<path d="M390 190V83H506" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="448" y="73" text-anchor="middle" font-size="16" font-weight="600">35</text>
+<path d="M450 220H556" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<circle cx="500" cy="220" r="15" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="500" y="226" text-anchor="middle" font-size="16" font-weight="600">X</text>
+<path d="M590 106V186" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="600" y="152" text-anchor="start" font-size="16" font-weight="600">20</text>
+<path d="M20 372H680" fill="none" stroke="#dfe3e2" stroke-width="1.5" />
+<path d="M20 388H50" fill="none" stroke="#0f5c56" stroke-width="3.5" marker-end="url(#t)" />
+<text x="60" y="393" text-anchor="start" font-size="14">People moving that way between 5 and 6 pm. All arrows have the same thickness.</text>
+</svg>

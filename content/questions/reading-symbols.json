@@ -1,0 +1,676 @@
+[
+  {
+    "id": "SP-0611",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "topic": "read_symbols",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Volunteers at a repair cafe are counting the places where they can plug in a tool or a lamp, without extension cords or power strips. How many plug places does the power plan give the room?",
+    "exhibit": {
+      "file": "exhibits/reading-repair-cafe-power.svg",
+      "alt": "Power plan of one room, with a key. The key gives a duplex outlet 2 plug places, a double duplex outlet 4 plug places and a floor outlet 2 plug places. It also shows a data outlet for computer cables and a light switch. Along the top wall, from left to right: duplex, data, double duplex, duplex, data, double duplex. Along the bottom wall, from left to right: duplex, double duplex, data, then a light switch beside the door. On the left wall: one duplex. On the right wall: one duplex and one data. In the middle of the room are two worktables, each with one floor outlet under it.",
+      "width": 700,
+      "height": 480
+    },
+    "answer": {
+      "value": 26,
+      "unit": "plug places",
+      "rounding": "Enter a whole number.",
+      "tolerance": 0
+    },
+    "explanation": "Count each symbol by itself, and then multiply by what the key says it holds. A double duplex outlet looks much like a duplex outlet, but it takes twice as many plugs. Data outlets and switches give no power.",
+    "steps": [
+      "Duplex outlets: 5 x 2 = 10",
+      "Double duplex outlets: 3 x 4 = 12",
+      "Floor outlets: 2 x 2 = 4",
+      "Total: 10 + 12 + 4 = 26 plug places"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Drawing Symbols (Electrical and Lighting Symbols)",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Power and Telephone Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0612",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_symbols",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A cabinetmaker must build the service counter of an airport lost-property office. First, the cabinetmaker needs the drawing that shows the counter cut through, with its frame and the shelves inside. Which drawing should be opened?",
+    "exhibit": {
+      "file": "exhibits/reading-counter-marks.svg",
+      "alt": "Floor plan of a lost-property office, with storage above and a waiting area below. A long service counter stands between them. The plan has three marks, each with a circle that holds one number above a line and one below it. First mark: a straight line that crosses the counter from front to back and ends in a circle with a solid arrowhead pointing right. The circle reads 4 above A7. Second mark: a circle with a solid arrowhead in the waiting area, pointing up at the front of the counter, with no line through the counter. The circle reads 2 above A5. Third mark: a dashed outline with rounded corners around the right end of the counter and the door beside it, joined to a circle that reads 6 above A9.",
+      "width": 700,
+      "height": 420
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Drawing 2 on sheet A5",
+        "rationale": "This mark points at the front of the counter. It leads to an elevation, which shows the face but not the inside."
+      },
+      {
+        "id": "b",
+        "text": "Drawing 4 on sheet A7",
+        "rationale": "The line crosses the counter, so this is the section. The top number is the drawing, and the bottom one is the sheet."
+      },
+      {
+        "id": "c",
+        "text": "Drawing 6 on sheet A9",
+        "rationale": "The dashed outline leads to an enlarged plan. It is still seen from above, not cut through from front to back."
+      },
+      {
+        "id": "d",
+        "text": "Drawing 7 on sheet A4",
+        "rationale": "This is the right mark, but its numbers are read the wrong way round."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A line that crosses an object is a section mark: it shows where the object is cut. In this common mark, the top number is the drawing and the bottom number is the sheet; some offices use other marks, so check the symbol list. A mark without a cutting line shows a face, and a dashed outline shows the same view at a larger size.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0613",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "topic": "read_symbols",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A farm school is building a boot room with a bench. Use the key to read the materials in the section. Place each trade on the part that it will build.",
+    "exhibit": {
+      "file": "exhibits/reading-boot-room-section.svg",
+      "alt": "Section through an outside wall, a floor and a bench, with a key of six material patterns. The key: concrete is small triangles and dots, concrete block is crossed diagonal lines, brick is diagonal lines in one direction, gypsum board is fine dots, finish wood is curved grain lines, and soft insulation is a row of loops. Four empty boxes are joined by lines to parts of the section. Box 1: the outer layer of the wall, filled with diagonal lines in one direction. Box 2: the thick middle layer of the wall, filled with loops. Box 3: the seat of the bench, filled with curved grain lines. Box 4: the floor slab, filled with small triangles and dots. A thin inner layer of the wall, with fine dots, has no box. A note says that framing and thin layers are left out.",
+      "width": 700,
+      "height": 560,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, outer layer of the wall",
+          "shape": {
+            "x": 26,
+            "y": 180,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "Diagonal lines in one direction mean brick. The bricklayer builds this layer."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, middle layer of the wall",
+          "shape": {
+            "x": 500,
+            "y": 64,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "The loops mean soft insulation, so this is the work of the insulation installer."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, seat of the bench",
+          "shape": {
+            "x": 500,
+            "y": 217,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "Curved grain lines mean finish wood. The cabinetmaker makes the seat."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, floor slab",
+          "shape": {
+            "x": 545,
+            "y": 400,
+            "w": 130,
+            "h": 40
+          },
+          "rationale": "Small triangles and dots mean concrete. The concrete crew pours the floor."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "conc",
+          "label": "Concrete crew"
+        },
+        {
+          "id": "cab",
+          "label": "Cabinetmaker"
+        },
+        {
+          "id": "mason",
+          "label": "Bricklayer"
+        },
+        {
+          "id": "insul",
+          "label": "Insulation installer"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "mason": "1",
+        "insul": "2",
+        "cab": "3",
+        "conc": "4"
+      }
+    },
+    "explanation": "In a section, a pattern fills each part that is cut and tells you its material. Match the pattern with the key first. Then ask who works with that material.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Drawing Symbols (Material Indications in Section)",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0614",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_symbols",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The supplier for an ice-skate rental shop has a print of this plan dated March 10. It was complete on that day. Today the designer sends the plan shown here. Which items must the supplier check again?",
+    "exhibit": {
+      "file": "exhibits/reading-skate-revisions.svg",
+      "alt": "Floor plan of a skate rental shop with a list of revisions and a key. The key says that a cloud line goes around something that has changed, and that the number in the triangle beside it is the number of the revision. The list reads: first issue, February 10; revision 1, March 3; revision 2, March 17; revision 3, April 2. On the plan, a cloud with triangle 1 goes around the counter. A cloud with triangle 2 goes around the drying room door. Another cloud with triangle 2 goes around the shelves. A cloud with triangle 3 goes around the bench. The skate rack and the entrance door have no cloud.",
+      "width": 700,
+      "height": 480
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Drying room door, shelves and bench",
+        "rationale": "These have the numbers 2 and 3. Both revisions are later than March 10."
+      },
+      {
+        "id": "b",
+        "text": "Bench only",
+        "rationale": "The bench is only the latest change. Revision 2, on March 17, also came after the supplier's print."
+      },
+      {
+        "id": "c",
+        "text": "Counter, drying room door, shelves and bench",
+        "rationale": "The counter changed on March 3. The print from March 10 already shows that change."
+      },
+      {
+        "id": "d",
+        "text": "Counter only",
+        "rationale": "The counter is the one change that the supplier already has."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The number in each triangle leads to a date in the list. A print from March 10 already includes revision 1 from March 3. Every change with a later date is new to the supplier, so revisions 2 and 3 both count.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "A/E/C Graphics Standard, Release 2.2, ERDC/ITL SR-23-1 (US Army Engineer Research and Development Center)",
+        "url": "https://www.wbdg.org/FFC/AECCAD/ERDC_ITL_SR_23_1_2023.pdf",
+        "page": "sections 7.2, Revision Graphics, and 7.3, Revision Block",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Title Blocks",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0615",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "topic": "read_symbols",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A go-kart workshop needs a power outlet in its floor. The note says: \"Center of the outlet: 5 feet north of grid line 3 and 12 feet east of grid line B.\" The center of each box marks a possible place. Which box is right? Select its number.",
+    "exhibit": {
+      "file": "exhibits/reading-kart-grid.svg",
+      "alt": "Floor plan of a workshop with columns where grid lines cross. Grid lines 1 to 4 run from top to bottom of the page, and are numbered from left to right, 24 feet apart. Grid lines A, B and C run from left to right, 20 feet apart, with A at the bottom and C at the top. The north arrow points to the left side of the page. Four places are marked near the column where lines 3 and B cross. Place 1 is 5 feet to the right of line 3 and 12 feet above line B. Place 2 is 12 feet to the left of line 3 and 5 feet above line B. Place 3 is 5 feet to the left of line 3 and 12 feet above line B. Place 4 is 5 feet to the left of line 3 and 12 feet below line B.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Place 1, to the right of line 3 and above line B",
+          "shape": {
+            "x": 446,
+            "y": 135,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "This is east of line B, but it is south of line 3. North points to the left."
+        },
+        {
+          "id": "2",
+          "label": "Place 2, farther to the left of line 3 and just above line B",
+          "shape": {
+            "x": 327,
+            "y": 184,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The directions are right, but the distances are swapped: 12 feet north and 5 feet east."
+        },
+        {
+          "id": "3",
+          "label": "Place 3, to the left of line 3 and well above line B",
+          "shape": {
+            "x": 376,
+            "y": 135,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "Left is north and up is east, so this place is 5 feet north of line 3 and 12 feet east of line B."
+        },
+        {
+          "id": "4",
+          "label": "Place 4, to the left of line 3 and below line B",
+          "shape": {
+            "x": 376,
+            "y": 303,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "This is north of line 3, but it is west of line B. East is toward the top of the page."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Find the arrow before you measure. North points to the left here, so east is toward the top of the page. From line 3, go 5 feet to the left. From line B, go 12 feet up.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "A/E/C Graphics Standard, Release 2.2, ERDC/ITL SR-23-1 (US Army Engineer Research and Development Center)",
+        "url": "https://www.wbdg.org/FFC/AECCAD/ERDC_ITL_SR_23_1_2023.pdf",
+        "page": "sections 3.3.1, Column Grid System, and 4.2.3.4, North Arrow",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Reference Manual 10A, Design and Construction Drawings (National Park Service)",
+        "url": "https://www.nps.gov/dscw/upload/ReferenceManual10A_April2001.pdf",
+        "page": "ch. 2, North Arrows, p. 14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0616",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "topic": "read_symbols",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The door numbers are missing from the plan of a mediation center. The door schedule describes each door. Read the door symbols, and place each number in the box beside its door.",
+    "exhibit": {
+      "file": "exhibits/reading-mediation-doors.svg",
+      "alt": "Floor plan with a corridor from left to right, open at its left end, three rooms above it and two below. Each room has one door to the corridor, with an empty box beside it. Box 1, intake office: one door leaf stands open inside the office, with a quarter-circle curve in the office. Box 2, quiet room: a straight leaf lies in line with the wall, partly inside it, with no curve. Box 3, closet: one door leaf stands open in the corridor, with a quarter-circle curve in the corridor. Box 4, hearing room: two leaves stand open inside the room, hinged at opposite sides of a wide opening, with two curves. Box 5, kitchen: one leaf is drawn twice from the same hinge, once in the kitchen and once in the corridor, with a curve on each side. Door schedule: 101, two leaves, swing. 102, one leaf, swings into the corridor. 103, one leaf, slides into the wall. 104, one leaf, swings both ways. 105, one leaf, swings out of the corridor.",
+      "width": 700,
+      "height": 470,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, intake office door",
+          "shape": {
+            "x": 108,
+            "y": 74,
+            "w": 66,
+            "h": 34
+          },
+          "rationale": "Door 105. The curve is inside the office, so the leaf swings out of the corridor."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, quiet room door",
+          "shape": {
+            "x": 317,
+            "y": 74,
+            "w": 66,
+            "h": 34
+          },
+          "rationale": "Door 103. The leaf lies in line with the wall and has no curve, so it slides into the wall."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, closet door",
+          "shape": {
+            "x": 518,
+            "y": 74,
+            "w": 66,
+            "h": 34
+          },
+          "rationale": "Door 102. The curve is in the corridor, so the leaf swings into the corridor."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, hearing room door",
+          "shape": {
+            "x": 163,
+            "y": 284,
+            "w": 66,
+            "h": 34
+          },
+          "rationale": "Door 101. Two leaves and two curves show a pair of swinging doors."
+        },
+        {
+          "id": "5",
+          "label": "Box 5, kitchen door",
+          "shape": {
+            "x": 388,
+            "y": 284,
+            "w": 66,
+            "h": 34
+          },
+          "rationale": "Door 104. One leaf has a curve on each side of the wall, so it swings both ways."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "d101",
+          "label": "Door 101"
+        },
+        {
+          "id": "d102",
+          "label": "Door 102"
+        },
+        {
+          "id": "d103",
+          "label": "Door 103"
+        },
+        {
+          "id": "d104",
+          "label": "Door 104"
+        },
+        {
+          "id": "d105",
+          "label": "Door 105"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "d101": "4",
+        "d102": "3",
+        "d103": "2",
+        "d104": "5",
+        "d105": "1"
+      }
+    },
+    "explanation": "The straight line is the open door leaf. The curve shows where its edge travels. The side with the curve is the side that the door swings into. Curves on both sides mean that it swings both ways, and a leaf in line with the wall slides.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Drawing Symbols (Architectural Plan Symbols)",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Schedules",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0617",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "topic": "read_symbols",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A lifeguard station has one lighting rule: at every door of a room, a person must be able to turn on the light when they enter and turn it off when they leave. Which room breaks the rule? Select it.",
+    "exhibit": {
+      "file": "exhibits/reading-lifeguard-switches.svg",
+      "alt": "Lighting plan of four rooms, two above and two below, with a key. In the key, S is the only switch for a light, S with a small 3 is one of two switches for the same light, and a dashed line links a switch to its light. Each room has one ceiling light. Room 1, the first-aid room, upper left: one door in the left wall and one in the right wall to room 2, with an S3 beside each door, both linked to the light. Room 2, the changing room, upper right: one door in the left wall to room 1 and one in the top wall, with an S3 beside each door, both linked to the light. Room 3, the radio room, lower left: one door in the left wall and one in the bottom wall. An S beside the left door is linked to the light. Room 4, the rescue store, lower right: one door, in the right wall. An S beside it is linked to the light.",
+      "width": 700,
+      "height": 500,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Room 1, first-aid room",
+          "shape": {
+            "x": 42,
+            "y": 38,
+            "w": 304,
+            "h": 172
+          },
+          "rationale": "It has two doors and two S3 switches, one at each door. Both work the same light."
+        },
+        {
+          "id": "2",
+          "label": "Room 2, changing room",
+          "shape": {
+            "x": 354,
+            "y": 38,
+            "w": 304,
+            "h": 172
+          },
+          "rationale": "It has a switch at both doors, and both are linked to the same light."
+        },
+        {
+          "id": "3",
+          "label": "Room 3, radio room",
+          "shape": {
+            "x": 42,
+            "y": 218,
+            "w": 304,
+            "h": 172
+          },
+          "rationale": "It has two doors but only one switch, at the left door. Someone who enters through the bottom wall has to cross a dark room."
+        },
+        {
+          "id": "4",
+          "label": "Room 4, rescue store",
+          "shape": {
+            "x": 354,
+            "y": 218,
+            "w": 304,
+            "h": 172
+          },
+          "rationale": "It has only one switch, but it also has only one door, and the switch is beside it."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Count the doors of each room, and then look for a switch at each one. A room with one door needs only one switch. Under this rule, a room with two doors needs a switch at both, and each must work the same light.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 15, Circuiting",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Drawing Symbols (Electrical and Lighting Symbols)",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0618",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_symbols",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "An intern has drawn four sketches for section 3 through the topping wall of an ice cream parlor. You stand in the room and face this wall on the elevation. Which sketch shows section 3?",
+    "exhibit": {
+      "file": "exhibits/reading-topping-wall.svg",
+      "alt": "Top: elevation of one wall. From left to right it has a tall cabinet, then a counter with cupboards hanging above it, then a low bench under a window. Section mark 3 is a line from top to bottom that crosses the counter and the hanging cupboards. The arrows at both ends point to the right. Bottom: four sketches of a cut from floor to ceiling. The cut wall is solid black. Sketch A: the wall is on the left, with a tall cabinet against its right side. Sketch B: the wall is on the right, with a counter and a hanging cupboard on its left side. Sketch C: the wall is on the left and has a window in it, with a low bench on its right side. Sketch D: the wall is on the left, with a counter and a hanging cupboard on its right side.",
+      "width": 700,
+      "height": 580
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Sketch A",
+        "rationale": "The wall is on the correct side, but the line does not cross the tall cabinet."
+      },
+      {
+        "id": "b",
+        "text": "Sketch B",
+        "rationale": "The items are right, but this is the view to the left. The arrows point to the right."
+      },
+      {
+        "id": "c",
+        "text": "Sketch C",
+        "rationale": "This is a cut through the window and the bench. The line crosses the counter instead."
+      },
+      {
+        "id": "d",
+        "text": "Sketch D",
+        "rationale": "The line crosses the counter and the cupboards, and a viewer who looks right has the wall on the left."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "First, see what the line crosses: the counter and the hanging cupboards. Then turn the way the arrows point. You were facing the wall, and you turn to the right, so the wall is now on your left. The counter sticks out to the right of it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Sections",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

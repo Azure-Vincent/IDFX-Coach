@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="480" fill="#fff"/>
+<rect x="78" y="82" width="532" height="308" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M92 52 L92 406" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="92" cy="37" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="92" y="42" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<path d="M260 52 L260 406" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="260" cy="37" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="260" y="42" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<path d="M428 52 L428 406" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="428" cy="37" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="428" y="42" text-anchor="middle" font-size="14" font-weight="600">3</text>
+<path d="M596 52 L596 406" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="596" cy="37" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="596" y="42" text-anchor="middle" font-size="14" font-weight="600">4</text>
+<path d="M62 96 L634 96" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="649" cy="96" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="649" y="101" text-anchor="middle" font-size="14" font-weight="600">C</text>
+<path d="M62 236 L634 236" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="649" cy="236" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="649" y="241" text-anchor="middle" font-size="14" font-weight="600">B</text>
+<path d="M62 376 L634 376" fill="none" stroke="#7b8984" stroke-width="1.3" stroke-dasharray="18 4 4 4"/>
+<circle cx="649" cy="376" r="15" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="649" y="381" text-anchor="middle" font-size="14" font-weight="600">A</text>
+<rect x="86" y="90" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="86" y="230" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="86" y="370" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="254" y="90" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="254" y="230" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="254" y="370" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="422" y="90" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="422" y="230" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="422" y="370" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="590" y="90" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="590" y="230" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="590" y="370" width="12" height="12" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<g transform="translate(652 440) rotate(-90)"><circle r="14" fill="#fff" stroke="#1d2624" stroke-width="1.6"/><path d="M0 -13L6 9L0 4L-6 9Z" fill="#1d2624"/></g>
+<text x="627" y="445" text-anchor="middle" font-size="14" font-weight="600">N</text>
+<path d="M92 424 L260 424" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="152" y="415" width="48" height="18" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="176" y="429" text-anchor="middle" font-size="14">24 ft</text>
+<path d="M260 424 L428 424" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="320" y="415" width="48" height="18" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="344" y="429" text-anchor="middle" font-size="14">24 ft</text>
+<path d="M428 424 L596 424" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="488" y="415" width="48" height="18" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="512" y="429" text-anchor="middle" font-size="14">24 ft</text>
+<path d="M87 429 L97 419" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M255 429 L265 419" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M423 429 L433 419" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M591 429 L601 419" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M42 96 L42 236" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="20" y="156" width="44" height="20" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="42" y="171" text-anchor="middle" font-size="14">20 ft</text>
+<path d="M42 236 L42 376" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="20" y="296" width="44" height="20" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="42" y="311" text-anchor="middle" font-size="14">20 ft</text>
+<path d="M37 101 L47 91" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M37 241 L47 231" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M37 381 L47 371" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<text x="92" y="462" text-anchor="start" font-size="14">Black squares: columns. Lines with circles: grid lines through the columns.</text>
+</svg>

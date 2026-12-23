@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 396" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="396" fill="#fff"/>
+<path d="M60 160H150" fill="none" stroke="#1d2624" stroke-width="3" />
+<circle cx="106" cy="160" r="12" fill="#fff" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M310 160H400V80H500" fill="none" stroke="#1d2624" stroke-width="3" />
+<path d="M436 88A14 14 0 0 1 464 88Z" fill="#fff" stroke="#1d2624" stroke-width="2.5" />
+<path d="M230 190V250" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="218" y="211" width="24" height="18" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="2" />
+<path d="M310 280H500" fill="none" stroke="#1d2624" stroke-width="3" />
+<path d="M405 266L419 280L405 294L391 280Z" fill="#cde4e0" stroke="#0f5c56" stroke-width="2.5" />
+<path d="M60 280H150" fill="none" stroke="#1d2624" stroke-width="3" />
+<rect x="94" y="271" width="24" height="18" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="2" />
+<text x="20" y="152" text-anchor="start" font-size="14" font-weight="600">Street</text>
+<text x="20" y="272" text-anchor="start" font-size="14" font-weight="600">Yard</text>
+<rect x="500" y="50" width="160" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<rect x="150" y="130" width="160" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<rect x="500" y="250" width="160" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<rect x="150" y="250" width="160" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<path d="M20 345H680" fill="none" stroke="#dfe3e2" stroke-width="1.5" />
+<circle cx="34" cy="372" r="12" fill="#fff" stroke="#1d2624" stroke-width="2.5"/>
+<text x="56" y="377" text-anchor="start" font-size="14">Open in office hours</text>
+<path d="M210 380A14 14 0 0 1 238 380Z" fill="#fff" stroke="#1d2624" stroke-width="2.5" />
+<text x="246" y="377" text-anchor="start" font-size="14">Check at a desk</text>
+<rect x="372" y="363" width="24" height="18" rx="0" fill="#1d2624" stroke="#1d2624" stroke-width="2" />
+<text x="406" y="377" text-anchor="start" font-size="14">Staff card</text>
+<path d="M510 358L524 372L510 386L496 372Z" fill="#cde4e0" stroke="#0f5c56" stroke-width="2.5" />
+<text x="532" y="377" text-anchor="start" font-size="14">Lead lawyers’ key</text>
+</svg>

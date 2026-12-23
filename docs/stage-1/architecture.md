@@ -45,6 +45,7 @@ One SQLite file in your Windows user profile, separate from content so updates n
 | `settings` | test date, weekly hours, theme, text size, PDF location |
 | `attempts` | every answer: question, revision, response, correct, confidence, seconds, mode, date |
 | `mistakes` | cause (concept gap, misread, calculation, code lookup, time) and the days you later got it right |
+| `drills` | each checked Code Lab problem and Code Lookup task: what it was, right or wrong, and the time taken |
 | `cards` | FSRS state for each flashcard |
 | `lesson_progress` | position, completion, check results |
 | `mocks` | one row for each mock exam, saved on every action: order, answers, flags, time left, locked items |

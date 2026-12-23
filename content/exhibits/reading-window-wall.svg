@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="450" fill="#fff"/>
+<rect x="30" y="20" width="640" height="50" fill="#dfebe8" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="50" text-anchor="start" font-size="14" font-weight="600">Space</text>
+<text x="275" y="41" text-anchor="middle" font-size="14" font-weight="600">How</text>
+<text x="275" y="59" text-anchor="middle" font-size="14" font-weight="600">many</text>
+<text x="415" y="41" text-anchor="middle" font-size="14" font-weight="600">Width along</text>
+<text x="415" y="59" text-anchor="middle" font-size="14" font-weight="600">the wall, each</text>
+<text x="585" y="41" text-anchor="middle" font-size="14" font-weight="600">Place on the</text>
+<text x="585" y="59" text-anchor="middle" font-size="14" font-weight="600">window wall</text>
+<rect x="30" y="70" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="92" text-anchor="start" font-size="15">Forecast room</text>
+<text x="275" y="92" text-anchor="middle" font-size="15">1</text>
+<text x="415" y="92" text-anchor="middle" font-size="15">44 ft</text>
+<circle cx="585" cy="87" r="7" fill="#1d2624"/>
+<rect x="30" y="104" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="126" text-anchor="start" font-size="15">Meeting room</text>
+<text x="275" y="126" text-anchor="middle" font-size="15">3</text>
+<text x="415" y="126" text-anchor="middle" font-size="15">14 ft</text>
+<circle cx="585" cy="121" r="6" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<rect x="30" y="138" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="160" text-anchor="start" font-size="15">Interview studio</text>
+<text x="275" y="160" text-anchor="middle" font-size="15">2</text>
+<text x="415" y="160" text-anchor="middle" font-size="15">18 ft</text>
+<path d="M579 149L591 161M591 149L579 161" fill="none" stroke="#1d2624" stroke-width="3"/>
+<rect x="30" y="172" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="194" text-anchor="start" font-size="15">Private office</text>
+<text x="275" y="194" text-anchor="middle" font-size="15">4</text>
+<text x="415" y="194" text-anchor="middle" font-size="15">11 ft</text>
+<circle cx="585" cy="189" r="7" fill="#1d2624"/>
+<rect x="30" y="206" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="228" text-anchor="start" font-size="15">Staff lounge</text>
+<text x="275" y="228" text-anchor="middle" font-size="15">1</text>
+<text x="415" y="228" text-anchor="middle" font-size="15">16 ft</text>
+<circle cx="585" cy="223" r="7" fill="#1d2624"/>
+<path d="M220 20V240M330 20V240M500 20V240" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="38" cy="264" r="7" fill="#1d2624"/>
+<text x="54" y="269" text-anchor="start" font-size="14">Must have</text>
+<circle cx="152" cy="264" r="6" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="168" y="269" text-anchor="start" font-size="14">Only if there is room left</text>
+<path d="M362 258L374 270M374 258L362 270" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="384" y="269" text-anchor="start" font-size="14">Must not have</text>
+<rect x="30" y="300" width="640" height="76" fill="#f4f6f5"/>
+<path d="M30 376H670" fill="none" stroke="#7b8984" stroke-width="1.4" stroke-dasharray="6 5"/>
+<path d="M30 376V300H670V376" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M34 300H414M487.1 300H666" fill="none" stroke="#fff" stroke-width="3"/>
+<rect x="414" y="300" width="73.1" height="76" fill="#fff" stroke="#1d2624" stroke-width="3"/>
+<text x="450.6" y="344" text-anchor="middle" font-size="14" font-weight="600">Stair</text>
+<text x="222" y="344" text-anchor="middle" font-size="14">Open floor</text>
+<text x="578.6" y="344" text-anchor="middle" font-size="14">Open floor</text>
+<path d="M30 404H670" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M30 404V380M414 404V380M487.1 404V380M670 404V380" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M26 408L34 400M410 408L418 400M483.1 408L491.1 400M666 408L674 400" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="222" y="398" text-anchor="middle" font-size="14">84 ft</text>
+<text x="450.6" y="398" text-anchor="middle" font-size="14">16 ft</text>
+<text x="578.6" y="398" text-anchor="middle" font-size="14">40 ft</text>
+<text x="350" y="440" text-anchor="middle" font-size="14">The window wall is along the top of the plan. Widths in the table include partitions.</text>
+</svg>

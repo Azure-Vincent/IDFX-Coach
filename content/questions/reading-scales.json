@@ -1,0 +1,619 @@
+[
+  {
+    "id": "SP-0621",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "topic": "read_scales",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A stage-fighting school owns a padded mat, 12 feet by 8 feet. It should fill one of the four bays exactly, from wall to wall. The plan has a bar scale but no written sizes. Which bay does the mat fill?",
+    "exhibit": {
+      "file": "exhibits/reading-mat-bays.svg",
+      "alt": "Floor plan of a hall with four open bays, drawn on a grid of small squares. A bar scale is drawn on the same grid. Its marks read 0, 4, 8 and 12 ft, and the marks are two squares apart. Bay A is 12 squares wide and 8 squares deep. Bay B is 8 squares wide and 5 squares deep. Bay C is 3 squares wide and 2 squares deep. Bay D is 6 squares wide and 4 squares deep.",
+      "width": 700,
+      "height": 450,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Bay A",
+          "shape": {
+            "x": 54,
+            "y": 34,
+            "w": 232,
+            "h": 152
+          },
+          "rationale": "It is 24 by 16 feet. It would match only if one square were 1 foot."
+        },
+        {
+          "id": "B",
+          "label": "Bay B",
+          "shape": {
+            "x": 374,
+            "y": 94,
+            "w": 152,
+            "h": 92
+          },
+          "rationale": "It is 16 by 10 feet, so bare floor would show at the sides and front."
+        },
+        {
+          "id": "C",
+          "label": "Bay C",
+          "shape": {
+            "x": 94,
+            "y": 274,
+            "w": 52,
+            "h": 32
+          },
+          "rationale": "It is 6 by 4 feet. It would match only if one square were 4 feet."
+        },
+        {
+          "id": "D",
+          "label": "Bay D",
+          "shape": {
+            "x": 274,
+            "y": 274,
+            "w": 112,
+            "h": 72
+          },
+          "rationale": "It is 6 by 4 squares. At 2 feet to a square, that is 12 by 8 feet."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Read the bar scale before you count. The marks are 4 feet apart and cover two squares, so one square is 2 feet. The mat is therefore 6 squares by 4 squares. If you count one square as 1 foot, Bay A looks right. If you count one square as 4 feet, Bay C looks right.",
+    "steps": [
+      "Bar scale: 4 ft covers 2 squares, so 1 square = 2 ft.",
+      "Mat: 12 ft / 2 = 6 squares, and 8 ft / 2 = 4 squares.",
+      "Bay D is 6 squares by 4 squares."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Graphic Scales",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0622",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "topic": "read_scales",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Four views are ready on a print for a lighthouse museum. A ruler lies along each bar scale to show its length on the paper. One view was made smaller to fit its place, together with its bar scale, but its written scale was not changed. Which view has a written scale that is no longer true?",
+    "exhibit": {
+      "file": "exhibits/reading-shrunk-view.svg",
+      "alt": "Four views, each with a title, a written scale, and a bar scale with a ruler along it. View A, exhibit hall plan, is marked 1/8 in. = 1 ft 0 in. Its bar scale reads 0 to 16 ft and is 2 in. long on the ruler. View B, lens case elevation, is marked 1/2 in. = 1 ft 0 in. Its bar scale reads 0 to 8 ft and is 2 in. long. View C, ticket desk elevation, is marked 1/2 in. = 1 ft 0 in. Its bar scale reads 0 to 4 ft and is 2 in. long. View D, stair lobby plan, is marked 1/4 in. = 1 ft 0 in. Its bar scale reads 0 to 12 ft and is 3 in. long.",
+      "width": 700,
+      "height": 592,
+      "targets": [
+        {
+          "id": "A",
+          "label": "View A, exhibit hall plan",
+          "shape": {
+            "x": 20,
+            "y": 20,
+            "w": 324,
+            "h": 268
+          },
+          "rationale": "The bar shows 16 feet in 2 inches. That is 1/8 inch to the foot, as written."
+        },
+        {
+          "id": "B",
+          "label": "View B, lens case, elevation",
+          "shape": {
+            "x": 356,
+            "y": 20,
+            "w": 324,
+            "h": 268
+          },
+          "rationale": "The bar shows 8 feet in 2 inches. That is 1/4 inch to the foot, but the words say 1/2 inch."
+        },
+        {
+          "id": "C",
+          "label": "View C, ticket desk, elevation",
+          "shape": {
+            "x": 20,
+            "y": 306,
+            "w": 324,
+            "h": 268
+          },
+          "rationale": "The bar shows 4 feet in 2 inches. That is 1/2 inch to the foot, as written."
+        },
+        {
+          "id": "D",
+          "label": "View D, stair lobby plan",
+          "shape": {
+            "x": 356,
+            "y": 306,
+            "w": 324,
+            "h": 268
+          },
+          "rationale": "The bar shows 12 feet in 3 inches. That is 1/4 inch to the foot, as written."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Divide the length of each bar on the paper by the feet it stands for. In View B, 2 inches stand for 8 feet, so the view is now at 1/4 inch to the foot. The words still say 1/2 inch. A bar scale shrinks with its drawing and stays true, but a written scale does not. Anyone who measures View B at the written scale will read every size as half of the real one.",
+    "steps": [
+      "View A: 2 in. / 16 ft = 1/8 in. to the foot. It matches.",
+      "View B: 2 in. / 8 ft = 1/4 in. to the foot. The words say 1/2 in.",
+      "View C: 2 in. / 4 ft = 1/2 in. to the foot. It matches.",
+      "View D: 3 in. / 12 ft = 1/4 in. to the foot. It matches."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "P100 Facilities Standards for the Public Buildings Service (2024)",
+        "url": "https://www.gsa.gov/system/files/P100%202024%20Final%20(1).pdf",
+        "page": "p. 325, A.1.6.2 Drawing Scale",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0623",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "topic": "read_scales",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A pinball repair shop wants a corridor for moving machines. On the plan, the size of the corridor was left open, so nobody has written it. What is the clear width of the corridor, from wall face to wall face?",
+    "exhibit": {
+      "file": "exhibits/reading-dimension-string.svg",
+      "alt": "Plan of three spaces side by side: repair room, corridor and parts store. The overall size, from outside face to outside face, is 30 ft 0 in. A string of smaller sizes below it reads, from left to right: outside wall 6 in., repair room 10 ft 6 in., wall 5 in., corridor marked with a question mark, wall 5 in., parts store 11 ft 8 in., outside wall 6 in. A note says that all sizes run between wall faces.",
+      "width": 700,
+      "height": 400
+    },
+    "answer": {
+      "value": 72,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "The open part of a dimension string is what remains when every other part is taken from the overall size. Count the walls too. Four walls add up to 22 inches. If you leave them out, the corridor seems to be 94 inches wide, and the machines may not pass on site. An open size suits a space where the exact size is not critical. Here it matters, so the designer should now write it on the plan.",
+    "steps": [
+      "Overall: 30 ft x 12 = 360 in.",
+      "Rooms: 126 in. + 140 in. = 266 in.",
+      "Walls: 6 + 5 + 5 + 6 = 22 in.",
+      "Corridor: 360 - 266 - 22 = 72 in."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, The Field Measurement Process",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0624",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "topic": "read_scales",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A designer is laying out one sheet for a glove museum. Each frame shows the space it has on the paper and the real size of what goes in it. Give each frame the LARGEST scale at which its drawing still fits, without turning the drawing. Use each scale once.",
+    "exhibit": {
+      "file": "exhibits/reading-sheet-frames.svg",
+      "alt": "A sheet with four empty frames. Frame 1, whole floor: real size 150 ft by 90 ft, frame 20 in. by 12 in. Frame 2, glove hall: real size 40 ft by 32 ft, frame 11 in. by 9 in. Frame 3, restroom: real size 14 ft by 10 ft, frame 8 in. by 6 in. Frame 4, shelf edge: real size 20 in. by 12 in., frame 6 in. by 4 in. All sizes are width by height.",
+      "width": 700,
+      "height": 500,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Frame 1, whole floor, 20 in. by 12 in., real size 150 ft x 90 ft",
+          "shape": {
+            "x": 170.2,
+            "y": 125.2,
+            "w": 124,
+            "h": 36
+          },
+          "rationale": "At 1/8 in. = 1 ft, the drawing is 18.8 by 11.2 inches on the paper, and the next larger scale here does not fit."
+        },
+        {
+          "id": "2",
+          "label": "Frame 2, glove hall, 11 in. by 9 in., real size 40 ft x 32 ft",
+          "shape": {
+            "x": 483.7,
+            "y": 125.2,
+            "w": 124,
+            "h": 36
+          },
+          "rationale": "At 1/4 in. = 1 ft, the drawing is 10 by 8 inches on the paper, and the next larger scale here does not fit."
+        },
+        {
+          "id": "3",
+          "label": "Frame 3, restroom, 8 in. by 6 in., real size 14 ft x 10 ft",
+          "shape": {
+            "x": 45.2,
+            "y": 336.4,
+            "w": 146,
+            "h": 36
+          },
+          "rationale": "At 1/2 in. = 1 ft, the drawing is 7 by 5 inches on the paper, and the next larger scale here does not fit."
+        },
+        {
+          "id": "4",
+          "label": "Frame 4, shelf edge, 6 in. by 4 in., real size 20 in. x 12 in.",
+          "shape": {
+            "x": 372,
+            "y": 317.4,
+            "w": 108,
+            "h": 36
+          },
+          "rationale": "At 3 in. = 1 ft, the drawing is 5 by 3 inches on the paper, which fits the frame."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "e2",
+          "label": "1/2 in. = 1 ft"
+        },
+        {
+          "id": "e8",
+          "label": "1/8 in. = 1 ft"
+        },
+        {
+          "id": "e3",
+          "label": "3 in. = 1 ft"
+        },
+        {
+          "id": "e4",
+          "label": "1/4 in. = 1 ft"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "e8": "1",
+        "e4": "2",
+        "e2": "3",
+        "e3": "4"
+      }
+    },
+    "explanation": "Multiply the real feet by the inches in the scale. The answer must be no larger than the frame. The whole floor fits only at 1/8 inch. The hall also fits at 1/8, but 1/4 fills the frame better and shows more detail. The restroom and the shelf edge hold small parts, so they need still larger scales.",
+    "steps": [
+      "Whole floor at 1/8: 150 / 8 = 18.75 in. by 11.25 in. It fits 20 by 12. At 1/4 it would be 37.5 in. wide.",
+      "Glove hall at 1/4: 10 in. by 8 in. It fits 11 by 9. At 1/2 it would be 20 in. wide.",
+      "Restroom at 1/2: 7 in. by 5 in. It fits 8 by 6. At 3 in. it would be 42 in. wide.",
+      "Shelf edge at 3 in.: 20 in. is 1 2/3 ft, so 5 in. by 3 in. It fits 6 by 4."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Table 22.1 Common Scales for Drawing; Commonly Used Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Orthographic Drawings",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0625",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_scales",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A genealogy society is moving into an old store. The designer measured each side of the room twice: once in parts, and once overall. The desks and bookcases will stand free of the walls, so an inch or two will not matter. What should the designer do with these measurements before planning starts?",
+    "exhibit": {
+      "file": "exhibits/reading-survey-strings.svg",
+      "alt": "Survey plan of one room, with a string of part sizes and an overall size on each side. North side: parts 12 ft 4 in., 9 ft 0 in. and 20 ft 7 in.; overall 42 ft 0 in. South side: parts 14 ft 6 in., 6 ft 0 in. and 21 ft 4 in.; overall 42 ft 0 in. West side: parts 10 ft 2 in. and 17 ft 10 in.; overall 28 ft 0 in. East side: parts 8 ft 6 in., 6 ft 0 in. and 12 ft 8 in.; overall 28 ft 0 in. The middle part is a window on the north and east sides and an opening on the south side. On the west side, a column stands where the two parts meet.",
+      "width": 700,
+      "height": 520
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Measure the north, south and east sides again, because none of them agree.",
+        "rationale": "The north side is 1 inch off and the south side 2 inches. Gaps of this size do not matter for this furniture."
+      },
+      {
+        "id": "b",
+        "text": "Trust the four overall sizes, and share any gap among the parts of that side.",
+        "rationale": "This hides a 10-inch mistake on the east side and moves the opening there to a false place."
+      },
+      {
+        "id": "c",
+        "text": "Measure the east side again, and accept the small gaps on the other sides.",
+        "rationale": "The east parts add up to 27 ft 2 in., which is 10 inches short. The other gaps are 2 inches or less."
+      },
+      {
+        "id": "d",
+        "text": "Leave one part of the east side without a size, and let it take up the gap.",
+        "rationale": "An open part can take up an inch or two. It cannot repair a 10-inch mistake in the survey."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Add the parts on each side and compare them with the overall size. The north side is 1 inch off, the south side 2 inches, and the west side agrees. Small gaps like these come from rounding, and the plan can absorb them. The east side is 10 inches off. A gap that large means that something was measured or written wrongly. The west side is also 28 ft 0 in., so the mistake is probably in one of the east parts. Nothing on paper shows which part, so only a new measurement can settle it.",
+    "steps": [
+      "North: 12 ft 4 in. + 9 ft 0 in. + 20 ft 7 in. = 41 ft 11 in., 1 in. short.",
+      "South: 14 ft 6 in. + 6 ft 0 in. + 21 ft 4 in. = 41 ft 10 in., 2 in. short.",
+      "West: 10 ft 2 in. + 17 ft 10 in. = 28 ft 0 in. It agrees.",
+      "East: 8 ft 6 in. + 6 ft 0 in. + 12 ft 8 in. = 27 ft 2 in., 10 in. short."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, The Field Measurement Process",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0626",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "multiple_choice",
+    "topic": "read_scales",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A handbell choir keeps its bells in a chest 7 ft 10 in. wide and 2 ft 4 in. deep. The chest must stand fully inside one recess, with at least 2 inches of space at each end. The designer has only this sketch. Which recess works?",
+    "exhibit": {
+      "file": "exhibits/reading-recess-sketch.svg",
+      "alt": "Field sketch of four wall recesses in plan, marked NOT TO SCALE, with written sizes. Recess 1 is drawn the widest: 7 ft 9 in. wide, 2 ft 8 in. deep. Recess 2 is drawn the narrowest: 8 ft 4 in. wide, 2 ft 6 in. deep. Recess 3 is drawn the deepest: 8 ft 10 in. wide, 2 ft 1 in. deep. Recess 4: 8 ft 0 in. wide, 2 ft 7 in. deep.",
+      "width": 700,
+      "height": 330
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Recess 1",
+        "rationale": "It is drawn the widest, but it is written as 7 ft 9 in. The chest itself is 1 inch wider."
+      },
+      {
+        "id": "b",
+        "text": "Recess 2",
+        "rationale": "It is 8 ft 4 in. wide and 2 ft 6 in. deep. The chest needs 8 ft 2 in. and 2 ft 4 in."
+      },
+      {
+        "id": "c",
+        "text": "Recess 3",
+        "rationale": "It is the widest in writing, but it is only 2 ft 1 in. deep. The chest would stick out 3 inches."
+      },
+      {
+        "id": "d",
+        "text": "Recess 4",
+        "rationale": "The chest would go in, but with only 1 inch at each end, not 2 inches."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The sketch says that it is not to scale, so the shapes tell you nothing about size. Only the written sizes count. The chest needs 7 ft 10 in. plus 2 inches at each end, which is 8 ft 2 in. of width, and 2 ft 4 in. of depth. Recess 2 is the only one that passes both tests, although it is drawn the narrowest.",
+    "steps": [
+      "Width needed: 7 ft 10 in. + 2 in. + 2 in. = 8 ft 2 in.",
+      "Depth needed: 2 ft 4 in.",
+      "Recess 2: 8 ft 4 in. by 2 ft 6 in. Both are enough."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, The Field Measurement Process",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0627",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.1",
+    "type": "fill_blank",
+    "topic": "read_scales",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "At a castle visitor center, one route to the tower room uses stairs. The other is step-free. Both run along the grid lines of this plan. The owner asks how much farther people must go to avoid the stairs. How many feet LONGER is the step-free route?",
+    "exhibit": {
+      "file": "exhibits/reading-castle-routes.svg",
+      "alt": "Floor plan on a square grid, with two routes from the entrance to the tower room. A bar scale on the same grid reads 0, 10, 20 and 30 ft, with the marks two squares apart. The route by the stairs goes 10 squares right, 8 squares up and 12 squares right. The step-free route goes 11 squares up, 24 squares right, 3 squares down and 2 squares left. Walls close every shorter way.",
+      "width": 700,
+      "height": 420
+    },
+    "answer": {
+      "value": 50,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "Find what one square is worth before you add anything. The marks on the bar are 10 feet apart and cover two squares, so one square is 5 feet. Then count each leg of both routes. A step-free route should run in the same area as the main route, not far out of the way. Measuring the difference now, while the plan can still change, shows how well it does.",
+    "steps": [
+      "Bar scale: 10 ft covers 2 squares, so 1 square = 5 ft.",
+      "Stairs: 10 + 8 + 12 = 30 squares, or 150 ft.",
+      "Step-free: 11 + 24 + 3 + 2 = 40 squares, or 200 ft.",
+      "Difference: 200 - 150 = 50 ft."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Graphic Scales",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "ADA Accessibility Standards, 206.3 Location",
+        "url": "https://www.access-board.gov/ada/",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0628",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_scales",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "The sheet for a waffle shop shows one room twice. The floor plan is approved. The enlarged plan was drawn later so that small sizes can be added. Every item must have the same real size in both. Which item was drawn at the wrong size in the enlarged plan?",
+    "exhibit": {
+      "file": "exhibits/reading-two-scales.svg",
+      "alt": "Two plans of one room on paper with 1/8 in. squares. The floor plan is at 1/8 in. = 1 ft 0 in. and the enlarged plan is at 1/4 in. = 1 ft 0 in. Sizes in squares, width by depth. Item 1, back counter: 9 by 2 in the floor plan, 18 by 4 in the enlarged plan. Item 2, sink cabinet: 5 by 2, then 10 by 4. Item 3, cold case: 3 by 3, then 6 by 6. Item 4, batter table: 6 by 3, then 10 by 6.",
+      "width": 700,
+      "height": 400
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "The back counter",
+        "rationale": "It is 9 by 2 squares, then 18 by 4 squares. Both are 9 by 2 feet."
+      },
+      {
+        "id": "b",
+        "text": "The sink cabinet",
+        "rationale": "It is 5 by 2 squares, then 10 by 4 squares. Both are 5 by 2 feet."
+      },
+      {
+        "id": "c",
+        "text": "The cold case",
+        "rationale": "It is 3 by 3 squares, then 6 by 6 squares. Both are 3 by 3 feet."
+      },
+      {
+        "id": "d",
+        "text": "The batter table",
+        "rationale": "It is 6 by 3 feet in the floor plan. In the enlarged plan it is 10 by 6 squares, which is 5 by 3 feet."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Work out what a square is worth in each plan. At 1/8 inch to the foot, one square is 1 foot. At 1/4 inch to the foot, one square is only 6 inches. So every item must cover twice as many squares each way in the enlarged plan. The batter table should be 12 squares wide, but it is 10. It has lost 1 foot. Left alone, it would be built or bought too small.",
+    "steps": [
+      "Floor plan: 1 square = 1/8 in. = 1 ft.",
+      "Enlarged plan: 1 square = 1/8 in. = half of 1/4 in. = 6 in.",
+      "Batter table: 6 squares = 6 ft wide, but 10 squares = 5 ft wide.",
+      "The other three items double exactly."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Scale; Orthographic Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Table 22.1 Common Scales for Drawing",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

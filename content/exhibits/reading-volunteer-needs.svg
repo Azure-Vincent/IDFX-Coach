@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 530" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="530" fill="#fff"/>
+<text x="299" y="52" text-anchor="middle" font-size="14" font-weight="600">Quiet</text>
+<text x="405" y="52" text-anchor="middle" font-size="14" font-weight="600">Daylight</text>
+<text x="511" y="35" text-anchor="middle" font-size="14" font-weight="600">Running</text>
+<text x="511" y="52" text-anchor="middle" font-size="14" font-weight="600">water</text>
+<text x="617" y="35" text-anchor="middle" font-size="14" font-weight="600">Close to</text>
+<text x="617" y="52" text-anchor="middle" font-size="14" font-weight="600">entrance</text>
+<rect x="96" y="62" width="150" height="40" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.3"/>
+<text x="106" y="87" text-anchor="start" font-size="15">Flower arrangers</text>
+<rect x="246" y="62" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="352" y="62" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="458" y="62" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="511" cy="82" r="8" fill="#1d2624"/>
+<rect x="564" y="62" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="617" cy="82" r="7" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<rect x="34" y="65" width="54" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="96" y="102" width="150" height="40" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.3"/>
+<text x="106" y="127" text-anchor="start" font-size="15">Phone listeners</text>
+<rect x="246" y="102" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="299" cy="122" r="8" fill="#1d2624"/>
+<rect x="352" y="102" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="405" cy="122" r="7" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<rect x="458" y="102" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="564" y="102" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="34" y="105" width="54" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="96" y="142" width="150" height="40" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.3"/>
+<text x="106" y="167" text-anchor="start" font-size="15">Drivers</text>
+<rect x="246" y="142" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="352" y="142" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="458" y="142" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="564" y="142" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="617" cy="162" r="8" fill="#1d2624"/>
+<rect x="34" y="145" width="54" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="96" y="182" width="150" height="40" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.3"/>
+<text x="106" y="207" text-anchor="start" font-size="15">Sewing group</text>
+<rect x="246" y="182" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="299" cy="202" r="7" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<rect x="352" y="182" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="405" cy="202" r="8" fill="#1d2624"/>
+<rect x="458" y="182" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="564" y="182" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="34" y="185" width="54" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<rect x="96" y="222" width="150" height="40" fill="#f4f6f5" stroke="#7b8984" stroke-width="1.3"/>
+<text x="106" y="247" text-anchor="start" font-size="15">Reading coaches</text>
+<rect x="246" y="222" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="299" cy="242" r="8" fill="#1d2624"/>
+<rect x="352" y="222" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="458" y="222" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="564" y="222" width="106" height="40" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<circle cx="617" cy="242" r="8" fill="#1d2624"/>
+<rect x="34" y="225" width="54" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.2"/>
+<circle cx="106" cy="284" r="8" fill="#1d2624"/>
+<text x="122" y="289" text-anchor="start" font-size="14">Must have</text>
+<circle cx="226" cy="284" r="7" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="242" y="289" text-anchor="start" font-size="14">Helpful, not needed</text>
+<text x="410" y="289" text-anchor="start" font-size="14">Empty: no need</text>
+<rect x="40" y="316" width="620" height="144" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<path d="M40 408H660" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="105" y="372" text-anchor="middle" font-size="15">Room 1</text>
+<path d="M68 316H142" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M58 408h28" fill="none" stroke="#f4f6f5" stroke-width="6"/>
+<path d="M170 316V408" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="230" y="372" text-anchor="middle" font-size="15">Room 2</text>
+<path d="M198 316H262" fill="none" stroke="#fff" stroke-width="3"/>
+<rect x="262" y="326" width="20" height="16" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="272" cy="334" r="4" fill="none" stroke="#1d2624"/>
+<path d="M188 408h28" fill="none" stroke="#f4f6f5" stroke-width="6"/>
+<path d="M290 316V408" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="355" y="372" text-anchor="middle" font-size="15">Room 3</text>
+<path d="M318 316H392" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M308 408h28" fill="none" stroke="#f4f6f5" stroke-width="6"/>
+<path d="M420 316V408" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="480" y="372" text-anchor="middle" font-size="15">File store</text>
+<path d="M438 408h28" fill="none" stroke="#f4f6f5" stroke-width="6"/>
+<path d="M540 316V408" fill="none" stroke="#1d2624" stroke-width="3"/>
+<text x="600" y="372" text-anchor="middle" font-size="15" font-weight="600">Room 4</text>
+<path d="M558 408h28" fill="none" stroke="#f4f6f5" stroke-width="6"/>
+<path d="M40 418v32" fill="none" stroke="#f4f6f5" stroke-width="8"/>
+<text x="54" y="439" text-anchor="start" font-size="14">Entrance</text>
+<text x="350" y="439" text-anchor="middle" font-size="14">Corridor</text>
+<path d="M40 486H84" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M40 486H84" fill="none" stroke="#fff" stroke-width="3"/>
+<text x="92" y="491" text-anchor="start" font-size="14">Window</text>
+<rect x="176" y="478" width="20" height="16" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="186" cy="486" r="4" fill="none" stroke="#1d2624"/>
+<text x="204" y="491" text-anchor="start" font-size="14">Sink</text>
+<text x="262" y="491" text-anchor="start" font-size="14">Room 4 is quiet: only the file store is next to it.</text>
+</svg>

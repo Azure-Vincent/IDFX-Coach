@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="420" fill="#fff"/>
+<rect x="42" y="20" width="616" height="308" fill="#f4f6f5"/>
+<path d="M42 20V328M64 20V328M86 20V328M108 20V328M130 20V328M152 20V328M174 20V328M196 20V328M218 20V328M240 20V328M262 20V328M284 20V328M306 20V328M328 20V328M350 20V328M372 20V328M394 20V328M416 20V328M438 20V328M460 20V328M482 20V328M504 20V328M526 20V328M548 20V328M570 20V328M592 20V328M614 20V328M636 20V328M658 20V328M42 20H658M42 42H658M42 64H658M42 86H658M42 108H658M42 130H658M42 152H658M42 174H658M42 196H658M42 218H658M42 240H658M42 262H658M42 284H658M42 306H658M42 328H658" fill="none" stroke="#c6d0cc" stroke-width="1"/>
+<rect x="42" y="20" width="616" height="308" fill="none" stroke="#1d2624" stroke-width="6"/>
+<rect x="119" y="97" width="154" height="154" fill="#fff" stroke="#1d2624" stroke-width="2.5"/>
+<text x="196" y="179" text-anchor="middle" font-size="15" font-weight="600">Old hall</text>
+<rect x="339" y="185" width="286" height="110" fill="#fff" stroke="#1d2624" stroke-width="2.5"/>
+<text x="482" y="245" text-anchor="middle" font-size="15" font-weight="600">Courtyard</text>
+<rect x="295" y="174" width="22" height="66" fill="#fff" stroke="#1d2624" stroke-width="1.3"/>
+<path d="M295 178.1h22M295 182.2h22M295 186.4h22M295 190.5h22M295 194.6h22M295 198.8h22M295 202.9h22M295 207.0h22M295 211.1h22M295 215.2h22M295 219.4h22M295 223.5h22M295 227.6h22M295 231.8h22M295 235.9h22" fill="none" stroke="#1d2624" stroke-width="1.1"/>
+<path d="M273 97V75H592M273 190H295M317 190H339M625 240H658" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M86 284L86 42L614 42L614 108L570 108" fill="none" stroke="#0f5c56" stroke-width="4" stroke-dasharray="12 6"/>
+<path d="M86 284L306 284L306 108L570 108" fill="none" stroke="#1d2624" stroke-width="4" stroke-dasharray="2 5"/>
+<circle cx="86" cy="284" r="8" fill="#1d2624"/>
+<circle cx="570" cy="108" r="8" fill="#1d2624"/>
+<rect x="59" y="302" width="67.6" height="16.1" fill="#fff"/>
+<text x="62" y="314" text-anchor="start" font-size="14" font-weight="600">Entrance</text>
+<rect x="528.5" y="78" width="83" height="16.1" fill="#fff"/>
+<text x="570" y="90" text-anchor="middle" font-size="14" font-weight="600">Tower room</text>
+<path d="M42 378H86" fill="none" stroke="#1d2624" stroke-width="4" stroke-dasharray="2 5"/>
+<text x="94" y="383" text-anchor="start" font-size="14">Route by the stairs</text>
+<path d="M42 402H86" fill="none" stroke="#0f5c56" stroke-width="4" stroke-dasharray="12 6"/>
+<text x="94" y="407" text-anchor="start" font-size="14">Step-free route</text>
+<path d="M328 372V416M350 372V416M372 372V416M394 372V416M416 372V416M438 372V416M460 372V416M482 372V416M328 372H482M328 394H482M328 416H482" fill="none" stroke="#c6d0cc" stroke-width="1"/>
+<rect x="328" y="372" width="44" height="11" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="372" y="372" width="44" height="11" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="416" y="372" width="44" height="11" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<text x="328" y="367" text-anchor="middle" font-size="14">0</text>
+<text x="372" y="367" text-anchor="middle" font-size="14">10</text>
+<text x="416" y="367" text-anchor="middle" font-size="14">20</text>
+<text x="460" y="367" text-anchor="middle" font-size="14">30 ft</text>
+<text x="494" y="399" text-anchor="start" font-size="14">Bar scale, on the same grid</text>
+</svg>

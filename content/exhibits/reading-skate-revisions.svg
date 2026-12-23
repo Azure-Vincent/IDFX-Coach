@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 480" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="480" fill="#fff"/>
+<rect x="38" y="34" width="430" height="340" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M318 34 L318 184" fill="none" stroke="#1d2624" stroke-width="6"/>
+<path d="M318 184 L468 184" fill="none" stroke="#1d2624" stroke-width="6"/>
+<path d="M318 94 L318 136" fill="none" stroke="#f4f6f5" stroke-width="8"/>
+<path d="M318 94 L276 94" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M276 94A42 42 0 0 0 318 136" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<text x="393" y="74" text-anchor="middle" font-size="14" font-weight="600">Drying room</text>
+<rect x="72" y="84" width="120" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="132" y="106" text-anchor="middle" font-size="14">Counter</text>
+<rect x="72" y="310" width="120" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="132" y="332" text-anchor="middle" font-size="14">Bench</text>
+<rect x="320" y="310" width="110" height="34" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="375" y="332" text-anchor="middle" font-size="14">Skate rack</text>
+<rect x="334" y="224" width="110" height="26" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="389" y="242" text-anchor="middle" font-size="14">Shelves</text>
+<path d="M228 374 L270 374" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M228 374 L228 332" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M228 332A42 42 0 0 1 270 374" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M58 70A11 11 0 0 1 76.75 70A11 11 0 0 1 95.5 70A11 11 0 0 1 114.25 70A11 11 0 0 1 133 70A11 11 0 0 1 151.75 70A11 11 0 0 1 170.5 70A11 11 0 0 1 189.25 70A11 11 0 0 1 208 70A11 11 0 0 1 208 90.6667A11 11 0 0 1 208 111.333A11 11 0 0 1 208 132A11 11 0 0 1 189.25 132A11 11 0 0 1 170.5 132A11 11 0 0 1 151.75 132A11 11 0 0 1 133 132A11 11 0 0 1 114.25 132A11 11 0 0 1 95.5 132A11 11 0 0 1 76.75 132A11 11 0 0 1 58 132A11 11 0 0 1 58 111.333A11 11 0 0 1 58 90.6667A11 11 0 0 1 58 70" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M132 142L149 170L115 170Z" fill="#fff" stroke="#1d2624" stroke-width="1.8"/>
+<text x="132" y="166" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<path d="M264 82A11 11 0 0 1 280 82A11 11 0 0 1 296 82A11 11 0 0 1 312 82A11 11 0 0 1 328 82A11 11 0 0 1 328 98.5A11 11 0 0 1 328 115A11 11 0 0 1 328 131.5A11 11 0 0 1 328 148A11 11 0 0 1 312 148A11 11 0 0 1 296 148A11 11 0 0 1 280 148A11 11 0 0 1 264 148A11 11 0 0 1 264 131.5A11 11 0 0 1 264 115A11 11 0 0 1 264 98.5A11 11 0 0 1 264 82" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M364 118L381 146L347 146Z" fill="#fff" stroke="#1d2624" stroke-width="1.8"/>
+<text x="364" y="142" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<path d="M320 210A11 11 0 0 1 337.25 210A11 11 0 0 1 354.5 210A11 11 0 0 1 371.75 210A11 11 0 0 1 389 210A11 11 0 0 1 406.25 210A11 11 0 0 1 423.5 210A11 11 0 0 1 440.75 210A11 11 0 0 1 458 210A11 11 0 0 1 458 228A11 11 0 0 1 458 246A11 11 0 0 1 458 264A11 11 0 0 1 440.75 264A11 11 0 0 1 423.5 264A11 11 0 0 1 406.25 264A11 11 0 0 1 389 264A11 11 0 0 1 371.75 264A11 11 0 0 1 354.5 264A11 11 0 0 1 337.25 264A11 11 0 0 1 320 264A11 11 0 0 1 320 246A11 11 0 0 1 320 228A11 11 0 0 1 320 210" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M286 232L303 260L269 260Z" fill="#fff" stroke="#1d2624" stroke-width="1.8"/>
+<text x="286" y="256" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<path d="M58 296A11 11 0 0 1 76.75 296A11 11 0 0 1 95.5 296A11 11 0 0 1 114.25 296A11 11 0 0 1 133 296A11 11 0 0 1 151.75 296A11 11 0 0 1 170.5 296A11 11 0 0 1 189.25 296A11 11 0 0 1 208 296A11 11 0 0 1 208 316.667A11 11 0 0 1 208 337.333A11 11 0 0 1 208 358A11 11 0 0 1 189.25 358A11 11 0 0 1 170.5 358A11 11 0 0 1 151.75 358A11 11 0 0 1 133 358A11 11 0 0 1 114.25 358A11 11 0 0 1 95.5 358A11 11 0 0 1 76.75 358A11 11 0 0 1 58 358A11 11 0 0 1 58 337.333A11 11 0 0 1 58 316.667A11 11 0 0 1 58 296" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M132 252L149 280L115 280Z" fill="#fff" stroke="#1d2624" stroke-width="1.8"/>
+<text x="132" y="276" text-anchor="middle" font-size="14" font-weight="600">3</text>
+<text x="494" y="48" text-anchor="start" font-size="15" font-weight="600">Revisions</text>
+<rect x="494" y="60" width="170" height="30" fill="#eef1f0" stroke="#1d2624" stroke-width="1.5"/>
+<text x="524" y="80" text-anchor="middle" font-size="14" font-weight="600">No.</text>
+<text x="569" y="80" text-anchor="start" font-size="14" font-weight="600">Date</text>
+<rect x="494" y="90" width="170" height="30" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="524" y="110" text-anchor="middle" font-size="14">3</text>
+<text x="569" y="110" text-anchor="start" font-size="14">April 2</text>
+<rect x="494" y="120" width="170" height="30" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="524" y="140" text-anchor="middle" font-size="14">2</text>
+<text x="569" y="140" text-anchor="start" font-size="14">March 17</text>
+<rect x="494" y="150" width="170" height="30" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="524" y="170" text-anchor="middle" font-size="14">1</text>
+<text x="569" y="170" text-anchor="start" font-size="14">March 3</text>
+<path d="M554 60 L554 180" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<text x="494" y="222" text-anchor="start" font-size="14">First issue: February 10</text>
+<text x="38" y="406" text-anchor="start" font-size="15" font-weight="600">Key</text>
+<path d="M42 424A11 11 0 0 1 60 424A11 11 0 0 1 78 424A11 11 0 0 1 96 424A11 11 0 0 1 96 442A11 11 0 0 1 96 460A11 11 0 0 1 78 460A11 11 0 0 1 60 460A11 11 0 0 1 42 460A11 11 0 0 1 42 442A11 11 0 0 1 42 424" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<text x="112" y="440" text-anchor="start" font-size="14">Cloud: something inside it has changed</text>
+<path d="M400 424L417 452L383 452Z" fill="#fff" stroke="#1d2624" stroke-width="1.8"/>
+<text x="400" y="448" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<text x="426" y="436" text-anchor="start" font-size="14">Number of the revision in</text>
+<text x="426" y="454" text-anchor="start" font-size="14">which it changed</text>
+</svg>

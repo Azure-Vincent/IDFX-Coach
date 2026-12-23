@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 690" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="690" fill="#fff"/>
+<text x="134" y="26" text-anchor="start" font-size="15" font-weight="600">Section 1</text>
+<rect x="126" y="64" width="448" height="10" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="126" y="182" width="448" height="10" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="126" y="74" width="8" height="108" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="566" y="74" width="8" height="108" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="126" y="98" width="8" height="48" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<path d="M130 98 L130 146" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="275" y="74" width="6" height="108" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="170" y="156" width="84" height="8" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="170" y="114" width="84" height="8" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="170" y="104" width="5" height="78" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="249" y="104" width="5" height="78" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="434" y="146" width="48" height="36" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="441" y="155.6" width="34" height="15" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="453" y="74" width="9" height="72" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="212" y="92" text-anchor="middle" font-size="14">Bunk bed</text>
+<text x="424" y="162" text-anchor="end" font-size="14">Stove</text>
+<text x="118" y="127" text-anchor="end" font-size="14">Window</text>
+<text x="582" y="127" text-anchor="start" font-size="14">Solid wall</text>
+<text x="48" y="248" text-anchor="start" font-size="15" font-weight="600">Plan A</text>
+<rect x="70" y="262" width="252" height="126" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M154 262 L154 388" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M154 350.2 L154 371.2" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M154 350.2 L175 350.2" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M175 350.2A21 21 0 0 1 154 371.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M280 388 L304 388" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M280 388 L280 364" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M280 364A24 24 0 0 1 304 388" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="91" y="266" width="49" height="21" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="94" y="269" width="9" height="15" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<rect x="245" y="359" width="28" height="25" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="259" cy="371.5" r="4.5" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="66.5" y="311" width="7" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M70 311 L70 339" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M36 325 L65 325" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M75 325 L317 325" fill="none" stroke="#0f5c56" stroke-width="1.8" stroke-dasharray="16 4 4 4"/>
+<path d="M327 325 L346 325" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M36 325 L36 313" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(36 310.0) rotate(0)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<path d="M346 325 L346 313" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(346 310.0) rotate(0)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<text x="115.5" y="302" text-anchor="middle" font-size="12">Bunk bed</text>
+<text x="259" y="353" text-anchor="middle" font-size="12">Stove</text>
+<text x="388" y="248" text-anchor="start" font-size="15" font-weight="600">Plan B</text>
+<rect x="410" y="262" width="252" height="126" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M494 262 L494 388" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M494 314.5 L494 335.5" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M494 314.5 L473 314.5" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M473 314.5A21 21 0 0 0 494 335.5" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M620 388 L644 388" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M620 388 L620 364" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M620 364A24 24 0 0 1 644 388" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="431" y="266" width="49" height="21" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="434" y="269" width="9" height="15" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<rect x="585" y="266" width="28" height="25" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="599" cy="278.5" r="4.5" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="406.5" y="311" width="7" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M410 311 L410 339" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M376 325 L405 325" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M415 325 L657 325" fill="none" stroke="#0f5c56" stroke-width="1.8" stroke-dasharray="16 4 4 4"/>
+<path d="M667 325 L686 325" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M376 325 L376 313" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(376 310.0) rotate(0)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<path d="M686 325 L686 313" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(686 310.0) rotate(0)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<text x="455.5" y="302" text-anchor="middle" font-size="12">Bunk bed</text>
+<text x="599" y="304" text-anchor="middle" font-size="12">Stove</text>
+<text x="48" y="438" text-anchor="start" font-size="15" font-weight="600">Plan C</text>
+<rect x="70" y="452" width="252" height="126" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M154 452 L154 578" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M154 540.2 L154 561.2" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M154 540.2 L175 540.2" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M175 540.2A21 21 0 0 1 154 561.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M280 578 L304 578" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M280 578 L280 554" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M280 554A24 24 0 0 1 304 578" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="91" y="456" width="49" height="21" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="94" y="459" width="9" height="15" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<rect x="245" y="456" width="28" height="25" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="259" cy="468.5" r="4.5" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="66.5" y="501" width="7" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M70 501 L70 529" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M36 515 L65 515" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M75 515 L317 515" fill="none" stroke="#0f5c56" stroke-width="1.8" stroke-dasharray="16 4 4 4"/>
+<path d="M327 515 L346 515" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M36 515 L36 503" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(36 500.0) rotate(0)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<path d="M346 515 L346 503" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(346 500.0) rotate(0)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<text x="115.5" y="492" text-anchor="middle" font-size="12">Bunk bed</text>
+<text x="259" y="494" text-anchor="middle" font-size="12">Stove</text>
+<text x="388" y="438" text-anchor="start" font-size="15" font-weight="600">Plan D</text>
+<rect x="410" y="452" width="252" height="126" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M494 452 L494 578" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M494 540.2 L494 561.2" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M494 540.2 L515 540.2" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M515 540.2A21 21 0 0 1 494 561.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M620 452 L644 452" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M620 452 L620 476" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M620 476A24 24 0 0 0 644 452" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="431" y="553" width="49" height="21" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="434" y="556" width="9" height="15" fill="#fff" stroke="#1d2624" stroke-width="1"/>
+<rect x="585" y="549" width="28" height="25" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<circle cx="599" cy="561.5" r="4.5" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="406.5" y="501" width="7" height="28" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M410 501 L410 529" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M376 515 L405 515" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M415 515 L657 515" fill="none" stroke="#0f5c56" stroke-width="1.8" stroke-dasharray="16 4 4 4"/>
+<path d="M667 515 L686 515" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path d="M376 515 L376 527" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(376 530.0) rotate(180)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<path d="M686 515 L686 527" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(686 530.0) rotate(180)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<text x="455.5" y="547" text-anchor="middle" font-size="12">Bunk bed</text>
+<text x="599" y="543" text-anchor="middle" font-size="12">Stove</text>
+<text x="48" y="630" text-anchor="start" font-size="14">The line with arrows shows where each plan is cut. The arrows show the direction of view.</text>
+<text x="48" y="652" text-anchor="start" font-size="14">Gap in a wall with two thin lines: window. Gap with a curve: door.</text>
+<text x="48" y="674" text-anchor="start" font-size="14">The section leaves out nothing that the cut passes through or that can be seen beyond it.</text>
+</svg>

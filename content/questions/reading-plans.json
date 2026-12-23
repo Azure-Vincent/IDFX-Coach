@@ -1,0 +1,657 @@
+[
+  {
+    "id": "SP-0601",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_plans",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A butcher walks along the passage with a full tray in both hands. The butcher can only push a door open with one hip, and cannot pull or slide it. Which room can the butcher enter?",
+    "exhibit": {
+      "file": "exhibits/reading-butcher-doors.svg",
+      "alt": "Floor plan of the back rooms of a butcher's shop. A passage runs from left to right, with two rooms above it and two below. Each door is drawn open, with a curved line for its swing. Cold room, upper left: the open door and its curve lie in the passage. Dry store, upper right: a sliding door, drawn as a line along the wall. Smoke room, lower left: the open door and its curve lie inside the room. Packing room, lower right: the open door and its curve lie in the passage.",
+      "width": 700,
+      "height": 400
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Cold room",
+        "rationale": "The swing lies in the passage. From there, the butcher has to pull this door."
+      },
+      {
+        "id": "b",
+        "text": "Smoke room",
+        "rationale": "The swing lies inside the room, so the door moves away when it is pushed from the passage."
+      },
+      {
+        "id": "c",
+        "text": "Dry store",
+        "rationale": "This door slides along the wall. A push with the hip does not open it."
+      },
+      {
+        "id": "d",
+        "text": "Packing room",
+        "rationale": "The swing lies in the passage. This door also opens toward the butcher."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The curve shows the floor that a door sweeps across. A door that sweeps into the room moves away from a person in the passage, so that person can push it. A door that sweeps into the passage comes toward the person and must be pulled.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Drawing Symbols (Architectural Plan Symbols)",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0602",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "fill_blank",
+    "topic": "read_plans",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A Braille printing office will hang one sign directly under the center of light L. The installer has only this ceiling plan. How far from the left wall is the center of light L?",
+    "exhibit": {
+      "file": "exhibits/reading-braille-ceiling.svg",
+      "alt": "Reflected ceiling plan of one room with a grid of ceiling tiles. A note says that full tiles are 2 feet by 2 feet, and that the tiles along the left and right walls are cut to 1 foot wide. Three ceiling lights each take the place of two tiles side by side. Going right from the left wall in the row of light L, there is one cut tile, then six full tiles, then light L, which takes the place of the next two full tiles. A dimension with a question mark runs from the left wall to the center of light L.",
+      "width": 700,
+      "height": 438
+    },
+    "answer": {
+      "value": 15,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "In a tile ceiling, the grid itself gives the position of a light. Count the tiles up to the light, and give the cut tile its real width. Then add half the length of the light to reach its center.",
+    "steps": [
+      "Cut tile at the wall: 1 foot",
+      "Full tiles before the light: 6 x 2 = 12 feet",
+      "Half of the light: two tiles are 4 feet long, and 4 / 2 = 2 feet",
+      "Center of light L: 1 + 12 + 2 = 15 feet"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0603",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_plans",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "Section 1 was cut through a one-story mountain hut along the line drawn on its plan. Four plans were found in the same folder. Which plan belongs to Section 1?",
+    "exhibit": {
+      "file": "exhibits/reading-hut-section.svg",
+      "alt": "At the top is Section 1. From left to right it shows a cut outside wall with a window, a bunk bed beyond the cut, a dividing wall that is cut and solid from floor to ceiling, a stove with a chimney pipe beyond the cut, and a solid outside wall. No door shows. Below are four plans of a hut with two rooms. In every plan a cut line runs from left to right through the middle, a window is in the left wall on that line, the small room is on the left and the large room on the right, and the bunk bed is in the small room and the stove in the large room. Plan A: arrows point up. The bunk bed is above the line. The stove is below the line. The door in the dividing wall is below the line. The entrance is in the bottom wall. Plan B: arrows point up. The bunk bed and the stove are above the line. The line passes through the door in the dividing wall. The entrance is in the bottom wall. Plan C: arrows point up. The bunk bed and the stove are above the line. The door in the dividing wall is below the line. The entrance is in the bottom wall. Plan D: arrows point down. The bunk bed and the stove are below the line, and so is the door in the dividing wall. The entrance is in the top wall.",
+      "width": 700,
+      "height": 690
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Plan A",
+        "rationale": "The arrows point up, but the stove is below the line. It is behind the viewer, so it would not show."
+      },
+      {
+        "id": "b",
+        "text": "Plan B",
+        "rationale": "The line passes through the door in the dividing wall. The section would show an opening there, not a solid wall."
+      },
+      {
+        "id": "c",
+        "text": "Plan C",
+        "rationale": "The line cuts the window and a solid part of the dividing wall. The bunk bed and the stove are both ahead."
+      },
+      {
+        "id": "d",
+        "text": "Plan D",
+        "rationale": "The arrows point down the page. A viewer who looks that way has the window on the right, not on the left."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Check three things for each plan: what the line cuts, what lies ahead of the arrows, and which end is on the left. The section must cut a window at its left end and a solid dividing wall. It must show the bunk bed and the stove ahead of the viewer.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0604",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "topic": "read_plans",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A shoe store will become a pet hotel. The new plan is correct and shows the finished work. The builder will take out only what the demolition plan marks for removal. Which item is marked wrongly on the demolition plan? Select its number.",
+    "exhibit": {
+      "file": "exhibits/reading-demolition-check.svg",
+      "alt": "Two plans of the same rectangular space, side by side, both the same way up. Left: demolition plan of a shoe store. A legend says that solid walls and solid items stay and dashed ones are taken out. Item 1 is a short wall that comes down from the top wall, right of center, drawn dashed. Item 2 is a wall that runs from the left wall across the lower left part, drawn solid. Item 3 is a wall that rises from the bottom wall, right of center, drawn solid. Item 4 is a sink on the upper left wall, drawn dashed. Item 5 is a counter on the right wall, drawn solid. Right: new plan of the pet hotel. It shows the outside walls, the entrance in the bottom wall, the wall across the lower left part and the counter on the right wall. It shows no other walls and no sink.",
+      "width": 700,
+      "height": 450,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Item 1, short wall from the top wall",
+          "shape": {
+            "x": 240,
+            "y": 78,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "This wall is dashed, and the new plan does not show it. The two plans agree."
+        },
+        {
+          "id": "2",
+          "label": "Item 2, wall across the lower left part",
+          "shape": {
+            "x": 122,
+            "y": 188,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "This wall is solid, and it is still there on the new plan."
+        },
+        {
+          "id": "3",
+          "label": "Item 3, wall from the bottom wall",
+          "shape": {
+            "x": 240,
+            "y": 254,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The demolition plan says that this wall stays, but the new plan does not have it. It should be dashed."
+        },
+        {
+          "id": "4",
+          "label": "Item 4, sink on the left wall",
+          "shape": {
+            "x": 74,
+            "y": 146,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The sink is dashed, and it is gone from the new plan. This is right."
+        },
+        {
+          "id": "5",
+          "label": "Item 5, counter on the right wall",
+          "shape": {
+            "x": 256,
+            "y": 194,
+            "w": 32,
+            "h": 32
+          },
+          "rationale": "The counter is solid on this plan and is still there on the new plan."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Read the two plans item by item. An item that is missing from the new plan must be dashed on the demolition plan. An item that is on both plans must be solid. The builder follows the lines, so one wrong line leaves a wall standing.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Demolition Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Drawing Symbols (Architectural Plan Symbols)",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0605",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "topic": "read_plans",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Section B through a canal boat workshop has no room names yet. Line B on the plan shows where it was cut, and the arrows show which way the viewer looks. Place each room name in the section.",
+    "exhibit": {
+      "file": "exhibits/reading-boat-section.svg",
+      "alt": "Left: floor plan of a boat workshop, north at the top. Four rooms are stacked along the west side. From north to south they are the paint room, 10 feet long, the engine room, 14 feet, the tool room, 14 feet, and the office, 10 feet. A corridor runs along the east side. Section line B runs from north to south through all four rooms, and the arrows at both ends point west, to the left of the page. Right: Section B, with four empty spaces in a row between cut walls. From left to right they are spaces 1, 2, 3 and 4. Spaces 1 and 4 are 10 feet long. Spaces 2 and 3 are 14 feet long.",
+      "width": 700,
+      "height": 410,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Space 1, number 1 from the left in the section",
+          "shape": {
+            "x": 273.0,
+            "y": 188,
+            "w": 74,
+            "h": 34
+          },
+          "rationale": "The viewer looks west, so south is on the left. The office is the room farthest south on the line."
+        },
+        {
+          "id": "2",
+          "label": "Space 2, number 2 from the left in the section",
+          "shape": {
+            "x": 373.8,
+            "y": 188,
+            "w": 74,
+            "h": 34
+          },
+          "rationale": "Going from left to right means going north. The tool room comes after the office."
+        },
+        {
+          "id": "3",
+          "label": "Space 3, number 3 from the left in the section",
+          "shape": {
+            "x": 491.4,
+            "y": 188,
+            "w": 74,
+            "h": 34
+          },
+          "rationale": "The engine room is the next room to the north, between the tool room and the paint room."
+        },
+        {
+          "id": "4",
+          "label": "Space 4, number 4 from the left in the section",
+          "shape": {
+            "x": 592.2,
+            "y": 188,
+            "w": 74,
+            "h": 34
+          },
+          "rationale": "The paint room is at the north end of the line, which is on the right when you look west."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "paint",
+          "label": "Paint room"
+        },
+        {
+          "id": "office",
+          "label": "Office"
+        },
+        {
+          "id": "engine",
+          "label": "Engine room"
+        },
+        {
+          "id": "tools",
+          "label": "Tool room"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "office": "1",
+        "tools": "2",
+        "engine": "3",
+        "paint": "4"
+      }
+    },
+    "explanation": "Stand on the section line and face the way the arrows point. Here you look west, so north is on your right and south is on your left. The section starts with the room farthest south, although that room is at the bottom of the plan.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Sections",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Reference Systems",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0606",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "multiple_choice",
+    "topic": "read_plans",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "An herbal medicine shop is about to order four tall cabinets. Each one stands on the floor where the furniture plan shows it. Compare the two plans and the list of heights. Which cabinet will NOT fit under the ceiling in its place?",
+    "exhibit": {
+      "file": "exhibits/reading-herbal-heights.svg",
+      "alt": "Two plans of one room, 24 feet by 14 feet, drawn side by side at the same scale and the same way up. Furniture plan: cabinet A is against the bottom wall, to the right of the center. Cabinet B is against the top wall, near the middle. Cabinet C is against the left wall, in the lower half. Cabinet D is against the top wall, near the right end. A table stands in the middle. Reflected ceiling plan: lines divide the ceiling into three parts. The left third of the room has a ceiling at 8 feet 0 inches. In the rest of the room, a strip 5 feet deep along the top wall is at 7 feet 6 inches, and everything below that strip is at 9 feet 0 inches. List of cabinet heights above the floor: A 8 feet 6 inches, B 7 feet 0 inches, C 7 feet 9 inches, D 7 feet 9 inches.",
+      "width": 700,
+      "height": 430
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Cabinet A",
+        "rationale": "It is the tallest, at 8 feet 6 inches, but the ceiling above it is at 9 feet."
+      },
+      {
+        "id": "b",
+        "text": "Cabinet B",
+        "rationale": "It stands under the low strip, but it is 7 feet high and the strip is at 7 feet 6 inches."
+      },
+      {
+        "id": "c",
+        "text": "Cabinet C",
+        "rationale": "It is as tall as cabinet D, but the ceiling along the left wall is at 8 feet."
+      },
+      {
+        "id": "d",
+        "text": "Cabinet D",
+        "rationale": "It is 7 feet 9 inches high and stands under the strip at 7 feet 6 inches. It is 3 inches too tall."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A reflected ceiling plan faces the same way as the floor plan. You can move from a cabinet on one plan to the same spot on the other and read the ceiling height there. The tallest cabinet is not the problem, because it stands under the highest part of the ceiling.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 22, Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0607",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "hot_spot",
+    "topic": "read_plans",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A kite museum will hang a kite 16 feet tall from the roof. Its lowest tip will be 5 feet above the first floor, and no floor may be cut. Use both plans. At which marked place on the first floor plan can the kite hang? Select its number.",
+    "exhibit": {
+      "file": "exhibits/reading-kite-floors.svg",
+      "alt": "Two plans of a two-story building, 36 feet by 24 feet. A note says that the floors are 11 feet apart and that only the roof is above the second floor. First floor plan: the long side runs from left to right, and the north arrow points to the top of the page. The entrance is in the left wall. A stair is in the middle of the bottom wall. Four places are marked: 1 near the upper left corner, 2 near the upper right corner, 3 near the lower right corner and 4 near the lower left corner. Second floor plan: the long side runs from top to bottom, and the north arrow points to the left of the page. The stair is in the middle of the right wall. An area marked Open to below is near the upper left corner.",
+      "width": 700,
+      "height": 480,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Place 1, near the upper left corner",
+          "shape": {
+            "x": 76.6,
+            "y": 131.8,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The opening is in the upper left corner of the second floor drawing, but that drawing is turned. This place is the northwest corner, where the floor above is solid."
+        },
+        {
+          "id": "2",
+          "label": "Place 2, near the upper right corner",
+          "shape": {
+            "x": 287.8,
+            "y": 146.2,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "This is the northeast corner. On the second floor plan, north is on the left and east is at the top, so the opening is here."
+        },
+        {
+          "id": "3",
+          "label": "Place 3, near the lower right corner",
+          "shape": {
+            "x": 287.8,
+            "y": 247.0,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "This is the southeast corner. On the second floor plan it is at the upper right, where the floor is solid."
+        },
+        {
+          "id": "4",
+          "label": "Place 4, near the lower left corner",
+          "shape": {
+            "x": 76.6,
+            "y": 256.6,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "This is the southwest corner. You get here if you turn the second floor plan the wrong way. The floor above is solid."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "explanation": "The kite is taller than one floor, so it can hang only where the second floor is open. The second floor plan is turned: north is on the left, so east is at the top. The opening in the upper left corner of that drawing is therefore in the northeast corner of the building. The stair is a good check, because it is at the south wall on both plans. Good drawing sets keep north the same way on every plan. When one does not, check the arrow first.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "A/E/C Graphics Standard, Release 2.2, ERDC/ITL SR-23-1 (US Army Engineer Research and Development Center)",
+        "url": "https://www.wbdg.org/FFC/AECCAD/ERDC_ITL_SR_23_1_2023.pdf",
+        "page": "section 4.2.3.4, North Arrow",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Reference Manual 10A, Design and Construction Drawings (National Park Service)",
+        "url": "https://www.nps.gov/dscw/upload/ReferenceManual10A_April2001.pdf",
+        "page": "ch. 2, North Arrows, p. 14",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "SP-0608",
+    "revision": 1,
+    "area": "SP",
+    "task": "SP.2",
+    "type": "drag_place",
+    "topic": "read_plans",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "Four plans of the same room in a driving-test center were printed without their titles. Use the key. Place the right title under each plan.",
+    "exhibit": {
+      "file": "exhibits/reading-test-center-plans.svg",
+      "alt": "Four drawings of one rectangular room, each with an empty title box below it, and a key. Drawing 1, top left: a grid of square tiles with six lights and two air diffusers. No door swing or furniture shows. Drawing 2, top right: the room with its door, a dashed double line across the middle and two dashed cabinet outlines on the walls. The key says that dashed items exist and are to be taken out. Drawing 3, bottom left: the room with its door and small round symbols on the walls. The key gives them as power outlets and data outlets. Drawing 4, bottom right: the room with its door, three desks marked F1, each with a chair, and a table marked F2. The key says that F1 and F2 are numbers on the furniture list.",
+      "width": 700,
+      "height": 620,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Drawing 1, top left",
+          "shape": {
+            "x": 81.0,
+            "y": 198,
+            "w": 200,
+            "h": 38
+          },
+          "rationale": "This is what you see when you look up: tiles, lights and air diffusers. It is a reflected ceiling plan."
+        },
+        {
+          "id": "2",
+          "label": "Drawing 2, top right",
+          "shape": {
+            "x": 419.0,
+            "y": 198,
+            "w": 200,
+            "h": 38
+          },
+          "rationale": "The dashed walls and cabinets are marked to be taken out. That is a demolition plan."
+        },
+        {
+          "id": "3",
+          "label": "Drawing 3, bottom left",
+          "shape": {
+            "x": 81.0,
+            "y": 458,
+            "w": 200,
+            "h": 38
+          },
+          "rationale": "The plan marks only outlets on the walls, so it is a power and data plan."
+        },
+        {
+          "id": "4",
+          "label": "Drawing 4, bottom right",
+          "shape": {
+            "x": 419.0,
+            "y": 458,
+            "w": 200,
+            "h": 38
+          },
+          "rationale": "Desks, chairs and a table have code numbers for ordering and placing them. That is a furniture plan."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "furn",
+          "label": "Furniture plan"
+        },
+        {
+          "id": "demo",
+          "label": "Demolition plan"
+        },
+        {
+          "id": "power",
+          "label": "Power and data plan"
+        },
+        {
+          "id": "rcp",
+          "label": "Reflected ceiling plan"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rcp": "1",
+        "demo": "2",
+        "power": "3",
+        "furn": "4"
+      }
+    },
+    "explanation": "Each kind of plan answers one question. A ceiling plan shows what is overhead. A demolition plan shows what goes. A power and data plan shows where to plug in. A furniture plan shows which piece stands where.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Contents of Construction Drawings: Floor Plans; Reflected Ceiling Plans",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

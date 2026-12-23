@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 344" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="344" fill="#fff"/>
+<path d="M130.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="130" y="38" text-anchor="middle" font-size="14">9 am</text>
+<path d="M163.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M196.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="196" y="38" text-anchor="middle" font-size="14">10 am</text>
+<path d="M229.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M262.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="262" y="38" text-anchor="middle" font-size="14">11 am</text>
+<path d="M295.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M328.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="328" y="38" text-anchor="middle" font-size="14">12 pm</text>
+<path d="M361.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M394.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="394" y="38" text-anchor="middle" font-size="14">1 pm</text>
+<path d="M427.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M460.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="460" y="38" text-anchor="middle" font-size="14">2 pm</text>
+<path d="M493.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M526.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="526" y="38" text-anchor="middle" font-size="14">3 pm</text>
+<path d="M559.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M592.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="592" y="38" text-anchor="middle" font-size="14">4 pm</text>
+<path d="M625.0 48V300" fill="none" stroke="#d5dbd9" stroke-width="1.2" />
+<path d="M658.0 48V300" fill="none" stroke="#9aa7a3" stroke-width="1.2" />
+<text x="658" y="38" text-anchor="middle" font-size="14">5 pm</text>
+<text x="118" y="67" text-anchor="end" font-size="14">Drawing</text>
+<rect x="130" y="53" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="95" text-anchor="end" font-size="14">Reading</text>
+<rect x="163" y="81" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="123" text-anchor="end" font-size="14">Chess</text>
+<rect x="229" y="109" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="151" text-anchor="end" font-size="14">Sewing</text>
+<rect x="262" y="137" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="179" text-anchor="end" font-size="14">Choir</text>
+<rect x="328" y="165" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="207" text-anchor="end" font-size="14">Citizenship</text>
+<rect x="394" y="193" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="235" text-anchor="end" font-size="14">Computers</text>
+<rect x="427" y="221" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="263" text-anchor="end" font-size="14">Photography</text>
+<rect x="493" y="249" width="132" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="118" y="291" text-anchor="end" font-size="14">Guitar</text>
+<rect x="559" y="277" width="99" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<rect x="130" y="48" width="528" height="252" rx="0" fill="none" stroke="#1d2624" stroke-width="1.5" />
+<rect x="130" y="312" width="40" height="18" rx="0" fill="#cde4e0" stroke="#1d2624" stroke-width="1.8" />
+<text x="180" y="326" text-anchor="start" font-size="14">A group is in its room. Thin lines are half hours.</text>
+</svg>

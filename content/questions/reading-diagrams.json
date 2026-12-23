@@ -1,0 +1,795 @@
+[
+  {
+    "id": "EC-0621",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "multiple_choice",
+    "topic": "read_diagrams",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A film studio shoots tiny models one frame at a time, and a patch of direct sun on the set ruins a shot. The drawing shows the studio's only window on a sun path chart for the site. Nothing outside blocks the sun. Which shooting session needs the window covered?",
+    "exhibit": {
+      "file": "exhibits/reading-studio-sun-path.svg",
+      "alt": "Sun path chart seen from above, north at the top. The studio is at the center, with its only window in the north wall. The outer circle is the horizon and the center is straight overhead. Hours are by the sun. June 21: the sun comes up in the northeast, is north of east at 5, 6 and 7 am, is almost exactly east at 8 am, passes high in the south at 12, is almost exactly west at 4 pm, is north of west at 5, 6 and 7 pm, and goes down in the northwest. December 21: the sun comes up in the southeast before 8 am, stays low in the south at 12, and goes down in the southwest after 4 pm. It is never north of the east-west line.",
+      "width": 700,
+      "height": 530
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "June 21, 5:30 to 7 am",
+        "rationale": "At these hours the June sun is north of east and low in the sky. It can shine through a window in the north wall."
+      },
+      {
+        "id": "b",
+        "text": "June 21, 11 am to 1 pm",
+        "rationale": "The sun is at its highest, but it is in the south. The building itself keeps it off the north window."
+      },
+      {
+        "id": "c",
+        "text": "December 21, 8 to 10 am",
+        "rationale": "The sun is low, but it is in the southeast. A north window gets no direct sun."
+      },
+      {
+        "id": "d",
+        "text": "December 21, 2 to 4 pm",
+        "rationale": "The sun is low in the southwest, on the other side of the building from the window."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Find the wall that has the window, and then ask when the sun is on that side of the building. The window faces north. The June path is north of the east-west line only early and late in the day, and the December path never is. So \"north light\" is not free of direct sun all year.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "National Best Practices Manual for Building High Performance Schools (U.S. Department of Energy; Daylighting and Windows, p. 68)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "EC-0622",
+    "revision": 1,
+    "area": "EC",
+    "task": "EC.1",
+    "type": "drag_place",
+    "topic": "read_diagrams",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A river research station will have four rooms of equal size. The front desk must be where visitors arrive. Sound recordings are made in the audio room, which needs to be away from outside noise. The lounge needs the view, and noise does not matter there. The supply store has no special needs. Read the site diagram and place each room.",
+    "exhibit": {
+      "file": "exhibits/reading-field-station-site.svg",
+      "alt": "Site diagram, north at the top, with a building divided into four equal rooms. Room 1 is northwest, room 2 northeast, room 3 southwest and room 4 southeast. A rail line with trains all day runs along the north side, and noise marks spread from it toward rooms 1 and 2. A river runs along the east side, and the marks for a good view open from the east wall, which rooms 2 and 4 share. A dotted line shows the way visitors walk, from a bus stop in the southwest to the west wall of room 3. An arrow for winter wind points at the building from the northwest.",
+      "width": 700,
+      "height": 498,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Room 1, northwest",
+          "shape": {
+            "x": 200,
+            "y": 170,
+            "w": 140,
+            "h": 75
+          },
+          "rationale": "Supply store. This room has rail noise and winter wind and no river view, so it suits the one use with no special needs."
+        },
+        {
+          "id": "2",
+          "label": "Room 2, northeast",
+          "shape": {
+            "x": 340,
+            "y": 170,
+            "w": 140,
+            "h": 75
+          },
+          "rationale": "Lounge. It is near the trains, but it has the river view, and noise does not matter to it."
+        },
+        {
+          "id": "3",
+          "label": "Room 3, southwest",
+          "shape": {
+            "x": 200,
+            "y": 245,
+            "w": 140,
+            "h": 75
+          },
+          "rationale": "Front desk. The way from the bus stop ends at this room."
+        },
+        {
+          "id": "4",
+          "label": "Room 4, southeast",
+          "shape": {
+            "x": 340,
+            "y": 245,
+            "w": 140,
+            "h": 75
+          },
+          "rationale": "Audio room. It is on the side away from the trains, and the front desk already has the other quiet room."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "audio",
+          "label": "Audio room"
+        },
+        {
+          "id": "store",
+          "label": "Supply store"
+        },
+        {
+          "id": "desk",
+          "label": "Front desk"
+        },
+        {
+          "id": "lounge",
+          "label": "Lounge"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "desk": "3",
+        "audio": "4",
+        "lounge": "2",
+        "store": "1"
+      }
+    },
+    "explanation": "Start with the needs that leave only one choice. The visitors' way ends at room 3, so the front desk goes there. Of the two rooms on the quiet side, only room 4 is left for audio. That leaves room 2 as the only free room with the view. The supply store takes the noisy, windy corner, which costs it nothing.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Best Practices Manual for Building High Performance Schools (U.S. Department of Energy; Site Design, Guideline SD1, p. 37)",
+        "url": "https://www.energy.gov/sites/prod/files/2013/11/f5/nationalbestpracticesmanual31545.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0621",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "topic": "read_diagrams",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A hearing-aid center approved the bubble diagram. Hearing tests happen in the booth, and grinding happens in the repair room. The designer has drawn four quick block plans. Room sizes are still open, and a plan may add a store. Which plan keeps every line of the bubble diagram?",
+    "exhibit": {
+      "file": "exhibits/reading-fitting-center-blocks.svg",
+      "alt": "Bubble diagram above four block plans. Bubble diagram: a door joins desk and repair, repair and fitting, waiting and fitting, and fitting and booth. A window with no door joins desk and waiting. No shared wall is allowed between booth and waiting or between booth and repair. In every plan, waiting also has a door to the outside. Plan 1: doors join desk and repair, repair and fitting, waiting and fitting, fitting and booth; a window joins desk and waiting; the booth is below fitting and beside repair, with a solid wall between booth and repair. Plan 2: doors join desk and repair, repair and fitting, waiting and fitting, fitting and booth, desk and waiting; the booth is at the left end and shares a wall only with fitting. Plan 3: doors join desk and repair, repair and fitting, waiting and fitting, fitting and booth, repair and store; a window joins desk and waiting; the booth shares walls only with fitting and the store. Plan 4: doors join desk and repair, waiting and fitting, fitting and booth, fitting and store; a window joins desk and waiting; desk and waiting lie between repair and fitting; the booth shares walls only with fitting and the store.",
+      "width": 700,
+      "height": 700
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Plan 1",
+        "rationale": "All the doors and the window are right, but the booth and the repair room share a wall. The diagram forbids that, and grinding noise could spoil a hearing test."
+      },
+      {
+        "id": "b",
+        "text": "Plan 2",
+        "rationale": "The rooms are in workable places, but desk and waiting are joined by a door. The diagram asks for a window with no door."
+      },
+      {
+        "id": "c",
+        "text": "Plan 3",
+        "rationale": "It has all four doors and the window. The booth shares walls only with fitting and the store, so both \"no shared wall\" lines are kept."
+      },
+      {
+        "id": "d",
+        "text": "Plan 4",
+        "rationale": "The booth is well placed, but desk and waiting separate repair from fitting. The door between repair and fitting is missing."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Take the lines one at a time and look for each in the plan. A line can ask for a door, ask for sight only, or forbid a shared wall, so two rooms that touch are not always right. Plan 3 has the four doors, the window without a door, and a booth that shares no wall with waiting or repair.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0622",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "topic": "read_diagrams",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A public bathhouse counted its visitors in the busiest hour. Nobody stayed in the lobby or the changing rooms, and nobody used a way that is not drawn. The designer must size the door at X, between the changing rooms and the pools. How many people went through door X in that hour?",
+    "exhibit": {
+      "file": "exhibits/reading-bathhouse-flow.svg",
+      "alt": "Flow diagram. Each arrow shows people moving one way between 5 and 6 pm. Street to lobby: 180. Lobby to cafe: 40. Lobby to classes: 25. Lobby to changing rooms: no number. Classes to changing rooms: 10. Changing rooms to steam baths: 35. Steam baths to pools: 20. Changing rooms to pools: no number, marked X.",
+      "width": 700,
+      "height": 404
+    },
+    "answer": {
+      "value": 90,
+      "unit": "people",
+      "rounding": "Enter a whole number of people.",
+      "tolerance": 0
+    },
+    "explanation": "In a flow diagram, whatever goes into a space where nobody stays must come out again. Work from the street inward. The 20 people who come from the steam baths reach the pools by another door, so they do not count at X.",
+    "steps": [
+      "Lobby to changing rooms: 180 - 40 - 25 = 115 people",
+      "Into the changing rooms from both arrows: 115 + 10 = 125 people",
+      "Changing rooms to pools at X: 125 - 35 = 90 people",
+      "Likely mistakes: 80 leaves out the 10 people who come from classes; 110 adds the 20 people who come from the steam baths; 125 forgets the 35 people who go to the steam baths."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0623",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "hot_spot",
+    "topic": "read_diagrams",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A costume rental shop has one firm rule: costumes that have been worn must never cross the way of clean ones. Customers may cross either. The designer has drawn the routes. Which crossing breaks the rule? Select it.",
+    "exhibit": {
+      "file": "exhibits/reading-costume-routes.svg",
+      "alt": "Route diagram with three kinds of line. Customers: from the street entrance on the left across to the fitting rooms on the right, and from the pay counter at the top down to the exit at the bottom. Costumes back from being worn: from the returns desk at the top down to the wash room, and from the truck door on the right across to the wash room. Clean costumes: from the wash room down to the press room, and from the press room up to the costume store at the top. Crossing A: street entrance line and returns desk line. Crossing B: street entrance line and press room line. Crossing C: street entrance line and pay counter line. Crossing D: truck door line and press room line. Crossing E: truck door line and pay counter line.",
+      "width": 700,
+      "height": 466,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Crossing A, on the line from the street entrance, left",
+          "shape": {
+            "x": 193,
+            "y": 153,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "Customers cross costumes that come back from the returns desk. The shop accepts customers crossing either kind of costume."
+        },
+        {
+          "id": "B",
+          "label": "Crossing B, on the line from the street entrance, middle",
+          "shape": {
+            "x": 343,
+            "y": 153,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "Customers cross clean costumes on their way to the store. The shop accepts this."
+        },
+        {
+          "id": "C",
+          "label": "Crossing C, on the line from the street entrance, right",
+          "shape": {
+            "x": 483,
+            "y": 153,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "Both lines are customers: one group walks to the fitting rooms, the other to the exit. No costumes meet here."
+        },
+        {
+          "id": "D",
+          "label": "Crossing D, on the line from the truck door, left",
+          "shape": {
+            "x": 343,
+            "y": 253,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The dotted line brings worn costumes from the truck door to the wash room. The long-dash line takes clean costumes up to the store. This is the one place where clean and worn cross."
+        },
+        {
+          "id": "E",
+          "label": "Crossing E, on the line from the truck door, right",
+          "shape": {
+            "x": 483,
+            "y": 253,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "Worn costumes from the truck cross customers who are leaving. The shop accepts this."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "At each crossing, name both lines from the key before you judge it. There are five crossings, but only one joins a clean route and a worn one. A route diagram shows such a conflict before any wall is drawn, when moving a room is still easy.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0624",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "topic": "read_diagrams",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A model railway company wants to add a photo studio to its stacking diagram. The studio needs 1,500 square feet in one piece and at least 12 feet of clear height. It must be on the model workshop's floor or one floor away from it. It may not sit directly above the machine shop, which shakes the ceiling over it. Which open area should the studio get? Select it.",
+    "exhibit": {
+      "file": "exhibits/reading-railway-stack.svg",
+      "alt": "Stacking diagram of four floors, each ten squares wide. One square is 500 square feet. Floor 4, clear height 9 feet, left to right: offices 4 squares, open area A 4 squares, records 2 squares. Floor 3, clear height 13 feet: model workshop 6 squares, open area B 2 squares, design 2 squares. Floor 2, clear height 13 feet: open area C 4 squares, sales 3 squares, open area D 3 squares. Floor 1, clear height 16 feet: machine shop 5 squares, showroom 2 squares, open area E 3 squares.",
+      "width": 700,
+      "height": 386,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Open area A, floor 4",
+          "shape": {
+            "x": 386,
+            "y": 56,
+            "w": 184,
+            "h": 48
+          },
+          "rationale": "It is one floor from the workshop and has 2,000 square feet, but the clear height is only 9 feet."
+        },
+        {
+          "id": "B",
+          "label": "Open area B, floor 3",
+          "shape": {
+            "x": 482,
+            "y": 112,
+            "w": 88,
+            "h": 59.6
+          },
+          "rationale": "It is on the workshop's floor and is high enough, but it is two squares, or 1,000 square feet."
+        },
+        {
+          "id": "C",
+          "label": "Open area C, floor 2",
+          "shape": {
+            "x": 194,
+            "y": 179.6,
+            "w": 184,
+            "h": 59.6
+          },
+          "rationale": "Its size, height and floor are right, but it lies directly above the machine shop, which shakes the floor."
+        },
+        {
+          "id": "D",
+          "label": "Open area D, floor 2",
+          "shape": {
+            "x": 530,
+            "y": 179.6,
+            "w": 136,
+            "h": 59.6
+          },
+          "rationale": "It is three squares, or 1,500 square feet, with 13 feet of clear height. It is one floor below the workshop and above open space, not the machine shop."
+        },
+        {
+          "id": "E",
+          "label": "Open area E, floor 1",
+          "shape": {
+            "x": 530,
+            "y": 247.2,
+            "w": 136,
+            "h": 75.2
+          },
+          "rationale": "It has the area and the most height, but it is two floors below the workshop."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "A stacking diagram answers several questions at once: which floor, how much area, and what lies above and below. Test each open area against all four needs and stop at the first one that fails. The two largest open areas and the one with the most height each fail on another point.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Existing Conditions",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0625",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "drag_place",
+    "topic": "read_diagrams",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A tenants' advice agency drew this access diagram before planning its rooms. The symbol on each line shows the control at that door. Who can get into each room? Place the widest group on each room. Use every label once.",
+    "exhibit": {
+      "file": "exhibits/reading-advice-access.svg",
+      "alt": "Access diagram with four rooms, a street and a yard. A line from the street to room 2 has the symbol for open in office hours. A line from room 2 to room 1 has the symbol for a check at a desk. A line from room 2 to room 4 has the symbol for a staff card. A line from the yard to room 4 has the symbol for a staff card. A line from room 4 to room 3 has the symbol for the lead lawyers' key. There are no other doors.",
+      "width": 700,
+      "height": 396,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Room 1",
+          "shape": {
+            "x": 500,
+            "y": 50,
+            "w": 160,
+            "h": 60
+          },
+          "rationale": "Visitors after a check. The only way in is from the open room, past a desk."
+        },
+        {
+          "id": "2",
+          "label": "Room 2",
+          "shape": {
+            "x": 150,
+            "y": 130,
+            "w": 160,
+            "h": 60
+          },
+          "rationale": "Anyone. The street door has no control during office hours."
+        },
+        {
+          "id": "3",
+          "label": "Room 3",
+          "shape": {
+            "x": 500,
+            "y": 250,
+            "w": 160,
+            "h": 60
+          },
+          "rationale": "Lead lawyers. The only door is in the staff room and needs their key."
+        },
+        {
+          "id": "4",
+          "label": "Room 4",
+          "shape": {
+            "x": 150,
+            "y": 250,
+            "w": 160,
+            "h": 60
+          },
+          "rationale": "All staff. Both ways in, from the open room and from the yard, need a staff card."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "staff",
+          "label": "All staff"
+        },
+        {
+          "id": "any",
+          "label": "Anyone"
+        },
+        {
+          "id": "lead",
+          "label": "Lead lawyers"
+        },
+        {
+          "id": "desk",
+          "label": "Checked visitors"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "any": "2",
+        "desk": "1",
+        "staff": "4",
+        "lead": "3"
+      }
+    },
+    "explanation": "Follow the lines from the outside and note each control on the way. A room is only as open as the easiest way into it. Room 4 has two doors, but both need a card, so it stays a staff room. Such a diagram fixes the order from public to private before the plan does.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning: Public Versus Private",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0626",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "topic": "read_diagrams",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A residence for writers approved the parti on the left. Months later, the designer has drawn the block plan on the right. The library is a silent reading room. Which block must move to bring the plan back to the parti?",
+    "exhibit": {
+      "file": "exhibits/reading-writers-parti.svg",
+      "alt": "Two drawings, both with the front door at the bottom and the garden at the top. Approved parti: a shaded band on the left marked quiet side, a hatched band on the right marked active side, and between them an arrow from the front door to the garden, which the key calls an open way, seen from end to end. Later block plan: a hall leads up from the front door. On its left, from the bottom, are two blocks of bedrooms, one set back from the other, and a store. On its right, from the bottom, are the laundry, the kitchen, which is narrower, and the dining room, the largest block on that side. The library is at the top left. It starts above the store and runs across the top of the hall to the dining room.",
+      "width": 700,
+      "height": 462
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Library",
+        "rationale": "It is a quiet room on the quiet side, but it also runs across the end of the hall. The way from the front door no longer reaches the garden, and the view is closed."
+      },
+      {
+        "id": "b",
+        "text": "Dining room",
+        "rationale": "It is the largest block on its side, but the parti does not set sizes. It is active, it is on the active side, and it leaves the way open."
+      },
+      {
+        "id": "c",
+        "text": "Store",
+        "rationale": "A store makes little noise, so it can stay on the quiet side. It does not reach into the open way."
+      },
+      {
+        "id": "d",
+        "text": "Laundry",
+        "rationale": "It is noisy, but it is on the active side, across the hall from the bedrooms. That is what the parti asks for."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "A parti fixes the few things that hold the design together, not sizes or straight edges. This one fixes three: quiet on the left, active on the right, and an open way between them that reaches the garden. Check the plan against those three only.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Plan Arrangement",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0627",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "topic": "read_diagrams",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A city parks department gave its designer this organization chart, with the contacts between teams added below it. The new floor has room for only one pair of teams to share an open work area. Which pair has the strongest case?",
+    "exhibit": {
+      "file": "exhibits/reading-parks-organization.svg",
+      "alt": "Organization chart. The director is at the top. Three managers report to the director. Records and the permit desk report to the permits manager. Events and youth sports report to the programs manager. Field crews and plant care report to the grounds manager. Contact lines, visits in person each day: permit desk and events 26, events and youth sports 5, youth sports and field crews 12, field crews and plant care 8. Contact lines, messages on screen each day: records and permit desk 70, permit desk and youth sports 40.",
+      "width": 700,
+      "height": 388
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Records and the permit desk",
+        "rationale": "They share a manager and have the highest number on the chart, but it counts messages on a screen. Those do not need a shared area."
+      },
+      {
+        "id": "b",
+        "text": "The permit desk and events",
+        "rationale": "They visit each other 26 times a day, more than any other pair. That they have different managers does not make the need smaller."
+      },
+      {
+        "id": "c",
+        "text": "Youth sports and field crews",
+        "rationale": "Twelve visits a day is a real link across two managers, but it is fewer than half of the visits between the permit desk and events."
+      },
+      {
+        "id": "d",
+        "text": "Field crews and plant care",
+        "rationale": "They share a manager, but they visit each other only 8 times a day. A shared manager alone is a weak reason to sit together."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "An organization chart shows who reports to whom. It does not show who needs to be near whom. For that, look at the contact between teams, and at its kind: people who meet in person gain from being close, while messages on a screen work at any distance.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, The Five-Step Process; Programmatic Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0628",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "topic": "read_diagrams",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A community learning center will give its nine groups identical rooms. The bars show when each group is in its room on the fullest day. The times cannot change, and a group keeps the same room for its whole session. After each group leaves, its room needs 30 minutes of cleaning before the next group comes in. What is the smallest number of rooms that works?",
+    "exhibit": {
+      "file": "exhibits/reading-learning-center-bars.svg",
+      "alt": "Bar chart of one day from 9 am to 5 pm, with a line at every half hour. Drawing 9 to 11. Reading 9:30 to 11:30. Chess 10:30 to 12:30. Sewing 11 to 1. Choir 12 to 2. Citizenship 1 to 3. Computers 1:30 to 3:30. Photography 2:30 to 4:30. Guitar 3:30 to 5.",
+      "width": 700,
+      "height": 344
+    },
+    "answer": {
+      "value": 4,
+      "unit": "rooms",
+      "rounding": "Enter a whole number of rooms.",
+      "tolerance": 0
+    },
+    "explanation": "The number of rooms depends on how many are taken at the same moment, not on how many groups there are. Add the cleaning time to the end of each bar, and then look down the chart for the moment with the most bars. At 11 am, Drawing has just left, but its room is not ready for Sewing.",
+    "steps": [
+      "Add 30 minutes to each bar: Drawing holds its room until 11:30, Reading until 12, Chess until 1, and so on.",
+      "Taken from 11 to 11:30: Drawing (cleaning), Reading, Chess and Sewing = 4 rooms",
+      "At every other time, 3 rooms or fewer are taken.",
+      "Four rooms work. Room 1: Drawing, Choir, Guitar. Room 2: Reading, Citizenship. Room 3: Chess, Photography. Room 4: Sewing, Computers.",
+      "Likely mistakes: 3 leaves out the cleaning time; 9 gives every group its own room."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 28, Scheduling",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 450" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="450" fill="#fff"/>
+<rect x="30" y="190" width="640" height="80" fill="#f4f6f5"/>
+<rect x="50" y="30" width="240" height="160" fill="#f4f6f5"/>
+<rect x="370" y="90" width="160" height="100" fill="#f4f6f5"/>
+<rect x="90" y="270" width="60" height="40" fill="#f4f6f5"/>
+<rect x="270" y="270" width="120" height="80" fill="#f4f6f5"/>
+<path d="M30 30V350M50 30V350M70 30V350M90 30V350M110 30V350M130 30V350M150 30V350M170 30V350M190 30V350M210 30V350M230 30V350M250 30V350M270 30V350M290 30V350M310 30V350M330 30V350M350 30V350M370 30V350M390 30V350M410 30V350M430 30V350M450 30V350M470 30V350M490 30V350M510 30V350M530 30V350M550 30V350M570 30V350M590 30V350M610 30V350M630 30V350M650 30V350M670 30V350M30 30H670M30 50H670M30 70H670M30 90H670M30 110H670M30 130H670M30 150H670M30 170H670M30 190H670M30 210H670M30 230H670M30 250H670M30 270H670M30 290H670M30 310H670M30 330H670M30 350H670" fill="none" stroke="#c6d0cc" stroke-width="1"/>
+<path d="M30 190H50V30H290V190H370V90H530V190H670V270H390V350H270V270H150V310H90V270H30Z" fill="none" stroke="#1d2624" stroke-width="5"/>
+<rect x="450.5" y="222.1" width="39" height="17.2" fill="#fff"/>
+<text x="470" y="235" text-anchor="middle" font-size="15" font-weight="600">Hall</text>
+<path d="M50 390V430M70 390V430M90 390V430M110 390V430M130 390V430M150 390V430M170 390V430M190 390V430M210 390V430M50 390H210M50 410H210M50 430H210" fill="none" stroke="#c6d0cc" stroke-width="1"/>
+<rect x="50" y="390" width="40" height="10" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="90" y="390" width="40" height="10" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<rect x="130" y="390" width="40" height="10" fill="#1d2624" stroke="#1d2624" stroke-width="1.2"/>
+<text x="50" y="385" text-anchor="middle" font-size="14">0</text>
+<text x="90" y="385" text-anchor="middle" font-size="14">4</text>
+<text x="130" y="385" text-anchor="middle" font-size="14">8</text>
+<text x="170" y="385" text-anchor="middle" font-size="14">12 ft</text>
+<text x="224" y="414" text-anchor="start" font-size="14">Bar scale, drawn on the same grid as the plan</text>
+</svg>

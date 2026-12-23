@@ -30,7 +30,7 @@ The result is a share of right answers. It is not a scaled score and not a predi
 
 **Code Lookup** gives a design situation and a clock. You choose the code, chapter and section from the contents list that CIDQ publishes for the exam. A button opens ICC's free viewer in your browser. No code text is in the app.
 
-**Plan Reading** has questions on plans, symbols, scales, matrices and diagrams. They count toward your topics like other practice questions. Code Lab and Code Lookup keep their own results and do not change your readiness.
+**Plan Reading** has 51 questions on plans, symbols, scales, matrices and diagrams. They count toward your topics like other practice questions. Code Lab and Code Lookup keep their own results and do not change your readiness.
 
 ## Report or edit a question
 

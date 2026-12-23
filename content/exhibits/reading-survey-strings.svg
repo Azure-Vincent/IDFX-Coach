@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="520" fill="#fff"/>
+<rect x="122" y="112" width="436.8" height="291.2" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M250.5 112H344.3" fill="none" stroke="#fff" stroke-width="4"/>
+<path d="M273.4 403.2H336" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M558.8 203.1V267.4" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="122" y="210.7" width="16" height="14" fill="#1d2624" stroke="#1d2624" stroke-width="1"/>
+<path d="M122 82H558.8" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M122 82V107M250.5 82V107M344.3 82V107M558.8 82V107" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M118 86L126 78M246.5 86L254.5 78M340.3 86L348.3 78M554.8 86L562.8 78" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M122 42H558.8" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M122 42V78M558.8 42V78" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M118 46L126 38M554.8 46L562.8 38" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M122 445.2H558.8" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M122 445.2V408.2M273.4 445.2V408.2M336 445.2V408.2M558.8 445.2V408.2" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M118 449.2L126 441.2M269.4 449.2L277.4 441.2M332 449.2L340 441.2M554.8 449.2L562.8 441.2" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M122 485.2H558.8" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M122 485.2V449.2M558.8 485.2V449.2" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M118 489.2L126 481.2M554.8 489.2L562.8 481.2" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M80 112V403.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M80 112H117M80 217.7H117M80 403.2H117" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M76 116L84 108M76 221.7L84 213.7M76 407.2L84 399.2" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M26 112V403.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M26 112H76M26 403.2H76" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M22 116L30 108M22 407.2L30 399.2" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M594.8 112V403.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M594.8 112H563.8M594.8 203.1H563.8M594.8 267.4H563.8M594.8 403.2H563.8" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M590.8 116L598.8 108M590.8 207.1L598.8 199.1M590.8 271.4L598.8 263.4M590.8 407.2L598.8 399.2" fill="none" stroke="#1d2624" stroke-width="2"/>
+<path d="M656.8 112V403.2" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M656.8 112H598.8M656.8 403.2H598.8" fill="none" stroke="#7b8984" stroke-width="0.9"/>
+<path d="M652.8 116L660.8 108M652.8 407.2L660.8 399.2" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="186.3" y="76" text-anchor="middle" font-size="14">12 ft 4 in.</text>
+<text x="297.4" y="76" text-anchor="middle" font-size="14">9 ft 0 in.</text>
+<text x="451.6" y="76" text-anchor="middle" font-size="14">20 ft 7 in.</text>
+<text x="340.4" y="36" text-anchor="middle" font-size="14" font-weight="600">42 ft 0 in. overall</text>
+<text x="197.7" y="439.2" text-anchor="middle" font-size="14">14 ft 6 in.</text>
+<text x="304.7" y="439.2" text-anchor="middle" font-size="14">6 ft 0 in.</text>
+<text x="447.4" y="439.2" text-anchor="middle" font-size="14">21 ft 4 in.</text>
+<text x="340.4" y="479.2" text-anchor="middle" font-size="14" font-weight="600">42 ft 0 in. overall</text>
+<rect x="57.8" y="152.8" width="44.5" height="16.1" fill="#fff"/>
+<text x="80" y="164.9" text-anchor="middle" font-size="14">10 ft</text>
+<rect x="57.8" y="169.8" width="44.5" height="16.1" fill="#fff"/>
+<text x="80" y="181.9" text-anchor="middle" font-size="14">2 in.</text>
+<rect x="57.8" y="298.4" width="44.5" height="16.1" fill="#fff"/>
+<text x="80" y="310.5" text-anchor="middle" font-size="14">17 ft</text>
+<rect x="53.9" y="315.4" width="52.2" height="16.1" fill="#fff"/>
+<text x="80" y="327.5" text-anchor="middle" font-size="14">10 in.</text>
+<rect x="3.8" y="245.6" width="44.5" height="16.1" fill="#fff"/>
+<text x="26" y="257.6" text-anchor="middle" font-size="14" font-weight="600">28 ft</text>
+<rect x="3.8" y="262.6" width="44.5" height="16.1" fill="#fff"/>
+<text x="26" y="274.6" text-anchor="middle" font-size="14" font-weight="600">0 in.</text>
+<rect x="576.4" y="145.5" width="36.8" height="16.1" fill="#fff"/>
+<text x="594.8" y="157.6" text-anchor="middle" font-size="14">8 ft</text>
+<rect x="572.5" y="162.5" width="44.5" height="16.1" fill="#fff"/>
+<text x="594.8" y="174.6" text-anchor="middle" font-size="14">6 in.</text>
+<rect x="576.4" y="223.2" width="36.8" height="16.1" fill="#fff"/>
+<text x="594.8" y="235.3" text-anchor="middle" font-size="14">6 ft</text>
+<rect x="572.5" y="240.2" width="44.5" height="16.1" fill="#fff"/>
+<text x="594.8" y="252.3" text-anchor="middle" font-size="14">0 in.</text>
+<rect x="572.5" y="323.3" width="44.5" height="16.1" fill="#fff"/>
+<text x="594.8" y="335.3" text-anchor="middle" font-size="14">12 ft</text>
+<rect x="572.5" y="340.3" width="44.5" height="16.1" fill="#fff"/>
+<text x="594.8" y="352.3" text-anchor="middle" font-size="14">8 in.</text>
+<rect x="634.5" y="239.6" width="44.5" height="16.1" fill="#fff"/>
+<text x="656.8" y="251.6" text-anchor="middle" font-size="14" font-weight="600">28 ft</text>
+<rect x="634.5" y="256.6" width="44.5" height="16.1" fill="#fff"/>
+<text x="656.8" y="268.6" text-anchor="middle" font-size="14" font-weight="600">0 in.</text>
+<text x="340.4" y="142" text-anchor="middle" font-size="14">North</text>
+<text x="340.4" y="385.2" text-anchor="middle" font-size="14">South</text>
+<text x="148" y="257.6" text-anchor="start" font-size="14">West</text>
+<text x="544.8" y="257.6" text-anchor="end" font-size="14">East</text>
+<text x="340.4" y="262.6" text-anchor="middle" font-size="15" font-weight="600">Reading room</text>
+</svg>

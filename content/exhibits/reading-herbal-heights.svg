@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="430" fill="#fff"/>
+<text x="31" y="30" text-anchor="start" font-size="15" font-weight="600">Furniture plan</text>
+<text x="363" y="30" text-anchor="start" font-size="15" font-weight="600">Reflected ceiling plan</text>
+<rect x="34" y="56" width="300" height="175" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<rect x="366" y="56" width="300" height="175" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<rect x="246.5" y="201" width="50" height="25" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="271.5" y="218.5" text-anchor="middle" font-size="14" font-weight="600">A</text>
+<rect x="159" y="61" width="50" height="25" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="184" y="78.5" text-anchor="middle" font-size="14" font-weight="600">B</text>
+<rect x="39" y="156" width="25" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="51.5" y="186" text-anchor="middle" font-size="14" font-weight="600">C</text>
+<rect x="265.25" y="61" width="50" height="25" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="290.25" y="78.5" text-anchor="middle" font-size="14" font-weight="600">D</text>
+<rect x="171.5" y="133.5" width="75" height="32.5" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="209" y="154.75" text-anchor="middle" font-size="13">Table</text>
+<path d="M466 59 L466 228" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<path d="M466 118.5 L663 118.5" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<text x="416" y="148.5" text-anchor="middle" font-size="14">8 ft 0 in.</text>
+<text x="566" y="92.25" text-anchor="middle" font-size="14">7 ft 6 in.</text>
+<text x="566" y="179.75" text-anchor="middle" font-size="14">9 ft 0 in.</text>
+<path d="M84 231 L114 231" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M84 231 L84 201" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M84 201A30 30 0 0 1 114 231" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M416 231 L446 231" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M416 231 L416 201" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M416 201A30 30 0 0 1 446 231" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<text x="34" y="290" text-anchor="start" font-size="15" font-weight="600">Cabinet heights above the floor</text>
+<text x="50" y="320" text-anchor="middle" font-size="14" font-weight="600">A</text>
+<text x="90" y="320" text-anchor="start" font-size="14">8 ft 6 in.</text>
+<path d="M34 328 L262 328" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<text x="50" y="344" text-anchor="middle" font-size="14" font-weight="600">B</text>
+<text x="90" y="344" text-anchor="start" font-size="14">7 ft 0 in.</text>
+<path d="M34 352 L262 352" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<text x="50" y="368" text-anchor="middle" font-size="14" font-weight="600">C</text>
+<text x="90" y="368" text-anchor="start" font-size="14">7 ft 9 in.</text>
+<path d="M34 376 L262 376" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<text x="50" y="392" text-anchor="middle" font-size="14" font-weight="600">D</text>
+<text x="90" y="392" text-anchor="start" font-size="14">7 ft 9 in.</text>
+<path d="M34 400 L262 400" fill="none" stroke="#a9b5b0" stroke-width="1"/>
+<path d="M34 302 L262 302" fill="none" stroke="#1d2624" stroke-width="1.5"/>
+<text x="366" y="290" text-anchor="start" font-size="15" font-weight="600">Key</text>
+<text x="366" y="320" text-anchor="start" font-size="14">Numbers: height of the ceiling above the floor</text>
+<path d="M366 339 L400 339" fill="none" stroke="#1d2624" stroke-width="1.8"/>
+<text x="410" y="344" text-anchor="start" font-size="14">Line where the ceiling height changes</text>
+<text x="366" y="368" text-anchor="start" font-size="14">Both plans: same scale, same way up</text>
+</svg>

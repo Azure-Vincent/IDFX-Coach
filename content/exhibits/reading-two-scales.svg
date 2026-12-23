@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="24" y="40" width="208" height="156" fill="#fff"/>
+<path d="M24 40V196M37 40V196M50 40V196M63 40V196M76 40V196M89 40V196M102 40V196M115 40V196M128 40V196M141 40V196M154 40V196M167 40V196M180 40V196M193 40V196M206 40V196M219 40V196M232 40V196M24 40H232M24 53H232M24 66H232M24 79H232M24 92H232M24 105H232M24 118H232M24 131H232M24 144H232M24 157H232M24 170H232M24 183H232M24 196H232" fill="none" stroke="#c6d0cc" stroke-width="1"/>
+<rect x="24" y="40" width="208" height="156" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M186 196h39" fill="none" stroke="#fff" stroke-width="7"/>
+<rect x="50" y="170" width="117" height="26" fill="#dfebe8"/>
+<path d="M50 170V196M63 170V196M76 170V196M89 170V196M102 170V196M115 170V196M128 170V196M141 170V196M154 170V196M167 170V196M50 170H167M50 183H167M50 196H167" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="50" y="170" width="117" height="26" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="108.5" cy="183" r="10" fill="#fff"/>
+<text x="108.5" y="188" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<rect x="167" y="40" width="65" height="26" fill="#dfebe8"/>
+<path d="M167 40V66M180 40V66M193 40V66M206 40V66M219 40V66M232 40V66M167 40H232M167 53H232M167 66H232" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="167" y="40" width="65" height="26" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="199.5" cy="53" r="10" fill="#fff"/>
+<text x="199.5" y="58" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<rect x="24" y="40" width="39" height="39" fill="#dfebe8"/>
+<path d="M24 40V79M37 40V79M50 40V79M63 40V79M24 40H63M24 53H63M24 66H63M24 79H63" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="24" y="40" width="39" height="39" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="43.5" cy="59.5" r="10" fill="#fff"/>
+<text x="43.5" y="64.5" text-anchor="middle" font-size="14" font-weight="600">3</text>
+<rect x="89" y="92" width="78" height="39" fill="#dfebe8"/>
+<path d="M89 92V131M102 92V131M115 92V131M128 92V131M141 92V131M154 92V131M167 92V131M89 92H167M89 105H167M89 118H167M89 131H167" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="89" y="92" width="78" height="39" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="128" cy="111.5" r="10" fill="#fff"/>
+<text x="128" y="116.5" text-anchor="middle" font-size="14" font-weight="600">4</text>
+<rect x="264" y="40" width="416" height="312" fill="#fff"/>
+<path d="M264 40V352M277 40V352M290 40V352M303 40V352M316 40V352M329 40V352M342 40V352M355 40V352M368 40V352M381 40V352M394 40V352M407 40V352M420 40V352M433 40V352M446 40V352M459 40V352M472 40V352M485 40V352M498 40V352M511 40V352M524 40V352M537 40V352M550 40V352M563 40V352M576 40V352M589 40V352M602 40V352M615 40V352M628 40V352M641 40V352M654 40V352M667 40V352M680 40V352M264 40H680M264 53H680M264 66H680M264 79H680M264 92H680M264 105H680M264 118H680M264 131H680M264 144H680M264 157H680M264 170H680M264 183H680M264 196H680M264 209H680M264 222H680M264 235H680M264 248H680M264 261H680M264 274H680M264 287H680M264 300H680M264 313H680M264 326H680M264 339H680M264 352H680" fill="none" stroke="#c6d0cc" stroke-width="1"/>
+<rect x="264" y="40" width="416" height="312" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M589 352h78" fill="none" stroke="#fff" stroke-width="7"/>
+<rect x="316" y="300" width="234" height="52" fill="#dfebe8"/>
+<path d="M316 300V352M329 300V352M342 300V352M355 300V352M368 300V352M381 300V352M394 300V352M407 300V352M420 300V352M433 300V352M446 300V352M459 300V352M472 300V352M485 300V352M498 300V352M511 300V352M524 300V352M537 300V352M550 300V352M316 300H550M316 313H550M316 326H550M316 339H550M316 352H550" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="316" y="300" width="234" height="52" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="433" cy="326" r="10" fill="#fff"/>
+<text x="433" y="331" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<rect x="550" y="40" width="130" height="52" fill="#dfebe8"/>
+<path d="M550 40V92M563 40V92M576 40V92M589 40V92M602 40V92M615 40V92M628 40V92M641 40V92M654 40V92M667 40V92M680 40V92M550 40H680M550 53H680M550 66H680M550 79H680M550 92H680" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="550" y="40" width="130" height="52" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="615" cy="66" r="10" fill="#fff"/>
+<text x="615" y="71" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<rect x="264" y="40" width="78" height="78" fill="#dfebe8"/>
+<path d="M264 40V118M277 40V118M290 40V118M303 40V118M316 40V118M329 40V118M342 40V118M264 40H342M264 53H342M264 66H342M264 79H342M264 92H342M264 105H342M264 118H342" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="264" y="40" width="78" height="78" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="303" cy="79" r="10" fill="#fff"/>
+<text x="303" y="84" text-anchor="middle" font-size="14" font-weight="600">3</text>
+<rect x="394" y="144" width="130" height="78" fill="#dfebe8"/>
+<path d="M394 144V222M407 144V222M420 144V222M433 144V222M446 144V222M459 144V222M472 144V222M485 144V222M498 144V222M511 144V222M524 144V222M394 144H524M394 157H524M394 170H524M394 183H524M394 196H524M394 209H524M394 222H524" fill="none" stroke="#b4c3bf" stroke-width="1"/>
+<rect x="394" y="144" width="130" height="78" fill="none" stroke="#1d2624" stroke-width="2.4"/>
+<circle cx="459" cy="183" r="10" fill="#fff"/>
+<text x="459" y="188" text-anchor="middle" font-size="14" font-weight="600">4</text>
+<text x="24" y="28" text-anchor="start" font-size="14" font-weight="600">Floor plan, 1/8 in. = 1 ft 0 in.</text>
+<text x="264" y="28" text-anchor="start" font-size="14" font-weight="600">Enlarged plan of the same room, 1/4 in. = 1 ft 0 in.</text>
+<text x="24" y="232" text-anchor="start" font-size="14">1 Back counter</text>
+<text x="24" y="254" text-anchor="start" font-size="14">2 Sink cabinet</text>
+<text x="24" y="276" text-anchor="start" font-size="14">3 Cold case</text>
+<text x="24" y="298" text-anchor="start" font-size="14">4 Batter table</text>
+<rect x="26" y="322" width="13" height="13" fill="#fff" stroke="#1d2624" stroke-width="1.2"/>
+<text x="48" y="333" text-anchor="start" font-size="14">One square is 1/8 in.</text>
+<text x="48" y="351" text-anchor="start" font-size="14">by 1/8 in. on the paper</text>
+<text x="264" y="376" text-anchor="start" font-size="14">Both plans are printed on the same sheet.</text>
+</svg>

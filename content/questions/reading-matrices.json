@@ -1,0 +1,647 @@
+[
+  {
+    "id": "PR-0601",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "hot_spot",
+    "topic": "read_matrices",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A hospital's volunteer center will move five groups into its rooms. The matrix shows what each group needs. Room 4 on the plan will stay as it is. Which group can use Room 4? Select its row.",
+    "exhibit": {
+      "file": "exhibits/reading-volunteer-needs.svg",
+      "alt": "A needs matrix above a plan. A solid dot means must have, an open circle means helpful but not needed, and an empty cell means no need. Row A, flower arrangers: running water must have; close to entrance helpful. Row B, phone listeners: quiet must have; daylight helpful. Row C, drivers: close to entrance must have. Row D, sewing group: daylight must have; quiet helpful. Row E, reading coaches: quiet must have; close to entrance must have. In the plan, five spaces stand in a row above a corridor, with the entrance at the left end: Rooms 1, 2 and 3 with windows, a file store, and Room 4 at the right end. Room 2 has a sink. Room 4 has no window and no sink. A note says that Room 4 is quiet.",
+      "width": 700,
+      "height": 530,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Row A, flower arrangers",
+          "shape": {
+            "x": 34,
+            "y": 65,
+            "w": 54,
+            "h": 34
+          },
+          "rationale": "They need running water, and Room 4 has none."
+        },
+        {
+          "id": "B",
+          "label": "Row B, phone listeners",
+          "shape": {
+            "x": 34,
+            "y": 105,
+            "w": 54,
+            "h": 34
+          },
+          "rationale": "Their one need is quiet, and Room 4 has it. Daylight is only helpful for them."
+        },
+        {
+          "id": "C",
+          "label": "Row C, drivers",
+          "shape": {
+            "x": 34,
+            "y": 145,
+            "w": 54,
+            "h": 34
+          },
+          "rationale": "They need to be close to the entrance. Room 4 is at the far end."
+        },
+        {
+          "id": "D",
+          "label": "Row D, sewing group",
+          "shape": {
+            "x": 34,
+            "y": 185,
+            "w": 54,
+            "h": 34
+          },
+          "rationale": "They need daylight, and Room 4 has no window. Quiet is only helpful for them."
+        },
+        {
+          "id": "E",
+          "label": "Row E, reading coaches",
+          "shape": {
+            "x": 34,
+            "y": 225,
+            "w": 54,
+            "h": 34
+          },
+          "rationale": "Room 4 is quiet, but they must also be close to the entrance."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Read the key first, because the two kinds of circle do not count the same. Then test each row against what the plan shows. Room 4 has no window, no sink and no place near the entrance. What it has is quiet. Only the phone listeners have quiet as their single \"must have\". Daylight would be welcome for them, but the program does not need it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Task and Activity Analysis",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0602",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "topic": "read_matrices",
+    "difficulty": 1,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The client for a beach lifeguard academy sends this list of spaces. The first four columns are correct. Before the areas are added up, the designer checks the last column. Which space has a wrong total?",
+    "exhibit": {
+      "file": "exhibits/reading-academy-table.svg",
+      "alt": "A table of five spaces. The columns are how many, people in each, area per person, and total area for all the spaces of that kind together. Classroom: 2, 24 people, 20 sq ft, 960 sq ft. First-aid practice: 3, 8 people, 35 sq ft, 280 sq ft. Briefing room: 1, 30 people, 15 sq ft, 450 sq ft. Exam room: 4, 2 people, 60 sq ft, 480 sq ft. Study booth: 6, 1 person, 30 sq ft, 180 sq ft.",
+      "width": 700,
+      "height": 320
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Classroom",
+        "rationale": "2 x 24 x 20 = 960 square feet, as listed."
+      },
+      {
+        "id": "b",
+        "text": "First-aid practice",
+        "rationale": "3 x 8 x 35 = 840 square feet. The list gives the area of one room only."
+      },
+      {
+        "id": "c",
+        "text": "Exam room",
+        "rationale": "4 x 2 x 60 = 480 square feet, as listed."
+      },
+      {
+        "id": "d",
+        "text": "Study booth",
+        "rationale": "6 x 1 x 30 = 180 square feet, as listed."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Read across each row and multiply all three numbers: how many spaces, people in each, and area per person. For first-aid practice, 8 people at 35 square feet need 280 square feet. That is one room, and the list calls for three. The total should be 840 square feet, so the program is 560 square feet short.",
+    "steps": [
+      "Classroom: 2 x 24 x 20 = 960",
+      "First-aid practice: 3 x 8 x 35 = 840, not 280",
+      "Briefing room: 1 x 30 x 15 = 450",
+      "Exam room: 4 x 2 x 60 = 480",
+      "Study booth: 6 x 1 x 30 = 180"
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Schedules",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0603",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "topic": "read_matrices",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A hot-air balloon company has approved the matrix. The designer has drawn four block plans of the same floor. Doors come later. Which plan should go forward?",
+    "exhibit": {
+      "file": "exhibits/reading-balloon-plans.svg",
+      "alt": "An adjacency matrix above four block plans. A solid dot means must share a wall, an open circle means good to share a wall but can be given up, and a cross means must not share a wall. Must share: reception and briefing room; repair loft and basket store; briefing room and office. Must not share: reception and repair loft; briefing room and repair loft. Good to share: reception and office; basket store and office. All other pairs are empty. Each plan has a top row and a bottom row. Plan 1: top, repair loft, basket store, briefing room; bottom, office under the loft and part of the store, reception under the rest of the store and the briefing room. Plan 2: top, basket store, office, briefing room; bottom, repair loft under the store and part of the office, reception under the rest of the office and the briefing room. Plan 3: top, repair loft, basket store, reception; bottom, office under the loft, briefing room under the store and reception. Plan 4: top, reception, office, basket store; bottom, briefing room under reception and part of the office, repair loft under the rest of the office and the store.",
+      "width": 700,
+      "height": 610
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Plan 1",
+        "rationale": "The briefing room and the office must share a wall, but the basket store and reception come between them."
+      },
+      {
+        "id": "b",
+        "text": "Plan 2",
+        "rationale": "Reception shares a wall with the repair loft, and the matrix forbids it."
+      },
+      {
+        "id": "c",
+        "text": "Plan 3",
+        "rationale": "All three solid dots share a wall. The repair loft and the briefing room meet only at a corner, so no crossed pair shares a wall. Only the open circles are missed."
+      },
+      {
+        "id": "d",
+        "text": "Plan 4",
+        "rationale": "The briefing room shares a wall with the repair loft, and the matrix forbids it."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Test the solid dots and the crosses first. One failure is enough to drop a plan. Plans 1, 2 and 4 look attractive, because each gives the office both of its open circles. But each breaks one firm rule. Plan 3 keeps every firm rule. It gives up both open circles, and the key says that they can be given up.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0604",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "topic": "read_matrices",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "The matrix for a guide dog school has been approved. The designer then drew six inside doors on the plan. One of them breaks the matrix. Which door should come out? Select its marker.",
+    "exhibit": {
+      "file": "exhibits/reading-guide-dog-doors.svg",
+      "alt": "A door matrix above a plan. A solid dot means a door between them, an open circle means a door is allowed, and a cross means no door between them. Door: reception and meeting room; reception and training hall; training hall and kennels; kennels and food prep. Door allowed: reception and office; meeting room and office. No door: meeting room and training hall; meeting room and kennels; office and food prep. All other pairs are empty, which means no rule. In the plan, the top row is reception, meeting room and office. The bottom row is training hall, kennels and food prep. Door A joins reception and the meeting room. Door B joins the meeting room and the office. Door C joins reception and the training hall. Door D joins the office and food prep. Door E joins the training hall and the kennels. Door F joins the kennels and food prep.",
+      "width": 700,
+      "height": 560,
+      "targets": [
+        {
+          "id": "A",
+          "label": "Door A, reception to meeting room",
+          "shape": {
+            "x": 210,
+            "y": 289.0,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The matrix asks for a door between reception and the meeting room."
+        },
+        {
+          "id": "B",
+          "label": "Door B, meeting room to office",
+          "shape": {
+            "x": 390,
+            "y": 289.0,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "A door between the meeting room and the office is allowed."
+        },
+        {
+          "id": "C",
+          "label": "Door C, reception to training hall",
+          "shape": {
+            "x": 143.0,
+            "y": 332,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The matrix asks for a door between reception and the training hall."
+        },
+        {
+          "id": "D",
+          "label": "Door D, office to food prep",
+          "shape": {
+            "x": 543.0,
+            "y": 332,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The matrix has a cross for the office and food prep, so there may be no door between them."
+        },
+        {
+          "id": "E",
+          "label": "Door E, training hall to kennels",
+          "shape": {
+            "x": 316,
+            "y": 433,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The matrix asks for a door between the training hall and the kennels."
+        },
+        {
+          "id": "F",
+          "label": "Door F, kennels to food prep",
+          "shape": {
+            "x": 430,
+            "y": 433,
+            "w": 34,
+            "h": 34
+          },
+          "rationale": "The matrix asks for a door between the kennels and food prep."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "explanation": "Take the doors one at a time. Name the two rooms that each door joins, then find the cell where they meet. Doors A, C, E and F sit on solid dots, and Door B is allowed. Door D joins the office and food prep, and that cell has a cross. The matrix has two other crosses, but no door on the plan joins those rooms.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0605",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "topic": "read_matrices",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A mushroom farm will plan its building inside these five blocks. The two outside doors cannot move. They are listed in the matrix with the spaces. Place each space so that every rating is kept.",
+    "exhibit": {
+      "file": "exhibits/reading-mushroom-blocks.svg",
+      "alt": "An adjacency matrix above five empty blocks. A solid dot means must touch and a cross means must not touch. Must touch: street door and shop; shop and packing room; packing room and growing rooms; growing rooms and lab; growing rooms and compost store; compost store and delivery door. Must not touch: shop and lab; packing room and compost store; lab and compost store. All other pairs are empty, which means no rule. Blocks 1, 2 and 3 form the top row, from left to right. Blocks 4 and 5 form the bottom row. Block 1 touches blocks 2 and 4. Block 2 touches blocks 1, 3, 4 and 5. Block 3 touches blocks 2 and 5. Blocks 4 and 5 touch each other. The delivery door opens into Block 1, and the street door opens into Block 4. A note says that block sizes can change.",
+      "width": 700,
+      "height": 590,
+      "targets": [
+        {
+          "id": "1",
+          "label": "Block 1, top left, with the delivery door",
+          "shape": {
+            "x": 148.0,
+            "y": 320.0,
+            "w": 116,
+            "h": 36
+          },
+          "rationale": "Compost store. It has the delivery door, touches the growing rooms and stays clear of the packing room and the lab."
+        },
+        {
+          "id": "2",
+          "label": "Block 2, top center",
+          "shape": {
+            "x": 292.0,
+            "y": 320.0,
+            "w": 116,
+            "h": 36
+          },
+          "rationale": "Growing rooms. This block touches the four others, so it can serve all three links that the growing rooms need."
+        },
+        {
+          "id": "3",
+          "label": "Block 3, top right",
+          "shape": {
+            "x": 436.0,
+            "y": 320.0,
+            "w": 116,
+            "h": 36
+          },
+          "rationale": "Lab. It touches the growing rooms and stays clear of the shop and the compost store."
+        },
+        {
+          "id": "4",
+          "label": "Block 4, bottom left, with the street door",
+          "shape": {
+            "x": 180.0,
+            "y": 452.0,
+            "w": 116,
+            "h": 36
+          },
+          "rationale": "Shop. The street door opens into this block, and the packing room is next to it."
+        },
+        {
+          "id": "5",
+          "label": "Block 5, bottom right",
+          "shape": {
+            "x": 404.0,
+            "y": 452.0,
+            "w": 116,
+            "h": 36
+          },
+          "rationale": "Packing room. It touches the growing rooms and the shop, but not the compost store."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "lab",
+          "label": "Lab"
+        },
+        {
+          "id": "shop",
+          "label": "Shop"
+        },
+        {
+          "id": "growing",
+          "label": "Growing rooms"
+        },
+        {
+          "id": "compost",
+          "label": "Compost store"
+        },
+        {
+          "id": "packing",
+          "label": "Packing room"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "shop": "4",
+        "packing": "5",
+        "growing": "2",
+        "lab": "3",
+        "compost": "1"
+      }
+    },
+    "explanation": "Start with what cannot move. The street door fixes the shop in Block 4, and the delivery door fixes the compost store in Block 1. Next comes the space with the most links. The growing rooms must touch the packing room, the lab and the compost store, and only Block 2 can do that. The crosses settle the rest. The lab may not touch the shop, so it takes Block 3, and the packing room takes Block 5.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Organization Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0606",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "topic": "read_matrices",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A weather forecasting company sets out which rooms belong on its window wall. The stair stays where it is and takes part of that wall. After every room marked \"must have\" gets its place, how many feet of window wall are left in all?",
+    "exhibit": {
+      "file": "exhibits/reading-window-wall.svg",
+      "alt": "A table above a strip of floor plan. Columns: how many, width along the wall for each, and place on the window wall. Forecast room: 1, 44 ft, must have. Meeting room: 3, 14 ft, only if there is room left. Interview studio: 2, 18 ft, must not have. Private office: 4, 11 ft, must have. Staff lounge: 1, 16 ft, must have. In the plan, the window wall runs along the top. From left to right it has 84 ft of open floor, a stair 16 ft wide, and 40 ft of open floor. A note says that widths in the table include partitions.",
+      "width": 700,
+      "height": 450
+    },
+    "answer": {
+      "value": 20,
+      "unit": "feet",
+      "rounding": "Enter a whole number of feet.",
+      "tolerance": 0
+    },
+    "explanation": "Use only the rows with a solid dot, and count every room in a row. Four private offices need 44 feet, not 11. Then take the stair off the wall, because no room can stand there. The 20 feet that remain are enough for one meeting room at most, so the client should hear now that the others will sit inside.",
+    "steps": [
+      "Window wall without the stair: 84 ft + 40 ft = 124 ft.",
+      "Must have: 1 x 44 + 4 x 11 + 1 x 16 = 44 + 44 + 16 = 104 ft.",
+      "Left: 124 - 104 = 20 ft."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Space Planning, Existing Conditions",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Schedules",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0607",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "topic": "read_matrices",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "practice",
+    "stem": "A stone-carving workshop will bring blocks in on a cart, along the route on the plan. One door on the route is too narrow. Use the schedule. How many inches of clear width must that door gain?",
+    "exhibit": {
+      "file": "exhibits/reading-door-schedule.svg",
+      "alt": "A plan with a cart route and a door schedule. The route goes from outside through Door 1 into the loading room, through Door 3 into the corridor, and through Door 4 into the carving studio. Doors 2, 5 and 6 open off the corridor and are not on the route. The schedule gives the width of the door leaf, then the clear width when open. Door 1: 48 in., 45 in. Door 2: 36 in., 33 in. Door 3: 48 in., 45 in. Door 4: 42 in., 39 in. Door 5: 30 in., 27 in. Door 6: 48 in., 45 in. The cart is 38 in. wide and needs 3 in. of clear space on each side.",
+      "width": 700,
+      "height": 520
+    },
+    "answer": {
+      "value": 5,
+      "unit": "inches",
+      "rounding": "Enter a whole number of inches.",
+      "tolerance": 0
+    },
+    "explanation": "Use the plan to pick the rows, and the schedule to read them. Only Doors 1, 3 and 4 are on the route, so the narrow Doors 2 and 5 do not matter. Then choose the right line. An open door and its frame take up part of the opening, so the cart passes through the clear width, not the width of the leaf. Door 4 has 39 inches clear, and the cart needs 44.",
+    "steps": [
+      "Width needed: 38 + 3 + 3 = 44 in.",
+      "Doors 1 and 3: 45 in. clear, enough.",
+      "Door 4: 39 in. clear. 44 - 39 = 5 in. short."
+    ],
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 24, Schedules",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 8, Widths of Exits",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-0608",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "topic": "read_matrices",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "practice",
+    "stem": "A youth orchestra rated its spaces in this square matrix. Each pair was rated twice, once from each space's own row, and the two ratings must agree before a bubble diagram is drawn. Which pair must the designer take back to the client?",
+    "exhibit": {
+      "file": "exhibits/reading-orchestra-matrix.svg",
+      "alt": "A square matrix of five spaces, with each space as a row and as a column. The key: 1 is next to each other, 2 is near, 3 is no link needed, X is keep apart. Columns in order: rehearsal hall, practice rooms, instrument store, parents' lounge, library. Rehearsal hall row: own cell, 3, 1, 2, 3. Practice rooms row: 3, own cell, 2, 3, 2. Instrument store row: 1, 2, own cell, X, 3. Parents' lounge row: 2, X, X, own cell, 1. Library row: 3, 2, 3, 1, own cell.",
+      "width": 700,
+      "height": 390
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Practice rooms and parents' lounge",
+        "rationale": "The practice rooms' row says 3, no link needed. The lounge's row says X, keep apart."
+      },
+      {
+        "id": "b",
+        "text": "Instrument store and parents' lounge",
+        "rationale": "Both cells say X. Keeping them apart is firm, and nobody disagrees."
+      },
+      {
+        "id": "c",
+        "text": "Rehearsal hall and instrument store",
+        "rationale": "Both cells say 1, next to each other."
+      },
+      {
+        "id": "d",
+        "text": "Practice rooms and library",
+        "rationale": "Both cells say 2, near."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "In a square matrix, every pair has two cells, one on each side of the gray diagonal. They describe one relationship, so they must match. From the practice rooms' row, the lounge is 3, no link needed. From the lounge's row, the practice rooms are X, keep apart. The designer should not pick one, because \"no link\" would allow the two to stand side by side. A folded matrix has only one cell for each pair, so this mistake cannot happen there.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by a separate reviewer, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 466" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="466" fill="#fff"/>
+<path d="M130 170H546" fill="none" stroke="#1d2624" stroke-width="3.5" marker-end="url(#k)" />
+<path d="M500 90V366" fill="none" stroke="#1d2624" stroke-width="3.5" marker-end="url(#k)" />
+<path d="M210 90V231" fill="none" stroke="#5c6965" stroke-width="4" stroke-dasharray="3 6" marker-end="url(#g)" />
+<path d="M550 270H266" fill="none" stroke="#5c6965" stroke-width="4" stroke-dasharray="3 6" marker-end="url(#g)" />
+<path d="M360 362V94" fill="none" stroke="#0f5c56" stroke-width="3.5" stroke-dasharray="14 7" marker-end="url(#t)" />
+<path d="M210 305V384H296" fill="none" stroke="#0f5c56" stroke-width="3.5" stroke-dasharray="14 7" marker-end="url(#t)" />
+<rect x="160" y="235" width="102" height="70" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="211" y="266" text-anchor="middle" font-size="15" font-weight="600">Wash</text>
+<text x="211" y="284" text-anchor="middle" font-size="15" font-weight="600">room</text>
+<rect x="300" y="362" width="120" height="44" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="360" y="389" text-anchor="middle" font-size="15" font-weight="600">Press room</text>
+<rect x="20" y="140" width="110" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="75" y="166" text-anchor="middle" font-size="15" font-weight="600">Street</text>
+<text x="75" y="184" text-anchor="middle" font-size="15" font-weight="600">entrance</text>
+<rect x="150" y="30" width="120" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="210" y="56" text-anchor="middle" font-size="15" font-weight="600">Returns</text>
+<text x="210" y="74" text-anchor="middle" font-size="15" font-weight="600">desk</text>
+<rect x="300" y="30" width="120" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="360" y="56" text-anchor="middle" font-size="15" font-weight="600">Costume</text>
+<text x="360" y="74" text-anchor="middle" font-size="15" font-weight="600">store</text>
+<rect x="450" y="30" width="120" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="510" y="56" text-anchor="middle" font-size="15" font-weight="600">Pay</text>
+<text x="510" y="74" text-anchor="middle" font-size="15" font-weight="600">counter</text>
+<rect x="550" y="140" width="130" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="615" y="166" text-anchor="middle" font-size="15" font-weight="600">Fitting</text>
+<text x="615" y="184" text-anchor="middle" font-size="15" font-weight="600">rooms</text>
+<rect x="550" y="240" width="130" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="615" y="266" text-anchor="middle" font-size="15" font-weight="600">Truck</text>
+<text x="615" y="284" text-anchor="middle" font-size="15" font-weight="600">door</text>
+<rect x="440" y="370" width="120" height="36" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2" />
+<text x="500" y="393" text-anchor="middle" font-size="15" font-weight="600">Exit</text>
+<path d="M20 424H680" fill="none" stroke="#dfe3e2" stroke-width="1.5" />
+<path d="M20 447H64" fill="none" stroke="#1d2624" stroke-width="3.5" marker-end="url(#k)" />
+<text x="74" y="452" text-anchor="start" font-size="14">Customers</text>
+<path d="M190 447H244" fill="none" stroke="#0f5c56" stroke-width="3.5" stroke-dasharray="14 7" marker-end="url(#t)" />
+<text x="254" y="452" text-anchor="start" font-size="14">Clean costumes</text>
+<path d="M400 447H454" fill="none" stroke="#5c6965" stroke-width="4" stroke-dasharray="3 6" marker-end="url(#g)" />
+<text x="464" y="452" text-anchor="start" font-size="14">Costumes back from being worn</text>
+</svg>

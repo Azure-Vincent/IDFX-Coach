@@ -92,6 +92,12 @@ await run('Mock exam test', async () => {
   assert.equal(e.items.filter(i => i.correct).length, items.slice(0, n).filter((_, i) => i % 3 > 0 || i === n - 1).length)
   assert.equal(db(d => d.prepare("SELECT count(*) c FROM attempts WHERE mode = 'mock'").get().c), n)
 
+  // Every reviewed answer fits the window. Scenario questions have more text above them.
+  for (const row of await page.locator('.review .row').all()) {
+    await row.click(); await page.locator('header.top').getByText(/of 115/).waitFor()
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'a reviewed answer scrolls sideways')
+    await page.locator('header.top').getByRole('button', { name: 'Back to results' }).click(); await page.locator('.review .row').first().waitFor()
+  }
   // Go through the wrong answers, then find them in the mistakes.
   const wrong = e.items.filter(i => i.answered && !i.correct).length
   await page.locator('.review .row').first().click(); await page.getByRole('heading', { name: 'Not correct' }).waitFor(); await audit('reviewed answer'); await shot('mock-review')

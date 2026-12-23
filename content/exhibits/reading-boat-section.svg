@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="410" fill="#fff"/>
+<rect x="58" y="50" width="186" height="297.6" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M58 112 L182 112" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M58 198.8 L182 198.8" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M58 285.6 L182 285.6" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M182 50 L182 347.6" fill="none" stroke="#1d2624" stroke-width="5"/>
+<path d="M182 124.4 L182 148.4" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M182 211.2 L182 235.2" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M182 68.6 L182 92.6" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M182 304.2 L182 328.2" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M200 347.6 L226 347.6" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<text x="105.12" y="86" text-anchor="middle" font-size="13">Paint room</text>
+<text x="105.12" y="160.4" text-anchor="middle" font-size="13">Engine room</text>
+<text x="105.12" y="247.2" text-anchor="middle" font-size="13">Tool room</text>
+<text x="105.12" y="321.6" text-anchor="middle" font-size="13">Office</text>
+<text transform="translate(218 198.8) rotate(-90)" text-anchor="middle" font-size="13">Corridor</text>
+<path d="M157.2 28 L157.2 369.6" fill="none" stroke="#0f5c56" stroke-width="1.8" stroke-dasharray="16 4 4 4"/>
+<path d="M157.2 28 L145.2 28" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(142.2 28) rotate(270)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<path d="M157.2 369.6 L145.2 369.6" fill="none" stroke="#0f5c56" stroke-width="1.8"/>
+<path transform="translate(142.2 369.6) rotate(270)" d="M0 -7L7 4.2L-7 4.2Z" fill="#0f5c56"/>
+<text x="167.2" y="36" text-anchor="start" font-size="14" font-weight="600" fill="#0f5c56">B</text>
+<text x="167.2" y="373.6" text-anchor="start" font-size="14" font-weight="600" fill="#0f5c56">B</text>
+<g transform="translate(28 54) rotate(0)"><circle r="14" fill="#fff" stroke="#1d2624" stroke-width="1.6"/><path d="M0 -13L6 9L0 4L-6 9Z" fill="#1d2624"/></g>
+<text x="28" y="34" text-anchor="middle" font-size="14" font-weight="600">N</text>
+<text x="268" y="120" text-anchor="start" font-size="15" font-weight="600">Section B</text>
+<text x="268" y="140" text-anchor="start" font-size="14">(drawn along line B, looking the way the arrows point)</text>
+<rect x="261" y="148.6" width="417.2" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="261" y="250" width="417.2" height="9" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="261" y="157.6" width="7" height="92.4" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="349" y="157.6" width="6" height="92.4" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="466.6" y="157.6" width="6" height="92.4" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="584.2" y="157.6" width="6" height="92.4" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<rect x="671.2" y="157.6" width="7" height="92.4" fill="#1d2624" stroke="#1d2624" stroke-width="0"/>
+<text x="268" y="292" text-anchor="start" font-size="14">Both drawings are simplified. The section shows only the</text>
+<text x="268" y="310" text-anchor="start" font-size="14">floor, the roof and the walls that line B cuts.</text>
+</svg>

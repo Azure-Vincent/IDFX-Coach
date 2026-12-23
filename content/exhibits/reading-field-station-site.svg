@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 498" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="498" fill="#fff"/>
+<path d="M20 52H560M20 66H560" fill="none" stroke="#1d2624" stroke-width="2" />
+<path d="M20 59H560" fill="none" stroke="#1d2624" stroke-width="18" stroke-dasharray="3 14" />
+<text x="30" y="34" text-anchor="start" font-size="14">Rail line, trains all day</text>
+<path d="M298.2 76A41.8 38 0 0 0 381.8 76" fill="none" stroke="#7b8984" stroke-width="2" />
+<path d="M276.2 76A63.8 58 0 0 0 403.8 76" fill="none" stroke="#7b8984" stroke-width="2" />
+<path d="M254.2 76A85.8 78 0 0 0 425.8 76" fill="none" stroke="#7b8984" stroke-width="2" />
+<path d="M484 245L625 130V360Z" fill="#e6eeec" stroke="none" stroke-width="0" />
+<path d="M625 130L484 245L625 360" fill="none" stroke="#0f5c56" stroke-width="2.5" stroke-dasharray="10 6" />
+<path d="M590 20C570 120 625 200 596 290C580 350 600 400 590 430H690V20Z" fill="#cde4e0" stroke="#0f5c56" stroke-width="2" />
+<text x="645" y="230" text-anchor="middle" font-size="15" font-weight="600">River</text>
+<path d="M60 400H150V285H194" fill="none" stroke="#1d2624" stroke-width="3.5" stroke-dasharray="2 7" marker-end="url(#k)" />
+<rect x="24" y="384" width="36" height="32" rx="0" fill="#fff" stroke="#1d2624" stroke-width="2" />
+<text x="42" y="405" text-anchor="middle" font-size="14">Bus</text>
+<path d="M60 130L150 178" fill="none" stroke="#7b8984" stroke-width="9" />
+<path d="M175 191L144 189.5L156 166.5Z" fill="#7b8984" stroke="#7b8984" stroke-width="1" />
+<rect x="200" y="170" width="140" height="75" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<rect x="340" y="170" width="140" height="75" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<rect x="200" y="245" width="140" height="75" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<rect x="340" y="245" width="140" height="75" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<path d="M400 420V372" fill="none" stroke="#1d2624" stroke-width="3" marker-end="url(#k)" />
+<text x="400" y="440" text-anchor="middle" font-size="16" font-weight="600">N</text>
+<path d="M20 455H680" fill="none" stroke="#dfe3e2" stroke-width="1.5" />
+<path d="M20 470A16 14 0 0 0 52 470M27 470A9 8 0 0 0 45 470" fill="none" stroke="#7b8984" stroke-width="2" />
+<text x="60" y="480" text-anchor="start" font-size="14">Noise</text>
+<path d="M130 475L160 465M130 475L160 485" fill="none" stroke="#0f5c56" stroke-width="2.5" stroke-dasharray="6 4" />
+<text x="168" y="480" text-anchor="start" font-size="14">Good view</text>
+<path d="M260 475H296" fill="none" stroke="#1d2624" stroke-width="3.5" stroke-dasharray="2 7" marker-end="url(#k)" />
+<text x="306" y="480" text-anchor="start" font-size="14">Way visitors walk</text>
+<path d="M445 475H465" fill="none" stroke="#7b8984" stroke-width="9" />
+<path d="M463 465L482 475L463 485Z" fill="#7b8984" stroke="#7b8984" stroke-width="1" />
+<text x="492" y="480" text-anchor="start" font-size="14">Winter wind</text>
+</svg>

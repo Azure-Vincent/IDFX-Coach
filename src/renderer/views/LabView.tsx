@@ -6,7 +6,7 @@ import { Calculator } from '../Calculator'
 import type { ViewProps } from '../view'
 import './lab.css'
 
-const shown = (a: Ask) => a.kind === 'choice' ? a.choices.find(c => c.id === a.answer)!.label : `${(Math.round(a.answer * 100) / 100).toLocaleString('en-US')} ${a.unit}`
+const shown = (a: Ask) => a.kind === 'choice' ? a.choices.find(c => c.id === a.answer)!.label : `${(Math.round(a.answer * 100) / 100).toLocaleString('en-US')} ${a.answer === 1 ? (a.unit === 'people' ? 'person' : a.unit.replace(/s$/, '')) : a.unit}`
 const cite = (r: CodeRef) => `${r.code} ${r.edition}, ${/^\d/.test(r.section) ? `section ${r.section}` : r.section}`
 
 export function LabView(p: ViewProps) {

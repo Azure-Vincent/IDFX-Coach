@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="330" fill="#fff"/>
+<text x="350" y="28" text-anchor="middle" font-size="15" font-weight="600">Field sketch, NOT TO SCALE</text>
+<path d="M20 150H40V88H190V150H228V90H320V150H358V46H478V150H516V78H650V150H684" fill="none" stroke="#1d2624" stroke-width="5"/>
+<text x="115" y="125" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<path d="M40 172H190M40 166v12M190 166v12" fill="none" stroke="#7b8984" stroke-width="1.4"/>
+<text x="115" y="198" text-anchor="middle" font-size="13">Width</text>
+<text x="115" y="216" text-anchor="middle" font-size="14" font-weight="600">7 ft 9 in.</text>
+<text x="115" y="242" text-anchor="middle" font-size="13">Depth</text>
+<text x="115" y="260" text-anchor="middle" font-size="14" font-weight="600">2 ft 8 in.</text>
+<text x="274" y="126" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<path d="M228 172H320M228 166v12M320 166v12" fill="none" stroke="#7b8984" stroke-width="1.4"/>
+<text x="274" y="198" text-anchor="middle" font-size="13">Width</text>
+<text x="274" y="216" text-anchor="middle" font-size="14" font-weight="600">8 ft 4 in.</text>
+<text x="274" y="242" text-anchor="middle" font-size="13">Depth</text>
+<text x="274" y="260" text-anchor="middle" font-size="14" font-weight="600">2 ft 6 in.</text>
+<text x="418" y="104" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<path d="M358 172H478M358 166v12M478 166v12" fill="none" stroke="#7b8984" stroke-width="1.4"/>
+<text x="418" y="198" text-anchor="middle" font-size="13">Width</text>
+<text x="418" y="216" text-anchor="middle" font-size="14" font-weight="600">8 ft 10 in.</text>
+<text x="418" y="242" text-anchor="middle" font-size="13">Depth</text>
+<text x="418" y="260" text-anchor="middle" font-size="14" font-weight="600">2 ft 1 in.</text>
+<text x="583" y="120" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M516 172H650M516 166v12M650 166v12" fill="none" stroke="#7b8984" stroke-width="1.4"/>
+<text x="583" y="198" text-anchor="middle" font-size="13">Width</text>
+<text x="583" y="216" text-anchor="middle" font-size="14" font-weight="600">8 ft 0 in.</text>
+<text x="583" y="242" text-anchor="middle" font-size="13">Depth</text>
+<text x="583" y="260" text-anchor="middle" font-size="14" font-weight="600">2 ft 7 in.</text>
+<text x="350" y="304" text-anchor="middle" font-size="14">Choir room, four recesses in one wall, seen in plan</text>
+</svg>

@@ -187,6 +187,7 @@
   "area": "SP",
   "task": "SP.1",
   "type": "drag_place",
+"topic": "read_plans",
   "difficulty": 1,
   "skill": "apply",
   "pool": "practice",

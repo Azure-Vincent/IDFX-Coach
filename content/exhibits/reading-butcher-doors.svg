@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="400" fill="#fff"/>
+<rect x="40" y="40" width="620" height="320" fill="#f4f6f5" stroke="#1d2624" stroke-width="0"/>
+<path d="M40 165 L660 165" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M40 235 L660 235" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M350 40 L350 165" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M350 235 L350 360" fill="none" stroke="#1d2624" stroke-width="7"/>
+<rect x="40" y="40" width="620" height="320" fill="none" stroke="#1d2624" stroke-width="7"/>
+<path d="M40 177 L40 223" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M180 165 L224 165" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M180 165 L180 209" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M180 209A44 44 0 0 0 224 165" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M530 165 L574 165" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M500 158 L544 158" fill="none" stroke="#1d2624" stroke-width="3"/>
+<path d="M170 235 L214 235" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M214 235 L214 279" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M214 279A44 44 0 0 1 170 235" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M574 235 L530 235" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M574 235 L574 191" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M574 191A44 44 0 0 0 530 235" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<text x="195" y="95" text-anchor="middle" font-size="14" font-weight="600">Cold room</text>
+<text x="505" y="95" text-anchor="middle" font-size="14" font-weight="600">Dry store</text>
+<text x="195" y="322" text-anchor="middle" font-size="14" font-weight="600">Smoke room</text>
+<text x="505" y="322" text-anchor="middle" font-size="14" font-weight="600">Packing room</text>
+<text x="350" y="205" text-anchor="middle" font-size="14" font-weight="600">Passage</text>
+<text x="505" y="114" text-anchor="middle" font-size="14">(sliding door)</text>
+</svg>

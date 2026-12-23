@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 462" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="462" fill="#fff"/>
+<text x="20" y="26" text-anchor="start" font-size="16" font-weight="600">Approved parti</text>
+<text x="285" y="26" text-anchor="start" font-size="16" font-weight="600">Later block plan</text>
+<path d="M40 70C70 58 100 66 112 62V330C90 338 60 326 40 332Z" fill="#c9d3d0" stroke="#1d2624" stroke-width="2" />
+<path d="M168 62C190 70 220 58 240 68V330C220 324 190 338 168 330Z" fill="url(#h)" stroke="#1d2624" stroke-width="2" />
+<path d="M140 372V48" fill="none" stroke="#0f5c56" stroke-width="4" marker-end="url(#t)" />
+<text x="140" y="392" text-anchor="middle" font-size="14">Front door</text>
+<text x="140" y="44" text-anchor="middle" font-size="14">Garden</text>
+<rect x="300" y="60" width="365" height="290" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<rect x="300" y="280" width="140" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="370" y="315" text-anchor="middle" font-size="14">Bedrooms</text>
+<rect x="315" y="200" width="125" height="80" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="377.5" y="245" text-anchor="middle" font-size="14">Bedrooms</text>
+<rect x="300" y="140" width="140" height="60" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="370" y="175" text-anchor="middle" font-size="14">Store</text>
+<rect x="300" y="60" width="215" height="80" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="407.5" y="105" text-anchor="middle" font-size="14">Library</text>
+<rect x="515" y="60" width="150" height="130" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="590" y="130" text-anchor="middle" font-size="14">Dining room</text>
+<rect x="515" y="190" width="125" height="80" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="577.5" y="235" text-anchor="middle" font-size="14">Kitchen</text>
+<rect x="515" y="270" width="150" height="70" rx="0" fill="#f4f6f5" stroke="#1d2624" stroke-width="2.5" />
+<text x="590" y="310" text-anchor="middle" font-size="14">Laundry</text>
+<path d="M477 372V346" fill="none" stroke="#0f5c56" stroke-width="4" marker-end="url(#t)" />
+<text x="477" y="392" text-anchor="middle" font-size="14">Front door</text>
+<text x="477" y="44" text-anchor="middle" font-size="14">Garden</text>
+<text x="477" y="240" text-anchor="middle" font-size="14">Hall</text>
+<path d="M20 412H680" fill="none" stroke="#dfe3e2" stroke-width="1.5" />
+<rect x="20" y="428" width="30" height="20" rx="0" fill="#c9d3d0" stroke="#1d2624" stroke-width="1.5" />
+<text x="58" y="443" text-anchor="start" font-size="14">Quiet side</text>
+<rect x="160" y="428" width="30" height="20" rx="0" fill="url(#h)" stroke="#1d2624" stroke-width="1.5" />
+<text x="198" y="443" text-anchor="start" font-size="14">Active side</text>
+<path d="M310 438H342" fill="none" stroke="#0f5c56" stroke-width="4" marker-end="url(#t)" />
+<text x="352" y="443" text-anchor="start" font-size="14">Open way, seen from end to end</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 530" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<defs><marker id="k" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1d2624"/></marker><marker id="t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f5c56"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5c6965"/></marker><pattern id="h" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><path d="M0 0V9" stroke="#7b8984" stroke-width="2.5"/></pattern></defs>
+<rect width="700" height="530" fill="#fff"/>
+<circle cx="270" cy="275" r="215" fill="#fff" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M55 275H485M270 60V490" fill="none" stroke="#c4cdca" stroke-width="1.2" />
+<text x="270" y="48" text-anchor="middle" font-size="17" font-weight="600">N</text>
+<text x="270" y="514" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="501" y="280" text-anchor="middle" font-size="17" font-weight="600">E</text>
+<text x="39" y="280" text-anchor="middle" font-size="17" font-weight="600">W</text>
+<path d="M453.7 164.3L453.6 166.5L453.5 168.6L453.3 170.7L453.1 172.8L452.9 174.9L452.7 176.9L452.4 179.0L452.1 181.0L451.7 183.1L451.4 185.1L451.0 187.1L450.5 189.0L450.1 191.0L449.6 192.9L449.1 194.9L448.6 196.8L448.0 198.7L447.5 200.5L446.9 202.4L446.2 204.2L445.6 206.1L444.9 207.9L444.2 209.7L443.5 211.4L442.8 213.2L442.0 214.9L441.3 216.7L440.5 218.4L439.6 220.1L438.8 221.8L437.9 223.4L437.1 225.1L436.2 226.7L435.3 228.3L434.3 229.9L433.4 231.5L432.4 233.0L431.4 234.6L430.5 236.1L429.4 237.6L428.4 239.1L427.4 240.6L426.3 242.1L425.2 243.5L424.2 244.9L423.0 246.3L421.9 247.7L420.8 249.1L419.7 250.5L418.5 251.8L417.3 253.2L416.1 254.5L415.0 255.8L413.7 257.1L412.5 258.3L411.3 259.6L410.1 260.8L408.8 262.1L407.5 263.3L406.3 264.5L405.0 265.6L403.7 266.8L402.4 267.9L401.1 269.1L399.7 270.2L398.4 271.3L397.0 272.4L395.7 273.4L394.3 274.5L393.0 275.5L391.6 276.6L390.2 277.6L388.8 278.6L387.4 279.6L386.0 280.5L384.5 281.5L383.1 282.4L381.7 283.3L380.2 284.2L378.8 285.1L377.3 286.0L375.9 286.9L374.4 287.7L372.9 288.6L371.4 289.4L369.9 290.2L368.4 291.0L366.9 291.8L365.4 292.5L363.9 293.3L362.4 294.0L360.9 294.8L359.3 295.5L357.8 296.2L356.2 296.9L354.7 297.5L353.1 298.2L351.6 298.8L350.0 299.5L348.5 300.1L346.9 300.7L345.3 301.3L343.7 301.9L342.2 302.4L340.6 303.0L339.0 303.5L337.4 304.0L335.8 304.5L334.2 305.0L332.6 305.5L331.0 306.0L329.4 306.5L327.8 306.9L326.1 307.3L324.5 307.8L322.9 308.2L321.3 308.6L319.6 308.9L318.0 309.3L316.4 309.7L314.7 310.0L313.1 310.4L311.5 310.7L309.8 311.0L308.2 311.3L306.5 311.5L304.9 311.8L303.2 312.1L301.6 312.3L299.9 312.5L298.3 312.8L296.6 313.0L295.0 313.2L293.3 313.3L291.6 313.5L290.0 313.7L288.3 313.8L286.7 313.9L285.0 314.1L283.3 314.2L281.7 314.3L280.0 314.3L278.3 314.4L276.7 314.5L275.0 314.5L273.3 314.5L271.7 314.6L270.0 314.6L268.3 314.6L266.7 314.5L265.0 314.5L263.3 314.5L261.7 314.4L260.0 314.3L258.3 314.3L256.7 314.2L255.0 314.1L253.3 313.9L251.7 313.8L250.0 313.7L248.4 313.5L246.7 313.3L245.0 313.2L243.4 313.0L241.7 312.8L240.1 312.5L238.4 312.3L236.8 312.1L235.1 311.8L233.5 311.5L231.8 311.3L230.2 311.0L228.5 310.7L226.9 310.4L225.3 310.0L223.6 309.7L222.0 309.3L220.4 308.9L218.7 308.6L217.1 308.2L215.5 307.8L213.9 307.3L212.2 306.9L210.6 306.5L209.0 306.0L207.4 305.5L205.8 305.0L204.2 304.5L202.6 304.0L201.0 303.5L199.4 303.0L197.8 302.4L196.3 301.9L194.7 301.3L193.1 300.7L191.5 300.1L190.0 299.5L188.4 298.8L186.9 298.2L185.3 297.5L183.8 296.9L182.2 296.2L180.7 295.5L179.1 294.8L177.6 294.0L176.1 293.3L174.6 292.5L173.1 291.8L171.6 291.0L170.1 290.2L168.6 289.4L167.1 288.6L165.6 287.7L164.1 286.9L162.7 286.0L161.2 285.1L159.8 284.2L158.3 283.3L156.9 282.4L155.5 281.5L154.0 280.5L152.6 279.6L151.2 278.6L149.8 277.6L148.4 276.6L147.0 275.5L145.7 274.5L144.3 273.4L143.0 272.4L141.6 271.3L140.3 270.2L138.9 269.1L137.6 267.9L136.3 266.8L135.0 265.6L133.7 264.5L132.5 263.3L131.2 262.1L129.9 260.8L128.7 259.6L127.5 258.3L126.3 257.1L125.0 255.8L123.9 254.5L122.7 253.2L121.5 251.8L120.3 250.5L119.2 249.1L118.1 247.7L117.0 246.3L115.8 244.9L114.8 243.5L113.7 242.1L112.6 240.6L111.6 239.1L110.6 237.6L109.5 236.1L108.6 234.6L107.6 233.0L106.6 231.5L105.7 229.9L104.7 228.3L103.8 226.7L102.9 225.1L102.1 223.4L101.2 221.8L100.4 220.1L99.5 218.4L98.7 216.7L98.0 214.9L97.2 213.2L96.5 211.4L95.8 209.7L95.1 207.9L94.4 206.1L93.8 204.2L93.1 202.4L92.5 200.5L92.0 198.7L91.4 196.8L90.9 194.9L90.4 192.9L89.9 191.0L89.5 189.0L89.0 187.1L88.6 185.1L88.3 183.1L87.9 181.0L87.6 179.0L87.3 176.9L87.1 174.9L86.9 172.8L86.7 170.7L86.5 168.6L86.4 166.5L86.3 164.3" fill="none" stroke="#0f5c56" stroke-width="3" />
+<circle cx="452.074" cy="181.035" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="439.074" y="178.035" text-anchor="middle" font-size="14" fill="#0f5c56">5</text>
+<circle cx="440.454" cy="218.387" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="427.454" y="215.387" text-anchor="middle" font-size="14" fill="#0f5c56">6</text>
+<circle cx="420.802" cy="249.12" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="407.802" y="246.12" text-anchor="middle" font-size="14" fill="#0f5c56">7</text>
+<circle cx="395.692" cy="273.441" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="406.692" y="288.441" text-anchor="middle" font-size="14" fill="#0f5c56">8</text>
+<circle cx="366.928" cy="291.777" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="377.928" y="306.777" text-anchor="middle" font-size="14" fill="#0f5c56">9</text>
+<circle cx="335.791" cy="304.545" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="346.791" y="319.545" text-anchor="middle" font-size="14" fill="#0f5c56">10</text>
+<circle cx="303.23" cy="312.073" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="314.23" y="327.073" text-anchor="middle" font-size="14" fill="#0f5c56">11</text>
+<circle cx="270" cy="314.56" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<rect x="259" y="320.56" width="22" height="17" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="270" y="333.56" text-anchor="middle" font-size="14" fill="#0f5c56">12</text>
+<circle cx="236.77" cy="312.073" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="225.77" y="327.073" text-anchor="middle" font-size="14" fill="#0f5c56">1</text>
+<circle cx="204.209" cy="304.545" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="193.209" y="319.545" text-anchor="middle" font-size="14" fill="#0f5c56">2</text>
+<circle cx="173.072" cy="291.777" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="162.072" y="306.777" text-anchor="middle" font-size="14" fill="#0f5c56">3</text>
+<circle cx="144.308" cy="273.441" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="133.308" y="288.441" text-anchor="middle" font-size="14" fill="#0f5c56">4</text>
+<circle cx="119.198" cy="249.12" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="132.198" y="246.12" text-anchor="middle" font-size="14" fill="#0f5c56">5</text>
+<circle cx="99.5463" cy="218.387" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="112.546" y="215.387" text-anchor="middle" font-size="14" fill="#0f5c56">6</text>
+<circle cx="87.926" cy="181.035" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="100.926" y="178.035" text-anchor="middle" font-size="14" fill="#0f5c56">7</text>
+<path d="M452.7 387.2L450.7 388.1L448.8 389.0L446.8 389.9L444.9 390.8L442.9 391.6L441.0 392.5L439.0 393.3L437.0 394.2L435.1 395.0L433.1 395.8L431.1 396.6L429.2 397.4L427.2 398.2L425.2 398.9L423.3 399.7L421.3 400.4L419.3 401.1L417.3 401.8L415.3 402.5L413.4 403.2L411.4 403.9L409.4 404.6L407.4 405.2L405.4 405.9L403.4 406.5L401.4 407.1L399.4 407.7L397.4 408.4L395.4 408.9L393.4 409.5L391.4 410.1L389.4 410.7L387.4 411.2L385.4 411.7L383.4 412.3L381.4 412.8L379.4 413.3L377.4 413.8L375.4 414.3L373.4 414.8L371.4 415.2L369.4 415.7L367.3 416.1L365.3 416.6L363.3 417.0L361.3 417.4L359.3 417.8L357.3 418.2L355.2 418.6L353.2 419.0L351.2 419.3L349.2 419.7L347.2 420.1L345.1 420.4L343.1 420.7L341.1 421.1L339.1 421.4L337.0 421.7L335.0 422.0L333.0 422.2L331.0 422.5L328.9 422.8L326.9 423.0L324.9 423.3L322.9 423.5L320.8 423.8L318.8 424.0L316.8 424.2L314.7 424.4L312.7 424.6L310.7 424.8L308.6 424.9L306.6 425.1L304.6 425.3L302.5 425.4L300.5 425.5L298.5 425.7L296.4 425.8L294.4 425.9L292.4 426.0L290.3 426.1L288.3 426.2L286.3 426.3L284.2 426.3L282.2 426.4L280.2 426.4L278.1 426.5L276.1 426.5L274.1 426.5L272.0 426.5L270.0 426.6L268.0 426.5L265.9 426.5L263.9 426.5L261.9 426.5L259.8 426.4L257.8 426.4L255.8 426.3L253.7 426.3L251.7 426.2L249.7 426.1L247.6 426.0L245.6 425.9L243.6 425.8L241.5 425.7L239.5 425.5L237.5 425.4L235.4 425.3L233.4 425.1L231.4 424.9L229.3 424.8L227.3 424.6L225.3 424.4L223.2 424.2L221.2 424.0L219.2 423.8L217.1 423.5L215.1 423.3L213.1 423.0L211.1 422.8L209.0 422.5L207.0 422.2L205.0 422.0L203.0 421.7L200.9 421.4L198.9 421.1L196.9 420.7L194.9 420.4L192.8 420.1L190.8 419.7L188.8 419.3L186.8 419.0L184.8 418.6L182.7 418.2L180.7 417.8L178.7 417.4L176.7 417.0L174.7 416.6L172.7 416.1L170.6 415.7L168.6 415.2L166.6 414.8L164.6 414.3L162.6 413.8L160.6 413.3L158.6 412.8L156.6 412.3L154.6 411.7L152.6 411.2L150.6 410.7L148.6 410.1L146.6 409.5L144.6 408.9L142.6 408.4L140.6 407.7L138.6 407.1L136.6 406.5L134.6 405.9L132.6 405.2L130.6 404.6L128.6 403.9L126.6 403.2L124.7 402.5L122.7 401.8L120.7 401.1L118.7 400.4L116.7 399.7L114.8 398.9L112.8 398.2L110.8 397.4L108.9 396.6L106.9 395.8L104.9 395.0L103.0 394.2L101.0 393.3L99.0 392.5L97.1 391.6L95.1 390.8L93.2 389.9L91.2 389.0L89.3 388.1L87.3 387.2" fill="none" stroke="#1d2624" stroke-width="3" />
+<circle cx="431.144" cy="396.604" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="431.144" y="386.604" text-anchor="middle" font-size="14">8</text>
+<circle cx="391.431" cy="410.091" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="391.431" y="430.091" text-anchor="middle" font-size="14">9</text>
+<circle cx="351.205" cy="419.35" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="351.205" y="439.35" text-anchor="middle" font-size="14">10</text>
+<circle cx="310.674" cy="424.767" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="310.674" y="444.767" text-anchor="middle" font-size="14">11</text>
+<circle cx="270" cy="426.551" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<rect x="259" y="433.551" width="22" height="17" rx="0" fill="#fff" stroke="none" stroke-width="0" />
+<text x="270" y="446.551" text-anchor="middle" font-size="14">12</text>
+<circle cx="229.326" cy="424.767" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="229.326" y="444.767" text-anchor="middle" font-size="14">1</text>
+<circle cx="188.795" cy="419.35" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="188.795" y="439.35" text-anchor="middle" font-size="14">2</text>
+<circle cx="148.569" cy="410.091" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="148.569" y="430.091" text-anchor="middle" font-size="14">3</text>
+<circle cx="108.856" cy="396.604" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="108.856" y="386.604" text-anchor="middle" font-size="14">4</text>
+<rect x="238" y="253" width="64" height="44" rx="0" fill="#dfe3e2" stroke="#1d2624" stroke-width="3" />
+<path d="M252 253H288" fill="none" stroke="#fff" stroke-width="5" />
+<path d="M252 251H288M252 255H288" fill="none" stroke="#1d2624" stroke-width="1.5" />
+<text x="270" y="280" text-anchor="middle" font-size="14">Studio</text>
+<text x="530" y="60" text-anchor="start" font-size="15" font-weight="600">Key</text>
+<path d="M530 84H560" fill="none" stroke="#0f5c56" stroke-width="3" />
+<circle cx="545" cy="84" r="5" fill="#0f5c56" stroke="none" stroke-width="0"/>
+<text x="570" y="89" text-anchor="start" font-size="14">Sun, June 21</text>
+<path d="M530 110H560" fill="none" stroke="#1d2624" stroke-width="3" />
+<circle cx="545" cy="110" r="5" fill="#1d2624" stroke="none" stroke-width="0"/>
+<text x="570" y="115" text-anchor="start" font-size="14">Sun, Dec. 21</text>
+<path d="M530 134H560M530 138H560" fill="none" stroke="#1d2624" stroke-width="1.5" />
+<text x="570" y="141" text-anchor="start" font-size="14">Window</text>
+<text x="530" y="440" text-anchor="start" font-size="14">Numbers are hours,</text>
+<text x="530" y="459" text-anchor="start" font-size="14">by the sun.</text>
+<text x="530" y="478" text-anchor="start" font-size="14">Outer circle: horizon.</text>
+<text x="530" y="497" text-anchor="start" font-size="14">Center: straight</text>
+<text x="530" y="516" text-anchor="start" font-size="14">overhead.</text>
+</svg>

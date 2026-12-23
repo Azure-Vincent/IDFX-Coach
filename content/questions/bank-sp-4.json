@@ -388,6 +388,7 @@
   "area": "SP",
   "task": "SP.2",
   "type": "hot_spot",
+"topic": "read_plans",
   "difficulty": 3,
   "skill": "apply",
   "pool": "practice",

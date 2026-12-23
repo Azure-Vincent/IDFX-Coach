@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1d2624">
+<rect width="700" height="500" fill="#fff"/>
+<rect x="38" y="34" width="624" height="360" fill="#f4f6f5" stroke="#1d2624" stroke-width="7"/>
+<path d="M350 34 L350 394" fill="none" stroke="#1d2624" stroke-width="6"/>
+<path d="M38 214 L662 214" fill="none" stroke="#1d2624" stroke-width="6"/>
+<path d="M38 96 L38 134" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M38 96 L76 96" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M76 96A38 38 0 0 1 38 134" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M350 140 L350 178" fill="none" stroke="#f4f6f5" stroke-width="8"/>
+<path d="M350 140 L388 140" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M388 140A38 38 0 0 1 350 178" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M62 160Q116.0 185.0 190 150" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M330 196Q225.0 193.0 200 150" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="195" cy="146" r="9" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="50" y="141" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="62" y="158" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="71" y="162" text-anchor="middle" font-size="12" font-weight="600">3</text>
+<rect x="316" y="185" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="328" y="202" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="337" y="206" text-anchor="middle" font-size="12" font-weight="600">3</text>
+<path d="M560 34 L598 34" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M560 34 L560 72" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M560 72A38 38 0 0 0 598 34" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M620 60Q580.0 155.0 520 130" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="510" cy="132" r="9" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="610" y="45" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="622" y="62" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="631" y="66" text-anchor="middle" font-size="12" font-weight="600">3</text>
+<path d="M372 196Q466.0 184.0 500 132" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<rect x="360" y="185" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="372" y="202" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="381" y="206" text-anchor="middle" font-size="12" font-weight="600">3</text>
+<path d="M38 250 L38 288" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M38 250 L76 250" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M76 250A38 38 0 0 1 38 288" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M240 394 L278 394" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M240 394 L240 356" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M240 356A38 38 0 0 1 278 394" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M62 318Q121.0 355.0 180 312" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="190" cy="312" r="9" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="50" y="297" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="62" y="314" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<path d="M662 250 L662 288" fill="none" stroke="#f4f6f5" stroke-width="9"/>
+<path d="M662 250 L624 250" fill="none" stroke="#1d2624" stroke-width="2.5"/>
+<path d="M624 250A38 38 0 0 0 662 288" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M638 316Q584.0 354.0 530 312" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<circle cx="520" cy="312" r="9" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<rect x="626" y="295" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="638" y="312" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="200" y="62" text-anchor="middle" font-size="14" font-weight="600">First-aid room</text>
+<text x="470" y="62" text-anchor="middle" font-size="14" font-weight="600">Changing room</text>
+<text x="200" y="242" text-anchor="middle" font-size="14" font-weight="600">Radio room</text>
+<text x="510" y="242" text-anchor="middle" font-size="14" font-weight="600">Rescue store</text>
+<text x="35" y="424" text-anchor="start" font-size="15" font-weight="600">Key</text>
+<rect x="36" y="435" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="48" y="452" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="68" y="452" text-anchor="start" font-size="14">The only switch for a light</text>
+<rect x="36" y="463" width="26" height="22" fill="#f4f6f5" stroke="none" stroke-width="0"/>
+<text x="48" y="480" text-anchor="middle" font-size="17" font-weight="600">S</text>
+<text x="57" y="484" text-anchor="middle" font-size="12" font-weight="600">3</text>
+<text x="68" y="480" text-anchor="start" font-size="14">One of two switches for the same light</text>
+<circle cx="390" cy="446" r="9" fill="#fff" stroke="#1d2624" stroke-width="1.6"/>
+<text x="410" y="452" text-anchor="start" font-size="14">Ceiling light</text>
+<path d="M376 474 L404 474" fill="none" stroke="#0f5c56" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="414" y="480" text-anchor="start" font-size="14">Links a switch to its light</text>
+</svg>

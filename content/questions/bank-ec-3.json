@@ -1635,6 +1635,7 @@
     "area": "EC",
     "task": "EC.3",
     "type": "hot_spot",
+"topic": "read_plans",
     "difficulty": 1,
     "skill": "apply",
     "pool": "practice",

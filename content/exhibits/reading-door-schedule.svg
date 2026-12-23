@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="520" fill="#fff"/>
+<rect x="30" y="30" width="640" height="260" fill="#f4f6f5" stroke="#1d2624" stroke-width="5"/>
+<path d="M190 30V290M190 130H490M350 30V130M490 30V190M190 190H670" fill="none" stroke="#1d2624" stroke-width="4"/>
+<text x="110" y="152" text-anchor="middle" font-size="14" font-weight="600">Loading</text>
+<text x="270" y="85" text-anchor="middle" font-size="14" font-weight="600">Break room</text>
+<text x="420" y="85" text-anchor="middle" font-size="14" font-weight="600">Tool store</text>
+<text x="580" y="115" text-anchor="middle" font-size="14" font-weight="600">Carving studio</text>
+<text x="430" y="256" text-anchor="middle" font-size="14" font-weight="600">Showroom</text>
+<path d="M30 140V180" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M30 140H70" fill="none" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M70 140A40 40 0 0 1 30 180" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M255 130H285" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M255 130V100" fill="none" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M255 100A30 30 0 0 1 285 130" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M190 140V180" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M190 140H230" fill="none" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M230 140A40 40 0 0 1 190 180" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M490 142.5V177.5" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M490 142.5H525" fill="none" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M525 142.5A35 35 0 0 1 490 177.5" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M407.5 130H432.5" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M407.5 130V105" fill="none" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M407.5 105A25 25 0 0 1 432.5 130" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M410 190H450" fill="none" stroke="#f4f6f5" stroke-width="7"/>
+<path d="M410 190V230" fill="none" stroke="#1d2624" stroke-width="2.2"/>
+<path d="M410 230A40 40 0 0 0 450 190" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<path d="M6 160.0H570" fill="none" stroke="#0f5c56" stroke-width="3" stroke-dasharray="9 5"/>
+<path d="M561 154.0L572 160.0L561 166.0" fill="none" stroke="#0f5c56" stroke-width="3"/>
+<circle cx="49" cy="122" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="49" y="127" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<circle cx="238" cy="116" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="238" y="121" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<circle cx="174" cy="122" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="174" y="127" text-anchor="middle" font-size="14" font-weight="600">3</text>
+<circle cx="474" cy="145" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="474" y="150" text-anchor="middle" font-size="14" font-weight="600">4</text>
+<circle cx="392" cy="116" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="392" y="121" text-anchor="middle" font-size="14" font-weight="600">5</text>
+<circle cx="398" cy="206" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="398" y="211" text-anchor="middle" font-size="14" font-weight="600">6</text>
+<path d="M30 316H74" fill="none" stroke="#0f5c56" stroke-width="3" stroke-dasharray="9 5"/>
+<text x="82" y="321" text-anchor="start" font-size="14">Cart route</text>
+<circle cx="190" cy="316" r="11" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="208" y="321" text-anchor="start" font-size="14">Door number, as in the schedule</text>
+<rect x="30" y="340" width="640" height="34" fill="#dfebe8" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="363" text-anchor="start" font-size="14" font-weight="600">Door</text>
+<text x="290" y="363" text-anchor="middle" font-size="14" font-weight="600">1</text>
+<text x="360" y="363" text-anchor="middle" font-size="14" font-weight="600">2</text>
+<text x="430" y="363" text-anchor="middle" font-size="14" font-weight="600">3</text>
+<text x="500" y="363" text-anchor="middle" font-size="14" font-weight="600">4</text>
+<text x="570" y="363" text-anchor="middle" font-size="14" font-weight="600">5</text>
+<text x="640" y="363" text-anchor="middle" font-size="14" font-weight="600">6</text>
+<rect x="30" y="374" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="397" text-anchor="start" font-size="14">Width of the door leaf</text>
+<text x="290" y="397" text-anchor="middle" font-size="14">48 in.</text>
+<text x="360" y="397" text-anchor="middle" font-size="14">36 in.</text>
+<text x="430" y="397" text-anchor="middle" font-size="14">48 in.</text>
+<text x="500" y="397" text-anchor="middle" font-size="14">42 in.</text>
+<text x="570" y="397" text-anchor="middle" font-size="14">30 in.</text>
+<text x="640" y="397" text-anchor="middle" font-size="14">48 in.</text>
+<rect x="30" y="408" width="640" height="34" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="431" text-anchor="start" font-size="14">Clear width when open</text>
+<text x="290" y="431" text-anchor="middle" font-size="14">45 in.</text>
+<text x="360" y="431" text-anchor="middle" font-size="14">33 in.</text>
+<text x="430" y="431" text-anchor="middle" font-size="14">45 in.</text>
+<text x="500" y="431" text-anchor="middle" font-size="14">39 in.</text>
+<text x="570" y="431" text-anchor="middle" font-size="14">27 in.</text>
+<text x="640" y="431" text-anchor="middle" font-size="14">45 in.</text>
+<path d="M255 340V442M325 340V442M395 340V442M465 340V442M535 340V442M605 340V442" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<rect x="42" y="470" width="95" height="24" fill="#dfebe8" stroke="#1d2624" stroke-width="2"/>
+<text x="89" y="487" text-anchor="middle" font-size="14">Cart</text>
+<text x="150" y="487" text-anchor="start" font-size="14">38 in. wide. It needs 3 in. of clear space on each side.</text>
+</svg>

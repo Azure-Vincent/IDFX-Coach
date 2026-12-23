@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="320" fill="#fff"/>
+<rect x="30" y="20" width="640" height="50" fill="#dfebe8" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="50" text-anchor="start" font-size="14" font-weight="600">Space</text>
+<text x="265" y="41" text-anchor="middle" font-size="14" font-weight="600">How</text>
+<text x="265" y="59" text-anchor="middle" font-size="14" font-weight="600">many</text>
+<text x="365" y="41" text-anchor="middle" font-size="14" font-weight="600">People</text>
+<text x="365" y="59" text-anchor="middle" font-size="14" font-weight="600">in each</text>
+<text x="480" y="41" text-anchor="middle" font-size="14" font-weight="600">Area per</text>
+<text x="480" y="59" text-anchor="middle" font-size="14" font-weight="600">person</text>
+<text x="605" y="41" text-anchor="middle" font-size="14" font-weight="600">Total</text>
+<text x="605" y="59" text-anchor="middle" font-size="14" font-weight="600">area</text>
+<rect x="30" y="70" width="640" height="38" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="95" text-anchor="start" font-size="15">Classroom</text>
+<text x="265" y="95" text-anchor="middle" font-size="15">2</text>
+<text x="365" y="95" text-anchor="middle" font-size="15">24</text>
+<text x="480" y="95" text-anchor="middle" font-size="15">20 sq ft</text>
+<text x="605" y="95" text-anchor="middle" font-size="15">960 sq ft</text>
+<rect x="30" y="108" width="640" height="38" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="133" text-anchor="start" font-size="15">First-aid practice</text>
+<text x="265" y="133" text-anchor="middle" font-size="15">3</text>
+<text x="365" y="133" text-anchor="middle" font-size="15">8</text>
+<text x="480" y="133" text-anchor="middle" font-size="15">35 sq ft</text>
+<text x="605" y="133" text-anchor="middle" font-size="15">280 sq ft</text>
+<rect x="30" y="146" width="640" height="38" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="171" text-anchor="start" font-size="15">Briefing room</text>
+<text x="265" y="171" text-anchor="middle" font-size="15">1</text>
+<text x="365" y="171" text-anchor="middle" font-size="15">30</text>
+<text x="480" y="171" text-anchor="middle" font-size="15">15 sq ft</text>
+<text x="605" y="171" text-anchor="middle" font-size="15">450 sq ft</text>
+<rect x="30" y="184" width="640" height="38" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="209" text-anchor="start" font-size="15">Exam room</text>
+<text x="265" y="209" text-anchor="middle" font-size="15">4</text>
+<text x="365" y="209" text-anchor="middle" font-size="15">2</text>
+<text x="480" y="209" text-anchor="middle" font-size="15">60 sq ft</text>
+<text x="605" y="209" text-anchor="middle" font-size="15">480 sq ft</text>
+<rect x="30" y="222" width="640" height="38" fill="#fff" stroke="#7b8984" stroke-width="1.3"/>
+<text x="42" y="247" text-anchor="start" font-size="15">Study booth</text>
+<text x="265" y="247" text-anchor="middle" font-size="15">6</text>
+<text x="365" y="247" text-anchor="middle" font-size="15">1</text>
+<text x="480" y="247" text-anchor="middle" font-size="15">30 sq ft</text>
+<text x="605" y="247" text-anchor="middle" font-size="15">180 sq ft</text>
+<path d="M220 20V260M310 20V260M420 20V260M540 20V260" fill="none" stroke="#7b8984" stroke-width="1.3"/>
+<text x="30" y="292" text-anchor="start" font-size="14">Total area is for all the spaces of that kind together.</text>
+</svg>
