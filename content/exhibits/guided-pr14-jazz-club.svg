@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="380" fill="#fff"/>
+<rect x="40" y="40" width="620" height="300" fill="#fff" stroke="#1d2624" stroke-width="4"/>
+<rect x="42" y="42" width="616" height="56" fill="#cfe5e1" stroke="#1d2624" stroke-width="1.5"/>
+<text x="350" y="66" text-anchor="middle" font-weight="600">Booths: count along the backrest</text>
+<text x="350" y="86" text-anchor="middle">8 benches, 4 ft each: 16 people</text>
+<rect x="42" y="98" width="336" height="240" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="210" y="200" text-anchor="middle" font-weight="600">Loose tables and chairs</text>
+<text x="210" y="222" text-anchor="middle">900 sq ft net ÷ 15 = 60</text>
+<rect x="378" y="98" width="280" height="76" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="518" y="130" text-anchor="middle" font-weight="600">Standing by the bar</text>
+<text x="518" y="152" text-anchor="middle">150 sq ft net ÷ 5 = 30</text>
+<rect x="378" y="174" width="280" height="76" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="518" y="206" text-anchor="middle" font-weight="600">Stage</text>
+<text x="518" y="228" text-anchor="middle">150 sq ft net ÷ 15 = 10</text>
+<rect x="378" y="250" width="280" height="88" fill="#fff" stroke="#1d2624" stroke-width="3"/>
+<text x="518" y="284" text-anchor="middle" font-weight="600">Kitchen</text>
+<text x="518" y="306" text-anchor="middle">400 sq ft gross ÷ 200 = 2</text>
+<rect x="360" y="276" width="36" height="36" fill="#fff" stroke="#fff" stroke-width="1"/>
+<text x="378" y="300" text-anchor="middle" font-size="22" font-weight="600">←</text>
+<rect x="22" y="180" width="38" height="60" fill="#fff" stroke="#fff" stroke-width="1"/>
+<text x="34" y="216" text-anchor="middle" font-size="26" font-weight="600" fill="#0f5c56">←</text>
+<text x="38" y="366" font-weight="600" fill="#0f5c56">Exit 1 (left side): 59 people</text>
+<rect x="640" y="112" width="36" height="48" fill="#fff" stroke="#fff" stroke-width="1"/>
+<text x="666" y="144" text-anchor="middle" font-size="26" font-weight="600" fill="#0f5c56">→</text>
+<text x="662" y="366" text-anchor="end" font-weight="600" fill="#0f5c56">Exit 2 (right side): 59 people</text>
+<text x="350" y="24" text-anchor="middle" font-size="16" font-weight="600">16 + 60 + 30 + 10 + 2 = 118 people</text>
+</svg>

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "L-PR.3.2",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "title": "Fit the body and the mind",
+    "minutes": 11,
+    "why": "An auto-parts store orders tall shelves for its counter staff. The owner, who is six foot three, tries the top shelf and nods. On the first busy Saturday, two of the five clerks climb on a paint can to reach the most popular oil filter.",
+    "bigIdea": "Design for the range of people who will use a place, because an average person does not exist.",
+    "newTerms": [
+      "human-factors",
+      "anthropometrics",
+      "ergonomics",
+      "territoriality",
+      "proxemics"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.3.1",
+        "reason": "It explains how to find out who the users are and what they really do."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "No one is average",
+        "markdown": "If a shoe store sold only the average size, most people would leave without shoes. Rooms and furniture have the same problem.\n\nThe physical, mental and social traits of people that affect how they use a place are called [[human-factors]]. This lesson takes the body first, and then the mind."
+      },
+      {
+        "heading": "Fit the body: who has the most difficulty?",
+        "markdown": "Measurements of the human body are called [[anthropometrics]]. Some are taken at rest, such as hip width. Others are taken in motion, such as how far an arm can reach.\n\nThey come as a range, from small to large. To use the range, ask **who would fail first**:\n\n- **Reach:** the person with the shortest reach fails first. Design for that person, and the others can reach too.\n- **Clear space:** the largest person fails first. Design for that person, and the others fit too.\n- **One place shared by many:** make it adjustable, like the seat of a shared car.\n\nFitting tasks, furniture and surroundings to the people who use them is called [[ergonomics]]. At a desk, the floor, the seat and the work surface must suit one another. If one of them is fixed, the other two should adjust, for example with a movable seat and a footrest.\n\nAccessibility rules set limits of their own for reach and clear floor. Where they apply, they come first."
+      },
+      {
+        "heading": "Fit the mind: distance and place",
+        "markdown": "People also need the right distance from one another. The study of this distance is called [[proxemics]]. Friends sit close. Strangers leave a gap. In an elevator, they spread out to the corners. The comfortable distance changes with the situation and with the culture.\n\nPeople also like to claim a place and control who enters it. This is [[territoriality]]. A photo on a desk or a coat on a chair says \"mine\". A low shelf or a step up or down can mark a group's area without a wall.\n\nWhen people cannot keep their distance or their place, they feel crowded, even in a large room."
+      },
+      {
+        "heading": "Give people a choice",
+        "markdown": "Many people like to sit with a wall behind them and a view of the door. Not everyone does, and moods change. So offer different places: open and sheltered, single and in groups."
+      }
+    ],
+    "picture": {
+      "caption": "Three ways to fit people of different sizes. In each, you decide first who has the most difficulty.",
+      "exhibit": {
+        "file": "exhibits/guided-pr32-three-choices.svg",
+        "width": 700,
+        "height": 376,
+        "alt": "Three panels. Reach, set by the shorter person: a tall and a short person beside shelves, with the highest daily shelf at the height that the short person can reach. Clear space, set by the larger person: a larger person with two bags walks through a way that is wide enough. Shared fit, make it adjustable: a seat that moves up and down in front of a fixed desk, with a footrest."
+      }
+    },
+    "example": {
+      "situation": "The auto-parts store asks you to fix the counter area. You measure its five clerks. The highest point they can reach with ease runs from 70 to 86 inches. All five read the same small label printer, which is screwed to the wall at the owner's eye level. The aisle behind the counter is so narrow that two clerks with boxes cannot pass. Coats and cups lie among the parts. What do you decide?",
+      "steps": [
+        {
+          "do": "Shelves: keep everyday parts at 70 inches or lower.",
+          "why": "The clerk with the shortest reach sets this height. At the middle of the range, 78, the shorter clerks would still be climbing."
+        },
+        {
+          "do": "Above 70 inches: store only parts that are rarely needed, and provide a safe step stool.",
+          "why": "The space is not wasted, and nobody has to climb many times a day."
+        },
+        {
+          "do": "Aisle: test it with the two largest clerks, each holding a box.",
+          "why": "This is a clear space, so the largest case sets the width."
+        },
+        {
+          "do": "Label printer: put it on a stand that moves up and down.",
+          "why": "Five people read its small screen, and no single height suits them all."
+        },
+        {
+          "do": "Give each clerk a small shelf of their own under the counter.",
+          "why": "People leave their things among the parts because they have no place that is theirs."
+        }
+      ],
+      "result": "You give the owner a short list that says who sets each number. The shortest reach sets the shelves, the largest pair sets the aisle, and the printer adjusts to everyone. When new clerks arrive, you check the list again."
+    },
+    "tryIt": {
+      "problem": "Twelve people of very different sizes work in a theater's props store, where the objects used on stage are kept. These are the present conditions:\n\n- The top row of props bins is 80 inches above the floor. The measured reach of the staff runs from 68 to 84 inches.\n- One repair table is fixed at 36 inches. Shorter staff work with raised shoulders, and taller staff bend.\n- Two people with props carts cannot pass each other between the bins.\n- Mugs, photos and coats lie on the repair table. A supervisor clears them away every night, and every day they come back.\n\nFor each problem, say who or what should set the solution.",
+      "hints": [
+        "For the first and third problems, ask who fails first: the smallest or the largest person?",
+        "The table is shared by 12 people. What do you do when no single size can suit all of them?",
+        "The last problem is not about the size of the body. What are people saying when they leave a photo in a shared place?"
+      ],
+      "solution": [
+        "**Bins:** the shortest reach sets the top row for daily use, so 68 inches or lower. Rare items can go higher, with a safe step.",
+        "**Table:** no fixed height suits 12 different people. Use a table that adjusts.",
+        "**Passing:** this is a clear space. The two largest people, each with a cart, set the width.",
+        "**Mugs and photos:** people are claiming a place, because none is theirs. Give each of the 12 a small shelf or locker of their own near the table."
+      ],
+      "answer": "The shortest reach sets the bins, the largest pair with carts sets the aisle, and the table adjusts. The mugs and photos are about territory. A small place for each person will clear the table better than a rule."
+    },
+    "exam": {
+      "tested": "You may be asked which body size should set a dimension, which term fits a description, or why people avoid certain seats.",
+      "clues": [
+        "\"Reach\" or \"highest shelf\": the smaller person.",
+        "\"Clearance\" or \"opening\": the larger person.",
+        "\"Several shifts\" or \"shared station\": adjustable.",
+        "\"Personal items\" or \"their own area\": territoriality. \"Distance between strangers\": proxemics."
+      ],
+      "trap": "Choosing the average. It sounds fair, but a reach set at the average is too high for about half of the people.",
+      "memorize": "Reach: smallest. Clear space: largest. Shared: adjustable. Know the difference between anthropometrics (measurements) and ergonomics (fitting the task).",
+      "lookUp": "Do not try to learn body measurements by heart. Reach limits for accessibility come from the accessibility standard, not from this lesson."
+    },
+    "takeaways": [
+      "Ask who would fail first: the shortest for reach, the largest for clear space.",
+      "If many people share one place, make it adjustable.",
+      "People need the right distance and a place of their own, so give them a choice of seats."
+    ],
+    "simpler": "Think of a coat hook in a hallway for a whole family.\n\nHang it where the tallest can reach, and the youngest drops the coat on the floor. Hang it where the youngest can reach, and everyone can use it. Now think of the front door. A small child fits through any door. It is the adult with two suitcases who decides how wide it must be.\n\nSo you do not ask, \"What is the middle?\" You ask, \"Who will have trouble first?\"\n\nThe same family on a train shows the other half of the idea. They sit close together. The stranger beside them moves over by one seat.",
+    "another": {
+      "situation": "At a children's farm, visitors line up at a window to buy tickets. The next person stands at the shoulder of the one who is paying. People turn their backs, hide the card reader with a hand and hurry away. Few ask about the cheaper pass for families with little money. The manager wants to order a wider window. What do you advise?",
+      "steps": [
+        {
+          "do": "Check the body first. The shortest visitors can reach the counter and the card reader.",
+          "why": "The fit is not the problem, so a wider window would not help."
+        },
+        {
+          "do": "Read the turned backs as a message.",
+          "why": "A stranger is too close for a private matter. This is proxemics."
+        },
+        {
+          "do": "Mark a waiting point a few feet back from the window, with a line on the floor and a sign.",
+          "why": "The design now gives the distance that people were trying to make with their backs."
+        },
+        {
+          "do": "Put the price list, with the cheaper pass, at the waiting point.",
+          "why": "People can read it before their turn and need not ask aloud."
+        },
+        {
+          "do": "Test it at the busiest hour.",
+          "why": "When the line grows, people push forward. The mark must work then, too."
+        }
+      ],
+      "result": "You advise against the wider window. The counter fitted the body, but the distance between strangers did not fit the situation. After a month, ask the manager whether more families buy the pass."
+    },
+    "checkQuestionIds": [
+      "PR-6201",
+      "PR-6202",
+      "PR-6203"
+    ],
+    "laterCheckIds": [
+      "PR-6204",
+      "PR-6205",
+      "PR-6206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.2)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.7)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating Adjustment Guide (p. 1)",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DOE-HDBK-1140-2001, Human Factors/Ergonomics Handbook for the Design for Ease of Maintenance, Part 3 (2001; glossary, Accessible, p. 215)",
+        "url": "https://www.energy.gov/documents/doe-hdbk-1140-2001part3pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 2. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

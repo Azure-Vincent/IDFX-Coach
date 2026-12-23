@@ -1,0 +1,550 @@
+[
+  {
+    "id": "PR-5401",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A designer has drawn four quick ideas for a market hall. Place the name of the basic arrangement under each sketch.",
+    "exhibit": {
+      "file": "exhibits/guided-pr24-check-names.svg",
+      "width": 700,
+      "height": 240,
+      "alt": "Four sketches, each with an empty space for a name. Sketch 1: four small groups of three rooms, joined by short paths. Sketch 2: rooms along both sides of one path that bends twice. Sketch 3: twenty-four equal units in four rows. Sketch 4: eight rooms around one square court.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Sketch 1",
+          "shape": {
+            "x": 30,
+            "y": 164,
+            "w": 138,
+            "h": 44
+          },
+          "rationale": "Four small groups, each made of rooms that sit close together."
+        },
+        {
+          "id": "2",
+          "label": "Sketch 2",
+          "shape": {
+            "x": 197,
+            "y": 164,
+            "w": 138,
+            "h": 44
+          },
+          "rationale": "Every room opens to the same single path."
+        },
+        {
+          "id": "3",
+          "label": "Sketch 3",
+          "shape": {
+            "x": 364,
+            "y": 164,
+            "w": 138,
+            "h": 44
+          },
+          "rationale": "The same unit repeats in rows, in both directions."
+        },
+        {
+          "id": "4",
+          "label": "Sketch 4",
+          "shape": {
+            "x": 531,
+            "y": 164,
+            "w": 138,
+            "h": 44
+          },
+          "rationale": "All the rooms look toward one space in the middle."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "grid",
+          "label": "Grid"
+        },
+        {
+          "id": "cluster",
+          "label": "Clustered"
+        },
+        {
+          "id": "central",
+          "label": "Centralized"
+        },
+        {
+          "id": "linear",
+          "label": "Linear"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "linear": "2",
+        "central": "4",
+        "grid": "3",
+        "cluster": "1"
+      }
+    },
+    "explanation": "Look for what holds the rooms together. One path makes it linear. One center makes it centralized. A repeated unit in rows makes it a grid. Several small groups make it clustered.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Plan Arrangement",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5402",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "Five diagrams for a bathhouse hang on the wall. The owner asks, \"Remind me: WHY did we say that the steam room must be next to the laundry?\" Which diagram records the reason? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr24-check-board.svg",
+      "width": 700,
+      "height": 350,
+      "alt": "Five diagrams. Diagram A: loose shapes joined by thick and thin lines. Diagram B: three floors drawn as bars, one above the other, each divided into parts. Diagram C: a half grid of cells, each with a number and a small letter. Diagram D: boxes drawn to scale inside a floor outline with columns. Diagram E: six rooms around one round center.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Diagram A",
+          "shape": {
+            "x": 20,
+            "y": 20,
+            "w": 210,
+            "h": 150
+          },
+          "rationale": "Bubble diagram: it shows that two spaces are linked and how strongly. It does not write down the reason."
+        },
+        {
+          "id": "B",
+          "label": "Diagram B",
+          "shape": {
+            "x": 245,
+            "y": 20,
+            "w": 210,
+            "h": 150
+          },
+          "rationale": "Stacking diagram: it shows which floor each group is on."
+        },
+        {
+          "id": "C",
+          "label": "Diagram C",
+          "shape": {
+            "x": 470,
+            "y": 20,
+            "w": 210,
+            "h": 150
+          },
+          "rationale": "Adjacency matrix: each cell holds a rating and a letter that stands for the reason."
+        },
+        {
+          "id": "D",
+          "label": "Diagram D",
+          "shape": {
+            "x": 132,
+            "y": 185,
+            "w": 210,
+            "h": 150
+          },
+          "rationale": "Block diagram: it shows whether groups fit, to scale, around columns and walls."
+        },
+        {
+          "id": "E",
+          "label": "Diagram E",
+          "shape": {
+            "x": 358,
+            "y": 185,
+            "w": 210,
+            "h": 150
+          },
+          "rationale": "Sketch of the basic arrangement: it shows the main idea of the whole plan."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "The question is about the reason behind one pair. An adjacency matrix has a cell for each pair, with a rating and often a code for the reason. The bubble diagram shows the same link as a line, but the line does not say why.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5403",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "In the evenings, one supervisor looks after a hall where teenagers build robots. There are five work areas, and the supervisor must see all of them without walking around. Which basic arrangement suits this program best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Linear: five areas in a row along a corridor",
+        "rationale": "From any point in the row, the areas at the far ends are hard to see."
+      },
+      {
+        "id": "b",
+        "text": "Centralized: five areas around the supervisor's desk",
+        "rationale": "Right. One spot in the middle can look into every area."
+      },
+      {
+        "id": "c",
+        "text": "Clustered: five small groups, each with its own door",
+        "rationale": "Each group is on its own, so the supervisor would have to walk from door to door."
+      },
+      {
+        "id": "d",
+        "text": "Axial: two crossing corridors with areas at the ends",
+        "rationale": "The ends are the points farthest from one another, which makes watching them harder."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The program's strongest need is that one person sees five places from one spot. A center with the areas around it gives short, open views in every direction. Low dividers can keep the areas apart without blocking the view.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Plan Arrangement",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5404",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "Four sentences appear in a designer's notes for an immigration history center. Which one describes the parti?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"Visitors should feel the hope of an arrival.\"",
+        "rationale": "This is a goal for how the place should feel. It does not name an arrangement."
+      },
+      {
+        "id": "b",
+        "text": "\"The archive must be next to the reading room.\"",
+        "rationale": "This is one link between two spaces. It belongs in the matrix."
+      },
+      {
+        "id": "c",
+        "text": "\"The cafe needs 900 square feet on the first floor.\"",
+        "rationale": "This is an area and a floor. It belongs to the program and the stacking diagram."
+      },
+      {
+        "id": "d",
+        "text": "\"Two arms of rooms meet at one tall hall.\"",
+        "rationale": "Right. It names the main arrangement that everything else follows."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A parti is the basic arrangement of the whole plan, and you could draw it in ten seconds. Two arms that meet at a hall can be drawn. A feeling is a goal, not an arrangement. A rating belongs in the matrix, and an area belongs in the program or on a block.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA (GSA; parti of the main building)",
+        "url": "https://www.gsa.gov/real-estate/historic-preservation/explore-historic-buildings/find-a-building/all-historic-buildings/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5405",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "The brief for a hall where radio hobbyists trade old sets says: \"There are many equal tables. A trader may rent one table or join two or three neighbors, and this changes at every meeting. Visitors should be able to wander in any direction.\" Which sketch fits this brief best? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr24-later-arcade.svg",
+      "width": 700,
+      "height": 350,
+      "alt": "Four sketches. Sketch A: eight units around one square court. Sketch B: twenty-four equal units in four rows with paths between them. Sketch C: units along both sides of one path that bends twice. Sketch D: four small groups of units joined by short paths.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Sketch A",
+          "shape": {
+            "x": 20,
+            "y": 20,
+            "w": 325,
+            "h": 150
+          },
+          "rationale": "Everything turns around one center. Every place faces the court, so visitors cannot wander in any direction."
+        },
+        {
+          "id": "B",
+          "label": "Sketch B",
+          "shape": {
+            "x": 355,
+            "y": 20,
+            "w": 325,
+            "h": 150
+          },
+          "rationale": "Equal units repeat, neighbors can be joined, and paths run in both directions."
+        },
+        {
+          "id": "C",
+          "label": "Sketch C",
+          "shape": {
+            "x": 20,
+            "y": 180,
+            "w": 325,
+            "h": 150
+          },
+          "rationale": "Visitors can go only up and down one path. The brief wants them to wander."
+        },
+        {
+          "id": "D",
+          "label": "Sketch D",
+          "shape": {
+            "x": 355,
+            "y": 180,
+            "w": 325,
+            "h": 150
+          },
+          "rationale": "The groups suit rooms that belong together. Here every table is alike and changes hands."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Pick out what the brief repeats: equal units, units that join, and movement in every direction. A grid gives all three.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Plan Arrangement",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5406",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A cider museum will use two floors of an old barn. The uses and areas are approved. Place the four tasks in a sensible working order, so that each one uses the result of the one before.",
+    "exhibit": {
+      "file": "exhibits/guided-pr24-later-order.svg",
+      "width": 700,
+      "height": 284,
+      "alt": "Four empty steps, one below the other, numbered 1 to 4.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Step 1",
+          "shape": {
+            "x": 150,
+            "y": 22,
+            "w": 490,
+            "h": 44
+          },
+          "rationale": "You must know how close each pair should be before you can draw the links."
+        },
+        {
+          "id": "2",
+          "label": "Step 2",
+          "shape": {
+            "x": 150,
+            "y": 88,
+            "w": 490,
+            "h": 44
+          },
+          "rationale": "The lines come from the ratings, so this follows the matrix."
+        },
+        {
+          "id": "3",
+          "label": "Step 3",
+          "shape": {
+            "x": 150,
+            "y": 154,
+            "w": 490,
+            "h": 44
+          },
+          "rationale": "With links and areas known, decide the floor for each group before you plan any floor."
+        },
+        {
+          "id": "4",
+          "label": "Step 4",
+          "shape": {
+            "x": 150,
+            "y": 220,
+            "w": 490,
+            "h": 44
+          },
+          "rationale": "You can draw a floor to scale only when you know which groups are on it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "stack",
+          "label": "Assign the groups to the two floors"
+        },
+        {
+          "id": "rate",
+          "label": "Rate every pair of spaces"
+        },
+        {
+          "id": "block",
+          "label": "Draw each floor to scale as blocks"
+        },
+        {
+          "id": "bub",
+          "label": "Draw the links as bubbles"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rate": "1",
+        "bub": "2",
+        "stack": "3",
+        "block": "4"
+      }
+    },
+    "explanation": "Go from links to floors to true size. First rate the pairs, then draw the links as bubbles. Next, use links and areas to choose a floor for each group. Last, draw each floor to scale. In practice you may go back a step when something does not fit.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

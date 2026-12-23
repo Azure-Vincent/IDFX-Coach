@@ -1,0 +1,452 @@
+[
+  {
+    "id": "PR-6101",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A designer collects notes for a new lounge at a tram depot. What kind of evidence is each note? Place one label on each.",
+    "exhibit": {
+      "file": "exhibits/guided-pr31-check-evidence.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Four notes, each with an empty space for a label. Note 1: a driver tells you, \"We need more tables.\" Note 2: from 5 to 6 a.m. the tables were empty and the sofas full. Note 3: of the 60 drivers, 22 work nights and 14 are over 55. Note 4: three depots of the same size have two quiet rooms each.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Note 1",
+          "shape": {
+            "x": 62,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "This is a user's own statement. It shows what people want, or think they want."
+        },
+        {
+          "id": "2",
+          "label": "Note 2",
+          "shape": {
+            "x": 397,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "This was seen and counted. It shows behavior, but not yet the reason."
+        },
+        {
+          "id": "3",
+          "label": "Note 3",
+          "shape": {
+            "x": 62,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "These are facts about the group itself, taken from staff records."
+        },
+        {
+          "id": "4",
+          "label": "Note 4",
+          "shape": {
+            "x": 397,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "This compares the project with similar places."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "do",
+          "label": "What people do"
+        },
+        {
+          "id": "who",
+          "label": "Demographics"
+        },
+        {
+          "id": "bench",
+          "label": "Benchmark"
+        },
+        {
+          "id": "say",
+          "label": "What people say"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "say": "1",
+        "do": "2",
+        "who": "3",
+        "bench": "4"
+      }
+    },
+    "explanation": "Ask where the note comes from. A quotation is what people say. A count of what happened is what they do. Facts about the group, such as age and shift, are demographics. Figures from similar places are a benchmark. Each answers a different question, so a good program uses more than one kind.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview; Questionnaires; Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Benchmarking; Case Studies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Aquaponics Business Plan User Guide (2016; p. 8)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA WorkPlace Matters (p. 12)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6102",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A town is redesigning its office for civil weddings. You have interviewed the registrar, two clerks and the building manager. The program now covers desks, files and cleaning. Who should you learn about next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A third clerk, to confirm the number of files",
+        "rationale": "This adds detail to a part you already know well. A whole group is still missing."
+      },
+      {
+        "id": "b",
+        "text": "The mayor, who will pay for the new furniture",
+        "rationale": "The mayor decides about money. That does not show how the rooms are used."
+      },
+      {
+        "id": "c",
+        "text": "The couples and guests who come to the weddings",
+        "rationale": "Right. They are the main users, and nobody has asked or watched them."
+      },
+      {
+        "id": "d",
+        "text": "A furniture dealer, to learn what is in stock",
+        "rationale": "Products come later. First you need to know what they must do, and for whom."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Everyone you have met works there. The people the place exists for are missing. Couples and guests arrive in groups, wait, take photographs and leave. Some come with children, some with walkers. The staff can describe them, but it is better to watch a busy day and ask some couples as well.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview; Questionnaires; Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Checklist of Required Information",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, pp. B.2-B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6103",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "Volunteers at a wildlife hospital say that they eat in the break room at the far end of the building. On three visits, you see them eating in the treatment corridor. You ask why. They say that they must hear the animals, but that they are always in the way of the carts there. What should go into the program?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A break room beside the treatment rooms, with a window to them and a speaker that carries the sound",
+        "rationale": "Right. People can hear and see the animals, and they eat in a proper place, out of the way of the carts."
+      },
+      {
+        "id": "b",
+        "text": "A counter with stools in the treatment corridor, so that people can sit where they already eat",
+        "rationale": "They could hear the animals there, but they told you that they are in the way of the carts. A counter would keep them there."
+      },
+      {
+        "id": "c",
+        "text": "A larger break room in its present place, with more comfortable seats and a better kitchen",
+        "rationale": "Comfort was not the reason. From there, nobody can hear the animals."
+      },
+      {
+        "id": "d",
+        "text": "A clear sign in the corridor that asks people to eat in the break room",
+        "rationale": "It forbids the habit and leaves the need. The volunteers would still have to hear the animals."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "What people say and what they do differed, and the question brought out the reason. The volunteers do not want a corridor to eat in. They want to hear a sick animal while they eat, and they want to be out of the way of the carts. So the program needs a break room with a link to the treatment rooms. A counter in the corridor would keep them in the way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview; Questionnaires; Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA WorkPlace Matters (p. 12)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6104",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A ferry terminal wants bag lockers. Records show 900 passengers a day, and 30 percent of them come in the busiest hour. Three similar terminals each provide one locker for every 9 passengers in their busiest hour, and their users say that this works well. How many lockers should the first estimate have?",
+    "answer": {
+      "value": 30,
+      "unit": "lockers",
+      "rounding": "Enter a whole number of lockers.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Busiest hour: 900 x 0.30 = 270 passengers",
+      "Lockers: 270 ÷ 9 = 30"
+    ],
+    "explanation": "Use the benchmark on the same basis on which it was measured, which is the busiest hour. If you got 100, you used the whole day's passengers. The benchmark is worth more here because you know that users are content with it. Copying a figure from places with long lines would copy the lines too.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Benchmarking; Case Studies",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6105",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A town's science center wants to be useful to everyone who lives there. The chart compares where the town's people live with where the visitors come from. In which neighborhood should the designer talk to people FIRST, to learn what keeps people away? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr31-later-places.svg",
+      "width": 700,
+      "height": 345,
+      "alt": "A bar chart with two bars for each of four neighborhoods: share of the town, then share of visitors, in percent. Pair A, Riverside: 22 and 36. Pair B, Old Mill: 29 and 9. Pair C, Station: 30 and 35. Pair D, Hillcrest: 19 and 20.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Bar pair A, Riverside",
+          "shape": {
+            "x": 20,
+            "y": 48,
+            "w": 660,
+            "h": 66
+          },
+          "rationale": "People here visit more than their share: 36 percent of visitors, 22 percent of the town."
+        },
+        {
+          "id": "B",
+          "label": "Bar pair B, Old Mill",
+          "shape": {
+            "x": 20,
+            "y": 120,
+            "w": 660,
+            "h": 66
+          },
+          "rationale": "They are 29 percent of the town and only 9 percent of visitors. No other neighborhood is so far below its share."
+        },
+        {
+          "id": "C",
+          "label": "Bar pair C, Station",
+          "shape": {
+            "x": 20,
+            "y": 192,
+            "w": 660,
+            "h": 66
+          },
+          "rationale": "People here visit a little more than their share, so nothing seems to keep them away."
+        },
+        {
+          "id": "D",
+          "label": "Bar pair D, Hillcrest",
+          "shape": {
+            "x": 20,
+            "y": 264,
+            "w": 660,
+            "h": 66
+          },
+          "rationale": "The two bars are almost equal, so people here come as often as you would expect."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Compare the two bars in each row and look for the one place that is far below its share. Old Mill has 29 percent of the town's people and 9 percent of the visitors. The chart shows who is missing, but not why. It could be the bus line, the price or the opening hours. So talk to people who do NOT come.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Aquaponics Business Plan User Guide (2016; p. 8)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview; Questionnaires; Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Checklist of Required Information",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6106",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "The program for a vehicle inspection station lists test bays, an office and toilets. The staff say that nothing is missing. On your visit, you count about 12 owners who stand among the cars for 40 minutes. What does this mean for the program?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing, because the staff have confirmed that the list is complete.",
+        "rationale": "The staff know their own tasks best. The people who wait are not part of those tasks."
+      },
+      {
+        "id": "b",
+        "text": "Waiting is a use without a space, so raise it with the client and size it.",
+        "rationale": "Right. A visit showed an activity that the list and the interviews both missed."
+      },
+      {
+        "id": "c",
+        "text": "The test bays should grow, so that owners can stand there more easily.",
+        "rationale": "This gives floor to an accident of the present layout. Cars and visitors would still mix."
+      },
+      {
+        "id": "d",
+        "text": "The office should take the owners in, because it is already on the list.",
+        "rationale": "Perhaps, but the office was never sized for 12 more people. Look at the need first."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The staff think of the work with the cars, so they do not see the owners as a gap. Observation has found a use with no space. Now test it as you would any use: who waits, for how long, how many at the busiest time, and what the room must be close to. The client then decides with those facts.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview; Questionnaires; Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA WorkPlace Matters (p. 12)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

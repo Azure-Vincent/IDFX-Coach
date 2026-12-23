@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 376" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="376" fill="#fff"/>
+<rect x="16" y="16" width="216" height="318" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="124" y="42" text-anchor="middle" font-size="17" font-weight="600">Reach</text>
+<text x="124" y="62" text-anchor="middle" font-size="14">set by the shorter person</text>
+<rect x="242" y="16" width="216" height="318" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="350" y="42" text-anchor="middle" font-size="17" font-weight="600">Clear space</text>
+<text x="350" y="62" text-anchor="middle" font-size="14">set by the larger person</text>
+<rect x="468" y="16" width="216" height="318" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="576" y="42" text-anchor="middle" font-size="17" font-weight="600">Shared fit</text>
+<text x="576" y="62" text-anchor="middle" font-size="14">make it adjustable</text>
+<line x1="26" y1="290" x2="222" y2="290" stroke="#1d2624" stroke-width="2.5"/>
+<line x1="252" y1="290" x2="448" y2="290" stroke="#1d2624" stroke-width="2.5"/>
+<line x1="478" y1="290" x2="674" y2="290" stroke="#1d2624" stroke-width="2.5"/>
+<rect x="168" y="120" width="44" height="170" fill="#fff" stroke="#1d2624" stroke-width="1.8"/>
+<line x1="168" y1="162" x2="212" y2="162" stroke="#1d2624" stroke-width="2"/>
+<line x1="168" y1="205" x2="212" y2="205" stroke="#1d2624" stroke-width="2"/>
+<line x1="168" y1="248" x2="212" y2="248" stroke="#1d2624" stroke-width="2"/>
+<line x1="30" y1="120" x2="212" y2="120" stroke="#0f5c56" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="34" y="112" font-size="14" fill="#0f5c56">highest daily shelf</text>
+<circle cx="62" cy="126.375" r="12.375" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="45.0" y="140.75" width="34" height="73.5" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8" rx="6"/>
+<rect x="47.0" y="214.75" width="13.0" height="75.25" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="64" y="214.75" width="13.0" height="75.25" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<circle cx="118" cy="163.775" r="9.775" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="103.0" y="175.55" width="30" height="56.699999999999996" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8" rx="6"/>
+<rect x="105.0" y="231.95" width="11.0" height="58.05" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="120" y="231.95" width="11.0" height="58.05" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<line x1="130.0" y1="182.55" x2="166" y2="124" stroke="#1d2624" stroke-width="5"/>
+<rect x="262" y="96" width="16" height="194" fill="#7b8984" stroke="#1d2624" stroke-width="1"/>
+<rect x="424" y="96" width="16" height="194" fill="#7b8984" stroke="#1d2624" stroke-width="1"/>
+<circle cx="351" cy="135.725" r="11.725" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="322.0" y="149.45" width="58" height="69.3" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8" rx="6"/>
+<rect x="324.0" y="219.05" width="25.0" height="70.95" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="353" y="219.05" width="25.0" height="70.95" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="292" y="228" width="26" height="30" fill="#cfe5e1" stroke="#1d2624" stroke-width="1.8"/>
+<rect x="384" y="228" width="26" height="30" fill="#cfe5e1" stroke="#1d2624" stroke-width="1.8"/>
+<line x1="326" y1="170" x2="305" y2="228" stroke="#1d2624" stroke-width="4"/>
+<line x1="376" y1="170" x2="397" y2="228" stroke="#1d2624" stroke-width="4"/>
+<line x1="280" y1="108" x2="422" y2="108" stroke="#0f5c56" stroke-width="2"/>
+<line x1="280" y1="102" x2="280" y2="114" stroke="#0f5c56" stroke-width="2"/>
+<line x1="422" y1="102" x2="422" y2="114" stroke="#0f5c56" stroke-width="2"/>
+<text x="351" y="100" text-anchor="middle" font-size="14" fill="#0f5c56">width of the way</text>
+<rect x="590" y="196" width="82" height="10" fill="#1d2624" stroke="#1d2624" stroke-width="2"/>
+<rect x="660" y="206" width="8" height="84" fill="#7b8984" stroke="#1d2624" stroke-width="1"/>
+<text x="630" y="186" text-anchor="middle" font-size="14">fixed desk</text>
+<rect x="500" y="214" width="58" height="9" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<rect x="499" y="150" width="9" height="64" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<line x1="529" y1="223" x2="529" y2="280" stroke="#1d2624" stroke-width="4"/>
+<line x1="506" y1="284" x2="552" y2="284" stroke="#1d2624" stroke-width="5"/>
+<line x1="576" y1="228" x2="576" y2="274" stroke="#0f5c56" stroke-width="2.5"/>
+<polygon points="576,220 570,231 582,231" fill="#0f5c56"/><polygon points="576,282 570,271 582,271" fill="#0f5c56"/>
+<rect x="600" y="272" width="44" height="8" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="622" y="264" text-anchor="middle" font-size="14">footrest</text>
+<text x="530" y="140" text-anchor="middle" font-size="14">seat</text>
+<text x="20" y="358" font-size="14">The first two are fixed once, so design for the person with the most difficulty.</text>
+</svg>

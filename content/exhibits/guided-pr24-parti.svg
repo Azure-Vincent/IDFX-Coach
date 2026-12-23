@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 405" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="405" fill="#fff"/>
+<rect x="20" y="20" width="200" height="180" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<line x1="35" y1="87" x2="205" y2="87" stroke="#0f5c56" stroke-width="4"/>
+<rect x="39" y="46" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="73" y="46" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="107" y="46" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="141" y="46" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="175" y="46" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="39" y="96" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="73" y="96" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="107" y="96" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="141" y="96" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="175" y="96" width="26" height="32" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="120" y="166" text-anchor="middle" font-weight="600">Linear</text>
+<text x="120" y="187" text-anchor="middle" font-size="14">rooms along one path</text>
+<rect x="250" y="20" width="200" height="180" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<circle cx="350" cy="87" r="20" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<line x1="370.0" y1="87.0" x2="386.0" y2="87.0" stroke="#0f5c56" stroke-width="2"/>
+<rect x="392.0" y="77.0" width="28" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="360.0" y1="104.32050807568876" x2="368.0" y2="112.98076211353316" stroke="#0f5c56" stroke-width="2"/>
+<rect x="364.0" y="115.97114317029974" width="28" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="340.0" y1="104.32050807568878" x2="332.0" y2="112.98076211353316" stroke="#0f5c56" stroke-width="2"/>
+<rect x="308.0" y="115.97114317029974" width="28" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="330.0" y1="87.0" x2="314.0" y2="87.0" stroke="#0f5c56" stroke-width="2"/>
+<rect x="280.0" y="77.0" width="28" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="340.0" y1="69.67949192431124" x2="332.0" y2="61.01923788646685" stroke="#0f5c56" stroke-width="2"/>
+<rect x="308.0" y="38.028856829700274" width="28" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="360.0" y1="69.67949192431122" x2="368.0" y2="61.019237886466826" stroke="#0f5c56" stroke-width="2"/>
+<rect x="363.99999999999994" y="38.028856829700246" width="28" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="350" y="166" text-anchor="middle" font-weight="600">Centralized</text>
+<text x="350" y="187" text-anchor="middle" font-size="14">rooms around one center</text>
+<rect x="480" y="20" width="200" height="180" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="505" y="36" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="505" y="72" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="505" y="108" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="545" y="36" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="545" y="72" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="545" y="108" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="585" y="36" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="585" y="72" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="585" y="108" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="625" y="36" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="625" y="72" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="625" y="108" width="30" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="580" y="166" text-anchor="middle" font-weight="600">Grid</text>
+<text x="580" y="187" text-anchor="middle" font-size="14">equal units in rows</text>
+<rect x="135" y="210" width="200" height="180" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<rect x="158" y="228" width="26" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="186" y="232" width="20" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="162" y="250" width="22" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="254" y="224" width="26" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="282" y="228" width="20" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="258" y="246" width="22" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="202" y="284" width="26" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="230" y="288" width="20" height="26" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="206" y="306" width="22" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<line x1="206" y1="252" x2="254" y2="246" stroke="#0f5c56" stroke-width="2"/>
+<line x1="195" y1="270" x2="212" y2="286" stroke="#0f5c56" stroke-width="2"/>
+<line x1="268" y1="266" x2="246" y2="288" stroke="#0f5c56" stroke-width="2"/>
+<text x="235" y="356" text-anchor="middle" font-weight="600">Clustered</text>
+<text x="235" y="377" text-anchor="middle" font-size="14">small groups of rooms</text>
+<rect x="365" y="210" width="200" height="180" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<line x1="380" y1="277" x2="520" y2="277" stroke="#0f5c56" stroke-width="4"/>
+<line x1="450" y1="222" x2="450" y2="332" stroke="#0f5c56" stroke-width="4"/>
+<circle cx="535" cy="277" r="14" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<rect x="386" y="240" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="416" y="240" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="386" y="286" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="416" y="286" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="460" y="240" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="490" y="240" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="460" y="286" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<rect x="490" y="286" width="24" height="28" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="465" y="356" text-anchor="middle" font-weight="600">Axial</text>
+<text x="465" y="377" text-anchor="middle" font-size="14">main lines to a goal</text>
+</svg>

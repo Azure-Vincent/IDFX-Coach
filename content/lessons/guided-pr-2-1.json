@@ -1,0 +1,193 @@
+[
+  {
+    "id": "L-PR.2.1",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "title": "Build an adjacency matrix",
+    "minutes": 10,
+    "why": "A shop where neighbors swap used goods opens in a freshly designed space. The washing machines stand behind the thin wall of the coffee corner, and nobody there can hear a word. Each room is the right size. Nobody had asked which rooms belong together and which must stay apart.",
+    "bigIdea": "Before you arrange rooms, rate how close each pair needs to be, and write down why.",
+    "newTerms": [
+      "adjacency-matrix"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.1.1",
+        "reason": "It explains adjacency and why links are checked before design begins."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Seat the guests before the party",
+        "markdown": "When you plan a wedding dinner, you go through the guests in pairs. These two must sit together. Those two must not. Most pairs do not matter.\n\nAn [[adjacency-matrix]] does this for rooms. It is a grid that rates every pair of spaces: how close they need to be. Every pair gets a look, so none is forgotten."
+      },
+      {
+        "heading": "Set up the grid",
+        "markdown": "Write the spaces down the side and again across the top. Each pair meets in one cell. You need only half of the grid, because \"desk and store\" is the same pair as \"store and desk\".\n\nFive spaces make 5 x 4 ÷ 2 = 10 pairs. Ten spaces make 45. So with a large program, begin with departments and not with every closet."
+      },
+      {
+        "heading": "Give each pair a rating and a reason",
+        "markdown": "Four ratings are often enough:\n\n- **must** be next to each other\n- **should** be near\n- **no link** needed\n- **keep apart**\n\nThen write the reason. Three things move between spaces: people, things and information. Noise, smells, dirt or the need for privacy can push spaces apart.\n\nThe reason matters more than the rating. If staff in two rooms only send each other messages, a screen can do that, and the rooms may be far apart. A pair can also have two reasons that pull different ways. Record both."
+      },
+      {
+        "heading": "Keep \"must\" rare",
+        "markdown": "People tend to call every link important. But a plan cannot put everything next to everything. If most cells say \"must\", the matrix tells you nothing.\n\nSo test each one: what goes wrong if these two are apart? \"We are used to it\" is worth a talk, but it is not yet a \"must\"."
+      },
+      {
+        "heading": "Check it and read it",
+        "markdown": "Fill in the grid with the people who do the work, then ask the client to confirm it. Next, count. The space with the most \"must\" ratings is the hardest to place later, so place it first. Look for conflicts, too, such as a room that must be near two rooms that must stay apart."
+      }
+    ],
+    "picture": {
+      "caption": "The swap shop's matrix. No pair here is linked only by information. To read a pair, take one name on the left and the other at the top, and find where they meet. Each pair appears once, so half of the grid stays empty.",
+      "exhibit": {
+        "file": "exhibits/guided-pr21-swap-shop.svg",
+        "width": 700,
+        "height": 395,
+        "alt": "A grid that rates all ten pairs of five spaces. Front desk and sorting room: must be next to each other, because things are carried between them. Front desk and washing room: no link needed. Front desk and swap hall: must be next to each other, because people move between them. Front desk and coffee corner: should be near, because people move between them. Sorting room and washing room: must be next to each other, because things are carried between them. Sorting room and swap hall: should be near, because things are carried between them. Sorting room and coffee corner: no link needed. Washing room and swap hall: keep apart, because of noise. Washing room and coffee corner: keep apart, because of noise. Swap hall and coffee corner: should be near, because people move between them."
+      }
+    },
+    "example": {
+      "situation": "The swap shop has five spaces: front desk, sorting room, washing room, swap hall and coffee corner. The manager says, \"Everything should be close to everything.\" You have an hour with the staff. How do you turn that into something you can design from?",
+      "steps": [
+        {
+          "do": "List the ten pairs, and ask what moves between the two spaces.",
+          "why": "A question about work gets a better answer than \"How close should they be?\""
+        },
+        {
+          "do": "Rate the strong pairs. Bags go from desk to sorting, and clothes from sorting to washing, all day. Visitors go from the desk into the hall.",
+          "why": "Many trips a day are a good reason for \"must\". These are 3 pairs out of 10."
+        },
+        {
+          "do": "Mark what must be apart: the washing room from the hall and from the coffee corner.",
+          "why": "The machines are loud. This link is as important as the others, but in the other direction."
+        },
+        {
+          "do": "Rate the rest \"near\" or \"no link\". Two of them need no link at all.",
+          "why": "This leaves the plan free where it can be free."
+        },
+        {
+          "do": "Count the \"must\" ratings. The front desk and the sorting room have two each.",
+          "why": "They will shape the plan, so they are placed first."
+        }
+      ],
+      "result": "The staff agree on 3 pairs that must touch and 2 that must stay apart. You can now see a chain: washing room, sorting room, front desk, swap hall. The coffee corner goes at the hall's end of the chain, far from the machines. You send the matrix to the manager to confirm before you draw anything."
+    },
+    "tryIt": {
+      "problem": "A river rescue station has four spaces: radio room, gear store, boat bay and bunk room. The crew chief tells you:\n\n- \"Wet, heavy gear goes from the store into the boats, and seconds count.\"\n- \"The boat leader walks to the radio room for orders before a launch.\"\n- \"The radio operator talks all night while others sleep.\"\n- \"The operator checks the gear list on a screen.\"\n- \"Sleepers go to the gear store to dress when the alarm sounds.\"\n- \"Engines are tested in the bay at night, but sleepers must reach the boats fast.\"\n\nHow many pairs are there? Rate each one and give a reason. Which pair needs a talk with the chief?",
+      "hints": [
+        "With four spaces, count the pairs: each space meets three others, and every pair is counted twice.",
+        "For each sentence, find the two spaces. Then ask what moves between them, how often and how fast.",
+        "One pair has a reason to be close and a reason to be apart."
+      ],
+      "solution": [
+        "**Pairs:** 4 x 3 ÷ 2 = 6.",
+        "**Gear store and boat bay:** must. Heavy things are carried, and time matters.",
+        "**Radio room and boat bay:** near. One person walks over before each launch.",
+        "**Radio room and bunk room:** keep apart, because of the voices at night. **Radio room and gear store:** no link, because a screen carries the information.",
+        "**Gear store and bunk room:** near. Sleepers come to dress in a hurry.",
+        "**Boat bay and bunk room:** both. The route must be fast, and the engines' noise and exhaust must stay out of the bunk room."
+      ],
+      "answer": "There are six pairs. Gear store and boat bay is the one clear \"must\". Talk to the chief about the boat bay and the bunk room, and record both reasons. Ask how many seconds the way from bed to boat may take, and how often engines run at night. The answers decide which reason weighs more. Exhaust near a bunk room is also a safety question, so note it for the code official. If you rated one of the \"near\" pairs \"must\", that can be right too. Ask how fast that trip has to be."
+    },
+    "exam": {
+      "tested": "You may be asked to read a matrix, to rate a pair from a client's description, or to say which space to place first.",
+      "clues": [
+        "\"Many times a day\" or \"constantly\": a strong link.",
+        "\"By phone\" or \"on screen\": information moves, so the rooms may be apart.",
+        "\"Noise\", \"smell\" or \"privacy\": a reason to separate.",
+        "\"All of them are essential\": the ratings need to be sorted again."
+      ],
+      "trap": "Giving a strong rating because two groups like each other or have the same manager. Ask what moves between them.",
+      "memorize": "Pairs = spaces x (spaces - 1) ÷ 2. The three things that link spaces: people, things and information.",
+      "lookUp": "No code is needed. Read the key of the matrix first, because each one uses its own numbers, letters or symbols."
+    },
+    "takeaways": [
+      "Rate every pair, and write the reason beside the rating.",
+      "\"Keep apart\" is as useful as \"must be close\".",
+      "Few strong ratings make a useful matrix. Many make none."
+    ],
+    "simpler": "Imagine you are packing a kitchen into new cupboards.\n\nYou could start with the cupboards. Or you could first ask which things you use together. The kettle and the cups: always. The kettle and the cake tin: never. The bleach and the flour: keep them far apart.\n\nIf you say that everything must be beside the stove, you have not decided anything, because only a few things fit there.\n\nSo you go through the pairs one by one, and you give a reason each time. When you have finished, you know what goes beside the stove. You also know what can go anywhere, which is just as helpful.",
+    "another": {
+      "situation": "A company that makes food flavors has rated its spaces. \"Tasting room and kitchen\" is marked \"must be next to each other\", because dishes are carried over warm. During a visit you notice that tasters leave whenever something fries. They cannot judge a flavor while another smell is in the air. What do you do with the rating?",
+      "steps": [
+        {
+          "do": "Write the second reason in the same cell: smells spoil the tasting.",
+          "why": "The matrix had one true reason and missed another. Only a visit showed it."
+        },
+        {
+          "do": "Ask how often dishes are carried, and how fast. It is 8 times a day, within two minutes.",
+          "why": "This tells you what the link really needs: a short path, not a shared wall or an open hatch."
+        },
+        {
+          "do": "Change the rating from \"must be next to\" to \"near, with a separation\".",
+          "why": "This is \"near\" with a note, which allows a small room or lobby in between. You may add your own rating if the key explains it."
+        },
+        {
+          "do": "Write down what the link needs: a way of under two minutes, with two doors between.",
+          "why": "Leave the position open until there is a plan. More than one layout may meet this."
+        },
+        {
+          "do": "Ask the client to confirm the change.",
+          "why": "The first rating was agreed with the client, so the new one must be as well."
+        }
+      ],
+      "result": "The pair is now rated \"near, with a separation\", with two reasons. The plan can solve it in more than one way. If you had trusted the first rating, you would have placed the tasting room in the one spot where nobody could taste."
+    },
+    "checkQuestionIds": [
+      "PR-5101",
+      "PR-5102",
+      "PR-5103"
+    ],
+    "laterCheckIds": [
+      "PR-5104",
+      "PR-5105",
+      "PR-5106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; p. 15)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Checklist of Required Information",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the opening scene had the same place and mistake as a mock exam question. It has been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

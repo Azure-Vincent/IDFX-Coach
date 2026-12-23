@@ -1,0 +1,391 @@
+[
+  {
+    "id": "PR-6301",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A town hall is updating its program. Four people have needs that the old program ignored. Place the best change on each person.",
+    "exhibit": {
+      "file": "exhibits/guided-pr33-check-needs.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Four people, each with an empty space for a change. Visitor 1 reads lips to follow what the clerk says. Visitor 2 feels overwhelmed when the hall is crowded and loud. Employee 3 expresses milk for her baby during the workday. Visitor 4 does not fit between the arms of a standard chair.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Visitor 1",
+          "shape": {
+            "x": 46,
+            "y": 114,
+            "w": 272,
+            "h": 42
+          },
+          "rationale": "The face must be easy to see, so the light belongs on it and not behind it."
+        },
+        {
+          "id": "2",
+          "label": "Visitor 2",
+          "shape": {
+            "x": 381,
+            "y": 114,
+            "w": 272,
+            "h": 42
+          },
+          "rationale": "A calm place nearby gives this person a way to recover and then come back."
+        },
+        {
+          "id": "3",
+          "label": "Employee 3",
+          "shape": {
+            "x": 46,
+            "y": 284,
+            "w": 272,
+            "h": 42
+          },
+          "rationale": "This needs privacy and cleanliness. A toilet room is not a proper answer."
+        },
+        {
+          "id": "4",
+          "label": "Visitor 4",
+          "shape": {
+            "x": 381,
+            "y": 284,
+            "w": 272,
+            "h": 42
+          },
+          "rationale": "Seats of several widths, mixed together, serve this person without pointing anyone out."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "wide",
+          "label": "Wider seats among the others"
+        },
+        {
+          "id": "room",
+          "label": "Private room, not a toilet room"
+        },
+        {
+          "id": "light",
+          "label": "Light on the speaker's face"
+        },
+        {
+          "id": "quiet",
+          "label": "Quiet place off the hall"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "light": "1",
+        "quiet": "2",
+        "room": "3",
+        "wide": "4"
+      }
+    },
+    "explanation": "Each need points to a change that you can write into a program. Seeing a face is about light. Too much noise and crowding calls for a quiet place. Expressing milk needs a private, clean room that is not a toilet room. A wider body needs a wider seat, placed among the others.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.5, p. 28)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Customer Communications Toolkit, Face-to-Face Communication (quiet times or spaces; light behind you)",
+        "url": "https://universaldesign.ie/communications-digital/customer-communications-toolkit-a-universal-design-approach/customer-communications-toolkit-a-universal-design-approach-navigation/spoken-and-signed/face-to-face-communication",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Facilities Standards 2024 (section 3.4.6, Lactation Rooms, pp. 98-100)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 9, Universal Design: Bariatric Design",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-6302",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "At a travel clinic, patients with hearing aids miss half of the nurse's questions at the front desk. The desk stands between the street door and a coffee machine with a grinder. Which change deals best with the cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a second nurse at the same desk, so that each patient gets more time",
+        "rationale": "More time does not take the noise away. The patients would still miss the words."
+      },
+      {
+        "id": "b",
+        "text": "Make the desk deeper, so that more papers fit on it",
+        "rationale": "A deeper desk puts nurse and patient farther apart, which makes hearing harder."
+      },
+      {
+        "id": "c",
+        "text": "Move the desk to the quiet end of the hall, away from both",
+        "rationale": "Right. It lowers the background noise at the place where people must listen."
+      },
+      {
+        "id": "d",
+        "text": "Hang a sign that asks patients to speak more clearly",
+        "rationale": "The patients are not the cause. They are the ones who cannot hear."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The problem is noise in the background, not a quiet voice. Taking the desk away from the door and the grinder removes much of the noise. This helps every patient, and it keeps private answers from being shouted across the hall.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.9, p. 40)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Sound Matters (2011; pp. 11, 18)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Appendix A2, pp. 80-84)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-6303",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "At a clinic, older patients from one community tell you that they will not name an illness aloud where younger people can hear. Other patients say that they do not mind. What should go into the program?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A place at reception where any patient can speak without being heard",
+        "rationale": "Right. It serves the need in the main design, and nobody is singled out."
+      },
+      {
+        "id": "b",
+        "text": "A separate reception desk for older patients from that community",
+        "rationale": "It would single them out in front of everyone, and others may want privacy too."
+      },
+      {
+        "id": "c",
+        "text": "No change, because most of the patients say that they do not mind",
+        "rationale": "The others would keep silent about an illness, which a clinic cannot want."
+      },
+      {
+        "id": "d",
+        "text": "A sign at the desk that asks all patients to speak in a low voice",
+        "rationale": "Those who wait nearby could still hear, and people with hearing loss would miss more."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "You asked, and one group told you what it needs. Now ask whether the main design can serve that need for everyone. A place at reception where nobody overhears does this. Patients who do not mind lose nothing, and nobody has to explain which group they belong to.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Social and Cultural Influences",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 7, section 7.10, pp. 65-67)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-6304",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "The program for a trade fair has a new line: \"Quiet room, 150 square feet.\" It is meant for visitors who are overwhelmed by the noise and lights of the hall. Which words should be added to the line?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Same light and finishes as the hall, so that it feels like part of the fair",
+        "rationale": "The light of the hall is one of the things these visitors need to get away from."
+      },
+      {
+        "id": "b",
+        "text": "On the top floor, as far away from the crowded hall as the building allows",
+        "rationale": "It may be calm there, but a person who feels overwhelmed must reach it quickly."
+      },
+      {
+        "id": "c",
+        "text": "A large screen with the talks from the stage, so that nobody misses anything",
+        "rationale": "This brings sound, light and movement back into the one calm room."
+      },
+      {
+        "id": "d",
+        "text": "Low light, a short walk from the hall, not beside the stage or the food stalls",
+        "rationale": "Right. It names the quality of the room and its links, so the plan can be checked."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "An area alone does not make a room quiet. The program must also say what the room should be like and where it belongs. Low light is a quality. The short walk and the neighbors to avoid are links. Without these words, someone may later put the room behind the stage because it fits there.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.9, p. 40)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Customer Communications Toolkit, Face-to-Face Communication (quiet times or spaces; light behind you)",
+        "url": "https://universaldesign.ie/communications-digital/customer-communications-toolkit-a-universal-design-approach/customer-communications-toolkit-a-universal-design-approach-navigation/spoken-and-signed/face-to-face-communication",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-6305",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "At a county tax office, the main counter is noisy. The manager wants to build a separate counter in a back room for customers with hearing loss. What do you advise first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Build it, because a separate room at the back is the quietest answer.",
+        "rationale": "It may be quiet, but it sends some customers away from the rest before the main counter has been improved."
+      },
+      {
+        "id": "b",
+        "text": "Quiet the main counter first, then ask whether anyone needs another place.",
+        "rationale": "Right. The main design comes first. A separate place is added only if it is still needed."
+      },
+      {
+        "id": "c",
+        "text": "Build it, and put up a large sign that points to it from the main counter.",
+        "rationale": "More people would find the back room, but the noise at the main counter would stay."
+      },
+      {
+        "id": "d",
+        "text": "Leave the main counter as it is, and offer written forms instead.",
+        "rationale": "Forms help with some questions. People still need to talk with a clerk."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Start with the main design. Background noise makes speech hard to follow for many people, and above all for those with hearing loss. A quieter main counter may solve the problem for everyone. If some customers still cannot follow, add a separate place then, as a choice and not as the only way.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.9, p. 40)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Appendix A2, pp. 80-84)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 7, section 7.10, pp. 65-67)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-6306",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "After talks with its users, an airport staff center adds three rooms to its program, in net square feet: a quiet room of 110, a lactation room of 60 and a room for private talks of 130. For this project, circulation and interior walls add 30 percent of the net area. How many square feet of usable area do the three rooms add?",
+    "answer": {
+      "value": 390,
+      "unit": "sq ft",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Net area: 110 + 60 + 130 = 300",
+      "Circulation and walls: 300 x 0.30 = 90",
+      "Usable area: 300 + 90 = 390 sq ft"
+    ],
+    "explanation": "New needs become real only when they have floor area. The rooms are net areas, so their share of the paths and walls must be added: 300 x 1.30 = 390. If you got 300, you left out the way to the rooms. Take the 390 to the client now, together with the reason for each room, so that nobody cuts them later as extras.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Facilities Standards 2024 (section 3.4.6, Lactation Rooms, pp. 98-100)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

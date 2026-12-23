@@ -1,0 +1,450 @@
+[
+  {
+    "id": "PR-5301",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A camera repair company has rented the third and fourth floors of an office building. Its links between groups are agreed. The director asks, \"Which groups go on the third floor, and which on the fourth?\" Which drawing answers this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A block diagram that shows one floor to scale",
+        "rationale": "It shows how groups fit on one floor. It comes after you know which groups are on that floor."
+      },
+      {
+        "id": "b",
+        "text": "A stacking diagram that lists the groups on each floor",
+        "rationale": "Right. It assigns groups to floors and shows how they relate vertically."
+      },
+      {
+        "id": "c",
+        "text": "A bubble diagram with thick lines for strong links",
+        "rationale": "It shows which groups belong together, and the director has already agreed to that."
+      },
+      {
+        "id": "d",
+        "text": "A detailed furniture plan of the busiest group",
+        "rationale": "This is much too early. Nobody knows yet which floor the group is on."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The question is about floors, so you need the drawing that sorts groups by floor. A stacking diagram is usually settled before anyone plans a single floor in detail, because moving a group to another floor changes both plans at once.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5302",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A toy design company has a floor with 3,600 square feet of usable area. Three groups are already on it, with net areas of 1,200, 640 and 560 square feet. For all groups, add 25 percent of the net area for circulation. How many square feet of NET area can still go on this floor?",
+    "answer": {
+      "value": 480,
+      "unit": "sq ft",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Net area on the floor: 1,200 + 640 + 560 = 2,400",
+      "With circulation: 2,400 x 1.25 = 3,000",
+      "Free usable area: 3,600 - 3,000 = 600",
+      "Net area that fits: 600 ÷ 1.25 = 480 sq ft"
+    ],
+    "explanation": "Compare like with like. The floor is measured in usable area, so turn the groups into usable area first. At the end, turn the free 600 back into net area, because the new group needs aisles too. If you got 600, you stopped before that last step. If you got 1,200, you compared net groups with a usable floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; sections 5.5 and 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5303",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A greeting card company's artists and printers have the strongest link in the matrix. Together they need 5,200 square feet with circulation. The largest floor has 4,500. What should you do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave out the circulation for now, so that both groups fit on the largest floor.",
+        "rationale": "The aisles are still needed. The groups would fit on paper only."
+      },
+      {
+        "id": "b",
+        "text": "Put them on two floors and lower the rating in the matrix.",
+        "rationale": "The rating records how people work. It does not change because the floor is small."
+      },
+      {
+        "id": "c",
+        "text": "Reduce both groups by the same share until they fit.",
+        "rationale": "The areas have reasons, and nobody has questioned them. The link has not been studied yet."
+      },
+      {
+        "id": "d",
+        "text": "Find out which people in the two groups really need to be together.",
+        "rationale": "Right. Usually only part of each group carries the strong link, and that part may fit."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A rating for two whole groups often comes from a few people. Perhaps three artists check proofs at the press all day, and the others never do. Then those three go with the printers, and the rest can be upstairs. If everyone really is linked, you know that you need another building or a larger floor, and you can say why.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 33-34)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5304",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A bridge inspection agency has placed most of its groups on three floors. Three are left. Circulation is included in all the areas. Place each group on a floor.",
+    "exhibit": {
+      "file": "exhibits/guided-pr23-later-floors.svg",
+      "width": 700,
+      "height": 308,
+      "alt": "Three floors, one above the other, each with an empty space. Floor 3: 900 square feet free, staff only. Floor 2: 1,400 square feet free, staff only. Floor 1: 900 square feet free, visitors enter here.",
+      "targets": [
+        {
+          "id": "3",
+          "label": "Floor 3",
+          "shape": {
+            "x": 400,
+            "y": 37,
+            "w": 256,
+            "h": 46
+          },
+          "rationale": "The board room needs 550 square feet and has no visitors from the street. The visitor desk would fit here too, but visitors enter on Floor 1."
+        },
+        {
+          "id": "2",
+          "label": "Floor 2",
+          "shape": {
+            "x": 400,
+            "y": 121,
+            "w": 256,
+            "h": 46
+          },
+          "rationale": "Only this floor has room for the drafting team, which needs 1,300."
+        },
+        {
+          "id": "1",
+          "label": "Floor 1",
+          "shape": {
+            "x": 400,
+            "y": 205,
+            "w": 256,
+            "h": 46
+          },
+          "rationale": "The visitor desk needs 850 and serves people who come from the street."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "desk",
+          "label": "Visitor desk, 850 sq ft"
+        },
+        {
+          "id": "board",
+          "label": "Board room, 550 sq ft"
+        },
+        {
+          "id": "draft",
+          "label": "Drafting team, 1,300 sq ft"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "draft": "2",
+        "desk": "1",
+        "board": "3"
+      }
+    },
+    "explanation": "Begin with the largest group, because it has the fewest choices. The drafting team needs 1,300 square feet, and only Floor 2 has that much. The visitor desk would fit on Floor 3 as well as on Floor 1, so size does not decide. Visitors enter on Floor 1, and the desk belongs there. That leaves the board room for Floor 3.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5305",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A lampshade company's block diagram fits the floor, and every block has its right size. The needs of each group are written in its block. Which block is in a place that does not suit it? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr23-later-blocks.svg",
+      "width": 700,
+      "height": 362,
+      "alt": "A floor drawn as blocks, with windows along the top side, a street entrance on the left and a service door on the right. Block A, showroom, at the street entrance: customers come in here. Block B, design team, along the windows: needs daylight for color work. Block C, call room, in the lower middle, touching block D: needs quiet. Block D, packing, at the service door: loud machine, large boxes. Block E, sample store, in the lower left corner, between the showroom and the call room: quiet, no windows needed.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Block A, showroom",
+          "shape": {
+            "x": 44,
+            "y": 54,
+            "w": 252,
+            "h": 142
+          },
+          "rationale": "It is at the street entrance, where customers arrive."
+        },
+        {
+          "id": "B",
+          "label": "Block B, design team",
+          "shape": {
+            "x": 304,
+            "y": 54,
+            "w": 352,
+            "h": 112
+          },
+          "rationale": "It runs along the windows, as it should."
+        },
+        {
+          "id": "C",
+          "label": "Block C, call room",
+          "shape": {
+            "x": 304,
+            "y": 174,
+            "w": 152,
+            "h": 142
+          },
+          "rationale": "Calls need quiet, and the loud packing machine is on the other side of the wall."
+        },
+        {
+          "id": "D",
+          "label": "Block D, packing",
+          "shape": {
+            "x": 464,
+            "y": 174,
+            "w": 192,
+            "h": 142
+          },
+          "rationale": "It is beside the service door, which it needs for the boxes."
+        },
+        {
+          "id": "E",
+          "label": "Block E, sample store",
+          "shape": {
+            "x": 44,
+            "y": 204,
+            "w": 252,
+            "h": 112
+          },
+          "rationale": "It needs no window and disturbs nobody, so it is fine in the corner."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "C"
+    },
+    "explanation": "Go from block to block and compare the need with the neighbors and the edges. Only the call room has a problem, because it touches the packing machine. The sample store is quiet and needs no windows. If the two change places, the store separates the calls from the noise. Fit alone does not make a good block diagram.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 33-34)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Sound Matters (2011; p. 18)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-5306",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "An eyewear importer's program has a net area of 3,500 square feet. The new floor has a usable area of 3,500. The assistant's block diagram fills the floor from wall to wall without a gap and says \"It fits\". What do you tell the assistant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It fits, because the two areas are the same number.",
+        "rationale": "The number is the same, but it means two different things: net for the program and usable for the floor."
+      },
+      {
+        "id": "b",
+        "text": "It fits, once the blocks have been given better shapes.",
+        "rationale": "The shape of the blocks does not create floor for the aisles."
+      },
+      {
+        "id": "c",
+        "text": "It does not fit, because the blocks leave out aisles and walls.",
+        "rationale": "Right. The blocks were made from net areas, so the paths are missing."
+      },
+      {
+        "id": "d",
+        "text": "It does not fit, because every block must be drawn larger to leave room for furniture.",
+        "rationale": "The furniture stands inside the rooms, so the net area already holds it. The aisles between the rooms are missing."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "steps": [
+      "Program with circulation, using 30 percent as an example: 3,500 x 1.30 = 4,550 sq ft",
+      "Floor: 3,500 sq ft, which is 1,050 too few"
+    ],
+    "explanation": "Net area is only the inside of the rooms and workplaces. Blocks made from it leave no floor for aisles and walls. Add the circulation first, for example 30 percent: 3,500 x 1.30 = 4,550. Then the blocks show the truth, and the program does not fit this floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; sections 5.5 and 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

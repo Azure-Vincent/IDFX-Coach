@@ -1,0 +1,194 @@
+[
+  {
+    "id": "L-PR.2.2",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "title": "From matrix to bubbles",
+    "minutes": 10,
+    "why": "A client signs off a drawing of neat circles, one for each room. Months later the client is upset: \"The kitchen was the big circle in the sunny corner!\" Nobody had said what the circles meant. The client had approved a plan that the drawing never was.",
+    "bigIdea": "A bubble diagram shows which spaces belong together. It does not show their size, their shape or their place in the building.",
+    "newTerms": [
+      "bubble-diagram"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.2.1",
+        "reason": "It explains the matrix and its ratings. The bubbles are drawn from them."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A map of friendships",
+        "markdown": "Imagine drawing a group of friends as circles. Thick lines join close friends, and thin lines join people who sometimes meet. The drawing says a lot about the group and nothing about where anyone lives.\n\nA [[bubble-diagram]] does the same for spaces. Each space is a loose shape, and lines show the links. It holds the same facts as the [[adjacency-matrix]], but you can see the whole pattern at once."
+      },
+      {
+        "heading": "How to draw one",
+        "markdown": "- Find the space with the most \"must\" ratings and draw it in the middle.\n- Add the spaces that must be next to it, joined by thick lines.\n- Add the \"near\" pairs with thin lines, and mark the \"keep apart\" pairs in a third way.\n- Leave out the \"no link\" pairs. An empty space is information too.\n- Add arrows for what comes from outside, such as visitors and deliveries.\n- Write a key, because every office draws its lines in its own way."
+      },
+      {
+        "heading": "Move the bubbles until it reads well",
+        "markdown": "The first version is often a tangle. Move the bubbles, but keep the lines. Look for lines that cross. Two routes that cross on paper may become two routes that cross on the floor, such as dirty dishes and guests.\n\nTry several versions. If a crossing never goes away, you have found a real conflict, and it is early enough to deal with it."
+      },
+      {
+        "heading": "What it does not tell you",
+        "markdown": "A bubble at the top of the page is not a room on the north side. Two bubbles that touch are not two rooms with a shared wall. Walls, doors and corridors are not there yet.\n\nSome designers draw bubbles roughly to size when they move toward a plan. That is useful, but then the key must say so. Unless it does, read size as meaning nothing.\n\nYou arrange bubbles so that the links are easy to read. The arrangement is a hint for the plan, not a promise."
+      },
+      {
+        "heading": "Check it, then agree on it",
+        "markdown": "Go through the matrix pair by pair. Is each strong pair joined, and is there any line that nobody asked for? Then show the client, and say what the drawing means before you ask for approval."
+      }
+    ],
+    "picture": {
+      "caption": "The bubble diagram for the suit maker. The fitting room has the most strong links, so it was drawn first. The bubbles are the same size on purpose: the drawing is about links.",
+      "exhibit": {
+        "file": "exhibits/guided-pr22-suit-maker.svg",
+        "width": 700,
+        "height": 425,
+        "alt": "A bubble diagram of five spaces. Thick lines, meaning next to, join the fitting room to reception, to the riding test room and to the workshop. A thin line, meaning near, joins reception and the talk room. A zigzag line, meaning keep apart, runs between the workshop and the talk room. Customers enter at reception, and leather arrives at the workshop."
+      }
+    },
+    "example": {
+      "situation": "A company makes motorcycle suits to measure. The matrix says:\n\n- Reception and fitting room: next to each other\n- Fitting room and riding test room: next to each other\n- Fitting room and workshop: next to each other\n- Reception and talk room: near\n- Workshop and talk room: keep apart, because of the sewing machines\n\nThe owner wants a floor plan tomorrow. What do you draw first, and what do you say about it?",
+      "steps": [
+        {
+          "do": "Count the strong links. The fitting room has three, and no other space has more than one.",
+          "why": "Everything turns around the fitting room, so it goes in the middle."
+        },
+        {
+          "do": "Join reception, the riding test room and the workshop to it with thick lines.",
+          "why": "The three \"must\" links are now on the page, and none of them crosses another."
+        },
+        {
+          "do": "Join the talk room to reception with a thin line, and to the workshop with a zigzag for \"keep apart\".",
+          "why": "The drawing now shows both ratings clearly."
+        },
+        {
+          "do": "Add the arrows: customers arrive at reception, and leather arrives at the workshop.",
+          "why": "The two routes do not cross on the page. The plan must still keep them apart."
+        },
+        {
+          "do": "Check the drawing against the matrix. There are five ratings and five lines.",
+          "why": "Nothing is missing, and nothing has been added."
+        }
+      ],
+      "result": "You show the owner the diagram in the picture and say, \"This shows what belongs together. It does not show sizes or where the rooms will be.\" The owner agrees with the links. Next you can bring in the areas and the real floor."
+    },
+    "tryIt": {
+      "problem": "A scuba shop has confirmed these ratings:\n\n- Shop floor and gear store: next to each other\n- Gear store and rinse room: next to each other\n- Shop floor and classroom: near\n- Rinse room and repair room: near\n- Repair room and classroom: keep apart, because of noise\n\nCustomers come from the street. Class groups come straight from the parking lot to their lesson. Describe the bubble diagram: which space do you draw first, what is joined to what, and where do the two arrows go? The owner then says, \"Make the classroom bubble the biggest. It is our largest room.\" What do you answer?",
+      "hints": [
+        "Count the strong links of each space. One of them has two.",
+        "Follow the links outward from that space in both directions. What shape do you get?",
+        "Which rating is still missing from your drawing? How will a reader see it?"
+      ],
+      "solution": [
+        "**First bubble:** the gear store. It has two strong links, to the shop floor and to the rinse room.",
+        "**Lines:** thick lines from the gear store to the shop floor and to the rinse room. A thin line from the shop floor to the classroom, and one from the rinse room to the repair room.",
+        "**The result is a chain:** classroom, shop floor, gear store, rinse room, repair room. The noisy room and the quiet one come at the two ends. Mark them \"keep apart\" with a zigzag, because the distance on the page does not say it.",
+        "**Arrows:** customers to the shop floor, class groups to the classroom."
+      ],
+      "answer": "Draw the chain with the gear store in the middle. Tell the owner that this drawing shows links, not sizes, so all bubbles stay alike. The classroom's area is safe in the program and comes in with the next drawing."
+    },
+    "exam": {
+      "tested": "You may be asked to match a bubble diagram with a matrix or to explain a line. You may also be asked what the diagram can and cannot tell you.",
+      "clues": [
+        "\"Thicker\" or \"double\" lines: a stronger link. Check the key.",
+        "\"First step after the matrix\": the bubble diagram.",
+        "\"Crossing\" lines: move the bubbles before you draw rooms.",
+        "\"Scale\", \"area\" or \"walls\": this belongs to a later drawing."
+      ],
+      "trap": "Reading the diagram as a small floor plan. Position, size and touching edges mean nothing unless the key says so.",
+      "memorize": "What the diagram shows: links and how strong they are. What it leaves out: size, shape, walls and position.",
+      "lookUp": "Nothing to look up. Read the key first, then compare one line at a time."
+    },
+    "takeaways": [
+      "A bubble diagram shows links and how strong they are, not size or position.",
+      "Start with the space that has the most strong links, then move bubbles until few lines cross.",
+      "Check every line against the matrix before you show it to the client."
+    ],
+    "simpler": "Think of a subway map. It tells you which stations are connected and where you change trains. That is why it is so easy to use.\n\nIt does not tell you how far apart the stations are, and it bends the river to make things fit. Nobody complains, because everyone knows what kind of map it is.\n\nThe circles and lines for a new office are that kind of map. They tell you who is connected to whom. If someone tries to measure them with a ruler, stop and explain. The map for walking comes later, and it will look quite different, although the connections are the same.",
+    "another": {
+      "situation": "A labor arbitration office hears disputes between two teams. The matrix says that each team's room must be next to the hearing room. The two team rooms must be kept apart, because the teams plan in private. Both teams come from one entrance. In your first diagram, the two team rooms are side by side below the hearing room. What do you do?",
+      "steps": [
+        {
+          "do": "Test the diagram against each rating.",
+          "why": "Both strong links are there. But nothing marks the two team rooms as \"keep apart\", and side by side they look like a pair. A reader would miss that rating."
+        },
+        {
+          "do": "Move the bubbles and keep the lines: one team room to the left of the hearing room, one to the right.",
+          "why": "The hearing room now stands between them, which makes the rating easy to see. It is still not a floor plan."
+        },
+        {
+          "do": "Add a zigzag line between the two team rooms.",
+          "why": "Now the rating is on the page, wherever the bubbles are."
+        },
+        {
+          "do": "Follow each team from the entrance to its room.",
+          "why": "Both routes start at one door. The diagram cannot solve that, but it brings up the question."
+        }
+      ],
+      "result": "The second diagram shows every rating, and one open question: the shared entrance. You ask the client whether the teams can be given different arrival times or need a second door. It took you ten minutes to find this. On a finished plan it would have meant moving walls."
+    },
+    "checkQuestionIds": [
+      "PR-5201",
+      "PR-5202",
+      "PR-5203"
+    ],
+    "laterCheckIds": [
+      "PR-5204",
+      "PR-5205",
+      "PR-5206"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 5,
+      "accuracy": 5,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: the practice problem shared its situation and answer with mock exam questions. It has been changed, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

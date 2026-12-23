@@ -1,0 +1,517 @@
+[
+  {
+    "id": "PR-5101",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "This matrix rates the spaces of an accordion repair shop. Dust from the street would spoil fresh varnish in the finishing room. Which cell tells you how the finishing room and the loading door should relate? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr21-check-cell.svg",
+      "width": 700,
+      "height": 315,
+      "alt": "A matrix of five spaces. The rows, from the top, are counter, repair bench, finishing room and parts store. The columns, from the left, are repair bench, finishing room, parts store and loading door. Row 1 reads 2, 3, 3, 3. Row 2, from column 2, reads 1, 1, 3. Row 3, from column 3, reads 2, X. Row 4, column 4, reads 1. The key: 1 is next to each other, 2 is near, 3 is no link needed, X is keep apart.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Row 1, column 1",
+          "shape": {
+            "x": 170.0,
+            "y": 70,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Counter\" meets the column \"Repair bench\"."
+        },
+        {
+          "id": "B",
+          "label": "Row 1, column 2",
+          "shape": {
+            "x": 297.5,
+            "y": 70,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Counter\" meets the column \"Finishing room\"."
+        },
+        {
+          "id": "C",
+          "label": "Row 1, column 3",
+          "shape": {
+            "x": 425.0,
+            "y": 70,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Counter\" meets the column \"Parts store\"."
+        },
+        {
+          "id": "D",
+          "label": "Row 1, column 4",
+          "shape": {
+            "x": 552.5,
+            "y": 70,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Counter\" meets the column \"Loading door\"."
+        },
+        {
+          "id": "E",
+          "label": "Row 2, column 2",
+          "shape": {
+            "x": 297.5,
+            "y": 120,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Repair bench\" meets the column \"Finishing room\"."
+        },
+        {
+          "id": "F",
+          "label": "Row 2, column 3",
+          "shape": {
+            "x": 425.0,
+            "y": 120,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Repair bench\" meets the column \"Parts store\"."
+        },
+        {
+          "id": "G",
+          "label": "Row 2, column 4",
+          "shape": {
+            "x": 552.5,
+            "y": 120,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Repair bench\" meets the column \"Loading door\"."
+        },
+        {
+          "id": "H",
+          "label": "Row 3, column 3",
+          "shape": {
+            "x": 425.0,
+            "y": 170,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Finishing room\" meets the column \"Parts store\"."
+        },
+        {
+          "id": "I",
+          "label": "Row 3, column 4",
+          "shape": {
+            "x": 552.5,
+            "y": 170,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Finishing room\" meets the column \"Loading door\". It says X: keep these two apart."
+        },
+        {
+          "id": "J",
+          "label": "Row 4, column 4",
+          "shape": {
+            "x": 552.5,
+            "y": 220,
+            "w": 127.5,
+            "h": 50
+          },
+          "rationale": "This cell is where the row \"Parts store\" meets the column \"Loading door\"."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "I"
+    },
+    "explanation": "Find one name on the left and the other at the top. The row for the finishing room meets the column for the loading door in a cell marked X, which means keep them apart. Each pair appears once, so you may have to swap the two names to find it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5102",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "In a trophy shop, staff carry finished cups from the engraving room to the counter about 60 times a day. The engraving machine is loud, and clerks at the counter must hear customers. How should you record this pair in the matrix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep apart, with noise as the reason",
+        "rationale": "The noise is real, but this hides the 60 trips a day. The cups would travel a long way."
+      },
+      {
+        "id": "b",
+        "text": "No link needed, because the two reasons cancel out",
+        "rationale": "Both needs remain. Leaving them out means nobody will plan for them."
+      },
+      {
+        "id": "c",
+        "text": "Next to each other, with carrying as the reason",
+        "rationale": "The trips matter, but without the noise on record someone may leave the wall open."
+      },
+      {
+        "id": "d",
+        "text": "Close together, with carrying and noise both noted",
+        "rationale": "Right. The plan can now answer both: a short path and a barrier to sound."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "A pair can have two reasons that pull different ways, and the matrix should show both. The cups ask for a short path. The noise asks for separation. Written down together, they point to a good answer later, such as a wall with a pass-through between two neighboring rooms.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5103",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A seed testing laboratory has marked four pairs \"must be next to each other\". There is not enough room for all four. Which reason should you question FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two managers' offices: \"They have always been side by side.\"",
+        "rationale": "Right. This describes a habit. Ask what they do together before you give it the top rating."
+      },
+      {
+        "id": "b",
+        "text": "Oven and weighing bench: \"Trays must be weighed within a minute.\"",
+        "rationale": "The time limit is a real need, so distance would harm the work."
+      },
+      {
+        "id": "c",
+        "text": "Entrance and reception: \"Every visitor must sign in on arrival.\"",
+        "rationale": "People move between these two spaces all day, and signing in is required."
+      },
+      {
+        "id": "d",
+        "text": "Washing room and growing room: \"Wet trays are moved every ten minutes.\"",
+        "rationale": "Things are carried between them often, so a short path saves much effort."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Ask of each reason: what would go wrong if the two were farther apart? Trays would be weighed too late, wet trays would be carried a long way and visitors would get lost. For the two managers, nothing in the work is named. They are used to sitting together, which may still matter, but it is not yet a reason for a \"must\".",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5104",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A rabbit adoption lounge lets visitors sit with the animals. The designer has rated four pairs of spaces and now writes down WHY. Place the reason on each pair.",
+    "exhibit": {
+      "file": "exhibits/guided-pr21-later-pairs.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Four boxes, each with a pair of spaces and an empty space for a reason. Pair 1, counter and lounge: visitors sign in, then walk through. Pair 2, laundry and sleeping room: clean blankets go over every hour. Pair 3, counter and director's office: adoption papers are approved on a screen. Pair 4, workshop and sleeping room: the rabbits startle when the saw runs.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Pair 1, counter and lounge",
+          "shape": {
+            "x": 62,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "Visitors themselves move from one space to the other."
+        },
+        {
+          "id": "2",
+          "label": "Pair 2, laundry and sleeping room",
+          "shape": {
+            "x": 397,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "Something is carried, so the link is about things."
+        },
+        {
+          "id": "3",
+          "label": "Pair 3, counter and director's office",
+          "shape": {
+            "x": 62,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "Only information passes. A screen carries it, so nobody has to walk."
+        },
+        {
+          "id": "4",
+          "label": "Pair 4, workshop and sleeping room",
+          "shape": {
+            "x": 397,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "Sound disturbs the animals. This is a reason to keep the two apart."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "noise",
+          "label": "Noise"
+        },
+        {
+          "id": "people",
+          "label": "People"
+        },
+        {
+          "id": "info",
+          "label": "Information"
+        },
+        {
+          "id": "things",
+          "label": "Things"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "people": "1",
+        "things": "2",
+        "info": "3",
+        "noise": "4"
+      }
+    },
+    "explanation": "Ask what passes between the two spaces. Visitors walk, so the first link is about people. Blankets are carried, so the second is about things. Papers on a screen are information, and that pair may be far apart. The saw in the workshop sends only noise, which is a reason to keep two spaces apart.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5105",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "This matrix rates the spaces of a bicycle courier depot. You want to place FIRST the space with the most \"next to each other\" ratings. Which one is it? Select it below the matrix.",
+    "exhibit": {
+      "file": "exhibits/guided-pr21-later-most.svg",
+      "width": 700,
+      "height": 422,
+      "alt": "A matrix of five spaces, with the five names repeated below as buttons. Dispatch desk and bike room: 1. Dispatch desk and parcel room: 1. Dispatch desk and showers: 3. Dispatch desk and lounge: 2. Bike room and parcel room: 1. Bike room and showers: 1. Bike room and lounge: 3. Parcel room and showers: X. Parcel room and lounge: 3. Showers and lounge: 2. The key: 1 is next to each other, 2 is near, 3 is no link needed, X is keep apart.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Dispatch desk",
+          "shape": {
+            "x": 20,
+            "y": 350,
+            "w": 124,
+            "h": 58
+          },
+          "rationale": "This space has 2 of the strongest links. Another space has more."
+        },
+        {
+          "id": "B",
+          "label": "Bike room",
+          "shape": {
+            "x": 154,
+            "y": 350,
+            "w": 124,
+            "h": 58
+          },
+          "rationale": "This space has 3 of the strongest links. No other space has as many."
+        },
+        {
+          "id": "C",
+          "label": "Parcel room",
+          "shape": {
+            "x": 288,
+            "y": 350,
+            "w": 124,
+            "h": 58
+          },
+          "rationale": "This space has 2 of the strongest links. Another space has more."
+        },
+        {
+          "id": "D",
+          "label": "Showers",
+          "shape": {
+            "x": 422,
+            "y": 350,
+            "w": 124,
+            "h": 58
+          },
+          "rationale": "This space has one of the strongest links. Another space has more."
+        },
+        {
+          "id": "E",
+          "label": "Lounge",
+          "shape": {
+            "x": 556,
+            "y": 350,
+            "w": 124,
+            "h": 58
+          },
+          "rationale": "This space has none of the strongest links. Another space has more."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "explanation": "Count the 1s for each space, along its row and down its column. The bike room has three: with the dispatch desk, the parcel room and the showers. The dispatch desk and the parcel room have two each, the showers one and the lounge none. The space with the most strong links is the hardest to place later, so begin with it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5106",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "For a barber college, a teacher gives this reason for a link to the training salon: \"Used towels go to the laundry every hour.\" The approved program has no laundry, and its budget has little to spare. What should you do first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leave the comment out, because the matrix may show only approved spaces.",
+        "rationale": "Then the college finds out on opening day that wet towels have nowhere to go."
+      },
+      {
+        "id": "b",
+        "text": "Tell the client that the program lacks a laundry, and offer choices.",
+        "rationale": "Right. The gap affects area, links and cost, so it goes back to the client."
+      },
+      {
+        "id": "c",
+        "text": "Add a laundry beside the salon and rate the pair as strongly linked.",
+        "rationale": "The space may well be needed, but nobody has approved its area or its cost."
+      },
+      {
+        "id": "d",
+        "text": "Rate the salon and the store room instead, since towels could go there.",
+        "rationale": "This hides the gap. A store room is not planned for washing or for damp towels."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Rating links often shows a space that the list forgot. The laundry needs floor area and money, and it may need to be near the salon. That changes the program, so the client decides. A service that collects the towels is one of the choices to offer.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, pp. B.3-B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

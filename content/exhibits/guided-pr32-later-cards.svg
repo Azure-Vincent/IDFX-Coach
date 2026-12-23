@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="360" fill="#fff"/>
+<rect x="20" y="20" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="182" y="48" text-anchor="middle" font-size="16" font-weight="600">Note 1</text>
+<text x="182" y="74" text-anchor="middle">The crew's hip widths and</text>
+<text x="182" y="93" text-anchor="middle">arm reaches, in inches</text>
+<rect x="62" y="114" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="355" y="20" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="517" y="48" text-anchor="middle" font-size="16" font-weight="600">Note 2</text>
+<text x="517" y="74" text-anchor="middle">The chart desk tilts and rises,</text>
+<text x="517" y="93" text-anchor="middle">so that necks stop hurting.</text>
+<rect x="397" y="114" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="190" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="182" y="218" text-anchor="middle" font-size="16" font-weight="600">Note 3</text>
+<text x="182" y="244" text-anchor="middle">Each sailor wants one shelf and</text>
+<text x="182" y="263" text-anchor="middle">hook that nobody else touches.</text>
+<rect x="62" y="284" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="355" y="190" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="517" y="218" text-anchor="middle" font-size="16" font-weight="600">Note 4</text>
+<text x="517" y="244" text-anchor="middle">Friends sit close at supper, but</text>
+<text x="517" y="263" text-anchor="middle">strangers leave a seat between them.</text>
+<rect x="397" y="284" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

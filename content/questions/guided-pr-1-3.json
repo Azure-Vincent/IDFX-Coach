@@ -1,0 +1,383 @@
+[
+  {
+    "id": "PR-4301",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A model-making firm needs a room for one large laser cutter. One person loads it a few times a day and leaves. What is the best basis for the size of this room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An office worker's allowance, because only one person uses it",
+        "rationale": "An allowance per worker describes a desk and a chair. It says nothing about a large machine."
+      },
+      {
+        "id": "b",
+        "text": "The cutter and the clear floor it needs around it",
+        "rationale": "Right. The object sets the size, together with the space to load, use and repair it."
+      },
+      {
+        "id": "c",
+        "text": "The code's occupant load factor for the space",
+        "rationale": "That number counts people for the exits. It does not tell you whether a machine fits."
+      },
+      {
+        "id": "d",
+        "text": "A fixed share of the firm's total floor area",
+        "rationale": "A larger firm does not make the cutter larger. The share would fit only by luck."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Ask what fills the room. Here it is a machine, so begin with its size and the clear floor it needs for loading, use and repair. The number of people hardly matters, because one person visits for a few minutes.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4302",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A carnival club is planning a workshop where volunteers make costumes. The designer measured the club's present workshop and uses these allowances, each with its chair and working floor: 20 square feet for a place at a folding table, 45 for a sewing machine and 70 for a cutting table. The plan is for 14 table places, 3 sewing machines and 2 cutting tables. How many square feet do they need, before any path through the room?",
+    "answer": {
+      "value": 555,
+      "unit": "sq ft",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Table places: 14 x 20 = 280",
+      "Sewing machines: 3 x 45 = 135",
+      "Cutting tables: 2 x 70 = 140",
+      "Total: 280 + 135 + 140 = 555 sq ft"
+    ],
+    "explanation": "Each kind of place has its own allowance, so multiply three times and then add. If you got 380, you used 20 square feet for all 19 places, and the machines and cutting tables would be too tight. The paths still have to be added. Test the total with a sketch.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4303",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A boat club rents out a room where members build wooden kayaks. One kayak on its stands, with the floor needed to walk and work around it, takes a clear space of 22 by 8 feet. The program says \"at least 176 square feet\". Four rooms without columns are free. Which one do you recommend?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The room of 14 by 14 feet, 196 square feet",
+        "rationale": "The area is enough, but neither side is 22 feet long."
+      },
+      {
+        "id": "b",
+        "text": "The room of 30 by 7 feet, 210 square feet",
+        "rationale": "It has the largest area and is long enough, but it is a foot too narrow to work around the boat."
+      },
+      {
+        "id": "c",
+        "text": "The room of 18 by 11 feet, 198 square feet",
+        "rationale": "It is wide enough, but four feet too short."
+      },
+      {
+        "id": "d",
+        "text": "The room of 24 by 8 feet, 192 square feet",
+        "rationale": "Right. It is the only room that is long enough and wide enough."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "steps": [
+      "Program: 22 x 8 = 176 sq ft",
+      "24 x 8 = 192 sq ft, long enough and wide enough",
+      "14 x 14 = 196, 18 x 11 = 198 and 30 x 7 = 210 sq ft, but each fails in length or width"
+    ],
+    "explanation": "All four rooms have more than 176 square feet, so the area alone does not choose. Compare the length and the width. Only 24 by 8 feet gives 22 feet one way and 8 feet the other. It has the smallest area of the four and is still the only one that works. Write \"clear space of 22 by 8 feet\" into the program.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Existing Conditions: size and shape of space",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4304",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A squash club needs a first estimate for four spaces. Place the best basis for the estimate on each space.",
+    "exhibit": {
+      "file": "exhibits/guided-pr13-later-basis.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Four boxes with an empty space each. Squash court: must match the size that the sport fixes. Coaching classroom: 24 people sit at small desks and face a board. Laundry room: two large washers, two dryers and space to load them. Kitchen: cooks for the dining room, and no equipment is chosen yet.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Squash court",
+          "shape": {
+            "x": 62,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "The activity has its own fixed size. The number of players or watchers does not change it."
+        },
+        {
+          "id": "2",
+          "label": "Coaching classroom",
+          "shape": {
+            "x": 397,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "A room for seated people is estimated with an allowance for each person."
+        },
+        {
+          "id": "3",
+          "label": "Laundry room",
+          "shape": {
+            "x": 62,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "The machines and the floor in front of them set the size."
+        },
+        {
+          "id": "4",
+          "label": "Kitchen",
+          "shape": {
+            "x": 397,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "Until equipment is chosen, a kitchen can be estimated from the dining room it serves."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "people",
+          "label": "People x allowance"
+        },
+        {
+          "id": "share",
+          "label": "Share of another room"
+        },
+        {
+          "id": "rule",
+          "label": "Rules of the activity"
+        },
+        {
+          "id": "object",
+          "label": "Size of the equipment"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "rule": "1",
+        "people": "2",
+        "object": "3",
+        "share": "4"
+      }
+    },
+    "explanation": "Look for what fixes the size. A sport fixes its own court. Seated people need an allowance each. Machines need their own footprint and working space. A kitchen can start as a share of its dining room, until the equipment is known.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4305",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A jigsaw puzzle cafe wants 40 seats at large tables. The owner has read that the 2021 IBC uses 15 square feet for each person at tables and chairs. \"So 600 square feet will do,\" says the owner. What is the best reply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That factor counts people for the exits. Size the room from the tables and the paths.",
+        "rationale": "Right. Two different questions need two different numbers."
+      },
+      {
+        "id": "b",
+        "text": "Agreed, because an area taken from the code is the safest one to plan with.",
+        "rationale": "The factor is about how many people could be there. At most it gives a rough minimum."
+      },
+      {
+        "id": "c",
+        "text": "Plan 1,200 square feet, because a cafe needs twice the area in the code.",
+        "rationale": "No source supports doubling. The tables and paths can be measured instead."
+      },
+      {
+        "id": "d",
+        "text": "Plan 600 square feet, and ask for a lower occupant load if the tables turn out not to fit.",
+        "rationale": "This turns the work round. The load follows from the room and its use."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The code's factor answers one question: how many people must the exits serve? It does not promise that large tables, chairs and paths will fit. Draw one table with its chairs and the way around it, and multiply. When the room has its real size, use the factor to find the occupant load, which may well be more than 40.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Loose tables and chairs: 15 square feet net for each person when counting occupants.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.5 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99-101",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4306",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A small private school's listed rooms add up to 5,940 square feet of net area. For a first estimate, the designer uses a published range for schools: net area is 60 to 66 percent of the total area the school occupies. What is the SMALLEST total area that fits this range?",
+    "answer": {
+      "value": 9000,
+      "unit": "sq ft",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "steps": [
+      "The rooms are a share of the total, so divide",
+      "With 66 percent: 5,940 ÷ 0.66 = 9,000 sq ft",
+      "With 60 percent: 5,940 ÷ 0.60 = 9,900 sq ft",
+      "The smallest total is 9,000 sq ft"
+    ],
+    "explanation": "The percentage is a share of the larger number, so divide. The higher share gives the smaller total, because less floor goes to paths and walls: 5,940 ÷ 0.66 = 9,000. The lower share gives the largest total: 5,940 ÷ 0.60 = 9,900. If you got about 3,920, you multiplied, and the school came out smaller than its own rooms. Look for 9,000 to 9,900 square feet, then test a real layout.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area (Table 23.1)",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 286" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="286" fill="#fff"/>
+<rect x="20" y="16" width="660" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="60" y="41" font-weight="600">Hook rail over the bench</text>
+<text x="60" y="62">Height set by the reach of the tallest student</text>
+<rect x="20" y="82" width="660" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="60" y="107" font-weight="600">Gap between the bench ends</text>
+<text x="60" y="128">Width set by the broadest student</text>
+<rect x="20" y="148" width="660" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="60" y="173" font-weight="600">Aisle behind the students</text>
+<text x="60" y="194">Width set by two large students with buckets</text>
+<rect x="20" y="214" width="660" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="60" y="239" font-weight="600">Lamp over the bench</text>
+<text x="60" y="260">Its arm moves up and down for each student</text>
+</svg>

@@ -1,0 +1,201 @@
+[
+  {
+    "id": "L-PR.1.1",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "title": "Test the program before you draw",
+    "minutes": 9,
+    "why": "A cargo-bike library, where neighbors borrow bikes to move heavy things, gives you a neat list of five rooms. You draw for two weeks. Then the director mentions the riding classes: 30 people, every Tuesday evening. No room on the list can hold them, so the drawings start again.",
+    "bigIdea": "Before you draw, check that the uses, the areas, the links between spaces and the budget all agree with one another.",
+    "newTerms": [
+      "programming",
+      "program-validation",
+      "adjacency"
+    ],
+    "prerequisites": [],
+    "explain": [
+      {
+        "heading": "A list is not yet a plan",
+        "markdown": "Before you pack for a trip, you compare the list with the trip. Is there anything for rain? Will it all fit in the bag?\n\nDesign works the same way. [[programming|Programming]] is the work of finding out what a project must do and provide. Its result is a written brief, called the **program**. It covers the goals, the spaces and their sizes, and the money.\n\nChecking that brief before you rely on it is called [[program-validation]]. A change on paper takes minutes. The same change on finished drawings can take weeks."
+      },
+      {
+        "heading": "Ask four questions",
+        "markdown": "- **Uses:** does every activity have a space, and does every space have a reason?\n- **Areas:** is each size based on something real, such as the number of people or the size of a machine? Does it allow for planned growth?\n- **Links:** which spaces must be close, and which must be apart? This need is called [[adjacency]].\n- **Budget:** can the money pay for the total?\n\nThe four depend on one another. If you add a use, you add area. If you add area, you add cost."
+      },
+      {
+        "heading": "Walk through one day",
+        "markdown": "A client often lists rooms from memory and forgets what feels ordinary. So follow one visitor, one worker and one delivery from door to door. At each stop ask what happens, how many people are there and what they carry. Look for spaces nobody mentioned, such as places to wait, store, clean and repair."
+      },
+      {
+        "heading": "Check the kind of use, too",
+        "markdown": "The building code sorts spaces by what people do there, how many there are and what hazards are present. This is the [[occupancy-classification]]. The lessons on building codes explain the groups.\n\nSo a new activity on the list can bring new requirements. A public hall for a crowd is not treated like a small office meeting room. List such uses early and ask the [[code-official]], the person who enforces the code, before the plan depends on them."
+      },
+      {
+        "heading": "Take the gaps back to the client",
+        "markdown": "When two parts of the program disagree, do not fix it quietly yourself. Show the gap, give two or three ways to close it, and say what each one costs. The client decides, and approves the corrected program before design begins."
+      }
+    ],
+    "example": {
+      "situation": "The bike library's list has five rooms: a lending counter, a bike store, a repair workshop, an office and a staff room. The rooms and the paths between them add up to 2,400 square feet, and the budget pays for 2,500. The director wants drawings next week. What do you do?",
+      "steps": [
+        {
+          "do": "Follow one borrowed bike through the day: lent, returned muddy, washed, brakes tested, put back.",
+          "why": "The route shows an activity with no space. Nobody listed a place to wash and test bikes."
+        },
+        {
+          "do": "Follow one visitor, on a normal day and on the busiest one.",
+          "why": "On Tuesdays, 30 people come for a riding class. The largest room, the workshop, holds 12."
+        },
+        {
+          "do": "Check the links. The list puts the bike store at the back, but bikes leave through the front.",
+          "why": "Staff would push bikes past waiting visitors all day. The store needs to be near the counter."
+        },
+        {
+          "do": "Note the class as a question for the code official.",
+          "why": "Gathering 30 people for a class is a different activity from lending bikes, so the code may treat it differently."
+        },
+        {
+          "do": "Compare the total with the money: 2,500 - 2,400 = 100 square feet left.",
+          "why": "A small washing place might fit in 100 square feet. A classroom for 30 will not."
+        }
+      ],
+      "result": "You do not start drawing. You send the director one page: two missing uses, one poor link and a budget with room for only one of the uses. You offer three choices: teach smaller classes in the workshop, hold classes in a borrowed hall, or raise the budget. You also ask for approval to use the 100 spare square feet as a washing place. Drawing starts when the director has chosen and approved the new program."
+    },
+    "tryIt": {
+      "problem": "A migraine treatment center gives you this program. Its budget covers 1,200 square feet in all, corridors included. The list has rooms only.\n\n- Reception and waiting: 300 square feet\n- Treatment room: 600 square feet, sized for 6 reclining chairs at 100 each\n- Staff room: 150 square feet\n- Supply room: 120 square feet, beside the front entrance\n\nThe manager describes a visit: \"People check in and have a private health interview. They are treated, then rest in a dim place for 15 minutes. Supplies come by truck to the back door. Next year we will have 10 chairs.\" Find one problem in each of the four parts: uses, areas, links and budget. What do you do next?",
+      "hints": [
+        "Follow one patient from the front door to the end of the visit. Does each stop have a space?",
+        "Compare the number of chairs behind the 600 square feet with what the manager says about next year.",
+        "Now follow a box of supplies from the truck. Then add up the list and compare it with the budget."
+      ],
+      "solution": [
+        "**Uses.** Two activities have no space: the private interview and the rest after treatment.",
+        "**Areas.** The treatment room is sized for 6 chairs. Ten chairs at 100 square feet each need 1,000, not 600.",
+        "**Links.** Supplies arrive at the back door, but the supply room is at the front. Boxes would cross the waiting area.",
+        "**Budget.** 300 + 600 + 150 + 120 = 1,170 sq ft. That leaves 30 square feet, before the missing rooms, the extra chairs and any corridor."
+      ],
+      "answer": "Do not draw yet. Show the manager the four problems together, because they affect one another. Offer choices, such as a larger budget, or 6 chairs now with a plan for 10 later. Get the new program approved first."
+    },
+    "exam": {
+      "tested": "You may be given a short program with notes from the client, and asked what is missing, what does not match, or what to do before design starts.",
+      "clues": [
+        "\"The client also mentions\": look for a use that is not on the list.",
+        "\"Next year\" or \"by the time we move\": check whether the areas allow for growth.",
+        "\"First\" or \"before design begins\": settle the gap before you draw.",
+        "\"Occasionally\" or \"once a month\": a rare use still needs a space and a code check."
+      ],
+      "trap": "Fixing the gap yourself. Cutting a room or adding one without asking looks helpful, but the decision belongs to the client.",
+      "memorize": "The four checks: uses, areas, links and budget. A new activity can also change how the code sorts the space.",
+      "lookUp": "Nothing to look up for the four checks. For the kind of use, turn to the occupancy chapter of the building code, Chapter 3 of the IBC (International Building Code)."
+    },
+    "takeaways": [
+      "Check uses, areas, links and budget against one another before you draw.",
+      "Walk through a normal day and the busiest day to find what the list forgot.",
+      "Show the client each gap with choices, and get the corrected program approved."
+    ],
+    "simpler": "Think of cooking for guests. You have a shopping list, a recipe and some money.\n\nBefore you go to the store, you check them against each other. Is everything in the recipe on the list? Is there enough for eight people, or only for four? Which things must stay apart in the bag, such as raw meat and fruit? Can you pay for it all?\n\nIf something does not match, you find out in your own kitchen, where it costs nothing. If you find out while the guests are at the door, it costs the whole evening.\n\nA room list deserves the same check. And when the money does not cover the menu, ask the host what to drop. Do not decide alone.",
+    "another": {
+      "situation": "A local history magazine is moving to a smaller office. The staff has checked every area on its program, and the total fits the budget. The office will hold 11 people at desks, a meeting table and an archive shelf. Is the program ready?",
+      "steps": [
+        {
+          "do": "Walk through an ordinary week. Every task has a place.",
+          "why": "The list was written by people who sat at their desks and thought of an ordinary week."
+        },
+        {
+          "do": "Ask which weeks are not ordinary.",
+          "why": "Four times a year, 3,000 printed copies arrive on a truck. Staff put them in envelopes for two weeks. No line on the list covers this."
+        },
+        {
+          "do": "Give the need a size. Ask to see the last delivery in the present office. The stacks and a packing table took 60 square feet.",
+          "why": "A measured need can be added to the list. \"Some extra space\" cannot."
+        },
+        {
+          "do": "Give the need a link: close to the door where deliveries come in.",
+          "why": "Otherwise boxes would cross the whole office."
+        },
+        {
+          "do": "Bring the publisher the gap with choices.",
+          "why": "The budget has no spare 60 square feet, so somebody must decide."
+        }
+      ],
+      "result": "You offer three choices: add the 60 square feet, rent storage nearby for those weeks, or have the printer mail the copies. The publisher asks the printer for a price. No sum on the list was wrong. It was the busy weeks that nobody had walked through."
+    },
+    "checkQuestionIds": [
+      "PR-4101",
+      "PR-4102",
+      "PR-4103"
+    ],
+    "laterCheckIds": [
+      "PR-4104",
+      "PR-4105",
+      "PR-4106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Programming: The Five-Step Process",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Checklist of Required Information",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; pp. 8, 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62-64",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "85-86",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

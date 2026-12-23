@@ -1,0 +1,421 @@
+[
+  {
+    "id": "PR-5201",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A firm that rents out cooking equipment looks at its first bubble diagram. The bubble for the wash room sits at the top right. The owner asks, \"Will the wash room be in the northeast corner?\" What do you answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, because each bubble is drawn where the room will be.",
+        "rationale": "That would make it a floor plan. The page is not the building."
+      },
+      {
+        "id": "b",
+        "text": "Yes, unless the matrix rates the wash room as less important than the rest.",
+        "rationale": "The rating shows how close two spaces should be. It does not choose a corner."
+      },
+      {
+        "id": "c",
+        "text": "Not necessarily. The lines matter here, not the place on the page.",
+        "rationale": "Right. The diagram shows links. Positions are chosen later."
+      },
+      {
+        "id": "d",
+        "text": "No, because the bubbles show only how large the rooms will be.",
+        "rationale": "A bubble diagram need not show size at all. The question was about position."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "A bubble diagram answers one question: how do the spaces relate? You may move every bubble around the page. As long as the lines stay the same, it is the same diagram. Places in the building are chosen later, when real sizes and the real floor come in.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; section 7, p. 22)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5202",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A kaleidoscope makers' club has confirmed the five ratings at the top. The bubble diagram below was made from them. Which rating is missing from the diagram? Select it in the list.",
+    "exhibit": {
+      "file": "exhibits/guided-pr22-check-lines.svg",
+      "width": 700,
+      "height": 506,
+      "alt": "A list of five ratings above a bubble diagram. Rating 1: workshop and glass cutting, next to. Rating 2: workshop and parts store, next to. Rating 3: workshop and meeting room, near. Rating 4: entrance and meeting room, near. Rating 5: glass cutting and meeting room, keep apart. The diagram has four lines: a thick line from workshop to glass cutting, a thick line from workshop to parts store, a thin line from entrance to meeting room, and a zigzag from glass cutting to meeting room. The key: thick means next to, thin means near, zigzag means keep apart.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Rating 1, workshop and glass cutting: next to",
+          "shape": {
+            "x": 20,
+            "y": 36,
+            "w": 660,
+            "h": 36
+          },
+          "rationale": "A thick line joins these two."
+        },
+        {
+          "id": "2",
+          "label": "Rating 2, workshop and parts store: next to",
+          "shape": {
+            "x": 20,
+            "y": 74,
+            "w": 660,
+            "h": 36
+          },
+          "rationale": "A thick line joins these two."
+        },
+        {
+          "id": "3",
+          "label": "Rating 3, workshop and meeting room: near",
+          "shape": {
+            "x": 20,
+            "y": 112,
+            "w": 660,
+            "h": 36
+          },
+          "rationale": "No line joins these two, although the club asked for \"near\"."
+        },
+        {
+          "id": "4",
+          "label": "Rating 4, entrance and meeting room: near",
+          "shape": {
+            "x": 20,
+            "y": 150,
+            "w": 660,
+            "h": 36
+          },
+          "rationale": "A thin line joins these two."
+        },
+        {
+          "id": "5",
+          "label": "Rating 5, glass cutting and meeting room: keep apart",
+          "shape": {
+            "x": 20,
+            "y": 188,
+            "w": 660,
+            "h": 36
+          },
+          "rationale": "A zigzag joins these two."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "3"
+    },
+    "explanation": "Take the ratings one at a time and look for the line that belongs to each. Four of the five are there. No line runs between the workshop and the meeting room, so the \"near\" rating got lost. The five bubbles are all joined to something, which makes the gap easy to miss. Only a check pair by pair finds it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5203",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A fossil laboratory lets the public watch its work. In the bubble diagram, the line for heavy crates crosses the line for visitors in the middle of the page. Every link is right. What should you try first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Draw the rooms now, and make the crossing wider than the corridors that lead to it.",
+        "rationale": "This accepts the problem before anyone has looked for a layout without it."
+      },
+      {
+        "id": "b",
+        "text": "Take out the weaker of the two lines, so that nothing crosses.",
+        "rationale": "The links were confirmed. Taking a line out does not stop the crates or the visitors."
+      },
+      {
+        "id": "c",
+        "text": "Make the two bubbles larger, so that the lines have more room.",
+        "rationale": "The size of a bubble does not change which routes cross."
+      },
+      {
+        "id": "d",
+        "text": "Move the bubbles and see whether the same links fit without a crossing.",
+        "rationale": "Right. It is quick, it keeps every link, and it may remove the problem."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Lines that cross on paper often become people and crates that cross on the floor. Moving bubbles costs nothing, and the links stay the same. If the crossing will not go away after several tries, you have learned something important. Then you can plan for it with a door, a schedule or a second floor.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5204",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "drag_place",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A herb farm has rated its spaces. Next to each other: drying room and packing, packing and cool store, cool store and shop. Near: shop and street entrance. Keep apart: drying room and shop. Place each space in its bubble.",
+    "exhibit": {
+      "file": "exhibits/guided-pr22-later-chain.svg",
+      "width": 700,
+      "height": 344,
+      "alt": "A bubble diagram with four empty bubbles and a box for the street entrance. A thin line, meaning near, joins the entrance to bubble 1. Thick lines, meaning next to, join bubble 1 to bubble 2, bubble 2 to bubble 3 and bubble 3 to bubble 4. A zigzag line, meaning keep apart, runs between bubble 4 and bubble 1.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Bubble 1",
+          "shape": {
+            "x": 160,
+            "y": 70,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "The thin line to the street entrance fits only the shop, which should be near it."
+        },
+        {
+          "id": "2",
+          "label": "Bubble 2",
+          "shape": {
+            "x": 490,
+            "y": 70,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "It is next to the shop on one side and packing on the other. Only the cool store has both links."
+        },
+        {
+          "id": "3",
+          "label": "Bubble 3",
+          "shape": {
+            "x": 490,
+            "y": 210,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "It is next to the cool store and the drying room. Only packing has both links."
+        },
+        {
+          "id": "4",
+          "label": "Bubble 4",
+          "shape": {
+            "x": 160,
+            "y": 210,
+            "w": 140,
+            "h": 40
+          },
+          "rationale": "It has one strong link, to packing, and must be kept apart from the shop. That is the drying room."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "pack",
+          "label": "Packing"
+        },
+        {
+          "id": "shop",
+          "label": "Shop"
+        },
+        {
+          "id": "dry",
+          "label": "Drying room"
+        },
+        {
+          "id": "cool",
+          "label": "Cool store"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "shop": "1",
+        "cool": "2",
+        "pack": "3",
+        "dry": "4"
+      }
+    },
+    "explanation": "Begin where only one answer is possible. The street entrance has one line, and only the shop belongs near it. Then follow the thick lines: shop, cool store, packing, drying room. The zigzag line between the last bubble and the shop confirms the result.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5205",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A batik studio is looking at its first bubble diagram. The client makes four comments. Which one should you act on in this drawing now?",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"The office bubble looks smaller than the dye room bubble.\"",
+        "rationale": "Bubble size does not stand for room size here. Areas come in with the next drawing."
+      },
+      {
+        "id": "b",
+        "text": "\"Wet cloth goes straight from the dye room to the drying room.\"",
+        "rationale": "Right. This is a link between two spaces, so check that it is drawn as a strong one."
+      },
+      {
+        "id": "c",
+        "text": "\"The dye room should get the two windows on the north side.\"",
+        "rationale": "This needs the real floor and its windows. Note it for the plan."
+      },
+      {
+        "id": "d",
+        "text": "\"The wall between the shop and the office should be made of glass.\"",
+        "rationale": "A material comes much later. Ask why, though: the reason may be a need to see each other."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "A bubble diagram is about which spaces relate and how strongly. Wet cloth going straight from dyeing to drying is exactly that kind of fact. Size, windows and wall materials are real wishes. Write them down for the next drawings, where they can be answered.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-5206",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A choir school's bubble diagram has a thick line, \"next to\", between the robe room and the office. The confirmed matrix says \"no link needed\" for this pair. The assistant who drew it says, \"It seemed handy.\" What should you do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Take the line out, unless the client gives a reason to change the rating.",
+        "rationale": "Right. The matrix comes first, and the drawing follows it."
+      },
+      {
+        "id": "b",
+        "text": "Keep the line, because rooms that are closer than needed do no harm.",
+        "rationale": "They can. Only a few rooms fit beside the office, and others may need the place."
+      },
+      {
+        "id": "c",
+        "text": "Make it a thin line, as a fair middle between the two versions.",
+        "rationale": "A compromise has no reason behind it. No one asked for \"near\" either."
+      },
+      {
+        "id": "d",
+        "text": "Change the matrix to \"next to\", so that both drawings agree.",
+        "rationale": "This makes the drawings match by changing the client's confirmed answer."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "The diagram should show what the matrix says, because the matrix holds the reasons and the client has confirmed it. An extra strong line is not harmless. It takes a place beside the office that another room may need. If there is a real reason, ask the client and change the matrix first.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

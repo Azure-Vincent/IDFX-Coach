@@ -1,0 +1,248 @@
+[
+  {
+    "id": "L-PR.3.3",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "title": "Plan for the senses and for difference",
+    "minutes": 10,
+    "why": "A school district opens a bright, open hall where families from many countries sign up their children. Grandparents cannot hear the clerks. Families of seven stand around seats for two. Parents answer private questions in front of strangers. Every room on the program was built, and the program was the problem.",
+    "bigIdea": "People hear, see and use the same room in different ways, so find those differences early and write them into the program.",
+    "newTerms": [
+      "cultural-context"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.3.1",
+        "reason": "It explains how to find out who the users are."
+      },
+      {
+        "lessonId": "L-PD.1.4",
+        "reason": "It explains universal design: one design that works for as many people as possible."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "One room, many experiences",
+        "markdown": "Think of a busy restaurant. You may enjoy the noise. The person beside you hears only a roar. Neither of you is wrong. A program that describes one kind of user leaves the others out."
+      },
+      {
+        "heading": "Plan for the senses",
+        "markdown": "- **Sound.** Background noise makes speech hard to follow, above all for people with hearing loss. Keep noisy rooms away from quiet ones, or put a lobby or store room between them. Soft surfaces absorb part of the sound.\n- **Light.** Some people follow speech by reading lips. So light the speaker's face, never set a window behind it, and keep the wall behind plain.\n- **Sight and touch.** Glare and weak contrast hide edges from people with low vision. A change of texture underfoot can mark a place.\n- **Too much at once.** Noise, light and crowds together can overwhelm some people, including some people with autism. Offer a quiet place that is easy to reach."
+      },
+      {
+        "heading": "Plan for culture, and ask",
+        "markdown": "The habits, beliefs and values that people share are their [[cultural-context]]. It affects how close they sit, how large a family group is, what is private and what a room means to them.\n\nFacts about a group tell you what to ask. They do not tell you what one person wants. So ask the people who will come. If many groups will share a room, let them change it."
+      },
+      {
+        "heading": "Plan for specific needs",
+        "markdown": "Some needs call for a space of their own. In federal buildings in the US, for example, people who express milk must have a private place (a lactation room) that is **not a bathroom**. Another federal law gives many nursing employees in other workplaces a similar right. Rules for visitors differ from place to place. Other needs call for a detail, such as wider seats mixed in among the standard ones, so that nobody is singled out.\n\nStart with [[universal-design]]: can the main design serve this person too? Add a separate space only when it cannot."
+      },
+      {
+        "heading": "Write it into the program",
+        "markdown": "Each need changes something in the program:\n\n- a new **space**, such as a quiet room\n- more **area**, such as wider seats\n- a **link**, such as \"keep apart from the kitchen\"\n- a **quality**, such as \"light on the clerk's face\".\n\nIf it stays in your notes, nobody will build it."
+      }
+    ],
+    "example": {
+      "situation": "The school district asks you to repair its enrollment hall. You watch for two days and talk with families through interpreters. You learn four things. Most families come in groups of 5 to 8. Older relatives miss what the clerks say, because the clerks sit in a dim corner beside the noisy entrance. Parents must talk about health and custody in the open. Some mothers nurse or express milk in the toilet room. What goes into the program?",
+      "steps": [
+        {
+          "do": "Families: write \"movable chairs, in groups of up to 8\" in place of rows for two.",
+          "why": "Group size is part of how these families live. Chairs that move suit a couple as well."
+        },
+        {
+          "do": "Clerks: write a quality and a link. \"Light on the faces. Desks away from the entrance.\"",
+          "why": "This treats both causes, light and noise. It helps every visitor, so no special desk is needed."
+        },
+        {
+          "do": "Private talk: add two small rooms that keep sound in, near the desks.",
+          "why": "No arrangement of chairs can make an open hall private. This need calls for a space."
+        },
+        {
+          "do": "Milk: add a small room with a lock, a chair, a counter and a sink.",
+          "why": "It must be private, and a toilet room is not a clean place for it."
+        },
+        {
+          "do": "Give each new room an area, add the circulation and check the budget.",
+          "why": "A need without square feet and money will disappear at the first cut."
+        }
+      ],
+      "result": "The program grows by three small rooms and changes two descriptions. You show the district each change beside the person it serves. The most useful change, moving and lighting the desks, takes almost no extra floor."
+    },
+    "tryIt": {
+      "problem": "A testing center gives professional exams to 40 people at a time. You note four facts:\n\n- Metal lockers slam in the corridor, on the other side of the exam room wall.\n- The desks have shiny white tops. Under the ceiling lights, some people cannot make out the edge of the paper.\n- Before the exam, staff check pockets and bags in the open lobby. Some people say that this shames them.\n- All chairs are the same narrow model with fixed arms.\n\nFor each fact, write what should change in the program. Say whether it is a space, more area, a link or a quality. Which fact needs more questions before you decide?",
+      "hints": [
+        "For the first fact, ask what should stand between the two spaces, or how far apart they should be.",
+        "For the second, ask which sense is in trouble, and what the shine and the white do to it.",
+        "For the third, think about who feels ashamed and why. Can you know that without asking?"
+      ],
+      "solution": [
+        "**Lockers:** a link. Keep them apart from the exam room, or put a store room between the two.",
+        "**Desks:** a quality. Dull tops without shine, in a middle tone, so that the edge of white paper shows without a harsh contrast.",
+        "**Checks:** probably a space. A small screened place for the check, close to the lobby.",
+        "**Chairs:** more area. Mix in wider seats and seats without arms, and allow the floor for them. You may also write it as a quality."
+      ],
+      "answer": "One fact changes a link, one a quality, one adds area, and one probably adds a space. Ask more about the checks. Privacy has different meanings for different people, so talk with candidates and staff before you choose a screen, a room or another way of checking."
+    },
+    "exam": {
+      "tested": "You may be given a user with a certain need and asked which change helps, or asked what to do when a program must serve several cultures.",
+      "clues": [
+        "\"Hearing aid\" or \"reads lips\": background noise, and light on the face.",
+        "\"Overwhelmed\" or \"overstimulated\": a quiet place.",
+        "\"Community\" or \"customs\": ask the people, do not assume.",
+        "\"Singled out\": build the answer into the main design."
+      ],
+      "trap": "Answering every need with a separate room at the back. It costs floor area and sends people away from everyone else, when one change to the main room may serve all.",
+      "memorize": "Four ways a need changes a program: a space, an area, a link or a quality. A lactation room is not a bathroom.",
+      "lookUp": "Legal minimums for access come from the accessibility rules. For the rest, look for the cause of the problem in the question."
+    },
+    "takeaways": [
+      "Ask how different people will hear, see and use the same room.",
+      "Facts about a group give you questions. Only the people can give you answers.",
+      "Turn each need into a space, an area, a link or a quality in the program."
+    ],
+    "simpler": "Imagine you are cooking for ten guests whom you have never met.\n\nYou could cook what you like and hope. Or you could call and ask. One cannot eat nuts. One always brings two children. One finds loud music painful. It takes five minutes, and it changes the menu, the number of chairs and the playlist.\n\nMost of these changes suit everyone. Nobody misses the nuts. Only now and then do you need something special for one guest.\n\nThe worst moment to find out is when they are at the table. A plan for a building works the same way. Ask before you cook, and write down the answers.",
+    "another": {
+      "situation": "A city gym has a wall of glass between the exercise floor and the lobby cafe. Few women from two nearby neighborhoods ever train there. The manager has read that \"their culture forbids exercise\" and wants to spend the money on something else. What do you do?",
+      "steps": [
+        {
+          "do": "Do not accept the sentence yet. Ask who said it, and about whom.",
+          "why": "It describes thousands of people in four words. It may be true of some of them, or of none."
+        },
+        {
+          "do": "Ask women from both neighborhoods, through groups that they trust.",
+          "why": "Many say that they would like to train, but not while strangers in the cafe look on."
+        },
+        {
+          "do": "Ask the people who use the cafe too. Newcomers like to watch a class before they join.",
+          "why": "The glass serves a real need. Closing it for good would only move the problem."
+        },
+        {
+          "do": "Write a quality: \"The glass can be covered completely, from the gym side.\"",
+          "why": "One wall now works in two ways. Nobody has to use a different gym."
+        },
+        {
+          "do": "Write a link: \"The way from the changing rooms to the exercise floor does not cross the lobby.\"",
+          "why": "A covered window is little help if people must first walk past the cafe."
+        }
+      ],
+      "result": "The program gains one quality and one link, and no new room. The gym also plans certain hours with the glass covered, open to everyone. The manager had a fact, that few women came, and had guessed the reason. Asking changed the project."
+    },
+    "checkQuestionIds": [
+      "PR-6301",
+      "PR-6302",
+      "PR-6303"
+    ],
+    "laterCheckIds": [
+      "PR-6304",
+      "PR-6305",
+      "PR-6306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Social and Cultural Influences",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 3, Contrast and Variety",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.5, p. 28)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (p. 21)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (pp. 14, 21, 25)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (section 4.9, p. 40)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, Booklet 4, Internal Environment and Services (Appendix A2, pp. 80-84)",
+        "url": "https://universaldesign.ie/uploads/publications/4-Internal-Environment-and-Services_2024-09-23-155441_mmxc.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Customer Communications Toolkit, Face-to-Face Communication (quiet times or spaces; light behind you)",
+        "url": "https://universaldesign.ie/communications-digital/customer-communications-toolkit-a-universal-design-approach/customer-communications-toolkit-a-universal-design-approach-navigation/spoken-and-signed/face-to-face-communication",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Facilities Standards 2024 (section 3.4.6, Lactation Rooms, pp. 98-100)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 9, Universal Design: Bariatric Design",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Sound Matters (2011; pp. 11, 18)",
+        "url": "https://www.gsa.gov/system/files/GSA_Sound_Matters_(Dec_2011)_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; p. 11)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Building for Everyone: A Universal Design Approach, complete series (Booklet 7, section 7.10, pp. 65-67)",
+        "url": "https://universaldesign.ie/uploads/publications/Entire-Series-Books-1_10.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: two examples gave away the answers of mock exam questions. They have been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

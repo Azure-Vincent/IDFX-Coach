@@ -1,0 +1,471 @@
+[
+  {
+    "id": "PR-6201",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A seed company is planning a packing room for staff of many different sizes. Which dimension should be set by the SHORTEST workers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The width of the aisle where two people pass",
+        "rationale": "The larger workers need the most room here. If they can pass, smaller ones can too."
+      },
+      {
+        "id": "b",
+        "text": "The height of the opening above a doorway",
+        "rationale": "The tallest workers would hit their heads first, so they set this height."
+      },
+      {
+        "id": "c",
+        "text": "The width of a seat that is fixed to the floor",
+        "rationale": "The broadest workers set this width. Smaller ones will fit as well."
+      },
+      {
+        "id": "d",
+        "text": "The height of the highest shelf in daily use",
+        "rationale": "Right. If the shortest workers can reach it, everyone can."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "Ask who would fail first. The shorter workers are the first who cannot reach a high shelf. If they can, the taller ones can as well. For openings and clear floor it is the other way round, because the larger people are the first who do not fit.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DOE-HDBK-1140-2001, Human Factors/Ergonomics Handbook for the Design for Ease of Maintenance, Part 3 (2001; glossary, Accessible, p. 215)",
+        "url": "https://www.energy.gov/documents/doe-hdbk-1140-2001part3pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6202",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A flower-arranging school teaches adults of all sizes at one long bench. The designer made four decisions. Which one will shut some students out? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr32-check-bench.svg",
+      "width": 700,
+      "height": 286,
+      "alt": "Four decisions. A, hook rail over the bench: height set by the reach of the tallest student. B, gap between the bench ends: width set by the broadest student. C, aisle behind the students: width set by two large students with buckets. D, lamp over the bench: its arm moves up and down for each student.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Decision A, hook rail over the bench",
+          "shape": {
+            "x": 20,
+            "y": 16,
+            "w": 660,
+            "h": 58
+          },
+          "rationale": "A shorter student cannot reach this rail. A reach must be set by the shorter people."
+        },
+        {
+          "id": "B",
+          "label": "Decision B, gap between the bench ends",
+          "shape": {
+            "x": 20,
+            "y": 82,
+            "w": 660,
+            "h": 58
+          },
+          "rationale": "This is a way through. If the broadest student fits, everyone does."
+        },
+        {
+          "id": "C",
+          "label": "Decision C, aisle behind the students",
+          "shape": {
+            "x": 20,
+            "y": 148,
+            "w": 660,
+            "h": 58
+          },
+          "rationale": "The largest pair with a load sets an aisle, so this is right."
+        },
+        {
+          "id": "D",
+          "label": "Decision D, lamp over the bench",
+          "shape": {
+            "x": 20,
+            "y": 214,
+            "w": 660,
+            "h": 58
+          },
+          "rationale": "Many people share the lamp, so it should adjust. This is right."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "A"
+    },
+    "explanation": "For each decision, ask who has the most difficulty. With the hook rail it is the short students, but the rail was set for the tallest one. Lower the rail to the reach of the shortest students. The gap and the aisle are set by the largest people, and the shared lamp adjusts.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DOE-HDBK-1140-2001, Human Factors/Ergonomics Handbook for the Design for Ease of Maintenance, Part 3 (2001; glossary, Accessible, p. 215)",
+        "url": "https://www.energy.gov/documents/doe-hdbk-1140-2001part3pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating Adjustment Guide (p. 1)",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6203",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A family history service helps people to read old letters. An adviser and a visitor sit at opposite ends of a 9-foot table and have to raise their voices. Behind each visitor, only a foot away, sits the visitor of the next table. People speak little and leave early. The floor area cannot grow. What should change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Longer tables, so that each pair has more room for its papers",
+        "rationale": "The pair would sit even farther apart, and the visitors behind would come no less close."
+      },
+      {
+        "id": "b",
+        "text": "Smaller tables, with the floor saved used to keep the pairs apart",
+        "rationale": "Right. It shortens the distance inside each pair and lengthens the distance between strangers."
+      },
+      {
+        "id": "c",
+        "text": "One large shared table, so that visitors can help one another",
+        "rationale": "Strangers would then sit side by side with private letters. That makes the crowding worse."
+      },
+      {
+        "id": "d",
+        "text": "Softer chairs at the same tables, so that people stay longer",
+        "rationale": "The chairs are not the problem. The distance between people is."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The distances are the wrong way round. Two people who read one letter together need to sit close. Strangers with private family stories need a gap between them. Smaller tables do both: they bring each pair together, and the floor they free can go between the tables.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.2)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6204",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "drag_place",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A designer has written four notes about the crew house of a tugboat company. Which idea does each note show? Place one term on each note.",
+    "exhibit": {
+      "file": "exhibits/guided-pr32-later-cards.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Four notes, each with an empty space for a term. Note 1: the crew's hip widths and arm reaches, in inches. Note 2: the chart desk tilts and rises, so that necks stop hurting. Note 3: each sailor wants one shelf and hook that nobody else touches. Note 4: friends sit close at supper, but strangers leave a seat between them.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Note 1",
+          "shape": {
+            "x": 62,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "These are measurements of the body, before anyone uses them."
+        },
+        {
+          "id": "2",
+          "label": "Note 2",
+          "shape": {
+            "x": 397,
+            "y": 114,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "The equipment is fitted to the people and their task."
+        },
+        {
+          "id": "3",
+          "label": "Note 3",
+          "shape": {
+            "x": 62,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "This is about claiming a place and controlling it."
+        },
+        {
+          "id": "4",
+          "label": "Note 4",
+          "shape": {
+            "x": 397,
+            "y": 284,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "This is about the distance between people, which depends on the situation."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "prox",
+          "label": "Proxemics"
+        },
+        {
+          "id": "anth",
+          "label": "Anthropometrics"
+        },
+        {
+          "id": "terr",
+          "label": "Territoriality"
+        },
+        {
+          "id": "ergo",
+          "label": "Ergonomics"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "anth": "1",
+        "ergo": "2",
+        "terr": "3",
+        "prox": "4"
+      }
+    },
+    "explanation": "Two terms are about the body. Anthropometrics are the measurements, and ergonomics uses them to fit the task and the equipment to people. Two are about the mind. Territoriality is about whose place it is. Proxemics is about how far apart people stay.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 1, Territoriality; Proxemics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; p. 2.2)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6205",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A cooking club measured how high each of its 40 members can reach. The designer worked out the average and put the pan hooks at exactly that height. What is wrong with this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nothing. The average is the fairest choice for a mixed group.",
+        "rationale": "It sounds fair, but it leaves out nearly everyone with a shorter reach than the middle."
+      },
+      {
+        "id": "b",
+        "text": "The hooks should be higher, at the reach of the tallest member.",
+        "rationale": "Then almost nobody else could reach them."
+      },
+      {
+        "id": "c",
+        "text": "About half of the members cannot reach that high.",
+        "rationale": "Right. A reach should suit the shortest, not the middle."
+      },
+      {
+        "id": "d",
+        "text": "Forty people are too few to measure for a decision like this.",
+        "rationale": "These are the very people who will use the hooks. The number of people is not the problem."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "An average lies in the middle, so about half of the people are below it. Those members could not reach the pans. A single height that everyone must reach should suit the person with the shortest reach. The list of measurements was useful. Only the wrong number was taken from it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DOE-HDBK-1140-2001, Human Factors/Ergonomics Handbook for the Design for Ease of Maintenance, Part 3 (2001; glossary, Accessible, p. 215)",
+        "url": "https://www.energy.gov/documents/doe-hdbk-1140-2001part3pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating Adjustment Guide (p. 1)",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-6206",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "Three nurses share one screen that is screwed to the wall. On a survey they call it \"fine\". On your visit, one stands on a box to read it, and another bends down to it. What do you put in the program?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The same screen with larger letters, because the nurses find it hard to read",
+        "rationale": "They can read it once their eyes are at the right height. The height is the problem."
+      },
+      {
+        "id": "b",
+        "text": "No change, because all three nurses said on the survey that it is fine",
+        "rationale": "What people do here says more than the survey. Two of the three have to help themselves."
+      },
+      {
+        "id": "c",
+        "text": "A screen on an arm that moves up and down over a wide range",
+        "rationale": "Right. Three people of different heights share it, so it must adjust to each."
+      },
+      {
+        "id": "d",
+        "text": "A fixed screen at the average eye height of the three nurses",
+        "rationale": "It might suit none of them. One nurse could still look up at it and another bend."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "People who repair their workplace with a box are showing you its fault, even when they call it fine. The box says that the screen is too high for one nurse. The bent back says that it is too low for another. No single height can suit both, so the screen must move.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Human Factors: Anthropometrics; Ergonomics",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA Ergonomic Seating Adjustment Guide (p. 1)",
+        "url": "https://www.gsa.gov/system/files/GSA_Ergonomic_Seat_Adjustment_Guide.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA WorkPlace Matters (p. 12)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

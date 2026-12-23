@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 345" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="345" fill="#fff"/>
+<text x="20" y="30" font-weight="600">Share of people, in percent</text>
+<rect x="300" y="16" width="22" height="16" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="330" y="30">living in the town</text>
+<rect x="490" y="16" width="22" height="16" fill="#0f5c56" stroke="#1d2624" stroke-width="1.5"/>
+<text x="520" y="30">visiting the center</text>
+<rect x="20" y="48" width="660" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="56" y="86" font-weight="600">Riverside</text>
+<rect x="180" y="57" width="264" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="452" y="73">22</text>
+<rect x="180" y="84" width="432" height="20" fill="#0f5c56" stroke="#1d2624" stroke-width="1.5"/>
+<text x="620" y="100">36</text>
+<rect x="20" y="120" width="660" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="56" y="158" font-weight="600">Old Mill</text>
+<rect x="180" y="129" width="348" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="536" y="145">29</text>
+<rect x="180" y="156" width="108" height="20" fill="#0f5c56" stroke="#1d2624" stroke-width="1.5"/>
+<text x="296" y="172">9</text>
+<rect x="20" y="192" width="660" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="56" y="230" font-weight="600">Station</text>
+<rect x="180" y="201" width="360" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="548" y="217">30</text>
+<rect x="180" y="228" width="420" height="20" fill="#0f5c56" stroke="#1d2624" stroke-width="1.5"/>
+<text x="608" y="244">35</text>
+<rect x="20" y="264" width="660" height="66" fill="#fff" stroke="#7b8984" stroke-width="1.5"/>
+<text x="56" y="302" font-weight="600">Hillcrest</text>
+<rect x="180" y="273" width="228" height="20" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="416" y="289">19</text>
+<rect x="180" y="300" width="240" height="20" fill="#0f5c56" stroke="#1d2624" stroke-width="1.5"/>
+<text x="428" y="316">20</text>
+</svg>

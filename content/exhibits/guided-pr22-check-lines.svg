@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 506" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="506" fill="#fff"/>
+<text x="20" y="26" font-weight="600">What the matrix says</text>
+<rect x="20" y="36" width="660" height="36" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="56" y="59">Workshop and glass cutting: next to</text>
+<rect x="20" y="74" width="660" height="36" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="56" y="97">Workshop and parts store: next to</text>
+<rect x="20" y="112" width="660" height="36" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="56" y="135">Workshop and meeting room: near</text>
+<rect x="20" y="150" width="660" height="36" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="56" y="173">Entrance and meeting room: near</text>
+<rect x="20" y="188" width="660" height="36" fill="#f4f6f5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="56" y="211">Glass cutting and meeting room: keep apart</text>
+<line x1="345" y1="300" x2="592" y2="410" stroke="#1d2624" stroke-width="6"/>
+<line x1="345" y1="300" x2="592" y2="275" stroke="#1d2624" stroke-width="6"/>
+<line x1="130" y1="275" x2="130" y2="410" stroke="#1d2624" stroke-width="2"/>
+<polyline points="214.0,418.0 224.5,424.0 245.5,412.0 266.5,424.0 287.5,412.0 308.5,424.0 329.5,412.0 350.5,424.0 371.5,412.0 392.5,424.0 413.5,412.0 434.5,424.0 455.5,412.0 476.5,424.0 497.5,412.0 508.0,418.0" fill="none" stroke="#1d2624" stroke-width="2"/>
+<ellipse cx="345" cy="300" rx="72" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="345" y="305" text-anchor="middle" font-weight="600">Workshop</text>
+<ellipse cx="592" cy="410" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="592" y="406" text-anchor="middle" font-weight="600">Glass</text>
+<text x="592" y="425" text-anchor="middle" font-weight="600">cutting</text>
+<ellipse cx="592" cy="275" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="592" y="280" text-anchor="middle" font-weight="600">Parts store</text>
+<ellipse cx="130" cy="410" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="130" y="406" text-anchor="middle" font-weight="600">Meeting</text>
+<text x="130" y="425" text-anchor="middle" font-weight="600">room</text>
+<ellipse cx="130" cy="275" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="130" y="280" text-anchor="middle" font-weight="600">Entrance</text>
+<line x1="20" y1="462" x2="680" y2="462" stroke="#7b8984" stroke-width="1"/>
+<line x1="30" y1="484" x2="80" y2="484" stroke="#1d2624" stroke-width="6"/>
+<text x="92" y="489">next to</text>
+<line x1="200" y1="484" x2="250" y2="484" stroke="#1d2624" stroke-width="2"/>
+<text x="262" y="489">near</text>
+<polyline points="350.0,484.0 355.0,490.0 365.0,478.0 375.0,490.0 385.0,478.0 395.0,490.0 405.0,478.0 410.0,484.0" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="422" y="489">keep apart</text>
+</svg>

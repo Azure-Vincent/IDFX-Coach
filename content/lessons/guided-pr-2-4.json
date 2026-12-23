@@ -1,0 +1,218 @@
+[
+  {
+    "id": "L-PR.2.4",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "title": "The parti, and choosing the right diagram",
+    "minutes": 10,
+    "why": "A designer spends a week on six different plans for the same office. The client likes none of them and cannot say why. All six were small changes to one long corridor, and the client's real question was never about corridors: \"Where do we all meet?\"",
+    "bigIdea": "Decide on the one basic arrangement of the whole plan early, and answer each question with the diagram made for it.",
+    "newTerms": [
+      "parti"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.2.3",
+        "reason": "It explains block and stacking diagrams. The two lessons before it explain the matrix and the bubbles."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "One main idea about the arrangement",
+        "markdown": "If a friend asks how a town is laid out, you might say, \"Two streets that cross at a square.\" You leave out every house, and yet your friend understands the town.\n\nDesigners call such a basic arrangement the [[parti]]. An inn that opened in 1951 shows it well. It joined a hotel and a motor inn, a place for people who travel by car. The center section had hotel rooms along indoor corridors. In the two wings, guests entered their rooms from outside, close to their parked cars. That one arrangement shaped how guests reached their rooms.\n\nThe parti is not the whole [[design-concept]]. The concept is the overall idea of how the design answers the client's need, such as \"every visitor can see where help is\". The parti is the arrangement that carries it, such as rooms on four sides of one open hall. Some books call a physical idea like this a design concept too."
+      },
+      {
+        "heading": "Five common arrangements",
+        "markdown": "- **Linear:** rooms along one path, like the cars of a train. Good for a fixed order.\n- **Centralized:** rooms around one center, like seats around a campfire. Good when everyone shares or watches one place. All attention goes to the center, so it must deserve it.\n- **Grid:** equal units in rows, like a parking lot. Good for many similar units that change. Rows can look alike, and people get lost.\n- **Clustered:** small groups of rooms, like tents at a campsite. Good for teams that work on their own. Large plans need a strong path or landmark.\n- **Axial:** one or more main lines, often ending at something special, like an avenue that leads to a monument. The line gives a clear direction. It needs something worth walking toward, or a main line that is special in itself. In a linear plan the path only links the rooms. In an axial plan the line itself leads your eye to a goal.\n\nAn open plan has few walls, but its furniture still follows one of these.\n\nTo choose, look for the strongest need in the program. Then sketch two or three arrangements and test each one against the links."
+      },
+      {
+        "heading": "Which diagram answers which question?",
+        "markdown": "- How close must two spaces be, and why? The [[adjacency-matrix|matrix]].\n- What does the whole pattern of links look like? The [[bubble-diagram|bubbles]].\n- Which floor is each group on? The [[stacking-diagram|stack]].\n- Does it fit this floor? The [[block-diagram|blocks]].\n- What is the main idea of the arrangement? The parti sketch."
+      },
+      {
+        "heading": "Do not draw them all by habit",
+        "markdown": "The usual order runs from links to floors to true size, and the parti sketch may come at any point along the way. Expect to go back when something does not fit. A small shop may need only bubbles and blocks. Before you draw, name the question you want to answer."
+      }
+    ],
+    "picture": {
+      "caption": "Five basic arrangements. Real projects often mix two of them, for example clusters around one center.",
+      "exhibit": {
+        "file": "exhibits/guided-pr24-parti.svg",
+        "width": 700,
+        "height": 405,
+        "alt": "Five small sketches. Linear: rooms along both sides of one path. Centralized: six rooms around one center. Grid: equal units in rows. Clustered: three small groups of rooms, linked by short paths. Axial: rooms along two main lines that cross, with a special space at the end of one line."
+      }
+    },
+    "example": {
+      "situation": "A business incubator is a place where new companies rent rooms and share costly equipment. This one will house six companies with three rooms each. All of them share one meeting place and one test lab. Companies move out when they grow, and new ones move in. The owner asks for \"something exciting\". Where do you start?",
+      "steps": [
+        {
+          "do": "Find the strongest needs in the program: six separate groups, one shared place, frequent change.",
+          "why": "\"Exciting\" is not a need that you can test. These three are."
+        },
+        {
+          "do": "Try a linear arrangement: 18 rooms along one corridor.",
+          "why": "It is easy to build. But companies become a row of doors, and the shared place is far away for some."
+        },
+        {
+          "do": "Try a grid of 18 equal rooms.",
+          "why": "It handles change well. But no company has a home of its own, and nothing brings people together."
+        },
+        {
+          "do": "Try clusters: six groups of three rooms around the shared place and the lab.",
+          "why": "Each company has its own corner, and every path leads to the center. One cluster can change without touching the others."
+        },
+        {
+          "do": "Check the choice against the matrix.",
+          "why": "The strong links are inside each company and between each company and the center. The sketch shows exactly these."
+        }
+      ],
+      "result": "You present one sketch, clusters around a shared center, and say which needs it answers. You also name its weak point: visitors can lose their way among many small groups, so each path to the center must be easy to see. The client can agree or object to something clear, before you spend a week on plans."
+    },
+    "tryIt": {
+      "problem": "Five small charities will share one new floor: tax help, job advice, language lessons, bicycle repair and a clothes bank. Every visitor first talks to one volunteer, who sends the visitor to the right charity. No visitor should have to walk through one charity to reach another. The floor is almost square.\n\n1. Which basic arrangement do you propose, and why?\n2. The job adviser asks, \"Will my group's area fit between the columns?\" Which diagram answers that?\n3. A donor asks, \"Why must bicycle repair be kept apart from language lessons?\" Which diagram answers that?",
+      "hints": [
+        "What does every visitor do first? What does that ask of the plan?",
+        "Compare the shape of the floor with the sketches in this lesson.",
+        "For each question that follows, ask what it is about: true size, a link, a floor or the reason for a link."
+      ],
+      "solution": [
+        "**1. Centralized.** Every visit starts at one place, the volunteer. With the five charities around that place, each one is a few steps away. The square floor suits it.",
+        "**Why not the others:** along one line, some visitors would pass four charities to reach the fifth. A grid or clusters would hide the volunteer among many parts.",
+        "**2. The block diagram.** It is drawn to scale inside the real outline, with the columns.",
+        "**3. The matrix.** It holds the rating of each pair and the reason for it."
+      ],
+      "answer": "Propose a centralized arrangement, with the volunteer in the middle. Use a block diagram for the job adviser and the matrix for the donor. No stacking diagram is needed, because there is only one floor."
+    },
+    "exam": {
+      "tested": "You may be shown sketches and asked to name the arrangement or to choose the one that suits a program. You may also be asked which diagram to make next.",
+      "clues": [
+        "\"Overall organization\" or \"basic scheme\": the parti.",
+        "\"In sequence\": linear. \"Shared by all\": centralized.",
+        "\"Repeated\", \"flexible units\" or \"modular\" (built from equal, repeating parts): grid.",
+        "\"Separate teams\" or \"neighborhoods\": clustered."
+      ],
+      "trap": "Mixing up concept and parti. The concept is the overall idea for solving the client's problem, and it can cover the plan, light, color and materials. The parti is only the basic arrangement of the plan.",
+      "memorize": "The five arrangements and what each is good for, and the question that each diagram answers.",
+      "lookUp": "Nothing to look up. Underline the strongest need in the question before you look at the sketches."
+    },
+    "takeaways": [
+      "The parti is the basic arrangement of the whole plan. You can draw it in seconds.",
+      "Choose the arrangement from the strongest need in the program.",
+      "Name the question first, and then pick the diagram that answers it."
+    ],
+    "simpler": "Think of how you might seat 30 people at a party.\n\nOne long table, a circle around the fire, rows of small tables, or little groups of chairs in the garden: each is a basic arrangement. You choose it before you think about plates or flowers. If there will be a speech, the circle works. If guests are to talk in small groups, the garden is better.\n\nOnce that is settled, other questions come up. Who should sit near whom? Will the tables fit in the tent? Each needs its own little drawing. You would not measure the tent to find out who gets along with whom.",
+    "another": {
+      "situation": "A bicycle tour company is planning an office and a guest lounge on two floors. At one meeting, three people argue over the same bubble diagram. The owner says, \"The lounge looks too small.\" The guide says, \"We can't have the repair bench upstairs.\" The accountant says, \"I never asked to sit next to the guides.\" What do you do?",
+      "steps": [
+        {
+          "do": "Sort the comments by question, not by person.",
+          "why": "They argue because one drawing cannot answer three different questions."
+        },
+        {
+          "do": "The owner's question is about size. Show a block diagram, to scale.",
+          "why": "In a bubble diagram, a small circle does not mean a small room."
+        },
+        {
+          "do": "The guide's question is about floors. Show a stacking diagram.",
+          "why": "It shows both floors at once, so everyone can see what would move if the bench came down."
+        },
+        {
+          "do": "The accountant's question is about a link and its reason. Open the matrix.",
+          "why": "The cell says \"next to, handing over cash daily\". Now there is a reason to confirm or change."
+        }
+      ],
+      "result": "You bring three small drawings to the next meeting. The lounge has its full area. The bench moves to the lower floor. The accountant explains that payments are now made by card, so the rating changes to \"no link\". Three arguments become three short answers."
+    },
+    "checkQuestionIds": [
+      "PR-5401",
+      "PR-5402",
+      "PR-5403"
+    ],
+    "laterCheckIds": [
+      "PR-5404",
+      "PR-5405",
+      "PR-5406"
+    ],
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "Federal Executive Institute, Charlottesville, VA (GSA; parti of the main building)",
+        "url": "https://www.gsa.gov/real-estate/historic-preservation/explore-historic-buildings/find-a-building/all-historic-buildings/federal-executive-institute-charlottesville-va",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Organization Concepts",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Plan Arrangement",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Circulation Patterns",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Design Concepts",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "L-PR.1.2",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "title": "From net to gross: the space a room list leaves out",
+    "minutes": 11,
+    "why": "A leatherwork school adds up its five rooms: 2,000 square feet. It finds a suite of exactly 2,000 and is ready to sign a five-year lease. Nobody has counted the corridor, the aisles or the thickness of the walls, so one of the five rooms will not fit.",
+    "bigIdea": "A list of rooms is always smaller than the space you need, because people must walk between the rooms and walls take up floor.",
+    "newTerms": [
+      "net-area",
+      "circulation-factor",
+      "usable-area",
+      "gross-area",
+      "building-efficiency"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.1.1",
+        "reason": "It explains what a program is, and why areas must agree with the budget."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "Rooms alone do not make a plan",
+        "markdown": "Lay out five playing cards so that a finger can reach each one without touching another. They take up more table than the cards themselves.\n\nRooms behave the same way. The space inside the listed rooms and workstations is the [[net-area]]. It leaves out the corridors and aisles, called **circulation**."
+      },
+      {
+        "heading": "Step 1: add the paths",
+        "markdown": "Early on there is no plan to measure, so you estimate. A [[circulation-factor]] is a percentage of the net area that you add for paths. The result is the [[usable-area]]: everything inside one tenant's own space.\n\n**Net area + circulation = usable area**\n\nWith 1,000 square feet of rooms and 30 percent, that is 1,000 + 300 = 1,300.\n\nNo single percentage suits every project. Two US government planning guides suggest 25 percent and 40 percent for offices, but they do not count the same things. Many small rooms need more than one large hall. Use the number you are given, and ask whether it covers interior walls too."
+      },
+      {
+        "heading": "Step 2: add the building",
+        "markdown": "A whole building also needs outside walls, stairs, elevators, shafts (upright spaces for pipes and ducts), machine rooms and often a shared lobby. With these you reach the [[gross-area]], measured to the outside of the outside walls. Outdoor areas, such as parking, are in none of the three.\n\nIn this lesson, [[building-efficiency]] is the share of the building that is usable. If it is 80 percent, **divide**: 1,300 ÷ 0.80 = 1,625 square feet. Some books use the net area instead, so read which area the percentage belongs to.\n\nA tenant who rents one suite plans with the usable area. A client who builds needs the gross area."
+      },
+      {
+        "heading": "Always ask \"percent of what?\"",
+        "markdown": "A circulation factor is a percentage of the **smaller** number, so you add it. Efficiency is a share of the **larger** number, so you divide by it. Mix them up and the area comes out wrong.\n\nWords vary too. Some books and owners say \"gross\" for a suite's total. Ask what a number includes."
+      },
+      {
+        "heading": "The building code uses the same words differently",
+        "markdown": "- **Gross:** the code's [[gross-floor-area]] stops at the **inside** face of the outside walls, and it leaves out closed shafts.\n- **Net:** the code's [[net-floor-area]] is only floor that people occupy. Closets, toilet rooms and machine rooms are left out, even if a client's room list counts them.\n\nSo never put a program area straight into a sum for the [[occupant-load]]. That is the code's count of the people the exits must serve, often found as floor area divided by a factor. Measure again, the code's way."
+      }
+    ],
+    "picture": {
+      "caption": "The same small project at three stages. Each stage keeps the one before it and adds more.",
+      "exhibit": {
+        "file": "exhibits/guided-pr12-three-areas.svg",
+        "width": 700,
+        "height": 365,
+        "alt": "Three bars, one below the other. The first bar is the rooms on the list, a net area of 1,000 square feet. The second bar adds 300 square feet for paths and interior walls, for a usable area of 1,300. The third bar adds 325 square feet for outside walls, shared lobby, stairs, elevators, shafts and machine rooms, for a gross area of 1,625."
+      }
+    },
+    "example": {
+      "situation": "The leatherwork school lists five rooms, in square feet: workshop 900, classroom 500, leather store 200, office 160 and reception 240. The designer suggests adding 30 percent for circulation and interior walls. Three suites are for rent, with usable areas of 2,000, 2,400 and 2,700 square feet. Which one do you recommend?",
+      "steps": [
+        {
+          "do": "Add the rooms: 900 + 500 + 200 + 160 + 240 = 2,000 sq ft.",
+          "why": "This is the net area. It is the starting point, not the size of the suite."
+        },
+        {
+          "do": "Find the circulation: 2,000 x 0.30 = 600 sq ft.",
+          "why": "The factor is a percentage of the net area. It also covers interior walls, because the designer said so."
+        },
+        {
+          "do": "Add the two: 2,000 + 600 = 2,600 sq ft of usable area.",
+          "why": "The school rents a suite, so the usable area is the number to compare."
+        },
+        {
+          "do": "Compare the suites: 2,000 and 2,400 are too small, and 2,700 has 100 to spare.",
+          "why": "The 2,400 suite looks safe if you forget the paths. It is 200 square feet short."
+        }
+      ],
+      "result": "You recommend the 2,700 square foot suite, and you test it with a quick sketch before the lease is signed. The factor is only an estimate. An awkward shape or a row of columns can still use up the 100 square feet to spare."
+    },
+    "tryIt": {
+      "problem": "A town will put up a small building for its seed library. The program lists a reading room of 600 square feet, a seed store of 300, a workroom of 420 and an office of 180. Allow 30 percent of the net area for circulation and interior walls. Usable area will be 75 percent of the building.\n\nThe town clerk suggests: \"Add 25 percent at the end for the rest of the building.\" How large should the building be? What is wrong with the clerk's method? And may you use the reading room's 600 square feet for the occupant load?",
+      "hints": [
+        "Work outward in order: rooms first, then paths, then the building.",
+        "Is 75 percent a share of the smaller number or of the larger one? That tells you whether to multiply or divide.",
+        "For the last question, ask whether the program and the code measure a room's net area in the same way."
+      ],
+      "solution": [
+        "**Net area:** 600 + 300 + 420 + 180 = 1,500 sq ft.",
+        "**Usable area:** 1,500 x 0.30 = 450, and 1,500 + 450 = 1,950 sq ft.",
+        "**Gross area:** 1,950 ÷ 0.75 = 2,600 sq ft. Check: 75 percent of 2,600 is 1,950.",
+        "**The clerk's method:** 1,950 x 1.25 = 2,437.5. That is about 160 square feet short, because the 25 percent belongs to the whole building, not to the usable area.",
+        "**Occupant load:** not without checking. If the 600 includes a closet, for example, the code's net floor area leaves it out."
+      ],
+      "answer": "The building needs a gross area of about 2,600 square feet. The clerk took the percentage of the wrong number. For the occupant load, measure the reading room the way the code does."
+    },
+    "exam": {
+      "tested": "You may be given a room list and a percentage and asked for the total area, or asked whether a program fits a suite. You may also need to notice what a given number leaves out.",
+      "clues": [
+        "\"Net\" or \"assignable\": rooms only, so something must be added.",
+        "\"Add 30 percent for circulation\": a percentage of the net area. Multiply.",
+        "\"Usable area is 80 percent of the building\": a share of the larger area. Divide.",
+        "\"Occupant load\": leave the program's areas and use the code's definitions."
+      ],
+      "trap": "Turning \"80 percent of the building\" into \"add 20 percent\". The answer looks reasonable and is always too small.",
+      "memorize": "The order net, usable, gross, and what each one adds. The code measures gross floor area to the inside of the outside walls.",
+      "lookUp": "The code's definitions of floor area, gross and net, are in Chapter 2 of the IBC (International Building Code), section 202. For circulation, use the percentage that the problem gives you, and check what it covers."
+    },
+    "takeaways": [
+      "A room list is net area. Add the paths and interior walls to get usable area.",
+      "Percent of the smaller number: multiply and add. Share of the larger number: divide.",
+      "Gross and net mean something different in the building code, so measure again for an occupant load."
+    ],
+    "simpler": "Think of a bookshelf. You own books that are 10 feet long when you line them up.\n\nYou cannot buy a shelf with exactly 10 feet inside. You need a little room to get a finger in and pull a book out. That spare room is like the corridors. Then the shelf itself has sides and a back, so it takes up more of the wall than the books and the gaps together. That is like the walls, stairs and shafts of a building.\n\nThree sizes, all correct: the books, the space inside the shelf, and the shelf on the wall. When someone tells you a size, ask which of the three they mean.",
+    "another": {
+      "situation": "A brass band wants to buy an old building with 6,000 square feet of gross area. A survey shows that 75 percent of it is usable. The band's rooms add up to 4,000 square feet of net area, and the designer allows 25 percent of net area for circulation and interior walls. Will the rooms fit?",
+      "steps": [
+        {
+          "do": "Start from the building this time: 6,000 x 0.75 = 4,500 sq ft of usable area.",
+          "why": "The building is fixed, so you work inward. Usable is a share of gross, so going down you multiply."
+        },
+        {
+          "do": "Take the paths out: 4,500 ÷ 1.25 = 3,600 sq ft of net area.",
+          "why": "Usable area is the rooms plus 25 percent of the rooms, which is 1.25 times the rooms. So you divide by 1.25."
+        },
+        {
+          "do": "Check it: 3,600 x 1.25 = 4,500.",
+          "why": "Working forward again shows a mistake at once. Taking 25 percent off 4,500 would give 3,375, which fails this check."
+        },
+        {
+          "do": "Compare: 4,000 - 3,600 = 400 sq ft too much.",
+          "why": "6,000 looked generous beside a list of 4,000. The rooms the building can really hold add up to 3,600."
+        }
+      ],
+      "result": "The rooms do not fit by about 400 square feet. Tell the band before it buys. It could share one room between two uses, take 400 square feet off the list, or look for a larger building."
+    },
+    "editionNote": "Sources do not agree on every area term. The GSA policy measures a building's gross area to the outside of its enclosing walls, and so does this lesson. The EPA manual has a gross measured area that leaves the outside walls out. The PPI manual calls the total for one tenant the gross area, where this lesson says usable area. In any problem, use the definition you are given. GSA compares usable area with gross area. The PPI manual's building efficiency compares net area with gross area. The Army guide's 25 percent includes general building circulation, while the EPA's 40 percent covers only the smaller aisles. The code definitions here are from the 2021 IBC, the edition the exam uses.",
+    "checkQuestionIds": [
+      "PR-4201",
+      "PR-4202",
+      "PR-4203"
+    ],
+    "laterCheckIds": [
+      "PR-4204",
+      "PR-4205",
+      "PR-4206"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "Gross floor area is measured inside the exterior walls, with nothing taken out for corridors, closets or interior walls. Net floor area is the area actually occupied.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-14",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.2.2, pp. 32-33; sections 5.5 and 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Gross Area, p. 16; Usable Area, p. 21)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA P100 Facilities Standards 2024 (section 1.8.2, p. 25)",
+        "url": "https://www.gsa.gov/system/files?file=P100+2024+Final+%281%29.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103-104",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 4. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

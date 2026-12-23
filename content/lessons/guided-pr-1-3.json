@@ -1,0 +1,209 @@
+[
+  {
+    "id": "L-PR.1.3",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "title": "Is that area realistic?",
+    "minutes": 10,
+    "why": "A subtitling company asks for a meeting room for 14 people and writes 120 square feet beside it. The number looks as firm as every other number on the page, so it goes into the plan. On moving day, half the chairs stay in the corridor.",
+    "bigIdea": "Test every area on the list against what fills the space, a published figure and a real place, and note the shape it needs.",
+    "newTerms": [
+      "benchmarking",
+      "efficiency-factor"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.1.2",
+        "reason": "It explains net area, usable area and when to divide by a percentage."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "A number needs a reason",
+        "markdown": "If a used car costs $900, you ask why so little. An area deserves the same question. It may come from careful study, from an old lease or from a guess."
+      },
+      {
+        "heading": "Find what sets the size",
+        "markdown": "Ask what fills the space.\n\n- **People:** multiply the number of people by an allowance for each.\n- **An object:** measure it, and add the floor needed to use and repair it.\n- **The activity itself:** a tennis court has a fixed size, whoever plays.\n\nSome spaces can also start as a share of another one, such as a kitchen from its dining room."
+      },
+      {
+        "heading": "Compare with real places and published figures",
+        "markdown": "Comparing a project with similar ones is called [[benchmarking]]. Measure the client's present space, or visit two or three similar places. Ask what they would change.\n\nPublished allowances are starting points, not rules. Each comes from a source with its own kind of building in mind.\n\n- **Classroom:** 15 to 20 square feet for each student (an interior design reference manual).\n- **Office:** 100 to 250 square feet for each worker, from an open desk to a private office (the same manual).\n- **Meeting room:** 150 to 400 square feet for 6 to 20 people (a US environmental agency's manual).\n- **Waiting area:** 16 square feet for a standard seat and 25 for a wheelchair space, before the paths (a US military clinic guide).\n\nThe building code's [[occupant-load-factor]] is a different kind of number. It counts people for the exits. The codes guidebook uses it for a first rough minimum, but it does not show that the furniture fits. So do not size a room from it alone."
+      },
+      {
+        "heading": "Area is not the whole story",
+        "markdown": "A room of 12 by 12 feet and one of 6 by 24 both have 144 square feet. A table for eight works only in the first. In the second, nobody can pass behind the chairs. So write three more facts beside the area:\n\n- **Shape:** the smallest clear length and width, such as 12 by 12 feet for that table.\n- **Height:** the clear height, such as for a tall machine.\n- **Paths:** any route that must cross the room, because nobody can work there."
+      },
+      {
+        "heading": "Test the total as well",
+        "markdown": "You can check the whole list with an [[efficiency-factor]]: the net area divided by all the area the tenant occupies. The same reference manual gives 0.75 to 0.80 for offices and 0.60 to 0.66 for schools. If an office's rooms add up to 3,000 square feet, expect about 3,000 ÷ 0.75 = 4,000 in all. With 0.80 it would be 3,750. A higher factor gives a smaller total.\n\nThis replaces the circulation factor. Use one or the other, never both. It is also not the building efficiency from the last lesson, which compares usable area with the whole building."
+      },
+      {
+        "heading": "An odd number is a question",
+        "markdown": "A result outside the range is not always wrong. Ask what makes this client different. Change the number only when you know the reason."
+      }
+    ],
+    "example": {
+      "situation": "The subtitling company has 16 editors. Its program lists an open office of 960 square feet, the meeting room for 14 people at 120, and a training room for 20 students at 360. Which numbers do you question?",
+      "steps": [
+        {
+          "do": "Test the training room: 20 x 15 = 300, and 20 x 20 = 400 sq ft.",
+          "why": "People at desks facing a teacher fill it, so the classroom allowance fits. The 360 lies inside the range."
+        },
+        {
+          "do": "Test the meeting room. The published range starts at 150 square feet, for about 6 people.",
+          "why": "The list has 120 for 14 people. It falls below the smallest room in the range."
+        },
+        {
+          "do": "Check it with a real place. The company's present room seats 14 and measures 280 square feet.",
+          "why": "A room that people already use shows what the furniture really needs."
+        },
+        {
+          "do": "Test the open office: 960 ÷ 16 = 60 sq ft for each editor.",
+          "why": "This is far below 100, so it looks wrong too."
+        },
+        {
+          "do": "Ask about it. Only 8 editors come in on any day, and they share desks: 960 ÷ 8 = 120 sq ft each.",
+          "why": "The number has a good reason. Without the question, you would have added 640 square feet that nobody needs."
+        }
+      ],
+      "result": "You question two numbers and change one. The meeting room goes to about 280 square feet, and the program now says why. The open office stays at 960, with a note: \"8 shared desks, checked with the client.\" If the company ever wants all 16 editors in on one day, the number has to be looked at again."
+    },
+    "tryIt": {
+      "problem": "A skin clinic gives you four lines from its program. Use the allowances in this lesson.\n\n- Waiting area: 160 square feet, for 14 standard seats and 2 wheelchair spaces\n- Staff training room: 220 square feet, for 12 people at small desks\n- Light-treatment room: 100 square feet. The maker says that the cabinet and its clear floor need 9 by 10 feet.\n- Records office: 400 square feet, for one clerk\n\nWhich lines do you question, and what do you ask? The manager then says, \"The guide gives a number for waiting seats, so use exactly that number.\" What do you reply?",
+      "hints": [
+        "For each line, decide first what fills the space: people, an object or a fixed activity.",
+        "The waiting area has two kinds of places, and each has its own allowance.",
+        "A number can be too large as well as too small. In both cases, ask before you change it."
+      ],
+      "solution": [
+        "**Waiting area:** 14 x 16 = 224, and 2 x 25 = 50. Together 274 sq ft, before the paths. The list has only 160, so question it.",
+        "**Training room:** 12 x 15 = 180, and 12 x 20 = 240. The 220 is inside the range, so keep it.",
+        "**Light-treatment room:** 9 x 10 = 90 sq ft. Keep the 100, but write \"clear space of 9 by 10 feet\" beside it, because a long, narrow room would not work.",
+        "**Records office:** 400 is far above the 100 to 250 for one office worker. Ask what else is in the room. It may hold shelves of files, or it may be a mistake."
+      ],
+      "answer": "Question the waiting area, which is too small, and the records office, which may be too large. Tell the manager that the guide is a starting point written for military clinics. Test 274 square feet and the paths with a sketch, and compare with a clinic of similar size."
+    },
+    "exam": {
+      "tested": "You may be given a program with allowances and asked for a room's area, or asked which number looks wrong and what to do about it.",
+      "clues": [
+        "\"Allow 18 square feet per person\": multiply by the number of people.",
+        "\"The equipment measures\": the object sets the size, plus space to use it.",
+        "\"Similar projects\" or \"comparable facilities\": this is benchmarking.",
+        "\"Occupant load factor\": this is for exits, not for comfort."
+      ],
+      "trap": "Treating a published allowance as a rule. It can make you \"correct\" a number that the client had good reason to choose.",
+      "memorize": "The three things that set a size: people, objects and the activity. Three facts to note beside the area: shape, height and paths.",
+      "lookUp": "Use the allowance you are given. Read whether it already includes paths, and whether it describes the same kind of place."
+    },
+    "takeaways": [
+      "Ask what fills the space: people, an object or an activity with a fixed size.",
+      "Published allowances are starting points. Check them against a real, similar place.",
+      "When a number looks odd, find the reason before you change it."
+    ],
+    "simpler": "Think of buying a table for a dinner party. You do not guess.\n\nFirst you ask what goes on it and around it. Eight people need elbow room, and a large serving dish needs a spot of its own. Then you remember a friend's table that seats eight, and you measure it. A magazine might give a typical size, which is a useful hint. But the magazine has never seen your chairs.\n\nIf the shop offers a table for eight that is half the usual size, you do not laugh, and you do not buy it either. You ask how it works. Perhaps it folds out. Perhaps someone wrote the wrong number on the label.",
+    "another": {
+      "situation": "A slot-car racing center wants 8 tracks in a hall of 1,500 square feet. The owner says, \"We expect 25 people, so 60 square feet each is generous.\" The maker's sheet shows that a track with room for the drivers to stand needs a clear floor of 14 by 19 feet. These clear floors may not overlap. Is 1,500 enough?",
+      "steps": [
+        {
+          "do": "Ask what fills the hall. It is the tracks, not the people.",
+          "why": "An allowance per person gives a number, but it is the answer to the wrong question."
+        },
+        {
+          "do": "Find the area for one track: 14 x 19 = 266 sq ft.",
+          "why": "The object and its working floor set the size. The maker's sheet gives both."
+        },
+        {
+          "do": "Multiply: 8 x 266 = 2,128 sq ft.",
+          "why": "This is 628 square feet over the 1,500, before the walkways and the counter."
+        },
+        {
+          "do": "Turn the question round: 1,500 ÷ 266 = 5.6, so no more than 5 tracks.",
+          "why": "The owner can now see what 1,500 square feet really buys. The shape of the hall may lower it again."
+        },
+        {
+          "do": "Visit two centers of a similar size and measure them.",
+          "why": "The sheet covers one track. Real centers show how much floor the walkways and watchers need."
+        }
+      ],
+      "result": "The hall does not work for 8 tracks. The owner can plan for 5 tracks, or fewer once the walkways are drawn, or look for a larger hall. The visits will show how much larger."
+    },
+    "editionNote": "The allowances come from three sources, each written for its own purpose: the NCIDQ Interior Design Reference Manual, the EPA Facilities Manual of 2004, and a US Department of Defense clinic guide of 2013, which is archived. Use them to learn the method. On a real project, look for current figures for that kind of building. The codes guidebook (pp. 105-106) shows how a load factor can give a first minimum for a program. It adds that other needs of the program must still be added.",
+    "checkQuestionIds": [
+      "PR-4301",
+      "PR-4302",
+      "PR-4303"
+    ],
+    "laterCheckIds": [
+      "PR-4304",
+      "PR-4305",
+      "PR-4306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Benchmarking; Case Studies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area (Table 23.1)",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; pp. 18-19)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "DoD Space Planning Criteria, Chapter 318: Behavioral Health Clinic (2013, archived; p. 11)",
+        "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_318_2013.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "99-101",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "105-106",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 5,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 3, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 325" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="325" fill="#fff"/>
+<text x="20" y="28" font-size="17" font-weight="600">Stacking diagram</text>
+<text x="350" y="28" font-size="17" font-weight="600">Block diagram of Floor 1</text>
+<rect x="20" y="44" width="290" height="128" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="34" y="68" font-weight="600">Floor 2: 3,900 of 4,000 used</text>
+<text x="34" y="92">Advisers</text>
+<text x="296" y="92" text-anchor="end">2,300</text>
+<text x="34" y="113">Files</text>
+<text x="296" y="113" text-anchor="end">700</text>
+<text x="34" y="134">Copy and mail</text>
+<text x="296" y="134" text-anchor="end">500</text>
+<text x="34" y="155">Staff room</text>
+<text x="296" y="155" text-anchor="end">400</text>
+<rect x="20" y="172" width="290" height="128" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="34" y="196" font-weight="600">Floor 1: 2,900 of 4,000 used</text>
+<text x="34" y="220">Intake and waiting</text>
+<text x="296" y="220" text-anchor="end">1,200</text>
+<text x="34" y="241">Interview rooms</text>
+<text x="296" y="241" text-anchor="end">900</text>
+<text x="34" y="262">Classroom</text>
+<text x="296" y="262" text-anchor="end">800</text>
+<rect x="350" y="60" width="320" height="220" fill="#fff" stroke="#1d2624" stroke-width="4"/>
+<rect x="350" y="60" width="160" height="120" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="430" y="116" text-anchor="middle" font-weight="600">Intake and</text>
+<text x="430" y="135" text-anchor="middle" font-weight="600">waiting</text>
+<text x="430" y="156" text-anchor="middle">1,200</text>
+<rect x="510" y="60" width="120" height="120" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="570" y="116" text-anchor="middle" font-weight="600">Interview</text>
+<text x="570" y="135" text-anchor="middle" font-weight="600">rooms</text>
+<text x="570" y="156" text-anchor="middle">900</text>
+<rect x="350" y="180" width="128" height="100" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="414" y="226" text-anchor="middle" font-weight="600">Classroom</text>
+<text x="414" y="248" text-anchor="middle">800</text>
+<rect x="478" y="180" width="64" height="100" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<text x="510" y="214" text-anchor="middle" font-size="14">Stairs</text>
+<text x="510" y="232" text-anchor="middle" font-size="14">and</text>
+<text x="510" y="250" text-anchor="middle" font-size="14">elevator</text>
+<text x="606" y="236" text-anchor="middle">free</text>
+<text x="338" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#0f5c56">→</text>
+<text x="350" y="304" font-size="14">→ Public entrance. All areas in square feet.</text>
+</svg>

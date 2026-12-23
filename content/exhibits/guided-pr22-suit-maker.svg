@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 425" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="425" fill="#fff"/>
+<line x1="130" y1="190" x2="350" y2="190" stroke="#1d2624" stroke-width="6"/>
+<line x1="350" y1="190" x2="350" y2="66" stroke="#1d2624" stroke-width="6"/>
+<line x1="350" y1="190" x2="570" y2="190" stroke="#1d2624" stroke-width="6"/>
+<line x1="130" y1="190" x2="130" y2="320" stroke="#1d2624" stroke-width="2"/>
+<polyline points="175.0,300.0 188.8,302.8 210.5,285.1 238.0,290.6 259.8,272.9 287.3,278.5 309.1,260.8 336.6,266.4 358.4,248.6 385.9,254.2 407.7,236.5 435.2,242.1 457.0,224.4 484.5,229.9 506.2,212.2 520.0,215.0" fill="none" stroke="#1d2624" stroke-width="2"/>
+<line x1="130" y1="80" x2="130" y2="146" stroke="#1d2624" stroke-width="2"/>
+<polygon points="130,148 123,134 137,134" fill="#1d2624"/>
+<text x="130" y="70" text-anchor="middle">Customers enter</text>
+<line x1="570" y1="80" x2="570" y2="146" stroke="#1d2624" stroke-width="2"/>
+<polygon points="570,148 563,134 577,134" fill="#1d2624"/>
+<text x="570" y="70" text-anchor="middle">Leather arrives</text>
+<ellipse cx="130" cy="190" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="130" y="195" text-anchor="middle" font-weight="600">Reception</text>
+<ellipse cx="350" cy="190" rx="88" ry="42" fill="#cfe5e1" stroke="#1d2624" stroke-width="3"/>
+<text x="350" y="186" text-anchor="middle" font-weight="600">Fitting</text>
+<text x="350" y="205" text-anchor="middle" font-weight="600">room</text>
+<ellipse cx="350" cy="60" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="56" text-anchor="middle" font-weight="600">Riding</text>
+<text x="350" y="75" text-anchor="middle" font-weight="600">test room</text>
+<ellipse cx="570" cy="190" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="570" y="195" text-anchor="middle" font-weight="600">Workshop</text>
+<ellipse cx="130" cy="320" rx="88" ry="42" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="130" y="325" text-anchor="middle" font-weight="600">Talk room</text>
+<line x1="20" y1="378" x2="680" y2="378" stroke="#7b8984" stroke-width="1"/>
+<line x1="30" y1="402" x2="80" y2="402" stroke="#1d2624" stroke-width="6"/>
+<text x="92" y="407">next to</text>
+<line x1="200" y1="402" x2="250" y2="402" stroke="#1d2624" stroke-width="2"/>
+<text x="262" y="407">near</text>
+<polyline points="350.0,402.0 355.0,408.0 365.0,396.0 375.0,408.0 385.0,396.0 395.0,408.0 405.0,396.0 410.0,402.0" fill="none" stroke="#1d2624" stroke-width="2"/>
+<text x="422" y="407">keep apart</text>
+</svg>

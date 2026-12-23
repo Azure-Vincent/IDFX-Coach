@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 422" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="422" fill="#fff"/>
+<rect x="170.0" y="20" width="127.5" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="233.75" y="50.0" text-anchor="middle" font-size="14" font-weight="600">Bike room</text>
+<rect x="297.5" y="20" width="127.5" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="361.25" y="50.0" text-anchor="middle" font-size="14" font-weight="600">Parcel room</text>
+<rect x="425.0" y="20" width="127.5" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="488.75" y="50.0" text-anchor="middle" font-size="14" font-weight="600">Showers</text>
+<rect x="552.5" y="20" width="127.5" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="616.25" y="50.0" text-anchor="middle" font-size="14" font-weight="600">Lounge</text>
+<rect x="20" y="70" width="150" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="30" y="100.0" font-size="14" font-weight="600">Dispatch desk</text>
+<rect x="170.0" y="70" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="233.75" y="101.0" text-anchor="middle" font-size="17">1</text>
+<rect x="297.5" y="70" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="361.25" y="101.0" text-anchor="middle" font-size="17">1</text>
+<rect x="425.0" y="70" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="488.75" y="101.0" text-anchor="middle" font-size="17">3</text>
+<rect x="552.5" y="70" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="616.25" y="101.0" text-anchor="middle" font-size="17">2</text>
+<rect x="20" y="120" width="150" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="30" y="150.0" font-size="14" font-weight="600">Bike room</text>
+<rect x="297.5" y="120" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="361.25" y="151.0" text-anchor="middle" font-size="17">1</text>
+<rect x="425.0" y="120" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="488.75" y="151.0" text-anchor="middle" font-size="17">1</text>
+<rect x="552.5" y="120" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="616.25" y="151.0" text-anchor="middle" font-size="17">3</text>
+<rect x="20" y="170" width="150" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="30" y="200.0" font-size="14" font-weight="600">Parcel room</text>
+<rect x="425.0" y="170" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="488.75" y="201.0" text-anchor="middle" font-size="17">X</text>
+<rect x="552.5" y="170" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="616.25" y="201.0" text-anchor="middle" font-size="17">3</text>
+<rect x="20" y="220" width="150" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="1.5"/>
+<text x="30" y="250.0" font-size="14" font-weight="600">Showers</text>
+<rect x="552.5" y="220" width="127.5" height="50" fill="#fff" stroke="#1d2624" stroke-width="1.5"/>
+<text x="616.25" y="251.0" text-anchor="middle" font-size="17">2</text>
+<text x="20" y="296">1 = next to each other,  2 = near,  3 = no link needed,  X = keep apart</text>
+<text x="20" y="336" font-weight="600">Select a space:</text>
+<rect x="20" y="350" width="124" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="82" y="394" text-anchor="middle" font-size="14" font-weight="600">Dispatch desk</text>
+<rect x="154" y="350" width="124" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="216" y="394" text-anchor="middle" font-size="14" font-weight="600">Bike room</text>
+<rect x="288" y="350" width="124" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="350" y="394" text-anchor="middle" font-size="14" font-weight="600">Parcel room</text>
+<rect x="422" y="350" width="124" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="484" y="394" text-anchor="middle" font-size="14" font-weight="600">Showers</text>
+<rect x="556" y="350" width="124" height="58" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="618" y="394" text-anchor="middle" font-size="14" font-weight="600">Lounge</text>
+</svg>

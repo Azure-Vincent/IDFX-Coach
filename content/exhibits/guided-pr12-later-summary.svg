@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 285" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="285" fill="#fff"/>
+<text x="350" y="32" text-anchor="middle" font-size="17" font-weight="600">Harbor pilot station: area summary</text>
+<rect x="30" y="50" width="640" height="48" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="76" y="80">Net area: rooms on the list</text>
+<text x="640" y="80" text-anchor="end">2,400 sq ft</text>
+<rect x="30" y="106" width="640" height="48" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="76" y="136">Circulation: 30 percent of net area</text>
+<text x="640" y="136" text-anchor="end">936 sq ft</text>
+<rect x="30" y="162" width="640" height="48" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="76" y="192">Usable area: line 1 plus line 2</text>
+<text x="640" y="192" text-anchor="end">3,336 sq ft</text>
+<rect x="30" y="218" width="640" height="48" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="76" y="248">Gross area: usable is 80 percent of it</text>
+<text x="640" y="248" text-anchor="end">4,170 sq ft</text>
+</svg>

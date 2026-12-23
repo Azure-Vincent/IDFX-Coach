@@ -1,0 +1,433 @@
+[
+  {
+    "id": "PR-4101",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A designer compares the program for a hearing clinic with what the staff do and what they can spend. Four findings do not match. Which part of the program does each finding belong to? Place one label on each finding.",
+    "exhibit": {
+      "file": "exhibits/guided-pr11-check-findings.svg",
+      "width": 700,
+      "height": 360,
+      "alt": "Four boxes, each with a finding and an empty space for a label. Finding 1: staff repair hearing aids every day, but the list has no repair room. Finding 2: the list gives the test booth 60 square feet, but the booth needs 90. Finding 3: the booth is to be beside the children's waiting corner. Finding 4: building the whole list would cost more than the clinic can spend.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Finding 1",
+          "shape": {
+            "x": 82,
+            "y": 114,
+            "w": 200,
+            "h": 42
+          },
+          "rationale": "An activity has no space, so this is a gap in the uses."
+        },
+        {
+          "id": "2",
+          "label": "Finding 2",
+          "shape": {
+            "x": 417,
+            "y": 114,
+            "w": 200,
+            "h": 42
+          },
+          "rationale": "The space is listed, but its size does not match what goes in it."
+        },
+        {
+          "id": "3",
+          "label": "Finding 3",
+          "shape": {
+            "x": 82,
+            "y": 284,
+            "w": 200,
+            "h": 42
+          },
+          "rationale": "Both spaces are listed. The problem is what sits next to what."
+        },
+        {
+          "id": "4",
+          "label": "Finding 4",
+          "shape": {
+            "x": 417,
+            "y": 284,
+            "w": 200,
+            "h": 42
+          },
+          "rationale": "The rooms may all be right, but the money does not cover them."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "budget",
+          "label": "Budget"
+        },
+        {
+          "id": "links",
+          "label": "Links"
+        },
+        {
+          "id": "uses",
+          "label": "Uses"
+        },
+        {
+          "id": "areas",
+          "label": "Areas"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "uses": "1",
+        "areas": "2",
+        "links": "3",
+        "budget": "4"
+      }
+    },
+    "explanation": "Ask what is missing or wrong. An activity with no space is a gap in the uses. A space with the wrong size is an area problem. Two spaces that should not touch are a link problem. A total that costs too much is a budget problem.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Checklist of Required Information",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; p. 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4102",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A forklift training school gives you this program. The needs in the middle column come from the staff and have been checked. Which line should you question with the client? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr11-check-list.svg",
+      "width": 700,
+      "height": 312,
+      "alt": "A program with four lines. Line A, classroom: 20 seats at 18 square feet each, listed at 380. Line B, simulator room: 3 simulators at 80 each, listed at 160. Line C, test room: 6 computers at 20 each, listed at 130. Line D, staff room: 4 people at 15 each, listed at 70.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Line A, classroom",
+          "shape": {
+            "x": 20,
+            "y": 74,
+            "w": 660,
+            "h": 50
+          },
+          "rationale": "20 x 18 = 360 sq ft. The list gives 380, so the seats fit."
+        },
+        {
+          "id": "B",
+          "label": "Line B, simulator room",
+          "shape": {
+            "x": 20,
+            "y": 130,
+            "w": 660,
+            "h": 50
+          },
+          "rationale": "3 x 80 = 240 sq ft. The list gives only 160, enough for two simulators."
+        },
+        {
+          "id": "C",
+          "label": "Line C, test room",
+          "shape": {
+            "x": 20,
+            "y": 186,
+            "w": 660,
+            "h": 50
+          },
+          "rationale": "6 x 20 = 120 sq ft. The list gives 130, so the computers fit."
+        },
+        {
+          "id": "D",
+          "label": "Line D, staff room",
+          "shape": {
+            "x": 20,
+            "y": 242,
+            "w": 660,
+            "h": 50
+          },
+          "rationale": "4 x 15 = 60 sq ft. The list gives 70, so the staff fit."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "B"
+    },
+    "steps": [
+      "Classroom: 20 x 18 = 360, listed 380",
+      "Simulator room: 3 x 80 = 240, listed 160",
+      "Test room: 6 x 20 = 120, listed 130",
+      "Staff room: 4 x 15 = 60, listed 70"
+    ],
+    "explanation": "Test each area against the need beside it. The simulator room needs 3 x 80 = 240 square feet and has 160. The other three lines have a little more than they need. Ask the client whether the area is a mistake, or whether the school will buy only two simulators.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4103",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A soup kitchen's program has been checked and approved. Its dining hall serves lunch. The director now adds one line: \"On freezing nights, 20 guests will sleep in the hall.\" The hall is large enough for 20 beds. What should you do FIRST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a store room for the beds and carry on with the approved program.",
+        "rationale": "The store room may well be needed, but it is a detail. The new use has not been checked at all."
+      },
+      {
+        "id": "b",
+        "text": "Note it as a possible future use, because the hall is already large enough.",
+        "rationale": "The floor area fits. That does not tell you what the code asks of a room where people sleep."
+      },
+      {
+        "id": "c",
+        "text": "Treat sleeping as a new use and check how the code would classify it.",
+        "rationale": "Right. The activity has changed, so the code category and its requirements must be checked first."
+      },
+      {
+        "id": "d",
+        "text": "Enlarge the hall by 20 people and update the budget to match.",
+        "rationale": "The same hall is used at different times, so its area is not the problem. The new activity is."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "Sleeping is a new activity, and people who are asleep are slower to notice a fire. The code's category for the space may change, and with it the exits, alarms and other requirements. Settle that before you draw, because it can change what the hall needs and whether the plan can work.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "62-64",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "85-86",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4104",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A herbarium stores dried plants. New plants arrive at the loading door, spend a week in a freezer room to kill insects, go to a mounting room, and then into the collection. No untreated plant may pass through the collection. Which listed link works against this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loading door beside the freezer room",
+        "rationale": "This is the first step of the route, so a short link here helps."
+      },
+      {
+        "id": "b",
+        "text": "Loading door beside the collection",
+        "rationale": "Right. Untreated plants would arrive next to the plants they could damage."
+      },
+      {
+        "id": "c",
+        "text": "Freezer room beside the mounting room",
+        "rationale": "Treated plants move from one to the other, so this link helps."
+      },
+      {
+        "id": "d",
+        "text": "Mounting room beside the collection",
+        "rationale": "Plants go into the collection after mounting, so this link helps."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "Follow one plant through the day: loading door, freezer, mounting room, collection. The link between the loading door and the collection skips the freezer. It would bring untreated plants to the very place they must not reach. The other three links follow the route or do not affect it.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 34-35)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4105",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A toy library has $210,000 to build a new space. It will hold back 10 percent for surprises and spend the rest. The builder's estimate is $120 for each square foot. The program asks for 1,740 square feet in total. By how many square feet is the program too large for the budget?",
+    "answer": {
+      "value": 165,
+      "unit": "sq ft",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Money held back: 210,000 x 0.10 = 21,000",
+      "Money to spend: 210,000 - 21,000 = 189,000",
+      "Area it builds: 189,000 ÷ 120 = 1,575 sq ft",
+      "Too large by: 1,740 - 1,575 = 165 sq ft"
+    ],
+    "explanation": "Turn the money into floor area, then compare. The budget builds 1,575 square feet and the program asks for 1,740. If you forgot the money held back, you got 210,000 ÷ 120 = 1,750, and the program seemed to fit. The client now has a choice to make: less space, a lower cost or more money.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; pp. 5-6)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; p. 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4106",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A consulate approved its program 14 months ago. The lease has only now been signed, and the designer is told to start drawing. In the meantime a second office has merged with this one. What should the designer do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask the client to update the program and approve it again before design.",
+        "rationale": "Right. The merger may change uses, areas, links and budget, so each needs a fresh look."
+      },
+      {
+        "id": "b",
+        "text": "Draw from the program as it stands, because the client has approved it.",
+        "rationale": "The approval covers an organization that has since changed. The first plan could be out of date on day one."
+      },
+      {
+        "id": "c",
+        "text": "Add 20 percent to every room to allow for the merged office.",
+        "rationale": "This is a guess. The merger may add a service or remove one, and it will not affect every room equally."
+      },
+      {
+        "id": "d",
+        "text": "Start with the rooms that the merger did not affect, and ask later.",
+        "rationale": "Nobody has yet found out which rooms are unaffected. Links to new rooms could also move the old ones."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "An approved program describes the client on the day it was approved. Staff, services and public hours may all have changed since the merger. Checking takes little time, and drawing from old numbers can cost weeks. The client confirms the new program before design begins.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Programming: The Five-Step Process",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, pp. B.3-B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

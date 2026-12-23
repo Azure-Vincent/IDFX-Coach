@@ -1,0 +1,485 @@
+[
+  {
+    "id": "PR-4201",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "drag_place",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "A theater-lighting company is planning a new building for its own use. At which stage does each part first enter the area sums? Place each part in one box.",
+    "exhibit": {
+      "file": "exhibits/guided-pr12-check-stages.svg",
+      "width": 700,
+      "height": 282,
+      "alt": "Four boxes with an empty space each. Box 1: already in the net area. Box 2: first added in the usable area. Box 3: first added in the gross area. Box 4: in none of the three.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Box 1, already in the net area",
+          "shape": {
+            "x": 62,
+            "y": 72,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "The office is a room on the list, so it is counted from the start."
+        },
+        {
+          "id": "2",
+          "label": "Box 2, first added in the usable area",
+          "shape": {
+            "x": 397,
+            "y": 72,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "Interior walls between the company's own rooms come in together with the paths, at the usable stage."
+        },
+        {
+          "id": "3",
+          "label": "Box 3, first added in the gross area",
+          "shape": {
+            "x": 62,
+            "y": 202,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "The outside wall belongs to the building as a whole. The program's gross area runs to its outer face."
+        },
+        {
+          "id": "4",
+          "label": "Box 4, in none of the three",
+          "shape": {
+            "x": 397,
+            "y": 202,
+            "w": 240,
+            "h": 42
+          },
+          "rationale": "The parking lot is outside the building, so no floor area includes it."
+        }
+      ],
+      "tokens": [
+        {
+          "id": "partition",
+          "label": "Partition between two offices"
+        },
+        {
+          "id": "lot",
+          "label": "Outdoor parking lot"
+        },
+        {
+          "id": "office",
+          "label": "Office on the room list"
+        },
+        {
+          "id": "wall",
+          "label": "Outside wall"
+        }
+      ]
+    },
+    "answer": {
+      "placements": {
+        "office": "1",
+        "partition": "2",
+        "wall": "3",
+        "lot": "4"
+      }
+    },
+    "explanation": "Net area is the rooms on the list. Usable area adds the paths between them and the interior walls. Gross area adds what the building as a whole needs, out to the outside face of its walls. Outdoor space is not floor area.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.2.2, pp. 32-33; section 5.5, p. 40)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Gross Area, p. 16)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4202",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A company that makes audio guides wants to rent a suite. Its room list has recording rooms of 1,250 square feet, editing rooms of 640, an open office of 1,100 and a break room of 210. The building's lobby, 500 square feet, is shared by all tenants. For this suite, add 40 percent of the net area for circulation and interior walls. How many square feet of usable area should the company look for?",
+    "answer": {
+      "value": 4480,
+      "unit": "sq ft",
+      "rounding": "Enter a whole number of square feet.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Net area: 1,250 + 640 + 1,100 + 210 = 3,200",
+      "Circulation and interior walls: 3,200 x 0.40 = 1,280",
+      "Usable area: 3,200 + 1,280 = 4,480 sq ft"
+    ],
+    "explanation": "Add the listed rooms, then add 40 percent of that sum. The lobby belongs to the whole building, so it is not part of the suite's usable area. If you got 5,180, you counted the lobby as one of the company's rooms. If you got 3,200, you stopped at the net area and left no floor for the corridors.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Usable Area, p. 21)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4203",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A new gymnastics center will stand alone. Its program gives a gross area of 6,300 square feet, measured to the outside of the outside walls. The code's factor for exercise rooms is marked \"gross\". A colleague divides 6,300 by that factor to find the occupant load. What do you say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sum is right, because both numbers are marked gross.",
+        "rationale": "The word is the same, but the program and the code measure to different sides of the outside wall."
+      },
+      {
+        "id": "b",
+        "text": "Use the program's net area, because only the rooms hold people.",
+        "rationale": "The factor is marked gross, so the code wants more than the occupied floor of the listed rooms."
+      },
+      {
+        "id": "c",
+        "text": "Use the usable area, because it leaves out the shared lobby.",
+        "rationale": "The code does not use this term here. Its gross floor area has its own definition."
+      },
+      {
+        "id": "d",
+        "text": "Measure again, because the code's gross area stops inside the outside walls.",
+        "rationale": "Right. The code has its own definition, and each use needs its own area and factor."
+      }
+    ],
+    "answer": {
+      "optionId": "d"
+    },
+    "explanation": "The same word has two meanings. In the program, gross area runs to the outside face of the walls. In the 2021 International Building Code, gross floor area stops at the inside face. The number 6,300 also mixes in other uses, such as offices, that have factors of their own. Measure each use again, the way the code says.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "202",
+        "statement": "Gross floor area is measured inside the exterior walls, with nothing taken out for corridors, closets or interior walls. Net floor area is the area actually occupied.",
+        "confirmedIn": "2021 IBC, first printing, p. 2-14",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.3",
+        "statement": "An area with several functions is calculated function by function, each with its own floor area.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, printed page 2-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 and 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "National Business Space Assignment Policy, March 2026 (Gross Area, p. 16)",
+        "url": "https://www.gsa.gov/system/files?file=NBSAP+March+2026_FINAL.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "103-104",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4204",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A landscape design firm's rooms add up to 3,000 square feet. A broker writes: \"In this building, corridors and interior walls take up 20 percent of any suite you rent.\" About how large a suite does the firm need?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3,000 square feet",
+        "rationale": "This is only the rooms. It leaves nothing for the corridors and walls."
+      },
+      {
+        "id": "b",
+        "text": "3,600 square feet",
+        "rationale": "This adds 20 percent of the rooms. The broker gave a percentage of the whole suite."
+      },
+      {
+        "id": "c",
+        "text": "3,750 square feet",
+        "rationale": "Right. The rooms are 80 percent of the suite, and 3,000 ÷ 0.80 = 3,750."
+      },
+      {
+        "id": "d",
+        "text": "2,400 square feet",
+        "rationale": "This takes the corridors out of the rooms. They come on top of the rooms."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "steps": [
+      "Share left for rooms: 100 - 20 = 80 percent",
+      "Suite: 3,000 ÷ 0.80 = 3,750 sq ft",
+      "Check: 3,750 x 0.20 = 750, and 3,750 - 750 = 3,000"
+    ],
+    "explanation": "Read what the percentage belongs to. Here it is 20 percent of the whole suite, so the rooms fill the other 80 percent: 3,000 ÷ 0.80 = 3,750. Check it: 20 percent of 3,750 is 750, and 3,750 - 750 = 3,000. If it were 20 percent of the net area, you would add 600 and get 3,600.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4205",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "hot_spot",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A new building for harbor pilots will hold only their station. An assistant wrote this area summary. The listed rooms are correct. One line is worked out wrongly, and the lines after it use its result. Which line is it? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr12-later-summary.svg",
+      "width": 700,
+      "height": 285,
+      "alt": "An area summary with four lines. Line 1, net area, rooms on the list: 2,400 square feet. Line 2, circulation, 30 percent of net area: 936. Line 3, usable area, line 1 plus line 2: 3,336. Line 4, gross area, usable is 80 percent of it: 4,170.",
+      "targets": [
+        {
+          "id": "1",
+          "label": "Line 1",
+          "shape": {
+            "x": 30,
+            "y": 50,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "This is the starting point. It adds up the listed rooms."
+        },
+        {
+          "id": "2",
+          "label": "Line 2",
+          "shape": {
+            "x": 30,
+            "y": 106,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "Circulation is a percentage of the net area: 2,400 x 0.30 = 720. The 936 is 39 percent of it."
+        },
+        {
+          "id": "3",
+          "label": "Line 3",
+          "shape": {
+            "x": 30,
+            "y": 162,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "The method is right: line 1 plus line 2. The number is too high only because line 2 is."
+        },
+        {
+          "id": "4",
+          "label": "Line 4",
+          "shape": {
+            "x": 30,
+            "y": 218,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "The method is right: a share of the larger number, so divide. The number is too high only because of line 2."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "2"
+    },
+    "steps": [
+      "Line 2 should be: 2,400 x 0.30 = 720",
+      "Line 3 should be: 2,400 + 720 = 3,120",
+      "Line 4 should be: 3,120 ÷ 0.80 = 3,900",
+      "Difference: 4,170 - 3,900 = 270"
+    ],
+    "explanation": "Work out each line again from the top. Thirty percent of 2,400 is 720, not 936. The assistant found the usable area of 3,120 first and then took 30 percent of that. The next two lines use the right method on a wrong number. So the building came out 270 square feet too large.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.2, pp. 32-33)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 23, Determining Total Client Occupant Area",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  },
+  {
+    "id": "PR-4206",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "An embroidery guild's room list adds up to 1,750 square feet. Nobody has added circulation yet. For this suite, allow 30 percent of the net area. The suite on offer has 2,200 square feet of usable area, and the budget pays for 2,300. What do you report?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The program fits both the suite and the budget.",
+        "rationale": "This compares 1,750 with the suite. The corridors are missing from that number."
+      },
+      {
+        "id": "b",
+        "text": "The program fits the budget, but the suite is too small.",
+        "rationale": "Right. The need is 2,275 square feet, between the 2,200 of the suite and the 2,300 of the budget."
+      },
+      {
+        "id": "c",
+        "text": "The program fits the suite, but the budget is too small.",
+        "rationale": "It is the other way round. The need, 2,275, is under the budget's 2,300 and over the suite's 2,200."
+      },
+      {
+        "id": "d",
+        "text": "The program is too large for the suite and for the budget.",
+        "rationale": "The budget pays for 2,300 square feet, and the need is 2,275."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "steps": [
+      "Usable area needed: 1,750 x 1.30 = 2,275 sq ft",
+      "Suite: 2,200 is 75 less than 2,275",
+      "Budget: 2,300 is 25 more than 2,275"
+    ],
+    "explanation": "Complete the area before you compare it with anything: 1,750 x 1.30 = 2,275 square feet. The suite has 2,200, so it is 75 square feet too small. The budget pays for 2,300, so it covers the program. With the room list alone, both would have seemed to fit.",
+    "usesCodeValue": false,
+    "sources": [
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Program Analysis: Determining Space Needs",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "UFC 4-740-06 Youth Centers (2006, since canceled; p. 13)",
+        "url": "https://www.wbdg.org/api/documents/media/5aaa27e6-be77-4d13-82ba-67b91fa49261/file",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-23",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
+  }
+]

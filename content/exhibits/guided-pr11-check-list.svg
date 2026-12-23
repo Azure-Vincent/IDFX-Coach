@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 312" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="312" fill="#fff"/>
+<rect x="20" y="20" width="660" height="50" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<text x="110" y="51" font-weight="600">Space</text>
+<text x="290" y="51" font-weight="600">What the client needs</text>
+<text x="660" y="51" text-anchor="end" font-weight="600">Area listed</text>
+<rect x="20" y="74" width="660" height="50" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="110" y="105">Classroom</text>
+<text x="290" y="105">20 seats at 18 sq ft each</text>
+<text x="660" y="105" text-anchor="end">380 sq ft</text>
+<rect x="20" y="130" width="660" height="50" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="110" y="161">Simulator room</text>
+<text x="290" y="161">3 simulators at 80 sq ft each</text>
+<text x="660" y="161" text-anchor="end">160 sq ft</text>
+<rect x="20" y="186" width="660" height="50" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="110" y="217">Test room</text>
+<text x="290" y="217">6 computers at 20 sq ft each</text>
+<text x="660" y="217" text-anchor="end">130 sq ft</text>
+<rect x="20" y="242" width="660" height="50" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="110" y="273">Staff room</text>
+<text x="290" y="273">4 people at 15 sq ft each</text>
+<text x="660" y="273" text-anchor="end">70 sq ft</text>
+</svg>

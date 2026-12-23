@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 282" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="282" fill="#fff"/>
+<rect x="20" y="20" width="325" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="182" y="52" text-anchor="middle" font-weight="600">Already in the net area</text>
+<rect x="62" y="72" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="355" y="20" width="325" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="517" y="52" text-anchor="middle" font-weight="600">First added in the usable area</text>
+<rect x="397" y="72" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="150" width="325" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="182" y="182" text-anchor="middle" font-weight="600">First added in the gross area</text>
+<rect x="62" y="202" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="355" y="150" width="325" height="112" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="517" y="182" text-anchor="middle" font-weight="600">In none of the three</text>
+<rect x="397" y="202" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

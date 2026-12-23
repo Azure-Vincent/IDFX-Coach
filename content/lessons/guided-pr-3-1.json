@@ -1,0 +1,181 @@
+[
+  {
+    "id": "L-PR.3.1",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.3",
+    "title": "Who are the users?",
+    "minutes": 9,
+    "why": "A harbor charity builds a rest center for the crews of cargo ships. The director asks for a large television lounge, and gets one. Crews come at three in the morning, walk past the screen and line up with bags of laundry at the only washing machine. Nobody had asked them, or watched.",
+    "bigIdea": "To learn who will use a place and how, compare who the people are, what they say and what they do.",
+    "newTerms": [
+      "demographics"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PD.2.1",
+        "reason": "It explains interviews, questionnaires and observation, and what each is good for."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "The client is not the only user",
+        "markdown": "The person who hires you may never sit in the chairs you choose. A **user** is anyone who uses the place: staff, visitors, cleaners, people who deliver. Make a list before you ask anyone anything. Then ask who is missing from it, because the missing people cannot complain until the doors open."
+      },
+      {
+        "heading": "Look in three ways",
+        "markdown": "Each way shows something the others miss.\n\n- **Who they are.** [[demographics|Demographics]] are facts about a group, such as how many people there are, how old they are and where they live. They come from records, and they tell you what to ask about. They never tell you what one person is like.\n- **What they say.** Interviews and questionnaires show goals, wishes and worries. But people forget, and they may tell you the official rule.\n- **What they do.** Watching and counting show real habits. But a habit does not explain itself. People may stack boxes in a corridor because they like it there, or because the store is full."
+      },
+      {
+        "heading": "When the answers disagree, ask why",
+        "markdown": "What people report about their work often differs from what an observer sees. Do not choose a side, and do not split the difference. The disagreement is your best clue. Ask what makes people do it.\n\nIt may also change the program. An activity that you saw, and that no room on the list serves, is a missing use."
+      },
+      {
+        "heading": "Compare with similar places",
+        "markdown": "[[benchmarking|Benchmarking]] helps here as well. What do places for similar people provide, and does it work? Ask about the result, not only the number. If a similar center has two washing machines, ask whether two are enough before you copy the number."
+      }
+    ],
+    "example": {
+      "situation": "The harbor charity asks you to redesign the center. The director says, \"Crews want entertainment, so give them a bigger screen.\" You have one week. What do you put in the program?",
+      "steps": [
+        {
+          "do": "List the users: crews, night volunteers, the cleaner, the van driver.",
+          "why": "The director speaks for all of them, but does not use the center the way they do."
+        },
+        {
+          "do": "Look at who the crews are. The visitor log shows about 20 nationalities and stays of under two hours. Most visits come between 10 p.m. and 5 a.m.",
+          "why": "People with two hours on land, in the middle of the night, may have needs that a daytime director never sees."
+        },
+        {
+          "do": "Ask them with a short form in several languages. Most write \"clean clothes\". Few write \"television\".",
+          "why": "The form reaches people whom you cannot interview."
+        },
+        {
+          "do": "Watch for two nights and count. The television seats are nearly empty. Up to 9 people at a time wait with laundry bags at one washing machine.",
+          "why": "Now you have a number to size the need, not only an opinion."
+        },
+        {
+          "do": "Call two similar centers. Both turned part of their lounge into a laundry, and crews use it all night.",
+          "why": "A similar place shows that the idea works in practice."
+        }
+      ],
+      "result": "The program gets a small laundry, sized from the count, with seats beside it, and a smaller lounge. You show the director what the records, the crews, your count and the similar centers say. The screen stays, but it no longer decides the plan."
+    },
+    "tryIt": {
+      "problem": "A club for retired railway workers wants to renew its hall. You have these facts:\n\n- Records: 80 percent of the 150 members are over 70.\n- Survey: \"More tables, please\" is the most common answer.\n- Your visits: on Wednesdays, the hot-lunch day, every table is full at noon. On other days fewer than a third are in use.\n- Two similar clubs: each has fewer tables for each member than this one, and both say that they have enough.\n\nWhat does each fact tell you, and what can it not tell you? Do you add tables? What do you do next?",
+      "hints": [
+        "Sort the four facts: who they are, what they say, what they do, and what similar places have.",
+        "The survey and the similar clubs seem to disagree. Which fact could explain both?",
+        "Compare Wednesday noon with the rest of the week. How long does the shortage last?"
+      ],
+      "solution": [
+        "**Records** say that most members are over 70. That suggests questions about warmth, hearing, walking and seating. It does not tell you what these members need.",
+        "**The survey** says that people miss a free table. It does not say when.",
+        "**The visits** show when: at lunch on one day a week. They do not show how long people would be willing to wait.",
+        "**The similar clubs** suggest that there are enough tables. It would be worth asking whether they serve lunch, and for how long."
+      ],
+      "answer": "Do not add tables yet. The need lasts about an hour a week. Ask the members and the cook whether lunch could run longer, or whether a few folding tables would do. The survey was honest. It named the wish, and the visits showed when it is true."
+    },
+    "exam": {
+      "tested": "You may be given a survey result, a count or a table of facts about users, and asked what it shows or what to find out next.",
+      "clues": [
+        "\"Staff report\" or \"the survey says\": what people say. Look for a check.",
+        "\"Observed\" or \"counted\": what people do. Look for the reason.",
+        "\"Census\" or \"enrollment records\": who the users are.",
+        "\"Comparable facilities\": benchmarking."
+      ],
+      "trap": "Acting on the first strong opinion, often the opinion of the person who pays. Another trap is to take demographic facts as a description of each person.",
+      "memorize": "Three views: who they are, what they say, what they do. When they disagree, ask why before you design.",
+      "lookUp": "Nothing to look up. Check whether the facts describe the future users, and not only the people who live or work nearby."
+    },
+    "takeaways": [
+      "List every kind of user first, and look for the group nobody has mentioned.",
+      "Compare who people are, what they say and what they do.",
+      "When the evidence disagrees, find the reason. Do not split the difference."
+    ],
+    "simpler": "Imagine you want to give a friend a coat.\n\nYou know a few facts: the size, the age, the cold city. You could ask what your friend would like, and hear \"something elegant\". And you could look at what your friend wears every day, which turns out to be the same old jacket with big pockets.\n\nWhich is true? All three. If you ask about the jacket, you may hear, \"I always carry a book.\" Now you know what the new coat needs, and neither the facts nor the first answer told you.\n\nA good designer keeps going until the facts, the wishes and the habits make sense together.",
+    "another": {
+      "situation": "Teachers at a large school say that their workroom needs two more copy machines, because \"there is always a line\". The school has 105 teachers and 3 machines. The principal asks you to add space for two more. What do you find out first?",
+      "steps": [
+        {
+          "do": "Compare with similar schools. Four of them have about one machine for every 40 teachers, and they report no trouble.",
+          "why": "This school has one for every 35, which is already better. The number of machines may not be the cause."
+        },
+        {
+          "do": "Count the people in line during two whole days.",
+          "why": "Nobody waits for most of the day. A line of 10 forms from 7:45 to 8:00."
+        },
+        {
+          "do": "Ask people in the line why they come then.",
+          "why": "Lessons start at 8:00, and the building opens at 7:40. They have no other time."
+        },
+        {
+          "do": "Look at the room. All three machines stand together behind one narrow door.",
+          "why": "People who only want to pick up paper must stand in the same line."
+        }
+      ],
+      "result": "You do not add two machines. You propose to move one of them to a small room on another corridor. Paper and staplers go outside the line, clear of the corridor. You also ask the principal whether the building could open earlier. The teachers were right about the line. They were wrong about the cause, and it took a count, a question and a look at the room to show it."
+    },
+    "checkQuestionIds": [
+      "PR-6101",
+      "PR-6102",
+      "PR-6103"
+    ],
+    "laterCheckIds": [
+      "PR-6104",
+      "PR-6105",
+      "PR-6106"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: The Client Interview; Questionnaires; Observation",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Information Gathering: Checklist of Required Information",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 4, Benchmarking; Case Studies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "GSA WorkPlace Matters (pp. 12, 22)",
+        "url": "https://www.gsa.gov/system/files/WorkPlace_Matters_FINAL508_lowres.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, pp. B.2-B.4)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Aquaponics Business Plan User Guide (2016; p. 8)",
+        "url": "https://www.epa.gov/sites/default/files/2016-09/documents/1_aquaponics_business_plan_guide_508_081116.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 4, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

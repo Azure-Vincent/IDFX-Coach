@@ -1,0 +1,206 @@
+[
+  {
+    "id": "L-PR.2.3",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.2",
+    "title": "Blocks and stacks: add area, then choose floors",
+    "minutes": 11,
+    "why": "A tenants' rights center rents two small floors. The designer finishes a fine plan for the first floor, with the advisers at the front. Only then does anyone notice that the advisers' files, their copy room and half of their desks do not fit there. The plan has to be drawn again.",
+    "bigIdea": "First decide which floor each group goes on, and then test at true size how the groups fit there.",
+    "newTerms": [
+      "stacking-diagram",
+      "block-diagram",
+      "vertical-circulation"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-PR.1.2",
+        "reason": "It explains how circulation turns net area into usable area."
+      },
+      {
+        "lessonId": "L-PR.2.2",
+        "reason": "It explains bubble diagrams, which show the links but not the size."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "From circles to boxes",
+        "markdown": "Before you move house, you may cut paper shapes to the size of your furniture and slide them around on a floor plan. You find out what fits before you carry anything.\n\nBubbles show links. Now you add area. For each group, take its net area and add circulation, so that every block brings its share of the aisles with it. To go back from usable to net area with a 25 percent factor, divide by 1.25."
+      },
+      {
+        "heading": "More than one floor? Stack first",
+        "markdown": "A [[stacking-diagram]] assigns the groups to floors. Settle it before you plan any single floor, because moving one group changes two floors at once.\n\n- Add up the groups on each floor and compare the sum with that floor's usable area.\n- Keep groups with strong links on the same floor.\n- Put groups with many visitors near the entrance. Groups that few people visit can go higher.\n- Look for trouble between floors, such as a loud room above a quiet one.\n- Ask a structural engineer about heavy things, such as many full file cabinets. Not every floor can carry them.\n\nStairs, elevators and escalators are called [[vertical-circulation]]. They take up floor on every level, and people arrive beside them. So a busy group belongs close to them."
+      },
+      {
+        "heading": "Then block out each floor",
+        "markdown": "A [[block-diagram]] shows each group as a simple box, drawn to scale inside the real outline of the floor. The area of a box stays the same, but you may change its shape.\n\nNow the building has its say. Look at the entrance, the windows, the columns, the stairs and the toilets. A block diagram tells you whether everything fits and whether the links from the bubble diagram survive."
+      },
+      {
+        "heading": "Go back when it does not work",
+        "markdown": "If a floor is too full, move a group to another floor and check the links again. If a strong pair is too large for one floor, find out which people really need each other. Often a small part of each group carries the link.\n\nDo not make a problem vanish by leaving out the aisles. When nothing works, show the client why. The client can change the program, the areas or the building."
+      }
+    ],
+    "picture": {
+      "caption": "The tenants' rights center. The stack decides the floor. The blocks then show, at true size, how the groups sit on that floor. Circulation is already inside each number, and the stairs and elevator are not part of the 4,000.",
+      "exhibit": {
+        "file": "exhibits/guided-pr23-rights-center.svg",
+        "width": 700,
+        "height": 325,
+        "alt": "Two drawings. On the left, a stacking diagram with two floors. Floor 2 uses 3,900 of 4,000 square feet: advisers 2,300, files 700, copy and mail 500, staff room 400. Floor 1 uses 2,900 of 4,000: intake and waiting 1,200, interview rooms 900, classroom 800. On the right, a block diagram of Floor 1. Intake and waiting is at the public entrance on the left, interview rooms are beside it, the classroom is below it, also near the entrance, and stairs and an elevator are in the middle. Some floor is still free on the right."
+      }
+    },
+    "example": {
+      "situation": "The tenants' rights center has two floors with 4,000 square feet of usable area each. Its groups need these areas, in square feet, with circulation added:\n\n- Intake and waiting 1,200\n- Interview rooms 900\n- Classroom 800\n- Advisers 2,300\n- Files 700\n- Copy and mail 500\n- Staff room 400\n\nIntake and interviews must be next to each other. Advisers and files must be, too. The classroom is used by the public in the evening. Which group goes where?",
+      "steps": [
+        {
+          "do": "Add up everything: 6,800 sq ft. The two floors have 8,000.",
+          "why": "It fits in total. That does not yet mean that each floor works."
+        },
+        {
+          "do": "Put the public groups on Floor 1: 1,200 + 900 + 800 = 2,900 sq ft.",
+          "why": "Visitors arrive there, and evening visitors need not climb the stairs."
+        },
+        {
+          "do": "Put the rest on Floor 2: 2,300 + 700 + 500 + 400 = 3,900 sq ft.",
+          "why": "This is under 4,000, and both strong pairs stay together."
+        },
+        {
+          "do": "Test the other idea: advisers on Floor 1. Then 2,900 + 2,300 = 5,200 sq ft.",
+          "why": "This is 1,200 too much. Now you can explain why the advisers are upstairs."
+        },
+        {
+          "do": "Draw Floor 1 to scale. Intake goes at the entrance, with interviews beside it and the classroom also near the door.",
+          "why": "The blocks fit around the stairs, and 1,100 square feet stay free."
+        }
+      ],
+      "result": "You show the client the stack and the blocks in the picture. Three questions stay open. Advisers will come down for each interview, so does this suit them? Can Floor 2 carry the files? You ask the structural engineer. And Floor 2 has only 100 square feet to spare, so any growth there will need a new idea."
+    },
+    "tryIt": {
+      "problem": "A growers' cooperative rents two floors with 3,000 square feet of usable area each. The groups need these areas, in square feet, with circulation added:\n\n- Meeting hall 1,500\n- Reception 400\n- Advice rooms 600\n- Offices 1,400\n- Seed trays and labels 700\n- Staff kitchen 300\n\nReception and advice rooms must be next to each other. Offices and seed trays should be near each other. The public uses the hall on many evenings.\n\nAssign the groups to the floors and check the sums. A board member says, \"Move the seed trays downstairs, it is only one more room.\" What do you answer?",
+      "hints": [
+        "Add up all the groups first and compare the sum with both floors together.",
+        "Which groups do people from outside use? Start with those, on the floor where they enter.",
+        "For the board member, add the seed trays to the first floor. Then think about the link it would leave behind."
+      ],
+      "solution": [
+        "**In total:** 1,500 + 400 + 600 + 1,400 + 700 + 300 = 4,900 sq ft, and the floors have 6,000.",
+        "**Floor 1:** hall, reception and advice rooms. 1,500 + 400 + 600 = 2,500 sq ft.",
+        "**Floor 2:** offices, seed trays and staff kitchen. 1,400 + 700 + 300 = 2,400 sq ft. The kitchen could also go downstairs. The sums still work: 2,800 and 2,100.",
+        "**The board member's idea:** 2,500 + 700 = 3,200 sq ft on Floor 1, which is 200 too much. It would also separate the seed trays from the offices."
+      ],
+      "answer": "The public groups go on Floor 1 and the staff groups on Floor 2. The seed trays stay upstairs, because they do not fit below and belong near the offices."
+    },
+    "exam": {
+      "tested": "You may be asked which diagram fits a question, whether groups fit on a floor, or which group should move.",
+      "clues": [
+        "\"On which floor\" or \"multistory\": the stacking diagram.",
+        "\"To scale\" or \"will it fit\": the block diagram.",
+        "\"Visitors\" or \"the public\": near the entrance.",
+        "\"Heavy\" files or equipment: ask a structural engineer."
+      ],
+      "trap": "Comparing net areas with a floor's usable area. The groups seem to fit, but the aisles are missing.",
+      "memorize": "Stack first, then block each floor. A block keeps its area, while its shape may change.",
+      "lookUp": "Nothing to look up. Check whether the areas you are given already include circulation."
+    },
+    "takeaways": [
+      "Several floors: stack first, then draw the blocks for each floor.",
+      "Add circulation before you compare a group with a floor.",
+      "Public groups go near the entrance, and strong pairs stay on one floor."
+    ],
+    "simpler": "Imagine loading two moving vans.\n\nFirst you decide which boxes go in which van. Things you need together travel together. What you need first goes in the van that arrives first. And you check that neither van is overloaded.\n\nOnly then do you open one van and work out where each box stands. If you began by packing the first van perfectly, you would soon find that the bed is in one van and its legs are in the other.\n\nChoosing the van is the stack. Arranging the boxes inside is the block diagram. And leave yourself a path to walk in, or you will never reach the box at the back.",
+    "another": {
+      "situation": "A model glider club has one floor, 60 feet wide and 40 feet deep, with 2,400 square feet of usable area. It needs a workshop of 1,000 square feet, a store of 300 and a meeting corner of 300, all with circulation. It also needs 600 for test flights. The total is 2,200, so the club says it fits. The test-flight area must be a clear space of 20 by 30 feet. One column stands 15 feet in from the left wall and 20 feet from the front. What does a block diagram show?",
+      "steps": [
+        {
+          "do": "Skip the stack. There is only one floor.",
+          "why": "Choose the drawing that answers the question. Here the question is only whether it fits."
+        },
+        {
+          "do": "Draw the outline to scale and mark the column, the door and the windows.",
+          "why": "The sum says 2,200 of 2,400. The outline shows what the sum cannot."
+        },
+        {
+          "do": "Try the test-flight block on the left. The column stands inside it.",
+          "why": "A clear space with a column in it is no good for gliders, although the area is right."
+        },
+        {
+          "do": "Move the block to the right side and give the workshop the left side.",
+          "why": "A workshop can work around a column. Its block has the same area in a new shape."
+        },
+        {
+          "do": "Check the leftovers: 300 for the store and 300 for the meeting corner.",
+          "why": "They are small blocks, so they fit in what remains."
+        }
+      ],
+      "result": "The program fits with the test-flight area on the right, clear of the column. You tell the club to keep that space free of columns, cupboards and hanging lamps. The sum alone would have let someone build it around the column."
+    },
+    "checkQuestionIds": [
+      "PR-5301",
+      "PR-5302",
+      "PR-5303"
+    ],
+    "laterCheckIds": [
+      "PR-5304",
+      "PR-5305",
+      "PR-5306"
+    ],
+    "sources": [
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Determining and Representing Space Relationships",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Maintaining Adjacencies",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "PPI",
+        "title": "NCIDQ Interior Design Reference Manual",
+        "edition": "7th ed.",
+        "page": "ch. 6, Format of Preliminary Design Drawings",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.3, pp. 33-34)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; section 5.4, p. 38)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "EPA Facilities Manual, Volume 1: Space Acquisition and Planning Guidelines (2004; sections 5.5 and 5.6, pp. 40-41)",
+        "url": "https://www.epa.gov/sites/default/files/2015-09/documents/space_planning_508.pdf",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "WEB",
+        "title": "Design Guide for Interiors, DG 1110-3-122 (1997; Appendix B, p. B.5)",
+        "url": "https://www.wbdg.org/FFC/ARMYCOE/COEDG/dg_1110_3_122.pdf",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "verified",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 4,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Round 1 failed or left points open: clarity 3, accuracy 5, exam relevance 3. After fixes, a new Beginner answered every check question from the lessons alone, and the fact checker reported no unresolved errors. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]

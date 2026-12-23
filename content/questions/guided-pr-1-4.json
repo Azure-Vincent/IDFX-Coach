@@ -1,0 +1,480 @@
+[
+  {
+    "id": "PR-4401",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 1,
+    "skill": "recall",
+    "pool": "lesson_check",
+    "stem": "The owner of a swing dance ballroom wants to plan for more people than the area and the factor give. Under the 2021 IBC, when may the number go up?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When the owner states in writing that the higher number is rare",
+        "rationale": "A rare crowd still has to get out. A letter does not make the exits larger."
+      },
+      {
+        "id": "b",
+        "text": "Never, because the number from the table is the maximum",
+        "rationale": "The calculated number is the least you plan for. It is not the most."
+      },
+      {
+        "id": "c",
+        "text": "When all other code requirements work for the higher number, within a crowding limit",
+        "rationale": "Right. The limit is one person for every 7 square feet of occupiable floor."
+      },
+      {
+        "id": "d",
+        "text": "When the code official agrees to fewer exits for the higher number",
+        "rationale": "More people never means fewer exits. The exits must work for the higher number."
+      }
+    ],
+    "answer": {
+      "optionId": "c"
+    },
+    "explanation": "The code lets you plan for more people if the building can really serve them. Exits, toilets and everything else must work for the higher number, and there must be at least 7 square feet of floor for each person. The code official may also ask for a drawing of the seats and aisles.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.5.1",
+        "statement": "The load may be raised above the table's number if every other requirement of the code is met for the higher number and there are at least 7 square feet of occupiable floor for each person. The building official may ask for a seating or aisle diagram.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 to 1004.6 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "105-107",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-4402",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "lesson_check",
+    "stem": "A city council chamber has 42 fixed seats with arms for the public, 4 wheelchair spaces and 4 companion seats. At the front, staff sit on loose chairs in a net area of 210 square feet. Reporters stand in a marked area of 60 net square feet. The 2021 IBC gives 7 square feet net for loose chairs and 5 net for standing. The chamber has two exits that share everyone equally. How many people must each exit be planned for?",
+    "answer": {
+      "value": 46,
+      "unit": "people",
+      "rounding": "Enter a whole number of people.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Fixed places: 42 + 4 + 4 = 50",
+      "Staff on loose chairs: 210 ÷ 7 = 30",
+      "Reporters standing: 60 ÷ 5 = 12",
+      "Total: 50 + 30 + 12 = 92 people",
+      "Each of two exits: 92 ÷ 2 = 46 people"
+    ],
+    "explanation": "Count each part in its own way, add, and only then share. If you got 92, you stopped at the total. If you got 42, you left out the wheelchair spaces and companion seats. Those 8 people need the exits as much as anyone.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Square feet for each person: loose chairs only 7 net, standing 5 net.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.6",
+        "statement": "Fixed seats, wheelchair spaces and companion seats count one each. Benches without arms count one person for each 18 inches, and booths one for each 24 inches along the backrest. Areas without fixed seats are calculated from floor area and added.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 to 1004.6 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110-112",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "190-191",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-4403",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "lesson_check",
+    "stem": "A folk dance hall has an occupant load of 300 and needs two exits. Four designs give the number of people that each exit can serve. Which design meets the 2021 IBC if one exit is blocked by a fire?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One exit for 160, one for 160",
+        "rationale": "Right. Whichever exit is lost, 160 remains, and at least 150 is needed."
+      },
+      {
+        "id": "b",
+        "text": "One exit for 200, one for 100",
+        "rationale": "The total is 300, but if the larger exit is lost, only 100 remains."
+      },
+      {
+        "id": "c",
+        "text": "One exit for 300, one for 120",
+        "rationale": "The large exit could serve everyone, but if it is the one blocked, only 120 remains."
+      },
+      {
+        "id": "d",
+        "text": "One exit for 240, one for 140",
+        "rationale": "The total is high. If the larger exit is lost, 140 remains, just under the 150 needed."
+      }
+    ],
+    "answer": {
+      "optionId": "a"
+    },
+    "explanation": "Imagine each exit blocked in turn. What is left must still serve at least half of the required 300, which is 150. With 160 at each exit, either one alone still serves 160. The other designs have enough in total, but each one leans on its larger exit. Lose that, and fewer than 150 people are served.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.5",
+        "statement": "Where more than one exit is required, the loss of any one must leave at least half of the required capacity.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.5 and 1006.2.1, printed page 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "192",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-4404",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "hot_spot",
+    "difficulty": 2,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A colleague made this occupant load table for a darts bar under the 2021 IBC. The areas and lengths are correct. The factors in the code are 15 net for tables and chairs and 5 net for standing. Which line has the mistake? Select it.",
+    "exhibit": {
+      "file": "exhibits/guided-pr14-later-table.svg",
+      "width": 700,
+      "height": 285,
+      "alt": "An occupant load table with four lines. Line A, booths: 40 feet of backrest at 24 inches each, 20 people. Line B, fixed bar stools: 12 stools, 12 people. Line C, loose tables: 600 square feet net divided by 15, 40 people. Line D, standing at the dart boards: 105 square feet net divided by 15, 7 people.",
+      "targets": [
+        {
+          "id": "A",
+          "label": "Line A",
+          "shape": {
+            "x": 30,
+            "y": 50,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "40 feet is 480 inches, and 480 ÷ 24 = 20. This line is right."
+        },
+        {
+          "id": "B",
+          "label": "Line B",
+          "shape": {
+            "x": 30,
+            "y": 106,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "The stools are fixed, so you count them. This line is right."
+        },
+        {
+          "id": "C",
+          "label": "Line C",
+          "shape": {
+            "x": 30,
+            "y": 162,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "600 ÷ 15 = 40, with the factor for tables and chairs. This line is right."
+        },
+        {
+          "id": "D",
+          "label": "Line D",
+          "shape": {
+            "x": 30,
+            "y": 218,
+            "w": 640,
+            "h": 48
+          },
+          "rationale": "People stand here, so the factor is 5, not 15: 105 ÷ 5 = 21."
+        }
+      ]
+    },
+    "answer": {
+      "targetId": "D"
+    },
+    "steps": [
+      "Line A: 40 x 12 = 480 inches, and 480 ÷ 24 = 20",
+      "Line C: 600 ÷ 15 = 40",
+      "Line D should be: 105 ÷ 5 = 21",
+      "Total: 20 + 12 + 40 + 21 = 93"
+    ],
+    "explanation": "Choose the method by what people do in each part. At the dart boards they stand, so 105 ÷ 5 = 21 people, not 7. The total goes from 79 to 93. Standing people take up less floor, so the same area holds more of them.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Square feet for each person: tables and chairs 15 net, standing 5 net.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.6",
+        "statement": "Fixed seats, wheelchair spaces and companion seats count one each. Benches without arms count one person for each 18 inches, and booths one for each 24 inches along the backrest. Areas without fixed seats are calculated from floor area and added.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 to 1004.6 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110-112",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-4405",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "multiple_choice",
+    "difficulty": 3,
+    "skill": "judge",
+    "pool": "later_check",
+    "stem": "A mountaineers' club has a library reading room of 2,000 net square feet with one way out. At 50 square feet net for each person, the 2021 IBC gives an occupant load of 40. The club wants to plan the room for 60 readers. What should you answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes. There are over 7 square feet each, so nothing else has to change.",
+        "rationale": "The floor test is only one part. Every other requirement must also work for 60 people."
+      },
+      {
+        "id": "b",
+        "text": "Yes, if the room gets a second way out and meets the rest of the code for 60.",
+        "rationale": "Right. Above 49 people, a single way out is not enough."
+      },
+      {
+        "id": "c",
+        "text": "No. The factor gives 40, and an owner may never plan for more than that.",
+        "rationale": "The code allows a higher number under conditions. The factor gives the least you may plan for without approval."
+      },
+      {
+        "id": "d",
+        "text": "Yes, if a trained staff member is in the room whenever more than 40 people are there.",
+        "rationale": "Staff can help people, but they do not replace the second way out that 60 people need."
+      }
+    ],
+    "answer": {
+      "optionId": "b"
+    },
+    "explanation": "The floor is large enough: 2,000 ÷ 60 is about 33 square feet each, far above the limit of 7. But a higher number brings its own requirements. One way out is allowed for up to 49 people, so with 60 the room needs a second one. The club can have 60 readers if the design gives it that exit and meets the rest of the code.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Square feet for each person: library reading rooms 50 net.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.5.1",
+        "statement": "The load may be raised above the table's number if every other requirement of the code is met for the higher number and there are at least 7 square feet of occupiable floor for each person. The building official may ask for a seating or aisle diagram.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "A Group A or B space may have a single way out with up to 49 people, if the path of travel is also within its limit.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 to 1004.6 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.5 and 1006.2.1, printed page 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "105-107",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  },
+  {
+    "id": "PR-4406",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "type": "fill_blank",
+    "difficulty": 3,
+    "skill": "apply",
+    "pool": "later_check",
+    "stem": "A fairground's banquet hall measures 11,000 square feet inside its walls. This includes 200 square feet of closets. The hall has loose tables and chairs, for which the 2021 IBC gives 15 net. The hall has three exits. The width of Exit 1 is enough for 400 people, and the width of Exit 2 is enough for 180. The total must be enough, and the hall must also pass if any one exit is lost. For how many people must Exit 3 be wide enough, at the least?",
+    "answer": {
+      "value": 180,
+      "unit": "people",
+      "rounding": "Enter a whole number of people.",
+      "tolerance": 0
+    },
+    "steps": [
+      "Net floor area: 11,000 - 200 = 10,800",
+      "Occupant load: 10,800 ÷ 15 = 720 people",
+      "Total test: 720 - 400 - 180 = 140 for Exit 3",
+      "Half of the required number: 720 ÷ 2 = 360",
+      "Exit 1 lost: 360 - 180 = 180 for Exit 3",
+      "The larger of 140 and 180 is 180 people"
+    ],
+    "explanation": "Net floor area leaves the closets out. Then two tests apply. The total must serve all 720 people, and Exit 3 would need only 140 for that. But if a fire blocks the largest exit, the other two must still serve half of 720. That takes 180. Use the larger answer. Losing Exit 2 or Exit 3 is no problem, because Exit 1 alone serves more than half.",
+    "usesCodeValue": true,
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Square feet for each person: tables and chairs 15 net.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.5",
+        "statement": "Where more than one exit is required, the loss of any one must leave at least half of the required capacity.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 to 1004.6 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1005.5, printed page 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 202, floor area, net, printed page 2-14",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "190-192",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review"
+  }
+]

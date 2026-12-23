@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 365" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="365" fill="#fff"/>
+<text x="20" y="30" font-weight="600">Rooms on the list: 1,000 sq ft</text>
+<rect x="20" y="42" width="270" height="54" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="155" y="75" text-anchor="middle" font-weight="600">Net area 1,000</text>
+<text x="20" y="140" font-weight="600">Add the paths between them, and interior walls (30 percent here)</text>
+<rect x="20" y="152" width="270" height="54" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="155" y="185" text-anchor="middle">Net 1,000</text>
+<rect x="290" y="152" width="81" height="54" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="330" y="185" text-anchor="middle">+ 300</text>
+<text x="390" y="185" font-weight="600">Usable area 1,300</text>
+<text x="20" y="250" font-weight="600">Add what the whole building needs (usable is 80 percent of it here)</text>
+<rect x="20" y="262" width="270" height="54" fill="#cfe5e1" stroke="#1d2624" stroke-width="2"/>
+<text x="155" y="295" text-anchor="middle">Net 1,000</text>
+<rect x="290" y="262" width="81" height="54" fill="#fff" stroke="#1d2624" stroke-width="2"/>
+<text x="330" y="295" text-anchor="middle">+ 300</text>
+<rect x="371" y="262" width="88" height="54" fill="#e3e7e5" stroke="#1d2624" stroke-width="2"/>
+<text x="415" y="295" text-anchor="middle">+ 325</text>
+<text x="478" y="295" font-weight="600">Gross area 1,625</text>
+<text x="20" y="346" font-size="14">The last part holds the outside walls, shared lobby, stairs, elevators, shafts and machine rooms.</text>
+</svg>

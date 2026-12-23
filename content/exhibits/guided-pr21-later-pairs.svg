@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#1d2624">
+<rect width="700" height="360" fill="#fff"/>
+<rect x="20" y="20" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="182" y="48" text-anchor="middle" font-weight="600">Counter and lounge</text>
+<text x="182" y="74" text-anchor="middle">Visitors sign in, then walk</text>
+<text x="182" y="93" text-anchor="middle">through.</text>
+<rect x="62" y="114" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="355" y="20" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="517" y="48" text-anchor="middle" font-weight="600">Laundry and sleeping room</text>
+<text x="517" y="74" text-anchor="middle">Clean blankets go over every</text>
+<text x="517" y="93" text-anchor="middle">hour.</text>
+<rect x="397" y="114" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="20" y="190" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="182" y="218" text-anchor="middle" font-weight="600">Counter and director's office</text>
+<text x="182" y="244" text-anchor="middle">Adoption papers are approved</text>
+<text x="182" y="263" text-anchor="middle">on a screen.</text>
+<rect x="62" y="284" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="355" y="190" width="325" height="150" fill="#f4f6f5" stroke="#1d2624" stroke-width="2"/>
+<text x="517" y="218" text-anchor="middle" font-weight="600">Workshop and sleeping room</text>
+<text x="517" y="244" text-anchor="middle">The rabbits startle when the</text>
+<text x="517" y="263" text-anchor="middle">saw runs.</text>
+<rect x="397" y="284" width="240" height="42" fill="#fff" stroke="#7b8984" stroke-width="1.5" stroke-dasharray="6 4"/>
+</svg>

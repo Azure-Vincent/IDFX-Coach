@@ -1,0 +1,281 @@
+[
+  {
+    "id": "L-PR.1.4",
+    "revision": 1,
+    "area": "PR",
+    "task": "PR.1",
+    "title": "Occupant load: harder cases",
+    "minutes": 12,
+    "why": "A jazz club has booths along one wall, loose tables in the middle and people standing by the bar. The designer divides the whole floor by one factor and plans the exits for that number. The code official finds many more people, and the finished drawings go back to the start.",
+    "bigIdea": "Count each part of a room in its own way, add the parts, and then check that the exits can share the total.",
+    "newTerms": [
+      "fixed-seating"
+    ],
+    "prerequisites": [
+      {
+        "lessonId": "L-EC.3.3",
+        "reason": "It explains occupant load, factors, gross and net floor area, and why one way out can serve only 49 people."
+      }
+    ],
+    "explain": [
+      {
+        "heading": "One room, several ways of sitting",
+        "markdown": "You already know how to find the [[occupant-load]] of a simple room. Many real rooms mix booths, loose tables and standing space. Split the room into parts by what people do in each one.\n\n- **[[fixed-seating|Fixed seats]]**, which cannot move: count them. Benches without arms count 18 inches for each person. Booths count 24, along the backrest. Work out each bench by itself, and drop a leftover piece that is too short for one more person. A 100-inch bench holds 5 people, because 100 ÷ 18 = 5.6. Wheelchair spaces and companion seats count one each.\n- **Everything else:** floor area ÷ factor, with the factor for that activity. Here a fraction rounds up.\n\nThen add the parts. Do not count the same floor twice. The area under the booths stays out of the area for the tables."
+      },
+      {
+        "heading": "A client who wants more people",
+        "markdown": "The number you calculate is not the most you may plan for. The 2021 International Building Code (IBC) allows a higher one on two conditions:\n\n- every other requirement works for the higher number, such as exits and toilets\n- there are at least **7 square feet** of floor that people can use for each person.\n\nWhy? The danger is not a large number. It is a large number in a building made for a smaller one. The [[code-official]] may ask for a drawing that shows seats and aisles.\n\nGoing lower is different. As you learned before, that always needs approval."
+      },
+      {
+        "heading": "How the exits share people",
+        "markdown": "First follow the doors, as before, and add anyone who must pass through the room. Then share.\n\nThe codes guidebook divides the people equally among the exits. With 200 people and two exits, plan each one for at least 100.\n\nAll the exits together must serve everyone. The code adds a safety test. **If any one exit is lost, the others must still serve at least half of the required number.** A fire may block the largest one. So a large front door and a tiny back door may fail, even when the total looks generous."
+      },
+      {
+        "heading": "How many ways out",
+        "markdown": "Above 49 people, spaces such as clubs, halls and offices need two. From 501 people a space needs three, and above 1,000 it needs four. Turning people into door widths is a later lesson."
+      }
+    ],
+    "picture": {
+      "caption": "One room, several kinds of seating. Each part is counted in its own way, and the total is shared between the two exits. Aisles are left out to keep the drawing simple.",
+      "exhibit": {
+        "file": "exhibits/guided-pr14-jazz-club.svg",
+        "width": 700,
+        "height": 380,
+        "alt": "Plan of a jazz club. Booths along the top wall: 8 benches of 4 feet each hold 16 people. Loose tables and chairs: 900 square feet net divided by 15 is 60. Standing by the bar: 150 divided by 5 is 30. Stage: 150 divided by 15 is 10. Kitchen, which opens only into the club: 400 gross divided by 200 is 2. The total is 118 people. There are two exits, one on the left and one on the right, for 59 people each."
+      }
+    },
+    "example": {
+      "situation": "The jazz club is one room with a kitchen behind it. The kitchen opens only into the club. The drawing shows the parts. There are 4 booths, each with two benches that are 4 feet long at the backrest. The owner says, \"The band is only five people, so forget the stage.\" How many people must each of the two exits serve?",
+      "steps": [
+        {
+          "do": "Count the booths: 4 feet is 48 inches, and 48 ÷ 24 = 2 people on each bench. Then 8 x 2 = 16.",
+          "why": "Booths are fixed, so their length counts, not their floor area."
+        },
+        {
+          "do": "Divide the open parts. Tables: 900 ÷ 15 = 60. Standing: 150 ÷ 5 = 30. Stage: 150 ÷ 15 = 10.",
+          "why": "In the 2021 IBC, tables and chairs are 15 net, standing space is 5 net and stages are 15 net. The code counts the stage by area, whatever the band's size."
+        },
+        {
+          "do": "Add the kitchen: 400 ÷ 200 = 2.",
+          "why": "Commercial kitchens are 200 gross. The cooks can leave only through the club."
+        },
+        {
+          "do": "Add everything: 16 + 60 + 30 + 10 + 2 = 118 people.",
+          "why": "All of them use the club's exits. This is more than 49, so two exits are needed."
+        },
+        {
+          "do": "Share: 118 ÷ 2 = 59 people for each exit. If one is lost, the other serves 59, which is half of 118.",
+          "why": "Equal shares pass the safety test by themselves."
+        }
+      ],
+      "result": "Plan each exit for at least 59 people. Dividing the club room's floor by 15 alone would have hidden the crowd at the bar. If the owner wants the band counted as five people, the code official must approve the lower number."
+    },
+    "tryIt": {
+      "problem": "A temple hall has 10 fixed benches without arms, each 144 inches long. There are 5 wheelchair spaces and 5 companion seats. At the back is an open area of 570 net square feet with loose tables and chairs for shared meals. The hall has two exits and no other rooms.\n\nThe 2021 IBC gives 15 net for tables and chairs. How many people must each exit serve? The director says, \"Nearly everyone uses the big front door. Plan it for 90 people and the small side door for 40. Together that is more than enough.\" What do you answer?",
+      "hints": [
+        "The hall has three kinds of places. Work out each one before you add.",
+        "For a bench, divide the length by the inches allowed for one person.",
+        "For the director's idea, take away one door at a time. How many people can the other door still serve, and how many must it serve?"
+      ],
+      "solution": [
+        "**Benches:** 144 ÷ 18 = 8 people on each. Then 10 x 8 = 80.",
+        "**Wheelchair spaces and companions:** 5 + 5 = 10.",
+        "**Back area:** 570 ÷ 15 = 38 people.",
+        "**Total:** 80 + 10 + 38 = 128. Each exit: 128 ÷ 2 = 64 people.",
+        "**The director's total:** 90 + 40 = 130, which is more than 128. That is only the first test.",
+        "**One door lost:** half of 128 is 64. If a fire blocks the front door, the side door serves only 40. The idea fails."
+      ],
+      "answer": "Each exit must serve 64 people. The front door may be planned for more, but the side door may not go below 64. Tell the director that daily habit does not count here. In a fire, the big door may be the one that nobody can reach."
+    },
+    "exam": {
+      "tested": "You may be given a room with mixed seating and asked for a total or for the load at one exit. You may also be asked what must happen before an owner can plan for more people.",
+      "clues": [
+        "\"Booths\", \"benches\" or \"fixed\": measure or count the seats.",
+        "\"The owner would like more\": check 7 square feet each and all other requirements.",
+        "\"The owner expects fewer\": a lower number needs approval.",
+        "\"Loss of one exit\": the rest must serve at least half."
+      ],
+      "trap": "Dividing the whole room by one factor, and then adding the fixed seats as well. That counts part of the floor twice.",
+      "memorize": "Count fixed seats and divide open areas, then add. One exit lost must leave half. A second way out is needed above 49 people, and a third from 501.",
+      "lookUp": "IBC Chapter 10: section 1004 for the factors, fixed seats and higher numbers, section 1005.5 for the half rule, and section 1006 for the number of exits."
+    },
+    "takeaways": [
+      "Split a mixed room by what people do, count each part its own way, and add.",
+      "A higher number is allowed when the whole design works for it, with at least 7 square feet each.",
+      "Share the people among the exits. If one exit is lost, the rest must still serve half."
+    ],
+    "simpler": "Picture a ferry with rows of bolted seats, a snack area and an open deck.\n\nTo know how many people are on board, you count the seats. For the open deck you cannot count seats, so you ask how many people fit on that much floor. Then you add the two.\n\nNow think of the ways off. If the ferry has two ramps, you want each to handle its half of the crowd. And you want to know what happens if one ramp jams.\n\nMay the captain take more passengers? Yes, if there are enough life jackets and ramps for all of them, and if they are not packed too tightly.",
+    "another": {
+      "situation": "A spelling contest is looking for a hall. One hall has 1,190 net square feet and rows of loose chairs. The two exits are very wide. The organizer says, \"For the final we need 185 people. We have more than enough exit width, so the higher number is allowed, isn't it?\" The 2021 IBC gives 7 square feet net for loose chairs without tables. What do you answer?",
+      "steps": [
+        {
+          "do": "Find the calculated load: 1,190 ÷ 7 = 170 people.",
+          "why": "There are no fixed seats, so one factor covers the whole hall."
+        },
+        {
+          "do": "Look at the first condition: exits and all other requirements must work for 185.",
+          "why": "The wide exits may help here, but this is only one of two conditions."
+        },
+        {
+          "do": "Test the second condition: 185 x 7 = 1,295 sq ft.",
+          "why": "Each person needs at least 7 square feet, and the hall has only 1,190. The test fails."
+        },
+        {
+          "do": "See why there is no room to go up.",
+          "why": "The factor for loose chairs is already 7. So the calculated load is also the most that the hall may hold."
+        },
+        {
+          "do": "Look for another way: a larger hall, or a second room with a screen.",
+          "why": "More exit width cannot make the floor larger."
+        }
+      ],
+      "result": "The answer is no. The hall may be planned for 170 people and not for 185, however wide the exits are. Each exit is planned for at least 85. A higher number is possible only where the factor leaves more than 7 square feet for each person, as with tables."
+    },
+    "editionNote": "All values are from the 2021 IBC, the edition the exam uses. The code asks that losing any one exit leaves at least half of the required capacity. Dividing people equally among the exits is the guidebook's method, and it always meets that test. The guidebook measures booths along the front edge of the seat, while the 2021 IBC measures along the backrest. The limit of 49 people has other values for some uses, such as storage. It also needs a short enough path to the exit. A gathering space (the code calls it assembly), such as a hall or club, may hold more than 300 people and have a main exit. Then it follows an extra rule: the main exit must serve at least half. The guidebook says that the code official approves a higher number as well. The 2021 IBC only lets the official ask for a drawing. For a leftover piece of a bench or booth, the guidebook rounds down and says to ask the code official when in doubt.",
+    "checkQuestionIds": [
+      "PR-4401",
+      "PR-4402",
+      "PR-4403"
+    ],
+    "laterCheckIds": [
+      "PR-4404",
+      "PR-4405",
+      "PR-4406"
+    ],
+    "codeRefs": [
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.2.1",
+        "statement": "Where people leave through another space, the loads are added along the path.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-2",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.3",
+        "statement": "An area with several functions is calculated function by function, each with its own floor area.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1004.5",
+        "statement": "Square feet for each person: tables and chairs 15 net, loose chairs without tables 7 net, standing 5 net, stages 15 net, commercial kitchens 200 gross.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.5",
+        "statement": "The load may not be less than the area divided by the factor. The actual number may be used in place of a higher calculated one only where the building official approves.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.5.1",
+        "statement": "The load may be raised above the table's number if every other requirement of the code is met for the higher number and there are at least 7 square feet of occupiable floor for each person. The building official may ask for a seating or aisle diagram.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1004.6",
+        "statement": "Fixed seats, wheelchair spaces and companion seats count one each. Benches without arms count one person for each 18 inches, and booths one for each 24 inches along the backrest. Areas without fixed seats are calculated from floor area and added.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-3",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1005.5",
+        "statement": "Where more than one exit is required, the loss of any one must leave at least half of the required capacity.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "Table 1006.2.1",
+        "statement": "A Group A or B space may have a single way out with up to 49 people, if the path of travel is also within its limit.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-6",
+        "confirmedOn": "2026-12-23"
+      },
+      {
+        "code": "IBC",
+        "edition": "2021",
+        "section": "1006.2.1.1",
+        "statement": "A space for 501 to 1,000 people needs three ways out. More than 1,000 people need four.",
+        "confirmedIn": "2021 IBC, first printing, p. 10-5",
+        "confirmedOn": "2026-12-23"
+      }
+    ],
+    "sources": [
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "section 1004.2.1, printed page 10-2",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1004.3 to 1004.6 and Table 1004.5, printed page 10-3",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "sections 1005.5 and 1006.2.1, printed page 10-5",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "IBC",
+        "title": "International Building Code",
+        "edition": "2021",
+        "page": "Table 1006.2.1, printed page 10-6",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "105-107",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "110-112",
+        "openedOn": "2026-12-23"
+      },
+      {
+        "id": "CG",
+        "title": "The Codes Guidebook for Interiors",
+        "edition": "8th",
+        "page": "190-192",
+        "openedOn": "2026-12-23"
+      }
+    ],
+    "status": "needs_review",
+    "review": {
+      "round": 2,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 3,
+      "beginnerPassed": true,
+      "checkedOn": "2026-12-23",
+      "note": "Held after two rounds: an example had the same room size and answer as a mock exam question. It has been replaced, and both reviewers found no open problem in a third check. The Beginner is an AI, which is only a rough test."
+    }
+  }
+]
