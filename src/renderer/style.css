@@ -92,6 +92,7 @@ nav button:last-child{margin-top:var(--s5)}
 .top button{margin-left:auto}
 /* The save warning sits over the foot of the window, so that it never moves the page. */
 .alert{position:fixed;z-index:3;inset:auto 0 0 var(--rail-width);margin:0;max-width:none;padding:var(--s3) var(--edge-space);background:var(--badtint);color:var(--ink);border-top:2px solid var(--bad)}
+.notice{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s5);padding:var(--s3) var(--edge-space);background:var(--tint);color:var(--ink);border-bottom:1px solid var(--accent)}.notice p{margin:0;max-width:var(--measure);overflow-wrap:anywhere}
 main:has(>.alert){padding-bottom:5rem}html:has(.alert){scroll-padding-bottom:6rem}
 
 @media(max-width:800px),(max-height:520px){

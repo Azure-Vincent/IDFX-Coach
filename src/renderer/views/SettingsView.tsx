@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { TEXT_SIZES } from '../../core/display'
 import type { Settings } from '../../core/types'
 import type { ViewProps } from '../view'
+import { Backup } from './Backup'
 import { ScheduleForm } from './ScheduleForm'
 import './settings.css'
 
@@ -21,6 +22,7 @@ export function SettingsView({ data: { settings, version }, onSettings: onChange
     <h2>Test date and study time</h2>
     <ScheduleForm settings={settings} onSettings={onChange} />
     <Guidebook settings={settings} onChange={onChange} />
+    <Backup />
     <h2>About</h2>
     <p className="soft">Version {version}. IDFX Coach works offline and sends nothing. It is not affiliated with CIDQ, and its questions are original, not real exam items.</p></div>
 }

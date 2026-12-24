@@ -1,5 +1,5 @@
 /* SettingsView.tsx */
-.settings h2{margin-top:var(--s7)}.settings h1+h2{margin-top:0}
+.settings h2{margin-top:var(--s7)}.settings h1+h2,.settings dialog h2{margin-top:0}
 .settings .sample{background:var(--panel);border-radius:var(--radius);padding:var(--s4) var(--s5);max-width:calc(var(--measure) + 2*var(--s5))}
 .settings .sample p{margin:0}.settings .sample p:first-child{font-family:var(--serif);font-size:var(--t-lead);line-height:1.5;margin-bottom:var(--s2)}
 .settings .sample+p{margin-top:var(--s3)}.settings .chips{margin-bottom:0}.settings fieldset.chips{margin-bottom:var(--s5)}

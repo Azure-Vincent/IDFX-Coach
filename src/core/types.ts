@@ -131,7 +131,10 @@ export type BookId = 'IBC' | 'IRC' | 'IPC' | 'A117.1'
 /** content/code-outline.json: the chapters and sections that CIDQ lists for the exam */
 export interface CodeBook { id: BookId; name: string; edition: string; url: string; chapters: { id: string; title: string; url?: string; sections: { id: string; title: string }[] }[] }
 export interface LookupTask { id: string; revision: number; prompt: string; book: BookId; section: string; why: string; words: string[]; near: { book: BookId; section: string; why: string }[]; sources: Source[]; status: Question['status'] }
-export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; /** The open mock exam */ mock?: MockExam; /** Mock questions that give each other away, so they never share an exam */ clashes: string[][]; lab: LabData; cases: OccupancyCase[]; books: CodeBook[]; lookups: LookupTask[]; version: string }
+export interface Bootstrap { exam: ExamConfig; questions: Question[]; vignettes: Vignette[]; lessons: Lesson[]; glossary: GlossaryTerm[]; flashcards: Flashcard[]; exhibits: Record<string, string>; settings: Settings; sessions: Partial<Record<Mode, PracticeSession>>; history: History; /** The open mock exam */ mock?: MockExam; /** Mock questions that give each other away, so they never share an exam */ clashes: string[][]; lab: LabData; cases: OccupancyCase[]; books: CodeBook[]; lookups: LookupTask[]; version: string; /** Something the learner should know about the progress file, said once */ notice?: string }
+/** What a backup holds */
+export interface BackupInfo { answers: number; mocks: number; cards: number; lessons: number; /** The last day with an answer or a card */ lastDay?: string }
+export interface OwnBackup { name: string; kind: 'auto' | 'before'; day: string; /** Local time, for a copy from before a restore */ time?: string }
 export interface Filters { areas: AreaId[]; types: (QuestionType | 'vignette')[]; difficulty: number[]; count: number }
 
 export interface Api {
@@ -157,5 +160,13 @@ export interface Api {
   /** Opens the learner's guidebook PDF at a printed page. Resolves to an error message, or null when opened. */
   openGuidebook(printedPage: number): Promise<string | null>
   saveSettings(s: Settings): Promise<void>
+  /** Asks where to save, then writes a backup. Resolves to its path, or null if cancelled. */
+  saveBackup(): Promise<string | null>
+  /** The copies the app made by itself, newest first */
+  ownBackups(): Promise<OwnBackup[]>
+  /** Reads one of the app's own copies, or a file the learner chooses, and holds it ready. Resolves to an error message, or null if cancelled. */
+  readBackup(name?: string): Promise<{ from: string; info: BackupInfo; now: BackupInfo } | string | null>
+  /** Replaces all progress with the backup that was read last, and loads the app again */
+  restoreBackup(): Promise<void>
   openSource(url: string): Promise<void>
 }

@@ -133,6 +133,7 @@ export function App() {
         {NAV.map(([id, label]) => <button key={id} aria-current={view === id ? 'page' : undefined} onClick={() => go(id)}>{label}</button>)}
       </nav>
       <main ref={main} tabIndex={-1}>
+        {data.notice && <div role="alert" className="notice"><p>{data.notice}</p><button onClick={() => { change(() => ({ notice: undefined })); main.current?.focus({ preventScroll: true }) }}>Dismiss</button></div>}
         {unsaved && <p role="alert" className="alert">Your latest change is not saved yet. IDFX Coach will keep trying. Close any backup or sync tool that may be using its files.</p>}
         {session
           ? <Practice key={session.id} data={data} session={session} onSave={s => save(s.mode, s)} onHistory={props.onHistory} onQuestion={props.onQuestion} onLeave={leave} onFinish={() => { save(session.mode, null); leave() }} />

@@ -1,12 +1,14 @@
 import { app, BrowserWindow, dialog, ipcMain, Menu, session, shell } from 'electron'
 import { closeSync, existsSync, openSync, readdirSync, readFileSync, readSync } from 'node:fs'
-import { join } from 'node:path'
+import { basename, join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import type { Bootstrap, CardState, Cause, CodeBook, Drill, ExamConfig, Flashcard, GlossaryTerm, LabData, Lesson, LookupTask, MockExam, Mode, OccupancyCase, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings, Vignette } from '../core/types'
 import { applyOverride, editError, REPORTS } from '../core/edits'
 import { finish, refit } from '../core/mock'
 import { reconcile } from '../core/session'
-import { scale, Store } from './db'
+import { localDay } from '../core/dates'
+import { dailyBackup, EXTENSION, openProgress, ownBackups, restore, saveBackup, Staged } from './backup'
+import { scale, type Store } from './db'
 
 const root = app.isPackaged ? process.resourcesPath : app.getAppPath()
 const json = <T>(file: string): T => JSON.parse(readFileSync(file, 'utf8'))
@@ -40,9 +42,16 @@ function start() {
     [`exhibits/${f}`, `data:image/svg+xml;base64,${readFileSync(join(root, 'content', 'exhibits', f)).toString('base64')}`]))
   const links = new Set([...originals.values(), ...lessons, ...flashcards, ...cases, ...lookups].flatMap(x => [...x.sources.map(s => s.url), ...('codeRefs' in x ? x.codeRefs ?? [] : []).map(c => c.confirmedIn)]))
   for (const b of books) for (const u of [b.url, ...b.chapters.map(c => c.url)]) links.add(u)
-  store = new Store(join(app.getPath('userData'), 'progress.db'))
+  const dir = app.getPath('userData'), opened = openProgress(dir)
+  store = opened.store
+  let notice = opened.notice, staged: Staged | undefined
+  // From a restore until the page has loaded again, the page still holds the old progress and must not write it back.
+  let stale = false
+  const write = <A extends unknown[], R>(name: string, f: (...a: A) => R) => ipcMain.handle(name, (_e, ...a) => { if (stale) throw new Error('Progress was replaced'); return f(...a as A) })
   // The questions with the learner's own reports and edits in place
-  const own = store.overrides(), byId = new Map([...originals].map(([id, q]) => [id, applyOverride(q, own.get(id))]))
+  let byId = new Map<string, Question>()
+  const fit = () => { const own = store.overrides(); byId = new Map([...originals].map(([id, q]) => [id, applyOverride(q, own.get(id))])) }
+  fit()
   const change = (id: string, write: (q: Question) => void) => {
     const q = originals.get(id)
     if (!q) throw new Error('Unknown question')
@@ -53,40 +62,69 @@ function start() {
   }
 
   // Fitted to the current questions when read. Nothing is written at start, so a locked file cannot stop the app from opening.
-  const sessions = () => Object.fromEntries(Object.values(store.sessions()).flatMap(s => { const fit = reconcile(s, byId); return fit ? [[s.mode, fit]] : [] }))
+  const sessions = () => Object.fromEntries(Object.values(store.sessions()).flatMap(s => { const now = reconcile(s, byId); return now ? [[s.mode, now]] : [] }))
 
   const mock = () => { const e = store.openMock(); return e && refit(e, byId) }
 
-  ipcMain.handle('bootstrap', (): Bootstrap => ({ exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), mock: mock(), clashes, lab, cases, books, lookups, version: app.getVersion() }))
-  ipcMain.handle('saveSession', (_e, mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
-  ipcMain.handle('submit', (_e, s: PracticeSession) => {
+  ipcMain.handle('bootstrap', (): Bootstrap => {
+    const say = notice
+    notice = undefined; stale = false
+    return { ...(say && { notice: say }), exam, questions: [...byId.values()], vignettes, lessons, glossary, flashcards, exhibits, settings: store.settings(), sessions: sessions(), history: store.history(), mock: mock(), clashes, lab, cases, books, lookups, version: app.getVersion() }
+  })
+  write('saveSession', (mode: Mode, s: PracticeSession | null) => store.saveSession(mode, s))
+  write('submit', (s: PracticeSession) => {
     const q = byId.get(s.items[s.index]?.questionId ?? '')
     if (!q) throw new Error('Unknown question')
     return store.submit(s, q)
   })
-  ipcMain.handle('saveMock', (_e, e: MockExam) => store.saveMock(e))
-  ipcMain.handle('finishMock', (_e, e: MockExam) => store.finishMock(finish(refit(e, byId), byId), byId))
-  ipcMain.handle('saveSettings', (_e, s: Settings) => {
+  write('saveMock', (e: MockExam) => store.saveMock(e))
+  write('finishMock', (e: MockExam) => store.finishMock(finish(refit(e, byId), byId), byId))
+  write('saveSettings', (s: Settings) => {
     // The new text size shows at once, even when the save has to be tried again.
     win?.webContents.setZoomFactor(scale(s.textScale)); store.saveSettings(s)
   })
-  ipcMain.handle('saveDrill', (_e, d: Drill) => {
+  write('saveDrill', (d: Drill) => {
     if (!(d.kind === 'lab' ? lab.skills : lookups).some(x => x.id === d.item)) throw new Error('Unknown item')
     return store.saveDrill({ kind: d.kind, item: d.item, correct: d.correct === true, seconds: Math.max(0, Number(d.seconds) || 0) })
   })
-  ipcMain.handle('setCause', (_e, id: string, cause: Cause | null) => store.setCause(id, cause))
-  ipcMain.handle('reportQuestion', (_e, id: string, r: Pick<QuestionReport, 'kind' | 'note'> | null) => change(id, () => {
+  write('setCause', (id: string, cause: Cause | null) => store.setCause(id, cause))
+  write('reportQuestion', (id: string, r: Pick<QuestionReport, 'kind' | 'note'> | null) => change(id, () => {
     if (r && !REPORTS.some(([k]) => k === r.kind)) throw new Error('Unknown kind of report')
     store.setReport(id, r && { kind: r.kind, note: String(r.note).slice(0, 2000) })
   }))
-  ipcMain.handle('editQuestion', (_e, id: string, e: QuestionEdit | null) => change(id, q => {
+  write('editQuestion', (id: string, e: QuestionEdit | null) => change(id, q => {
     const wrong = e && editError(q, e)
     if (wrong) throw new Error(wrong)
     store.setEdit(id, q.revision, e)
   }))
-  ipcMain.handle('reviewCard', (_e, c: CardState, r: Rating) => store.reviewCard(c, r))
-  ipcMain.handle('markLessonRead', (_e, id: string, rev: number, read: boolean) => store.markLessonRead(id, rev, read))
-  ipcMain.handle('flagLesson', (_e, id: string, on: boolean) => store.flagLesson(id, on))
+  write('reviewCard', (c: CardState, r: Rating) => store.reviewCard(c, r))
+  write('markLessonRead', (id: string, rev: number, read: boolean) => store.markLessonRead(id, rev, read))
+  write('flagLesson', (id: string, on: boolean) => store.flagLesson(id, on))
+  ipcMain.handle('saveBackup', async () => {
+    const r = await dialog.showSaveDialog(win!, { title: 'Save a backup', defaultPath: join(app.getPath('documents'), `IDFX Coach ${localDay(new Date())}.${EXTENSION}`), filters: [{ name: 'IDFX Coach backup', extensions: [EXTENSION] }] })
+    if (!r.filePath) return null
+    saveBackup(store, r.filePath)
+    return r.filePath
+  })
+  ipcMain.handle('ownBackups', () => ownBackups(dir))
+  ipcMain.handle('readBackup', async (_e, name?: string) => {
+    let from = name && ownBackups(dir).some(b => b.name === name) ? join(dir, 'backups', name) : undefined
+    if (name && !from) return 'That copy is no longer there.'
+    from ??= (await dialog.showOpenDialog(win!, { title: 'Choose a backup', properties: ['openFile'], filters: [{ name: 'IDFX Coach backup', extensions: [EXTENSION] }] })).filePaths[0]
+    if (!from) return null
+    staged = undefined
+    try { staged = new Staged(from, dir); return { from: basename(from), info: staged.info, now: store.summary() } } catch (e) { return (e as Error).message }
+  })
+  ipcMain.handle('restoreBackup', () => {
+    if (!staged) throw new Error('No backup was read')
+    restore(store, staged, dir)
+    staged = undefined; stale = true; fit()
+    notice = 'Your backup is restored. The progress it replaced is kept as a copy in Settings.'
+    win?.webContents.reload()
+  })
+  // A copy a day, soon after the window is there. A locked file or a full disk is no reason to disturb the learner, and the next hour tries again.
+  const daily = () => { try { dailyBackup(store, dir) } catch (e) { console.warn('No daily copy:', e) } }
+  setTimeout(daily, 3000); setInterval(daily, 3_600_000)
   ipcMain.handle('choosePdf', async () => {
     const r = await dialog.showOpenDialog(win!, { title: 'Choose your guidebook PDF', properties: ['openFile'], filters: [{ name: 'PDF', extensions: ['pdf'] }] })
     return r.filePaths[0] ?? null

@@ -2,15 +2,15 @@ name: Windows build
 concurrency:
   group: windows-${{ github.ref }}
   cancel-in-progress: true
+# Started by hand only: Actions, Windows build, Run workflow.
 on:
-  push:
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   build:
     runs-on: windows-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,24 +19,42 @@ jobs:
       - run: npm run check:content
       - run: npm run typecheck
       - run: npm test
-      - run: npm run dist:win
+      - id: build
+        if: ${{ !cancelled() }}
+        run: npm run dist:win
+      # Everything runs even when a step fails, so that one run tells everything. A failure still marks the run and the installer's name.
       - name: Test the packaged app
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:app -- "release/win-unpacked/IDFX Coach.exe"
-      - name: Test the study features in the packaged app
+      - name: Test the study features
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:study -- "release/win-unpacked/IDFX Coach.exe"
-      - name: Test the nine-part lesson in the packaged app
+      - name: Test the nine-part lesson
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:lessons -- "release/win-unpacked/IDFX Coach.exe"
       - name: Open every lesson and try its words, pictures and links
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:tour -- "release/win-unpacked/IDFX Coach.exe"
-      - name: Sit a mock exam in the packaged app
+      - name: Sit a mock exam
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:mock -- "release/win-unpacked/IDFX Coach.exe"
-      - name: Use Code Lab, Code Lookup and Plan Reading in the packaged app
+      - name: Use Code Lab, Code Lookup and Plan Reading
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:code -- "release/win-unpacked/IDFX Coach.exe"
-      - name: Test faults in the packaged app
+      - name: Test faults
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: npm run test:faults -- "release/win-unpacked/IDFX Coach.exe"
-      - uses: actions/upload-artifact@v4
+      - name: Test backup, recovery and a timed three-hour exam
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: npm run test:backup -- "release/win-unpacked/IDFX Coach.exe"
+      - name: Install, use, update, uninstall and reinstall
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        run: npm run test:installer
+      - name: Keep the installer
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        uses: actions/upload-artifact@v4
         with:
-          name: IDFX-Coach-Windows
+          name: ${{ job.status == 'success' && 'IDFX-Coach-Windows' || 'IDFX-Coach-Windows-tests-failed' }}
           path: release/IDFX-Coach-Setup-*.exe
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90

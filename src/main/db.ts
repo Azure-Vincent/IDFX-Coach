@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-import type { Attempt, CardState, Cause, Drill, History, LessonProgress, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
+import type { Attempt, BackupInfo, CardState, Cause, Drill, History, LessonProgress, MockExam, Mode, PracticeSession, Question, QuestionEdit, QuestionReport, Rating, Settings } from '../core/types'
 import { localDay } from '../core/dates'
 import type { Override } from '../core/edits'
 import { grade } from '../core/grade'
@@ -32,6 +32,8 @@ const MIGRATIONS = [`
 
 /** Text size as page zoom, kept to the range the layout supports */
 export const scale = (n: unknown) => Math.min(1.6, Math.max(0.9, Number(n) || 1))
+const DAMAGE = [11, 26]
+const DAMAGED = 'The progress file is damaged.'
 const DEFAULTS: Settings = { theme: 'system', textScale: 1, guidebookOffset: 34 }
 
 export class Store {
@@ -39,12 +41,58 @@ export class Store {
   constructor(file: string) {
     // Waiting blocks the window, so wait briefly and let the interface retry.
     this.db = new DatabaseSync(file, { timeout: 200 })
-    this.db.exec('PRAGMA journal_mode = WAL; PRAGMA synchronous = FULL')
-    const at = (this.db.prepare('PRAGMA user_version').get() as { user_version: number }).user_version
-    if (at > MIGRATIONS.length) throw new Error('This progress file was saved by a newer version of IDFX Coach.')
-    MIGRATIONS.slice(at).forEach((sql, i) => this.db.exec(`BEGIN; ${sql} PRAGMA user_version = ${at + i + 1}; COMMIT`))
+    // An open file cannot be moved or deleted on Windows, so a failed start must let go of it.
+    try {
+      this.db.exec('PRAGMA journal_mode = WAL; PRAGMA synchronous = FULL')
+      const at = (this.db.prepare('PRAGMA user_version').get() as { user_version: number }).user_version
+      if (at > MIGRATIONS.length) throw new Error('This progress file was saved by a newer version of IDFX Coach.')
+      MIGRATIONS.slice(at).forEach((sql, i) => this.db.exec(`BEGIN; ${sql} PRAGMA user_version = ${at + i + 1}; COMMIT`))
+    } catch (e) { this.db.close(); throw e }
   }
   close() { this.db.close() }
+
+  /** Throws when the file is damaged. A file that another program holds, or a disk that fails to read, says nothing about the file. */
+  check() {
+    let found: unknown[]
+    try { found = this.db.prepare('PRAGMA quick_check(1)').all() } catch (e) { if (Store.isDamage(e)) throw e; return }
+    const said = (found[0] as { quick_check?: string } | undefined)?.quick_check ?? '', code = /error code=(\d+)/.exec(said)
+    if (said !== 'ok' && !(code && !DAMAGE.includes(Number(code[1]) & 255))) throw new Error(DAMAGED)
+  }
+  /** SQLite reports a damaged file as CORRUPT (11) or as no database at all (26). */
+  static isDamage(e: unknown) { return e instanceof Error && (e.message === DAMAGED || DAMAGE.includes(((e as { errcode?: number }).errcode ?? 0) & 255)) }
+  /** Opens a private copy of a backup, brings it up to date, and reads all of it once. Throws when it is not a sound backup. */
+  static readBackup(file: string): Store {
+    const db = new DatabaseSync(file, { readOnly: true })
+    try {
+      const at = (db.prepare('PRAGMA user_version').get() as { user_version: number }).user_version
+      if (at < 1 || !db.prepare("SELECT 1 FROM sqlite_schema WHERE type = 'table' AND name = 'attempts'").get()) throw new Error('Not a backup')
+    } finally { db.close() }
+    const store = new Store(file)
+    try { store.check(); store.settings(); store.sessions(); store.openMock(); store.overrides(); store.history(); return store } catch (e) { store.close(); throw e }
+  }
+  /** Writes everything into one new file, which must not exist yet. */
+  copyTo(file: string) { this.db.prepare('VACUUM INTO ?').run(file) }
+  /** Replaces every table with those of a file at the same version, all or nothing. */
+  replaceWith(file: string) {
+    this.db.prepare('ATTACH ? AS other').run(file)
+    try {
+      this.db.exec('BEGIN IMMEDIATE')
+      try {
+        for (const { name } of this.db.prepare("SELECT name FROM main.sqlite_schema WHERE type = 'table' AND name NOT LIKE 'sqlite_%'").all() as { name: string }[]) {
+          const columns = (this.db.prepare(`PRAGMA main.table_info("${name}")`).all() as { name: string }[]).map(c => `"${c.name}"`).join(', ')
+          this.db.exec(`DELETE FROM main."${name}"; INSERT INTO main."${name}" (${columns}) SELECT ${columns} FROM other."${name}"`)
+        }
+        this.db.exec('COMMIT')
+      } catch (e) { this.db.exec('ROLLBACK'); throw e }
+    } finally { this.db.exec('DETACH other') }
+  }
+  /** What the file holds, for the learner to recognize it by */
+  summary(): BackupInfo {
+    const n = (sql: string) => (this.db.prepare(sql).get() as { n: number }).n
+    const last = (this.db.prepare('SELECT max(day) day FROM (SELECT day FROM attempts UNION ALL SELECT day FROM card_reviews UNION ALL SELECT day FROM drills)').get() as { day: string | null }).day
+    return { answers: n('SELECT count(*) n FROM attempts'), mocks: n('SELECT count(*) n FROM mocks WHERE finished_at IS NOT NULL'), cards: n('SELECT count(*) n FROM card_reviews'),
+      lessons: n('SELECT count(*) n FROM lesson_progress WHERE read_at IS NOT NULL'), ...(last && { lastDay: last }) }
+  }
 
   settings(): Settings {
     const row = this.db.prepare("SELECT value FROM settings WHERE key = 'app'").get() as { value: string } | undefined

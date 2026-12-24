@@ -2,7 +2,7 @@
 
 An offline Windows 10/11 study app for the NCIDQ Interior Design Fundamentals Exam (IDFX). No account, no telemetry, no network access.
 
-**Status: stage 5 of 6.** Stage 6 (final tests of scoring, timing, weighting and scheduling, backup, and the finished installer) is not started. Mock exams, Code Lab, Plan Reading and Code Lookup work. Seventy short lessons (53 passed review, 17 were released after corrections), a 30-question diagnostic, practice, weak spots, flashcards, the mistake log, and the Today dashboard and weekly plan work. Practice uses only questions checked against a named source. Mock questions appear first in a mock exam. One that you miss can come back in Mistakes. The 38 stage 2 samples were never verified, so the app no longer shows them.
+**Status: version 1.0.0, all six stages built.** It has 70 short lessons (53 passed review, 17 were released after corrections), 1,008 questions checked against a named source, flashcards, mock exams, Code Lab, Plan Reading and Code Lookup. The lessons were reviewed by AI only. No person has tested the app or the lessons yet.
 
 Not affiliated with CIDQ. No question here is, or claims to be, a real exam item.
 
@@ -10,11 +10,17 @@ Not affiliated with CIDQ. No question here is, or claims to be, a real exam item
 
 1. On GitHub, open **Actions**, then the latest **Windows build** run.
 2. Under **Artifacts**, download **IDFX-Coach-Windows** and unzip it.
-3. Run `IDFX-Coach-Setup-0.8.2.exe`. It installs for your Windows user only.
+3. Run `IDFX-Coach-Setup-1.0.0.exe`. It installs for your Windows user only.
 
 The installer is not code-signed, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**, only if you downloaded it from this repository.
 
-Your progress is stored in `%APPDATA%\IDFX Coach\progress.db`. Uninstalling the app keeps that file.
+Your progress is stored in `%APPDATA%\IDFX Coach\progress.db`. Uninstalling the app keeps that file. To update, run the newer installer over the old one.
+
+## Backup
+
+**Settings**, then **Save a backup**, writes one `.idfxbackup` file with your answers, mock exams, flashcards, lessons, mistakes, edited questions and settings. **Restore from a file** puts it back, on this computer or another. A restore replaces everything, and the app first keeps a copy of what it replaces.
+
+The app also keeps a copy for each of the last seven days that you used it, in `%APPDATA%\IDFX Coach\backups`. If the progress file is ever damaged, the app goes back to the newest good copy, tells you, and keeps the damaged file. These copies are on the same disk, so save your own backup somewhere else now and then.
 
 ## Mock exams
 
@@ -45,7 +51,7 @@ Needs Node.js 22 or later.
 | `npm ci` | Install the tools |
 | `npm run dev` | Run the app with live reload |
 | `npm run check:content` | Validate questions, scenarios and drawings |
-| `npm test` | Scoring, session and database tests |
+| `npm test` | Scoring of every question, exam timing, blueprint weighting, scheduling over seven months in four time zones, backup and database tests |
 | `npm run build` then `npm run test:app` | Drive the real app: 40 questions by keyboard, report and edit, crash and resume, accessibility, offline |
 | `npm run build` then `npm run test:study` | Drive the study features: schedule, diagnostic, lesson and check, mistake log, flashcards, weak spots, restart |
 | `npm run build` then `npm run test:tour` | Open all nine-part lessons and try every glossary word, picture, button and link |
@@ -53,6 +59,8 @@ Needs Node.js 22 or later.
 | `npm run build` then `npm run test:mock` | Sit a mock exam: all question types, flags, calculator, crash, break, leaving, results, time running out |
 | `npm run build` then `npm run test:code` | Code Lab right and wrong, a timed Code Lookup round, publisher links, Plan Reading, crash and resume |
 | `npm run build` then `npm run test:faults` | Locked progress file, midnight, stray keys, focus |
+| `npm run build` then `npm run test:backup` | Save, refuse and restore backups, recover a damaged file, and sit a three-hour exam on a simulated clock |
+| `npm run dist:win` then `npm run test:installer` | Windows only, on a computer without IDFX Coach: install, use, install over, uninstall and reinstall, with progress kept |
 | `npm run dist:win` | Build the Windows installer (run on Windows) |
 
 ## Where things are
@@ -65,5 +73,7 @@ Needs Node.js 22 or later.
 - `schemas/`: the rules content must pass
 - `src/core`: scoring and session logic; `src/main`: database and window; `src/renderer`: screens
 - `docs/stage-1/`: [source report](docs/stage-1/source-report.md), [architecture](docs/stage-1/architecture.md), wireframes
+
+A Windows build starts only by hand: **Actions**, **Windows build**, **Run workflow**.
 
 The study books are never stored here. PDFs and extracted text are blocked by `.gitignore`, and the build fails if one reaches the package.
