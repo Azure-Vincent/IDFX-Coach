@@ -2,7 +2,7 @@
 
 An offline Windows 10/11 study app for the NCIDQ Interior Design Fundamentals Exam (IDFX). No account, no telemetry, no network access.
 
-**Status: stage 5 of 6.** Stage 6 (final tests of scoring, timing, weighting and scheduling, backup, and the finished installer) is not started. Mock exams, Code Lab, Plan Reading and Code Lookup work. Seventy short lessons (52 passed review, 17 were released after corrections, 1 is held), a 30-question diagnostic, practice, weak spots, flashcards, the mistake log, and the Today dashboard and weekly plan work. Practice uses only questions checked against a named source. Mock questions appear first in a mock exam. One that you miss can come back in Mistakes. The 38 stage 2 samples were never verified, so the app no longer shows them.
+**Status: stage 5 of 6.** Stage 6 (final tests of scoring, timing, weighting and scheduling, backup, and the finished installer) is not started. Mock exams, Code Lab, Plan Reading and Code Lookup work. Seventy short lessons (53 passed review, 17 were released after corrections), a 30-question diagnostic, practice, weak spots, flashcards, the mistake log, and the Today dashboard and weekly plan work. Practice uses only questions checked against a named source. Mock questions appear first in a mock exam. One that you miss can come back in Mistakes. The 38 stage 2 samples were never verified, so the app no longer shows them.
 
 Not affiliated with CIDQ. No question here is, or claims to be, a real exam item.
 
@@ -10,7 +10,7 @@ Not affiliated with CIDQ. No question here is, or claims to be, a real exam item
 
 1. On GitHub, open **Actions**, then the latest **Windows build** run.
 2. Under **Artifacts**, download **IDFX-Coach-Windows** and unzip it.
-3. Run `IDFX-Coach-Setup-0.8.1.exe`. It installs for your Windows user only.
+3. Run `IDFX-Coach-Setup-0.8.2.exe`. It installs for your Windows user only.
 
 The installer is not code-signed, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**, only if you downloaded it from this repository.
 

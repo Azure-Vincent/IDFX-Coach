@@ -8,7 +8,7 @@
     "difficulty": 1,
     "skill": "recall",
     "pool": "lesson_check",
-    "stem": "In a courthouse annex, a designer marks the decision points on the plan. Which place should be marked?",
+    "stem": "In a courthouse annex, visitors walk from the front door to the records office. Which place on the route is a decision point?",
     "options": [
       {
         "id": "a",
@@ -22,13 +22,13 @@
       },
       {
         "id": "c",
-        "text": "The elevator lobby where three corridors begin",
-        "rationale": "Right. A visitor who steps out must choose one of three directions."
+        "text": "The top of the stairs, where halls lead off to both sides",
+        "rationale": "Right. A visitor must turn left or right here."
       },
       {
         "id": "d",
-        "text": "The stretch of corridor that has the best light",
-        "rationale": "Good light helps people to see a cue, but it does not create a choice."
+        "text": "The stretch of corridor that has the poorest light",
+        "rationale": "Better light would help people to see, but there is no choice to make here."
       }
     ],
     "answer": {
@@ -59,7 +59,12 @@
         "page": "printed pages 9 to 10 and 72"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-24",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
   },
   {
     "id": "SC-4402",
@@ -119,7 +124,7 @@
             "w": 40,
             "h": 36
           },
-          "rationale": "A visitor who has come this far has already made the right choice."
+          "rationale": "A visitor here has already chosen a direction at Place C."
         }
       ]
     },
@@ -151,7 +156,12 @@
         "page": "printed pages 9 to 10 and 72"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-24",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
   },
   {
     "id": "SC-4403",
@@ -171,13 +181,13 @@
       },
       {
         "id": "b",
-        "text": "At each turn, show only the next step toward \"Claims\"",
+        "text": "At each turn, put up a sign with the word \"Claims\" and an arrow",
         "rationale": "Right. Each cue has to last only as far as the next one, so nobody has to remember five turns."
       },
       {
         "id": "c",
         "text": "Hang a second copy of the board halfway along the route",
-        "rationale": "Visitors would again have to learn the rest of the route by heart."
+        "rationale": "Visitors would again have to learn the rest of the route by heart, and they managed only two turns."
       },
       {
         "id": "d",
@@ -213,7 +223,12 @@
         "page": "printed pages 9 to 10 and 72"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-24",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
   },
   {
     "id": "SC-4404",
@@ -262,7 +277,7 @@
             "w": 44,
             "h": 32
           },
-          "rationale": "Visitors notice the mistake here, but they made it earlier."
+          "rationale": "This is past the beetle hall. Visitors who get here made the mistake earlier."
         },
         {
           "id": "D",
@@ -305,7 +320,12 @@
         "page": "printed pages 9 to 10 and 72"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-24",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
   },
   {
     "id": "SC-4405",
@@ -321,7 +341,7 @@
       {
         "id": "a",
         "text": "Hang a larger sign with the same name on the same wall",
-        "rationale": "The rack hides the wall as well as the corridor, so a larger sign would be hidden too."
+        "rationale": "The sign already names the desk. A larger one still leaves the corridor out of sight."
       },
       {
         "id": "b",
@@ -335,7 +355,7 @@
       },
       {
         "id": "d",
-        "text": "Move the rack, so that people see into the corridor",
+        "text": "Move the leaflet rack to a different wall",
         "rationale": "Right. Open the view first. Then the path and the sign that is already there can do their work."
       }
     ],
@@ -360,7 +380,12 @@
         "page": "printed pages 20, 23 and 25"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-24",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
   },
   {
     "id": "SC-4406",
@@ -371,33 +396,33 @@
     "difficulty": 2,
     "skill": "judge",
     "pool": "later_check",
-    "stem": "A bank's operations floor has one long corridor with a turn at the far end. New staff walk past the turn. The corridor has pale walls and even light from end to end.\n\nYou may change only one thing. Which change uses what you know about how people read a space?",
+    "stem": "On a bank's operations floor, a side corridor opens off one long corridor. New staff walk past the opening. The long corridor has pale walls and even light from end to end.\n\nYou may change only one thing. Which change helps most?",
     "options": [
       {
         "id": "a",
         "text": "Paint the whole corridor in a strong, warm color",
-        "rationale": "The corridor would still look the same from end to end, so the turn stays hidden."
+        "rationale": "The corridor would look the same from end to end, so the opening would not stand out."
       },
       {
         "id": "b",
-        "text": "Use a deep color and brighter light at the turn only",
+        "text": "Paint the wall beside the opening in a deep color",
         "rationale": "Right. The one place that differs draws the eye, and it is where people must choose."
       },
       {
         "id": "c",
-        "text": "Lower the ceiling along the full length of the corridor",
-        "rationale": "The corridor would feel smaller, but nothing would mark the turn."
+        "text": "Add brighter light where staff enter the long corridor",
+        "rationale": "It draws the eye to a place where there is no choice to make."
       },
       {
         "id": "d",
-        "text": "Hang a row of matching pictures from one end to the other",
-        "rationale": "A regular row leads people straight on, past the turn."
+        "text": "Hang one large painting halfway to the opening",
+        "rationale": "It is easy to spot, but it marks a straight stretch and not the opening."
       }
     ],
     "answer": {
       "optionId": "b"
     },
-    "explanation": "A difference in light and color gets noticed. Placed at the decision point, it tells people that something happens there. Spread evenly, it says nothing.",
+    "explanation": "A difference in color gets noticed. Placed at the decision point, it tells people that something happens there. Spread evenly, it says nothing.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -422,6 +447,11 @@
         "openedOn": "2026-12-23"
       }
     ],
-    "status": "needs_review"
+    "status": "verified",
+    "verification": {
+      "checkedOn": "2026-12-24",
+      "resolvedIndependently": true,
+      "note": "Solved without the key by separate reviewers, with the same answer; facts checked against the cited pages."
+    }
   }
 ]

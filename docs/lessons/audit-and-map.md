@@ -241,7 +241,7 @@ The Beginner was an AI. It is only a rough test, and it does not prove that real
 | SC.1.1 Judge options against agreed goals | 4 | 4 | 5 | Passed |
 | SC.1.2 Use the principles to fix a scheme | 5 | 4 | 4 | Passed |
 | SC.1.3 How people read a space | 4 | 5 | 5 | Passed |
-| SC.1.4 Wayfinding at decision points | 3 | 5 | 5 | Held |
+| SC.1.4 Wayfinding at decision points | 4 | 4 | 4 | Passed |
 | SC.1.5 Plan the signs | 4 | 4 | 5 | Passed |
 | SC.2.1 Review in the right order | 4 | 5 | 5 | Passed |
 | SC.2.2 Which document governs? | 4 | 4 | 5 | Released |
@@ -255,4 +255,6 @@ The Beginner was an AI. It is only a rough test, and it does not prove that real
 
 "Released" lessons did not pass in round 2. They were corrected, two reviewers found nothing left to fix in a third check, and the owner of the app chose to release them. The scores are still those of round 2.
 
-The old lessons are retired, except SC.1, which stays until SC.1.4 is released.
+SC.1.4 was held after round 2. Its scores are from a third round with new reviewers on 2026-12-24.
+
+All the old lessons are retired.

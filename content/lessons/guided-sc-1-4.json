@@ -33,7 +33,7 @@
       },
       {
         "heading": "Give only what the next step needs",
-        "markdown": "People forget long directions once they turn the first corner. At each point, tell them enough to reach the next one. On a long stretch, repeat the cue so that they know they are still right.\n\nUse one name for each place. If the letter says \"Imaging\" and the sign says \"X-ray\", a visitor may think they are different places."
+        "markdown": "People forget long directions once they turn the first corner. At each point, tell them enough to reach the next one. On a long stretch, repeat the cue so that they know they are still right.\n\nUse one name for each place. If the letter says \"Student Accounts\" and the sign says \"Bursar\", a visitor may think they are different places."
       },
       {
         "heading": "Check the way back",
@@ -41,7 +41,7 @@
       }
     ],
     "picture": {
-      "caption": "The three numbered points are the only places on this route where a visitor must choose.",
+      "caption": "The three numbered points are the only places on the way to Advising where a visitor must choose.",
       "exhibit": {
         "file": "exhibits/guided-sc14-route.svg",
         "width": 700,
@@ -50,11 +50,11 @@
       }
     },
     "example": {
-      "situation": "On a college floor, new students arrive in the lobby and look for Advising. The route is the one in the drawing above. All corridors have the same gray carpet and white walls. A sign in the middle of the long corridor says \"Advising\". Students still end up in the classrooms. What do you change?",
+      "situation": "On a college floor, new students arrive in the lobby and look for Advising. Their letters say \"Advising\". The route is the one in the drawing above. All corridors have the same gray carpet and white walls. A sign in the middle of the long corridor says \"Advising\". Students still end up in the classrooms. What do you change?",
       "steps": [
         {
           "do": "Trace the route and mark the points: 1 at the lobby door, 2 at the side corridor, 3 at the turn to Advising.",
-          "why": "These are the only places where a student has to choose."
+          "why": "These are the only places on the way in where a student has to choose."
         },
         {
           "do": "Stand at each point. At 1 there are two directions, and nothing helps. At 2 and 3 the corridors look alike.",
@@ -66,14 +66,14 @@
         },
         {
           "do": "At point 3, hang a large metal sculpture well above head height, and light it brightly.",
-          "why": "It can be seen from far away, so it pulls people past the side corridor at point 2."
+          "why": "It can be seen from far away, so it pulls people past the side corridor at point 2. That point needs no cue of its own."
         },
         {
-          "do": "Move the sign to point 1 and add an arrow. Put one at point 3 with the same word, \"Advising\", and an arrow.",
+          "do": "Move the sign to point 1 and add an arrow. Hang a second sign at point 3 with the same word, \"Advising\", and an arrow.",
           "why": "Each sign now stands where a choice is made, and the name matches the students' letters."
         },
         {
-          "do": "Walk back from Advising to the lobby and check the same three points.",
+          "do": "Walk back from Advising to the lobby. Check the Advising door, where students can turn either way, and then the same three points.",
           "why": "The sculpture can be seen from both corridors, so it marks the turn for students who leave as well."
         }
       ],
@@ -189,15 +189,15 @@
         "page": "page 10"
       }
     ],
-    "status": "needs_review",
+    "status": "verified",
     "review": {
-      "round": 2,
-      "clarity": 3,
-      "accuracy": 5,
-      "examRelevance": 5,
+      "round": 3,
+      "clarity": 4,
+      "accuracy": 4,
+      "examRelevance": 4,
       "beginnerPassed": true,
-      "checkedOn": "2026-12-23",
-      "note": "Held after two rounds: the solution of the practice problem did not follow the lesson's own definition of a decision point, and a sign in the example had no arrow. Both were corrected. A third check asked for two more changes to the wording of the signs, and these have been made. The Beginner is an AI, which is only a rough test."
+      "checkedOn": "2026-12-24",
+      "note": "Held after two rounds, then corrected. In a third round with new reviewers, the Beginner scored clarity 4 and answered all six questions. The fact check found no false claims but one gap in the worked example, and the exam review asked for three questions to be reworded. All were corrected, and another new reviewer found nothing left to fix. The Beginner is an AI, which is only a rough test."
     }
   }
 ]
