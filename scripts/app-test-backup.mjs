@@ -53,6 +53,7 @@ await run('Backup and timing test', async () => {
 
   // Three hours, second by second. The page's clock is simulated, so this takes moments.
   await page.clock.install(); await page.reload(); await nav('Mock exam'); await button('Start exam').click(); await page.getByText('Question 1 of 115', { exact: true }).waitFor()
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000)) // otherwise real time runs on as well, and a slow machine is seconds off
   const shown = async () => { const [h, m, s] = (await page.locator('.sitting .time, .page .time').first().textContent()).split(' ')[0].split(':').map(Number); return h * 3600 + m * 60 + s }
   const exam = () => db(d => JSON.parse(d.prepare('SELECT data FROM mocks ORDER BY saved_at DESC LIMIT 1').get().data))
   const near = async (want, why) => { const x = await shown(); assert.ok(Math.abs(x - want) <= 2, `${why}: ${x} seconds left, not ${want}`) }
