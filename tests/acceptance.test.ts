@@ -2,7 +2,7 @@
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { afterEach, describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it } from 'vitest'
 import { queue, review } from '../src/core/cards'
 import { localDay } from '../src/core/dates'
 import { pickDiagnostic } from '../src/core/diagnostic'
@@ -24,7 +24,6 @@ const none = (): History => ({ attempts: [], causes: {}, cards: {}, cardReviews:
 const count = <T>(l: T[], f: (x: T) => boolean) => l.filter(f).length
 /** Calendar day n of a run that starts on 1 October 2026, at a local hour. The run crosses both clock changes. */
 const when = (n: number, hour = 9) => new Date(2026, 9, 1 + n, hour)
-vi.setConfig({ testTimeout: 60_000 })
 const zone = process.env.TZ
 afterEach(() => { if (zone === undefined) delete process.env.TZ; else process.env.TZ = zone })
 
