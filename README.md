@@ -2,7 +2,7 @@
 
 An offline Windows 10/11 study app for the NCIDQ Interior Design Fundamentals Exam (IDFX). No account, no telemetry, no network access.
 
-**Status: version 1.0.0, all six stages built.** It has 70 short lessons (53 passed review, 17 were released after corrections), 1,008 questions checked against a named source, flashcards, mock exams, Code Lab, Plan Reading and Code Lookup. The lessons were reviewed by AI only. No person has tested the app or the lessons yet.
+**Status: version 1.0.1, all six stages built.** It has 70 short lessons (56 passed review, 14 were released after corrections), 1,008 questions checked against a named source, flashcards, mock exams, Code Lab, Plan Reading and Code Lookup. The lessons were reviewed by AI only. No person has tested the app or the lessons yet.
 
 Not affiliated with CIDQ. No question here is, or claims to be, a real exam item.
 
@@ -10,7 +10,7 @@ Not affiliated with CIDQ. No question here is, or claims to be, a real exam item
 
 1. On GitHub, open **Actions**, then the latest **Windows build** run.
 2. Under **Artifacts**, download **IDFX-Coach-Windows** and unzip it. If a test failed in that run, the name ends in `-tests-failed`; the run's page shows which one.
-3. Run `IDFX-Coach-Setup-1.0.0.exe`. It installs for your Windows user only.
+3. Run `IDFX-Coach-Setup-1.0.1.exe`. It installs for your Windows user only.
 
 The installer is not code-signed, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**, only if you downloaded it from this repository.
 

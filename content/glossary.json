@@ -1013,7 +1013,7 @@
   {
     "id": "dead-end-corridor",
     "term": "Dead-end corridor",
-    "meaning": "A corridor with only one way out, where people may have to turn back.",
+    "meaning": "A piece of corridor with no way out at its end, so people have to turn back.",
     "sources": [
       {
         "id": "IBC",
@@ -1310,7 +1310,7 @@
   {
     "id": "exit-access-doorway",
     "term": "Exit access doorway",
-    "meaning": "A door or opening on the way out that leads from a room or area toward an exit. A room with two of them gives people a choice.",
+    "meaning": "A door or opening on the way out that leads from a room or area toward an exit. A room with two of them can give people a choice.",
     "contrast": "An exit is the protected part, such as an enclosed exit stair or a door to the outside.",
     "sources": [
       {

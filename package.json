@@ -1,6 +1,6 @@
 {
   "name": "idfx-coach",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Offline study app for the NCIDQ Interior Design Fundamentals Exam",
   "author": "IDFX Coach",
   "private": true,

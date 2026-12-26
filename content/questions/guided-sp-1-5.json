@@ -61,7 +61,7 @@
   },
   {
     "id": "SP-4502",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "hot_spot",
@@ -77,7 +77,7 @@
       "targets": [
         {
           "id": "A",
-          "label": "Room A, beside the kitchen",
+          "label": "Room A, upper middle",
           "shape": {
             "x": 216,
             "y": 50,
@@ -88,7 +88,7 @@
         },
         {
           "id": "B",
-          "label": "Room B, beside the storage room",
+          "label": "Room B, upper right",
           "shape": {
             "x": 516,
             "y": 50,
@@ -99,7 +99,7 @@
         },
         {
           "id": "C",
-          "label": "Room C, beside the lobby",
+          "label": "Room C, lower middle",
           "shape": {
             "x": 206,
             "y": 240,
@@ -110,7 +110,7 @@
         },
         {
           "id": "D",
-          "label": "Room D, beside the meeting room",
+          "label": "Room D, lower right",
           "shape": {
             "x": 476,
             "y": 240,
@@ -144,14 +144,14 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
   },
   {
     "id": "SP-4503",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "multiple_choice",
@@ -178,7 +178,7 @@
       {
         "id": "d",
         "text": "Between the two, with a staff door to patrol and a window to the lobby",
-        "rationale": "The frequent trip is short, visitors stay on the public side, and the files stay behind the window."
+        "rationale": "The frequent trip is short, visitors stay on the public side, and the files are kept out of their sight and reach."
       }
     ],
     "answer": {
@@ -204,7 +204,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
@@ -301,19 +301,19 @@
   },
   {
     "id": "SP-4505",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "multiple_choice",
     "difficulty": 3,
     "skill": "judge",
     "pool": "later_check",
-    "stem": "A blood donor center plans a rest area where donors sit after giving blood. Staff must be able to see them. The draft puts it in a quiet corner behind the storage room, with a noisy corridor to the exit stair beside it. What should the designer change FIRST?",
+    "stem": "A blood donor center plans a rest area where donors sit after giving blood. Staff work at the donor chairs in the busy main room, and they must be able to see the resting donors. The draft puts it in a quiet corner behind the storage room, with a noisy corridor to the exit stair beside it. What should the designer change FIRST?",
     "options": [
       {
         "id": "a",
-        "text": "Move the rest area next to the donor chairs, in view of the staff",
-        "rationale": "Being seen by staff is a safety need. It is the link that cannot be given up."
+        "text": "Move the rest area next to the donor chairs, although it is louder there",
+        "rationale": "Staff can now see everyone who rests. Being seen is a safety need, so it cannot be given up for quiet."
       },
       {
         "id": "b",
@@ -334,7 +334,7 @@
     "answer": {
       "optionId": "a"
     },
-    "explanation": "Not all links are equal. A link that protects someone comes before comfort. Place the rest area where staff can see it, then lower the noise there. The corridor stays, because it serves a fixed exit.",
+    "explanation": "Not all needs are equal. Safety is a limit, so it is met before comfort is weighed. Place the rest area where staff can see it, then lower the noise there. The corridor stays, because it serves a fixed exit.",
     "usesCodeValue": false,
     "sources": [
       {
@@ -354,14 +354,14 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
   },
   {
     "id": "SP-4506",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "multiple_choice",
@@ -382,8 +382,8 @@
       },
       {
         "id": "c",
-        "text": "Group the rooms with strong links, and place whole groups first",
-        "rationale": "The links inside a group stay whole when the group moves."
+        "text": "Sort the rooms by their strongest links, and move each set as one piece",
+        "rationale": "The links inside a set stay whole when the set moves."
       },
       {
         "id": "d",
@@ -414,7 +414,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }

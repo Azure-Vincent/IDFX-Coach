@@ -23,8 +23,8 @@
 <rect x="336.0" y="143.1" width="109.3" height="4.0" fill="#1d2624"/>
 <rect x="336.0" y="216.0" width="109.3" height="4.0" fill="#1d2624"/>
 <rect x="441.3" y="216.0" width="4.0" height="101.2" fill="#1d2624"/>
-<rect x="440.5" y="88.4" width="5.7" height="24.3" fill="#e4e0d4" stroke="none" stroke-width="0"/>
-<path d="M443.3 88.4L419.0 88.4" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M419.0 88.4A24.3 24.3 0 0 0 443.3 112.7" stroke="#7b8984" stroke-width="1.2" fill="none"/>
+<rect x="405" y="142.3" width="24.3" height="5.7" fill="#e4e0d4" stroke="none" stroke-width="0"/>
+<path d="M429.3 145.1L429.3 120.8" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M429.3 120.8A24.3 24.3 0 0 0 405 145.1" stroke="#7b8984" stroke-width="1.2" fill="none"/>
 <rect x="440.5" y="242.3" width="5.7" height="24.3" fill="#e4e0d4" stroke="none" stroke-width="0"/>
 <path d="M443.3 242.3L419.0 242.3" stroke="#1d2624" stroke-width="2.4" fill="none"/><path d="M419.0 242.3A24.3 24.3 0 0 0 443.3 266.6" stroke="#7b8984" stroke-width="1.2" fill="none"/>
 <rect x="334.8" y="169.4" width="6.5" height="24.3" fill="#e4e0d4" stroke="none" stroke-width="0"/>
@@ -48,7 +48,7 @@
 <text x="95" y="280" text-anchor="middle" font-size="14">Break room</text>
 <text x="215" y="335" text-anchor="middle" font-size="14">Focus desks</text>
 <text x="541" y="353" text-anchor="middle" font-size="14">Way out</text>
-<text x="381.7" y="127.3" text-anchor="middle" font-size="14">Meeting</text>
+<text x="381.7" y="102" text-anchor="middle" font-size="14">Meeting</text>
 <text x="399.6" y="187.2" text-anchor="middle" font-size="14">Reception</text>
 <text x="383.4" y="295.8" text-anchor="middle" font-size="14">Break room</text>
 <text x="500.0" y="187.2" text-anchor="middle" font-size="14">Team area</text>

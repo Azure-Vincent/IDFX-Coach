@@ -1,7 +1,7 @@
 [
   {
     "id": "SP-4401",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "multiple_choice",
@@ -18,7 +18,7 @@
       {
         "id": "b",
         "text": "At the front door of the shop, which leads out to the street",
-        "rationale": "It may end earlier or later. What matters is the point of choice, not a certain door."
+        "rationale": "It often ends earlier, inside the shop. What matters is the point of choice, not a certain door."
       },
       {
         "id": "c",
@@ -27,7 +27,7 @@
       },
       {
         "id": "d",
-        "text": "At the exit stair, once its door has closed behind them",
+        "text": "At the door of the exit stair, however they walk to reach it",
         "rationale": "That is where travel distance ends. The common path is usually the first part of that trip."
       }
     ],
@@ -64,7 +64,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
@@ -179,7 +179,7 @@
   },
   {
     "id": "SP-4403",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "multiple_choice",
@@ -200,8 +200,8 @@
       },
       {
         "id": "c",
-        "text": "Move the office door closer to the stair, and enclose the rest",
-        "rationale": "With the door within 20 feet of the stair, the corridor stops there. The office gains the floor area behind it."
+        "text": "Move the office door to 18 feet from the stair, and enclose the rest",
+        "rationale": "The corridor now ends 18 feet past the stair, which is within the limit. The office gains the floor area behind it."
       },
       {
         "id": "d",
@@ -242,7 +242,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
@@ -392,14 +392,14 @@
   },
   {
     "id": "SP-4406",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "type": "multiple_choice",
     "difficulty": 3,
     "skill": "judge",
     "pool": "later_check",
-    "stem": "A designer takes over the plan of one floor in a rented building. A corridor 6 feet wide runs 36 feet past the last exit stair. The notes are missing. Which facts settle whether the 2021 IBC allows this dead end?",
+    "stem": "A designer takes over the plan of one floor in a rented building. The floor needs two exits. A corridor 6 feet wide runs 36 feet past the last exit stair. The notes are missing. Which facts settle whether the 2021 IBC allows this dead end?",
     "options": [
       {
         "id": "a",
@@ -471,7 +471,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }

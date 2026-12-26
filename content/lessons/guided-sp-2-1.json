@@ -1,7 +1,7 @@
 [
   {
     "id": "L-SP.2.1",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.2",
     "title": "Choose drawings that carry the intent",
@@ -22,7 +22,7 @@
       },
       {
         "heading": "Four basic drawings",
-        "markdown": "- **Floor plan:** looks down at the floor, as if the top of the room had been cut off. It shows where things stand and how people move.\n- [[section|Section]]: a cut straight down through the building, seen from the side. It shows heights and what is above. The floor, walls and ceiling that it cuts have very heavy outlines. In this lesson they are filled with solid black. Some offices fill them with a pattern that shows the material.\n- [[interior-elevation|Interior elevation]]: one wall, seen straight on. It shows what is on that wall and how high. The floor, side walls and ceiling are usually only an outline around it, with no solid black.\n- [[perspective-drawing|Perspective]]: a view at eye level, like a photo. It shows what the place will feel like.\n\nThe first three are drawn to scale, so you can check sizes. In a perspective, far things look smaller, so nobody should measure from it."
+        "markdown": "- **Floor plan:** looks down at the floor, as if the top of the room had been cut off. It shows where things stand and how people move. It is a cut too, so its walls are often solid black.\n- [[section|Section]]: a cut straight down through the building, seen from the side. It shows heights and what is above. The floor, walls and ceiling that it cuts have very heavy outlines. In this lesson they are filled with solid black. Some offices fill them with a pattern that shows the material.\n- [[interior-elevation|Interior elevation]]: one wall, seen straight on. It shows what is on that wall and how high. The floor, side walls and ceiling are usually only an outline around it, with no solid black.\n- [[perspective-drawing|Perspective]]: a view at eye level, like a photo. It shows what the place will feel like.\n\nThe first three are drawn to scale, so you can check sizes. In a perspective, far things look smaller, so nobody should measure from it."
       },
       {
         "heading": "Ceiling, finish and furniture plans",
@@ -34,12 +34,12 @@
       }
     ],
     "picture": {
-      "caption": "One small shop, four drawings. Cover one, and see which question you can no longer answer.",
+      "caption": "One small shop, four drawings. The shelves stand on the back wall. The section looks from the side, so that wall is at its left. Cover one drawing, and see which question you can no longer answer.",
       "exhibit": {
         "file": "exhibits/guided-sp21-four-drawings.svg",
         "width": 700,
         "height": 520,
-        "alt": "Four drawings of one small shop. Floor plan, what goes where: seen from above, shelves stand against the back wall, a counter stands in the middle, and the door is in the front wall. A dashed outline around the counter is labeled low part above. Section, how high and what is above: a cut from back to front shows a room 9 feet high, with a lower piece of ceiling over the counter. The floor, walls and ceiling that are cut are solid black. Interior elevation, what is on this wall: the back wall seen straight on, with shelves 7 feet high. Perspective, what will it feel like: a view into the room, with the counter in front, the shelves behind it and the low part of the ceiling above the counter."
+        "alt": "Four drawings of one small shop. Floor plan, what goes where: seen from above, shelves stand against the back wall, a counter stands in the middle, and the door is in the front wall. A dashed outline around the counter is labeled low ceiling above. Section, how high and what is above: a cut from back to front shows a room 9 feet high, with a lower piece of ceiling over the counter. The floor, walls and ceiling that are cut are solid black. Interior elevation, what is on this wall: the back wall seen straight on, with shelves 7 feet high. Perspective, what will it feel like: a view into the room, with the counter in front, the shelves behind it and the low part of the ceiling above the counter."
       }
     },
     "example": {
@@ -58,15 +58,15 @@
           "why": "An elevation shows a wall straight on, so heights and lengths can be drawn to scale."
         },
         {
-          "do": "Add a section through the room at the corner.",
+          "do": "Add a section that cuts across the shelves.",
           "why": "It shows how far the shelves stick out from the wall and how much space is left above and below."
         },
         {
           "do": "On the floor plan, draw the shelves with dashed lines.",
-          "why": "They are above the level of the plan, and dashed lines show something overhead."
+          "why": "They are above the level of the plan, and dashed lines show something overhead. Seen from above, they also show the builder how the shelves turn the corner."
         }
       ],
-      "result": "Three kinds of drawing are enough: a view for the owner, and elevations and a section for the builder. The plan stays, with one addition. If the owner lowers the shelves after seeing the view, change them all, the plan too, because they must agree."
+      "result": "Three kinds of new drawing are enough: a view for the owner, and elevations and a section for the builder. The plan stays, and now it shows the corner. If the owner lowers the shelves after seeing the view, change them all, the plan too, because they must agree."
     },
     "tryIt": {
       "problem": "A spice shop is almost ready to build. A junior designer has made a list of who gets which drawing:\n\n- The owner asks, \"Will the shop feel cramped?\" **Planned:** a floor plan with all dimensions.\n- The metalworker asks, \"Does the hanging rack clear the top of the counter?\" **Planned:** a section through the rack and the counter.\n- The furniture movers ask, \"How far from the entrance does the long bench stand?\" **Planned:** an interior elevation of the back wall.\n- The electrician asks, \"How high are the three outlets on the back wall?\" **Planned:** an interior elevation of the back wall.\n\nTwo of the four choices are wrong. Which two are they, and what would you send?",
@@ -86,13 +86,13 @@
     "exam": {
       "tested": "You may be asked which drawing shows a certain thing, which one to give to a certain person, or what is missing from a set.",
       "clues": [
-        "\"height,\" \"above\" or \"between floors\": section.",
-        "\"on this wall\": interior elevation.",
+        "\"ceiling height,\" \"above\" or \"between floors\": section.",
+        "\"on this wall,\" and how high on it: interior elevation.",
         "\"space between\" or \"path\": floor plan.",
         "\"client\" and \"feel\" or \"picture\": perspective."
       ],
       "trap": "Choosing the most impressive drawing. A perspective wins people over, but nobody can build or measure from it.",
-      "memorize": "Plan: where. Section: how high. Elevation: what is on the wall. Perspective: what it feels like.",
+      "memorize": "Plan: where. Section: how high the space is, and what is above. Elevation: what is on one wall, and how high. Perspective: what it feels like.",
       "lookUp": ""
     },
     "takeaways": [
@@ -117,7 +117,7 @@
           "why": "A cut along the stair shows each step together with the floor above it."
         },
         {
-          "do": "Mark the smallest height above the steps, and compare it with the code.",
+          "do": "Mark the smallest height above the steps, and compare it with the building code.",
           "why": "The problem is now a number that someone can check."
         }
       ],
@@ -179,14 +179,13 @@
     ],
     "status": "verified",
     "review": {
-      "round": 2,
-      "clarity": 3,
-      "accuracy": 4,
-      "examRelevance": 4,
+      "round": 3,
+      "clarity": 4,
+      "accuracy": 5,
+      "examRelevance": 5,
       "beginnerPassed": true,
-      "checkedOn": "2026-12-23",
-      "note": "Did not pass in round 2, and released by the owner on 2026-12-23 after corrections. The fault: question SP-5102 tested something that the lesson did not teach. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test.",
-      "releasedOn": "2026-12-23"
+      "checkedOn": "2026-12-26",
+      "note": "Did not pass in round 2, and was released after corrections. In a third round, two new Beginners scored clarity 4 and answered all six questions. Their points and those of the fact and exam reviewers were corrected. Another new Beginner then scored clarity 4 again, and a separate checker found nothing left to fix after the last corrections. The Beginner is an AI, which is only a rough test."
     }
   }
 ]

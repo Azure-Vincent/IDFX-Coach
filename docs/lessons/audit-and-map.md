@@ -216,14 +216,14 @@ The Beginner was an AI. It is only a rough test, and it does not prove that real
 | SP.1.1 Plan from fixed to flexible | 4 | 5 | 5 | Passed |
 | SP.1.2 Work with the structure | 4 | 4 | 4 | Passed |
 | SP.1.3 Circulation comes first | 4 | 5 | 4 | Passed |
-| SP.1.4 Circulation is also the way out | 3 | 5 | 5 | Released |
-| SP.1.5 Group by relationship | 3 | 4 | 4 | Released |
+| SP.1.4 Circulation is also the way out | 4 | 4 | 5 | Passed |
+| SP.1.5 Group by relationship | 4 | 4 | 5 | Passed |
 | SP.1.6 Share daylight and views | 4 | 5 | 3 | Released |
 | SP.1.7 Clearances for real bodies | 4 | 3 | 3 | Released |
 | SP.1.8 Accessible routes and turning space | 4 | 5 | 4 | Passed |
 | SP.1.9 Compare two test fits | 4 | 5 | 5 | Passed |
 | SP.1.10 Which walls come out? | 4 | 4 | 4 | Passed |
-| SP.2.1 Choose drawings that carry the intent | 3 | 4 | 4 | Released |
+| SP.2.1 Choose drawings that carry the intent | 4 | 5 | 5 | Passed |
 | SP.2.2 Graphic standards | 5 | 4 | 5 | Passed |
 | SP.2.3 Read a reflected ceiling plan | 4 | 5 | 5 | Passed |
 | SP.2.4 Draw a first lighting layout | 4 | 4 | 5 | Passed |
@@ -256,5 +256,7 @@ The Beginner was an AI. It is only a rough test, and it does not prove that real
 "Released" lessons did not pass in round 2. They were corrected, two reviewers found nothing left to fix in a third check, and the owner of the app chose to release them. The scores are still those of round 2.
 
 SC.1.4 was held after round 2. Its scores are from a third round with new reviewers on 2026-12-24.
+
+SP.1.4, SP.1.5 and SP.2.1 were rechecked on 2026-12-26 by new reviewers: three Beginners for each lesson, a fact checker, an exam reviewer and a final checker. Their scores are from that round.
 
 All the old lessons are retired.

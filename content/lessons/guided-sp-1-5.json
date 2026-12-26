@@ -1,7 +1,7 @@
 [
   {
     "id": "L-SP.1.5",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.1",
     "title": "Group by relationship",
@@ -26,11 +26,11 @@
     "explain": [
       {
         "heading": "Ask three questions about every room",
-        "markdown": "At a family party, you put the cooks near the kitchen, the loud cousins in the yard, and the sleeping baby upstairs. You have sorted people by contact, noise and privacy.\n\nAsk the same about rooms:\n\n- **Contact:** who, or what, goes back and forth? How often?\n- **Noise:** does it make noise, need quiet, or neither?\n- **Privacy:** may anyone walk in, or only some people?\n\nAsk the people who do the work. They know which trips they make every day."
+        "markdown": "At a family party, you put the cooks near the kitchen, the loud cousins in the yard, and the sleeping baby upstairs. You have sorted people by contact, noise and privacy.\n\nAsk the same about rooms:\n\n- **Contact:** who, or what, goes back and forth? How often?\n- **Noise:** does it make noise, need quiet, or neither?\n- **Privacy:** who may walk in, and who may see or hear what happens inside?\n\nAsk the people who do the work. They know which trips they make every day."
       },
       {
         "heading": "Group linked rooms into clusters",
-        "markdown": "An [[adjacency-matrix]] lists each pair of rooms and how close they should be. A [[bubble-diagram]] draws the same links as circles and lines. Neither one is a floor plan.\n\nNext, look for groups. Rooms with strong links to each other form a cluster. Place whole clusters on the base plan first, then sort out the rooms inside them. It is much easier to move four clusters than twenty rooms."
+        "markdown": "An [[adjacency-matrix]] lists each pair of rooms and how close they should be. A [[bubble-diagram]] draws the same links as circles and lines. Neither one is a floor plan.\n\nNext, look for groups. Rooms with strong links to each other form a cluster. Place whole clusters on the [[base-plan]] first, then sort out the rooms inside them. It is much easier to move four clusters than twenty rooms."
       },
       {
         "heading": "Zone from public to private",
@@ -38,20 +38,20 @@
       },
       {
         "heading": "Keep noise away from quiet",
-        "markdown": "[[acoustic-zoning|Acoustic zoning]] means planning the noisy rooms together, away from the quiet ones. Kitchens, copy areas, meeting rooms and play spaces go on one side. Focus work, exam rooms and rest go on the other.\n\nDistance alone in an open room does less than people expect. So put something between them: closets, storage or a corridor. Avoid doors that face each other. Do this before you pay for special walls."
+        "markdown": "[[acoustic-zoning|Acoustic zoning]] means planning the noisy rooms together, away from the quiet ones. Kitchens, copy areas, meeting rooms and play spaces go on one side. Focus work, medical exam rooms and rest go on the other.\n\nDistance alone in an open room does less than people expect. So put something between them: closets, storage or a corridor. Avoid doors that face each other. Do this before you pay for special walls."
       },
       {
         "heading": "When rooms must be close and also separate",
-        "markdown": "Some rooms need to be close and also need to be separate. Privacy is a limit, not a wish: meet it in every version. Then rank the other reasons. This is a working order, not a published rule:\n\n1. **Safety:** a lifeguard must see the shallow end of the pool.\n2. **The most frequent trips:** a cook goes to the pantry thirty times a day.\n3. **Comfort:** a writer would like less noise.\n\nThen look for a plan that serves both. Two rooms can be a few steps apart with a closet between them. A window with a counter can link two zones and still keep people out."
+        "markdown": "Some rooms need to be close and also separate. To decide, start with safety and privacy. These are limits, not wishes, so every version of the plan must meet them:\n\n- **Safety:** a lifeguard must see the shallow end of the pool.\n- **Privacy:** visitors must not see a patient's file.\n\nThen rank the other reasons. The order below is this lesson's own, not a published rule:\n\n1. **The most frequent trips:** a cook goes to the pantry thirty times a day.\n2. **Comfort:** a writer would like less noise.\n\nThen look for a plan that keeps the rooms close and also separate. Two rooms can be a few steps apart with a closet between them. A window with a counter can link two zones and still keep people out. Use one only where nothing private can be seen through it."
       }
     ],
     "picture": {
-      "caption": "The links on the left became the zones on the right. The dotted line, keep apart, became a storage wall and some distance.",
+      "caption": "The links on the left became the zones on the right. The dotted line, keep apart, became a storage wall and some distance. These zones sort by noise. The break room is near the front because it is lively, not because it is public.",
       "exhibit": {
         "file": "exhibits/guided-sp15-links-to-zones.svg",
         "width": 700,
         "height": 430,
-        "alt": "Two drawings side by side. Left, circles joined by lines. A double line, must be close, joins reception and meeting. Single lines, helpful, join meeting to the team area, meeting to the break room, and the team area to the focus desks. A dotted line, keep apart, joins the break room and the focus desks. Right, a plan 40 feet by 32 feet in three bands. The left band, lively, holds the meeting room, reception and break room. The middle band, mixed, is the team area. The right band, quiet, holds the focus desks. A storage wall with an opening stands between the middle and right bands as a buffer. The entrance leads into reception, and the second way out leads from the team area, so nobody has to walk past the focus desks to leave."
+        "alt": "Two drawings side by side. Left, circles joined by lines. A double line, must be close, joins reception and meeting. Single lines, helpful, join meeting to the team area, meeting to the break room, and the team area to the focus desks. A dotted line, keep apart, joins the break room and the focus desks. Right, a plan 40 feet by 32 feet in three bands. The left band, lively, holds the meeting room, reception and break room. The meeting room opens into reception. The middle band, mixed, is the team area. The right band, quiet, holds the focus desks. A storage wall with an opening stands between the middle and right bands as a buffer. The entrance leads into reception, and the second way out leads from the team area, so nobody has to walk past the focus desks to leave."
       }
     },
     "example": {
@@ -63,7 +63,7 @@
         },
         {
           "do": "Mark the noise. The mailing team and the kitchen both make noise. The written translators need quiet.",
-          "why": "Both teams work with paper, so they look alike on a list. Their noise is opposite."
+          "why": "The mailing team and the written translators both work with paper, so they look alike on a list. But one is loud and the other needs quiet."
         },
         {
           "do": "Mark the privacy. Clients see the lobby and the meeting room only.",
@@ -71,11 +71,11 @@
         },
         {
           "do": "Form clusters: lobby with meeting room, mailing team with kitchen, and written translators with library.",
-          "why": "Three clusters are easier to place than six rooms."
+          "why": "Three clusters are easier to place than six rooms. The closets come in the next step."
         },
         {
           "do": "Put the client cluster at the entrance, the loud cluster next, and the quiet one at the far end. Put the supply closets between the loud and quiet clusters.",
-          "why": "The closets need no quiet, so they make a good buffer."
+          "why": "The closets need no quiet, so they make a good buffer. Inside the client cluster, the lobby can stand between the meeting room and the machines."
         }
       ],
       "result": "Clients stay near the entrance. The mailing team and the kitchen share the lively middle. The written translators have the quiet end, with the library beside them and the closets as a shield."
@@ -101,12 +101,12 @@
       "tested": "You may be given a list of needs, a matrix or a plan. The question may ask which rooms belong together, which should be apart, or where one room fits best.",
       "clues": [
         "\"many times a day\" is a stronger link than \"once a week.\"",
-        "\"confidential,\" \"records\" or \"staff only\": deep in the plan.",
-        "\"quiet,\" \"recording\" or \"exam\": check every shared wall.",
+        "\"confidential,\" \"records\" or \"staff only\": deep in the plan. If the public must be served there, look for a counter window.",
+        "\"quiet,\" \"recording\" or \"medical exam\": check every shared wall.",
         "Storage, closets and corridors next to a quiet room are often a good sign."
       ],
       "trap": "Putting two rooms together because their names or teams are alike. Ask how often people go between them and how each one sounds.",
-      "memorize": "Three questions: contact, noise, privacy. Privacy is met in every version. After that, this lesson's working order is safety, the most frequent trips, then comfort.",
+      "memorize": "Three questions: contact, noise, privacy. Safety and privacy are met in every version. After that, this lesson's working order is the most frequent trips, then comfort.",
       "lookUp": "Read the stem for three facts: how often, how loud, and who may enter."
     },
     "takeaways": [
@@ -179,14 +179,13 @@
     ],
     "status": "verified",
     "review": {
-      "round": 2,
-      "clarity": 3,
+      "round": 3,
+      "clarity": 4,
       "accuracy": 4,
-      "examRelevance": 4,
+      "examRelevance": 5,
       "beginnerPassed": true,
-      "checkedOn": "2026-12-23",
-      "note": "Did not pass in round 2, and released by the owner on 2026-12-23 after corrections. The fault: the practice problem left out a fact that its solution needed. Corrected since. A third check by the fact and exam reviewers found nothing left to fix. The Beginner is an AI, which is only a rough test.",
-      "releasedOn": "2026-12-23"
+      "checkedOn": "2026-12-26",
+      "note": "Did not pass in round 2, and was released after corrections. In a third round, two new Beginners scored clarity 4 and answered all six questions. Their points and those of the fact and exam reviewers were corrected. Another new Beginner then scored clarity 4 again, and a separate checker found nothing left to fix after the last corrections. The Beginner is an AI, which is only a rough test."
     }
   }
 ]

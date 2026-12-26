@@ -47,8 +47,8 @@
 <path d="M495.1 382.3L554.9 382.3" fill="none" stroke="#1d2624" stroke-width="1"/>
 <path d="M495.1 396.7L554.9 396.7" fill="none" stroke="#1d2624" stroke-width="1"/>
 <path d="M495.1 411.2L554.9 411.2" fill="none" stroke="#1d2624" stroke-width="1"/>
-<path d="M481 336L569 336L569 351L481 351Z" fill="#e4e0d4" stroke="#1d2624" stroke-width="1.6"/><path d="M481 351L569 351L560 358L490 358Z" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
-<path d="M483.6 343.8L400 343.8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
+<path d="M474.5 336L575.5 336L575.5 351L474.5 351Z" fill="#e4e0d4" stroke="#1d2624" stroke-width="1.6"/><path d="M474.5 351L575.5 351L565 358L485 358Z" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
+<path d="M477 343.8L400 343.8" fill="none" stroke="#1d2624" stroke-width="1.2"/>
 <path d="M486 411h78l-9 -11h-60Z" fill="#fff" stroke="#1d2624" stroke-width="1.4"/>
 <rect x="486" y="411" width="78" height="36" fill="#e4e0d4" stroke="#1d2624" stroke-width="1.6"/>
 <text x="175" y="30" text-anchor="middle" font-size="17" font-weight="600">Floor plan</text>
@@ -61,10 +61,10 @@
 <text x="525" y="302" text-anchor="middle">What will it feel like?</text>
 <text x="175" y="88.0" text-anchor="middle" font-size="14">Shelves</text>
 <text x="175" y="157.0" text-anchor="middle" font-size="14">Counter</text>
-<text x="278.5" y="140.5" text-anchor="start" font-size="14">Low part</text>
+<text x="278.5" y="140.5" text-anchor="start" font-size="14">Low ceiling</text>
 <text x="278.5" y="157.0" text-anchor="start" font-size="14">above</text>
-<text x="559.5" y="132.0" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Low part</text>
+<text x="546" y="133.0" text-anchor="middle" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Low ceiling</text>
 <text x="621.5" y="150.5" text-anchor="start" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">9 ft</text>
 <text x="240.0" y="417.5" text-anchor="start" font-size="14" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">7 ft</text>
-<text x="396" y="348.756" text-anchor="end" font-size="14">Low part</text>
+<text x="396" y="348.756" text-anchor="end" font-size="14">Low ceiling</text>
 </svg>

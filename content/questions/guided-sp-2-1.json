@@ -54,7 +54,7 @@
   },
   {
     "id": "SP-5102",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.2",
     "type": "hot_spot",
@@ -66,13 +66,13 @@
       "file": "exhibits/guided-sp21-check-knitting.svg",
       "width": 700,
       "height": 440,
-      "alt": "A drawing with the title Interior elevation: knitting shop. The floor, the ceiling and the walls at both sides are thick, solid black bands, and a solid black block hangs below the ceiling. Inside this frame, a shelf unit with four shelves stands against the left side, and a counter stands on the floor. A dimension at the right gives a height of 9 feet. Four parts can be selected: 1, the shelf unit; 2, the solid black ceiling and the block below it; 3, the counter; 4, the height dimension.",
+      "alt": "A drawing with the title Interior elevation: knitting shop. The floor, the ceiling and the walls at both sides are thick, solid black bands, and a solid black block hangs below the ceiling. Inside this frame, a shelf unit with four shelves stands against the right side, and a counter stands on the floor near the left side. A dimension at the right gives a height of 10 feet. Four parts can be selected: 1, the shelf unit; 2, the ceiling and the block below it; 3, the counter; 4, the height dimension.",
       "targets": [
         {
           "id": "1",
           "label": "Part 1, the shelf unit",
           "shape": {
-            "x": 160,
+            "x": 431,
             "y": 148,
             "w": 87,
             "h": 182
@@ -81,9 +81,9 @@
         },
         {
           "id": "2",
-          "label": "Part 2, the solid black ceiling and block",
+          "label": "Part 2, the ceiling and the block below it",
           "shape": {
-            "x": 258,
+            "x": 170,
             "y": 60,
             "w": 192,
             "h": 57
@@ -94,7 +94,7 @@
           "id": "3",
           "label": "Part 3, the counter",
           "shape": {
-            "x": 336,
+            "x": 215,
             "y": 235,
             "w": 99,
             "h": 94
@@ -103,7 +103,7 @@
         },
         {
           "id": "4",
-          "label": "Part 4, the height of 9 feet",
+          "label": "Part 4, the height of 10 feet",
           "shape": {
             "x": 540,
             "y": 160,
@@ -137,7 +137,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
@@ -287,7 +287,7 @@
   },
   {
     "id": "SP-5105",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.2",
     "type": "multiple_choice",
@@ -303,7 +303,7 @@
       },
       {
         "id": "b",
-        "text": "Loose sketches of all three, because rough drawings invite comments",
+        "text": "Loose sketches of all three, because none of them has been settled yet",
         "rationale": "They look open to change, and the owner can compare the ideas on equal terms."
       },
       {
@@ -333,21 +333,21 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
   },
   {
     "id": "SP-5106",
-    "revision": 1,
+    "revision": 2,
     "area": "SP",
     "task": "SP.2",
     "type": "multiple_choice",
     "difficulty": 3,
     "skill": "judge",
     "pool": "later_check",
-    "stem": "A perfume bar asks for a test fit of an empty floor by Monday, to decide about the lease. The owner also mentions \"nice drawings.\" Which set should the designer prepare?",
+    "stem": "A perfume bar must decide about a lease. By Monday, the owner needs a test fit, an early plan that shows whether the business fits on the empty floor. The owner also mentions \"nice drawings.\" Which set should the designer prepare?",
     "options": [
       {
         "id": "a",
@@ -361,7 +361,7 @@
       },
       {
         "id": "c",
-        "text": "A scaled plan with main rooms, paths and key furniture, and a quick sketch",
+        "text": "A scaled plan and a quick sketch, so that the layout and the mood both show",
         "rationale": "The plan answers the lease question. The sketch gives the owner a first feeling for the place."
       },
       {
@@ -393,7 +393,7 @@
     ],
     "status": "verified",
     "verification": {
-      "checkedOn": "2026-12-23",
+      "checkedOn": "2026-12-26",
       "resolvedIndependently": true,
       "note": "Solved without the key by separate reviewers. Corrected where needed and checked again against the cited sources."
     }
